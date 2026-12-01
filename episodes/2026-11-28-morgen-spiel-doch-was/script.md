@@ -4,10 +4,9 @@
   „Nora und die Langeweile“, drei eigene Videos.
 - Format: nach Martins Leitlinie vom 22.11.2026: drei eigene Videos pro Thema, je ein Hook-Typ (Kinderzitat, Ergebnis zuerst,
   Du-Fehler), Folge-CTA, Nahaufnahme ab Bild 1, Lücke Hook → Hauptteil 0,12 s, Sound-Akzent auf dem ersten Wort.
-- **Stand: wartet auf Stimme.** Am 28.11.2026 waren die ElevenLabs-Credits aufgebraucht (0 übrig, Reset 1.12.2026 18:16).
-  Skript, Storyboard, tts.json und Captions sind fertig; das Storyboard ist mit einer Platzhalter-Stimme (`tools/fake_voice.py`)
-  geprüft und gerendert. Mit der echten Stimme weiter bei RUNBOOK Schritt 4 (Flow „Nora und die Langeweile – drei Videos (je Hauptteil + Hook)“,
-  https://elevenlabs.io/app/flows/znyBmPIQ8ckbodfYXskz, ist schon angelegt, aber leer bis auf einen fehlgeschlagenen Hook-Versuch).
+- **Stand: fertig (1.12.2026 abends).** Am 28.11.2026 waren die ElevenLabs-Credits aufgebraucht; nach dem Reset hat der
+  Abendlauf am 1.12.2026 die Stimme erzeugt (ein Take, eleven_v4, Hauptteil 83,6 s), Anker geprüft und gerendert:
+  87,5 s, −14 LUFS. Flow: https://elevenlabs.io/app/flows/znyBmPIQ8ckbodfYXskz
 - Thema: Langeweile im vollen Kinderzimmer. Unten liegen die Dinge (Bausteine, Stifte, Kuscheltiere, ein leerer Karton),
   darüber ist ein Platz leer: eine Idee, ein Spiel, das die Dinge verbindet. Langeweile heißt: Unten ist alles da, oben ist es leer.
   Jeder Vorschlag („Spiel doch mit deinen Bausteinen!“) ist nur noch ein Ding von unten und füllt oben nichts; darum sagt das Kind
@@ -88,4 +87,4 @@ Folg mir, wenn du auch schon „Spiel doch was!“ gesagt hast.
 
 ## Dateien
 
-- `out/spiel-doch-was-hook-c.mp4` (nicht im Repo, entsteht nach der Stimme)
+- `out/spiel-doch-was-hook-c.mp4` (nicht im Repo; 87,5 s, −14 LUFS)

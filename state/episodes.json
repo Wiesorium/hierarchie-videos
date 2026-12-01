@@ -16,10 +16,13 @@
    "hooks": {
     "a": "„Mama, mir ist so langweilig!“"
    },
-   "dauer": null,
+   "dauer": {
+    "a": 91.0
+   },
    "flow_url": "https://elevenlabs.io/app/flows/znyBmPIQ8ckbodfYXskz",
-   "status": "wartet auf Stimme",
-   "hinweis": "Ideenliste leer, Thema selbst gewählt (Langeweile kam noch nicht vor). Am 28.11.2026 morgens waren die ElevenLabs-Credits aufgebraucht (0 übrig, Quota 143.883, Reset 1.12.2026 18:16; für die drei Videos braucht es etwa 4.000 Credits). Skript, Storyboard, tts.json und captions.json sind fertig, das Storyboard ist mit Platzhalter-Stimme geprüft und gerendert. Nächster Lauf: alle drei Ordner zusammen bei RUNBOOK Schritt 4 fortsetzen (Flow schon angelegt), danach check (Anker an die echte Stimme anpassen), render, add_caption.py, Lieferung. Neu in der Engine: Icons carton, blocks, plaster, rot für hedgehog/penguin."
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt (Langeweile kam noch nicht vor). Skript und Storyboard vom 28.11.2026 morgens; damals waren die ElevenLabs-Credits aufgebraucht. Nach dem Reset am 1.12.2026 abends fertiggestellt: Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 3.960 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive (2026-11-28-mir-ist-so-langweilig-captions). Dauer 91,0 s (knapp über den 90 s aus STYLE.md, unter der Grenze von 100 s).",
+   "fertig_am": "2026-12-01 abend"
   },
   {
    "datum": "2026-11-28",
@@ -36,10 +39,13 @@
    "hooks": {
     "b": "Aus einem Karton wird eine Tierklinik."
    },
-   "dauer": null,
+   "dauer": {
+    "b": 83.93
+   },
    "flow_url": "https://elevenlabs.io/app/flows/znyBmPIQ8ckbodfYXskz",
-   "status": "wartet auf Stimme",
-   "hinweis": "Ideenliste leer, Thema selbst gewählt (Langeweile kam noch nicht vor). Am 28.11.2026 morgens waren die ElevenLabs-Credits aufgebraucht (0 übrig, Quota 143.883, Reset 1.12.2026 18:16; für die drei Videos braucht es etwa 4.000 Credits). Skript, Storyboard, tts.json und captions.json sind fertig, das Storyboard ist mit Platzhalter-Stimme geprüft und gerendert. Nächster Lauf: alle drei Ordner zusammen bei RUNBOOK Schritt 4 fortsetzen (Flow schon angelegt), danach check (Anker an die echte Stimme anpassen), render, add_caption.py, Lieferung. Neu in der Engine: Icons carton, blocks, plaster, rot für hedgehog/penguin."
+   "status": "fertig",
+   "hinweis": "Video 2 der Reihe, fertig am 1.12.2026 abends. Captions in Drive (2026-11-28-die-tierklinik-im-karton-captions).",
+   "fertig_am": "2026-12-01 abend"
   },
   {
    "datum": "2026-11-28",
@@ -56,10 +62,13 @@
    "hooks": {
     "c": "„Spiel doch was!“ hilft selten."
    },
-   "dauer": null,
+   "dauer": {
+    "c": 87.5
+   },
    "flow_url": "https://elevenlabs.io/app/flows/znyBmPIQ8ckbodfYXskz",
-   "status": "wartet auf Stimme",
-   "hinweis": "Ideenliste leer, Thema selbst gewählt (Langeweile kam noch nicht vor). Am 28.11.2026 morgens waren die ElevenLabs-Credits aufgebraucht (0 übrig, Quota 143.883, Reset 1.12.2026 18:16; für die drei Videos braucht es etwa 4.000 Credits). Skript, Storyboard, tts.json und captions.json sind fertig, das Storyboard ist mit Platzhalter-Stimme geprüft und gerendert. Nächster Lauf: alle drei Ordner zusammen bei RUNBOOK Schritt 4 fortsetzen (Flow schon angelegt), danach check (Anker an die echte Stimme anpassen), render, add_caption.py, Lieferung. Neu in der Engine: Icons carton, blocks, plaster, rot für hedgehog/penguin."
+   "status": "fertig",
+   "hinweis": "Video 3 der Reihe, fertig am 1.12.2026 abends; Du-Fehler ohne Urteil („Ich weiß, das sag ich auch.“). Captions in Drive (2026-11-28-spiel-doch-was-captions).",
+   "fertig_am": "2026-12-01 abend"
   },
   {
    "datum": "2026-11-27",
