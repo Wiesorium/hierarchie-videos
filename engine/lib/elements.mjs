@@ -285,12 +285,86 @@ export function drawIcon(ctx, e, t) {
     case 'blocks': drawBlocks(ctx, x, y, s, e); break;
     case 'plaster': drawPlaster(ctx, x, y, s, c, e.rot ?? -0.5, !!e.cross); break;
     case 'shoes': drawShoes(ctx, x, y, s, c, e, t); break;
+    case 'coin': drawCoin(ctx, x, y, s, c, e, t); break;
+    case 'card': drawPayCard(ctx, x, y, s, c, e, t); break;
     default: throw new Error(`Unbekanntes Icon: ${k}`);
   }
   ctx.restore();
 }
 export const ICON_KINDS = ['bulb', 'check', 'cross', 'question', 'exclaim', 'heart', 'star', 'moon', 'sun', 'clock', 'magnifier', 'balloon', 'plane', 'house', 'book', 'pencil', 'cloud', 'rain', 'zzz', 'note', 'hedgehog', 'planet', 'pluto', 'lemon', 'bottle', 'cashew', 'salt', 'spoon', 'toothbrush',
-  'penguin', 'bird', 'bat', 'feather', 'scarf', 'gift', 'yarn', 'pyjama', 'carton', 'blocks', 'plaster', 'shoes'];
+  'penguin', 'bird', 'bat', 'feather', 'scarf', 'gift', 'yarn', 'pyjama', 'carton', 'blocks', 'plaster', 'shoes', 'coin', 'card'];
+
+const COIN = '#F3CF6B', COIN_RIM = '#D9A93A', COIN_LIGHT = '#FBE39C';
+
+// A gold coin, `s` across, centred at (x, y). "text" is stamped in the middle (e.g. "1"; without it a small star);
+// "stack": n draws a little pile of n coins seen from the side (bottom at y + 0.3 s), "spin": true lets a single coin
+// turn around its upright axis.
+function drawCoin(ctx, x, y, s, c, e = {}, t = 0) {
+  const body = c || COIN;
+  const n = Math.max(1, Math.round(e.stack || 1));
+  if (n > 1) {
+    const th = s * 0.13, rx = s / 2, ry = s * 0.2, bottom = y + s * 0.3;
+    for (let i = 0; i < n; i++) {
+      const cy = bottom - ry - i * th, dx = (i % 2 ? 1 : -1) * s * 0.025;
+      fillShape(ctx, () => { ctx.beginPath(); ctx.ellipse(x + dx, cy + th * 0.5, rx, ry, 0, 0, Math.PI); ctx.lineTo(x + dx - rx, cy); ctx.ellipse(x + dx, cy, rx, ry, 0, Math.PI, 0, true); ctx.closePath(); }, COIN_RIM, { depth: i ? 0.2 : 0.5 });
+      ctx.fillStyle = COIN_RIM; ctx.fillRect(x + dx - rx, cy, rx * 2, th * 0.5);
+      fillShape(ctx, () => { ctx.beginPath(); ctx.ellipse(x + dx, cy, rx, ry, 0, 0, 7); }, body, { sh: false });
+      ctx.save(); ctx.strokeStyle = COIN_LIGHT; ctx.lineWidth = Math.max(1.5, s * 0.03);
+      ctx.beginPath(); ctx.ellipse(x + dx, cy, rx * 0.7, ry * 0.7, 0, 0, 7); ctx.stroke(); ctx.restore();
+    }
+    return;
+  }
+  const sx = e.spin ? Math.max(0.12, Math.abs(Math.cos(t * 3.2))) : 1;
+  ctx.save(); ctx.translate(x, y); ctx.scale(sx, 1);
+  fillShape(ctx, () => { ctx.beginPath(); ctx.arc(0, 0, s / 2, 0, 7); }, COIN_RIM, { depth: 0.5 });
+  fillShape(ctx, () => { ctx.beginPath(); ctx.arc(0, 0, s * 0.43, 0, 7); }, body, { sh: false });
+  ctx.strokeStyle = COIN_LIGHT; ctx.lineWidth = Math.max(1.5, s * 0.045);
+  ctx.beginPath(); ctx.arc(0, 0, s * 0.33, 0, 7); ctx.stroke();
+  // soft highlight top left
+  ctx.save(); ctx.globalAlpha *= 0.55; ctx.fillStyle = '#FFFFFF';
+  ctx.beginPath(); ctx.ellipse(-s * 0.18, -s * 0.2, s * 0.1, s * 0.05, -0.7, 0, 7); ctx.fill(); ctx.restore();
+  if (e.text) richText(ctx, String(e.text), 0, s * 0.03, Math.round(s * 0.42), C.ochre);
+  else { ctx.fillStyle = C.ochre; ctx.globalAlpha *= 0.7; star5(ctx, 0, 0, s * 0.15, s * 0.068); ctx.fill(); }
+  ctx.restore();
+}
+
+// A payment card, `s` wide (0.63 s high), centred at (x, y), tilted by "rot" (default −0.12): pastel plastic with a
+// gold chip and a row of number dashes, no logo. "tap": true sends three pulsing contactless arcs from its right edge
+// (the beep); "magic": true sprinkles twinkling gold stars around it (the card as a magic wand).
+function drawPayCard(ctx, x, y, s, c, e = {}, t = 0) {
+  const body = c || '#BFD9F2', h = s * 0.63, r = s * 0.07;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(e.rot ?? -0.12);
+  fillShape(ctx, () => rrect(ctx, -s / 2, -h / 2, s, h, r), body, { depth: 0.6 });
+  // a lighter swoosh across the card
+  ctx.save(); rrect(ctx, -s / 2, -h / 2, s, h, r); ctx.clip();
+  ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.beginPath(); ctx.ellipse(s * 0.32, -h * 0.55, s * 0.45, h * 0.5, -0.3, 0, 7); ctx.fill(); ctx.restore();
+  // chip
+  fillShape(ctx, () => rrect(ctx, -s * 0.36, -h * 0.17, s * 0.17, h * 0.25, s * 0.025), C.gold, { depth: 0.2 });
+  ctx.strokeStyle = 'rgba(184,134,11,0.6)'; ctx.lineWidth = Math.max(1, s * 0.008);
+  ctx.beginPath(); ctx.moveTo(-s * 0.36, -h * 0.045); ctx.lineTo(-s * 0.19, -h * 0.045); ctx.moveTo(-s * 0.275, -h * 0.17); ctx.lineTo(-s * 0.275, h * 0.08); ctx.stroke();
+  // number dashes
+  ctx.fillStyle = 'rgba(74,53,82,0.45)';
+  for (let g = 0; g < 4; g++) for (let k = 0; k < 4; k++) { ctx.beginPath(); ctx.arc(-s * 0.36 + g * s * 0.19 + k * s * 0.035, h * 0.24, Math.max(1.2, s * 0.012), 0, 7); ctx.fill(); }
+  // name line
+  ctx.fillStyle = 'rgba(74,53,82,0.25)'; rrect(ctx, -s * 0.36, h * 0.33, s * 0.3, h * 0.05, h * 0.025); ctx.fill();
+  if (e.tap) {
+    ctx.strokeStyle = C.rose; ctx.lineCap = 'round';
+    for (let i = 0; i < 3; i++) {
+      const ph = ((t * 1.6 - i * 0.22) % 1 + 1) % 1, a = Math.sin(ph * Math.PI);
+      ctx.globalAlpha = 0.25 + 0.75 * a; ctx.lineWidth = Math.max(3, s * 0.03);
+      ctx.beginPath(); ctx.arc(s * 0.42, 0, s * (0.16 + i * 0.1), -0.7, 0.7); ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+  }
+  ctx.restore();
+  if (e.magic) {
+    for (let i = 0; i < 5; i++) {
+      const a = i * 1.26 + 0.4, d = s * (0.62 + 0.08 * Math.sin(t * 2 + i));
+      const tw = 0.55 + 0.45 * Math.sin(t * 4 + i * 1.7);
+      fillShape(ctx, () => star5(ctx, x + Math.cos(a) * d, y + Math.sin(a) * d * 0.75, s * 0.07 * tw + 3, s * 0.03 * tw + 1.5), C.gold, { depth: 0.2 });
+    }
+  }
+}
 
 // A pair of children's sneakers seen from the side, `s` wide, centred at (x, y), soles at y + 0.2 s, toes to the right
 // ("look": "left" mirrors). `color` is the upper; "sole" the sole colour; "single": true draws just one shoe;

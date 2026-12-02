@@ -24,10 +24,10 @@ GROUND_Y = 1478  # figures and floor props stand here when they have no y (engin
 TYPES = {'figure', 'prop', 'cabinet', 'tree', 'node', 'link', 'arrow', 'card', 'bubble', 'thought', 'stamp', 'tag', 'icon'}
 PROP_KINDS = {'table', 'chair', 'desk', 'blackboard', 'notebook', 'phone', 'book', 'cup', 'plate', 'clock', 'sofa', 'tree', 'bench', 'door',
               'window', 'bed', 'car', 'laptop', 'ball', 'backpack', 'shelf', 'sign', 'tv', 'stars', 'pot',
-              'fridge', 'bowl', 'bottle', 'cushions', 'casserole', 'salt', 'paper', 'sink', 'box', 'block', 'pool'}
+              'fridge', 'bowl', 'bottle', 'cushions', 'casserole', 'salt', 'paper', 'sink', 'box', 'block', 'pool', 'stall'}
 ICONS = {'bulb', 'check', 'cross', 'question', 'exclaim', 'heart', 'star', 'moon', 'sun', 'clock', 'magnifier', 'balloon', 'plane', 'house', 'book',
          'pencil', 'cloud', 'rain', 'zzz', 'note', 'hedgehog', 'planet', 'pluto', 'lemon', 'bottle', 'cashew', 'salt', 'spoon', 'toothbrush',
-         'penguin', 'bird', 'bat', 'feather', 'scarf', 'gift', 'yarn', 'pyjama', 'carton', 'blocks', 'plaster', 'shoes'}
+         'penguin', 'bird', 'bat', 'feather', 'scarf', 'gift', 'yarn', 'pyjama', 'carton', 'blocks', 'plaster', 'shoes', 'coin', 'card'}
 ROLES = {'mama', 'papa', 'woman', 'man', 'oma', 'opa', 'teacher', 'girl', 'boy', 'teen', 'toddler'}
 MOODS = {'smile', 'happy', 'grin', 'laugh', 'open', 'wow', 'sad', 'worried', 'scared', 'neutral'}
 GESTURES = {'wave', 'point', 'cheer', 'raise', 'shrug', 'think', 'hug'}
@@ -291,7 +291,10 @@ def resolve(ep, sb, words, main_dur, hook_durs, hook_spans=None):
             if src.get('hop'):
                 tgt['_hopT'] = T(src['hop'], S0, S0, where + '.hop')
             if src['type'] == 'node' and src.get('states'):
-                tgt['_states'] = [{'t': T(x['at'], S0, S0, where + '.states'), 'state': x['state']} for x in src['states']]
+                # a node that lives on over several scenes collects the states of every scene (sorted by time),
+                # so a later scene no longer wipes the shakes and glows of an earlier one
+                new = [{'t': T(x['at'], S0, S0, where + '.states'), 'state': x['state']} for x in src['states']]
+                tgt['_states'] = sorted((tgt.get('_states') or []) + new, key=lambda s: s['t']) if tgt is not e else new
             if src['type'] == 'cabinet':
                 for did, d in (tgt.get('drawers') or {}).items():
                     sd = (src.get('drawers') or {}).get(did, d)

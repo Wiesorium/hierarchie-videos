@@ -138,9 +138,54 @@ const PROPS = {
     fillShape(ctx, () => { rrect(ctx, x - w / 2 + 12, y - h / 2 + 12, w - 24, h - 24, 8); }, 'rgba(255,255,255,0.85)', { sh: false });
     if (p.text) textLines(ctx, p.text, x, y, p.size || 34, C.ink);
   },
-  cup(ctx, x, y, w = 70, h = 80, p) {
+  // Mug standing on y; "steam": true lets it steam (a hot drink, e.g. children's punch).
+  cup(ctx, x, y, w = 70, h = 80, p, t = 0) {
     fillShape(ctx, () => { rrect(ctx, x - w / 2, y - h, w, h, 14); }, p.color ? col(p.color) : C.paper);
     ctx.save(); ctx.strokeStyle = p.color ? col(p.color) : C.paper; ctx.lineWidth = 10; shadow(ctx, true, 0.4); ctx.beginPath(); ctx.arc(x + w / 2 + 6, y - h / 2, 18, -1.3, 1.3); ctx.stroke(); ctx.restore();
+    if (p.steam) { ctx.save(); ctx.translate(x, y - h); ctx.scale(w / 160, w / 160); ctx.translate(-x, -(y - h)); steam(ctx, x, y - h, 160, t); ctx.restore(); }
+  },
+  // A market stall (Christmas market) standing on y: wooden counter (its top at y - 0.36 h, things for sale stand there),
+  // two posts and a striped, scalloped awning on top (y - h). "color"/"stripe" colour the awning, "text" goes on a sign
+  // board above it, "lights": true hangs a row of twinkling bulbs under the awning, "snow": true puts a white cap on it.
+  stall(ctx, x, y, w = 440, h = 560, p = {}, t = 0) {
+    const ct = y - h * 0.36, roofB = y - h * 0.82, top = y - h;
+    const a1 = p.color ? col(p.color) : '#F9C6D3', a2 = p.stripe ? col(p.stripe) : C.paper;
+    // posts
+    for (const side of [-1, 1]) fillShape(ctx, () => rrect(ctx, x + side * (w / 2 - 34) - 11, roofB - 6, 22, ct - roofB + 10, 8), C.woodLeg, { depth: 0.5 });
+    // counter: plank front with a darker top board
+    fillShape(ctx, () => rrect(ctx, x - w / 2 + 6, ct, w - 12, y - ct, 12), C.wood, { depth: 0.8 });
+    ctx.save(); ctx.strokeStyle = 'rgba(184,146,110,0.55)'; ctx.lineWidth = 3;
+    for (let k = 1; k < 4; k++) { const ly = ct + (y - ct) * k / 4; ctx.beginPath(); ctx.moveTo(x - w / 2 + 18, ly); ctx.lineTo(x + w / 2 - 18, ly); ctx.stroke(); }
+    ctx.restore();
+    fillShape(ctx, () => rrect(ctx, x - w / 2 - 8, ct - 14, w + 16, 26, 10), C.woodDark, { depth: 0.5 });
+    // awning: stripes inside a slanted roof shape, scalloped lower edge
+    const n = 8, sw = (w + 40) / n, x0 = x - w / 2 - 20;
+    const roof = () => {
+      ctx.beginPath(); ctx.moveTo(x0 + 20, top); ctx.lineTo(x0 + w + 20, top); ctx.lineTo(x0 + w + 40, roofB);
+      for (let i = n - 1; i >= 0; i--) ctx.arc(x0 + sw * (i + 0.5), roofB, sw / 2, 0, Math.PI);
+      ctx.lineTo(x0, roofB); ctx.closePath();
+    };
+    fillShape(ctx, roof, a1, { depth: 0.8 });
+    ctx.save(); roof(); ctx.clip(); ctx.fillStyle = a2;
+    for (let i = 0; i < n; i += 2) { ctx.beginPath(); ctx.moveTo(x0 + 20 + i * (w / n), top); ctx.lineTo(x0 + 20 + (i + 1) * (w / n), top); ctx.lineTo(x0 + (i + 1) * sw, roofB + sw); ctx.lineTo(x0 + i * sw, roofB + sw); ctx.closePath(); ctx.fill(); }
+    ctx.restore();
+    if (p.snow) fillShape(ctx, () => { ctx.beginPath(); ctx.moveTo(x0 + 14, top + 8); for (let k = 0; k <= 10; k++) ctx.lineTo(x0 + 14 + k * (w + 12) / 10, top + 6 - (k % 2 ? 14 : 4)); ctx.lineTo(x0 + w + 26, top + 12); ctx.closePath(); }, C.paper, { depth: 0.3 });
+    if (p.lights) {
+      ctx.save(); ctx.strokeStyle = 'rgba(74,53,82,0.35)'; ctx.lineWidth = 2; ctx.beginPath();
+      ctx.moveTo(x - w / 2 + 20, roofB + sw * 0.5); ctx.quadraticCurveTo(x, roofB + sw * 0.5 + 40, x + w / 2 - 20, roofB + sw * 0.5); ctx.stroke(); ctx.restore();
+      const cols = [C.gold, '#F49AAE', '#9FD3E8', C.gold, '#BFE6D2'];
+      for (let k = 0; k < 9; k++) {
+        const u = (k + 0.5) / 9, bx = lerp(x - w / 2 + 20, x + w / 2 - 20, u), by = roofB + sw * 0.5 + 4 * u * (1 - u) * 40 * 1 + 8;
+        const tw = 0.6 + 0.4 * Math.sin(t * 3 + k * 1.9);
+        ctx.save(); ctx.globalAlpha = 0.35 * tw; ctx.fillStyle = '#FFF3C4'; ctx.beginPath(); ctx.arc(bx, by, 16, 0, 7); ctx.fill(); ctx.restore();
+        fillShape(ctx, () => { ctx.beginPath(); ctx.ellipse(bx, by, 7, 10, 0, 0, 7); }, cols[k % cols.length], { depth: 0.2 });
+      }
+    }
+    if (p.text) {
+      const px = p.size || 46; ctx.font = font(px); const tw = Math.max(ctx.measureText(String(p.text)).width + 60, 180);
+      fillShape(ctx, () => rrect(ctx, x - tw / 2, top - px * 1.5, tw, px * 1.5 + 8, 14), C.paper, { depth: 0.6 });
+      richText(ctx, p.text, x, top - px * 0.7 + 4, px, C.ink);
+    }
   },
   // Plate on y (a table top). "food": true puts a rice mound and a curry/stew mound on it ("foodColor" for the stew),
   // "nuts": true scatters three cashews over the stew. "potatoes": true heaps potato salad on it instead.

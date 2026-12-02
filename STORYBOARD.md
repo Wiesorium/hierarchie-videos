@@ -70,6 +70,11 @@ Zahlen schreibt das Transkript manchmal als Ziffer („10“ statt „zehn“). 
 - Elemente leben von Szenenstart bis Szenenende, außer `in`/`out` sagen etwas anderes oder `"keep": true`.
 - **Gleiche `id` in einer späteren Szene = dasselbe Element.** Es bleibt sichtbar und gleitet in 0,8 s an das neue `x`/`y`;
   eine neue `mood` gilt ab Szenenstart. So bleibt eine Figur über Szenen hinweg im Bild.
+- Achtung: Ein Element mit derselben `id` bleibt auch in den Szenen **dazwischen** sichtbar (es lebt vom ersten `in` bis zum letzten `out`).
+  Soll etwas in einer Szene fehlen (z. B. eine Rückblende) und später wiederkommen, in der späteren Szene eine neue `id` nehmen.
+- `"start"` ist immer der Anfang des Hauptteils, nicht der Szene. Für „ab Szenenbeginn“ den Anker der Szene (`at`) verwenden.
+- Zustände (`states`) eines Knotens, der über mehrere Szenen lebt, werden zusammengeführt und nach Zeit sortiert (seit 2.12.2026;
+  vorher hat die letzte Szene die früheren Zustände ersetzt).
 
 ## Gemeinsame Element-Felder
 
@@ -118,11 +123,11 @@ Das Zeichen ≈ wird von Hand gezeichnet. Andere Sonderzeichen (♪, Emojis) gib
 Tür an `"doorSide"` `left`/`right`), `bowl` (Salatschüssel; `"leaves": false` = leer; `"soup": "#F6D27A"` füllt sie mit Suppe samt
 Karottenwürfeln und Lauchringen, `"steam": true` lässt sie dampfen; `"potatoes": true` füllt sie mit Kartoffelsalat), `salt` (Salzstreuer; `"pour": true` hängt ihn kopfüber, schüttelt ihn und
 lässt Salz rieseln, y ist dann die Spitze des Deckels), `bottle` (Flasche mit Korken, `text` aufs Etikett),
-`cushions` (Polsterberg aus sechs Kissen, Oberkante y − h), `pool` (Tiergarten-Becken: flaches Wasser-Oval, w breit, h hoch, mit hellen Felsen am hinteren Rand, `"rocks": false` ohne; ohne y knapp unter der Grundlinie; ein Pinguin steht mit y ≈ 1300 auf den Felsen), `block` (Bauklotz aus Holz, Pastell-`color`, `w` × `h` (Standard 80 × w),
+`cushions` (Polsterberg aus sechs Kissen, Oberkante y − h), `stall` (Marktstand, z. B. Christkindlmarkt: Holztheke, zwei Pfosten, gestreiftes Vordach mit Bögen; Oberkante Vordach y − h, Theke bei y − 0,36·h, dort stehen Tasse oder Münzen; `color`/`stripe` färben das Vordach, `text` kommt auf ein Schild darüber, `"lights": true` hängt eine funkelnde Lichterkette darunter, `"snow": true` legt Schnee aufs Dach), `pool` (Tiergarten-Becken: flaches Wasser-Oval, w breit, h hoch, mit hellen Felsen am hinteren Rand, `"rocks": false` ohne; ohne y knapp unter der Grundlinie; ein Pinguin steht mit y ≈ 1300 auf den Felsen), `block` (Bauklotz aus Holz, Pastell-`color`, `w` × `h` (Standard 80 × w),
 Buchstabe oder kurzes `text` auf der hellen Seite; Turm: y = 1478 − k × h; `"rot"` kippt ihn um die Mitte, ein `moves`-Schritt mit `"rot"`
 dreht ihn beim Bewegen, so fällt ein Turm um), `box` (Spielzeugkiste aus Holz mit dunklem Rand, Oberkante y − h, `text` auf der
 hellen Vorderseite; was „drin“ liegen soll, bekommt ein kleineres `z` und schaut über den Rand), `car` (Auto; klein als Spielzeugauto,
-z. B. `"w": 150, "h": 70`, die Räder wachsen mit), `sink` (Waschbecken auf einer Säule mit Wasserhahn, Rand bei y − h; `"mirror": true` hängt einen Spiegel darüber, Höhe `"mirrorH"`), `plate` (Teller; `"food": true` legt Reis und ein Curry darauf,
+z. B. `"w": 150, "h": 70`, die Räder wachsen mit), `sink` (Waschbecken auf einer Säule mit Wasserhahn, Rand bei y − h; `"mirror": true` hängt einen Spiegel darüber, Höhe `"mirrorH"`), `cup` (Tasse; `"steam": true` lässt sie dampfen, z. B. Kinderpunsch), `plate` (Teller; `"food": true` legt Reis und ein Curry darauf,
 `"foodColor"` färbt das Curry, `"nuts": true` streut drei Cashews darüber, `"potatoes": true` häuft Kartoffelsalat darauf), `casserole` (Auflaufform aus hellem Glas; `"layers"`: Farben von unten nach oben als
 gewellte Schichten, `"slots"`: wie viele Schichten hineinpassen, damit mehrere Formen mit wachsender Füllung ineinander
 überblenden, `"crumbs": true` streut Fetawürfel obenauf, `"steam": true` lässt es dampfen) (y = Boden, Standard 1478; Topf/Tasse/Teller auf einem Tisch: y = Tischplatte) sowie `blackboard`, `notebook`, `phone`, `book`, `clock`, `window` (`"night": true` = Abendhimmel, `"pane"` = eigene Scheibenfarbe), `tv`, `laptop`, `stars`,
@@ -205,8 +210,12 @@ Kombinieren mit `+`: `"gold+check"`. Ein Zustand gilt bis zum nächsten; `shake`
   `shoes` (Paar Kinder-Turnschuhe von der Seite, size = Breite, x/y = Mitte, Sohlen bei y + 0,2 × size, Spitzen nach rechts, `"look": "left"`
   spiegelt; `color` = Obermaterial, `"sole"`, `"single": true` = nur ein Schuh, `"tight": true` = rosa Druckstriche an der Spitze (zu klein),
   `"wiggle": true` wippt; in einem offenen `carton` mit kleinerem `z` schauen sie aus der Schachtel);
+  `coin` (Goldmünze, size = Durchmesser, x/y = Mitte; `text` prägt etwas ein, sonst ein Sternchen; `"stack": n` zeigt einen kleinen Stapel aus
+  n Münzen von der Seite, Boden bei y + 0,3 × size; `"spin": true` dreht eine einzelne Münze), `card` (Bankkarte ohne Logo, size = Breite,
+  Höhe 0,63 × size, x/y = Mitte, `"rot"` neigt sie (Standard −0,12), `color` = Plastik; `"tap": true` sendet drei pulsierende Wellen = das Piepen,
+  `"magic": true` streut funkelnde Goldsterne darum = Zauberstab);
   `hedgehog` und `penguin` drehen sich mit `"rot"` um x/y (z. B. `3.05` = umgekippt auf dem Rücken, ein Plüschtier, das daliegt);
-  als Schubladen- oder Knoten-`icon` gehen auch `bird` (mit `iconColor`), `penguin`, `feather`, `scarf`, `yarn`, `pyjama`, `carton`, `blocks`, `plaster` und `shoes`; `bottle` mit `"pour": true` kippt die Flasche ohne Korken über den Punkt x/y
+  als Schubladen- oder Knoten-`icon` gehen auch `bird` (mit `iconColor`), `penguin`, `feather`, `scarf`, `yarn`, `pyjama`, `carton`, `blocks`, `plaster`, `shoes`, `coin` und `card`; `bottle` mit `"pour": true` kippt die Flasche ohne Korken über den Punkt x/y
   (offener Hals, Körper links oben, `"look": "right"` spiegelt) und lässt Tropfen fallen
 - Schubladen und Knoten mit `icon` können dazu `iconColor` haben (z. B. `"icon": "planet", "iconColor": "#E8A08A"`).
 
