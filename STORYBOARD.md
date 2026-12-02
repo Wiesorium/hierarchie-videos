@@ -201,9 +201,12 @@ Kombinieren mit `+`: `"gold+check"`. Ein Zustand gilt bis zum nächsten; `shake`
   `carton` (leerer Pappkarton, size = Breite, x/y = Mitte des Kartons, Boden bei y + 0,31 × size, zwei Klappen offen zur Seite;
   `"closed": true` = zu mit Klebeband, `text` vorn drauf, `"heart": true` setzt ein rosa Herz darüber (Tierklinik), `"wiggle": true`
   lässt die Klappen wippen), `blocks` (drei Holz-Bauklötze, zwei unten, einer oben, size = Breite, Boden bei y + 0,46 × size,
-  `"letters": ["A", "B", "C"]`, `"colors"`), `plaster` (Pflaster, size = Länge, `"rot"` neigt es, Standard −0,5, `"cross": true` = zwei als X);
+  `"letters": ["A", "B", "C"]`, `"colors"`), `plaster` (Pflaster, size = Länge, `"rot"` neigt es, Standard −0,5, `"cross": true` = zwei als X),
+  `shoes` (Paar Kinder-Turnschuhe von der Seite, size = Breite, x/y = Mitte, Sohlen bei y + 0,2 × size, Spitzen nach rechts, `"look": "left"`
+  spiegelt; `color` = Obermaterial, `"sole"`, `"single": true` = nur ein Schuh, `"tight": true` = rosa Druckstriche an der Spitze (zu klein),
+  `"wiggle": true` wippt; in einem offenen `carton` mit kleinerem `z` schauen sie aus der Schachtel);
   `hedgehog` und `penguin` drehen sich mit `"rot"` um x/y (z. B. `3.05` = umgekippt auf dem Rücken, ein Plüschtier, das daliegt);
-  als Schubladen- oder Knoten-`icon` gehen auch `bird` (mit `iconColor`), `penguin`, `feather`, `scarf`, `yarn`, `pyjama`, `carton`, `blocks` und `plaster`; `bottle` mit `"pour": true` kippt die Flasche ohne Korken über den Punkt x/y
+  als Schubladen- oder Knoten-`icon` gehen auch `bird` (mit `iconColor`), `penguin`, `feather`, `scarf`, `yarn`, `pyjama`, `carton`, `blocks`, `plaster` und `shoes`; `bottle` mit `"pour": true` kippt die Flasche ohne Korken über den Punkt x/y
   (offener Hals, Körper links oben, `"look": "right"` spiegelt) und lässt Tropfen fallen
 - Schubladen und Knoten mit `icon` können dazu `iconColor` haben (z. B. `"icon": "planet", "iconColor": "#E8A08A"`).
 

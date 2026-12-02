@@ -284,12 +284,60 @@ export function drawIcon(ctx, e, t) {
     case 'carton': drawCarton(ctx, x, y, s, c, e, t); break;
     case 'blocks': drawBlocks(ctx, x, y, s, e); break;
     case 'plaster': drawPlaster(ctx, x, y, s, c, e.rot ?? -0.5, !!e.cross); break;
+    case 'shoes': drawShoes(ctx, x, y, s, c, e, t); break;
     default: throw new Error(`Unbekanntes Icon: ${k}`);
   }
   ctx.restore();
 }
 export const ICON_KINDS = ['bulb', 'check', 'cross', 'question', 'exclaim', 'heart', 'star', 'moon', 'sun', 'clock', 'magnifier', 'balloon', 'plane', 'house', 'book', 'pencil', 'cloud', 'rain', 'zzz', 'note', 'hedgehog', 'planet', 'pluto', 'lemon', 'bottle', 'cashew', 'salt', 'spoon', 'toothbrush',
-  'penguin', 'bird', 'bat', 'feather', 'scarf', 'gift', 'yarn', 'pyjama', 'carton', 'blocks', 'plaster'];
+  'penguin', 'bird', 'bat', 'feather', 'scarf', 'gift', 'yarn', 'pyjama', 'carton', 'blocks', 'plaster', 'shoes'];
+
+// A pair of children's sneakers seen from the side, `s` wide, centred at (x, y), soles at y + 0.2 s, toes to the right
+// ("look": "left" mirrors). `color` is the upper; "sole" the sole colour; "single": true draws just one shoe;
+// "tight": true adds small press marks at the toe (the shoe has got too small); "wiggle": true lets the pair rock a little.
+function drawShoes(ctx, x, y, s, c, e = {}, t = 0) {
+  const up = c || '#9FD3E8', sole = e.sole ? col(e.sole) : '#FFF8EE';
+  const L = e.single ? s * 0.86 : s * 0.6, Hs = L * 0.62, base = y + s * 0.2;
+  ctx.save(); ctx.translate(x, 0); if (e.look === 'left') ctx.scale(-1, 1);
+  const rock = e.wiggle ? Math.sin(t * 4.5) * 0.05 : 0;
+  const one = (cx, by, shade) => {
+    ctx.save(); ctx.translate(cx, by); ctx.rotate(rock);
+    // upper: high heel counter, padded collar, a little tongue, laces sloping down to a round toe
+    fillShape(ctx, () => {
+      ctx.beginPath(); ctx.moveTo(-L * 0.48, -Hs * 0.1);
+      ctx.lineTo(-L * 0.5, -Hs * 0.72); ctx.quadraticCurveTo(-L * 0.5, -Hs * 1.0, -L * 0.34, -Hs * 1.0);
+      ctx.quadraticCurveTo(-L * 0.18, -Hs * 0.9, -L * 0.06, -Hs * 0.96);
+      ctx.quadraticCurveTo(-L * 0.02, -Hs * 1.1, L * 0.04, -Hs * 0.98);
+      ctx.quadraticCurveTo(L * 0.18, -Hs * 0.66, L * 0.3, -Hs * 0.48);
+      ctx.quadraticCurveTo(L * 0.54, -Hs * 0.4, L * 0.51, -Hs * 0.1); ctx.closePath();
+    }, shade, { depth: 0.6 });
+    // lighter toe cap and heel patch
+    ctx.save(); ctx.globalAlpha *= 0.45; ctx.fillStyle = '#FFFFFF';
+    ctx.beginPath(); ctx.ellipse(L * 0.37, -Hs * 0.22, L * 0.14, Hs * 0.17, -0.2, 0, 7); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(-L * 0.41, -Hs * 0.5, L * 0.06, Hs * 0.3, 0, 0, 7); ctx.fill(); ctx.restore();
+    // laces: short white strokes across the slope of the vamp
+    const ax = L * 0.02, ay = -Hs * 0.88, bx = L * 0.27, by2 = -Hs * 0.52, dl = Math.hypot(bx - ax, by2 - ay);
+    const px = -(by2 - ay) / dl, py = (bx - ax) / dl;
+    ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = Math.max(2, L * 0.035); ctx.lineCap = 'round';
+    for (const k of [0.15, 0.5, 0.85]) { const mx = ax + (bx - ax) * k, my = ay + (by2 - ay) * k, hl = L * 0.075;
+      ctx.beginPath(); ctx.moveTo(mx - px * hl, my - py * hl); ctx.lineTo(mx + px * hl, my + py * hl); ctx.stroke(); }
+    // sole with a light stripe
+    fillShape(ctx, () => rrect(ctx, -L * 0.53, -Hs * 0.17, L * 1.07, Hs * 0.18, Hs * 0.08), sole, { depth: 0.35 });
+    if (e.tight) {
+      ctx.strokeStyle = C.rose; ctx.lineWidth = Math.max(2, L * 0.025);
+      for (const k of [-1, 0, 1]) { ctx.beginPath(); ctx.moveTo(L * 0.6, -Hs * 0.3 + k * Hs * 0.14); ctx.lineTo(L * 0.71, -Hs * 0.33 + k * Hs * 0.2); ctx.stroke(); }
+    }
+    ctx.restore();
+  };
+  if (e.single) one(0, base, up);
+  else { one(-s * 0.19, base - s * 0.035, shadeOf(up, -18)); one(s * 0.17, base, up); }
+  ctx.restore();
+}
+function shadeOf(hex, d) {
+  const m = /^#?([0-9a-f]{6})$/i.exec(String(hex)); if (!m) return hex;
+  const n = parseInt(m[1], 16); const f = v => Math.max(0, Math.min(255, v + d));
+  return `rgb(${f(n >> 16)},${f((n >> 8) & 255)},${f(n & 255)})`;
+}
 
 const CARTON = '#DDB383', CARTON_DARK = '#C49A68';
 
