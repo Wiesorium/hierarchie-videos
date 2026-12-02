@@ -1,0 +1,1268 @@
+{
+ "slug": "das-ist-unfair",
+ "title": "Das ist unfair!",
+ "cta": "follow",
+ "hero": "tim",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 430,
+   "y": 1150
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Mama, das ist so unfair!“",
+   "card": [
+    "Neue Schuhe.",
+    "*Nur für Lea.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das ruft Tim. Er ist fünf. Seine Schwester Lea ist acht und bekommt neue Schuhe, weil ihre alten vorne drücken. Mama sagt: „Deine passen doch noch.“ Tim stampft: „Trotzdem! Unfair!“ Wie Mama das gelöst hat, zeig ich dir am Ende.",
+  "block1": "Schau dir das als Knoten an. Oben steht fair. Bei Tim hängt darunter nur eine Schublade: gleich viel. So rechnen viele Kinder in dem Alter. Gleich viel kann man sehen und zählen. Lea ein Paar, Tim keins. Also unfair.",
+  "rehook1": "Dabei gibt es zwei Arten von fair.",
+  "block2": "Bei Mama hängt unter fair noch eine zweite Schublade: was jeder braucht. Bei Tim ist dort nur ein leerer Platz. Darum hilft „Deine passen doch noch“ nicht. Der Satz kommt aus einer Schublade, die Tim noch gar nicht hat.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Mama erklärt das Wort nicht. Sie fragt nach etwas, das Tim schon kennt: „Als du hingefallen bist, wer hat ein Pflaster bekommen?“ „Ich.“ „Und Lea?“ „Die hat sich ja nicht wehgetan.“ „War das unfair?“ Tim überlegt. „Nein.“ Jetzt liegt etwas in der leeren Schublade: ein Pflaster. Tim sagt: „Die Schuhe sind Leas Pflaster.“",
+  "closing": "Was hat dein Kind zuletzt unfair genannt?",
+  "cta": "Folg mir, wenn bei euch auch oft „Unfair!“ gerufen wird."
+ },
+ "question": [
+  "Was hat dein Kind",
+  "zuletzt unfair genannt?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn bei euch auch oft",
+   "„Unfair!“ gerufen wird"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "win",
+     "type": "prop",
+     "kind": "window",
+     "x": 200,
+     "y": 620,
+     "w": 230,
+     "h": 190,
+     "pane": "#DCEAF2"
+    },
+    {
+     "id": "box",
+     "type": "icon",
+     "kind": "carton",
+     "x": 625,
+     "y": 1410,
+     "size": 180,
+     "z": 2.5
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "dark",
+     "shirt": "#D9C8EE",
+     "pants": "#6C6A9C",
+     "id": "mama",
+     "x": 130,
+     "look": "right",
+     "mood": "smile",
+     "moods": [
+      {
+       "at": "@-1.6",
+       "mood": "wow"
+      },
+      {
+       "at": "Das ruft",
+       "mood": "smile"
+      },
+      {
+       "at": "Tim stampft",
+       "mood": "worried"
+      },
+      {
+       "at": "Wie Mama",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Deine passen",
+       "end:doch noch"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Deine passen",
+       "kind": "point",
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "scale": 0.92,
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#F7D9A8",
+     "pants": "#86A6D8",
+     "id": "tim",
+     "x": 360,
+     "look": "left",
+     "mood": "sad",
+     "moods": [
+      {
+       "at": "Wie Mama",
+       "mood": "neutral"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "@-2.3",
+       "kind": "raise",
+       "dur": 1.6
+      },
+      {
+       "at": "Trotzdem",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Trotzdem",
+       "end:Unfair"
+      ]
+     ],
+     "hop": "Tim stampft"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "scale": 1.1,
+     "hair": "long",
+     "hairColor": "brown",
+     "shirt": "#BFE6D2",
+     "pants": "#9C8CC8",
+     "id": "lea",
+     "x": 905,
+     "look": "left",
+     "mood": "smile",
+     "moods": [
+      {
+       "at": "neue Schuhe",
+       "mood": "happy"
+      },
+      {
+       "at": "Trotzdem",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "id": "shoes_new",
+     "type": "icon",
+     "kind": "shoes",
+     "x": 625,
+     "y": 1335,
+     "size": 150,
+     "color": "#A8E0C8",
+     "z": 2.4,
+     "in": "neue Schuhe",
+     "enter": "hop"
+    },
+    {
+     "id": "shoes_old",
+     "type": "icon",
+     "kind": "shoes",
+     "x": 993,
+     "y": 1447,
+     "size": 82,
+     "color": "#F4B6C6",
+     "tight": true,
+     "z": 3.5,
+     "in": "alten vorne",
+     "wiggle": false
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "tim",
+     "text": "Mama, das ist so *unfair*!",
+     "x": 520,
+     "y": 1020,
+     "maxW": 340,
+     "size": 46,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_tim",
+     "type": "tag",
+     "text": "Tim, fünf",
+     "x": 360,
+     "y": 1100,
+     "color": "plum",
+     "in": "Er ist",
+     "out": "Seine Schwester"
+    },
+    {
+     "id": "t_lea",
+     "type": "tag",
+     "text": "Lea, acht",
+     "x": 905,
+     "y": 1100,
+     "color": "plum",
+     "in": "Seine Schwester",
+     "out": "alten vorne"
+    },
+    {
+     "id": "t_klein",
+     "type": "tag",
+     "text": "zu klein",
+     "x": 960,
+     "y": 1100,
+     "color": "rose",
+     "in": "alten vorne",
+     "out": "Mama sagt"
+    },
+    {
+     "id": "b_m1",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Deine passen doch noch.",
+     "x": 340,
+     "y": 950,
+     "maxW": 360,
+     "size": 40,
+     "in": "Deine passen-0.1",
+     "out": "Tim stampft"
+    },
+    {
+     "id": "b_t1",
+     "type": "bubble",
+     "from": "tim",
+     "text": "Trotzdem! *Unfair!*",
+     "x": 520,
+     "y": 1030,
+     "maxW": 330,
+     "size": 46,
+     "in": "Trotzdem-0.1",
+     "out": "Wie Mama"
+    },
+    {
+     "id": "q0",
+     "type": "icon",
+     "kind": "question",
+     "x": 560,
+     "y": 880,
+     "size": 80,
+     "in": "Wie Mama"
+    },
+    {
+     "id": "t_ende",
+     "type": "tag",
+     "text": "am Ende …",
+     "x": 560,
+     "y": 990,
+     "color": "rose",
+     "in": "am Ende"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als Knoten",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "win",
+     "type": "prop",
+     "kind": "window",
+     "x": 200,
+     "y": 620,
+     "w": 230,
+     "h": 190,
+     "pane": "#DCEAF2"
+    },
+    {
+     "id": "box",
+     "type": "icon",
+     "kind": "carton",
+     "x": 625,
+     "y": 1410,
+     "size": 180,
+     "z": 2.5
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "dark",
+     "shirt": "#D9C8EE",
+     "pants": "#6C6A9C",
+     "id": "mama",
+     "x": 130,
+     "look": "right",
+     "mood": "smile",
+     "moods": [
+      {
+       "at": "Also unfair",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "scale": 0.92,
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#F7D9A8",
+     "pants": "#86A6D8",
+     "id": "tim",
+     "x": 360,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "gleich viel",
+       "mood": "open"
+      },
+      {
+       "at": "Also unfair",
+       "mood": "sad"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "gleich viel",
+       "kind": "point",
+       "dur": 1.5
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "scale": 1.1,
+     "hair": "long",
+     "hairColor": "brown",
+     "shirt": "#BFE6D2",
+     "pants": "#9C8CC8",
+     "id": "lea",
+     "x": 905,
+     "look": "left",
+     "mood": "smile"
+    },
+    {
+     "id": "shoes_new",
+     "type": "icon",
+     "kind": "shoes",
+     "x": 625,
+     "y": 1335,
+     "size": 150,
+     "color": "#A8E0C8",
+     "z": 2.4
+    },
+    {
+     "id": "shoes_old",
+     "type": "icon",
+     "kind": "shoes",
+     "x": 993,
+     "y": 1447,
+     "size": 82,
+     "color": "#F4B6C6",
+     "tight": true,
+     "z": 3.5
+    },
+    {
+     "id": "n_fair",
+     "type": "node",
+     "x": 540,
+     "y": 570,
+     "w": 300,
+     "h": 116,
+     "label": "fair",
+     "size": 62,
+     "color": "idea",
+     "in": "Oben steht"
+    },
+    {
+     "id": "n_gleich",
+     "type": "node",
+     "x": 300,
+     "y": 790,
+     "w": 330,
+     "h": 100,
+     "label": "gleich viel",
+     "size": 42,
+     "color": "food",
+     "in": "gleich viel",
+     "states": [
+      {
+       "at": "sehen und zählen",
+       "state": "glow"
+      },
+      {
+       "at": "Also unfair",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l_gleich",
+     "type": "link",
+     "from": "n_fair",
+     "to": "n_gleich",
+     "style": "line",
+     "in": "gleich viel+0.2"
+    },
+    {
+     "id": "p_tim",
+     "type": "link",
+     "from": "n_gleich",
+     "to": {
+      "x": 360,
+      "y": 1150
+     },
+     "style": "dashed",
+     "in": "Bei Tim+0.3",
+     "out": "Lea ein Paar"
+    },
+    {
+     "id": "t_bei",
+     "type": "tag",
+     "text": "bei Tim",
+     "x": 470,
+     "y": 1100,
+     "color": "plum",
+     "in": "Bei Tim",
+     "out": "So rechnen"
+    },
+    {
+     "id": "t_alter",
+     "type": "tag",
+     "text": "typisch mit fünf",
+     "x": 300,
+     "y": 915,
+     "color": "plum",
+     "in": "So rechnen",
+     "out": "Lea ein Paar"
+    },
+    {
+     "id": "c_zaehl",
+     "type": "card",
+     "lines": [
+      "Lea: *ein Paar*",
+      "Tim: *keins*"
+     ],
+     "x": 300,
+     "y": 935,
+     "size": 40,
+     "in": "Lea ein Paar",
+     "out": "Dabei gibt"
+    },
+    {
+     "id": "st_unfair",
+     "type": "stamp",
+     "text": "unfair",
+     "x": 600,
+     "y": 990,
+     "rot": -0.1,
+     "size": 62,
+     "in": "Also unfair",
+     "out": "Dabei gibt"
+    },
+    {
+     "id": "n_slot",
+     "type": "node",
+     "x": 780,
+     "y": 790,
+     "w": 380,
+     "h": 100,
+     "label": "was jeder braucht",
+     "size": 36,
+     "color": "fresh",
+     "emptyLabel": "?",
+     "in": "zwei Arten",
+     "states": [
+      {
+       "at": "zwei Arten",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "l_slot",
+     "type": "link",
+     "from": "n_fair",
+     "to": "n_slot",
+     "style": "dashed",
+     "in": "zwei Arten+0.2"
+    },
+    {
+     "id": "st_zwei",
+     "type": "stamp",
+     "text": "zwei Arten",
+     "x": 880,
+     "y": 680,
+     "rot": 0.08,
+     "size": 44,
+     "in": "zwei Arten"
+    }
+   ]
+  },
+  {
+   "at": "Bei Mama hängt",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "win",
+     "type": "prop",
+     "kind": "window",
+     "x": 200,
+     "y": 620,
+     "w": 230,
+     "h": 190,
+     "pane": "#DCEAF2"
+    },
+    {
+     "id": "box",
+     "type": "icon",
+     "kind": "carton",
+     "x": 625,
+     "y": 1410,
+     "size": 180,
+     "z": 2.5
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "dark",
+     "shirt": "#D9C8EE",
+     "pants": "#6C6A9C",
+     "id": "mama",
+     "x": 130,
+     "look": "right",
+     "mood": "smile",
+     "gestures": [
+      {
+       "at": "zweite Schublade",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Darum hilft",
+       "mood": "neutral"
+      }
+     ],
+     "talk": [
+      [
+       "Deine passen",
+       "end:doch noch"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "scale": 0.92,
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#F7D9A8",
+     "pants": "#86A6D8",
+     "id": "tim",
+     "x": 360,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "leerer Platz",
+       "mood": "worried"
+      },
+      {
+       "at": "So Jetzt",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "scale": 1.1,
+     "hair": "long",
+     "hairColor": "brown",
+     "shirt": "#BFE6D2",
+     "pants": "#9C8CC8",
+     "id": "lea",
+     "x": 905,
+     "look": "left",
+     "mood": "smile"
+    },
+    {
+     "id": "shoes_new",
+     "type": "icon",
+     "kind": "shoes",
+     "x": 625,
+     "y": 1335,
+     "size": 150,
+     "color": "#A8E0C8",
+     "z": 2.4
+    },
+    {
+     "id": "shoes_old",
+     "type": "icon",
+     "kind": "shoes",
+     "x": 993,
+     "y": 1447,
+     "size": 82,
+     "color": "#F4B6C6",
+     "tight": true,
+     "z": 3.5
+    },
+    {
+     "id": "n_fair",
+     "type": "node",
+     "x": 540,
+     "y": 570,
+     "w": 300,
+     "h": 116,
+     "label": "fair",
+     "size": 62,
+     "color": "idea"
+    },
+    {
+     "id": "n_gleich",
+     "type": "node",
+     "x": 300,
+     "y": 790,
+     "w": 330,
+     "h": 100,
+     "label": "gleich viel",
+     "size": 42,
+     "color": "food"
+    },
+    {
+     "id": "l_gleich",
+     "type": "link",
+     "from": "n_fair",
+     "to": "n_gleich",
+     "style": "line"
+    },
+    {
+     "id": "n_slot",
+     "type": "node",
+     "x": 780,
+     "y": 790,
+     "w": 380,
+     "h": 100,
+     "label": "was jeder braucht",
+     "size": 36,
+     "color": "fresh",
+     "emptyLabel": "?",
+     "states": [
+      {
+       "at": "start",
+       "state": "empty"
+      },
+      {
+       "at": "leerer Platz",
+       "state": "empty+shake"
+      },
+      {
+       "at": "leerer Platz+0.7",
+       "state": "empty"
+      },
+      {
+       "at": "gar nicht hat",
+       "state": "empty+shake"
+      },
+      {
+       "at": "gar nicht hat+0.7",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "l_slot",
+     "type": "link",
+     "from": "n_fair",
+     "to": "n_slot",
+     "style": "dashed"
+    },
+    {
+     "id": "n_mama",
+     "type": "node",
+     "x": 780,
+     "y": 790,
+     "w": 380,
+     "h": 100,
+     "label": "was jeder *braucht*",
+     "size": 40,
+     "color": "fresh",
+     "z": 2.2,
+     "in": "was jeder braucht",
+     "out": "Bei Tim ist",
+     "enter": "fade"
+    },
+    {
+     "id": "t_mama",
+     "type": "tag",
+     "text": "bei Mama",
+     "x": 780,
+     "y": 690,
+     "color": "plum",
+     "in": "Bei Mama",
+     "out": "Bei Tim ist"
+    },
+    {
+     "id": "t_tim2",
+     "type": "tag",
+     "text": "bei Tim: leer",
+     "x": 780,
+     "y": 690,
+     "color": "rose",
+     "in": "Bei Tim ist",
+     "out": "So Jetzt"
+    },
+    {
+     "id": "b_m2",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Deine passen doch noch.",
+     "x": 340,
+     "y": 975,
+     "maxW": 360,
+     "size": 40,
+     "in": "Darum hilft",
+     "out": "So Jetzt"
+    },
+    {
+     "id": "r_up",
+     "type": "arrow",
+     "from": {
+      "x": 500,
+      "y": 940
+     },
+     "to": {
+      "x": 640,
+      "y": 852
+     },
+     "style": "red",
+     "in": "doch noch nicht",
+     "out": "So Jetzt"
+    },
+    {
+     "id": "x_up",
+     "type": "icon",
+     "kind": "cross",
+     "x": 600,
+     "y": 880,
+     "size": 56,
+     "in": "end:doch noch nicht",
+     "out": "So Jetzt"
+    },
+    {
+     "id": "x1",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 560,
+     "y": 1000,
+     "size": 72,
+     "in": "So Jetzt"
+    },
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "der wichtige Teil",
+     "x": 560,
+     "y": 1090,
+     "color": "rose",
+     "in": "wichtige Teil"
+    }
+   ]
+  },
+  {
+   "at": "Mama erklärt das Wort",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "win",
+     "type": "prop",
+     "kind": "window",
+     "x": 200,
+     "y": 620,
+     "w": 230,
+     "h": 190,
+     "pane": "#DCEAF2"
+    },
+    {
+     "id": "box",
+     "type": "icon",
+     "kind": "carton",
+     "x": 625,
+     "y": 1410,
+     "size": 180,
+     "z": 2.5
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "dark",
+     "shirt": "#D9C8EE",
+     "pants": "#6C6A9C",
+     "id": "mama",
+     "x": 130,
+     "look": "right",
+     "mood": "smile",
+     "moods": [
+      {
+       "at": "Schublade ein Pflaster",
+       "mood": "happy"
+      },
+      {
+       "at": "Leas Pflaster",
+       "mood": "laugh"
+      }
+     ],
+     "talk": [
+      [
+       "Als du hingefallen",
+       "end:Pflaster bekommen"
+      ],
+      [
+       "Und Lea",
+       "end:Und Lea"
+      ],
+      [
+       "War das unfair",
+       "end:War das unfair"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Als du hingefallen",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "scale": 0.92,
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#F7D9A8",
+     "pants": "#86A6D8",
+     "id": "tim",
+     "x": 360,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Ich",
+       "mood": "smile"
+      },
+      {
+       "at": "Tim überlegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nein",
+       "mood": "open"
+      },
+      {
+       "at": "leeren Schublade",
+       "mood": "happy"
+      },
+      {
+       "at": "Tim sagt",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Tim überlegt",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Tim sagt",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Ich",
+       "end:Ich"
+      ],
+      [
+       "Die hat sich",
+       "end:wehgetan"
+      ],
+      [
+       "Nein",
+       "end:Nein"
+      ],
+      [
+       "Die Schuhe sind",
+       "end:Leas Pflaster"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "scale": 1.1,
+     "hair": "long",
+     "hairColor": "brown",
+     "shirt": "#BFE6D2",
+     "pants": "#9C8CC8",
+     "id": "lea",
+     "x": 905,
+     "look": "left",
+     "mood": "smile"
+    },
+    {
+     "id": "shoes_old",
+     "type": "icon",
+     "kind": "shoes",
+     "x": 993,
+     "y": 1447,
+     "size": 82,
+     "color": "#F4B6C6",
+     "tight": true,
+     "z": 3.5
+    },
+    {
+     "id": "n_fair",
+     "type": "node",
+     "x": 540,
+     "y": 570,
+     "w": 300,
+     "h": 116,
+     "label": "fair",
+     "size": 62,
+     "color": "idea"
+    },
+    {
+     "id": "n_gleich",
+     "type": "node",
+     "x": 300,
+     "y": 790,
+     "w": 330,
+     "h": 100,
+     "label": "gleich viel",
+     "size": 42,
+     "color": "food"
+    },
+    {
+     "id": "n_slot",
+     "type": "node",
+     "x": 780,
+     "y": 790,
+     "w": 380,
+     "h": 100,
+     "label": "was jeder braucht",
+     "size": 36,
+     "color": "fresh",
+     "emptyLabel": "?",
+     "states": [
+      {
+       "at": "start",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "l_gleich",
+     "type": "link",
+     "from": "n_fair",
+     "to": "n_gleich",
+     "style": "line"
+    },
+    {
+     "id": "l_slot",
+     "type": "link",
+     "from": "n_fair",
+     "to": "n_slot",
+     "style": "dashed",
+     "out": "leeren Schublade+0.3"
+    },
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Als du hingefallen bist, wer hat ein *Pflaster* bekommen?",
+     "x": 400,
+     "y": 975,
+     "maxW": 440,
+     "size": 38,
+     "in": "Als du hingefallen-0.1",
+     "out": "Und Lea"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "tim",
+     "text": "Ich.",
+     "x": 520,
+     "y": 1090,
+     "maxW": 140,
+     "size": 44,
+     "in": "Ich-0.05",
+     "out": "Die hat sich"
+    },
+    {
+     "id": "q2",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Und *Lea*?",
+     "x": 330,
+     "y": 975,
+     "maxW": 260,
+     "size": 40,
+     "in": "Und Lea-0.1",
+     "out": "War das"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "tim",
+     "text": "Die hat sich ja nicht *wehgetan*.",
+     "x": 560,
+     "y": 1090,
+     "maxW": 330,
+     "size": 38,
+     "in": "Die hat sich-0.1",
+     "out": "War das"
+    },
+    {
+     "id": "q3",
+     "type": "bubble",
+     "from": "mama",
+     "text": "War das *unfair*?",
+     "x": 340,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "War das unfair-0.1",
+     "out": "end:Nein+0.6"
+    },
+    {
+     "id": "a3",
+     "type": "bubble",
+     "from": "tim",
+     "text": "Nein.",
+     "x": 520,
+     "y": 1090,
+     "maxW": 160,
+     "size": 44,
+     "in": "Nein-0.05",
+     "out": "end:Nein+0.9"
+    },
+    {
+     "id": "pl",
+     "type": "icon",
+     "kind": "plaster",
+     "x": 382,
+     "y": 1430,
+     "size": 62,
+     "rot": -0.4,
+     "z": 3.6,
+     "in": "Pflaster bekommen",
+     "moves": [
+      {
+       "at": "leeren Schublade",
+       "x": 668,
+       "y": 1000,
+       "dur": 0.9
+      }
+     ],
+     "out": "end:Schublade ein Pflaster+0.15"
+    },
+    {
+     "id": "n_full",
+     "type": "node",
+     "x": 780,
+     "y": 790,
+     "w": 380,
+     "h": 100,
+     "label": "was jeder *braucht*",
+     "size": 40,
+     "color": "fresh",
+     "in": "leeren Schublade",
+     "enter": "pop",
+     "states": [
+      {
+       "at": "leeren Schublade",
+       "state": "glow"
+      },
+      {
+       "at": "Die Schuhe sind+1.2",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "g_full",
+     "type": "link",
+     "from": "n_fair",
+     "to": "n_full",
+     "style": "gold",
+     "in": "leeren Schublade"
+    },
+    {
+     "id": "n_pfl",
+     "type": "node",
+     "x": 668,
+     "y": 1000,
+     "w": 230,
+     "h": 96,
+     "label": "Pflaster",
+     "size": 36,
+     "color": "food",
+     "icon": "plaster",
+     "in": "end:Schublade ein Pflaster",
+     "states": [
+      {
+       "at": "end:Schublade ein Pflaster",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "g_pfl",
+     "type": "link",
+     "from": "n_full",
+     "to": "n_pfl",
+     "style": "gold",
+     "in": "end:Schublade ein Pflaster+0.2"
+    },
+    {
+     "id": "shoes_new",
+     "type": "icon",
+     "kind": "shoes",
+     "x": 625,
+     "y": 1335,
+     "size": 150,
+     "color": "#A8E0C8",
+     "z": 2.4,
+     "moves": [
+      {
+       "at": "Die Schuhe sind",
+       "x": 917,
+       "y": 1000,
+       "dur": 0.9
+      }
+     ],
+     "out": "Die Schuhe sind+1.0"
+    },
+    {
+     "id": "n_sch",
+     "type": "node",
+     "x": 917,
+     "y": 1000,
+     "w": 230,
+     "h": 96,
+     "label": "Schuhe",
+     "size": 36,
+     "color": "food",
+     "icon": "shoes",
+     "iconColor": "#A8E0C8",
+     "in": "Die Schuhe sind+0.85",
+     "states": [
+      {
+       "at": "Die Schuhe sind+0.85",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "g_sch",
+     "type": "link",
+     "from": "n_full",
+     "to": "n_sch",
+     "style": "gold",
+     "in": "Die Schuhe sind+0.9"
+    },
+    {
+     "id": "a4",
+     "type": "bubble",
+     "from": "tim",
+     "text": "Die Schuhe sind Leas *Pflaster*.",
+     "x": 470,
+     "y": 1110,
+     "maxW": 330,
+     "size": 40,
+     "in": "Die Schuhe sind-0.1"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "neue Schuhe",
+   "x": 625,
+   "y": 1300
+  },
+  {
+   "at": "Unfair",
+   "x": 520,
+   "y": 1030
+  },
+  {
+   "at": "fair",
+   "x": 540,
+   "y": 570
+  },
+  {
+   "at": "gleich viel",
+   "x": 300,
+   "y": 790
+  },
+  {
+   "at": "zwei Arten",
+   "x": 780,
+   "y": 790
+  },
+  {
+   "at": "leerer Platz",
+   "x": 780,
+   "y": 790
+  },
+  {
+   "at": "leeren Schublade",
+   "x": 780,
+   "y": 790
+  },
+  {
+   "at": "Leas Pflaster",
+   "x": 905,
+   "y": 1000
+  }
+ ]
+}
