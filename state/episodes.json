@@ -3,6 +3,75 @@
  "videos": [
   {
    "datum": "2026-12-02",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-02-abend-dann-zahl-doch-mit-karte",
+   "slug": "dann-zahl-doch-mit-karte",
+   "titel": "Dann zahl doch mit Karte!",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Geld, das ein Kind nie weggehen sieht: „bezahlen“ ist ein Wort ganz oben; bei vielen Kindern, die Geld fast nur als Karte erleben, hängt darunter nur die Schublade „Karte hinhalten, es piept“, die zweite, „Geld wird weniger“, ist leer; darum kommt „zu teuer“ (und erst recht „Konto“, „Monatsende“) nicht an; Geld zum Anfassen füllt sie (Leni, sechs, will am Christkindlmarkt einen Luftballon: „Dann zahl doch mit Karte!“; Papa legt ihr fünf Münzen in die Hand: „Dein Geld für heute. Der Ballon kostet alle fünf. Ein Kinderpunsch drei.“; Leni zahlt den Punsch, zwei bleiben übrig; „Geht bei der Karte auch was weg?“ „Genauso. Man sieht es nur nicht.“ „Die Karte ist ein unsichtbares Geldbörsel.“)",
+   "reihe": "Leni und die Karte (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Kinderzitat",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn dein Kind auch glaubt, die Karte kann zaubern.",
+   "hooks": {
+    "a": "„Papa, dann zahl doch mit Karte!“"
+   },
+   "dauer": {
+    "a": 86.2
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/FNFUPGSnwJ4vR9pfqQ50",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt (Geld/Bezahlen kam noch nicht vor, passend zur Adventzeit). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 4.080 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Neu in der Engine: Requisite stall, Icons coin und card, cup mit Dampf; Knoten-Zustände über mehrere Szenen werden zusammengeführt.",
+   "fertig_am": "2026-12-02 abend"
+  },
+  {
+   "datum": "2026-12-02",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-02-abend-leni-laesst-den-ballon-haengen",
+   "slug": "leni-laesst-den-ballon-haengen",
+   "titel": "Leni lässt den Ballon hängen",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Geld, das ein Kind nie weggehen sieht: „bezahlen“ ist ein Wort ganz oben; bei vielen Kindern, die Geld fast nur als Karte erleben, hängt darunter nur die Schublade „Karte hinhalten, es piept“, die zweite, „Geld wird weniger“, ist leer; darum kommt „zu teuer“ (und erst recht „Konto“, „Monatsende“) nicht an; Geld zum Anfassen füllt sie (Leni, sechs, will am Christkindlmarkt einen Luftballon: „Dann zahl doch mit Karte!“; Papa legt ihr fünf Münzen in die Hand: „Dein Geld für heute. Der Ballon kostet alle fünf. Ein Kinderpunsch drei.“; Leni zahlt den Punsch, zwei bleiben übrig; „Geht bei der Karte auch was weg?“ „Genauso. Man sieht es nur nicht.“ „Die Karte ist ein unsichtbares Geldbörsel.“)",
+   "reihe": "Leni und die Karte (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Ergebnis zuerst",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn bei euch Geld auch meistens nur piept.",
+   "hooks": {
+    "b": "Leni lässt den Ballon hängen. Freiwillig."
+   },
+   "dauer": {
+    "b": 86.1
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/FNFUPGSnwJ4vR9pfqQ50",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt (Geld/Bezahlen kam noch nicht vor, passend zur Adventzeit). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 4.080 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Neu in der Engine: Requisite stall, Icons coin und card, cup mit Dampf; Knoten-Zustände über mehrere Szenen werden zusammengeführt.",
+   "fertig_am": "2026-12-02 abend"
+  },
+  {
+   "datum": "2026-12-02",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-02-abend-das-geld-ist-auf-dem-konto",
+   "slug": "das-geld-ist-auf-dem-konto",
+   "titel": "„Das Geld ist auf dem Konto“",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Geld, das ein Kind nie weggehen sieht: „bezahlen“ ist ein Wort ganz oben; bei vielen Kindern, die Geld fast nur als Karte erleben, hängt darunter nur die Schublade „Karte hinhalten, es piept“, die zweite, „Geld wird weniger“, ist leer; darum kommt „zu teuer“ (und erst recht „Konto“, „Monatsende“) nicht an; Geld zum Anfassen füllt sie (Leni, sechs, will am Christkindlmarkt einen Luftballon: „Dann zahl doch mit Karte!“; Papa legt ihr fünf Münzen in die Hand: „Dein Geld für heute. Der Ballon kostet alle fünf. Ein Kinderpunsch drei.“; Leni zahlt den Punsch, zwei bleiben übrig; „Geht bei der Karte auch was weg?“ „Genauso. Man sieht es nur nicht.“ „Die Karte ist ein unsichtbares Geldbörsel.“)",
+   "reihe": "Leni und die Karte (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Du-Fehler",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn du auch schon mal das Konto erklärt hast.",
+   "hooks": {
+    "c": "„Zu teuer“ erklärt deinem Kind nichts."
+   },
+   "dauer": {
+    "c": 88.0
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/FNFUPGSnwJ4vR9pfqQ50",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt (Geld/Bezahlen kam noch nicht vor, passend zur Adventzeit). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 4.080 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Neu in der Engine: Requisite stall, Icons coin und card, cup mit Dampf; Knoten-Zustände über mehrere Szenen werden zusammengeführt.",
+   "fertig_am": "2026-12-02 abend"
+  },
+  {
+   "datum": "2026-12-02",
    "slot": "morgen",
    "ordner": "episodes/2026-12-02-morgen-das-ist-unfair",
    "slug": "das-ist-unfair",

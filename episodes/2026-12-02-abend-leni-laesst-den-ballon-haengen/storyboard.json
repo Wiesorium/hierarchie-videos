@@ -1,0 +1,1341 @@
+{
+ "slug": "leni-laesst-den-ballon-haengen",
+ "title": "Leni lässt den Ballon hängen",
+ "cta": "follow",
+ "hero": "leni",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 430,
+   "y": 1150
+  }
+ },
+ "hooks": {
+  "b": {
+   "label": "Ergebnis zuerst",
+   "audio": "Leni lässt den Ballon hängen. Freiwillig.",
+   "card": [
+    "Fünf Münzen",
+    "*statt Zauberkarte.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Leni ist sechs. Am Christkindlmarkt zeigt sie auf die Ballons und sagt: „Den nehm ich nicht. Der ist zu teuer.“ Kurz vorher rief sie: „Dann zahl doch mit Karte!“ Das ergibt gleich Sinn, wenn du den Rest siehst.",
+  "block1": "Schau dir das als Knoten an. Oben steht bezahlen. Darunter hat Leni jetzt eine neue Schublade: Geld wird weniger. Drei Münzen hat sie für einen Kinderpunsch hergegeben. Zwei sind übrig. Darum sagt sie selbst: zu teuer.",
+  "rehook1": "Weißt du noch, was sie vorher gerufen hat? Jetzt kommt, warum.",
+  "block2": "Vorher hing unter bezahlen nur eine Schublade: Karte hinhalten. Es piept, und man kriegt, was man will. Man sieht nie, wie etwas weggeht. Also ist nichts zu teuer. Papas „zu teuer“ kam aus einer Schublade, die Leni noch nicht hatte.",
+  "rehook2": "Weißt du, wie ich das nenne? Geld zum Anfassen.",
+  "block3": "Papa hat nichts erklärt. Er hat Leni fünf Münzen in die Hand gelegt: „Dein Geld für heute. Der Ballon kostet alle fünf. Ein Kinderpunsch drei.“ Leni hat lange auf ihre Hand geschaut. Dann hat sie den Punsch gezahlt. So kam das erste Ding in die leere Schublade. Und Leni hat selbst gefragt: „Geht bei der Karte auch was weg?“ „Genauso. Man sieht es nur nicht.“",
+  "closing": "Was darf dein Kind schon selbst bezahlen?",
+  "cta": "Folg mir, wenn bei euch Geld auch meistens nur piept."
+ },
+ "question": [
+  "Was darf dein Kind",
+  "schon selbst bezahlen?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn bei euch Geld",
+   "auch meistens nur piept"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "stall",
+     "type": "prop",
+     "kind": "stall",
+     "x": 800,
+     "w": 440,
+     "h": 470,
+     "lights": true,
+     "snow": true
+    },
+    {
+     "id": "b1",
+     "type": "icon",
+     "kind": "balloon",
+     "x": 1005,
+     "y": 860,
+     "size": 100,
+     "color": "#F49AAE"
+    },
+    {
+     "id": "b2",
+     "type": "icon",
+     "kind": "balloon",
+     "x": 970,
+     "y": 930,
+     "size": 84,
+     "color": "#9FD3E8"
+    },
+    {
+     "id": "cup",
+     "type": "prop",
+     "kind": "cup",
+     "x": 350,
+     "y": 1425,
+     "w": 60,
+     "h": 66,
+     "color": "#F4B6C6",
+     "steam": true,
+     "z": 3.5,
+     "in": "always"
+    },
+    {
+     "id": "lc2h",
+     "type": "icon",
+     "kind": "coin",
+     "x": 490,
+     "y": 1372,
+     "size": 60,
+     "stack": 2,
+     "in": "always"
+    },
+    {
+     "id": "papa",
+     "type": "figure",
+     "role": "papa",
+     "x": 170,
+     "look": "right",
+     "mood": "happy",
+     "scarf": {
+      "color": "#E8A0B4",
+      "stripe": "#FFF6D6"
+     },
+     "moods": [
+      {
+       "at": "Kurz vorher",
+       "mood": "neutral"
+      },
+      {
+       "at": "Das ergibt",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "leni",
+     "type": "figure",
+     "role": "girl",
+     "x": 420,
+     "look": "right",
+     "mood": "happy",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "shirt": "#F7D9A8",
+     "pants": "#86A6D8",
+     "scarf": {
+      "color": "#9FD3E8",
+      "stripe": "#FFFFFF"
+     },
+     "moods": [
+      {
+       "at": "Den nehm ich",
+       "mood": "smile"
+      },
+      {
+       "at": "Kurz vorher",
+       "mood": "open"
+      },
+      {
+       "at": "Das ergibt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "@-2.4",
+       "kind": "cheer",
+       "dur": 1.6
+      },
+      {
+       "at": "zeigt sie auf die Ballons",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "Dann zahl doch",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Den nehm ich",
+       "end:zu teuer"
+      ],
+      [
+       "Dann zahl doch",
+       "end:mit Karte"
+      ]
+     ]
+    },
+    {
+     "id": "chk",
+     "type": "icon",
+     "kind": "check",
+     "x": 560,
+     "y": 1020,
+     "size": 84,
+     "in": "@-1.8",
+     "out": "Leni ist sechs"
+    },
+    {
+     "id": "t_leni",
+     "type": "tag",
+     "text": "Leni, sechs",
+     "x": 420,
+     "y": 1100,
+     "color": "plum",
+     "in": "Leni ist sechs",
+     "out": "Am Christkindlmarkt"
+    },
+    {
+     "id": "t_markt",
+     "type": "tag",
+     "text": "Christkindlmarkt",
+     "x": 690,
+     "y": 930,
+     "color": "plum",
+     "in": "Am Christkindlmarkt",
+     "out": "zeigt sie"
+    },
+    {
+     "id": "bl1",
+     "type": "bubble",
+     "from": "leni",
+     "text": "Den nehm ich *nicht*. Der ist zu teuer.",
+     "x": 610,
+     "y": 1050,
+     "maxW": 360,
+     "size": 40,
+     "in": "Den nehm ich-0.1",
+     "out": "Kurz vorher"
+    },
+    {
+     "id": "clock",
+     "type": "icon",
+     "kind": "clock",
+     "x": 330,
+     "y": 860,
+     "size": 80,
+     "in": "Kurz vorher",
+     "out": "Das ergibt"
+    },
+    {
+     "id": "t_vorher0",
+     "type": "tag",
+     "text": "kurz vorher",
+     "x": 330,
+     "y": 950,
+     "color": "plum",
+     "in": "Kurz vorher",
+     "out": "Das ergibt"
+    },
+    {
+     "id": "pcard",
+     "type": "icon",
+     "kind": "card",
+     "x": 285,
+     "y": 1335,
+     "size": 84,
+     "color": "#BFD9F2",
+     "rot": -0.5,
+     "tap": true,
+     "in": "Kurz vorher"
+    },
+    {
+     "id": "bl2",
+     "type": "bubble",
+     "from": "leni",
+     "text": "Dann zahl doch mit *Karte*!",
+     "x": 610,
+     "y": 1080,
+     "maxW": 340,
+     "size": 42,
+     "in": "Dann zahl doch-0.1",
+     "out": "Das ergibt"
+    },
+    {
+     "id": "q0",
+     "type": "icon",
+     "kind": "question",
+     "x": 560,
+     "y": 900,
+     "size": 80,
+     "in": "Das ergibt"
+    },
+    {
+     "id": "t_sinn",
+     "type": "tag",
+     "text": "gleich …",
+     "x": 560,
+     "y": 1000,
+     "color": "rose",
+     "in": "Rest siehst"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als Knoten",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "stall",
+     "type": "prop",
+     "kind": "stall",
+     "x": 800,
+     "w": 440,
+     "h": 470,
+     "lights": true,
+     "snow": true
+    },
+    {
+     "id": "b1",
+     "type": "icon",
+     "kind": "balloon",
+     "x": 1005,
+     "y": 860,
+     "size": 100,
+     "color": "#F49AAE"
+    },
+    {
+     "id": "b2",
+     "type": "icon",
+     "kind": "balloon",
+     "x": 970,
+     "y": 930,
+     "size": 84,
+     "color": "#9FD3E8"
+    },
+    {
+     "id": "cup",
+     "type": "prop",
+     "kind": "cup",
+     "x": 350,
+     "y": 1425,
+     "w": 60,
+     "h": 66,
+     "color": "#F4B6C6",
+     "steam": true,
+     "z": 3.5,
+     "in": "always"
+    },
+    {
+     "id": "lc2h",
+     "type": "icon",
+     "kind": "coin",
+     "x": 490,
+     "y": 1372,
+     "size": 60,
+     "stack": 2,
+     "in": "always"
+    },
+    {
+     "id": "papa",
+     "type": "figure",
+     "role": "papa",
+     "x": 170,
+     "look": "right",
+     "mood": "smile",
+     "scarf": {
+      "color": "#E8A0B4",
+      "stripe": "#FFF6D6"
+     }
+    },
+    {
+     "id": "leni",
+     "type": "figure",
+     "role": "girl",
+     "x": 420,
+     "look": "right",
+     "mood": "smile",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "shirt": "#F7D9A8",
+     "pants": "#86A6D8",
+     "scarf": {
+      "color": "#9FD3E8",
+      "stripe": "#FFFFFF"
+     },
+     "moods": [
+      {
+       "at": "sind übrig",
+       "mood": "happy"
+      },
+      {
+       "at": "Darum sagt sie",
+       "mood": "grin"
+      },
+      {
+       "at": "Weißt du noch",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "id": "n_pay",
+     "type": "node",
+     "x": 540,
+     "y": 570,
+     "w": 300,
+     "h": 112,
+     "label": "bezahlen",
+     "size": 56,
+     "color": "idea",
+     "in": "Oben steht"
+    },
+    {
+     "id": "n_card",
+     "type": "node",
+     "x": 290,
+     "y": 770,
+     "w": 330,
+     "h": 100,
+     "label": "Karte *piep*",
+     "size": 40,
+     "color": "food",
+     "in": "Oben steht+0.5",
+     "states": [
+      {
+       "at": "Oben steht+0.5",
+       "state": "dim"
+      }
+     ],
+     "icon": "card",
+     "iconColor": "#BFD9F2"
+    },
+    {
+     "id": "l_card",
+     "type": "link",
+     "from": "n_pay",
+     "to": "n_card",
+     "style": "line",
+     "in": "Oben steht+0.6"
+    },
+    {
+     "id": "n_full",
+     "type": "node",
+     "x": 760,
+     "y": 770,
+     "w": 360,
+     "h": 100,
+     "label": "Geld wird *weniger*",
+     "size": 40,
+     "color": "fresh",
+     "in": "neue Schublade",
+     "states": [
+      {
+       "at": "Geld wird weniger",
+       "state": "glow"
+      },
+      {
+       "at": "Darum sagt",
+       "state": "gold"
+      }
+     ],
+     "enter": "pop"
+    },
+    {
+     "id": "g_full",
+     "type": "link",
+     "from": "n_pay",
+     "to": "n_full",
+     "style": "gold",
+     "in": "neue Schublade+0.2"
+    },
+    {
+     "id": "t_neu",
+     "type": "tag",
+     "text": "neu",
+     "x": 760,
+     "y": 670,
+     "color": "rose",
+     "in": "neue Schublade",
+     "out": "Weißt du noch"
+    },
+    {
+     "id": "c3",
+     "type": "icon",
+     "kind": "coin",
+     "x": 640,
+     "y": 1282,
+     "size": 60,
+     "stack": 3,
+     "in": "Münzen hat sie",
+     "out": "end:Kinderpunsch hergegeben+0.15",
+     "moves": [
+      {
+       "at": "Kinderpunsch hergegeben-0.2",
+       "x": 879.0,
+       "y": 950,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "n_coins",
+     "type": "node",
+     "x": 760,
+     "y": 950,
+     "w": 330,
+     "h": 96,
+     "label": "fünf, dann *zwei*",
+     "size": 36,
+     "color": "food",
+     "in": "end:Kinderpunsch hergegeben",
+     "states": [
+      {
+       "at": "end:Kinderpunsch hergegeben",
+       "state": "gold"
+      }
+     ],
+     "icon": "coin"
+    },
+    {
+     "id": "g_coins",
+     "type": "link",
+     "from": "n_full",
+     "to": "n_coins",
+     "style": "gold",
+     "in": "end:Kinderpunsch hergegeben+0.2"
+    },
+    {
+     "id": "t_uebrig",
+     "type": "tag",
+     "text": "zwei übrig",
+     "x": 470,
+     "y": 1095,
+     "color": "plum",
+     "in": "sind übrig",
+     "out": "Darum sagt"
+    },
+    {
+     "id": "bl3",
+     "type": "bubble",
+     "from": "leni",
+     "text": "Der ist zu *teuer*.",
+     "x": 610,
+     "y": 1080,
+     "maxW": 300,
+     "size": 42,
+     "in": "Darum sagt sie",
+     "out": "Weißt du noch"
+    },
+    {
+     "id": "t_vorher",
+     "type": "tag",
+     "text": "vorher?",
+     "x": 330,
+     "y": 955,
+     "color": "rose",
+     "in": "Weißt du noch"
+    },
+    {
+     "id": "bl4",
+     "type": "bubble",
+     "from": "leni",
+     "text": "Dann zahl doch mit *Karte*!",
+     "x": 620,
+     "y": 1085,
+     "maxW": 330,
+     "size": 40,
+     "in": "vorher gerufen"
+    }
+   ]
+  },
+  {
+   "at": "Vorher hing unter",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "stall",
+     "type": "prop",
+     "kind": "stall",
+     "x": 800,
+     "w": 440,
+     "h": 470,
+     "lights": true,
+     "snow": true
+    },
+    {
+     "id": "cup",
+     "type": "prop",
+     "kind": "cup",
+     "x": 700,
+     "y": 1297,
+     "w": 60,
+     "h": 66,
+     "color": "#F4B6C6",
+     "steam": true,
+     "z": 3.5
+    },
+    {
+     "id": "b1",
+     "type": "icon",
+     "kind": "balloon",
+     "x": 1005,
+     "y": 860,
+     "size": 100,
+     "color": "#F49AAE"
+    },
+    {
+     "id": "b2",
+     "type": "icon",
+     "kind": "balloon",
+     "x": 970,
+     "y": 930,
+     "size": 84,
+     "color": "#9FD3E8"
+    },
+    {
+     "id": "papa",
+     "type": "figure",
+     "role": "papa",
+     "x": 170,
+     "look": "right",
+     "mood": "smile",
+     "scarf": {
+      "color": "#E8A0B4",
+      "stripe": "#FFF6D6"
+     },
+     "moods": [
+      {
+       "at": "Papas zu teuer",
+       "mood": "neutral"
+      },
+      {
+       "at": "Geld zum Anfassen",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "leni",
+     "type": "figure",
+     "role": "girl",
+     "x": 420,
+     "look": "right",
+     "mood": "open",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "shirt": "#F7D9A8",
+     "pants": "#86A6D8",
+     "scarf": {
+      "color": "#9FD3E8",
+      "stripe": "#FFFFFF"
+     },
+     "moods": [
+      {
+       "at": "Es piept",
+       "mood": "happy"
+      },
+      {
+       "at": "Man sieht nie",
+       "mood": "neutral"
+      },
+      {
+       "at": "noch nicht hatte",
+       "mood": "worried"
+      },
+      {
+       "at": "Geld zum Anfassen",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "id": "n_pay",
+     "type": "node",
+     "x": 540,
+     "y": 570,
+     "w": 300,
+     "h": 112,
+     "label": "bezahlen",
+     "size": 56,
+     "color": "idea"
+    },
+    {
+     "id": "n_card",
+     "type": "node",
+     "x": 290,
+     "y": 770,
+     "w": 330,
+     "h": 100,
+     "label": "Karte *piep*",
+     "size": 40,
+     "color": "food",
+     "states": [
+      {
+       "at": "Vorher hing",
+       "state": "normal"
+      },
+      {
+       "at": "Karte hinhalten",
+       "state": "glow"
+      },
+      {
+       "at": "Man sieht nie",
+       "state": "normal"
+      }
+     ],
+     "icon": "card",
+     "iconColor": "#BFD9F2"
+    },
+    {
+     "id": "l_card",
+     "type": "link",
+     "from": "n_pay",
+     "to": "n_card",
+     "style": "line"
+    },
+    {
+     "id": "n_slot",
+     "type": "node",
+     "x": 760,
+     "y": 770,
+     "w": 360,
+     "h": 100,
+     "label": "Geld wird *weniger*",
+     "size": 38,
+     "color": "fresh",
+     "states": [
+      {
+       "at": "Vorher hing",
+       "state": "empty"
+      },
+      {
+       "at": "etwas weggeht",
+       "state": "empty+shake"
+      },
+      {
+       "at": "etwas weggeht+0.7",
+       "state": "empty"
+      },
+      {
+       "at": "noch nicht hatte",
+       "state": "empty+shake"
+      },
+      {
+       "at": "noch nicht hatte+0.7",
+       "state": "empty"
+      }
+     ],
+     "emptyLabel": "?"
+    },
+    {
+     "id": "l_slot",
+     "type": "link",
+     "from": "n_pay",
+     "to": "n_slot",
+     "style": "dashed"
+    },
+    {
+     "id": "t_vorher2",
+     "type": "tag",
+     "text": "vorher",
+     "x": 760,
+     "y": 670,
+     "color": "plum",
+     "in": "Vorher hing",
+     "out": "Weißt du wie"
+    },
+    {
+     "id": "pcard_v",
+     "type": "icon",
+     "kind": "card",
+     "x": 285,
+     "y": 1335,
+     "size": 84,
+     "color": "#BFD9F2",
+     "rot": -0.5,
+     "in": "Vorher hing",
+     "enter": "none"
+    },
+    {
+     "id": "card_tap",
+     "type": "icon",
+     "kind": "card",
+     "x": 300,
+     "y": 935,
+     "size": 130,
+     "color": "#BFD9F2",
+     "tap": true,
+     "in": "Es piept",
+     "out": "Man sieht nie"
+    },
+    {
+     "id": "bal_small",
+     "type": "icon",
+     "kind": "balloon",
+     "x": 460,
+     "y": 915,
+     "size": 90,
+     "in": "kriegt was man will",
+     "out": "Man sieht nie",
+     "color": "#F49AAE"
+    },
+    {
+     "id": "t_nichts",
+     "type": "tag",
+     "text": "nichts geht weg",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Man sieht nie",
+     "out": "Papas zu teuer"
+    },
+    {
+     "id": "st_nichts",
+     "type": "stamp",
+     "text": "nichts zu teuer",
+     "x": 560,
+     "y": 1030,
+     "rot": -0.08,
+     "size": 46,
+     "in": "Also ist nichts",
+     "out": "Papas zu teuer"
+    },
+    {
+     "id": "b_papa",
+     "type": "bubble",
+     "from": "papa",
+     "text": "Der ist zu *teuer*.",
+     "x": 300,
+     "y": 925,
+     "maxW": 320,
+     "size": 44,
+     "in": "Papas zu teuer",
+     "out": "Weißt du wie"
+    },
+    {
+     "id": "r_up",
+     "type": "arrow",
+     "from": {
+      "x": 470,
+      "y": 930
+     },
+     "to": {
+      "x": 610,
+      "y": 830
+     },
+     "style": "red",
+     "in": "kam aus einer",
+     "out": "Weißt du wie"
+    },
+    {
+     "id": "x_up",
+     "type": "icon",
+     "kind": "cross",
+     "x": 560,
+     "y": 870,
+     "size": 56,
+     "in": "end:noch nicht hatte",
+     "out": "Weißt du wie"
+    },
+    {
+     "id": "coin_spin",
+     "type": "icon",
+     "kind": "coin",
+     "x": 560,
+     "y": 940,
+     "size": 90,
+     "spin": true,
+     "in": "Weißt du wie"
+    },
+    {
+     "id": "st_anfassen",
+     "type": "stamp",
+     "text": "Geld zum Anfassen",
+     "x": 560,
+     "y": 1050,
+     "rot": -0.08,
+     "size": 46,
+     "in": "Geld zum Anfassen"
+    }
+   ]
+  },
+  {
+   "at": "Papa hat nichts erklärt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "stall",
+     "type": "prop",
+     "kind": "stall",
+     "x": 800,
+     "w": 440,
+     "h": 470,
+     "lights": true,
+     "snow": true
+    },
+    {
+     "id": "cup",
+     "type": "prop",
+     "kind": "cup",
+     "x": 700,
+     "y": 1297,
+     "w": 60,
+     "h": 66,
+     "color": "#F4B6C6",
+     "steam": true,
+     "z": 3.5,
+     "moves": [
+      {
+       "at": "Dann hat sie den Punsch+0.5",
+       "x": 350,
+       "y": 1425,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "icon",
+     "kind": "balloon",
+     "x": 1005,
+     "y": 860,
+     "size": 100,
+     "color": "#F49AAE"
+    },
+    {
+     "id": "b2",
+     "type": "icon",
+     "kind": "balloon",
+     "x": 970,
+     "y": 930,
+     "size": 84,
+     "color": "#9FD3E8"
+    },
+    {
+     "id": "papa",
+     "type": "figure",
+     "role": "papa",
+     "x": 170,
+     "look": "right",
+     "mood": "smile",
+     "scarf": {
+      "color": "#E8A0B4",
+      "stripe": "#FFF6D6"
+     },
+     "moods": [
+      {
+       "at": "Und Leni hat selbst",
+       "mood": "open"
+      },
+      {
+       "at": "Genauso",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er hat Leni",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Dein Geld",
+       "end:Ein Kinderpunsch+0.6"
+      ],
+      [
+       "Genauso",
+       "end:nur nicht"
+      ]
+     ]
+    },
+    {
+     "id": "leni",
+     "type": "figure",
+     "role": "girl",
+     "x": 420,
+     "look": "right",
+     "mood": "smile",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "shirt": "#F7D9A8",
+     "pants": "#86A6D8",
+     "scarf": {
+      "color": "#9FD3E8",
+      "stripe": "#FFFFFF"
+     },
+     "moods": [
+      {
+       "at": "Münzen in die Hand",
+       "mood": "wow"
+      },
+      {
+       "at": "Leni hat lange",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dann hat sie den Punsch",
+       "mood": "happy"
+      },
+      {
+       "at": "Und Leni hat selbst",
+       "mood": "open"
+      },
+      {
+       "at": "Genauso",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Leni hat lange",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Geht bei der Karte",
+       "end:auch was weg"
+      ]
+     ]
+    },
+    {
+     "id": "n_pay",
+     "type": "node",
+     "x": 540,
+     "y": 570,
+     "w": 300,
+     "h": 112,
+     "label": "bezahlen",
+     "size": 56,
+     "color": "idea"
+    },
+    {
+     "id": "n_card",
+     "type": "node",
+     "x": 290,
+     "y": 770,
+     "w": 330,
+     "h": 100,
+     "label": "Karte *piep*",
+     "size": 40,
+     "color": "food",
+     "states": [
+      {
+       "at": "Genauso",
+       "state": "glow"
+      },
+      {
+       "at": "Man sieht es nur",
+       "state": "gold"
+      }
+     ],
+     "icon": "card",
+     "iconColor": "#BFD9F2"
+    },
+    {
+     "id": "l_card",
+     "type": "link",
+     "from": "n_pay",
+     "to": "n_card",
+     "style": "line"
+    },
+    {
+     "id": "n_slot",
+     "type": "node",
+     "x": 760,
+     "y": 770,
+     "w": 360,
+     "h": 100,
+     "label": "Geld wird *weniger*",
+     "size": 38,
+     "color": "fresh",
+     "out": "leere Schublade+0.3",
+     "states": [
+      {
+       "at": "Papa hat nichts",
+       "state": "empty"
+      }
+     ],
+     "emptyLabel": "?"
+    },
+    {
+     "id": "l_slot",
+     "type": "link",
+     "from": "n_pay",
+     "to": "n_slot",
+     "style": "dashed",
+     "out": "leere Schublade+0.3"
+    },
+    {
+     "id": "lc5",
+     "type": "icon",
+     "kind": "coin",
+     "x": 490,
+     "y": 1372,
+     "size": 60,
+     "stack": 5,
+     "in": "Münzen in die Hand",
+     "out": "Dann hat sie den Punsch",
+     "enter": "pop"
+    },
+    {
+     "id": "lc3",
+     "type": "icon",
+     "kind": "coin",
+     "x": 490,
+     "y": 1372,
+     "size": 60,
+     "stack": 3,
+     "in": "Dann hat sie den Punsch",
+     "out": "end:leere Schublade+0.15",
+     "moves": [
+      {
+       "at": "Dann hat sie den Punsch+0.1",
+       "x": 640,
+       "y": 1282,
+       "dur": 0.8
+      },
+      {
+       "at": "leere Schublade",
+       "x": 879.0,
+       "y": 950,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "lc2",
+     "type": "icon",
+     "kind": "coin",
+     "x": 490,
+     "y": 1372,
+     "size": 60,
+     "stack": 2,
+     "in": "Dann hat sie den Punsch",
+     "enter": "none"
+    },
+    {
+     "id": "pr5",
+     "type": "icon",
+     "kind": "coin",
+     "x": 930,
+     "y": 1000,
+     "size": 52,
+     "stack": 5,
+     "in": "Der Ballon kostet+0.5",
+     "out": "Dann hat sie den Punsch"
+    },
+    {
+     "id": "pr3",
+     "type": "icon",
+     "kind": "coin",
+     "x": 640,
+     "y": 1282,
+     "size": 52,
+     "stack": 3,
+     "in": "Ein Kinderpunsch+0.3",
+     "out": "Dann hat sie den Punsch"
+    },
+    {
+     "id": "bp1",
+     "type": "bubble",
+     "from": "papa",
+     "text": "Dein Geld für *heute*.",
+     "x": 320,
+     "y": 925,
+     "maxW": 320,
+     "size": 40,
+     "in": "Dein Geld-0.1",
+     "out": "Der Ballon kostet"
+    },
+    {
+     "id": "bp2",
+     "type": "bubble",
+     "from": "papa",
+     "text": "Der Ballon kostet *alle fünf*. Ein Kinderpunsch *drei*.",
+     "x": 340,
+     "y": 915,
+     "maxW": 430,
+     "size": 36,
+     "in": "Der Ballon kostet-0.1",
+     "out": "Leni hat lange"
+    },
+    {
+     "id": "q_hand",
+     "type": "icon",
+     "kind": "question",
+     "x": 420,
+     "y": 1075,
+     "size": 70,
+     "in": "Leni hat lange",
+     "out": "Dann hat sie den Punsch"
+    },
+    {
+     "id": "t_uebrig3",
+     "type": "tag",
+     "text": "zwei übrig",
+     "x": 470,
+     "y": 1095,
+     "color": "plum",
+     "in": "gezahlt",
+     "out": "Und Leni hat selbst"
+    },
+    {
+     "id": "n_full3",
+     "type": "node",
+     "x": 760,
+     "y": 770,
+     "w": 360,
+     "h": 100,
+     "label": "Geld wird *weniger*",
+     "size": 40,
+     "color": "fresh",
+     "in": "leere Schublade",
+     "states": [
+      {
+       "at": "leere Schublade",
+       "state": "glow"
+      },
+      {
+       "at": "Und Leni hat selbst",
+       "state": "gold"
+      }
+     ],
+     "enter": "pop"
+    },
+    {
+     "id": "g_full3",
+     "type": "link",
+     "from": "n_pay",
+     "to": "n_full3",
+     "style": "gold",
+     "in": "leere Schublade"
+    },
+    {
+     "id": "n_coins3",
+     "type": "node",
+     "x": 760,
+     "y": 950,
+     "w": 330,
+     "h": 96,
+     "label": "fünf, dann *zwei*",
+     "size": 36,
+     "color": "food",
+     "in": "end:leere Schublade",
+     "states": [
+      {
+       "at": "end:leere Schublade",
+       "state": "gold"
+      }
+     ],
+     "icon": "coin"
+    },
+    {
+     "id": "g_coins3",
+     "type": "link",
+     "from": "n_full3",
+     "to": "n_coins3",
+     "style": "gold",
+     "in": "end:leere Schublade+0.2"
+    },
+    {
+     "id": "pcard2",
+     "type": "icon",
+     "kind": "card",
+     "x": 285,
+     "y": 1335,
+     "size": 84,
+     "color": "#BFD9F2",
+     "rot": -0.5,
+     "tap": true,
+     "in": "Und Leni hat selbst"
+    },
+    {
+     "id": "lb1",
+     "type": "bubble",
+     "from": "leni",
+     "text": "Geht bei der *Karte* auch was weg?",
+     "x": 610,
+     "y": 1080,
+     "maxW": 330,
+     "size": 38,
+     "in": "Geht bei der Karte-0.1",
+     "out": "Genauso"
+    },
+    {
+     "id": "pb",
+     "type": "bubble",
+     "from": "papa",
+     "text": "*Genauso.* Man sieht es nur nicht.",
+     "x": 320,
+     "y": 925,
+     "maxW": 330,
+     "size": 38,
+     "in": "Genauso-0.1"
+    },
+    {
+     "id": "g_card",
+     "type": "link",
+     "from": "n_full3",
+     "to": "n_card",
+     "style": "gold",
+     "in": "Man sieht es nur"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Den nehm ich nicht",
+   "x": 610,
+   "y": 1050
+  },
+  {
+   "at": "Dann zahl doch mit Karte",
+   "x": 610,
+   "y": 1080
+  },
+  {
+   "at": "Geld wird weniger",
+   "x": 760,
+   "y": 770
+  },
+  {
+   "at": "Kinderpunsch hergegeben",
+   "x": 760,
+   "y": 950
+  },
+  {
+   "at": "Es piept",
+   "x": 300,
+   "y": 935
+  },
+  {
+   "at": "Geld zum Anfassen",
+   "x": 560,
+   "y": 1050
+  },
+  {
+   "at": "leere Schublade",
+   "x": 760,
+   "y": 770
+  },
+  {
+   "at": "Genauso",
+   "x": 290,
+   "y": 770
+  }
+ ]
+}
