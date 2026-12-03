@@ -1,0 +1,1480 @@
+{
+ "slug": "matteo-geht-am-samstag-zur-schule",
+ "title": "Matteo geht am Samstag zur Schule",
+ "cta": "follow",
+ "hero": "matteo",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1150
+  }
+ },
+ "hooks": {
+  "b": {
+   "label": "Ergebnis zuerst",
+   "audio": "Matteo geht am Samstag zur Schule.",
+   "card": [
+    "Ein Probelauf",
+    "*gegen die Angst.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Die Schule ist zu. Trotzdem gehen Papa und Matteo hin: beim Bäcker links, dann bis zum roten Tor. Matteo ist elf. Nach den Weihnachtsferien fängt er hier neu an. Vor einer Woche wollte er noch gar nicht hin. Warum der Samstag hilft, zeig ich dir am Ende.",
+  "block1": "Schau dir das als Knoten an. Oben steht: neue Schule. Darunter hängen Schubladen: Schulweg. Klasse. Pause. Heute kommen echte kleine Dinge hinein. In den Schulweg: der Bäcker und das rote Tor. In die Pause: ein Fußballkäfig im Hof. Fußball spielt Matteo schon lange.",
+  "rehook1": "Und jetzt vergleich das mal damit.",
+  "block2": "Eine Woche vorher, beim Abendessen: „Da kenn ich doch niemanden.“ Da waren alle Schubladen leer. Und leere Schubladen bleiben nicht lange leer. Die Angst malt sie aus: Ich verlauf mich. Alle kennen sich schon. Keiner spielt mit mir.",
+  "rehook2": "Weißt du, wie ich das nenne? Der Angst zuvorkommen.",
+  "block3": "Papa hätte sagen können: „Das wird super!“ Aber das klebt nur oben drauf. Unten bleibt es leer. Also füllen sie die Schubladen, bevor die Angst es tut. Für die Klasse übt Matteo einen Satz: „Spielt ihr in der Pause Fußball?“ Ob er schnell Freunde findet, weiß keiner. Aber die Angst hat weniger Platz zum Ausmalen.",
+  "closing": "Welche Schublade könnt ihr vor dem ersten Tag füllen?",
+  "cta": "Folg mir, wenn du der Angst deines Kindes lieber zuvorkommst."
+ },
+ "question": [
+  "Welche Schublade könnt ihr",
+  "vor dem ersten Tag füllen?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn du der Angst deines Kindes",
+   "lieber zuvorkommst"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "baecker",
+     "type": "prop",
+     "kind": "stall",
+     "x": 185,
+     "w": 310,
+     "h": 460,
+     "color": "#F2C9A0",
+     "text": "Bäckerei",
+     "size": 34
+    },
+    {
+     "id": "tor",
+     "type": "prop",
+     "kind": "door",
+     "x": 875,
+     "w": 220,
+     "h": 400,
+     "color": "#E58E8E",
+     "text": "Schule",
+     "size": 36
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F6C37A",
+     "pants": "#5B6E9C",
+     "id": "matteo",
+     "x": 330,
+     "look": "right",
+     "scarf": {
+      "color": "#E89AB0",
+      "stripe": "#FFF6D6"
+     },
+     "mood": "happy",
+     "moves": [
+      {
+       "at": "dann bis zum",
+       "x": 600,
+       "dur": 1.8
+      }
+     ],
+     "hop": "@-1.6",
+     "moods": [
+      {
+       "at": "Die Schule ist zu",
+       "mood": "smile"
+      },
+      {
+       "at": "Vor einer Woche",
+       "mood": "neutral"
+      },
+      {
+       "at": "Warum der Samstag",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "shirt": "#B9D7A8",
+     "pants": "#6B5B7B",
+     "id": "papa",
+     "x": 60,
+     "look": "right",
+     "mood": "smile",
+     "moves": [
+      {
+       "at": "dann bis zum",
+       "x": 330,
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "id": "t_sams",
+     "type": "tag",
+     "text": "Samstag",
+     "x": 540,
+     "y": 985,
+     "color": "plum",
+     "in": "@-1.1",
+     "out": "Trotzdem gehen"
+    },
+    {
+     "id": "t_zu",
+     "type": "tag",
+     "text": "zu",
+     "x": 875,
+     "y": 1250,
+     "color": "rose",
+     "in": "ist zu",
+     "out": "Trotzdem gehen",
+     "size": 46
+    },
+    {
+     "id": "t_elf",
+     "type": "tag",
+     "text": "Matteo, elf",
+     "x": 540,
+     "y": 985,
+     "color": "plum",
+     "in": "Matteo ist elf",
+     "out": "Nach den"
+    },
+    {
+     "id": "t_neu",
+     "type": "tag",
+     "text": "nach den Ferien: neu hier",
+     "x": 540,
+     "y": 985,
+     "color": "plum",
+     "in": "Weihnachtsferien",
+     "out": "Vor einer Woche"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 530,
+     "w": 340,
+     "h": 108,
+     "label": "neue Schule",
+     "size": 48,
+     "color": "idea",
+     "icon": "house",
+     "states": [
+      {
+       "at": "hier neu an",
+       "state": "question"
+      },
+      {
+       "at": "Warum der Samstag",
+       "state": "normal"
+      }
+     ],
+     "in": "hier neu an"
+    },
+    {
+     "id": "angst_vor",
+     "type": "icon",
+     "kind": "rain",
+     "x": 640,
+     "y": 990,
+     "size": 90,
+     "color": "#B7B3C8",
+     "in": "Vor einer Woche",
+     "out": "Warum der Samstag",
+     "enter": "pop"
+    },
+    {
+     "id": "t_ende",
+     "type": "tag",
+     "text": "am Ende …",
+     "x": 540,
+     "y": 640,
+     "color": "rose",
+     "in": "zeig ich dir am Ende"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als Knoten",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baecker",
+     "type": "prop",
+     "kind": "stall",
+     "x": 185,
+     "w": 310,
+     "h": 460,
+     "color": "#F2C9A0",
+     "text": "Bäckerei",
+     "size": 34
+    },
+    {
+     "id": "tor",
+     "type": "prop",
+     "kind": "door",
+     "x": 875,
+     "w": 220,
+     "h": 400,
+     "color": "#E58E8E",
+     "text": "Schule",
+     "size": 36
+    },
+    {
+     "id": "ball",
+     "type": "prop",
+     "kind": "ball",
+     "x": 1000,
+     "w": 58,
+     "color": "#F7F3EA",
+     "in": "Fußballkäfig",
+     "enter": "pop",
+     "z": 3.2
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F6C37A",
+     "pants": "#5B6E9C",
+     "id": "matteo",
+     "x": 600,
+     "look": "right",
+     "scarf": {
+      "color": "#E89AB0",
+      "stripe": "#FFF6D6"
+     },
+     "mood": "smile",
+     "gestures": [
+      {
+       "at": "Bäcker und",
+       "kind": "point",
+       "dur": 1.3
+      },
+      {
+       "at": "Fußballkäfig",
+       "kind": "point",
+       "dur": 1.3
+      }
+     ],
+     "moods": [
+      {
+       "at": "Fußballkäfig",
+       "mood": "wow"
+      },
+      {
+       "at": "schon lange",
+       "mood": "grin"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "shirt": "#B9D7A8",
+     "pants": "#6B5B7B",
+     "id": "papa",
+     "x": 330,
+     "look": "right",
+     "mood": "smile"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 530,
+     "w": 340,
+     "h": 108,
+     "label": "neue Schule",
+     "size": 48,
+     "color": "idea",
+     "icon": "house",
+     "states": [
+      {
+       "at": "Oben steht",
+       "state": "glow"
+      },
+      {
+       "at": "Darunter hängen",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "n_weg",
+     "type": "node",
+     "x": 200,
+     "y": 700,
+     "w": 290,
+     "h": 92,
+     "label": "Schulweg",
+     "size": 40,
+     "color": "fresh",
+     "in": "Schulweg"
+    },
+    {
+     "id": "l_weg",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_weg",
+     "style": "line",
+     "in": "Schulweg"
+    },
+    {
+     "id": "n_klasse",
+     "type": "node",
+     "x": 540,
+     "y": 700,
+     "w": 290,
+     "h": 92,
+     "label": "Klasse",
+     "size": 40,
+     "color": "baby",
+     "in": "Klasse"
+    },
+    {
+     "id": "l_klasse",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_klasse",
+     "style": "line",
+     "in": "Klasse"
+    },
+    {
+     "id": "n_pause",
+     "type": "node",
+     "x": 880,
+     "y": 700,
+     "w": 290,
+     "h": 92,
+     "label": "Pause",
+     "size": 40,
+     "color": "kids",
+     "in": "Pause"
+    },
+    {
+     "id": "l_pause",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_pause",
+     "style": "line",
+     "in": "Pause"
+    },
+    {
+     "id": "leaf_weg",
+     "type": "node",
+     "x": 200,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "?",
+     "size": 32,
+     "color": "food",
+     "emptyLabel": "?",
+     "in": "Schulweg",
+     "states": [
+      {
+       "at": "Schulweg",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "ld_weg",
+     "type": "link",
+     "from": "n_weg",
+     "to": "leaf_weg",
+     "style": "dashed",
+     "in": "Schulweg"
+    },
+    {
+     "id": "leaf_klasse",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "?",
+     "size": 32,
+     "color": "food",
+     "emptyLabel": "?",
+     "in": "Klasse",
+     "states": [
+      {
+       "at": "Klasse",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "ld_klasse",
+     "type": "link",
+     "from": "n_klasse",
+     "to": "leaf_klasse",
+     "style": "dashed",
+     "in": "Klasse"
+    },
+    {
+     "id": "leaf_pause",
+     "type": "node",
+     "x": 880,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "?",
+     "size": 32,
+     "color": "food",
+     "emptyLabel": "?",
+     "in": "Pause",
+     "states": [
+      {
+       "at": "Pause",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "ld_pause",
+     "type": "link",
+     "from": "n_pause",
+     "to": "leaf_pause",
+     "style": "dashed",
+     "in": "Pause"
+    },
+    {
+     "id": "t_echt",
+     "type": "tag",
+     "text": "echte kleine Dinge",
+     "x": 540,
+     "y": 965,
+     "color": "rose",
+     "in": "echte kleine Dinge",
+     "out": "In den Schulweg"
+    },
+    {
+     "id": "r_weg",
+     "type": "node",
+     "x": 200,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "Bäcker, rotes Tor",
+     "size": 30,
+     "color": "food",
+     "in": "der Bäcker",
+     "z": 2.2,
+     "states": [
+      {
+       "at": "der Bäcker",
+       "state": "glow"
+      },
+      {
+       "at": "der Bäcker+1.2",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "gt_weg",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_weg",
+     "style": "gold",
+     "in": "der Bäcker"
+    },
+    {
+     "id": "gl_weg",
+     "type": "link",
+     "from": "n_weg",
+     "to": "r_weg",
+     "style": "gold",
+     "in": "der Bäcker"
+    },
+    {
+     "id": "r_pause",
+     "type": "node",
+     "x": 880,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "Fußballkäfig",
+     "size": 30,
+     "color": "fresh",
+     "in": "Fußballkäfig",
+     "z": 2.2,
+     "states": [
+      {
+       "at": "Fußballkäfig",
+       "state": "glow"
+      },
+      {
+       "at": "Fußballkäfig+1.2",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "gt_pause",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_pause",
+     "style": "gold",
+     "in": "Fußballkäfig"
+    },
+    {
+     "id": "gl_pause",
+     "type": "link",
+     "from": "n_pause",
+     "to": "r_pause",
+     "style": "gold",
+     "in": "Fußballkäfig"
+    },
+    {
+     "id": "herz_f",
+     "type": "icon",
+     "kind": "heart",
+     "x": 1000,
+     "y": 760,
+     "size": 56,
+     "in": "schon lange",
+     "out": "vergleich"
+    },
+    {
+     "id": "t_vorher",
+     "type": "tag",
+     "text": "eine Woche vorher?",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "vergleich"
+    }
+   ]
+  },
+  {
+   "at": "Eine Woche vorher",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 140,
+     "y": 1190,
+     "w": 170,
+     "h": 160,
+     "night": true
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 175,
+     "y": 1158,
+     "size": 40
+    },
+    {
+     "id": "karton1",
+     "type": "icon",
+     "kind": "carton",
+     "x": 975,
+     "y": 1432,
+     "size": 150,
+     "closed": true,
+     "text": "Umzug"
+    },
+    {
+     "id": "karton2",
+     "type": "icon",
+     "kind": "carton",
+     "x": 965,
+     "y": 1340,
+     "size": 120,
+     "closed": true
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 560,
+     "w": 600,
+     "h": 180,
+     "z": 3.5
+    },
+    {
+     "id": "teller_m",
+     "type": "prop",
+     "kind": "plate",
+     "x": 420,
+     "y": 1298,
+     "w": 130,
+     "food": true,
+     "foodColor": "#E9A36B",
+     "z": 3.6
+    },
+    {
+     "id": "teller_p",
+     "type": "prop",
+     "kind": "plate",
+     "x": 715,
+     "y": 1298,
+     "w": 130,
+     "food": true,
+     "foodColor": "#E9A36B",
+     "z": 3.6
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F6C37A",
+     "pants": "#5B6E9C",
+     "id": "matteo_k",
+     "x": 330,
+     "look": "right",
+     "mood": "sad",
+     "talk": [
+      [
+       "Da kenn ich",
+       "end:niemanden"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Ich verlauf",
+       "mood": "worried"
+      },
+      {
+       "at": "Keiner spielt",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "shirt": "#B9D7A8",
+     "pants": "#6B5B7B",
+     "id": "papa_k",
+     "x": 790,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Keiner spielt",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "t_woche",
+     "type": "tag",
+     "text": "eine Woche vorher",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Eine Woche vorher",
+     "out": "Da kenn ich"
+    },
+    {
+     "id": "b_niemand",
+     "type": "bubble",
+     "from": "matteo_k",
+     "text": "Da kenn ich doch *niemanden*.",
+     "x": 450,
+     "y": 985,
+     "maxW": 330,
+     "size": 42,
+     "in": "Da kenn ich-0.1",
+     "out": "Da waren"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 530,
+     "w": 340,
+     "h": 108,
+     "label": "neue Schule",
+     "size": 48,
+     "color": "idea",
+     "icon": "house"
+    },
+    {
+     "id": "n_weg",
+     "type": "node",
+     "x": 200,
+     "y": 700,
+     "w": 290,
+     "h": 92,
+     "label": "Schulweg",
+     "size": 40,
+     "color": "fresh"
+    },
+    {
+     "id": "l_weg",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_weg",
+     "style": "line"
+    },
+    {
+     "id": "n_klasse",
+     "type": "node",
+     "x": 540,
+     "y": 700,
+     "w": 290,
+     "h": 92,
+     "label": "Klasse",
+     "size": 40,
+     "color": "baby"
+    },
+    {
+     "id": "l_klasse",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_klasse",
+     "style": "line"
+    },
+    {
+     "id": "n_pause",
+     "type": "node",
+     "x": 880,
+     "y": 700,
+     "w": 290,
+     "h": 92,
+     "label": "Pause",
+     "size": 40,
+     "color": "kids"
+    },
+    {
+     "id": "l_pause",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_pause",
+     "style": "line"
+    },
+    {
+     "id": "leaf_weg",
+     "type": "node",
+     "x": 200,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "?",
+     "size": 32,
+     "color": "food",
+     "emptyLabel": "?",
+     "states": [
+      {
+       "at": "alle Schubladen leer",
+       "state": "shake"
+      }
+     ]
+    },
+    {
+     "id": "ld_weg",
+     "type": "link",
+     "from": "n_weg",
+     "to": "leaf_weg",
+     "style": "dashed"
+    },
+    {
+     "id": "leaf_klasse",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "?",
+     "size": 32,
+     "color": "food",
+     "emptyLabel": "?",
+     "states": [
+      {
+       "at": "alle Schubladen leer",
+       "state": "shake"
+      }
+     ]
+    },
+    {
+     "id": "ld_klasse",
+     "type": "link",
+     "from": "n_klasse",
+     "to": "leaf_klasse",
+     "style": "dashed"
+    },
+    {
+     "id": "leaf_pause",
+     "type": "node",
+     "x": 880,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "?",
+     "size": 32,
+     "color": "food",
+     "emptyLabel": "?",
+     "states": [
+      {
+       "at": "alle Schubladen leer",
+       "state": "shake"
+      }
+     ]
+    },
+    {
+     "id": "ld_pause",
+     "type": "link",
+     "from": "n_pause",
+     "to": "leaf_pause",
+     "style": "dashed"
+    },
+    {
+     "id": "angst",
+     "type": "icon",
+     "kind": "rain",
+     "x": 225,
+     "y": 1005,
+     "size": 100,
+     "color": "#B7B3C8",
+     "moves": [
+      {
+       "at": "Die Angst malt-0.3",
+       "x": 310,
+       "y": 790,
+       "dur": 1.0
+      },
+      {
+       "at": "Alle kennen",
+       "x": 650,
+       "y": 790,
+       "dur": 0.8
+      },
+      {
+       "at": "Keiner spielt",
+       "x": 960,
+       "y": 790,
+       "dur": 0.8
+      }
+     ],
+     "in": "Da waren",
+     "enter": "pop"
+    },
+    {
+     "id": "f_weg",
+     "type": "node",
+     "x": 200,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "Ich verlauf mich.",
+     "size": 30,
+     "color": "#DDD8E6",
+     "z": 2.1,
+     "in": "Ich verlauf mich"
+    },
+    {
+     "id": "f_klasse",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "Alle kennen sich schon.",
+     "size": 30,
+     "color": "#DDD8E6",
+     "z": 2.1,
+     "in": "Alle kennen sich"
+    },
+    {
+     "id": "f_pause",
+     "type": "node",
+     "x": 880,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "Keiner spielt mit mir.",
+     "size": 30,
+     "color": "#DDD8E6",
+     "z": 2.1,
+     "in": "Keiner spielt"
+    },
+    {
+     "id": "st_zuvor",
+     "type": "stamp",
+     "text": "der Angst zuvorkommen",
+     "x": 490,
+     "y": 985,
+     "rot": -0.07,
+     "size": 44,
+     "in": "Der Angst zuvorkommen"
+    }
+   ]
+  },
+  {
+   "at": "Papa hätte sagen",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "baecker2",
+     "type": "prop",
+     "kind": "stall",
+     "x": 185,
+     "w": 310,
+     "h": 460,
+     "color": "#F2C9A0",
+     "text": "Bäckerei",
+     "size": 34
+    },
+    {
+     "id": "tor2",
+     "type": "prop",
+     "kind": "door",
+     "x": 875,
+     "w": 220,
+     "h": 400,
+     "color": "#E58E8E",
+     "text": "Schule",
+     "size": 36
+    },
+    {
+     "id": "ball2",
+     "type": "prop",
+     "kind": "ball",
+     "x": 1000,
+     "w": 58,
+     "color": "#F7F3EA",
+     "in": "Papa hätte",
+     "enter": "pop",
+     "z": 3.2
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F6C37A",
+     "pants": "#5B6E9C",
+     "id": "matteo2",
+     "x": 600,
+     "look": "right",
+     "scarf": {
+      "color": "#E89AB0",
+      "stripe": "#FFF6D6"
+     },
+     "mood": "neutral",
+     "talk": [
+      [
+       "Spielt ihr",
+       "end:Pause Fußball"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Also füllen",
+       "mood": "smile"
+      },
+      {
+       "at": "Ob er schnell",
+       "mood": "neutral"
+      },
+      {
+       "at": "weniger Platz",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "shirt": "#B9D7A8",
+     "pants": "#6B5B7B",
+     "id": "papa2",
+     "x": 330,
+     "look": "right",
+     "mood": "happy",
+     "talk": [
+      [
+       "Das wird super",
+       "end:wird super"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Das wird super",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "moods": [
+      {
+       "at": "Aber das klebt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Also füllen",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 530,
+     "w": 340,
+     "h": 108,
+     "label": "neue Schule",
+     "size": 48,
+     "color": "idea",
+     "icon": "house",
+     "states": [
+      {
+       "at": "weniger Platz",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "n_weg",
+     "type": "node",
+     "x": 200,
+     "y": 700,
+     "w": 290,
+     "h": 92,
+     "label": "Schulweg",
+     "size": 40,
+     "color": "fresh"
+    },
+    {
+     "id": "l_weg",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_weg",
+     "style": "line"
+    },
+    {
+     "id": "n_klasse",
+     "type": "node",
+     "x": 540,
+     "y": 700,
+     "w": 290,
+     "h": 92,
+     "label": "Klasse",
+     "size": 40,
+     "color": "baby"
+    },
+    {
+     "id": "l_klasse",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_klasse",
+     "style": "line"
+    },
+    {
+     "id": "n_pause",
+     "type": "node",
+     "x": 880,
+     "y": 700,
+     "w": 290,
+     "h": 92,
+     "label": "Pause",
+     "size": 40,
+     "color": "kids"
+    },
+    {
+     "id": "l_pause",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_pause",
+     "style": "line"
+    },
+    {
+     "id": "leaf_weg",
+     "type": "node",
+     "x": 200,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "?",
+     "size": 32,
+     "color": "food",
+     "emptyLabel": "?"
+    },
+    {
+     "id": "ld_weg",
+     "type": "link",
+     "from": "n_weg",
+     "to": "leaf_weg",
+     "style": "dashed"
+    },
+    {
+     "id": "leaf_klasse",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "?",
+     "size": 32,
+     "color": "food",
+     "emptyLabel": "?"
+    },
+    {
+     "id": "ld_klasse",
+     "type": "link",
+     "from": "n_klasse",
+     "to": "leaf_klasse",
+     "style": "dashed"
+    },
+    {
+     "id": "leaf_pause",
+     "type": "node",
+     "x": 880,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "?",
+     "size": 32,
+     "color": "food",
+     "emptyLabel": "?"
+    },
+    {
+     "id": "ld_pause",
+     "type": "link",
+     "from": "n_pause",
+     "to": "leaf_pause",
+     "style": "dashed"
+    },
+    {
+     "id": "b_super",
+     "type": "bubble",
+     "from": "papa2",
+     "text": "Das wird *super*!",
+     "x": 450,
+     "y": 945,
+     "maxW": 330,
+     "size": 40,
+     "in": "Das wird super-0.1",
+     "out": "Unten bleibt"
+    },
+    {
+     "id": "st_super",
+     "type": "stamp",
+     "text": "Das wird super!",
+     "x": 650,
+     "y": 592,
+     "rot": -0.07,
+     "size": 40,
+     "in": "Aber das klebt",
+     "out": "Also füllen"
+    },
+    {
+     "id": "x_super",
+     "type": "icon",
+     "kind": "cross",
+     "x": 830,
+     "y": 570,
+     "size": 70,
+     "in": "Unten bleibt",
+     "out": "Also füllen"
+    },
+    {
+     "id": "f_weg",
+     "type": "node",
+     "x": 200,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "Ich verlauf mich.",
+     "size": 30,
+     "color": "#DDD8E6",
+     "z": 2.1,
+     "out": "Also füllen+0.5"
+    },
+    {
+     "id": "f_klasse",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "Alle kennen sich schon.",
+     "size": 30,
+     "color": "#DDD8E6",
+     "z": 2.1,
+     "out": "Spielt ihr+0.5"
+    },
+    {
+     "id": "f_pause",
+     "type": "node",
+     "x": 880,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "Keiner spielt mit mir.",
+     "size": 30,
+     "color": "#DDD8E6",
+     "z": 2.1,
+     "out": "die Angst es tut+0.5"
+    },
+    {
+     "id": "r_weg2",
+     "type": "node",
+     "x": 200,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "Bäcker, rotes Tor",
+     "size": 30,
+     "color": "food",
+     "in": "Also füllen",
+     "z": 2.2,
+     "states": [
+      {
+       "at": "Also füllen",
+       "state": "glow"
+      },
+      {
+       "at": "Also füllen+1.2",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "gt_weg2",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_weg",
+     "style": "gold",
+     "in": "Also füllen"
+    },
+    {
+     "id": "gl_weg2",
+     "type": "link",
+     "from": "n_weg",
+     "to": "r_weg2",
+     "style": "gold",
+     "in": "Also füllen"
+    },
+    {
+     "id": "r_pause2",
+     "type": "node",
+     "x": 880,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "Fußballkäfig",
+     "size": 30,
+     "color": "fresh",
+     "in": "die Angst es tut",
+     "z": 2.2,
+     "states": [
+      {
+       "at": "die Angst es tut",
+       "state": "glow"
+      },
+      {
+       "at": "die Angst es tut+1.2",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "gt_pause2",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_pause",
+     "style": "gold",
+     "in": "die Angst es tut"
+    },
+    {
+     "id": "gl_pause2",
+     "type": "link",
+     "from": "n_pause",
+     "to": "r_pause2",
+     "style": "gold",
+     "in": "die Angst es tut"
+    },
+    {
+     "id": "r_klasse2",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 300,
+     "h": 88,
+     "label": "„Spielt ihr Fußball?“",
+     "size": 30,
+     "color": "baby",
+     "in": "Spielt ihr",
+     "z": 2.2,
+     "states": [
+      {
+       "at": "Spielt ihr",
+       "state": "glow"
+      },
+      {
+       "at": "Spielt ihr+1.2",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "gt_klasse2",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_klasse",
+     "style": "gold",
+     "in": "Spielt ihr"
+    },
+    {
+     "id": "gl_klasse2",
+     "type": "link",
+     "from": "n_klasse",
+     "to": "r_klasse2",
+     "style": "gold",
+     "in": "Spielt ihr"
+    },
+    {
+     "id": "angst",
+     "type": "icon",
+     "kind": "rain",
+     "x": 960,
+     "y": 790,
+     "size": 100,
+     "color": "#B7B3C8",
+     "moves": [
+      {
+       "at": "die Angst es tut+0.3",
+       "x": 650,
+       "y": 790,
+       "dur": 0.8
+      }
+     ],
+     "out": "Ob er schnell"
+    },
+    {
+     "id": "angst_klein",
+     "type": "icon",
+     "kind": "rain",
+     "x": 650,
+     "y": 795,
+     "size": 56,
+     "color": "#B7B3C8",
+     "in": "Ob er schnell",
+     "enter": "pop"
+    },
+    {
+     "id": "th_satz",
+     "type": "thought",
+     "from": "matteo2",
+     "text": "Spielt ihr in der Pause *Fußball*?",
+     "x": 600,
+     "y": 990,
+     "maxW": 330,
+     "size": 38,
+     "in": "Spielt ihr-0.1",
+     "out": "Ob er schnell"
+    },
+    {
+     "id": "t_keiner",
+     "type": "tag",
+     "text": "weiß noch keiner",
+     "x": 540,
+     "y": 985,
+     "color": "plum",
+     "in": "weiß keiner",
+     "out": "weniger Platz"
+    },
+    {
+     "id": "st_platz",
+     "type": "stamp",
+     "text": "weniger Platz",
+     "x": 600,
+     "y": 985,
+     "rot": -0.07,
+     "size": 46,
+     "in": "weniger Platz"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "roten Tor",
+   "x": 875,
+   "y": 1100
+  },
+  {
+   "at": "Oben steht",
+   "x": 540,
+   "y": 530
+  },
+  {
+   "at": "der Bäcker",
+   "x": 200,
+   "y": 860
+  },
+  {
+   "at": "Fußballkäfig",
+   "x": 880,
+   "y": 860
+  },
+  {
+   "at": "Da kenn ich",
+   "x": 450,
+   "y": 985
+  },
+  {
+   "at": "Keiner spielt",
+   "x": 880,
+   "y": 860
+  },
+  {
+   "at": "Der Angst zuvorkommen",
+   "x": 540,
+   "y": 985
+  },
+  {
+   "at": "Spielt ihr",
+   "x": 540,
+   "y": 860
+  }
+ ]
+}
