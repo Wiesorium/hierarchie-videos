@@ -55,7 +55,7 @@ function headOf(id, tm) {
 }
 
 function moodAt(f, tm) { let m = f.mood || 'smile'; for (const k of f._moods || []) if (k.t <= tm) m = k.mood; return m; }
-function gestureAt(f, tm) { for (const g of f._gestures || []) { const d = g.dur || 1.4; if (tm >= g.t && tm <= g.t + d) return { kind: g.kind, phase: (tm - g.t) / d }; } return null; }
+function gestureAt(f, tm) { for (const g of f._gestures || []) { const d = g.dur || 1.4; if (tm >= g.t && tm <= g.t + d) return { kind: g.kind, phase: (tm - g.t) / d, dur: d, rate: g.rate }; } return null; }
 function talking(f, tm) { for (const [a, b] of f._talk || []) if (tm >= a && tm <= b) return true; return false; }
 
 function drawElement(ctx, e, tm) {

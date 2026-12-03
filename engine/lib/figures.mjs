@@ -141,6 +141,12 @@ function armsFor(g, t, lookX, seed) {
   else if (k === 'shrug') { out.l = { a: 0.26 + env * 0.2, e: 0.12 - env * 1.2 }; out.r = { ...out.l }; }
   else if (k === 'think') { out[arm] = { a: 0.26, e: 0.12, ik: env }; out.front = arm === 'r' ? 1 : -1; }
   else if (k === 'hug') { out.l = { a: 0.26 + env * 0.8, e: 0.12 + env * 1.85 }; out.r = { ...out.l }; }
+  else if (k === 'clap') { // both hands meet in front of the chest; first clap 0.22 s after the start, then `rate` claps per second
+    const d = g.dur || 1.4, s = g.phase * d, rate = g.rate || 2.4;
+    const ramp = clamp(Math.min(s / 0.22, (d - s) / 0.22));
+    const c = Math.pow(0.5 + 0.5 * Math.cos((s - 0.22) * Math.PI * 2 * rate), 4);
+    out.l = { a: 0.26 + ramp * 0.24, e: 0.12 + ramp * (0.88 + 0.44 * c) }; out.r = { ...out.l };
+  }
   return out;
 }
 
@@ -238,4 +244,4 @@ function drawFace(ctx, R, mood, st, f, glasses, lookX) {
 }
 
 export const MOODS = ['smile', 'happy', 'grin', 'laugh', 'open', 'wow', 'sad', 'worried', 'scared', 'neutral'];
-export const GESTURES = ['wave', 'point', 'cheer', 'raise', 'shrug', 'think', 'hug'];
+export const GESTURES = ['wave', 'point', 'cheer', 'raise', 'shrug', 'think', 'hug', 'clap'];

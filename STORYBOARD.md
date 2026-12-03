@@ -111,7 +111,10 @@ Das Zeichen ≈ wird von Hand gezeichnet. Andere Sonderzeichen (♪, Emojis) gib
   Pferdeschwanz auf der Rückseite, Punktaugen, eine rosa Wange auf der Blickseite, Ärmel und hautfarbene Unterarme,
   schmale Beine ohne Schuhe. `look` dreht Gesicht und Wange; `think` legt die Hand ans Kinn.
 - `mood`: `smile`, `happy`, `grin`, `laugh`, `open`, `wow`, `sad`, `worried`, `scared`, `neutral`
-- `gestures.kind`: `wave`, `point`, `cheer`, `raise`, `shrug`, `think`, `hug`
+- `gestures.kind`: `wave`, `point`, `cheer`, `raise`, `shrug`, `think`, `hug`, `clap`
+- `clap`: beide Hände klatschen vor der Brust; der erste Klatscher kommt 0,22 s nach dem Anker, dann `rate` Klatscher pro Sekunde
+  (Standard 2,4). Auf gesprochene Silben legen: `{"at": "Schmet-0.22", "kind": "clap", "dur": 2.4, "rate": 1.1}` mit
+  `rate` = 1 / Abstand der Silben im Transkript.
 - `talk`: Zeitspannen, in denen sich der Mund mit der Stimme bewegt (für zitierte Sätze der Figur)
 - `look`: `left`, `right`
 
@@ -187,7 +190,8 @@ Kombinieren mit `+`: `"gold+check"`. Ein Zustand gilt bis zum nächsten; `shake`
 - `stamp`: `{"text": "Bild", "x", "y", "rot": -0.09, "size": 58}` – schräger Rosé-Stempel für Schlüsselwörter
 - `tag`: `{"text": "nächster Tag", "x", "y", "color": "plum"}` – weiße Pille
 - `icon`: `{"kind": "bulb", "x", "y", "size": 90}` – `bulb`, `check`, `cross`, `question`, `exclaim`, `heart`, `star`, `moon`,
-  `sun`, `clock`, `magnifier`, `balloon`, `plane`, `house`, `book`, `pencil`, `cloud`, `rain`, `zzz`, `note`, `hedgehog`
+  `sun`, `clock`, `magnifier`, `balloon`, `plane`, `house`, `book`, `pencil`, `cloud`, `rain` (Regenwolke; `color` färbt auch hier die Wolke,
+  z. B. `#B7B3C8` als graue Angstwolke), `zzz`, `note`, `hedgehog`
   (Igel, steht auf y + 0,3 × size, schaut nach rechts; `"look": "left"` spiegelt ihn), `planet` (Pastellkugel in `color`,
   `"ring": true` für einen Ring), `pluto` (beige Kugel mit hellem Herz), `lemon` (Zitrone mit Blatt), `bottle` (kleine Flasche), `cashew` (zwei Cashewkerne),
   `salt` (Salzstreuer; `"pour": true` dreht ihn kopfüber und lässt Salz rieseln, y = Deckelspitze, das Salz fällt nach unten),

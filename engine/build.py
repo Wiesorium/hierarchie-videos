@@ -30,7 +30,7 @@ ICONS = {'bulb', 'check', 'cross', 'question', 'exclaim', 'heart', 'star', 'moon
          'penguin', 'bird', 'bat', 'feather', 'scarf', 'gift', 'yarn', 'pyjama', 'carton', 'blocks', 'plaster', 'shoes', 'coin', 'card'}
 ROLES = {'mama', 'papa', 'woman', 'man', 'oma', 'opa', 'teacher', 'girl', 'boy', 'teen', 'toddler'}
 MOODS = {'smile', 'happy', 'grin', 'laugh', 'open', 'wow', 'sad', 'worried', 'scared', 'neutral'}
-GESTURES = {'wave', 'point', 'cheer', 'raise', 'shrug', 'think', 'hug'}
+GESTURES = {'wave', 'point', 'cheer', 'raise', 'shrug', 'think', 'hug', 'clap'}
 STATES = {'normal', 'empty', 'glow', 'gold', 'check', 'cross', 'question', 'shake', 'pulse', 'dim', 'heavy', 'open', 'red'}
 CHORDS = set(A.CHORDS)
 
@@ -273,7 +273,10 @@ def resolve(ep, sb, words, main_dur, hook_durs, hook_spans=None):
             for m in src.get('moods', []):
                 tgt.setdefault('_moods', []).append({'t': T(m['at'], S0, S0, where + '.moods'), 'mood': m['mood']})
             for g in src.get('gestures', []):
-                tgt.setdefault('_gestures', []).append({'t': T(g['at'], S0, S0, where + '.gestures'), 'kind': g['kind'], 'dur': g.get('dur', 1.4)})
+                gg = {'t': T(g['at'], S0, S0, where + '.gestures'), 'kind': g['kind'], 'dur': g.get('dur', 1.4)}
+                if g.get('rate'):  # claps per second for "clap"
+                    gg['rate'] = float(g['rate'])
+                tgt.setdefault('_gestures', []).append(gg)
             for mv in src.get('moves', []):
                 bx, by = tgt.get('x', 0), tgt.get('y', GROUND_Y if tgt['type'] in ('figure', 'prop') else 0)
                 mm = {'t': T(mv['at'], S0, S0, where + '.moves'), 'dx': mv.get('x', bx) - bx, 'dy': mv.get('y', by) - by, 'dur': mv.get('dur', 0.8)}
