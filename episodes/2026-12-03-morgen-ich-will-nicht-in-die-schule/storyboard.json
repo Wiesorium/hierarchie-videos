@@ -1,0 +1,1305 @@
+{
+ "slug": "ich-will-nicht-in-die-schule",
+ "title": "Ich will nicht in die Schule!",
+ "cta": "follow",
+ "hero": "elias",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 430,
+   "y": 1150
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich will morgen nicht in die Schule.“",
+   "card": [
+    "Elias meint",
+    "*nur eine Schublade.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Elias jeden Sonntagabend. Er ist neun. Mama sagt: „Aber du magst doch die Schule!“ Elias sagt nichts mehr. Er meint nämlich gar nicht die ganze Schule. Das ergibt gleich Sinn, wenn du den Rest siehst.",
+  "block1": "Schau dir das als Knoten an. Oben steht Schule. Darunter hängen lauter kleine Schubladen: Fußball in der Pause. Zeichnen. Und am Montag: Vorlesen. Die Angst wohnt nur in einer davon. Aber Elias klebt sie ganz oben hin. Kinder sagen oft das größte Wort. Das kleine hat noch keinen Namen.",
+  "rehook1": "Ich zeig dir, wie das konkret aussieht.",
+  "block2": "Mama fragt nach unten: „Was ist das Blödeste an morgen?“ Elias: „Vorlesen.“ „Was genau beim Vorlesen?“ „Die langen Wörter. Da stolper ich. Und alle warten.“ Jetzt hat die Angst eine Adresse: Schule, Vorlesen, lange Wörter.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Mama sagt nicht: „Das ist doch nur Vorlesen.“ Sie nimmt die kleine Schublade ernst. Zusammen klatschen sie lange Wörter in Silben: Schmet. Ter. Ling. Dann liest Elias das Wort ohne Stolpern. Und er sagt: „Vorlesen mag ich nicht. Aber in die Schule geh ich.“ Die Angst ist noch da. Aber sie ist nur noch so groß wie ihre Schublade.",
+  "closing": "Was meint dein Kind, wenn es Schule sagt?",
+  "cta": "Folg mir, wenn bei euch der Sonntagabend auch manchmal schwer ist."
+ },
+ "question": [
+  "Was meint dein Kind,",
+  "wenn es Schule sagt?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn bei euch der Sonntagabend",
+   "auch manchmal schwer ist"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 300,
+     "w": 520,
+     "h": 210
+    },
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 905,
+     "y": 1170,
+     "w": 210,
+     "h": 190,
+     "night": true
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 950,
+     "y": 1120,
+     "size": 52
+    },
+    {
+     "id": "stern",
+     "type": "icon",
+     "kind": "star",
+     "x": 860,
+     "y": 1215,
+     "size": 30
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "pose": "sit",
+     "x": 290,
+     "y": 1373,
+     "look": "right",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#BFD9F2",
+     "pants": "#9DB3E0",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3
+     },
+     "id": "elias",
+     "mood": "sad",
+     "talk": [
+      [
+       "@-2.1",
+       "@-0.15"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Aber du magst",
+       "mood": "worried"
+      },
+      {
+       "at": "Elias sagt nichts",
+       "mood": "sad"
+      },
+      {
+       "at": "Das ergibt gleich",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "x": 640,
+     "look": "left",
+     "shirt": "#F4C9D6",
+     "id": "mama",
+     "mood": "smile",
+     "talk": [
+      [
+       "Aber du magst",
+       "end:die Schule"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Aber du magst",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Elias sagt nichts",
+       "mood": "worried"
+      },
+      {
+       "at": "Er meint nämlich",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "id": "angst",
+     "type": "icon",
+     "kind": "rain",
+     "x": 160,
+     "y": 1010,
+     "size": 100,
+     "color": "#B7B3C8",
+     "in": "always"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "elias",
+     "text": "Ich will morgen nicht in die *Schule*.",
+     "x": 440,
+     "y": 985,
+     "maxW": 330,
+     "size": 42,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_so",
+     "type": "tag",
+     "text": "Sonntagabend",
+     "x": 905,
+     "y": 1020,
+     "color": "plum",
+     "in": "jeden Sonntagabend",
+     "out": "Mama sagt"
+    },
+    {
+     "id": "t_elias",
+     "type": "tag",
+     "text": "Elias, neun",
+     "x": 300,
+     "y": 1060,
+     "color": "plum",
+     "in": "Er ist",
+     "out": "Mama sagt"
+    },
+    {
+     "id": "b_mama",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Aber du magst doch die *Schule*!",
+     "x": 520,
+     "y": 915,
+     "maxW": 330,
+     "size": 40,
+     "in": "Aber du magst-0.1",
+     "out": "Elias sagt nichts"
+    },
+    {
+     "id": "q_el",
+     "type": "icon",
+     "kind": "question",
+     "x": 400,
+     "y": 1020,
+     "size": 64,
+     "in": "Elias sagt nichts",
+     "out": "Er meint nämlich"
+    },
+    {
+     "id": "n_schule",
+     "type": "node",
+     "x": 540,
+     "y": 530,
+     "w": 300,
+     "h": 108,
+     "label": "Schule",
+     "size": 54,
+     "color": "idea",
+     "icon": "house",
+     "in": "die ganze Schule",
+     "states": [
+      {
+       "at": "die ganze Schule",
+       "state": "question"
+      },
+      {
+       "at": "Das ergibt",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "t_gleich",
+     "type": "tag",
+     "text": "gleich …",
+     "x": 540,
+     "y": 640,
+     "color": "rose",
+     "in": "Das ergibt gleich"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als Knoten",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 300,
+     "w": 520,
+     "h": 210
+    },
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 905,
+     "y": 1170,
+     "w": 210,
+     "h": 190,
+     "night": true
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 950,
+     "y": 1120,
+     "size": 52
+    },
+    {
+     "id": "stern",
+     "type": "icon",
+     "kind": "star",
+     "x": 860,
+     "y": 1215,
+     "size": 30
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "pose": "sit",
+     "x": 290,
+     "y": 1373,
+     "look": "right",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#BFD9F2",
+     "pants": "#9DB3E0",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3
+     },
+     "id": "elias",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "ganz oben hin",
+       "mood": "sad"
+      },
+      {
+       "at": "keinen Namen",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "x": 640,
+     "look": "left",
+     "shirt": "#F4C9D6",
+     "id": "mama",
+     "mood": "neutral"
+    },
+    {
+     "id": "n_schule",
+     "type": "node",
+     "x": 540,
+     "y": 530,
+     "w": 300,
+     "h": 108,
+     "label": "Schule",
+     "size": 54,
+     "color": "idea",
+     "icon": "house",
+     "states": [
+      {
+       "at": "Oben steht",
+       "state": "glow"
+      },
+      {
+       "at": "Darunter hängen",
+       "state": "normal"
+      },
+      {
+       "at": "ganz oben hin+0.6",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "n_fuss",
+     "type": "node",
+     "x": 200,
+     "y": 700,
+     "w": 280,
+     "h": 96,
+     "label": "Fußball",
+     "size": 40,
+     "color": "fresh",
+     "in": "Fußball"
+    },
+    {
+     "id": "l_fuss",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_fuss",
+     "style": "line",
+     "in": "Fußball"
+    },
+    {
+     "id": "n_zeich",
+     "type": "node",
+     "x": 540,
+     "y": 700,
+     "w": 280,
+     "h": 96,
+     "label": "Zeichnen",
+     "size": 40,
+     "color": "baby",
+     "icon": "pencil",
+     "in": "Zeichnen"
+    },
+    {
+     "id": "l_zeich",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_zeich",
+     "style": "line",
+     "in": "Zeichnen"
+    },
+    {
+     "id": "n_vor",
+     "type": "node",
+     "x": 880,
+     "y": 700,
+     "w": 280,
+     "h": 96,
+     "label": "Vorlesen",
+     "size": 40,
+     "color": "kids",
+     "icon": "book",
+     "in": "Und am Montag"
+    },
+    {
+     "id": "l_vor",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_vor",
+     "style": "line",
+     "in": "Und am Montag"
+    },
+    {
+     "id": "t_mo",
+     "type": "tag",
+     "text": "Montag",
+     "x": 880,
+     "y": 620,
+     "color": "plum",
+     "in": "Und am Montag",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "angst",
+     "type": "icon",
+     "kind": "rain",
+     "x": 160,
+     "y": 1010,
+     "size": 100,
+     "color": "#B7B3C8",
+     "moves": [
+      {
+       "at": "ganz oben hin-0.3",
+       "x": 700,
+       "y": 500,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "t_eine",
+     "type": "tag",
+     "text": "nur in einer",
+     "x": 540,
+     "y": 815,
+     "color": "rose",
+     "in": "nur in einer",
+     "out": "Aber Elias klebt"
+    },
+    {
+     "id": "st_gross",
+     "type": "stamp",
+     "text": "größtes Wort",
+     "x": 215,
+     "y": 545,
+     "rot": -0.1,
+     "size": 44,
+     "in": "das größte Wort",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "n_lange",
+     "type": "node",
+     "x": 880,
+     "y": 860,
+     "w": 300,
+     "h": 92,
+     "label": "lange *Wörter*",
+     "size": 38,
+     "color": "food",
+     "in": "keinen Namen",
+     "states": [
+      {
+       "at": "keinen Namen",
+       "state": "empty"
+      }
+     ],
+     "emptyLabel": "?"
+    },
+    {
+     "id": "l_lange",
+     "type": "link",
+     "from": "n_vor",
+     "to": "n_lange",
+     "style": "dashed",
+     "in": "keinen Namen"
+    },
+    {
+     "id": "lupe",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 300,
+     "y": 1020,
+     "size": 80,
+     "in": "Ich zeig dir"
+    },
+    {
+     "id": "t_konkret",
+     "type": "tag",
+     "text": "ganz konkret",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "konkret"
+    }
+   ]
+  },
+  {
+   "at": "Mama fragt nach unten",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 300,
+     "w": 520,
+     "h": 210
+    },
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 905,
+     "y": 1170,
+     "w": 210,
+     "h": 190,
+     "night": true
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 950,
+     "y": 1120,
+     "size": 52
+    },
+    {
+     "id": "stern",
+     "type": "icon",
+     "kind": "star",
+     "x": 860,
+     "y": 1215,
+     "size": 30
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "pose": "sit",
+     "x": 290,
+     "y": 1373,
+     "look": "right",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#BFD9F2",
+     "pants": "#9DB3E0",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3
+     },
+     "id": "elias",
+     "mood": "worried",
+     "talk": [
+      [
+       "Vorlesen",
+       "end:Vorlesen"
+      ],
+      [
+       "Die langen Wörter",
+       "end:alle warten"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Die langen Wörter",
+       "mood": "sad"
+      },
+      {
+       "at": "eine Adresse",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "x": 640,
+     "look": "left",
+     "shirt": "#F4C9D6",
+     "id": "mama",
+     "mood": "smile",
+     "talk": [
+      [
+       "Was ist das",
+       "end:an morgen"
+      ],
+      [
+       "Was genau",
+       "end:genau beim Vorlesen"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Mama fragt",
+       "kind": "point",
+       "dur": 1.3
+      },
+      {
+       "at": "Was genau",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ],
+     "moods": [
+      {
+       "at": "Die langen Wörter",
+       "mood": "open"
+      },
+      {
+       "at": "eine Adresse",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "n_schule",
+     "type": "node",
+     "x": 540,
+     "y": 530,
+     "w": 300,
+     "h": 108,
+     "label": "Schule",
+     "size": 54,
+     "color": "idea",
+     "icon": "house",
+     "states": [
+      {
+       "at": "eine Adresse",
+       "state": "glow"
+      },
+      {
+       "at": "Schule Vorlesen+0.3",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "n_fuss",
+     "type": "node",
+     "x": 200,
+     "y": 700,
+     "w": 280,
+     "h": 96,
+     "label": "Fußball",
+     "size": 40,
+     "color": "fresh"
+    },
+    {
+     "id": "l_fuss",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_fuss",
+     "style": "line"
+    },
+    {
+     "id": "n_zeich",
+     "type": "node",
+     "x": 540,
+     "y": 700,
+     "w": 280,
+     "h": 96,
+     "label": "Zeichnen",
+     "size": 40,
+     "color": "baby",
+     "icon": "pencil"
+    },
+    {
+     "id": "l_zeich",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_zeich",
+     "style": "line"
+    },
+    {
+     "id": "n_vor",
+     "type": "node",
+     "x": 880,
+     "y": 700,
+     "w": 280,
+     "h": 96,
+     "label": "Vorlesen",
+     "size": 40,
+     "color": "kids",
+     "icon": "book",
+     "states": [
+      {
+       "at": "Elias Vorlesen",
+       "state": "shake"
+      },
+      {
+       "at": "Schule Vorlesen",
+       "state": "glow"
+      },
+      {
+       "at": "lange Wörter#2",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "l_vor",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_vor",
+     "style": "line"
+    },
+    {
+     "id": "n_lange",
+     "type": "node",
+     "x": 880,
+     "y": 860,
+     "w": 300,
+     "h": 92,
+     "label": "lange *Wörter*",
+     "size": 38,
+     "color": "food",
+     "states": [
+      {
+       "at": "Mama fragt",
+       "state": "empty"
+      },
+      {
+       "at": "Die langen Wörter",
+       "state": "glow"
+      },
+      {
+       "at": "lange Wörter#2",
+       "state": "gold"
+      }
+     ],
+     "emptyLabel": "?"
+    },
+    {
+     "id": "l_lange",
+     "type": "link",
+     "from": "n_vor",
+     "to": "n_lange",
+     "style": "dashed"
+    },
+    {
+     "id": "g_vor",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_vor",
+     "style": "gold",
+     "in": "Schule Vorlesen"
+    },
+    {
+     "id": "g_lange",
+     "type": "link",
+     "from": "n_vor",
+     "to": "n_lange",
+     "style": "gold",
+     "in": "lange Wörter#2"
+    },
+    {
+     "id": "angst",
+     "type": "icon",
+     "kind": "rain",
+     "x": 700,
+     "y": 500,
+     "size": 100,
+     "color": "#B7B3C8",
+     "moves": [
+      {
+       "at": "Was genau",
+       "x": 940,
+       "y": 640,
+       "dur": 0.9
+      },
+      {
+       "at": "Die langen Wörter",
+       "x": 965,
+       "y": 800,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "nach unten",
+     "x": 330,
+     "y": 860,
+     "color": "plum",
+     "in": "nach unten",
+     "out": "Was genau"
+    },
+    {
+     "id": "b_m1",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Was ist das *Blödeste* an morgen?",
+     "x": 520,
+     "y": 915,
+     "maxW": 330,
+     "size": 40,
+     "in": "Was ist das-0.1",
+     "out": "Elias Vorlesen"
+    },
+    {
+     "id": "b_e1",
+     "type": "bubble",
+     "from": "elias",
+     "text": "*Vorlesen.*",
+     "x": 400,
+     "y": 1000,
+     "maxW": 330,
+     "size": 40,
+     "in": "Elias Vorlesen",
+     "out": "Was genau"
+    },
+    {
+     "id": "b_m2",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Was *genau* beim Vorlesen?",
+     "x": 520,
+     "y": 915,
+     "maxW": 330,
+     "size": 40,
+     "in": "Was genau-0.1",
+     "out": "Die langen Wörter"
+    },
+    {
+     "id": "b_e2",
+     "type": "bubble",
+     "from": "elias",
+     "text": "Die *langen Wörter*. Da stolper ich. Und alle warten.",
+     "x": 385,
+     "y": 985,
+     "maxW": 330,
+     "size": 36,
+     "in": "Die langen Wörter-0.1",
+     "out": "Jetzt hat die Angst"
+    },
+    {
+     "id": "t_adr",
+     "type": "tag",
+     "text": "Adresse",
+     "x": 880,
+     "y": 960,
+     "color": "rose",
+     "in": "eine Adresse",
+     "out": "Mama sagt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Mama sagt nicht",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 300,
+     "w": 520,
+     "h": 210
+    },
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 905,
+     "y": 1170,
+     "w": 210,
+     "h": 190,
+     "night": true
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 950,
+     "y": 1120,
+     "size": 52
+    },
+    {
+     "id": "stern",
+     "type": "icon",
+     "kind": "star",
+     "x": 860,
+     "y": 1215,
+     "size": 30
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "pose": "sit",
+     "x": 290,
+     "y": 1373,
+     "look": "right",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#BFD9F2",
+     "pants": "#9DB3E0",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3
+     },
+     "id": "elias",
+     "mood": "neutral",
+     "talk": [
+      [
+       "Vorlesen mag ich",
+       "end:Schule geh ich"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Schmet-0.22",
+       "kind": "clap",
+       "dur": 2.45,
+       "rate": 1.14
+      },
+      {
+       "at": "Schule geh ich",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Zusammen klatschen",
+       "mood": "open"
+      },
+      {
+       "at": "ohne Stolpern",
+       "mood": "happy"
+      },
+      {
+       "at": "Vorlesen mag ich",
+       "mood": "neutral"
+      },
+      {
+       "at": "Schule geh ich",
+       "mood": "smile"
+      },
+      {
+       "at": "so groß wie",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "x": 640,
+     "look": "left",
+     "shirt": "#F4C9D6",
+     "id": "mama",
+     "mood": "smile",
+     "talk": [
+      [
+       "Das ist doch nur",
+       "end:nur Vorlesen"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Sie nimmt",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Schmet-0.22",
+       "kind": "clap",
+       "dur": 2.45,
+       "rate": 1.14
+      }
+     ],
+     "moods": [
+      {
+       "at": "ohne Stolpern",
+       "mood": "happy"
+      },
+      {
+       "at": "Schule geh ich",
+       "mood": "laugh"
+      }
+     ]
+    },
+    {
+     "id": "n_schule",
+     "type": "node",
+     "x": 540,
+     "y": 530,
+     "w": 300,
+     "h": 108,
+     "label": "Schule",
+     "size": 54,
+     "color": "idea",
+     "icon": "house",
+     "states": [
+      {
+       "at": "Schule geh ich",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "n_fuss",
+     "type": "node",
+     "x": 200,
+     "y": 700,
+     "w": 280,
+     "h": 96,
+     "label": "Fußball",
+     "size": 40,
+     "color": "fresh",
+     "states": [
+      {
+       "at": "Schule geh ich",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "l_fuss",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_fuss",
+     "style": "line"
+    },
+    {
+     "id": "n_zeich",
+     "type": "node",
+     "x": 540,
+     "y": 700,
+     "w": 280,
+     "h": 96,
+     "label": "Zeichnen",
+     "size": 40,
+     "color": "baby",
+     "icon": "pencil",
+     "states": [
+      {
+       "at": "Schule geh ich",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "l_zeich",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_zeich",
+     "style": "line"
+    },
+    {
+     "id": "n_vor",
+     "type": "node",
+     "x": 880,
+     "y": 700,
+     "w": 280,
+     "h": 96,
+     "label": "Vorlesen",
+     "size": 40,
+     "color": "kids",
+     "icon": "book"
+    },
+    {
+     "id": "l_vor",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_vor",
+     "style": "line"
+    },
+    {
+     "id": "n_lange",
+     "type": "node",
+     "x": 880,
+     "y": 860,
+     "w": 300,
+     "h": 92,
+     "label": "lange *Wörter*",
+     "size": 38,
+     "color": "food",
+     "states": [
+      {
+       "at": "Sie nimmt",
+       "state": "glow"
+      },
+      {
+       "at": "ohne Stolpern",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_lange",
+     "type": "link",
+     "from": "n_vor",
+     "to": "n_lange",
+     "style": "dashed"
+    },
+    {
+     "id": "g_vor",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_vor",
+     "style": "gold"
+    },
+    {
+     "id": "g_lange",
+     "type": "link",
+     "from": "n_vor",
+     "to": "n_lange",
+     "style": "gold"
+    },
+    {
+     "id": "angst",
+     "type": "icon",
+     "kind": "rain",
+     "x": 965,
+     "y": 800,
+     "size": 100,
+     "color": "#B7B3C8",
+     "out": "so groß wie"
+    },
+    {
+     "id": "angst_klein",
+     "type": "icon",
+     "kind": "rain",
+     "x": 975,
+     "y": 812,
+     "size": 56,
+     "color": "#B7B3C8",
+     "in": "so groß wie",
+     "enter": "pop"
+    },
+    {
+     "id": "b_nur",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Das ist doch *nur* Vorlesen.",
+     "x": 520,
+     "y": 915,
+     "maxW": 330,
+     "size": 40,
+     "in": "Das ist doch nur-0.1",
+     "out": "Sie nimmt"
+    },
+    {
+     "id": "x_nur",
+     "type": "icon",
+     "kind": "cross",
+     "x": 650,
+     "y": 900,
+     "size": 90,
+     "in": "end:nur Vorlesen",
+     "out": "Sie nimmt"
+    },
+    {
+     "id": "t_ernst",
+     "type": "tag",
+     "text": "ernst nehmen",
+     "x": 880,
+     "y": 960,
+     "color": "rose",
+     "in": "ernst",
+     "out": "Zusammen klatschen"
+    },
+    {
+     "id": "sy0",
+     "type": "tag",
+     "text": "Schmet",
+     "x": 170,
+     "y": 1010,
+     "color": "rose",
+     "size": 46,
+     "in": "Schmet",
+     "out": "Dann liest Elias"
+    },
+    {
+     "id": "sy1",
+     "type": "tag",
+     "text": "ter",
+     "x": 320,
+     "y": 1010,
+     "color": "rose",
+     "size": 46,
+     "in": "Ter",
+     "out": "Dann liest Elias"
+    },
+    {
+     "id": "sy2",
+     "type": "tag",
+     "text": "ling",
+     "x": 455,
+     "y": 1010,
+     "color": "rose",
+     "size": 46,
+     "in": "Ling",
+     "out": "Dann liest Elias"
+    },
+    {
+     "id": "c_wort",
+     "type": "card",
+     "x": 330,
+     "y": 1005,
+     "lines": [
+      "Schmetterling"
+     ],
+     "size": 46,
+     "in": "Dann liest Elias",
+     "out": "Und er sagt"
+    },
+    {
+     "id": "ok_wort",
+     "type": "icon",
+     "kind": "check",
+     "x": 505,
+     "y": 980,
+     "size": 56,
+     "in": "ohne Stolpern",
+     "out": "Und er sagt"
+    },
+    {
+     "id": "b_e3",
+     "type": "bubble",
+     "from": "elias",
+     "text": "Vorlesen mag ich nicht. Aber in die *Schule* geh ich.",
+     "x": 385,
+     "y": 985,
+     "maxW": 330,
+     "size": 36,
+     "in": "Vorlesen mag ich-0.1",
+     "out": "Die Angst ist noch"
+    },
+    {
+     "id": "st_klein",
+     "type": "stamp",
+     "text": "so groß wie ihre Schublade",
+     "x": 600,
+     "y": 1000,
+     "rot": -0.06,
+     "size": 40,
+     "in": "so groß wie"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Aber du magst doch",
+   "x": 520,
+   "y": 915
+  },
+  {
+   "at": "Oben steht Schule",
+   "x": 540,
+   "y": 530
+  },
+  {
+   "at": "ganz oben hin",
+   "x": 700,
+   "y": 500
+  },
+  {
+   "at": "keinen Namen",
+   "x": 880,
+   "y": 860
+  },
+  {
+   "at": "Blödeste",
+   "x": 520,
+   "y": 915
+  },
+  {
+   "at": "eine Adresse",
+   "x": 880,
+   "y": 860
+  },
+  {
+   "at": "ohne Stolpern",
+   "x": 330,
+   "y": 1005
+  },
+  {
+   "at": "wie ihre Schublade",
+   "x": 880,
+   "y": 860
+  }
+ ]
+}
