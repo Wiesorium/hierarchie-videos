@@ -6,6 +6,8 @@ Am Ende steht immer eine Nachricht an Martin mit `SendUserMessage`, auch wenn et
 
 Martin hat entschieden (14.11.2026): Thema aus der Ideenliste, wenn die leer ist, wählt der Lauf selbst eine
 Alltagssituation mit Familie oder Freunden. Ein Lauf läuft ohne Freigaben durch: Skript → Stimme → Video.
+Seit 3.12.2026 auch → Posten: Video a wird über Postiz auf Instagram, TikTok und YouTube eingeplant, b und c als Entwurf
+(Schritt 7.5).
 
 ## 0. Vorbereiten (2 Minuten)
 
@@ -96,10 +98,26 @@ nach den Regeln in STYLE.md, dann `python3 tools/add_caption.py <EP>`.
 4. `state/ideas.json`: genutzte Idee auf `"status": "erledigt"` mit Datum setzen. `state/episodes.json`: Eintrag oben anfügen
    oder den wartenden Eintrag aktualisieren (datum, slot morgen/abend, ordner, slug, titel, idee, cta, hooks, dauer,
    flow_url, `"status": "fertig"`).
-5. Committen und pushen (Storyboard, Skript, tts.json, captions, words.json, state – keine MP3/MP4):
+5. **Posten über Postiz** (Martins Vorgabe vom 3.12.2026, gilt für jeden Lauf, ohne Rückfrage):
+   - Nur **Video a** (Kinderzitat, der Ordner mit `hooks.a` im Storyboard) wird eingeplant:
+     `python3 tools/postiz_post.py <Ordner von Video a> --mode schedule`.
+   - Video b und c kommen als **Entwurf** nach Postiz: `python3 tools/postiz_post.py <Ordner> --mode draft` (je einmal).
+   - Kanäle: Instagram „hierarchologie“ (normaler Reel, Testreels gehen bei diesem Konto nicht), TikTok „hierarchologe“,
+     YouTube „Wiesorium“. KI-Kennzeichnung ist überall an. Texte kommen aus `captions.json` (Instagram-Caption, TikTok-Text,
+     YouTube-Titel und -Beschreibung).
+   - Zeiten (Wiener Zeit, das Skript rechnet sie aus dem Ordnernamen): Morgenlauf → 11:30 am selben Tag, Abendlauf → 18:30 am
+     nächsten Tag. Ist die Zeit schon zu nah, nimmt es jetzt + 20 Minuten. Entwürfe bekommen dieselbe Zeit.
+   - Das Skript lädt das MP4 in voller Qualität über `api.postiz.com` hoch (den Schlüssel setzt die Umgebung selbst ein),
+     prüft die Kanäle und trägt das Ergebnis unter `"postiz"` in `state/episodes.json` ein. Es legt nichts doppelt an.
+   - Schlägt es fehl (z. B. 401/403 oder „CONNECT tunnel failed“): höchstens einmal neu versuchen, dann nicht weiter
+     probieren, sondern Martin in der Schlussnachricht sagen, was fehlt (meist der Postiz-Schlüssel für `api.postiz.com` in
+     den Umgebungs-Einstellungen). Die Videos sind trotzdem fertig und geliefert.
+   - Die Matteo-Videos vom 3.12.2026 abends werden nicht gepostet (Martins Entscheidung); ältere Videos auch nicht.
+6. Committen und pushen (Storyboard, Skript, tts.json, captions, words.json, state – keine MP3/MP4):
    `git add -A && git commit -m "Video: <Titel>" && git -c push.negotiate=true push origin main`.
-6. Zum Schluss `SendUserMessage` an Martin: Titel, welches Thema/Beispiel, die drei Hooks, die Instagram-Caption, was
-   selbst entschieden wurde und ob etwas fehlt.
+7. Zum Schluss `SendUserMessage` an Martin: Titel, welches Thema/Beispiel, die drei Hooks, die Instagram-Caption, wann
+   Video a auf Instagram, TikTok und YouTube erscheint (b und c liegen als Entwurf in Postiz), was selbst entschieden
+   wurde und ob etwas fehlt.
 
 ## Wenn etwas schiefgeht
 
