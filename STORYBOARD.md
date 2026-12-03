@@ -121,7 +121,8 @@ Das Zeichen ≈ wird von Hand gezeichnet. Andere Sonderzeichen (♪, Emojis) gib
 ### prop
 `{"id": "board", "type": "prop", "kind": "blackboard", "x": 560, "y": 720, "w": 700, "h": 340, "text": ["Runden", "347 ≈ 350"], "size": 66}`
 
-`kind`: `table`, `desk`, `chair`, `sofa`, `bed`, `bench`, `door`, `tree`, `car`, `backpack`, `ball`, `cup`, `plate`, `sign`, `shelf`,
+`kind`: `table`, `desk`, `chair`, `sofa`, `bed`, `bench`, `door` (Tür; `color` färbt sie, z. B. ein rotes Schultor `#E58E8E`,
+`text` hängt ein Papierschild darüber, `size` für die Schrift), `tree`, `car`, `backpack`, `ball`, `cup`, `plate`, `sign`, `shelf`,
 `pot` (Kochtopf mit Dampf; `"steam": false` ohne Dampf), `fridge` (Kühlschrank; `"open": true` zeigt das helle Innere mit Gläsern,
 Tür an `"doorSide"` `left`/`right`), `bowl` (Salatschüssel; `"leaves": false` = leer; `"soup": "#F6D27A"` füllt sie mit Suppe samt
 Karottenwürfeln und Lauchringen, `"steam": true` lässt sie dampfen; `"potatoes": true` füllt sie mit Kartoffelsalat), `salt` (Salzstreuer; `"pour": true` hängt ihn kopfüber, schüttelt ihn und

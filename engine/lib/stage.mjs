@@ -229,9 +229,17 @@ const PROPS = {
     fillShape(ctx, () => { rrect(ctx, x - w / 2, y - h * 0.62, w, 28, 10); }, C.wood);
     fillShape(ctx, () => { rrect(ctx, x - w / 2, y - h, w, 26, 10); }, C.wood);
   },
-  door(ctx, x, y, w = 230, h = 460) {
-    fillShape(ctx, () => { rrect(ctx, x - w / 2, y - h, w, h, 16); }, C.wood);
+  // Door standing on y. "color" paints it (e.g. a red school gate), "text" hangs a paper sign above it ("size" for the letters).
+  door(ctx, x, y, w = 230, h = 460, p = {}) {
+    const c1 = p.color ? col(p.color) : C.wood;
+    fillShape(ctx, () => { rrect(ctx, x - w / 2, y - h, w, h, 16); }, c1);
+    if (p.color) { ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,0.28)'; ctx.lineWidth = 6; rrect(ctx, x - w / 2 + 22, y - h + 24, w - 44, h * 0.42, 10); ctx.stroke(); rrect(ctx, x - w / 2 + 22, y - h * 0.5, w - 44, h * 0.42, 10); ctx.stroke(); ctx.restore(); }
     ctx.fillStyle = C.ochre; ctx.beginPath(); ctx.arc(x + w / 2 - 34, y - h / 2, 11, 0, 7); ctx.fill();
+    if (p.text) {
+      const px = p.size || 44; ctx.font = font(px); const tw = Math.max(ctx.measureText(String(p.text)).width + 56, w * 0.8);
+      fillShape(ctx, () => rrect(ctx, x - tw / 2, y - h - px * 1.6 - 14, tw, px * 1.6, 14), C.paper, { depth: 0.6 });
+      richText(ctx, p.text, x, y - h - px * 0.8 - 14, px, C.ink);
+    }
   },
   // "night": true paints a dusky evening pane (moon and stars go on top as icons); "pane" sets any colour.
   window(ctx, x, y, w = 280, h = 240, p = {}) {
