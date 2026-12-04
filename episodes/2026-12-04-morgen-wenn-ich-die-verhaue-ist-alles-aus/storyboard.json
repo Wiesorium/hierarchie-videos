@@ -1,0 +1,1127 @@
+{
+ "slug": "wenn-ich-die-verhaue-ist-alles-aus",
+ "title": "Wenn ich die verhaue, ist alles aus!",
+ "cta": "follow",
+ "hero": "sophie",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 430,
+   "y": 1150
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Wenn ich die verhaue, ist alles aus.“",
+   "card": [
+    "Eine Schularbeit,",
+    "*das ganze Leben?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Sophie am Mittwochabend. Sie ist vierzehn. Morgen ist Mathe-Schularbeit. Das Heft ist offen, aber sie rechnet nichts mehr. Mama will schon sagen: „Ist doch nur eine Schularbeit.“ Sie sagt es nicht. Merk dir das, das wird gleich wichtig.",
+  "block1": "Schau dir das als Knoten an. Ganz oben steht: meine Zukunft. Ganz unten: die Schularbeit morgen. Und die Angst zieht eine Linie direkt von unten nach oben. Ein Fehler morgen, und schon wackelt alles.",
+  "rehook1": "Weißt du, wie ich das nenne? Den Angst-Aufzug.",
+  "block2": "Er fährt in einem Satz von ganz unten nach ganz oben. Ohne Halt dazwischen. Darum hilft „nur eine Schularbeit“ nicht. Für Sophie hängt sie ja direkt an allem. Also fragt Mama: „Was hängt denn dazwischen?“",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "Über der Schularbeit hängt die Mathe-Note. Darunter auch Mitarbeit und Hausübungen. Über der Note das Zeugnis, mit vielen Fächern. Und erst darüber die Zukunft: mit Freunden, Volleyball und allem, was Sophie gut kann. Die Schularbeit zählt. Aber jetzt hängt sie da, wo sie hingehört. Sophie rechnet noch zwei Aufgaben. Dann sagt sie: „Okay. Es ist eine Schularbeit.“",
+  "closing": "Wann ist bei deinem Kind zuletzt der Angst-Aufzug gefahren?",
+  "cta": "Folg mir, wenn bei euch gerade Schularbeitszeit ist."
+ },
+ "question": [
+  "Wann ist bei deinem Kind zuletzt",
+  "der Angst-Aufzug gefahren?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn bei euch gerade",
+   "Schularbeitszeit ist"
+  ],
+  "button": "Folgen"
+ },
+ "hits": [
+  {
+   "at": "nur eine Schularbeit",
+   "x": 740,
+   "y": 850
+  },
+  {
+   "at": "Ganz oben steht",
+   "x": 540,
+   "y": 515
+  },
+  {
+   "at": "direkt von unten",
+   "x": 360,
+   "y": 712
+  },
+  {
+   "at": "wackelt alles",
+   "x": 540,
+   "y": 515
+  },
+  {
+   "at": "das nenne",
+   "x": 200,
+   "y": 640
+  },
+  {
+   "at": "denn dazwischen",
+   "x": 540,
+   "y": 712
+  },
+  {
+   "at": "Volleyball",
+   "x": 885,
+   "y": 650
+  },
+  {
+   "at": "wo sie hingehört",
+   "x": 540,
+   "y": 900
+  }
+ ],
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 140,
+     "y": 1190,
+     "w": 170,
+     "h": 160,
+     "night": true,
+     "keep": true
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 175,
+     "y": 1158,
+     "size": 40,
+     "keep": true
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 470,
+     "w": 560,
+     "h": 170,
+     "color": "#E3C29B",
+     "z": 3.5,
+     "keep": true
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 420,
+     "y": 1270,
+     "w": 170,
+     "h": 74,
+     "text": [
+      "Mathe"
+     ],
+     "size": 26,
+     "z": 4
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 560,
+     "y": 1282,
+     "size": 56,
+     "z": 4.5
+    },
+    {
+     "type": "figure",
+     "role": "teen",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "shirt": "#C9B6E4",
+     "pants": "#5B6E9C",
+     "id": "sophie",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "talk": [
+      [
+       "@-2.60",
+       "@-0.20"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "rechnet nichts mehr",
+       "mood": "sad"
+      },
+      {
+       "at": "Merk dir das",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#F2C6B4",
+     "pants": "#6B5B7B",
+     "id": "mama",
+     "x": 800,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Mama will schon",
+       "mood": "open"
+      },
+      {
+       "at": "Sie sagt es nicht",
+       "mood": "neutral"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Sie sagt es nicht",
+       "kind": "think",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "id": "angst",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 960,
+     "size": 100,
+     "color": "#B7B3C8",
+     "in": "always"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "sophie",
+     "text": "Wenn ich die verhaue, ist *alles* aus.",
+     "x": 480,
+     "y": 925,
+     "maxW": 360,
+     "size": 40,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_mi",
+     "type": "tag",
+     "text": "Mittwochabend",
+     "x": 540,
+     "y": 640,
+     "color": "plum",
+     "in": "Mittwochabend",
+     "out": "Sie ist vierzehn"
+    },
+    {
+     "id": "t_alter",
+     "type": "tag",
+     "text": "Sophie, vierzehn",
+     "x": 540,
+     "y": 640,
+     "color": "plum",
+     "in": "Sie ist vierzehn",
+     "out": "Morgen ist"
+    },
+    {
+     "id": "c_morgen",
+     "type": "card",
+     "lines": [
+      "morgen:",
+      "*Mathe-Schularbeit*"
+     ],
+     "x": 540,
+     "y": 650,
+     "size": 46,
+     "in": "Morgen ist",
+     "out": "Mama will schon"
+    },
+    {
+     "id": "q1",
+     "type": "icon",
+     "kind": "question",
+     "x": 500,
+     "y": 1170,
+     "size": 50,
+     "in": "nichts mehr",
+     "out": "Mama will schon"
+    },
+    {
+     "id": "q2",
+     "type": "icon",
+     "kind": "question",
+     "x": 570,
+     "y": 1140,
+     "size": 50,
+     "in": "nichts mehr+0.2",
+     "out": "Mama will schon"
+    },
+    {
+     "id": "q3",
+     "type": "icon",
+     "kind": "question",
+     "x": 640,
+     "y": 1170,
+     "size": 50,
+     "in": "nichts mehr+0.4",
+     "out": "Mama will schon"
+    },
+    {
+     "id": "th_nur",
+     "type": "thought",
+     "from": "mama",
+     "text": "Ist doch *nur* eine Schularbeit.",
+     "x": 740,
+     "y": 850,
+     "maxW": 330,
+     "size": 36,
+     "in": "Mama will schon sagen",
+     "out": "Merk dir das"
+    },
+    {
+     "id": "x_nur",
+     "type": "icon",
+     "kind": "cross",
+     "x": 920,
+     "y": 790,
+     "size": 64,
+     "in": "Sie sagt es nicht",
+     "out": "Merk dir das"
+    },
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "gleich wichtig",
+     "x": 540,
+     "y": 700,
+     "color": "rose",
+     "in": "Merk dir das"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als Knoten",
+   "chord": "Em",
+   "elements": [
+    {
+     "type": "figure",
+     "role": "teen",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "shirt": "#C9B6E4",
+     "pants": "#5B6E9C",
+     "id": "sophie",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "direkt von unten",
+       "mood": "worried"
+      },
+      {
+       "at": "wackelt alles",
+       "mood": "scared"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#F2C6B4",
+     "pants": "#6B5B7B",
+     "id": "mama",
+     "x": 800,
+     "look": "left",
+     "mood": "neutral"
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 420,
+     "y": 1270,
+     "w": 170,
+     "h": 74,
+     "text": [
+      "Mathe"
+     ],
+     "size": 26,
+     "z": 4
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 560,
+     "y": 1282,
+     "size": 56,
+     "z": 4.5
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 515,
+     "w": 380,
+     "h": 96,
+     "label": "meine Zukunft",
+     "size": 44,
+     "color": "idea",
+     "icon": "star",
+     "in": "Ganz oben steht",
+     "states": [
+      {
+       "at": "Ganz oben steht",
+       "state": "glow"
+      },
+      {
+       "at": "Ganz unten",
+       "state": "normal"
+      },
+      {
+       "at": "wackelt alles",
+       "state": "shake"
+      }
+     ]
+    },
+    {
+     "id": "n_test",
+     "type": "node",
+     "x": 540,
+     "y": 900,
+     "w": 330,
+     "h": 84,
+     "label": "Schularbeit",
+     "sub": "morgen",
+     "size": 40,
+     "color": "kids",
+     "icon": "pencil",
+     "in": "Ganz unten",
+     "states": [
+      {
+       "at": "Ganz unten",
+       "state": "glow"
+      },
+      {
+       "at": "direkt von unten",
+       "state": "normal"
+      },
+      {
+       "at": "Ein Fehler",
+       "state": "shake"
+      }
+     ]
+    },
+    {
+     "id": "aufzug",
+     "type": "link",
+     "from": "n_test",
+     "to": "n_top",
+     "style": "red",
+     "bend": -380,
+     "in": "direkt von unten"
+    },
+    {
+     "id": "angst",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 960,
+     "size": 100,
+     "color": "#B7B3C8",
+     "moves": [
+      {
+       "at": "Und die Angst",
+       "x": 330,
+       "y": 880,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "st_aufzug",
+     "type": "stamp",
+     "text": "Angst-Aufzug",
+     "x": 200,
+     "y": 640,
+     "rot": -0.09,
+     "size": 46,
+     "in": "end:wie ich das nenne+0.25"
+    }
+   ]
+  },
+  {
+   "at": "Er fährt in einem Satz",
+   "chord": "Bm",
+   "elements": [
+    {
+     "type": "figure",
+     "role": "teen",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "shirt": "#C9B6E4",
+     "pants": "#5B6E9C",
+     "id": "sophie",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "moods": [
+      {
+       "at": "Also fragt Mama",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#F2C6B4",
+     "pants": "#6B5B7B",
+     "id": "mama",
+     "x": 800,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Also fragt Mama",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Was hängt denn",
+       "end:denn dazwischen"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Was hängt denn",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 420,
+     "y": 1270,
+     "w": 170,
+     "h": 74,
+     "text": [
+      "Mathe"
+     ],
+     "size": 26,
+     "z": 4
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 560,
+     "y": 1282,
+     "size": 56,
+     "z": 4.5
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 515,
+     "w": 380,
+     "h": 96,
+     "label": "meine Zukunft",
+     "size": 44,
+     "color": "idea",
+     "icon": "star",
+     "states": [
+      {
+       "at": "direkt an allem",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "n_test",
+     "type": "node",
+     "x": 540,
+     "y": 900,
+     "w": 330,
+     "h": 84,
+     "label": "Schularbeit",
+     "sub": "morgen",
+     "size": 40,
+     "color": "kids",
+     "icon": "pencil",
+     "states": [
+      {
+       "at": "direkt an allem",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "aufzug",
+     "type": "link",
+     "from": "n_test",
+     "to": "n_top",
+     "style": "red",
+     "bend": -380
+    },
+    {
+     "id": "angst",
+     "type": "icon",
+     "kind": "rain",
+     "x": 330,
+     "y": 880,
+     "size": 100,
+     "color": "#B7B3C8",
+     "moves": [
+      {
+       "at": "Er fährt",
+       "x": 380,
+       "y": 800,
+       "dur": 0.35
+      },
+      {
+       "at": "nach ganz oben",
+       "x": 430,
+       "y": 612,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "id": "st_aufzug",
+     "type": "stamp",
+     "text": "Angst-Aufzug",
+     "x": 200,
+     "y": 640,
+     "rot": -0.09,
+     "size": 46
+    },
+    {
+     "id": "t_halt",
+     "type": "tag",
+     "text": "ohne Halt",
+     "x": 540,
+     "y": 712,
+     "color": "rose",
+     "in": "Ohne Halt",
+     "out": "Darum hilft"
+    },
+    {
+     "id": "st_nur",
+     "type": "stamp",
+     "text": "nur eine Schularbeit?",
+     "x": 790,
+     "y": 650,
+     "rot": 0.06,
+     "size": 38,
+     "in": "Darum hilft",
+     "out": "Also fragt"
+    },
+    {
+     "id": "x_nur2",
+     "type": "icon",
+     "kind": "cross",
+     "x": 950,
+     "y": 590,
+     "size": 60,
+     "in": "Darum hilft+0.5",
+     "out": "Also fragt"
+    },
+    {
+     "id": "b_mama",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Was hängt denn *dazwischen*?",
+     "x": 800,
+     "y": 735,
+     "maxW": 300,
+     "size": 38,
+     "in": "Was hängt denn-0.1"
+    },
+    {
+     "id": "q_mid",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 712,
+     "size": 80,
+     "in": "denn dazwischen"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "type": "figure",
+     "role": "teen",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "shirt": "#C9B6E4",
+     "pants": "#5B6E9C",
+     "id": "sophie",
+     "x": 330,
+     "look": "right",
+     "mood": "open",
+     "moods": [
+      {
+       "at": "Freunden",
+       "mood": "smile"
+      },
+      {
+       "at": "Schularbeit zählt",
+       "mood": "neutral"
+      },
+      {
+       "at": "wo sie hingehört",
+       "mood": "smile"
+      },
+      {
+       "at": "Dann sagt sie",
+       "mood": "grin"
+      }
+     ],
+     "talk": [
+      [
+       "end:Dann sagt sie+0.1",
+       "end:ist eine Schularbeit"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#F2C6B4",
+     "pants": "#6B5B7B",
+     "id": "mama",
+     "x": 800,
+     "look": "left",
+     "mood": "smile",
+     "moods": [
+      {
+       "at": "Dann sagt sie",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 420,
+     "y": 1270,
+     "w": 170,
+     "h": 74,
+     "text": [
+      "Mathe"
+     ],
+     "size": 26,
+     "z": 4
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 560,
+     "y": 1282,
+     "size": 56,
+     "z": 4.5,
+     "moves": [
+      {
+       "at": "rechnet noch+0.1",
+       "x": 600,
+       "y": 1282,
+       "dur": 0.35
+      },
+      {
+       "at": "rechnet noch+0.5",
+       "x": 560,
+       "y": 1282,
+       "dur": 0.35
+      },
+      {
+       "at": "rechnet noch+0.9",
+       "x": 600,
+       "y": 1282,
+       "dur": 0.35
+      },
+      {
+       "at": "rechnet noch+1.3",
+       "x": 560,
+       "y": 1282,
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "aufzug",
+     "type": "link",
+     "from": "n_test",
+     "to": "n_top",
+     "style": "red",
+     "bend": -380,
+     "out": "hängt die+0.2"
+    },
+    {
+     "id": "st_aufzug",
+     "type": "stamp",
+     "text": "Angst-Aufzug",
+     "x": 200,
+     "y": 640,
+     "rot": -0.09,
+     "size": 46,
+     "out": "hängt die+0.2"
+    },
+    {
+     "id": "mag",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 540,
+     "y": 712,
+     "size": 80,
+     "in": "Ich zeig dir+0.3",
+     "out": "Über der Schularbeit"
+    },
+    {
+     "id": "n_note",
+     "type": "node",
+     "x": 540,
+     "y": 775,
+     "w": 300,
+     "h": 76,
+     "label": "Mathe-Note",
+     "size": 38,
+     "color": "fresh",
+     "in": "hängt die+0.2",
+     "states": [
+      {
+       "at": "hängt die+0.2",
+       "state": "glow"
+      },
+      {
+       "at": "Mitarbeit",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l_note_test",
+     "type": "link",
+     "from": "n_note",
+     "to": "n_test",
+     "style": "gold",
+     "in": "hängt die+0.2"
+    },
+    {
+     "id": "n_mit",
+     "type": "node",
+     "x": 195,
+     "y": 900,
+     "w": 270,
+     "h": 72,
+     "label": "Mitarbeit",
+     "size": 34,
+     "color": "ice",
+     "in": "Mitarbeit"
+    },
+    {
+     "id": "l_note_mit",
+     "type": "link",
+     "from": "n_note",
+     "to": "n_mit",
+     "style": "line",
+     "in": "Mitarbeit"
+    },
+    {
+     "id": "n_hue",
+     "type": "node",
+     "x": 885,
+     "y": 900,
+     "w": 270,
+     "h": 72,
+     "label": "Hausübungen",
+     "size": 34,
+     "color": "ice",
+     "in": "Hausübungen"
+    },
+    {
+     "id": "l_note_hue",
+     "type": "link",
+     "from": "n_note",
+     "to": "n_hue",
+     "style": "line",
+     "in": "Hausübungen"
+    },
+    {
+     "id": "n_zeug",
+     "type": "node",
+     "x": 540,
+     "y": 650,
+     "w": 300,
+     "h": 76,
+     "label": "Zeugnis",
+     "size": 38,
+     "color": "baby",
+     "in": "das Zeugnis",
+     "states": [
+      {
+       "at": "das Zeugnis",
+       "state": "glow"
+      },
+      {
+       "at": "vielen Fächern",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l_zeug_note",
+     "type": "link",
+     "from": "n_zeug",
+     "to": "n_note",
+     "style": "gold",
+     "in": "das Zeugnis"
+    },
+    {
+     "id": "n_de",
+     "type": "node",
+     "x": 195,
+     "y": 775,
+     "w": 270,
+     "h": 72,
+     "label": "Deutsch",
+     "size": 34,
+     "color": "paper",
+     "in": "vielen Fächern"
+    },
+    {
+     "id": "l_zeug_de",
+     "type": "link",
+     "from": "n_zeug",
+     "to": "n_de",
+     "style": "line",
+     "in": "vielen Fächern"
+    },
+    {
+     "id": "n_en",
+     "type": "node",
+     "x": 885,
+     "y": 775,
+     "w": 270,
+     "h": 72,
+     "label": "Englisch",
+     "size": 34,
+     "color": "paper",
+     "in": "vielen Fächern+0.3"
+    },
+    {
+     "id": "l_zeug_en",
+     "type": "link",
+     "from": "n_zeug",
+     "to": "n_en",
+     "style": "line",
+     "in": "vielen Fächern+0.3"
+    },
+    {
+     "id": "l_top_zeug",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_zeug",
+     "style": "gold",
+     "in": "erst darüber"
+    },
+    {
+     "id": "n_fr",
+     "type": "node",
+     "x": 195,
+     "y": 650,
+     "w": 270,
+     "h": 72,
+     "label": "Freunde",
+     "size": 34,
+     "color": "people",
+     "in": "Freunden"
+    },
+    {
+     "id": "l_top_fr",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_fr",
+     "style": "line",
+     "in": "Freunden"
+    },
+    {
+     "id": "n_vb",
+     "type": "node",
+     "x": 885,
+     "y": 650,
+     "w": 270,
+     "h": 72,
+     "label": "Volleyball",
+     "size": 34,
+     "color": "food",
+     "in": "Volleyball"
+    },
+    {
+     "id": "l_top_vb",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_vb",
+     "style": "line",
+     "in": "Volleyball"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 515,
+     "w": 380,
+     "h": 96,
+     "label": "meine Zukunft",
+     "size": 44,
+     "color": "idea",
+     "icon": "star",
+     "states": [
+      {
+       "at": "Ich zeig dir",
+       "state": "normal"
+      },
+      {
+       "at": "erst darüber",
+       "state": "glow"
+      },
+      {
+       "at": "gut kann",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "n_test",
+     "type": "node",
+     "x": 540,
+     "y": 900,
+     "w": 330,
+     "h": 84,
+     "label": "Schularbeit",
+     "sub": "morgen",
+     "size": 40,
+     "color": "kids",
+     "icon": "pencil",
+     "states": [
+      {
+       "at": "Ich zeig dir",
+       "state": "normal"
+      },
+      {
+       "at": "Schularbeit zählt",
+       "state": "glow+check"
+      },
+      {
+       "at": "wo sie hingehört",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "angst",
+     "type": "icon",
+     "kind": "rain",
+     "x": 430,
+     "y": 612,
+     "size": 100,
+     "color": "#B7B3C8",
+     "moves": [
+      {
+       "at": "Über der Schularbeit",
+       "x": 220,
+       "y": 1000,
+       "dur": 0.9
+      }
+     ],
+     "out": "wo sie hingehört"
+    },
+    {
+     "id": "angst_k",
+     "type": "icon",
+     "kind": "rain",
+     "x": 225,
+     "y": 1000,
+     "size": 48,
+     "color": "#B7B3C8",
+     "in": "wo sie hingehört",
+     "enter": "pop"
+    },
+    {
+     "id": "ok1",
+     "type": "icon",
+     "kind": "check",
+     "x": 500,
+     "y": 1175,
+     "size": 46,
+     "in": "rechnet noch+0.7",
+     "out": "Dann sagt sie"
+    },
+    {
+     "id": "ok2",
+     "type": "icon",
+     "kind": "check",
+     "x": 570,
+     "y": 1150,
+     "size": 46,
+     "in": "rechnet noch+1.4",
+     "out": "Dann sagt sie"
+    },
+    {
+     "id": "b_ok",
+     "type": "bubble",
+     "from": "sophie",
+     "text": "Okay. Es ist *eine* Schularbeit.",
+     "x": 560,
+     "y": 1012,
+     "maxW": 280,
+     "size": 36,
+     "in": "end:Dann sagt sie"
+    }
+   ]
+  }
+ ]
+}

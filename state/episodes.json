@@ -2,6 +2,147 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-04",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-04-morgen-wenn-ich-die-verhaue-ist-alles-aus",
+   "slug": "wenn-ich-die-verhaue-ist-alles-aus",
+   "titel": "Wenn ich die verhaue, ist alles aus!",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Prüfungsangst vor einer Schularbeit (Jugendliche): Ganz oben steht „meine Zukunft“, ganz unten „die Schularbeit morgen“, und die Angst zieht eine Linie direkt von unten nach oben, ohne Halt dazwischen (der Angst-Aufzug: ein Fehler morgen, und schon wackelt alles). „Ist doch nur eine Schularbeit“ will die Linie nur durchschneiden; das Kind sieht nichts dazwischen und hört: Deine Angst ist übertrieben. Was hilft, ist die Frage „Was hängt denn dazwischen?“: die Mathe-Note (mit Mitarbeit und Hausübungen), das Zeugnis (mit vielen Fächern), erst darüber die Zukunft (Freunde, Volleyball). Die Schularbeit zählt, hängt aber wieder da, wo sie hingehört. Sophie, vierzehn, Mama, Mittwochabend am Schreibtisch; offen bleibt ehrlich, welche Note es wird.",
+   "reihe": "Sophie und die Schularbeit (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Kinderzitat",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn bei euch gerade Schularbeitszeit ist.",
+   "hooks": {
+    "a": "„Wenn ich die verhaue, ist alles aus.“"
+   },
+   "dauer": {
+    "a": 83.7
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/lQIaiO4qOidRj4ceuqx1",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 4.120 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Engine unverändert.",
+   "fertig_am": "2026-12-04 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-04 11:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/eN6frMWbXF.mp4",
+    "antwort": [
+     {
+      "postId": "cmx8gnp3u00aclw087e2iu5ab",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmx8gnp4700adlw082h2oeb93",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmx8gnp4i00aelw08m9y00k58",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-04",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-04-morgen-sophie-haengt-die-schularbeit-tiefer",
+   "slug": "sophie-haengt-die-schularbeit-tiefer",
+   "titel": "Sophie hängt die Schularbeit tiefer",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Prüfungsangst vor einer Schularbeit (Jugendliche): Ganz oben steht „meine Zukunft“, ganz unten „die Schularbeit morgen“, und die Angst zieht eine Linie direkt von unten nach oben, ohne Halt dazwischen (der Angst-Aufzug: ein Fehler morgen, und schon wackelt alles). „Ist doch nur eine Schularbeit“ will die Linie nur durchschneiden; das Kind sieht nichts dazwischen und hört: Deine Angst ist übertrieben. Was hilft, ist die Frage „Was hängt denn dazwischen?“: die Mathe-Note (mit Mitarbeit und Hausübungen), das Zeugnis (mit vielen Fächern), erst darüber die Zukunft (Freunde, Volleyball). Die Schularbeit zählt, hängt aber wieder da, wo sie hingehört. Sophie, vierzehn, Mama, Mittwochabend am Schreibtisch; offen bleibt ehrlich, welche Note es wird.",
+   "reihe": "Sophie und die Schularbeit (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Ergebnis zuerst",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn du deinem Kind lieber Stockwerke baust.",
+   "hooks": {
+    "b": "Sophie hängt ihre Schularbeit zwei Stockwerke tiefer."
+   },
+   "dauer": {
+    "b": 84.3
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/lQIaiO4qOidRj4ceuqx1",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 4.120 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Engine unverändert.",
+   "fertig_am": "2026-12-04 morgen",
+   "postiz": {
+    "typ": "entwurf",
+    "zeit": "2026-12-04 11:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/r70wvSC4kr.mp4",
+    "antwort": [
+     {
+      "postId": "cmx8gnuyt00ailw08h9ywtq2f",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmx8gnuz400ajlw083ir18mpa",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmx8gnuze00aklw08arx2d484",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-04",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-04-morgen-ist-doch-nur-eine-schularbeit",
+   "slug": "ist-doch-nur-eine-schularbeit",
+   "titel": "„Ist doch nur eine Schularbeit!“",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Prüfungsangst vor einer Schularbeit (Jugendliche): Ganz oben steht „meine Zukunft“, ganz unten „die Schularbeit morgen“, und die Angst zieht eine Linie direkt von unten nach oben, ohne Halt dazwischen (der Angst-Aufzug: ein Fehler morgen, und schon wackelt alles). „Ist doch nur eine Schularbeit“ will die Linie nur durchschneiden; das Kind sieht nichts dazwischen und hört: Deine Angst ist übertrieben. Was hilft, ist die Frage „Was hängt denn dazwischen?“: die Mathe-Note (mit Mitarbeit und Hausübungen), das Zeugnis (mit vielen Fächern), erst darüber die Zukunft (Freunde, Volleyball). Die Schularbeit zählt, hängt aber wieder da, wo sie hingehört. Sophie, vierzehn, Mama, Mittwochabend am Schreibtisch; offen bleibt ehrlich, welche Note es wird.",
+   "reihe": "Sophie und die Schularbeit (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Du-Fehler",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn du Angst lieber einordnest als kleinredest.",
+   "hooks": {
+    "c": "„Ist doch nur eine Schularbeit!“ hilft deinem Kind nicht."
+   },
+   "dauer": {
+    "c": 90.8
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/lQIaiO4qOidRj4ceuqx1",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 4.120 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Engine unverändert.",
+   "fertig_am": "2026-12-04 morgen",
+   "postiz": {
+    "typ": "entwurf",
+    "zeit": "2026-12-04 11:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/iX9zg9k0IP.mp4",
+    "antwort": [
+     {
+      "postId": "cmx8gnypu00anlw08410akzl2",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmx8gnyq300aolw08gc7p68su",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmx8gnyqb00aplw08s0j4ydsf",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-03",
    "slot": "abend",
    "ordner": "episodes/2026-12-03-abend-da-kenn-ich-doch-niemanden",
