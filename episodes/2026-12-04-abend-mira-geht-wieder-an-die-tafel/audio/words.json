@@ -1,0 +1,1312 @@
+{
+"words": [
+{
+"text": "[warmly]",
+"start": 0.0,
+"end": 0.067,
+"type": "word"
+},
+{
+"text": "Donnerstag,",
+"start": 0.08,
+"end": 1.04,
+"type": "word"
+},
+{
+"text": "Mathe.",
+"start": 1.12,
+"end": 2.0,
+"type": "word"
+},
+{
+"text": "Mira",
+"start": 2.08,
+"end": 2.32,
+"type": "word"
+},
+{
+"text": "zeigt",
+"start": 2.4,
+"end": 2.64,
+"type": "word"
+},
+{
+"text": "auf",
+"start": 2.72,
+"end": 3.04,
+"type": "word"
+},
+{
+"text": "und",
+"start": 3.12,
+"end": 3.2,
+"type": "word"
+},
+{
+"text": "rechnet",
+"start": 3.24,
+"end": 3.6,
+"type": "word"
+},
+{
+"text": "vorne",
+"start": 3.68,
+"end": 3.84,
+"type": "word"
+},
+{
+"text": "an",
+"start": 3.88,
+"end": 3.92,
+"type": "word"
+},
+{
+"text": "der",
+"start": 4.0,
+"end": 4.08,
+"type": "word"
+},
+{
+"text": "Tafel.",
+"start": 4.16,
+"end": 4.96,
+"type": "word"
+},
+{
+"text": "Sie",
+"start": 5.04,
+"end": 5.12,
+"type": "word"
+},
+{
+"text": "ist",
+"start": 5.24,
+"end": 5.36,
+"type": "word"
+},
+{
+"text": "elf.",
+"start": 5.52,
+"end": 6.16,
+"type": "word"
+},
+{
+"text": "Zwei",
+"start": 6.213,
+"end": 6.32,
+"type": "word"
+},
+{
+"text": "Tage",
+"start": 6.4,
+"end": 6.72,
+"type": "word"
+},
+{
+"text": "vorher",
+"start": 6.84,
+"end": 7.12,
+"type": "word"
+},
+{
+"text": "wollte",
+"start": 7.2,
+"end": 7.44,
+"type": "word"
+},
+{
+"text": "sie",
+"start": 7.52,
+"end": 7.6,
+"type": "word"
+},
+{
+"text": "da",
+"start": 7.72,
+"end": 7.84,
+"type": "word"
+},
+{
+"text": "nie",
+"start": 7.96,
+"end": 8.08,
+"type": "word"
+},
+{
+"text": "wieder",
+"start": 8.16,
+"end": 8.32,
+"type": "word"
+},
+{
+"text": "hin.",
+"start": 8.44,
+"end": 9.04,
+"type": "word"
+},
+{
+"text": "Das",
+"start": 9.12,
+"end": 9.2,
+"type": "word"
+},
+{
+"text": "ergibt",
+"start": 9.28,
+"end": 9.44,
+"type": "word"
+},
+{
+"text": "gleich",
+"start": 9.52,
+"end": 9.68,
+"type": "word"
+},
+{
+"text": "Sinn,",
+"start": 9.76,
+"end": 9.947,
+"type": "word"
+},
+{
+"text": "wenn",
+"start": 9.973,
+"end": 10.08,
+"type": "word"
+},
+{
+"text": "du",
+"start": 10.12,
+"end": 10.16,
+"type": "word"
+},
+{
+"text": "den",
+"start": 10.24,
+"end": 10.32,
+"type": "word"
+},
+{
+"text": "Rest",
+"start": 10.4,
+"end": 10.64,
+"type": "word"
+},
+{
+"text": "siehst.",
+"start": 10.68,
+"end": 10.987,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 11.013,
+"end": 12.16,
+"type": "word"
+},
+{
+"text": "Am",
+"start": 12.24,
+"end": 12.32,
+"type": "word"
+},
+{
+"text": "Dienstag",
+"start": 12.4,
+"end": 12.8,
+"type": "word"
+},
+{
+"text": "stand",
+"start": 12.92,
+"end": 13.04,
+"type": "word"
+},
+{
+"text": "sie",
+"start": 13.12,
+"end": 13.2,
+"type": "word"
+},
+{
+"text": "auch",
+"start": 13.28,
+"end": 13.44,
+"type": "word"
+},
+{
+"text": "da:",
+"start": 13.52,
+"end": 14.08,
+"type": "word"
+},
+{
+"text": "sieben",
+"start": 14.16,
+"end": 14.32,
+"type": "word"
+},
+{
+"text": "mal",
+"start": 14.4,
+"end": 14.64,
+"type": "word"
+},
+{
+"text": "acht.",
+"start": 14.8,
+"end": 15.36,
+"type": "word"
+},
+{
+"text": "Ihr",
+"start": 15.413,
+"end": 15.52,
+"type": "word"
+},
+{
+"text": "Kopf",
+"start": 15.573,
+"end": 15.76,
+"type": "word"
+},
+{
+"text": "war",
+"start": 15.84,
+"end": 15.92,
+"type": "word"
+},
+{
+"text": "leer,",
+"start": 16.0,
+"end": 16.4,
+"type": "word"
+},
+{
+"text": "sie",
+"start": 16.48,
+"end": 16.56,
+"type": "word"
+},
+{
+"text": "schrieb",
+"start": 16.64,
+"end": 16.88,
+"type": "word"
+},
+{
+"text": "vierundfünfzig.",
+"start": 17.12,
+"end": 18.4,
+"type": "word"
+},
+{
+"text": "Zwei",
+"start": 18.44,
+"end": 18.64,
+"type": "word"
+},
+{
+"text": "aus",
+"start": 18.72,
+"end": 18.8,
+"type": "word"
+},
+{
+"text": "der",
+"start": 18.84,
+"end": 18.88,
+"type": "word"
+},
+{
+"text": "letzten",
+"start": 18.96,
+"end": 19.2,
+"type": "word"
+},
+{
+"text": "Reihe",
+"start": 19.28,
+"end": 19.52,
+"type": "word"
+},
+{
+"text": "haben",
+"start": 19.6,
+"end": 19.76,
+"type": "word"
+},
+{
+"text": "gekichert.",
+"start": 19.84,
+"end": 20.72,
+"type": "word"
+},
+{
+"text": "Am",
+"start": 20.8,
+"end": 20.88,
+"type": "word"
+},
+{
+"text": "Abend",
+"start": 20.96,
+"end": 21.2,
+"type": "word"
+},
+{
+"text": "sagt",
+"start": 21.24,
+"end": 21.44,
+"type": "word"
+},
+{
+"text": "sie:",
+"start": 21.52,
+"end": 21.68,
+"type": "word"
+},
+{
+"text": "„Morgen",
+"start": 22.16,
+"end": 22.4,
+"type": "word"
+},
+{
+"text": "schauen",
+"start": 22.48,
+"end": 22.64,
+"type": "word"
+},
+{
+"text": "mich",
+"start": 22.72,
+"end": 22.88,
+"type": "word"
+},
+{
+"text": "alle",
+"start": 22.96,
+"end": 23.12,
+"type": "word"
+},
+{
+"text": "an.“",
+"start": 23.2,
+"end": 23.44,
+"type": "word"
+},
+{
+"text": "Schau",
+"start": 24.08,
+"end": 24.2,
+"type": "word"
+},
+{
+"text": "dir",
+"start": 24.24,
+"end": 24.32,
+"type": "word"
+},
+{
+"text": "das",
+"start": 24.4,
+"end": 24.48,
+"type": "word"
+},
+{
+"text": "als",
+"start": 24.56,
+"end": 24.64,
+"type": "word"
+},
+{
+"text": "Knoten",
+"start": 24.72,
+"end": 25.04,
+"type": "word"
+},
+{
+"text": "an.",
+"start": 25.12,
+"end": 25.48,
+"type": "word"
+},
+{
+"text": "Unten",
+"start": 25.68,
+"end": 25.92,
+"type": "word"
+},
+{
+"text": "liegt:",
+"start": 26.0,
+"end": 26.64,
+"type": "word"
+},
+{
+"text": "einmal",
+"start": 26.76,
+"end": 27.04,
+"type": "word"
+},
+{
+"text": "verrechnet.",
+"start": 27.12,
+"end": 27.76,
+"type": "word"
+},
+{
+"text": "Oben",
+"start": 28.08,
+"end": 28.32,
+"type": "word"
+},
+{
+"text": "steht",
+"start": 28.4,
+"end": 28.56,
+"type": "word"
+},
+{
+"text": "jetzt:",
+"start": 28.64,
+"end": 28.96,
+"type": "word"
+},
+{
+"text": "Ich",
+"start": 29.28,
+"end": 29.44,
+"type": "word"
+},
+{
+"text": "bin",
+"start": 29.56,
+"end": 29.68,
+"type": "word"
+},
+{
+"text": "peinlich.",
+"start": 29.76,
+"end": 30.32,
+"type": "word"
+},
+{
+"text": "Und",
+"start": 30.64,
+"end": 30.8,
+"type": "word"
+},
+{
+"text": "Mira",
+"start": 30.84,
+"end": 31.12,
+"type": "word"
+},
+{
+"text": "glaubt:",
+"start": 31.16,
+"end": 31.52,
+"type": "word"
+},
+{
+"text": "In",
+"start": 31.84,
+"end": 32.0,
+"type": "word"
+},
+{
+"text": "jedem",
+"start": 32.08,
+"end": 32.32,
+"type": "word"
+},
+{
+"text": "Kopf",
+"start": 32.4,
+"end": 32.64,
+"type": "word"
+},
+{
+"text": "in",
+"start": 32.68,
+"end": 32.72,
+"type": "word"
+},
+{
+"text": "der",
+"start": 32.76,
+"end": 32.8,
+"type": "word"
+},
+{
+"text": "Klasse",
+"start": 32.88,
+"end": 33.2,
+"type": "word"
+},
+{
+"text": "steht",
+"start": 33.28,
+"end": 33.44,
+"type": "word"
+},
+{
+"text": "dasselbe.",
+"start": 33.547,
+"end": 34.0,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 34.24,
+"end": 34.96,
+"type": "word"
+},
+{
+"text": "Weißt",
+"start": 35.0,
+"end": 35.2,
+"type": "word"
+},
+{
+"text": "du,",
+"start": 35.24,
+"end": 35.307,
+"type": "word"
+},
+{
+"text": "wie",
+"start": 35.333,
+"end": 35.36,
+"type": "word"
+},
+{
+"text": "man",
+"start": 35.44,
+"end": 35.52,
+"type": "word"
+},
+{
+"text": "das",
+"start": 35.6,
+"end": 35.68,
+"type": "word"
+},
+{
+"text": "nennt?",
+"start": 35.76,
+"end": 36.027,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 36.053,
+"end": 37.04,
+"type": "word"
+},
+{
+"text": "Den",
+"start": 37.12,
+"end": 37.2,
+"type": "word"
+},
+{
+"text": "Scheinwerfer-Effekt.",
+"start": 37.28,
+"end": 38.52,
+"type": "word"
+},
+{
+"text": "Man",
+"start": 38.72,
+"end": 38.8,
+"type": "word"
+},
+{
+"text": "glaubt,",
+"start": 38.88,
+"end": 39.36,
+"type": "word"
+},
+{
+"text": "alle",
+"start": 39.48,
+"end": 39.6,
+"type": "word"
+},
+{
+"text": "Scheinwerfer",
+"start": 39.68,
+"end": 40.24,
+"type": "word"
+},
+{
+"text": "zeigen",
+"start": 40.4,
+"end": 40.56,
+"type": "word"
+},
+{
+"text": "auf",
+"start": 40.64,
+"end": 40.72,
+"type": "word"
+},
+{
+"text": "einen.",
+"start": 40.8,
+"end": 41.12,
+"type": "word"
+},
+{
+"text": "Papa",
+"start": 41.76,
+"end": 42.08,
+"type": "word"
+},
+{
+"text": "redet",
+"start": 42.16,
+"end": 42.32,
+"type": "word"
+},
+{
+"text": "die",
+"start": 42.4,
+"end": 42.48,
+"type": "word"
+},
+{
+"text": "Panne",
+"start": 42.52,
+"end": 42.72,
+"type": "word"
+},
+{
+"text": "nicht",
+"start": 42.76,
+"end": 42.96,
+"type": "word"
+},
+{
+"text": "weg.",
+"start": 43.08,
+"end": 43.28,
+"type": "word"
+},
+{
+"text": "Er",
+"start": 43.52,
+"end": 43.6,
+"type": "word"
+},
+{
+"text": "fragt:",
+"start": 43.68,
+"end": 44.2,
+"type": "word"
+},
+{
+"text": "„Wer",
+"start": 44.4,
+"end": 44.56,
+"type": "word"
+},
+{
+"text": "hat",
+"start": 44.64,
+"end": 44.72,
+"type": "word"
+},
+{
+"text": "sich",
+"start": 44.773,
+"end": 44.88,
+"type": "word"
+},
+{
+"text": "letzte",
+"start": 44.96,
+"end": 45.12,
+"type": "word"
+},
+{
+"text": "Woche",
+"start": 45.2,
+"end": 45.44,
+"type": "word"
+},
+{
+"text": "an",
+"start": 45.48,
+"end": 45.52,
+"type": "word"
+},
+{
+"text": "der",
+"start": 45.56,
+"end": 45.6,
+"type": "word"
+},
+{
+"text": "Tafel",
+"start": 45.68,
+"end": 46.0,
+"type": "word"
+},
+{
+"text": "verrechnet?“",
+"start": 46.08,
+"end": 46.64,
+"type": "word"
+},
+{
+"text": "Mira",
+"start": 47.12,
+"end": 47.44,
+"type": "word"
+},
+{
+"text": "überlegt",
+"start": 47.56,
+"end": 47.84,
+"type": "word"
+},
+{
+"text": "lange.",
+"start": 47.92,
+"end": 48.24,
+"type": "word"
+},
+{
+"text": "„Keine",
+"start": 48.72,
+"end": 49.04,
+"type": "word"
+},
+{
+"text": "Ahnung.“",
+"start": 49.12,
+"end": 49.52,
+"type": "word"
+},
+{
+"text": "Die",
+"start": 49.92,
+"end": 50.0,
+"type": "word"
+},
+{
+"text": "Pannen",
+"start": 50.08,
+"end": 50.32,
+"type": "word"
+},
+{
+"text": "der",
+"start": 50.4,
+"end": 50.48,
+"type": "word"
+},
+{
+"text": "anderen",
+"start": 50.64,
+"end": 50.96,
+"type": "word"
+},
+{
+"text": "liegen",
+"start": 51.04,
+"end": 51.2,
+"type": "word"
+},
+{
+"text": "bei",
+"start": 51.28,
+"end": 51.36,
+"type": "word"
+},
+{
+"text": "ihr",
+"start": 51.44,
+"end": 51.6,
+"type": "word"
+},
+{
+"text": "ganz",
+"start": 51.68,
+"end": 51.92,
+"type": "word"
+},
+{
+"text": "unten.",
+"start": 52.0,
+"end": 52.8,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 53.28,
+"end": 53.376,
+"type": "word"
+},
+{
+"text": "Und",
+"start": 53.408,
+"end": 53.44,
+"type": "word"
+},
+{
+"text": "jetzt",
+"start": 53.52,
+"end": 53.68,
+"type": "word"
+},
+{
+"text": "vergleich",
+"start": 53.76,
+"end": 54.08,
+"type": "word"
+},
+{
+"text": "das",
+"start": 54.16,
+"end": 54.32,
+"type": "word"
+},
+{
+"text": "mal",
+"start": 54.4,
+"end": 54.48,
+"type": "word"
+},
+{
+"text": "mit",
+"start": 54.56,
+"end": 54.64,
+"type": "word"
+},
+{
+"text": "Valentin,",
+"start": 54.72,
+"end": 55.28,
+"type": "word"
+},
+{
+"text": "ihrem",
+"start": 55.32,
+"end": 55.52,
+"type": "word"
+},
+{
+"text": "Sitznachbarn.",
+"start": 55.56,
+"end": 56.72,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 57.2,
+"end": 57.296,
+"type": "word"
+},
+{
+"text": "Bei",
+"start": 57.328,
+"end": 57.36,
+"type": "word"
+},
+{
+"text": "ihm",
+"start": 57.44,
+"end": 57.6,
+"type": "word"
+},
+{
+"text": "steht",
+"start": 57.68,
+"end": 57.92,
+"type": "word"
+},
+{
+"text": "oben",
+"start": 58.0,
+"end": 58.16,
+"type": "word"
+},
+{
+"text": "sein",
+"start": 58.24,
+"end": 58.4,
+"type": "word"
+},
+{
+"text": "Fußballspiel.",
+"start": 58.48,
+"end": 59.44,
+"type": "word"
+},
+{
+"text": "Darunter:",
+"start": 59.56,
+"end": 60.0,
+"type": "word"
+},
+{
+"text": "Komm",
+"start": 60.4,
+"end": 60.56,
+"type": "word"
+},
+{
+"text": "ich",
+"start": 60.6,
+"end": 60.64,
+"type": "word"
+},
+{
+"text": "heute",
+"start": 60.68,
+"end": 60.88,
+"type": "word"
+},
+{
+"text": "dran?",
+"start": 60.96,
+"end": 61.6,
+"type": "word"
+},
+{
+"text": "Und",
+"start": 61.72,
+"end": 61.84,
+"type": "word"
+},
+{
+"text": "ganz",
+"start": 61.92,
+"end": 62.08,
+"type": "word"
+},
+{
+"text": "unten,",
+"start": 62.16,
+"end": 62.64,
+"type": "word"
+},
+{
+"text": "ganz",
+"start": 62.68,
+"end": 62.88,
+"type": "word"
+},
+{
+"text": "klein:",
+"start": 62.96,
+"end": 63.68,
+"type": "word"
+},
+{
+"text": "Mira",
+"start": 63.76,
+"end": 64.08,
+"type": "word"
+},
+{
+"text": "an",
+"start": 64.24,
+"end": 64.32,
+"type": "word"
+},
+{
+"text": "der",
+"start": 64.4,
+"end": 64.48,
+"type": "word"
+},
+{
+"text": "Tafel.",
+"start": 64.56,
+"end": 65.28,
+"type": "word"
+},
+{
+"text": "Bei",
+"start": 65.36,
+"end": 65.44,
+"type": "word"
+},
+{
+"text": "ihr",
+"start": 65.48,
+"end": 65.68,
+"type": "word"
+},
+{
+"text": "ganz",
+"start": 65.76,
+"end": 66.0,
+"type": "word"
+},
+{
+"text": "oben,",
+"start": 66.08,
+"end": 66.56,
+"type": "word"
+},
+{
+"text": "bei",
+"start": 66.64,
+"end": 66.72,
+"type": "word"
+},
+{
+"text": "ihm",
+"start": 66.76,
+"end": 67.04,
+"type": "word"
+},
+{
+"text": "ganz",
+"start": 67.12,
+"end": 67.28,
+"type": "word"
+},
+{
+"text": "unten.",
+"start": 67.36,
+"end": 68.08,
+"type": "word"
+},
+{
+"text": "Mira",
+"start": 68.12,
+"end": 68.4,
+"type": "word"
+},
+{
+"text": "sagt:",
+"start": 68.44,
+"end": 69.12,
+"type": "word"
+},
+{
+"text": "„Ich",
+"start": 69.173,
+"end": 69.28,
+"type": "word"
+},
+{
+"text": "hab",
+"start": 69.36,
+"end": 69.44,
+"type": "word"
+},
+{
+"text": "mich",
+"start": 69.467,
+"end": 69.52,
+"type": "word"
+},
+{
+"text": "halt",
+"start": 69.6,
+"end": 69.76,
+"type": "word"
+},
+{
+"text": "einmal",
+"start": 69.84,
+"end": 70.08,
+"type": "word"
+},
+{
+"text": "verrechnet.“",
+"start": 70.16,
+"end": 71.12,
+"type": "word"
+},
+{
+"text": "Und",
+"start": 71.16,
+"end": 71.2,
+"type": "word"
+},
+{
+"text": "am",
+"start": 71.28,
+"end": 71.36,
+"type": "word"
+},
+{
+"text": "Donnerstag",
+"start": 71.44,
+"end": 72.0,
+"type": "word"
+},
+{
+"text": "zeigt",
+"start": 72.08,
+"end": 72.24,
+"type": "word"
+},
+{
+"text": "sie",
+"start": 72.32,
+"end": 72.4,
+"type": "word"
+},
+{
+"text": "auf.",
+"start": 72.48,
+"end": 73.2,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 73.68,
+"end": 73.74,
+"type": "word"
+},
+{
+"text": "Weißt",
+"start": 73.76,
+"end": 74.0,
+"type": "word"
+},
+{
+"text": "du",
+"start": 74.08,
+"end": 74.16,
+"type": "word"
+},
+{
+"text": "noch,",
+"start": 74.24,
+"end": 74.373,
+"type": "word"
+},
+{
+"text": "wer",
+"start": 74.427,
+"end": 74.48,
+"type": "word"
+},
+{
+"text": "sich",
+"start": 74.533,
+"end": 74.64,
+"type": "word"
+},
+{
+"text": "in",
+"start": 74.72,
+"end": 74.8,
+"type": "word"
+},
+{
+"text": "deiner",
+"start": 74.84,
+"end": 75.04,
+"type": "word"
+},
+{
+"text": "Klasse",
+"start": 75.12,
+"end": 75.36,
+"type": "word"
+},
+{
+"text": "an",
+"start": 75.4,
+"end": 75.44,
+"type": "word"
+},
+{
+"text": "der",
+"start": 75.52,
+"end": 75.6,
+"type": "word"
+},
+{
+"text": "Tafel",
+"start": 75.653,
+"end": 75.92,
+"type": "word"
+},
+{
+"text": "verrechnet",
+"start": 76.0,
+"end": 76.32,
+"type": "word"
+},
+{
+"text": "hat?",
+"start": 76.4,
+"end": 76.587,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 76.613,
+"end": 77.456,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 77.632,
+"end": 78.16,
+"type": "word"
+},
+{
+"text": "Folg",
+"start": 78.24,
+"end": 78.48,
+"type": "word"
+},
+{
+"text": "mir",
+"start": 78.56,
+"end": 78.72,
+"type": "word"
+},
+{
+"text": "für",
+"start": 78.84,
+"end": 78.96,
+"type": "word"
+},
+{
+"text": "mehr",
+"start": 79.013,
+"end": 79.12,
+"type": "word"
+},
+{
+"text": "Kinder,",
+"start": 79.2,
+"end": 79.573,
+"type": "word"
+},
+{
+"text": "die",
+"start": 79.627,
+"end": 79.68,
+"type": "word"
+},
+{
+"text": "wieder",
+"start": 79.76,
+"end": 79.92,
+"type": "word"
+},
+{
+"text": "aufzeigen.",
+"start": 80.04,
+"end": 80.8,
+"type": "word"
+}
+]
+}

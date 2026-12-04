@@ -3,6 +3,147 @@
  "videos": [
   {
    "datum": "2026-12-04",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-04-abend-morgen-schauen-mich-alle-an",
+   "slug": "morgen-schauen-mich-alle-an",
+   "titel": "Morgen schauen mich alle an!",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Angst nach einer Panne vor der Klasse (Scheinwerfer-Effekt): Was unten passiert ist (einmal verrechnet), wandert im eigenen Kopf nach ganz oben und wird zu „Ich bin peinlich“; dazu glaubt das Kind, in jedem Kopf der Klasse steht dasselbe. „Hat doch keiner gemerkt“ streitet unten und stimmt oft nicht (zwei haben gekichert). Was hilft, ist die Gegenprobe: „Wer hat sich letzte Woche an der Tafel verrechnet?“ – „Keine Ahnung.“ Die Pannen der anderen liegen bei Mira ganz unten; bei den anderen liegt ihre genauso unten, unter dem eigenen Zeug (Valentin: oben sein Fußballspiel, darunter „Komm ich heute dran?“). Mira, elf, Dienstag in Mathe an der Tafel (sieben mal acht, sie schreibt vierundfünfzig), am Abend in der Küche mit Papa.",
+   "reihe": "Mira und die Tafel (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Kinderzitat",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn du selbst mal an der Tafel gestanden bist.",
+   "hooks": {
+    "a": "„Morgen schauen mich alle an.“"
+   },
+   "dauer": {
+    "a": 89.2
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/HZVPduAj44NiKTvE9Lpl",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 4.190 Credits), Anker passten ohne Änderung, Layout vorher mit tools/fake_voice.py geprüft, gerendert, Captions in Drive. Engine unverändert.",
+   "fertig_am": "2026-12-04 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-05 18:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/CTXlTLvEJT.mp4",
+    "antwort": [
+     {
+      "postId": "cmx9d1e4b01klo708o2wl2sb8",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmx9d1e4n01kmo708vca8pmke",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmx9d1e4u01kno7083pyc88ay",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-04",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-04-abend-mira-geht-wieder-an-die-tafel",
+   "slug": "mira-geht-wieder-an-die-tafel",
+   "titel": "Mira geht wieder an die Tafel",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Angst nach einer Panne vor der Klasse (Scheinwerfer-Effekt): Was unten passiert ist (einmal verrechnet), wandert im eigenen Kopf nach ganz oben und wird zu „Ich bin peinlich“; dazu glaubt das Kind, in jedem Kopf der Klasse steht dasselbe. „Hat doch keiner gemerkt“ streitet unten und stimmt oft nicht (zwei haben gekichert). Was hilft, ist die Gegenprobe: „Wer hat sich letzte Woche an der Tafel verrechnet?“ – „Keine Ahnung.“ Die Pannen der anderen liegen bei Mira ganz unten; bei den anderen liegt ihre genauso unten, unter dem eigenen Zeug (Valentin: oben sein Fußballspiel, darunter „Komm ich heute dran?“). Mira, elf, Dienstag in Mathe an der Tafel (sieben mal acht, sie schreibt vierundfünfzig), am Abend in der Küche mit Papa.",
+   "reihe": "Mira und die Tafel (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Ergebnis zuerst",
+   "cta": "follow",
+   "cta_text": "Folg mir für mehr Kinder, die wieder aufzeigen.",
+   "hooks": {
+    "b": "Mira geht freiwillig wieder an die Tafel."
+   },
+   "dauer": {
+    "b": 84.63
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/HZVPduAj44NiKTvE9Lpl",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 4.190 Credits), Anker passten ohne Änderung, Layout vorher mit tools/fake_voice.py geprüft, gerendert, Captions in Drive. Engine unverändert.",
+   "fertig_am": "2026-12-04 abend",
+   "postiz": {
+    "typ": "entwurf",
+    "zeit": "2026-12-05 18:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/GpfChkqAvq.mp4",
+    "antwort": [
+     {
+      "postId": "cmx9d1gxj02rwof07vvebl6hq",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmx9d1gxy02rxof077n1kn08b",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmx9d1gyd02ryof07vmk1nufl",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-04",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-04-abend-hat-doch-keiner-gemerkt",
+   "slug": "hat-doch-keiner-gemerkt",
+   "titel": "„Hat doch keiner gemerkt!“",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Angst nach einer Panne vor der Klasse (Scheinwerfer-Effekt): Was unten passiert ist (einmal verrechnet), wandert im eigenen Kopf nach ganz oben und wird zu „Ich bin peinlich“; dazu glaubt das Kind, in jedem Kopf der Klasse steht dasselbe. „Hat doch keiner gemerkt“ streitet unten und stimmt oft nicht (zwei haben gekichert). Was hilft, ist die Gegenprobe: „Wer hat sich letzte Woche an der Tafel verrechnet?“ – „Keine Ahnung.“ Die Pannen der anderen liegen bei Mira ganz unten; bei den anderen liegt ihre genauso unten, unter dem eigenen Zeug (Valentin: oben sein Fußballspiel, darunter „Komm ich heute dran?“). Mira, elf, Dienstag in Mathe an der Tafel (sieben mal acht, sie schreibt vierundfünfzig), am Abend in der Küche mit Papa.",
+   "reihe": "Mira und die Tafel (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Du-Fehler",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn dir „Hat doch keiner gemerkt“ auch schon rausgerutscht ist.",
+   "hooks": {
+    "c": "„Hat doch keiner gemerkt!“ hilft deinem Kind nicht."
+   },
+   "dauer": {
+    "c": 93.17
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/HZVPduAj44NiKTvE9Lpl",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 4.190 Credits), Anker passten ohne Änderung, Layout vorher mit tools/fake_voice.py geprüft, gerendert, Captions in Drive. Engine unverändert.",
+   "fertig_am": "2026-12-04 abend",
+   "postiz": {
+    "typ": "entwurf",
+    "zeit": "2026-12-05 18:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/a6yXnQyLEC.mp4",
+    "antwort": [
+     {
+      "postId": "cmx9d1i5m02s0of07g0qk4tgx",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmx9d1i6002s1of072et66vbi",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmx9d1i6f02s2of07h65fg8we",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-04",
    "slot": "morgen",
    "ordner": "episodes/2026-12-04-morgen-wenn-ich-die-verhaue-ist-alles-aus",
    "slug": "wenn-ich-die-verhaue-ist-alles-aus",

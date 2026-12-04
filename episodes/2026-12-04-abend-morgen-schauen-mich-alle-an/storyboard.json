@@ -1,0 +1,1266 @@
+{
+ "slug": "morgen-schauen-mich-alle-an",
+ "title": "Morgen schauen mich alle an!",
+ "cta": "follow",
+ "hero": "mira1",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 430,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Morgen schauen mich alle an.“",
+   "card": [
+    "7 · 8 = 54",
+    "*vor allen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Mira am Dienstagabend. Sie ist elf. In Mathe musste sie an die Tafel: sieben mal acht. Ihr Kopf war leer. Sie schrieb vierundfünfzig. Zwei aus der letzten Reihe haben gekichert. Bleib bis zum letzten Satz. Der verändert am meisten.",
+  "block1": "Schau dir das als Knoten an. Ganz unten liegt, was passiert ist: einmal verrechnet. Aber in Miras Kopf ist es nach ganz oben gewandert. Dort steht jetzt: Ich bin peinlich. Und Mira glaubt: In jedem Kopf in der Klasse steht dasselbe.",
+  "rehook1": "Dafür gibt's einen Namen. Und wenn du ihn kennst, siehst du's überall.",
+  "block2": "Der Scheinwerfer-Effekt. Man glaubt, alle Scheinwerfer zeigen auf einen. Papa sagt nicht: „Das hat doch keiner gemerkt.“ Zwei haben ja gekichert. Er fragt: „Wer hat sich letzte Woche an der Tafel verrechnet?“ Mira überlegt lange. „Keine Ahnung.“",
+  "rehook2": "Und jetzt wird's spannend.",
+  "block3": "Die Pannen der anderen liegen bei Mira ganz unten. So klein, dass sie weg sind. Und bei Valentin, ihrem Sitznachbarn? Oben steht sein Fußballspiel. Darunter: Komm ich heute dran? Und ganz unten, ganz klein: Mira an der Tafel. Am nächsten Tag sagt Selin in der Pause: „Ich hab in Englisch so einen Blödsinn gesagt!“ Mira hat es gar nicht gemerkt.",
+  "closing": "Welche Panne liegt bei deinem Kind gerade ganz oben?",
+  "cta": "Folg mir, wenn du selbst mal an der Tafel gestanden bist."
+ },
+ "question": [
+  "Welche Panne liegt bei deinem Kind",
+  "gerade ganz oben?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn du selbst mal an",
+   "der Tafel gestanden bist"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster1",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1200,
+     "w": 150,
+     "h": 150,
+     "night": true
+    },
+    {
+     "id": "mond1",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1172,
+     "size": 36
+    },
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "table",
+     "x": 570,
+     "w": 620,
+     "h": 180,
+     "z": 3.5
+    },
+    {
+     "id": "teller11",
+     "type": "prop",
+     "kind": "plate",
+     "x": 430,
+     "y": 1298,
+     "w": 150,
+     "food": true,
+     "foodColor": "#E8B86A",
+     "z": 4
+    },
+    {
+     "id": "teller21",
+     "type": "prop",
+     "kind": "plate",
+     "x": 710,
+     "y": 1298,
+     "w": 150,
+     "food": true,
+     "foodColor": "#E8B86A",
+     "z": 4
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#BFE3D0",
+     "pants": "#5B6E9C",
+     "scale": 1.15,
+     "id": "mira1",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "talk": [
+      [
+       "@-2.4",
+       "@-0.2"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Sie ist",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "shirt": "#F6D9A8",
+     "pants": "#6B5B7B",
+     "id": "papa1",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Das sagt Mira",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "angst1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 165,
+     "y": 1010,
+     "size": 96,
+     "color": "#B7B3C8",
+     "in": "always"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "mira1",
+     "text": "Morgen schauen mich *alle* an.",
+     "x": 455,
+     "y": 930,
+     "maxW": 330,
+     "size": 42,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_di",
+     "type": "tag",
+     "text": "Dienstagabend",
+     "x": 560,
+     "y": 650,
+     "color": "plum",
+     "in": "Dienstagabend",
+     "out": "Sie ist"
+    },
+    {
+     "id": "t_elf",
+     "type": "tag",
+     "text": "Mira, elf",
+     "x": 560,
+     "y": 650,
+     "color": "plum",
+     "in": "Sie ist"
+    }
+   ]
+  },
+  {
+   "at": "In Mathe musste",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "t_mathe",
+     "type": "tag",
+     "text": "Dienstag, Mathe",
+     "x": 560,
+     "y": 480,
+     "color": "plum",
+     "in": "In Mathe musste"
+    },
+    {
+     "id": "tafel2",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 560,
+     "y": 715,
+     "w": 640,
+     "h": 320,
+     "text": [
+      "7 · 8 = ?"
+     ],
+     "size": 104,
+     "out": "end:Sie schrieb"
+    },
+    {
+     "id": "tafelx2",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 560,
+     "y": 715,
+     "w": 640,
+     "h": 320,
+     "text": [
+      "7 · 8 = *54*"
+     ],
+     "size": 104,
+     "enter": "none",
+     "in": "end:Sie schrieb"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#BFE3D0",
+     "pants": "#5B6E9C",
+     "scale": 1.15,
+     "id": "mira2",
+     "x": 215,
+     "look": "right",
+     "mood": "worried",
+     "moods": [
+      {
+       "at": "Kopf war leer",
+       "mood": "scared"
+      },
+      {
+       "at": "haben gekichert",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "id": "pultA2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 790,
+     "w": 170,
+     "h": 120,
+     "z": 3.5
+    },
+    {
+     "id": "pultB2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 955,
+     "w": 170,
+     "h": 120,
+     "z": 3.5
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "shirt": "#9FD3C7",
+     "scale": 1.15,
+     "id": "kich12",
+     "x": 790,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "haben gekichert",
+       "mood": "laugh"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "shirt": "#F6C1D1",
+     "scale": 1.15,
+     "id": "kich22",
+     "x": 955,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "haben gekichert+0.15",
+       "mood": "laugh"
+      }
+     ]
+    },
+    {
+     "id": "q_leer",
+     "type": "icon",
+     "kind": "question",
+     "x": 215,
+     "y": 1035,
+     "size": 64,
+     "in": "Kopf war leer",
+     "out": "end:Sie schrieb"
+    },
+    {
+     "id": "t_reihe",
+     "type": "tag",
+     "text": "letzte Reihe",
+     "x": 872,
+     "y": 975,
+     "color": "rose",
+     "in": "Zwei aus der",
+     "out": "Bleib bis"
+    },
+    {
+     "id": "t_satz",
+     "type": "tag",
+     "text": "bis zum letzten Satz",
+     "x": 560,
+     "y": 975,
+     "color": "rose",
+     "in": "Bleib bis"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als Knoten",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster3",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1200,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "enter": "fade"
+    },
+    {
+     "id": "mond3",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1172,
+     "size": 36,
+     "enter": "fade"
+    },
+    {
+     "id": "tisch3",
+     "type": "prop",
+     "kind": "table",
+     "x": 570,
+     "w": 620,
+     "h": 180,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "teller13",
+     "type": "prop",
+     "kind": "plate",
+     "x": 430,
+     "y": 1298,
+     "w": 150,
+     "food": true,
+     "foodColor": "#E8B86A",
+     "z": 4,
+     "enter": "fade"
+    },
+    {
+     "id": "teller23",
+     "type": "prop",
+     "kind": "plate",
+     "x": 710,
+     "y": 1298,
+     "w": 150,
+     "food": true,
+     "foodColor": "#E8B86A",
+     "z": 4,
+     "enter": "fade"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#BFE3D0",
+     "pants": "#5B6E9C",
+     "scale": 1.15,
+     "id": "mira3",
+     "x": 300,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "nach ganz oben",
+       "mood": "worried"
+      },
+      {
+       "at": "Ich bin peinlich",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "shirt": "#F6D9A8",
+     "pants": "#6B5B7B",
+     "id": "papa3",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade"
+    },
+    {
+     "id": "angst3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 165,
+     "y": 1010,
+     "size": 96,
+     "color": "#B7B3C8",
+     "enter": "fade"
+    },
+    {
+     "id": "t_kopf_m",
+     "type": "tag",
+     "text": "Miras Kopf",
+     "x": 290,
+     "y": 470,
+     "color": "plum",
+     "in": "in Miras Kopf"
+    },
+    {
+     "id": "n_low",
+     "type": "node",
+     "x": 205,
+     "y": 870,
+     "w": 300,
+     "h": 104,
+     "label": "7 · 8 = *54*",
+     "size": 44,
+     "color": "paper",
+     "sub": "einmal verrechnet",
+     "in": "Ganz unten liegt",
+     "states": [
+      {
+       "at": "Ganz unten liegt",
+       "state": "glow"
+      },
+      {
+       "at": "nach ganz oben",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 290,
+     "y": 560,
+     "w": 420,
+     "h": 116,
+     "label": "Ich bin *peinlich*.",
+     "size": 52,
+     "color": "kids",
+     "in": "Dort steht jetzt",
+     "states": [
+      {
+       "at": "Dort steht jetzt",
+       "state": "glow"
+      },
+      {
+       "at": "Ich bin peinlich",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "l_hoch",
+     "type": "link",
+     "from": "n_low",
+     "to": "n_top",
+     "style": "red",
+     "in": "nach ganz oben"
+    },
+    {
+     "id": "t_jeder",
+     "type": "tag",
+     "text": "in jedem Kopf?",
+     "x": 790,
+     "y": 470,
+     "color": "rose",
+     "in": "In jedem Kopf",
+     "out": "Papa sagt nicht"
+    },
+    {
+     "id": "kopie0",
+     "type": "node",
+     "x": 790,
+     "y": 560,
+     "w": 340,
+     "h": 92,
+     "label": "Mira: *peinlich*",
+     "size": 40,
+     "color": "kids",
+     "in": "In jedem Kopf+0.00",
+     "states": [
+      {
+       "at": "In jedem Kopf+0.00",
+       "state": "question"
+      },
+      {
+       "at": "alle Scheinwerfer",
+       "state": "glow+question"
+      }
+     ],
+     "out": "Papa sagt nicht"
+    },
+    {
+     "id": "kopie1",
+     "type": "node",
+     "x": 790,
+     "y": 695,
+     "w": 340,
+     "h": 92,
+     "label": "Mira: *peinlich*",
+     "size": 40,
+     "color": "kids",
+     "in": "In jedem Kopf+0.25",
+     "states": [
+      {
+       "at": "In jedem Kopf+0.25",
+       "state": "question"
+      },
+      {
+       "at": "alle Scheinwerfer",
+       "state": "glow+question"
+      }
+     ],
+     "out": "Papa sagt nicht"
+    },
+    {
+     "id": "kopie2",
+     "type": "node",
+     "x": 790,
+     "y": 830,
+     "w": 340,
+     "h": 92,
+     "label": "Mira: *peinlich*",
+     "size": 40,
+     "color": "kids",
+     "in": "In jedem Kopf+0.50",
+     "states": [
+      {
+       "at": "In jedem Kopf+0.50",
+       "state": "question"
+      },
+      {
+       "at": "alle Scheinwerfer",
+       "state": "glow+question"
+      }
+     ],
+     "out": "Papa sagt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Dafür gibts",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster3",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1200,
+     "w": 150,
+     "h": 150,
+     "night": true
+    },
+    {
+     "id": "mond3",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1172,
+     "size": 36
+    },
+    {
+     "id": "tisch3",
+     "type": "prop",
+     "kind": "table",
+     "x": 570,
+     "w": 620,
+     "h": 180,
+     "z": 3.5
+    },
+    {
+     "id": "teller13",
+     "type": "prop",
+     "kind": "plate",
+     "x": 430,
+     "y": 1298,
+     "w": 150,
+     "food": true,
+     "foodColor": "#E8B86A",
+     "z": 4
+    },
+    {
+     "id": "teller23",
+     "type": "prop",
+     "kind": "plate",
+     "x": 710,
+     "y": 1298,
+     "w": 150,
+     "food": true,
+     "foodColor": "#E8B86A",
+     "z": 4
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#BFE3D0",
+     "pants": "#5B6E9C",
+     "scale": 1.15,
+     "id": "mira3",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "moods": [
+      {
+       "at": "Er fragt",
+       "mood": "open"
+      },
+      {
+       "at": "Keine Ahnung",
+       "mood": "neutral"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mira überlegt",
+       "kind": "think",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Keine Ahnung",
+       "end:Keine Ahnung"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "shirt": "#F6D9A8",
+     "pants": "#6B5B7B",
+     "id": "papa3",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Er fragt",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Wer hat sich",
+       "end:an der Tafel verrechnet"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa sagt nicht",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "mag",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 540,
+     "y": 1000,
+     "size": 76,
+     "in": "Dafür gibts",
+     "out": "end:überall+0.2"
+    },
+    {
+     "id": "st_schein",
+     "type": "stamp",
+     "text": "Scheinwerfer-Effekt",
+     "x": 530,
+     "y": 975,
+     "rot": -0.07,
+     "size": 48,
+     "in": "end:überall+0.2",
+     "out": "Papa sagt nicht"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 290,
+     "y": 560,
+     "w": 420,
+     "h": 116,
+     "label": "Ich bin *peinlich*.",
+     "size": 52,
+     "color": "kids",
+     "states": [
+      {
+       "at": "alle Scheinwerfer",
+       "state": "glow+red"
+      },
+      {
+       "at": "Papa sagt nicht",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "th_keiner",
+     "type": "thought",
+     "from": "papa3",
+     "text": "Hat doch *keiner* gemerkt.",
+     "x": 770,
+     "y": 770,
+     "maxW": 330,
+     "size": 38,
+     "in": "Papa sagt nicht",
+     "out": "Er fragt"
+    },
+    {
+     "id": "x_keiner",
+     "type": "icon",
+     "kind": "cross",
+     "x": 930,
+     "y": 700,
+     "size": 64,
+     "in": "Zwei haben ja",
+     "out": "Er fragt"
+    },
+    {
+     "id": "b_frage",
+     "type": "bubble",
+     "from": "papa3",
+     "text": "Wer hat sich *letzte Woche* an der Tafel verrechnet?",
+     "x": 770,
+     "y": 760,
+     "maxW": 380,
+     "size": 40,
+     "in": "Er fragt+0.3",
+     "out": "jetzt wirds"
+    },
+    {
+     "id": "n_andere",
+     "type": "node",
+     "x": 450,
+     "y": 875,
+     "w": 170,
+     "h": 64,
+     "label": "andere",
+     "size": 24,
+     "color": "paper",
+     "emptyLabel": "letzte Woche?",
+     "in": "Mira überlegt",
+     "states": [
+      {
+       "at": "Mira überlegt",
+       "state": "empty"
+      },
+      {
+       "at": "Keine Ahnung",
+       "state": "empty+question"
+      },
+      {
+       "at": "Die Pannen der anderen",
+       "state": "empty+glow"
+      },
+      {
+       "at": "So klein",
+       "state": "empty+dim"
+      }
+     ]
+    },
+    {
+     "id": "b_ahnung",
+     "type": "bubble",
+     "from": "mira3",
+     "text": "Keine *Ahnung*.",
+     "x": 440,
+     "y": 1012,
+     "maxW": 240,
+     "size": 40,
+     "in": "Keine Ahnung-0.1",
+     "out": "Die Pannen der"
+    },
+    {
+     "id": "t_spannend",
+     "type": "tag",
+     "text": "jetzt wird’s spannend",
+     "x": 760,
+     "y": 760,
+     "color": "rose",
+     "in": "jetzt wirds",
+     "out": "Die Pannen der"
+    },
+    {
+     "id": "st_unten",
+     "type": "stamp",
+     "text": "ganz unten",
+     "x": 560,
+     "y": 1000,
+     "rot": 0.06,
+     "size": 44,
+     "in": "liegen bei Mira ganz unten",
+     "out": "Und bei Valentin"
+    }
+   ]
+  },
+  {
+   "at": "Und bei Valentin",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "pult_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 230,
+     "h": 130,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "pult_v",
+     "type": "prop",
+     "kind": "desk",
+     "x": 800,
+     "w": 230,
+     "h": 130,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "heft_m",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1335,
+     "w": 120,
+     "h": 50,
+     "text": [
+      "Mathe"
+     ],
+     "size": 20,
+     "z": 4
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#BFE3D0",
+     "pants": "#5B6E9C",
+     "scale": 1.15,
+     "id": "mira3",
+     "x": 300,
+     "look": "right",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Mira an der Tafel",
+       "mood": "smile"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "mood": "neutral"
+      },
+      {
+       "at": "gar nicht gemerkt",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "gar nicht gemerkt",
+       "kind": "shrug",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#F2C6B4",
+     "pants": "#5B6E9C",
+     "scale": 1.15,
+     "id": "valentin",
+     "x": 800,
+     "look": "left",
+     "mood": "smile",
+     "enter": "hop",
+     "moods": [
+      {
+       "at": "Komm ich heute",
+       "mood": "worried"
+      },
+      {
+       "at": "ganz klein",
+       "mood": "neutral"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "angst3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 165,
+     "y": 1010,
+     "size": 96,
+     "color": "#B7B3C8",
+     "out": "Mira an der Tafel"
+    },
+    {
+     "id": "angst5",
+     "type": "icon",
+     "kind": "rain",
+     "x": 170,
+     "y": 1030,
+     "size": 46,
+     "color": "#B7B3C8",
+     "in": "Mira an der Tafel",
+     "out": "gar nicht gemerkt"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 290,
+     "y": 560,
+     "w": 420,
+     "h": 116,
+     "label": "Ich bin *peinlich*.",
+     "size": 52,
+     "color": "kids",
+     "states": [
+      {
+       "at": "Und bei Valentin",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Mira an der Tafel+0.6",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "n_low",
+     "type": "node",
+     "x": 205,
+     "y": 870,
+     "w": 300,
+     "h": 104,
+     "label": "7 · 8 = *54*",
+     "size": 44,
+     "color": "paper",
+     "sub": "einmal verrechnet",
+     "states": [
+      {
+       "at": "Mira an der Tafel+0.6",
+       "state": "glow"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l_hoch",
+     "type": "link",
+     "from": "n_low",
+     "to": "n_top",
+     "style": "red",
+     "out": "Mira an der Tafel+0.6"
+    },
+    {
+     "id": "n_andere",
+     "type": "node",
+     "x": 450,
+     "y": 875,
+     "w": 170,
+     "h": 64,
+     "label": "andere",
+     "size": 24,
+     "color": "paper",
+     "emptyLabel": "letzte Woche?",
+     "out": "gar nicht gemerkt"
+    },
+    {
+     "id": "n_selin",
+     "type": "node",
+     "x": 450,
+     "y": 875,
+     "w": 170,
+     "h": 64,
+     "label": "Selin?",
+     "size": 26,
+     "color": "paper",
+     "in": "gar nicht gemerkt",
+     "states": [
+      {
+       "at": "gar nicht gemerkt",
+       "state": "dim+question"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#E9C8F0",
+     "pants": "#6B5B7B",
+     "scale": 1.15,
+     "id": "selin",
+     "x": 555,
+     "look": "left",
+     "mood": "laugh",
+     "enter": "pop",
+     "in": "Am nächsten Tag",
+     "talk": [
+      [
+       "Ich hab in Englisch",
+       "end:Blödsinn gesagt"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Ich hab in Englisch",
+       "kind": "shrug",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "t_pause",
+     "type": "tag",
+     "text": "nächster Tag, Pause",
+     "x": 540,
+     "y": 470,
+     "color": "rose",
+     "in": "Am nächsten Tag"
+    },
+    {
+     "id": "b_selin",
+     "type": "bubble",
+     "from": "selin",
+     "text": "Ich hab in Englisch so einen *Blödsinn* gesagt!",
+     "x": 560,
+     "y": 985,
+     "maxW": 360,
+     "size": 34,
+     "in": "Ich hab in Englisch-0.1"
+    },
+    {
+     "id": "t_kopf_v",
+     "type": "tag",
+     "text": "Valentins Kopf",
+     "x": 790,
+     "y": 470,
+     "color": "plum",
+     "in": "Oben steht sein",
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "n_v_top",
+     "type": "node",
+     "x": 790,
+     "y": 560,
+     "w": 390,
+     "h": 108,
+     "label": "Fußball*spiel*",
+     "size": 46,
+     "color": "food",
+     "sub": "Samstag",
+     "in": "Oben steht sein",
+     "states": [
+      {
+       "at": "Oben steht sein",
+       "state": "glow"
+      },
+      {
+       "at": "Darunter",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "n_v_mid",
+     "type": "node",
+     "x": 790,
+     "y": 715,
+     "w": 330,
+     "h": 92,
+     "label": "Komm ich *dran*?",
+     "size": 40,
+     "color": "ice",
+     "in": "Darunter",
+     "states": [
+      {
+       "at": "Darunter",
+       "state": "glow"
+      },
+      {
+       "at": "ganz klein",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l_v1",
+     "type": "link",
+     "from": "n_v_top",
+     "to": "n_v_mid",
+     "style": "line",
+     "in": "Darunter"
+    },
+    {
+     "id": "n_v_low",
+     "type": "node",
+     "x": 790,
+     "y": 870,
+     "w": 200,
+     "h": 60,
+     "label": "Mira, Tafel",
+     "size": 28,
+     "color": "paper",
+     "in": "ganz klein",
+     "states": [
+      {
+       "at": "ganz klein",
+       "state": "dim"
+      },
+      {
+       "at": "Mira an der Tafel",
+       "state": "glow"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "l_v2",
+     "type": "link",
+     "from": "n_v_mid",
+     "to": "n_v_low",
+     "style": "line",
+     "in": "ganz klein"
+    },
+    {
+     "id": "g_oben_unten",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_v_low",
+     "style": "gold",
+     "in": "Mira an der Tafel"
+    },
+    {
+     "id": "t_kopf_m",
+     "type": "tag",
+     "text": "Miras Kopf",
+     "x": 290,
+     "y": 470,
+     "color": "plum",
+     "out": "Am nächsten Tag"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "an die Tafel",
+   "x": 560,
+   "y": 715
+  },
+  {
+   "at": "haben gekichert",
+   "x": 872,
+   "y": 1080
+  },
+  {
+   "at": "Ganz unten liegt",
+   "x": 205,
+   "y": 870
+  },
+  {
+   "at": "Ich bin peinlich",
+   "x": 290,
+   "y": 560
+  },
+  {
+   "at": "alle Scheinwerfer",
+   "x": 790,
+   "y": 695
+  },
+  {
+   "at": "Keine Ahnung",
+   "x": 440,
+   "y": 870
+  },
+  {
+   "at": "Mira an der Tafel",
+   "x": 790,
+   "y": 870
+  },
+  {
+   "at": "gar nicht gemerkt",
+   "x": 440,
+   "y": 870
+  }
+ ]
+}
