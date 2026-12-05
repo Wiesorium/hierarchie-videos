@@ -190,7 +190,8 @@ Kombinieren mit `+`: `"gold+check"`. Ein Zustand gilt bis zum nächsten; `shake`
 - `thought`: `{"from": "felix", "text": "Ich kann *Mathe* nicht.", "x", "y"}` – Denkblase mit drei Punkten
 - `stamp`: `{"text": "Bild", "x", "y", "rot": -0.09, "size": 58}` – schräger Rosé-Stempel für Schlüsselwörter
 - `tag`: `{"text": "nächster Tag", "x", "y", "color": "plum"}` – weiße Pille
-- `icon`: `{"kind": "bulb", "x", "y", "size": 90}` – `bulb`, `check`, `cross`, `question`, `exclaim`, `heart`, `star`, `moon`,
+- `icon`: `{"kind": "bulb", "x", "y", "size": 90}` – `bulb`, `check`, `cross`, `question`, `exclaim`, `heart` (`"beat": true` lässt es
+  pochen wie ein Herz, Doppelschlag; `"bpm"` = Schläge pro Minute, Standard 120; z. B. an der Brust einer Figur fürs Herzklopfen), `star`, `moon`,
   `sun`, `clock`, `magnifier`, `balloon`, `plane`, `house`, `book`, `pencil`, `cloud`, `rain` (Regenwolke; `color` färbt auch hier die Wolke,
   z. B. `#B7B3C8` als graue Angstwolke), `zzz`, `note`, `hedgehog`
   (Igel, steht auf y + 0,3 × size, schaut nach rechts; `"look": "left"` spiegelt ihn), `planet` (Pastellkugel in `color`,

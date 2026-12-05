@@ -249,7 +249,10 @@ export function drawIcon(ctx, e, t) {
     case 'cross': badge(ctx, 'cross', x, y, s / 2); break;
     case 'question': badge(ctx, 'question', x, y, s / 2); break;
     case 'exclaim': fillShape(ctx, () => { ctx.beginPath(); ctx.arc(x, y, s / 2, 0, 7); }, C.paper, { depth: 0.5 }); richText(ctx, '!', x, y + 2, s * 0.8, C.rose); break;
-    case 'heart': fillShape(ctx, () => { const r = s * 0.26; ctx.beginPath(); ctx.moveTo(x, y + s * 0.38); ctx.bezierCurveTo(x - s * 0.6, y - s * 0.05, x - r, y - s * 0.5, x, y - s * 0.18); ctx.bezierCurveTo(x + r, y - s * 0.5, x + s * 0.6, y - s * 0.05, x, y + s * 0.38); }, c || '#F27C9B', { depth: 0.6 }); break;
+    case 'heart': if (e.beat) { // "beat": true thumps like a heart (lub-dub), "bpm" sets the speed (default 120)
+        const per = 60 / (e.bpm ?? 120), ph = (((t % per) + per) % per) / per, th = (c, w) => Math.exp(-(((ph - c) / w) ** 2));
+        const k = 1 + 0.17 * th(0.08, 0.05) + 0.11 * th(0.3, 0.05); ctx.translate(x, y); ctx.scale(k, k); ctx.translate(-x, -y); }
+      fillShape(ctx, () => { const r = s * 0.26; ctx.beginPath(); ctx.moveTo(x, y + s * 0.38); ctx.bezierCurveTo(x - s * 0.6, y - s * 0.05, x - r, y - s * 0.5, x, y - s * 0.18); ctx.bezierCurveTo(x + r, y - s * 0.5, x + s * 0.6, y - s * 0.05, x, y + s * 0.38); }, c || '#F27C9B', { depth: 0.6 }); break;
     case 'star': fillShape(ctx, () => star5(ctx, x, y, s / 2, s / 4.4), c || C.gold, { depth: 0.5 }); break;
     case 'moon': fillShape(ctx, () => { ctx.beginPath(); ctx.arc(x, y, s * 0.42, 0.9, 5.4); ctx.arc(x + s * 0.18, y - s * 0.1, s * 0.34, 5.0, 1.2, true); ctx.closePath(); }, c || C.sun, { depth: 0.5 }); break;
     case 'sun': fillShape(ctx, () => { ctx.beginPath(); ctx.arc(x, y, s * 0.36, 0, 7); }, c || C.gold, { depth: 0.5 }); ctx.strokeStyle = C.gold; ctx.lineWidth = 7; ctx.lineCap = 'round'; for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4 + t * 0.3; ctx.beginPath(); ctx.moveTo(x + Math.cos(a) * s * 0.48, y + Math.sin(a) * s * 0.48); ctx.lineTo(x + Math.cos(a) * s * 0.62, y + Math.sin(a) * s * 0.62); ctx.stroke(); } break;
