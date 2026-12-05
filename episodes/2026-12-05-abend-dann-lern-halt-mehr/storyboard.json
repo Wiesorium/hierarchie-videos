@@ -1,0 +1,1115 @@
+{
+ "slug": "dann-lern-halt-mehr",
+ "title": "„Dann lern halt mehr!“",
+ "cta": "follow",
+ "hero": "papa",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 690,
+   "y": 1180
+  }
+ },
+ "hooks": {
+  "c": {
+   "label": "Du-Fehler",
+   "audio": "„Dann lern halt mehr!“ hilft beim Blackout nicht.",
+   "card": [
+    "Gewusst hat er’s.",
+    "*Nur nicht gefunden.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Julian ist dreizehn. Nach der Bio-Prüfung sagt er: „Ich hatte einen Blackout.“ Papa sagt: „Dann lernst du halt mehr.“ „Ich hab’s ja gekonnt!“ Aber genau da liegt das Problem.",
+  "block1": "Schau dir das als Knoten an. Oben steht: Blutkreislauf. Darunter: Herz, Lunge, Körper. Julian hat das alles gelernt. Papa meint es gut. Aber es fehlt nicht das Wissen. Es fehlt der Weg hinein. Unter Stress hängt oben oft eine graue Wolke. Noch mehr lernen füllt nur Schubladen, die schon voll sind.",
+  "rehook1": "Und jetzt vergleich das mal damit.",
+  "block2": "Am Abend fragt Papa anders. Nicht: Erklär den Blutkreislauf. Sondern: „Was weißt du ganz sicher?“ „Nach Kniebeugen klopft das Herz schneller.“ „Warum?“ „Die Muskeln brauchen Sauerstoff.“ „Woher?“ „Aus der Lunge. Das Blut bringt ihn in den Körper.“ Schublade für Schublade kommt alles zurück.",
+  "rehook2": "Das ist, was ich die Startschublade nenne.",
+  "block3": "Eine Sache, die er ganz sicher weiß. Von dort führt ein goldener Faden nach oben. Und wenn sein Kopf wieder leer wird? Dann klopft genau diese Schublade in seiner Brust. Dort fängt Julian an.",
+  "closing": "Fragst du beim Abfragen von oben oder von unten?",
+  "cta": "Folg mir, wenn du lieber von unten abfragst."
+ },
+ "question": [
+  "Fragst du beim Abfragen",
+  "von oben oder von unten?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn du lieber",
+   "von unten abfragst"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "keep": true,
+     "out": "Am Abend"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "table",
+     "x": 570,
+     "w": 560,
+     "h": 180,
+     "z": 3.5,
+     "keep": true,
+     "out": "Am Abend"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 560,
+     "y": 1278,
+     "w": 150,
+     "h": 64,
+     "text": [
+      "Bio"
+     ],
+     "size": 30,
+     "z": 4,
+     "keep": true,
+     "out": "Am Abend"
+    },
+    {
+     "id": "rucksack0",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 1000,
+     "w": 120,
+     "h": 150,
+     "color": "#9FD3C7",
+     "z": 3.6,
+     "keep": true,
+     "out": "Am Abend"
+    },
+    {
+     "type": "figure",
+     "role": "teen",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "shirt": "#A8D5BA",
+     "pants": "#5B6E9C",
+     "id": "julian",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Ich hatte",
+       "end:einen Blackout"
+      ],
+      [
+       "Ich habs",
+       "end:gekonnt"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Ich habs",
+       "mood": "worried"
+      },
+      {
+       "at": "Schau dir das",
+       "mood": "neutral"
+      },
+      {
+       "at": "graue Wolke",
+       "mood": "worried"
+      },
+      {
+       "at": "Am Abend",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#C9D8F0",
+     "pants": "#6B5B7B",
+     "id": "papa",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "@-2.4",
+       "@-1.0"
+      ],
+      [
+       "Dann lernst",
+       "end:halt mehr"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Papa sagt",
+       "mood": "smile"
+      },
+      {
+       "at": "Ich habs",
+       "mood": "open"
+      },
+      {
+       "at": "Papa meint",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "papa",
+     "text": "Dann lern halt *mehr*!",
+     "x": 740,
+     "y": 900,
+     "maxW": 360,
+     "size": 40,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_jul",
+     "type": "tag",
+     "text": "Julian, dreizehn",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Julian ist",
+     "out": "Nach der"
+    },
+    {
+     "id": "t_bio",
+     "type": "tag",
+     "text": "nach der Bio-Prüfung",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Nach der",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "j_black",
+     "type": "bubble",
+     "from": "julian",
+     "text": "Ich hatte einen *Blackout*.",
+     "x": 580,
+     "y": 960,
+     "maxW": 380,
+     "size": 40,
+     "in": "Ich hatte",
+     "out": "Papa sagt"
+    },
+    {
+     "id": "p_mehr",
+     "type": "bubble",
+     "from": "papa",
+     "text": "Dann lernst du halt *mehr*.",
+     "x": 740,
+     "y": 900,
+     "maxW": 380,
+     "size": 40,
+     "in": "Papa sagt",
+     "out": "Ich habs"
+    },
+    {
+     "id": "j_konnt",
+     "type": "bubble",
+     "from": "julian",
+     "text": "Ich hab’s ja *gekonnt*!",
+     "x": 580,
+     "y": 960,
+     "maxW": 380,
+     "size": 40,
+     "in": "Ich habs",
+     "out": "Aber genau"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 300,
+     "y": 965,
+     "size": 80,
+     "color": "#B7B3C8",
+     "in": "Ich hatte",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_problem",
+     "type": "tag",
+     "text": "genau da liegt das Problem",
+     "x": 560,
+     "y": 930,
+     "color": "rose",
+     "in": "Aber genau"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als Knoten",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 540,
+     "w": 470,
+     "h": 110,
+     "label": "Blut*kreislauf*",
+     "size": 48,
+     "color": "idea",
+     "in": "Oben steht",
+     "states": [
+      {
+       "at": "Oben steht",
+       "state": "glow"
+      },
+      {
+       "at": "Darunter",
+       "state": "normal"
+      },
+      {
+       "at": "Weg hinein",
+       "state": "glow"
+      },
+      {
+       "at": "graue Wolke",
+       "state": "empty"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_herz",
+     "type": "node",
+     "x": 200,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Herz*",
+     "size": 40,
+     "color": "kids",
+     "in": "Herz Lunge",
+     "sub": "pumpt Blut",
+     "states": [
+      {
+       "at": "Herz Lunge",
+       "state": "glow"
+      },
+      {
+       "at": "alles gelernt",
+       "state": "check"
+      },
+      {
+       "at": "Noch mehr lernen",
+       "state": "shake+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_lunge",
+     "type": "node",
+     "x": 540,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Lunge*",
+     "size": 40,
+     "color": "baby",
+     "in": "Lunge Körper",
+     "sub": "holt Sauerstoff",
+     "states": [
+      {
+       "at": "Lunge Körper",
+       "state": "glow"
+      },
+      {
+       "at": "alles gelernt+0.2",
+       "state": "check"
+      },
+      {
+       "at": "Noch mehr lernen+0.15",
+       "state": "shake+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_koerper",
+     "type": "node",
+     "x": 880,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Körper*",
+     "size": 40,
+     "color": "fresh",
+     "in": "end:Körper",
+     "sub": "braucht Sauerstoff",
+     "states": [
+      {
+       "at": "end:Körper",
+       "state": "glow"
+      },
+      {
+       "at": "alles gelernt+0.4",
+       "state": "check"
+      },
+      {
+       "at": "Noch mehr lernen+0.3",
+       "state": "shake+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lk_herz",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_herz",
+     "style": "line",
+     "in": "Herz Lunge",
+     "keep": true
+    },
+    {
+     "id": "lk_lunge",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_lunge",
+     "style": "line",
+     "in": "Lunge Körper",
+     "keep": true
+    },
+    {
+     "id": "lk_koerper",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_koerper",
+     "style": "line",
+     "in": "end:Körper",
+     "keep": true
+    },
+    {
+     "id": "h_papa",
+     "type": "icon",
+     "kind": "heart",
+     "x": 900,
+     "y": 950,
+     "size": 60,
+     "in": "Papa meint",
+     "out": "Aber es fehlt"
+    },
+    {
+     "id": "t_wissen",
+     "type": "tag",
+     "text": "Wissen: da",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "fehlt nicht das Wissen",
+     "out": "Es fehlt der Weg"
+    },
+    {
+     "id": "t_weg",
+     "type": "tag",
+     "text": "fehlt: der Weg hinein",
+     "x": 540,
+     "y": 880,
+     "color": "rose",
+     "in": "Es fehlt der Weg",
+     "out": "Noch mehr lernen"
+    },
+    {
+     "id": "wolke_top",
+     "type": "icon",
+     "kind": "rain",
+     "x": 840,
+     "y": 495,
+     "size": 90,
+     "color": "#B7B3C8",
+     "in": "graue Wolke",
+     "out": "kommt alles zurück",
+     "keep": true
+    },
+    {
+     "id": "t_voll",
+     "type": "tag",
+     "text": "schon voll",
+     "x": 700,
+     "y": 860,
+     "color": "plum",
+     "in": "schon voll",
+     "out": "Und jetzt"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "fenster2",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end",
+     "enter": "fade",
+     "in": "Am Abend"
+    },
+    {
+     "id": "mond2",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "z": 0.5,
+     "keep": true,
+     "out": "end",
+     "enter": "fade",
+     "in": "Am Abend"
+    },
+    {
+     "id": "tisch2",
+     "type": "prop",
+     "kind": "table",
+     "x": 570,
+     "w": 560,
+     "h": 180,
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "enter": "fade",
+     "in": "Am Abend"
+    },
+    {
+     "id": "heft2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 560,
+     "y": 1278,
+     "w": 150,
+     "h": 64,
+     "text": [
+      "Bio"
+     ],
+     "size": 30,
+     "z": 4,
+     "keep": true,
+     "out": "end",
+     "enter": "fade",
+     "in": "Am Abend"
+    },
+    {
+     "id": "rucksack2",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 1000,
+     "w": 120,
+     "h": 150,
+     "color": "#9FD3C7",
+     "z": 3.6,
+     "keep": true,
+     "out": "end",
+     "enter": "fade",
+     "in": "Am Abend"
+    },
+    {
+     "id": "t_vergl",
+     "type": "tag",
+     "text": "jetzt vergleich",
+     "x": 600,
+     "y": 930,
+     "color": "rose",
+     "in": "Und jetzt",
+     "out": "Am Abend"
+    },
+    {
+     "id": "t_abend",
+     "type": "tag",
+     "text": "am Abend",
+     "x": 620,
+     "y": 930,
+     "color": "plum",
+     "in": "Am Abend",
+     "out": "Nicht Erklär"
+    },
+    {
+     "id": "c_nicht",
+     "type": "card",
+     "lines": [
+      "Erklär den",
+      "*Blutkreislauf*."
+     ],
+     "x": 720,
+     "y": 900,
+     "size": 36,
+     "in": "Nicht Erklär",
+     "out": "Sondern"
+    },
+    {
+     "id": "x_nicht",
+     "type": "icon",
+     "kind": "cross",
+     "x": 880,
+     "y": 860,
+     "size": 60,
+     "in": "Nicht Erklär+0.6",
+     "out": "Sondern"
+    },
+    {
+     "id": "p_q1",
+     "type": "bubble",
+     "from": "papa",
+     "text": "Was weißt du ganz *sicher*?",
+     "x": 760,
+     "y": 875,
+     "maxW": 320,
+     "size": 40,
+     "in": "Was weißt du",
+     "out": "Nach Kniebeugen"
+    },
+    {
+     "id": "j_a1",
+     "type": "bubble",
+     "from": "julian",
+     "text": "Nach Kniebeugen klopft das *Herz* schneller.",
+     "x": 560,
+     "y": 975,
+     "maxW": 340,
+     "size": 40,
+     "in": "Nach Kniebeugen",
+     "out": "Warum"
+    },
+    {
+     "id": "p_q2",
+     "type": "bubble",
+     "from": "papa",
+     "text": "*Warum?*",
+     "x": 780,
+     "y": 875,
+     "maxW": 240,
+     "size": 40,
+     "in": "Warum",
+     "out": "Die Muskeln"
+    },
+    {
+     "id": "j_a2",
+     "type": "bubble",
+     "from": "julian",
+     "text": "Die Muskeln brauchen *Sauerstoff*.",
+     "x": 560,
+     "y": 975,
+     "maxW": 340,
+     "size": 40,
+     "in": "Die Muskeln",
+     "out": "Woher"
+    },
+    {
+     "id": "p_q3",
+     "type": "bubble",
+     "from": "papa",
+     "text": "*Woher?*",
+     "x": 780,
+     "y": 875,
+     "maxW": 240,
+     "size": 40,
+     "in": "Woher",
+     "out": "Aus der Lunge"
+    },
+    {
+     "id": "j_a3",
+     "type": "bubble",
+     "from": "julian",
+     "text": "Aus der *Lunge*. Das Blut bringt ihn in den *Körper*.",
+     "x": 570,
+     "y": 975,
+     "maxW": 380,
+     "size": 40,
+     "in": "Aus der Lunge",
+     "out": "Schublade für"
+    },
+    {
+     "id": "lk_puls",
+     "type": "link",
+     "from": "n_herz",
+     "to": "n_puls",
+     "style": "line",
+     "in": "Nach Kniebeugen",
+     "keep": true
+    },
+    {
+     "id": "g1",
+     "type": "link",
+     "from": "n_puls",
+     "to": "n_herz",
+     "style": "gold",
+     "in": "klopft das Herz",
+     "keep": true
+    },
+    {
+     "id": "g2",
+     "type": "link",
+     "from": "n_herz",
+     "to": "n_lunge",
+     "style": "gold",
+     "in": "Aus der Lunge",
+     "keep": true
+    },
+    {
+     "id": "g3",
+     "type": "link",
+     "from": "n_lunge",
+     "to": "n_koerper",
+     "style": "gold",
+     "in": "in den Körper",
+     "keep": true
+    },
+    {
+     "id": "g4",
+     "type": "link",
+     "from": "n_koerper",
+     "to": "n_top",
+     "style": "gold",
+     "in": "kommt alles zurück",
+     "keep": true,
+     "fromSide": "top",
+     "toSide": "right"
+    },
+    {
+     "id": "n_puls",
+     "type": "node",
+     "x": 200,
+     "y": 900,
+     "w": 300,
+     "h": 100,
+     "label": "*Puls*",
+     "size": 42,
+     "color": "food",
+     "in": "Nach Kniebeugen",
+     "sub": "nach Kniebeugen",
+     "states": [
+      {
+       "at": "Nach Kniebeugen",
+       "state": "glow"
+      },
+      {
+       "at": "Warum",
+       "state": "normal"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 540,
+     "w": 470,
+     "h": 110,
+     "label": "Blut*kreislauf*",
+     "size": 48,
+     "color": "idea",
+     "states": [
+      {
+       "at": "kommt alles zurück",
+       "state": "gold+glow"
+      }
+     ]
+    },
+    {
+     "id": "n_herz",
+     "type": "node",
+     "x": 200,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Herz*",
+     "size": 40,
+     "color": "kids",
+     "sub": "pumpt Blut",
+     "states": [
+      {
+       "at": "klopft das Herz",
+       "state": "glow+check"
+      },
+      {
+       "at": "Warum",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n_lunge",
+     "type": "node",
+     "x": 540,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Lunge*",
+     "size": 40,
+     "color": "baby",
+     "sub": "holt Sauerstoff",
+     "states": [
+      {
+       "at": "Aus der Lunge",
+       "state": "glow+check"
+      },
+      {
+       "at": "in den Körper",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n_koerper",
+     "type": "node",
+     "x": 880,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Körper*",
+     "size": 40,
+     "color": "fresh",
+     "sub": "braucht Sauerstoff",
+     "states": [
+      {
+       "at": "Muskeln",
+       "state": "glow+check"
+      },
+      {
+       "at": "Woher",
+       "state": "check"
+      },
+      {
+       "at": "in den Körper",
+       "state": "glow+check"
+      },
+      {
+       "at": "Schublade für",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "teen",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "shirt": "#A8D5BA",
+     "pants": "#5B6E9C",
+     "id": "julian",
+     "x": 300,
+     "look": "right",
+     "mood": "neutral",
+     "talk": [
+      [
+       "Nach Kniebeugen",
+       "end:Herz schneller"
+      ],
+      [
+       "Die Muskeln",
+       "end:brauchen Sauerstoff"
+      ],
+      [
+       "Aus der Lunge",
+       "end:in den Körper"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Nach Kniebeugen",
+       "mood": "open"
+      },
+      {
+       "at": "Aus der Lunge",
+       "mood": "smile"
+      },
+      {
+       "at": "kommt alles zurück",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#C9D8F0",
+     "pants": "#6B5B7B",
+     "id": "papa",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "talk": [
+      [
+       "Was weißt du",
+       "end:ganz sicher"
+      ],
+      [
+       "Warum",
+       "end:Warum"
+      ],
+      [
+       "Woher",
+       "end:Woher"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Was weißt du",
+       "kind": "point",
+       "dur": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Das ist was ich die",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_start",
+     "type": "stamp",
+     "text": "Startschublade",
+     "x": 640,
+     "y": 905,
+     "rot": -0.06,
+     "size": 52,
+     "in": "Startschublade",
+     "out": "Von dort führt"
+    },
+    {
+     "id": "g5",
+     "type": "link",
+     "from": "n_puls",
+     "to": "n_top",
+     "style": "gold",
+     "in": "goldener Faden",
+     "keep": true,
+     "fromSide": "left",
+     "toSide": "left",
+     "bend": -120
+    },
+    {
+     "id": "wolke3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 450,
+     "y": 1000,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "Und wenn sein Kopf",
+     "out": "Dort fängt"
+    },
+    {
+     "id": "herz3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 312,
+     "y": 1262,
+     "size": 56,
+     "color": "#E5738F",
+     "beat": true,
+     "bpm": 140,
+     "z": 3.7,
+     "in": "klopft genau"
+    },
+    {
+     "id": "gl_brust",
+     "type": "link",
+     "from": {
+      "x": 312,
+      "y": 1262
+     },
+     "to": "n_puls",
+     "style": "gold",
+     "in": "in seiner Brust",
+     "keep": true,
+     "toSide": "bottom",
+     "bend": -240
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 540,
+     "w": 470,
+     "h": 110,
+     "label": "Blut*kreislauf*",
+     "size": 48,
+     "color": "idea",
+     "states": [
+      {
+       "at": "Und wenn sein Kopf",
+       "state": "gold"
+      },
+      {
+       "at": "Dort fängt",
+       "state": "gold+glow"
+      }
+     ]
+    },
+    {
+     "id": "n_puls",
+     "type": "node",
+     "x": 200,
+     "y": 900,
+     "w": 300,
+     "h": 100,
+     "label": "*Puls*",
+     "size": 42,
+     "color": "food",
+     "sub": "nach Kniebeugen",
+     "states": [
+      {
+       "at": "Startschublade",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Eine Sache",
+       "state": "gold+check"
+      },
+      {
+       "at": "klopft genau",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Dort fängt",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "teen",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "shirt": "#A8D5BA",
+     "pants": "#5B6E9C",
+     "id": "julian",
+     "x": 300,
+     "look": "right",
+     "mood": "happy",
+     "moods": [
+      {
+       "at": "Und wenn sein Kopf",
+       "mood": "neutral"
+      },
+      {
+       "at": "klopft genau",
+       "mood": "open"
+      },
+      {
+       "at": "Dort fängt",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#C9D8F0",
+     "pants": "#6B5B7B",
+     "id": "papa",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "moods": [
+      {
+       "at": "Dort fängt",
+       "mood": "happy"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Oben steht",
+   "x": 540,
+   "y": 540
+  },
+  {
+   "at": "graue Wolke",
+   "x": 840,
+   "y": 495
+  },
+  {
+   "at": "Nach Kniebeugen",
+   "x": 200,
+   "y": 900
+  },
+  {
+   "at": "Aus der Lunge",
+   "x": 540,
+   "y": 720
+  },
+  {
+   "at": "kommt alles zurück",
+   "x": 540,
+   "y": 540
+  },
+  {
+   "at": "Startschublade",
+   "x": 640,
+   "y": 905
+  },
+  {
+   "at": "in seiner Brust",
+   "x": 312,
+   "y": 1262
+  },
+  {
+   "at": "Dort fängt",
+   "x": 200,
+   "y": 900
+  }
+ ]
+}

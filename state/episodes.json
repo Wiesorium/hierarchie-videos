@@ -3,6 +3,147 @@
  "videos": [
   {
    "datum": "2026-12-05",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-05-abend-ich-hab-alles-gewusst",
+   "slug": "ich-hab-alles-gewusst",
+   "titel": "Ich hab alles gewusst!",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Blackout bei der mündlichen Prüfung (Jugendliche): „Erklär uns den Blutkreislauf“ fragt nach einem Wort ganz oben; wer dort sucht, will das ganze Bild auf einmal, und unter Stress hängt oben oft eine graue Wolke. Gelernt ist es trotzdem, es liegt in den Schubladen darunter (Herz, Lunge, Körper). Der Weg hinein führt von unten über „die Startschublade“: etwas, das man ganz sicher weiß und selbst erlebt hat, hier der Puls nach zehn Kniebeugen in Bio. Pointe: Das Herzklopfen bei der Prüfung ist genau dieser Puls. „Dann lern halt mehr“ füllt nur Schubladen, die schon voll sind; „Was weißt du ganz sicher?“ fragt von unten. Ehrlich: Der Kopf darf wieder leer werden. Julian, dreizehn, Bio-Prüfung bei Frau Huber, am Abend übt Papa mit ihm.",
+   "reihe": "Julian und der Blackout (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Kinderzitat",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn dein Kind auch Blackouts kennt.",
+   "hooks": {
+    "a": "„Ich hab alles gewusst. Dann war’s weg.“"
+   },
+   "dauer": {
+    "a": 86.1
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/7modWV7WC5GZYNtVURD9",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 3.870 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Neu in der Engine: pochendes Herz-Icon (\"beat\": true).",
+   "fertig_am": "2026-12-05 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-06 18:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/4lFvo9UcJA.mp4",
+    "antwort": [
+     {
+      "postId": "cmxascez50kghl407jjfmofjo",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxascezm0kgil407faq3s7x0",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxascf010kgjl407noiu4fj3",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-05",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-05-abend-julian-faengt-beim-herzklopfen-an",
+   "slug": "julian-faengt-beim-herzklopfen-an",
+   "titel": "Julian fängt beim Herzklopfen an",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Blackout bei der mündlichen Prüfung (Jugendliche): „Erklär uns den Blutkreislauf“ fragt nach einem Wort ganz oben; wer dort sucht, will das ganze Bild auf einmal, und unter Stress hängt oben oft eine graue Wolke. Gelernt ist es trotzdem, es liegt in den Schubladen darunter (Herz, Lunge, Körper). Der Weg hinein führt von unten über „die Startschublade“: etwas, das man ganz sicher weiß und selbst erlebt hat, hier der Puls nach zehn Kniebeugen in Bio. Pointe: Das Herzklopfen bei der Prüfung ist genau dieser Puls. „Dann lern halt mehr“ füllt nur Schubladen, die schon voll sind; „Was weißt du ganz sicher?“ fragt von unten. Ehrlich: Der Kopf darf wieder leer werden. Julian, dreizehn, Bio-Prüfung bei Frau Huber, am Abend übt Papa mit ihm.",
+   "reihe": "Julian und der Blackout (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Ergebnis zuerst",
+   "cta": "follow",
+   "cta_text": "Folg mir für mehr Kinder, die aus dem Blackout finden.",
+   "hooks": {
+    "b": "Diesmal rettet ihn sein Herzklopfen."
+   },
+   "dauer": {
+    "b": 79.6
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/7modWV7WC5GZYNtVURD9",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 3.870 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Neu in der Engine: pochendes Herz-Icon (\"beat\": true).",
+   "fertig_am": "2026-12-05 abend",
+   "postiz": {
+    "typ": "entwurf",
+    "zeit": "2026-12-06 18:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/AJG9kzYf8B.mp4",
+    "antwort": [
+     {
+      "postId": "cmxascheo0kmys707zvftlg51",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxaschf50kmzs707cyoi8d4z",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxaschfl0kn1s707hf8iku8j",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-05",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-05-abend-dann-lern-halt-mehr",
+   "slug": "dann-lern-halt-mehr",
+   "titel": "„Dann lern halt mehr!“",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Blackout bei der mündlichen Prüfung (Jugendliche): „Erklär uns den Blutkreislauf“ fragt nach einem Wort ganz oben; wer dort sucht, will das ganze Bild auf einmal, und unter Stress hängt oben oft eine graue Wolke. Gelernt ist es trotzdem, es liegt in den Schubladen darunter (Herz, Lunge, Körper). Der Weg hinein führt von unten über „die Startschublade“: etwas, das man ganz sicher weiß und selbst erlebt hat, hier der Puls nach zehn Kniebeugen in Bio. Pointe: Das Herzklopfen bei der Prüfung ist genau dieser Puls. „Dann lern halt mehr“ füllt nur Schubladen, die schon voll sind; „Was weißt du ganz sicher?“ fragt von unten. Ehrlich: Der Kopf darf wieder leer werden. Julian, dreizehn, Bio-Prüfung bei Frau Huber, am Abend übt Papa mit ihm.",
+   "reihe": "Julian und der Blackout (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Du-Fehler",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn du lieber von unten abfragst.",
+   "hooks": {
+    "c": "„Dann lern halt mehr!“ hilft beim Blackout nicht."
+   },
+   "dauer": {
+    "c": 79.23
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/7modWV7WC5GZYNtVURD9",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 3.870 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Neu in der Engine: pochendes Herz-Icon (\"beat\": true).",
+   "fertig_am": "2026-12-05 abend",
+   "postiz": {
+    "typ": "entwurf",
+    "zeit": "2026-12-06 18:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/ip8QP9pgnq.mp4",
+    "antwort": [
+     {
+      "postId": "cmxascifa0kgnl407qn7vckyn",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxascifp0kgol40710ud2bkr",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxascig50kgpl407rf1p5m4s",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-05",
    "slot": "morgen",
    "ordner": "episodes/2026-12-05-morgen-ich-fahr-nicht-auf-landschulwoche",
    "slug": "ich-fahr-nicht-auf-landschulwoche",

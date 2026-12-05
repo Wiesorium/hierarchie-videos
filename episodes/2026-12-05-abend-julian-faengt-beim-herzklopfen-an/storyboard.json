@@ -1,0 +1,775 @@
+{
+ "slug": "julian-faengt-beim-herzklopfen-an",
+ "title": "Julian fängt beim Herzklopfen an",
+ "cta": "follow",
+ "hero": "julian",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 470,
+   "y": 1180,
+   "dy": 60
+  }
+ },
+ "hooks": {
+  "b": {
+   "label": "Ergebnis zuerst",
+   "audio": "Diesmal rettet ihn sein Herzklopfen.",
+   "card": [
+    "Zweite Prüfung.",
+    "*Gleiche Frage.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Julian ist dreizehn. Bio, mündliche Prüfung, zum zweiten Mal. Frau Huber fragt wieder: „Erklär uns den Blutkreislauf.“ Wieder ist sein Kopf kurz leer. Aber diesmal denkt er: Mein Herz klopft. Gut. Da fang ich an. Wie genau, zeig ich dir am Ende.",
+  "block1": "Eine Woche vorher ging gar nichts. Schau dir das als Knoten an. Oben steht: Blutkreislauf. Wer oben sucht, will das ganze Bild auf einmal. Und unter Stress hängt oben oft eine graue Wolke.",
+  "rehook1": "Ganz kurz noch das, dann kommt das Beste.",
+  "block2": "Gelernt hat Julian es trotzdem. Es liegt in den Schubladen darunter: Herz, Lunge, Körper. Und ganz unten liegt etwas, das er selbst erlebt hat. In Bio haben sie nach zehn Kniebeugen den Puls gefühlt. Das ist seine Startschublade: etwas, das er ganz sicher weiß. Mit Papa hat er geübt, dort anzufangen.",
+  "rehook2": "Und das hat mich selbst überrascht.",
+  "block3": "Sein Herzklopfen bei der Prüfung ist genau dieser Puls. Von dort geht er nach oben, Schublade für Schublade. Die Muskeln brauchen Sauerstoff. Den holt das Blut in der Lunge. Das Herz pumpt es in den ganzen Körper. Frau Huber nickt.",
+  "closing": "Wo fängt dein Kind an, wenn der Kopf leer ist?",
+  "cta": "Folg mir für mehr Kinder, die aus dem Blackout finden."
+ },
+ "question": [
+  "Wo fängt dein Kind an,",
+  "wenn der Kopf leer ist?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "für mehr Kinder, die",
+   "aus dem Blackout finden"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "pult0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 880,
+     "w": 240,
+     "h": 130,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "teen",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "shirt": "#A8D5BA",
+     "pants": "#5B6E9C",
+     "id": "julian",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Kopf kurz leer",
+       "mood": "scared"
+      },
+      {
+       "at": "Aber diesmal",
+       "mood": "open"
+      },
+      {
+       "at": "Da fang ich",
+       "mood": "smile"
+      },
+      {
+       "at": "Eine Woche vorher",
+       "mood": "scared"
+      },
+      {
+       "at": "Gelernt hat",
+       "mood": "neutral"
+      },
+      {
+       "at": "Startschublade",
+       "mood": "open"
+      },
+      {
+       "at": "Sein Herzklopfen",
+       "mood": "open"
+      },
+      {
+       "at": "Von dort geht",
+       "mood": "smile"
+      },
+      {
+       "at": "Frau Huber nickt",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Die Muskeln",
+       "end:ganzen Körper"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "teacher",
+     "shirt": "#E5F4E4",
+     "pants": "#6B5B7B",
+     "id": "huber",
+     "x": 880,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Erklär uns",
+       "end:den Blutkreislauf"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Eine Woche vorher",
+       "mood": "neutral"
+      },
+      {
+       "at": "Sein Herzklopfen",
+       "mood": "smile"
+      },
+      {
+       "at": "Frau Huber nickt",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 348,
+     "y": 1262,
+     "size": 56,
+     "color": "#E5738F",
+     "beat": true,
+     "bpm": 150,
+     "z": 3.7,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "tafel0",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 560,
+     "y": 690,
+     "w": 620,
+     "h": 300,
+     "text": [
+      "Blut*kreislauf*",
+      " "
+     ],
+     "size": 76,
+     "keep": true,
+     "out": "Schau dir das",
+     "in": "start",
+     "enter": "fade"
+    },
+    {
+     "id": "tafelherz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 560,
+     "y": 760,
+     "size": 84,
+     "color": "#F2A3B5",
+     "z": 0.5,
+     "keep": true,
+     "out": "Schau dir das",
+     "in": "start",
+     "enter": "fade"
+    },
+    {
+     "id": "t_zweit",
+     "type": "tag",
+     "text": "zum zweiten Mal",
+     "x": 540,
+     "y": 480,
+     "color": "plum",
+     "in": "zum zweiten",
+     "out": "Frau Huber"
+    },
+    {
+     "id": "b_huber",
+     "type": "bubble",
+     "from": "huber",
+     "text": "Erklär uns den *Blutkreislauf*.",
+     "x": 640,
+     "y": 930,
+     "maxW": 380,
+     "size": 40,
+     "in": "Frau Huber fragt",
+     "out": "Wieder ist"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 450,
+     "y": 980,
+     "size": 80,
+     "color": "#B7B3C8",
+     "in": "Kopf kurz leer",
+     "out": "Da fang ich"
+    },
+    {
+     "id": "denk",
+     "type": "thought",
+     "from": "julian",
+     "text": "Mein *Herz* klopft. *Gut.*",
+     "x": 560,
+     "y": 920,
+     "size": 40,
+     "in": "Aber diesmal",
+     "out": "Wie genau"
+    },
+    {
+     "id": "t_ende",
+     "type": "tag",
+     "text": "zeig ich dir am Ende",
+     "x": 600,
+     "y": 930,
+     "color": "rose",
+     "in": "Wie genau"
+    }
+   ]
+  },
+  {
+   "at": "Eine Woche vorher",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_woche",
+     "type": "tag",
+     "text": "eine Woche vorher",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Eine Woche",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 330,
+     "y": 950,
+     "size": 100,
+     "color": "#B7B3C8",
+     "in": "Eine Woche",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "leer1",
+     "type": "thought",
+     "from": "julian",
+     "text": "*?*",
+     "x": 560,
+     "y": 930,
+     "size": 60,
+     "in": "ging gar nichts",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 540,
+     "w": 470,
+     "h": 110,
+     "label": "Blut*kreislauf*",
+     "size": 48,
+     "color": "idea",
+     "in": "Oben steht",
+     "states": [
+      {
+       "at": "Oben steht",
+       "state": "glow"
+      },
+      {
+       "at": "Wer oben sucht",
+       "state": "glow"
+      },
+      {
+       "at": "graue Wolke",
+       "state": "empty"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "wolke_top",
+     "type": "icon",
+     "kind": "rain",
+     "x": 840,
+     "y": 495,
+     "size": 90,
+     "color": "#B7B3C8",
+     "in": "graue Wolke",
+     "out": "nach oben Schublade",
+     "keep": true
+    },
+    {
+     "id": "t_ganz",
+     "type": "tag",
+     "text": "das ganze Bild auf einmal",
+     "x": 620,
+     "y": 900,
+     "color": "plum",
+     "in": "Wer oben sucht",
+     "out": "graue Wolke"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "t_kurz",
+     "type": "tag",
+     "text": "ganz kurz noch das",
+     "x": 600,
+     "y": 930,
+     "color": "rose",
+     "in": "Ganz kurz",
+     "out": "Gelernt hat"
+    },
+    {
+     "id": "n_herz",
+     "type": "node",
+     "x": 200,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Herz*",
+     "size": 40,
+     "color": "kids",
+     "in": "Herz Lunge",
+     "sub": "pumpt Blut",
+     "states": [
+      {
+       "at": "Herz Lunge",
+       "state": "glow"
+      },
+      {
+       "at": "ganz unten",
+       "state": "normal"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_lunge",
+     "type": "node",
+     "x": 540,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Lunge*",
+     "size": 40,
+     "color": "baby",
+     "in": "Lunge Körper",
+     "sub": "holt Sauerstoff",
+     "states": [
+      {
+       "at": "Lunge Körper",
+       "state": "glow"
+      },
+      {
+       "at": "ganz unten",
+       "state": "normal"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_koerper",
+     "type": "node",
+     "x": 880,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Körper*",
+     "size": 40,
+     "color": "fresh",
+     "in": "end:Körper",
+     "sub": "braucht Sauerstoff",
+     "states": [
+      {
+       "at": "end:Körper",
+       "state": "glow"
+      },
+      {
+       "at": "ganz unten",
+       "state": "normal"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_puls",
+     "type": "node",
+     "x": 200,
+     "y": 900,
+     "w": 300,
+     "h": 100,
+     "label": "*Puls*",
+     "size": 42,
+     "color": "food",
+     "in": "ganz unten",
+     "sub": "nach Kniebeugen",
+     "states": [
+      {
+       "at": "ganz unten",
+       "state": "glow"
+      },
+      {
+       "at": "Startschublade",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Mit Papa",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lk_herz",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_herz",
+     "style": "line",
+     "in": "Herz Lunge",
+     "keep": true
+    },
+    {
+     "id": "lk_lunge",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_lunge",
+     "style": "line",
+     "in": "Lunge Körper",
+     "keep": true
+    },
+    {
+     "id": "lk_koerper",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_koerper",
+     "style": "line",
+     "in": "end:Körper",
+     "keep": true
+    },
+    {
+     "id": "lk_puls",
+     "type": "link",
+     "from": "n_herz",
+     "to": "n_puls",
+     "style": "line",
+     "in": "ganz unten",
+     "keep": true
+    },
+    {
+     "id": "t_gelernt",
+     "type": "tag",
+     "text": "gelernt ist es trotzdem",
+     "x": 640,
+     "y": 930,
+     "color": "plum",
+     "in": "Gelernt hat",
+     "out": "ganz unten"
+    },
+    {
+     "id": "t_knie",
+     "type": "tag",
+     "text": "zehn Kniebeugen",
+     "x": 640,
+     "y": 930,
+     "color": "plum",
+     "in": "Kniebeugen",
+     "out": "Startschublade"
+    },
+    {
+     "id": "st_start",
+     "type": "stamp",
+     "text": "Startschublade",
+     "x": 640,
+     "y": 905,
+     "rot": -0.06,
+     "size": 52,
+     "in": "Startschublade",
+     "out": "Mit Papa"
+    },
+    {
+     "id": "t_papa",
+     "type": "tag",
+     "text": "mit Papa geübt",
+     "x": 640,
+     "y": 930,
+     "color": "plum",
+     "in": "Mit Papa",
+     "out": "Und das hat"
+    }
+   ]
+  },
+  {
+   "at": "Und das hat mich",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_ueber",
+     "type": "tag",
+     "text": "hat mich selbst überrascht",
+     "x": 600,
+     "y": 930,
+     "color": "rose",
+     "in": "Und das hat",
+     "out": "Sein Herzklopfen"
+    },
+    {
+     "id": "gl_brust",
+     "type": "link",
+     "from": {
+      "x": 348,
+      "y": 1262
+     },
+     "to": "n_puls",
+     "style": "gold",
+     "in": "genau dieser Puls",
+     "keep": true,
+     "out": "end",
+     "toSide": "bottom",
+     "bend": -260
+    },
+    {
+     "id": "g1",
+     "type": "link",
+     "from": "n_puls",
+     "to": "n_herz",
+     "style": "gold",
+     "in": "Von dort geht",
+     "keep": true
+    },
+    {
+     "id": "g2",
+     "type": "link",
+     "from": "n_herz",
+     "to": "n_lunge",
+     "style": "gold",
+     "in": "in der Lunge",
+     "keep": true
+    },
+    {
+     "id": "g3",
+     "type": "link",
+     "from": "n_lunge",
+     "to": "n_koerper",
+     "style": "gold",
+     "in": "ganzen Körper",
+     "keep": true
+    },
+    {
+     "id": "g4",
+     "type": "link",
+     "from": "n_koerper",
+     "to": "n_top",
+     "style": "gold",
+     "in": "Frau Huber nickt",
+     "keep": true,
+     "fromSide": "top",
+     "toSide": "right"
+    },
+    {
+     "id": "ok",
+     "type": "icon",
+     "kind": "check",
+     "x": 640,
+     "y": 930,
+     "size": 80,
+     "in": "Frau Huber nickt"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 540,
+     "w": 470,
+     "h": 110,
+     "label": "Blut*kreislauf*",
+     "size": 48,
+     "color": "idea",
+     "states": [
+      {
+       "at": "Frau Huber nickt",
+       "state": "gold+glow"
+      }
+     ]
+    },
+    {
+     "id": "n_herz",
+     "type": "node",
+     "x": 200,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Herz*",
+     "size": 40,
+     "color": "kids",
+     "sub": "pumpt Blut",
+     "states": [
+      {
+       "at": "Von dort geht",
+       "state": "glow"
+      },
+      {
+       "at": "Die Muskeln",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n_lunge",
+     "type": "node",
+     "x": 540,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Lunge*",
+     "size": 40,
+     "color": "baby",
+     "sub": "holt Sauerstoff",
+     "states": [
+      {
+       "at": "in der Lunge",
+       "state": "glow+check"
+      },
+      {
+       "at": "Das Herz pumpt",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n_koerper",
+     "type": "node",
+     "x": 880,
+     "y": 720,
+     "w": 280,
+     "h": 92,
+     "label": "*Körper*",
+     "size": 40,
+     "color": "fresh",
+     "sub": "braucht Sauerstoff",
+     "states": [
+      {
+       "at": "Die Muskeln",
+       "state": "glow"
+      },
+      {
+       "at": "ganzen Körper",
+       "state": "glow+check"
+      },
+      {
+       "at": "Frau Huber",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n_puls",
+     "type": "node",
+     "x": 200,
+     "y": 900,
+     "w": 300,
+     "h": 100,
+     "label": "*Puls*",
+     "size": 42,
+     "color": "food",
+     "sub": "nach Kniebeugen",
+     "states": [
+      {
+       "at": "genau dieser Puls",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Die Muskeln",
+       "state": "gold"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Oben steht",
+   "x": 540,
+   "y": 540
+  },
+  {
+   "at": "graue Wolke",
+   "x": 840,
+   "y": 495
+  },
+  {
+   "at": "ganz unten",
+   "x": 200,
+   "y": 900
+  },
+  {
+   "at": "Startschublade",
+   "x": 640,
+   "y": 905
+  },
+  {
+   "at": "genau dieser Puls",
+   "x": 348,
+   "y": 1262
+  },
+  {
+   "at": "in der Lunge",
+   "x": 540,
+   "y": 720
+  },
+  {
+   "at": "ganzen Körper",
+   "x": 880,
+   "y": 720
+  },
+  {
+   "at": "Frau Huber nickt",
+   "x": 540,
+   "y": 540
+  }
+ ]
+}
