@@ -1,0 +1,1178 @@
+{
+ "slug": "ich-fahr-nicht-auf-landschulwoche",
+ "title": "Ich fahr nicht auf Landschulwoche!",
+ "cta": "follow",
+ "hero": "lukas",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 430,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich fahr nicht auf Landschulwoche.“",
+   "card": [
+    "Fünf Tage.",
+    "*Ohne Mama.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Lukas beim Zubettgehen. Er ist neun. In drei Wochen fährt seine Klasse weg, fünf Tage. Sein bester Freund Ben fährt mit. Trotzdem fühlt sich die ganze Woche grau an. Merk dir das.",
+  "block1": "Schau dir das als Knoten an. Oben steht: Landschulwoche. Darunter hängen die einzelnen Teile: Bus, Zimmer, Wandern, Essen, Einschlafen. Lukas sieht nur den Knoten ganz oben. Also fragt Mama nach unten. „Der Bus?“ „Da sitz ich neben Ben.“ „Das Zimmer?“ „Mit Ben und Tobi!“ Wandern und Essen? Geht.",
+  "rehook1": "So. Jetzt der wichtige Teil.",
+  "block2": "„Und das Einschlafen?“ Lukas wird still. „Da bist du nicht da.“ Das ist, was ich die graue Schublade nenne. Nur eine einzige Schublade ist grau. Aber von oben sieht der ganze Knoten grau aus.",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "Was gehört daheim zum Einschlafen? Sein Plüschigel. Mamas Satz: Schlaf gut, mein Großer. Und das Licht im Gang. Der Igel kommt in den Rucksack. Mama schreibt ihren Satz auf einen Zettel. Und für das Licht packt Lukas ein kleines Nachtlicht ein. Vielleicht hat er am zweiten Abend trotzdem Heimweh. Aber dann weiß er, welche Schublade es ist.",
+  "closing": "Welche Schublade ist bei deinem Kind gerade grau?",
+  "cta": "Folg mir, wenn dein Kind auch bald zum ersten Mal wegfährt."
+ },
+ "question": [
+  "Welche Schublade ist bei deinem Kind",
+  "gerade grau?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn dein Kind auch bald",
+   "zum ersten Mal wegfährt"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "keep": true
+    },
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 250,
+     "w": 400,
+     "h": 200,
+     "keep": true
+    },
+    {
+     "id": "igel_bett",
+     "type": "icon",
+     "kind": "hedgehog",
+     "x": 165,
+     "y": 1346,
+     "size": 84,
+     "z": 2,
+     "keep": true,
+     "out": "Der Igel kommt"
+    },
+    {
+     "id": "rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 610,
+     "w": 140,
+     "h": 170,
+     "color": "#9FD3C7",
+     "z": 3.6,
+     "keep": true
+    },
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "keep": true,
+     "talk": [
+      [
+       "@-1.8",
+       "@-0.1"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Er ist",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "moods": [
+      {
+       "at": "Das sagt Lukas",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1000,
+     "size": 96,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Lukas sieht nur"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Ich fahr *nicht* auf Landschul*woche*.",
+     "x": 470,
+     "y": 900,
+     "maxW": 380,
+     "size": 40,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_neun",
+     "type": "tag",
+     "text": "Lukas, neun",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Er ist",
+     "out": "fährt seine Klasse"
+    },
+    {
+     "id": "c_lsw",
+     "type": "card",
+     "lines": [
+      "Landschulwoche",
+      "*fünf Tage*"
+     ],
+     "x": 540,
+     "y": 620,
+     "size": 48,
+     "in": "fährt seine Klasse",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "h_ben",
+     "type": "icon",
+     "kind": "heart",
+     "x": 680,
+     "y": 830,
+     "size": 54,
+     "in": "Sein bester Freund",
+     "out": "Trotzdem"
+    },
+    {
+     "id": "t_ben",
+     "type": "tag",
+     "text": "Ben fährt mit",
+     "x": 820,
+     "y": 830,
+     "color": "plum",
+     "in": "Sein bester Freund",
+     "out": "Trotzdem"
+    },
+    {
+     "id": "wolke_grau",
+     "type": "icon",
+     "kind": "rain",
+     "x": 840,
+     "y": 560,
+     "size": 120,
+     "color": "#B7B3C8",
+     "in": "die ganze Woche",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_merk",
+     "type": "tag",
+     "text": "merk dir das",
+     "x": 540,
+     "y": 880,
+     "color": "rose",
+     "in": "Merk dir das",
+     "out": "Schau dir das"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als Knoten",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "moods": [
+      {
+       "at": "Lukas sieht nur",
+       "mood": "worried"
+      },
+      {
+       "at": "Da sitz",
+       "mood": "smile"
+      },
+      {
+       "at": "Mit Ben",
+       "mood": "happy"
+      },
+      {
+       "at": "Geht",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Da sitz",
+       "end:neben Ben"
+      ],
+      [
+       "Mit Ben",
+       "end:und Tobi"
+      ],
+      [
+       "Geht",
+       "end:Geht"
+      ]
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Also fragt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "fragt Mama nach unten",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Der Bus",
+       "end:Der Bus"
+      ],
+      [
+       "Das Zimmer",
+       "end:Das Zimmer"
+      ]
+     ]
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 470,
+     "h": 110,
+     "label": "Landschul*woche*",
+     "size": 48,
+     "color": "#D6D2DE",
+     "in": "Oben steht",
+     "states": [
+      {
+       "at": "Oben steht",
+       "state": "glow"
+      },
+      {
+       "at": "Darunter hängen",
+       "state": "normal"
+      },
+      {
+       "at": "Knoten ganz oben",
+       "state": "glow"
+      },
+      {
+       "at": "Also fragt",
+       "state": "heavy"
+      }
+     ],
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "wolke_top",
+     "type": "icon",
+     "kind": "rain",
+     "x": 840,
+     "y": 520,
+     "size": 84,
+     "color": "#B7B3C8",
+     "in": "Lukas sieht nur",
+     "out": "Was gehört daheim",
+     "keep": true
+    },
+    {
+     "id": "n_bus",
+     "type": "node",
+     "x": 130,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Bus",
+     "size": 34,
+     "color": "baby",
+     "in": "Bus",
+     "states": [
+      {
+       "at": "Bus",
+       "state": "glow"
+      },
+      {
+       "at": "Lukas sieht nur",
+       "state": "dim"
+      },
+      {
+       "at": "Der Bus",
+       "state": "glow"
+      },
+      {
+       "at": "neben Ben",
+       "state": "check"
+      }
+     ],
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "lk_bus",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_bus",
+     "style": "line",
+     "in": "Bus",
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "n_zimmer",
+     "type": "node",
+     "x": 335,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Zimmer",
+     "size": 34,
+     "color": "fresh",
+     "in": "Zimmer",
+     "states": [
+      {
+       "at": "Zimmer",
+       "state": "glow"
+      },
+      {
+       "at": "Lukas sieht nur",
+       "state": "dim"
+      },
+      {
+       "at": "Das Zimmer",
+       "state": "glow"
+      },
+      {
+       "at": "und Tobi",
+       "state": "check"
+      }
+     ],
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "lk_zimmer",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_zimmer",
+     "style": "line",
+     "in": "Zimmer",
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "n_wandern",
+     "type": "node",
+     "x": 540,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Wandern",
+     "size": 34,
+     "color": "food",
+     "in": "Wandern",
+     "states": [
+      {
+       "at": "Wandern",
+       "state": "glow"
+      },
+      {
+       "at": "Lukas sieht nur",
+       "state": "dim"
+      },
+      {
+       "at": "Wandern und",
+       "state": "glow"
+      },
+      {
+       "at": "Geht",
+       "state": "check"
+      }
+     ],
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "lk_wandern",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_wandern",
+     "style": "line",
+     "in": "Wandern",
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "n_essen",
+     "type": "node",
+     "x": 745,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Essen",
+     "size": 34,
+     "color": "idea",
+     "in": "Essen",
+     "states": [
+      {
+       "at": "Essen",
+       "state": "glow"
+      },
+      {
+       "at": "Lukas sieht nur",
+       "state": "dim"
+      },
+      {
+       "at": "Wandern und+0.3",
+       "state": "glow"
+      },
+      {
+       "at": "Geht+0.2",
+       "state": "check"
+      }
+     ],
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "lk_essen",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_essen",
+     "style": "line",
+     "in": "Essen",
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "n_schlaf",
+     "type": "node",
+     "x": 950,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Einschlafen",
+     "size": 28,
+     "color": "#C9C5D4",
+     "in": "Einschlafen",
+     "states": [
+      {
+       "at": "Einschlafen",
+       "state": "glow"
+      },
+      {
+       "at": "Lukas sieht nur",
+       "state": "dim"
+      }
+     ],
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "lk_schlaf",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_schlaf",
+     "style": "line",
+     "in": "Einschlafen",
+     "keep": true,
+     "out": "Was gehört daheim"
+    },
+    {
+     "id": "m_bus",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Der *Bus*?",
+     "x": 770,
+     "y": 905,
+     "maxW": 260,
+     "size": 40,
+     "in": "Der Bus",
+     "out": "Da sitz"
+    },
+    {
+     "id": "l_bus",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Da sitz ich neben *Ben*.",
+     "x": 400,
+     "y": 950,
+     "maxW": 330,
+     "size": 40,
+     "in": "Da sitz",
+     "out": "Das Zimmer"
+    },
+    {
+     "id": "m_zim",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Das *Zimmer*?",
+     "x": 770,
+     "y": 905,
+     "maxW": 260,
+     "size": 40,
+     "in": "Das Zimmer",
+     "out": "Mit Ben"
+    },
+    {
+     "id": "l_zim",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Mit Ben und *Tobi*!",
+     "x": 400,
+     "y": 950,
+     "maxW": 330,
+     "size": 40,
+     "in": "Mit Ben",
+     "out": "Wandern und"
+    },
+    {
+     "id": "t_we",
+     "type": "tag",
+     "text": "Wandern? Essen?",
+     "x": 760,
+     "y": 905,
+     "color": "plum",
+     "in": "Wandern und"
+    },
+    {
+     "id": "l_geht",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "*Geht.*",
+     "x": 400,
+     "y": 950,
+     "maxW": 200,
+     "size": 40,
+     "in": "Geht",
+     "out": null
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der wichtige",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "moods": [
+      {
+       "at": "Lukas wird still",
+       "mood": "sad"
+      }
+     ],
+     "talk": [
+      [
+       "Da bist du",
+       "end:nicht da"
+      ]
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Lukas wird still",
+       "mood": "worried"
+      }
+     ],
+     "talk": [
+      [
+       "Und das Einschlafen",
+       "end:Und das Einschlafen"
+      ]
+     ]
+    },
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "jetzt der wichtige Teil",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "So Jetzt",
+     "out": "Und das Einschlafen"
+    },
+    {
+     "id": "m_schlaf",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Und das *Einschlafen*?",
+     "x": 760,
+     "y": 905,
+     "maxW": 300,
+     "size": 40,
+     "in": "Und das Einschlafen",
+     "out": "Da bist du"
+    },
+    {
+     "id": "l_schlaf",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Da bist du *nicht* da.",
+     "x": 400,
+     "y": 950,
+     "maxW": 330,
+     "size": 40,
+     "in": "Da bist du",
+     "out": "Das ist was"
+    },
+    {
+     "id": "n_schlaf",
+     "type": "node",
+     "x": 950,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Einschlafen",
+     "size": 28,
+     "color": "#C9C5D4",
+     "states": [
+      {
+       "at": "Und das Einschlafen",
+       "state": "glow"
+      },
+      {
+       "at": "Da bist du",
+       "state": "heavy+red"
+      },
+      {
+       "at": "einzige Schublade",
+       "state": "glow+heavy+red"
+      },
+      {
+       "at": "Aber von oben",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "wolke_s",
+     "type": "icon",
+     "kind": "rain",
+     "x": 960,
+     "y": 668,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "Da bist du",
+     "out": "kleines Nachtlicht+1",
+     "keep": true
+    },
+    {
+     "id": "st_grau",
+     "type": "stamp",
+     "text": "graue Schublade",
+     "x": 540,
+     "y": 930,
+     "rot": -0.06,
+     "size": 52,
+     "in": "graue Schublade",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "l_rot",
+     "type": "link",
+     "from": "n_schlaf",
+     "to": "n_top",
+     "style": "red",
+     "in": "Aber von oben",
+     "out": "Was gehört daheim",
+     "keep": true
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 470,
+     "h": 110,
+     "label": "Landschul*woche*",
+     "size": 48,
+     "color": "#D6D2DE",
+     "in": null,
+     "states": [
+      {
+       "at": "Aber von oben",
+       "state": "heavy+red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "t_konkret",
+     "type": "tag",
+     "text": "so sieht’s konkret aus",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Was gehört daheim",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "moods": [
+      {
+       "at": "Was gehört daheim",
+       "mood": "neutral"
+      },
+      {
+       "at": "Sein Plüschigel",
+       "mood": "smile"
+      },
+      {
+       "at": "packt Lukas",
+       "mood": "happy"
+      },
+      {
+       "at": "trotzdem Heimweh",
+       "mood": "neutral"
+      },
+      {
+       "at": "welche Schublade es",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "packt Lukas",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Was gehört daheim",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "schreibt ihren Satz",
+       "kind": "think",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "wolke_s",
+     "type": "icon",
+     "kind": "rain",
+     "x": 760,
+     "y": 520,
+     "size": 64,
+     "color": "#B7B3C8",
+     "in": null,
+     "out": "kleines Nachtlicht+1"
+    },
+    {
+     "id": "wolke_klein",
+     "type": "icon",
+     "kind": "rain",
+     "x": 780,
+     "y": 525,
+     "size": 44,
+     "color": "#B7B3C8",
+     "in": "trotzdem Heimweh",
+     "out": "welche Schublade es"
+    },
+    {
+     "id": "t_abend",
+     "type": "tag",
+     "text": "zweiter Abend?",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Vielleicht hat er",
+     "out": "Aber dann weiß"
+    },
+    {
+     "id": "n_schlaf_top",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 380,
+     "h": 108,
+     "label": "Ein*schlafen*",
+     "sub": "daheim",
+     "size": 46,
+     "color": "#C9C5D4",
+     "in": "Was gehört daheim",
+     "keep": true,
+     "states": [
+      {
+       "at": "Was gehört daheim",
+       "state": "heavy+red"
+      },
+      {
+       "at": "kleines Nachtlicht+1",
+       "state": "normal"
+      },
+      {
+       "at": "trotzdem Heimweh",
+       "state": "question"
+      },
+      {
+       "at": "welche Schublade es",
+       "state": "gold+glow"
+      }
+     ]
+    },
+    {
+     "id": "g_igel",
+     "type": "node",
+     "x": 205,
+     "y": 790,
+     "w": 250,
+     "h": 92,
+     "label": "Plüsch*igel*",
+     "size": 38,
+     "color": "kids",
+     "in": "Sein Plüschigel",
+     "states": [
+      {
+       "at": "Sein Plüschigel",
+       "state": "glow"
+      },
+      {
+       "at": "Der Igel kommt+0.9",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "g_satz",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 300,
+     "h": 92,
+     "label": "„Schlaf gut,“",
+     "sub": "mein Großer.",
+     "size": 34,
+     "color": "idea",
+     "in": "Mamas Satz",
+     "states": [
+      {
+       "at": "Mamas Satz",
+       "state": "glow"
+      },
+      {
+       "at": "auf einen Zettel",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "g_licht",
+     "type": "node",
+     "x": 875,
+     "y": 790,
+     "w": 250,
+     "h": 92,
+     "label": "Licht im *Gang*",
+     "size": 36,
+     "color": "food",
+     "in": "Licht im Gang",
+     "states": [
+      {
+       "at": "Licht im Gang",
+       "state": "glow"
+      },
+      {
+       "at": "kleines Nachtlicht+0.9",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "gl_igel",
+     "type": "link",
+     "from": "n_schlaf_top",
+     "to": "g_igel",
+     "style": "gold",
+     "in": "Sein Plüschigel"
+    },
+    {
+     "id": "gl_satz",
+     "type": "link",
+     "from": "n_schlaf_top",
+     "to": "g_satz",
+     "style": "gold",
+     "in": "Mamas Satz"
+    },
+    {
+     "id": "gl_licht",
+     "type": "link",
+     "from": "n_schlaf_top",
+     "to": "g_licht",
+     "style": "gold",
+     "in": "Licht im Gang"
+    },
+    {
+     "id": "igel_flug",
+     "type": "icon",
+     "kind": "hedgehog",
+     "x": 165,
+     "y": 1346,
+     "size": 84,
+     "z": 3.4,
+     "in": "Der Igel kommt",
+     "enter": "none",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Der Igel kommt",
+       "x": 585,
+       "y": 1292,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "zettel",
+     "type": "card",
+     "lines": [
+      "Schlaf gut,",
+      "mein *Großer*."
+     ],
+     "size": 26,
+     "x": 690,
+     "y": 1020,
+     "z": 3.5,
+     "in": "schreibt ihren Satz",
+     "moves": [
+      {
+       "at": "auf einen Zettel+0.4",
+       "x": 640,
+       "y": 1340,
+       "dur": 0.8
+      }
+     ],
+     "out": "auf einen Zettel+1.40"
+    },
+    {
+     "id": "licht",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 440,
+     "y": 1010,
+     "size": 70,
+     "z": 3.45,
+     "in": "kleines Nachtlicht",
+     "keep": true,
+     "moves": [
+      {
+       "at": "kleines Nachtlicht+0.6",
+       "x": 648,
+       "y": 1300,
+       "dur": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Oben steht",
+   "x": 540,
+   "y": 560
+  },
+  {
+   "at": "neben Ben",
+   "x": 130,
+   "y": 770
+  },
+  {
+   "at": "und Tobi",
+   "x": 335,
+   "y": 770
+  },
+  {
+   "at": "Da bist du",
+   "x": 950,
+   "y": 770
+  },
+  {
+   "at": "graue Schublade",
+   "x": 540,
+   "y": 930
+  },
+  {
+   "at": "Aber von oben",
+   "x": 540,
+   "y": 560
+  },
+  {
+   "at": "Der Igel kommt",
+   "x": 585,
+   "y": 1290
+  },
+  {
+   "at": "welche Schublade es",
+   "x": 540,
+   "y": 560
+  }
+ ]
+}

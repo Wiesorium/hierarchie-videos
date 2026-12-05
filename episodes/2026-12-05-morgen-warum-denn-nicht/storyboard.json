@@ -1,0 +1,1288 @@
+{
+ "slug": "warum-denn-nicht",
+ "title": "„Warum denn nicht?“",
+ "cta": "follow",
+ "hero": "lukas",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "focus": "mama",
+   "y": 1250
+  }
+ },
+ "hooks": {
+  "c": {
+   "label": "Du-Fehler",
+   "audio": "„Warum denn nicht?“ ist die falsche Frage.",
+   "card": [
+    "Frag eine",
+    "*Schublade tiefer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lukas ist neun. Beim Zubettgehen sagt er: „Ich fahr nicht auf Landschulwoche.“ Mama fragt: „Warum denn nicht?“ „Weiß nicht.“ „Das wird doch lustig!“ Lukas dreht sich weg. Klingt logisch, oder? Ist es aber nicht.",
+  "block1": "Schau dir das als Knoten an. Oben steht: Landschulwoche. Die Frage „Warum?“ zielt genau dorthin. Aber von oben sieht Lukas nur Grau. Keinen Grund, nur ein Gefühl. Darum sagt er: Weiß nicht. Und „Das wird lustig“ malt nur ein bisschen Farbe über das Grau.",
+  "rehook1": "Schau, was passiert, wenn Mama nur die Frage ändert.",
+  "block2": "„Was genau? Der Bus?“ „Da sitz ich neben Ben.“ „Das Zimmer?“ „Mit Ben und Tobi!“ Wandern und Essen? Geht. „Und das Einschlafen?“ Lukas wird still. „Da bist du nicht da.“ Gleicher Lukas. Völlig andere Antwort.",
+  "rehook2": "Ich nenne das die graue Schublade.",
+  "block3": "Nur eine Schublade ist grau. Aber von oben färbt sie den ganzen Knoten. Und mit einer Schublade kann man arbeiten. Sein Plüschigel kommt mit. Mama schreibt ihren Gute-Nacht-Satz auf einen Zettel. Und ein kleines Nachtlicht kommt in den Rucksack.",
+  "closing": "Fragst du dein Kind eher warum oder was genau?",
+  "cta": "Folg mir, wenn du lieber eine Schublade tiefer fragst."
+ },
+ "question": [
+  "Fragst du dein Kind eher",
+  "warum oder was genau?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn du lieber eine",
+   "Schublade tiefer fragst"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "keep": true
+    },
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 250,
+     "w": 400,
+     "h": 200,
+     "keep": true
+    },
+    {
+     "id": "igel_bett",
+     "type": "icon",
+     "kind": "hedgehog",
+     "x": 165,
+     "y": 1346,
+     "size": 84,
+     "z": 2,
+     "keep": true,
+     "out": "Plüschigel kommt"
+    },
+    {
+     "id": "rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 610,
+     "w": 140,
+     "h": 170,
+     "color": "#9FD3C7",
+     "z": 3.6,
+     "keep": true
+    },
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "keep": true,
+     "moods": [
+      {
+       "at": "Ich fahr nicht",
+       "mood": "sad"
+      },
+      {
+       "at": "Warum denn",
+       "mood": "worried"
+      },
+      {
+       "at": "Das wird doch",
+       "mood": "sad"
+      }
+     ],
+     "talk": [
+      [
+       "Ich fahr nicht",
+       "end:auf Landschulwoche"
+      ],
+      [
+       "Weiß nicht",
+       "end:Weiß nicht"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Weiß nicht",
+       "kind": "shrug",
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "talk": [
+      [
+       "@-2.4",
+       "@-1.3"
+      ],
+      [
+       "Warum denn",
+       "end:Warum denn nicht"
+      ],
+      [
+       "Das wird doch",
+       "end:doch lustig"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Lukas dreht",
+       "mood": "worried"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Das wird doch",
+       "kind": "cheer",
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Warum denn *nicht*?",
+     "x": 720,
+     "y": 880,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "@0.3"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1000,
+     "size": 80,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Lukas dreht"
+    },
+    {
+     "id": "wolke2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 990,
+     "size": 118,
+     "color": "#B7B3C8",
+     "in": "Lukas dreht",
+     "out": "Oben steht"
+    },
+    {
+     "id": "t_neun",
+     "type": "tag",
+     "text": "Lukas, neun",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Lukas ist"
+    },
+    {
+     "id": "l_nein",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Ich fahr *nicht* auf Landschul*woche*.",
+     "x": 470,
+     "y": 900,
+     "maxW": 380,
+     "size": 40,
+     "in": "Ich fahr nicht",
+     "out": "Mama fragt"
+    },
+    {
+     "id": "m_warum",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Warum denn *nicht*?",
+     "x": 760,
+     "y": 900,
+     "maxW": 300,
+     "size": 40,
+     "in": "Warum denn",
+     "out": "Weiß nicht"
+    },
+    {
+     "id": "l_weiss",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Weiß *nicht*.",
+     "x": 400,
+     "y": 950,
+     "maxW": 240,
+     "size": 40,
+     "in": "Weiß nicht",
+     "out": "Das wird doch"
+    },
+    {
+     "id": "m_lustig",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Das wird doch *lustig*!",
+     "x": 760,
+     "y": 900,
+     "maxW": 300,
+     "size": 40,
+     "in": "Das wird doch",
+     "out": "Lukas dreht"
+    },
+    {
+     "id": "t_logisch",
+     "type": "tag",
+     "text": "klingt logisch?",
+     "x": 540,
+     "y": 620,
+     "color": "plum",
+     "in": "Klingt logisch"
+    },
+    {
+     "id": "x_logisch",
+     "type": "icon",
+     "kind": "cross",
+     "x": 720,
+     "y": 600,
+     "size": 70,
+     "in": "Ist es aber nicht"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als Knoten",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "moods": [
+      {
+       "at": "Oben steht",
+       "mood": "neutral"
+      },
+      {
+       "at": "nur Grau",
+       "mood": "worried"
+      },
+      {
+       "at": "Darum sagt er",
+       "mood": "sad"
+      }
+     ],
+     "talk": [
+      [
+       "Weiß nicht",
+       "end:Weiß nicht"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Weiß nicht",
+       "kind": "shrug",
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Oben steht",
+       "mood": "neutral"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "zielt genau",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 470,
+     "h": 110,
+     "label": "Landschul*woche*",
+     "size": 48,
+     "color": "#D6D2DE",
+     "in": "Oben steht",
+     "states": [
+      {
+       "at": "Oben steht",
+       "state": "glow"
+      },
+      {
+       "at": "zielt genau",
+       "state": "glow"
+      },
+      {
+       "at": "nur Grau",
+       "state": "heavy"
+      },
+      {
+       "at": "malt nur",
+       "state": "heavy+shake"
+      },
+      {
+       "at": "über das Grau+0.8",
+       "state": "heavy"
+      }
+     ],
+     "keep": true,
+     "out": "in den Rucksack+0.6"
+    },
+    {
+     "id": "wolke_top",
+     "type": "icon",
+     "kind": "rain",
+     "x": 840,
+     "y": 520,
+     "size": 84,
+     "color": "#B7B3C8",
+     "in": "nur Grau",
+     "out": "in den Rucksack",
+     "keep": true
+    },
+    {
+     "id": "t_warum",
+     "type": "tag",
+     "text": "Warum?",
+     "x": 800,
+     "y": 905,
+     "color": "rose",
+     "in": "Die Frage Warum",
+     "out": "Darum sagt er"
+    },
+    {
+     "id": "a_warum",
+     "type": "link",
+     "from": {
+      "x": 790,
+      "y": 870
+     },
+     "to": {
+      "x": 640,
+      "y": 625
+     },
+     "style": "dashed",
+     "in": "zielt genau",
+     "out": "Darum sagt er"
+    },
+    {
+     "id": "t_grund",
+     "type": "tag",
+     "text": "kein Grund",
+     "x": 300,
+     "y": 700,
+     "color": "plum",
+     "in": "Keinen Grund",
+     "out": "Darum sagt er"
+    },
+    {
+     "id": "t_gefuehl",
+     "type": "tag",
+     "text": "nur ein Gefühl",
+     "x": 780,
+     "y": 700,
+     "color": "rose",
+     "in": "nur ein Gefühl",
+     "out": "Darum sagt er"
+    },
+    {
+     "id": "l_weiss2",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Weiß *nicht*.",
+     "x": 400,
+     "y": 950,
+     "maxW": 240,
+     "size": 40,
+     "in": "Weiß nicht",
+     "out": "Und Das wird"
+    },
+    {
+     "id": "st_lustig",
+     "type": "stamp",
+     "text": "lustig!",
+     "x": 540,
+     "y": 560,
+     "rot": -0.1,
+     "size": 56,
+     "in": "Das wird lustig",
+     "moves": [
+      {
+       "at": "über das Grau",
+       "x": 560,
+       "y": 700,
+       "dur": 0.7
+      }
+     ],
+     "out": "über das Grau+0.8"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "moods": [
+      {
+       "at": "Da sitz",
+       "mood": "smile"
+      },
+      {
+       "at": "Mit Ben",
+       "mood": "happy"
+      },
+      {
+       "at": "Geht",
+       "mood": "smile"
+      },
+      {
+       "at": "Lukas wird still",
+       "mood": "sad"
+      }
+     ],
+     "talk": [
+      [
+       "Da sitz",
+       "end:neben Ben"
+      ],
+      [
+       "Mit Ben",
+       "end:und Tobi"
+      ],
+      [
+       "Geht",
+       "end:Geht"
+      ],
+      [
+       "Da bist du",
+       "end:nicht da"
+      ]
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Was genau",
+       "mood": "smile"
+      },
+      {
+       "at": "Lukas wird still",
+       "mood": "worried"
+      }
+     ],
+     "talk": [
+      [
+       "Was genau",
+       "end:Der Bus"
+      ],
+      [
+       "Das Zimmer",
+       "end:Das Zimmer"
+      ],
+      [
+       "Und das Einschlafen",
+       "end:Und das Einschlafen"
+      ]
+     ]
+    },
+    {
+     "id": "t_frage",
+     "type": "tag",
+     "text": "nur die Frage",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Was genau"
+    },
+    {
+     "id": "m_bus",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Was *genau*? Der Bus?",
+     "x": 760,
+     "y": 905,
+     "maxW": 300,
+     "size": 40,
+     "in": "Was genau",
+     "out": "Da sitz"
+    },
+    {
+     "id": "l_bus",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Da sitz ich neben *Ben*.",
+     "x": 400,
+     "y": 950,
+     "maxW": 330,
+     "size": 40,
+     "in": "Da sitz",
+     "out": "Das Zimmer"
+    },
+    {
+     "id": "m_zim",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Das *Zimmer*?",
+     "x": 770,
+     "y": 905,
+     "maxW": 260,
+     "size": 40,
+     "in": "Das Zimmer",
+     "out": "Mit Ben"
+    },
+    {
+     "id": "l_zim",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Mit Ben und *Tobi*!",
+     "x": 400,
+     "y": 950,
+     "maxW": 330,
+     "size": 40,
+     "in": "Mit Ben",
+     "out": "Wandern und"
+    },
+    {
+     "id": "t_we",
+     "type": "tag",
+     "text": "Wandern? Essen?",
+     "x": 760,
+     "y": 905,
+     "color": "plum",
+     "in": "Wandern und",
+     "out": "Geht+0.6"
+    },
+    {
+     "id": "l_geht",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "*Geht.*",
+     "x": 400,
+     "y": 950,
+     "maxW": 200,
+     "size": 40,
+     "in": "Geht",
+     "out": "Und das Einschlafen"
+    },
+    {
+     "id": "m_schlaf",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Und das *Einschlafen*?",
+     "x": 760,
+     "y": 905,
+     "maxW": 300,
+     "size": 40,
+     "in": "Und das Einschlafen",
+     "out": "Da bist du"
+    },
+    {
+     "id": "l_schlaf",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Da bist du *nicht* da.",
+     "x": 400,
+     "y": 950,
+     "maxW": 330,
+     "size": 40,
+     "in": "Da bist du",
+     "out": "Gleicher Lukas"
+    },
+    {
+     "id": "wolke_s",
+     "type": "icon",
+     "kind": "rain",
+     "x": 960,
+     "y": 668,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "Da bist du",
+     "out": "in den Rucksack",
+     "keep": true
+    },
+    {
+     "id": "t_gleich",
+     "type": "tag",
+     "text": "gleicher Lukas",
+     "x": 300,
+     "y": 905,
+     "color": "plum",
+     "in": "Gleicher Lukas"
+    },
+    {
+     "id": "t_andere",
+     "type": "tag",
+     "text": "andere Antwort",
+     "x": 780,
+     "y": 905,
+     "color": "rose",
+     "in": "andere Antwort"
+    },
+    {
+     "id": "n_bus",
+     "type": "node",
+     "x": 130,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Bus",
+     "size": 34,
+     "color": "baby",
+     "in": "Was genau+0.00",
+     "states": [
+      {
+       "at": "Was genau+0.00",
+       "state": "dim"
+      },
+      {
+       "at": "Der Bus",
+       "state": "glow"
+      },
+      {
+       "at": "neben Ben",
+       "state": "check"
+      }
+     ],
+     "keep": true
+    },
+    {
+     "id": "lk_bus",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_bus",
+     "style": "line",
+     "in": "Was genau+0.00",
+     "keep": true,
+     "out": "in den Rucksack+0.6"
+    },
+    {
+     "id": "n_zimmer",
+     "type": "node",
+     "x": 335,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Zimmer",
+     "size": 34,
+     "color": "fresh",
+     "in": "Was genau+0.15",
+     "states": [
+      {
+       "at": "Was genau+0.15",
+       "state": "dim"
+      },
+      {
+       "at": "Das Zimmer",
+       "state": "glow"
+      },
+      {
+       "at": "und Tobi",
+       "state": "check"
+      }
+     ],
+     "keep": true
+    },
+    {
+     "id": "lk_zimmer",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_zimmer",
+     "style": "line",
+     "in": "Was genau+0.15",
+     "keep": true,
+     "out": "in den Rucksack+0.6"
+    },
+    {
+     "id": "n_wandern",
+     "type": "node",
+     "x": 540,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Wandern",
+     "size": 34,
+     "color": "food",
+     "in": "Was genau+0.30",
+     "states": [
+      {
+       "at": "Was genau+0.30",
+       "state": "dim"
+      },
+      {
+       "at": "Wandern und",
+       "state": "glow"
+      },
+      {
+       "at": "Geht",
+       "state": "check"
+      }
+     ],
+     "keep": true
+    },
+    {
+     "id": "lk_wandern",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_wandern",
+     "style": "line",
+     "in": "Was genau+0.30",
+     "keep": true,
+     "out": "in den Rucksack+0.6"
+    },
+    {
+     "id": "n_essen",
+     "type": "node",
+     "x": 745,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Essen",
+     "size": 34,
+     "color": "idea",
+     "in": "Was genau+0.45",
+     "states": [
+      {
+       "at": "Was genau+0.45",
+       "state": "dim"
+      },
+      {
+       "at": "Wandern und+0.3",
+       "state": "glow"
+      },
+      {
+       "at": "Geht+0.2",
+       "state": "check"
+      }
+     ],
+     "keep": true
+    },
+    {
+     "id": "lk_essen",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_essen",
+     "style": "line",
+     "in": "Was genau+0.45",
+     "keep": true,
+     "out": "in den Rucksack+0.6"
+    },
+    {
+     "id": "n_schlaf",
+     "type": "node",
+     "x": 950,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Einschlafen",
+     "size": 28,
+     "color": "#C9C5D4",
+     "in": "Was genau+0.60",
+     "states": [
+      {
+       "at": "Was genau+0.60",
+       "state": "dim"
+      },
+      {
+       "at": "Und das Einschlafen",
+       "state": "glow"
+      },
+      {
+       "at": "Da bist du",
+       "state": "heavy+red"
+      }
+     ],
+     "keep": true
+    },
+    {
+     "id": "lk_schlaf",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_schlaf",
+     "style": "line",
+     "in": "Was genau+0.60",
+     "keep": true,
+     "out": "in den Rucksack+0.6"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st_grau",
+     "type": "stamp",
+     "text": "graue Schublade",
+     "x": 540,
+     "y": 930,
+     "rot": -0.06,
+     "size": 52,
+     "in": "graue Schublade",
+     "out": "mit einer Schublade kann"
+    },
+    {
+     "id": "n_schlaf",
+     "type": "node",
+     "x": 950,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Einschlafen",
+     "size": 28,
+     "color": "#C9C5D4",
+     "states": [
+      {
+       "at": "graue Schublade",
+       "state": "glow+heavy+red"
+      },
+      {
+       "at": "Nur eine Schublade",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "l_rot",
+     "type": "link",
+     "from": "n_schlaf",
+     "to": "n_top",
+     "style": "red",
+     "in": "färbt sie",
+     "out": "in den Rucksack",
+     "keep": true
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 470,
+     "h": 110,
+     "label": "Landschul*woche*",
+     "size": 48,
+     "color": "#D6D2DE",
+     "in": null,
+     "states": [
+      {
+       "at": "färbt sie",
+       "state": "heavy+red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "mit einer Schublade kann",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "moods": [
+      {
+       "at": "mit einer Schublade kann",
+       "mood": "neutral"
+      },
+      {
+       "at": "Plüschigel kommt",
+       "mood": "smile"
+      },
+      {
+       "at": "in den Rucksack",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "kleines Nachtlicht",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "mit einer Schublade kann",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama schreibt",
+       "kind": "think",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "n_schlaf",
+     "type": "node",
+     "x": 950,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Einschlafen",
+     "size": 28,
+     "color": "#C9C5D4",
+     "states": [
+      {
+       "at": "mit einer Schublade kann",
+       "state": "glow+heavy+red"
+      },
+      {
+       "at": "Plüschigel kommt",
+       "state": "heavy"
+      },
+      {
+       "at": "in den Rucksack",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 470,
+     "h": 110,
+     "label": "Landschul*woche*",
+     "size": 48,
+     "color": "#D6D2DE",
+     "in": null,
+     "states": [
+      {
+       "at": "in den Rucksack",
+       "state": "normal"
+      }
+     ],
+     "out": "in den Rucksack+0.6"
+    },
+    {
+     "id": "n_top2",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 470,
+     "h": 110,
+     "label": "Landschul*woche*",
+     "size": 48,
+     "color": "idea",
+     "in": "in den Rucksack",
+     "enter": "fade",
+     "states": [
+      {
+       "at": "in den Rucksack",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "l_top2",
+     "type": "link",
+     "from": "n_top2",
+     "to": "n_schlaf",
+     "style": "gold",
+     "in": "in den Rucksack+0.4"
+    },
+    {
+     "id": "wolke_top",
+     "type": "icon",
+     "kind": "rain",
+     "x": 840,
+     "y": 520,
+     "size": 84,
+     "color": "#B7B3C8",
+     "in": null,
+     "out": "in den Rucksack"
+    },
+    {
+     "id": "wolke_s",
+     "type": "icon",
+     "kind": "rain",
+     "x": 960,
+     "y": 668,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": null,
+     "out": "in den Rucksack"
+    },
+    {
+     "id": "l5_bus",
+     "type": "link",
+     "from": "n_top2",
+     "to": "n_bus",
+     "style": "line",
+     "in": "in den Rucksack+0.6"
+    },
+    {
+     "id": "l5_zimmer",
+     "type": "link",
+     "from": "n_top2",
+     "to": "n_zimmer",
+     "style": "line",
+     "in": "in den Rucksack+0.6"
+    },
+    {
+     "id": "l5_wandern",
+     "type": "link",
+     "from": "n_top2",
+     "to": "n_wandern",
+     "style": "line",
+     "in": "in den Rucksack+0.6"
+    },
+    {
+     "id": "l5_essen",
+     "type": "link",
+     "from": "n_top2",
+     "to": "n_essen",
+     "style": "line",
+     "in": "in den Rucksack+0.6"
+    },
+    {
+     "id": "igel_flug",
+     "type": "icon",
+     "kind": "hedgehog",
+     "x": 165,
+     "y": 1346,
+     "size": 84,
+     "z": 3.4,
+     "in": "Plüschigel kommt",
+     "enter": "none",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Plüschigel kommt",
+       "x": 585,
+       "y": 1292,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "zettel",
+     "type": "card",
+     "lines": [
+      "Schlaf gut,",
+      "mein *Großer*."
+     ],
+     "size": 26,
+     "x": 690,
+     "y": 1020,
+     "z": 3.5,
+     "in": "Mama schreibt",
+     "moves": [
+      {
+       "at": "auf einen Zettel+0.4",
+       "x": 640,
+       "y": 1340,
+       "dur": 0.8
+      }
+     ],
+     "out": "auf einen Zettel+1.40"
+    },
+    {
+     "id": "licht",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 440,
+     "y": 1010,
+     "size": 70,
+     "z": 3.45,
+     "in": "kleines Nachtlicht",
+     "keep": true,
+     "moves": [
+      {
+       "at": "kleines Nachtlicht+0.6",
+       "x": 648,
+       "y": 1300,
+       "dur": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Oben steht",
+   "x": 540,
+   "y": 560
+  },
+  {
+   "at": "zielt genau",
+   "x": 640,
+   "y": 625
+  },
+  {
+   "at": "neben Ben",
+   "x": 130,
+   "y": 770
+  },
+  {
+   "at": "und Tobi",
+   "x": 335,
+   "y": 770
+  },
+  {
+   "at": "Da bist du",
+   "x": 950,
+   "y": 770
+  },
+  {
+   "at": "graue Schublade",
+   "x": 540,
+   "y": 930
+  },
+  {
+   "at": "Plüschigel kommt",
+   "x": 585,
+   "y": 1290
+  },
+  {
+   "at": "in den Rucksack",
+   "x": 540,
+   "y": 560
+  }
+ ]
+}

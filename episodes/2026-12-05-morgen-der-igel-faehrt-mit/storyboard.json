@@ -1,0 +1,1364 @@
+{
+ "slug": "der-igel-faehrt-mit",
+ "title": "Der Igel fährt mit",
+ "cta": "follow",
+ "hero": "lukas",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "fx": 548,
+   "fy": 1262,
+   "y": 1150
+  }
+ },
+ "hooks": {
+  "b": {
+   "label": "Ergebnis zuerst",
+   "audio": "Lukas fährt mit. Sein Igel auch.",
+   "card": [
+    "Nur eine Schublade",
+    "*war grau.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Montag früh vor der Schule. Lukas ist neun. Aus seinem Rucksack schaut ein Plüschigel. Drei Wochen vorher hat er gesagt: „Ich fahr nicht auf Landschulwoche.“ Wie der Igel da reinkommt, zeig ich dir am Ende.",
+  "block1": "Damals sieht Lukas nur einen Knoten ganz oben: Landschulwoche. Fünf Tage weg. Und der ganze Knoten ist grau. Mama fragt nach unten, Teil für Teil. Der Bus? Da sitzt er neben Ben. Das Zimmer? Mit Ben und Tobi. Wandern und Essen? Geht.",
+  "rehook1": "Und dann ist Folgendes passiert.",
+  "block2": "„Und das Einschlafen?“ Lukas wird still. „Da bist du nicht da.“ Nur diese eine Schublade ist grau. Aber sie färbt den ganzen Knoten darüber.",
+  "rehook2": "Und es wird noch besser.",
+  "block3": "Mama geht mit ihm noch eine Schublade tiefer. Was gehört daheim zum Einschlafen? Der Igel. Ihr Satz: Schlaf gut, mein Großer. Und das Licht im Gang. Alle drei passen in den Rucksack: der Igel, ein Zettel mit dem Satz, ein kleines Nachtlicht. Am zweiten Abend kommt kurz das Heimweh. Er liest den Zettel. Und schläft ein.",
+  "closing": "Was würde dein Kind in seinen Rucksack packen?",
+  "cta": "Folg mir für mehr Kinder, die doch mitfahren."
+ },
+ "question": [
+  "Was würde dein Kind in seinen",
+  "Rucksack packen?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "für mehr Kinder,",
+   "die doch mitfahren"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "tor",
+     "type": "prop",
+     "kind": "door",
+     "x": 880,
+     "w": 230,
+     "h": 460,
+     "color": "#E58E8E",
+     "text": "Schule",
+     "size": 40
+    },
+    {
+     "id": "sonne",
+     "type": "icon",
+     "kind": "sun",
+     "x": 160,
+     "y": 600,
+     "size": 100
+    },
+    {
+     "id": "baum",
+     "type": "prop",
+     "kind": "tree",
+     "x": 110,
+     "w": 200,
+     "h": 420
+    },
+    {
+     "id": "mama_s",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 230,
+     "look": "right",
+     "mood": "smile",
+     "gestures": [
+      {
+       "at": "Montag früh",
+       "kind": "wave",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "lukas_s",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 420,
+     "look": "right",
+     "mood": "happy",
+     "moods": [
+      {
+       "at": "Wochen vorher",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "rucksack_s",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 560,
+     "w": 140,
+     "h": 170,
+     "color": "#9FD3C7",
+     "z": 3.6
+    },
+    {
+     "id": "igel_s",
+     "type": "icon",
+     "kind": "hedgehog",
+     "x": 548,
+     "y": 1292,
+     "size": 84,
+     "z": 3.4,
+     "in": "always"
+    },
+    {
+     "id": "stern_s",
+     "type": "icon",
+     "kind": "star",
+     "x": 620,
+     "y": 1215,
+     "size": 46,
+     "in": "@-1.6"
+    },
+    {
+     "id": "t_montag",
+     "type": "tag",
+     "text": "Montag früh",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Montag früh",
+     "out": "Lukas ist"
+    },
+    {
+     "id": "t_neun",
+     "type": "tag",
+     "text": "Lukas, neun",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Lukas ist"
+    },
+    {
+     "id": "t_igel",
+     "type": "tag",
+     "text": "Plüschigel",
+     "x": 700,
+     "y": 1130,
+     "color": "rose",
+     "in": "Aus seinem Rucksack"
+    }
+   ]
+  },
+  {
+   "at": "Wochen vorher hat er",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "Abend kommt kurz"
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "keep": true,
+     "out": "Abend kommt kurz"
+    },
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 250,
+     "w": 400,
+     "h": 200,
+     "keep": true,
+     "out": "Abend kommt kurz"
+    },
+    {
+     "id": "igel_bett",
+     "type": "icon",
+     "kind": "hedgehog",
+     "x": 165,
+     "y": 1346,
+     "size": 84,
+     "z": 2,
+     "keep": true,
+     "out": "Rucksack der Igel"
+    },
+    {
+     "id": "rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 610,
+     "w": 140,
+     "h": 170,
+     "color": "#9FD3C7",
+     "z": 3.6,
+     "keep": true,
+     "out": "Abend kommt kurz"
+    },
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "keep": true,
+     "out": "Abend kommt kurz",
+     "moods": [
+      {
+       "at": "Ich fahr nicht",
+       "mood": "sad"
+      },
+      {
+       "at": "Wie der Igel",
+       "mood": "neutral"
+      }
+     ],
+     "talk": [
+      [
+       "Ich fahr nicht",
+       "end:auf Landschulwoche"
+      ]
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "worried",
+     "keep": true,
+     "out": "Abend kommt kurz"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1000,
+     "size": 96,
+     "color": "#B7B3C8",
+     "in": "Wochen vorher",
+     "out": "ganze Knoten ist grau"
+    },
+    {
+     "id": "t_vorher",
+     "type": "tag",
+     "text": "drei Wochen vorher",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Wochen vorher"
+    },
+    {
+     "id": "l_nein",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Ich fahr *nicht* auf Landschul*woche*.",
+     "x": 470,
+     "y": 900,
+     "maxW": 380,
+     "size": 40,
+     "in": "Ich fahr nicht",
+     "out": "Wie der Igel"
+    },
+    {
+     "id": "stern_b",
+     "type": "icon",
+     "kind": "star",
+     "x": 220,
+     "y": 1270,
+     "size": 46,
+     "in": "Wie der Igel"
+    },
+    {
+     "id": "t_ende",
+     "type": "tag",
+     "text": "zeig ich dir am Ende",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Wie der Igel"
+    }
+   ]
+  },
+  {
+   "at": "Damals sieht Lukas",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "moods": [
+      {
+       "at": "Da sitzt",
+       "mood": "smile"
+      },
+      {
+       "at": "Mit Ben",
+       "mood": "happy"
+      },
+      {
+       "at": "Geht",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Mit Ben",
+       "end:und Tobi"
+      ],
+      [
+       "Geht",
+       "end:Geht"
+      ]
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Mama fragt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama fragt nach unten",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Der Bus",
+       "end:Der Bus"
+      ],
+      [
+       "Das Zimmer",
+       "end:Das Zimmer"
+      ]
+     ]
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 470,
+     "h": 110,
+     "label": "Landschul*woche*",
+     "size": 48,
+     "color": "#D6D2DE",
+     "in": "einen Knoten ganz oben",
+     "states": [
+      {
+       "at": "einen Knoten ganz oben",
+       "state": "glow"
+      },
+      {
+       "at": "ganze Knoten ist grau",
+       "state": "heavy"
+      }
+     ],
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "t_fuenf",
+     "type": "tag",
+     "text": "fünf Tage weg",
+     "x": 540,
+     "y": 665,
+     "color": "plum",
+     "in": "Tage weg",
+     "out": "Mama fragt"
+    },
+    {
+     "id": "wolke_top",
+     "type": "icon",
+     "kind": "rain",
+     "x": 840,
+     "y": 520,
+     "size": 84,
+     "color": "#B7B3C8",
+     "in": "ganze Knoten ist grau",
+     "out": "Mama geht mit ihm",
+     "keep": true
+    },
+    {
+     "id": "n_bus",
+     "type": "node",
+     "x": 130,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Bus",
+     "size": 34,
+     "color": "baby",
+     "in": "Teil für Teil+0.00",
+     "states": [
+      {
+       "at": "Teil für Teil+0.00",
+       "state": "dim"
+      },
+      {
+       "at": "Der Bus",
+       "state": "glow"
+      },
+      {
+       "at": "neben Ben",
+       "state": "check"
+      }
+     ],
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "lk_bus",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_bus",
+     "style": "line",
+     "in": "Teil für Teil+0.00",
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "n_zimmer",
+     "type": "node",
+     "x": 335,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Zimmer",
+     "size": 34,
+     "color": "fresh",
+     "in": "Teil für Teil+0.15",
+     "states": [
+      {
+       "at": "Teil für Teil+0.15",
+       "state": "dim"
+      },
+      {
+       "at": "Das Zimmer",
+       "state": "glow"
+      },
+      {
+       "at": "und Tobi",
+       "state": "check"
+      }
+     ],
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "lk_zimmer",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_zimmer",
+     "style": "line",
+     "in": "Teil für Teil+0.15",
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "n_wandern",
+     "type": "node",
+     "x": 540,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Wandern",
+     "size": 34,
+     "color": "food",
+     "in": "Teil für Teil+0.30",
+     "states": [
+      {
+       "at": "Teil für Teil+0.30",
+       "state": "dim"
+      },
+      {
+       "at": "Wandern und",
+       "state": "glow"
+      },
+      {
+       "at": "Geht",
+       "state": "check"
+      }
+     ],
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "lk_wandern",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_wandern",
+     "style": "line",
+     "in": "Teil für Teil+0.30",
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "n_essen",
+     "type": "node",
+     "x": 745,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Essen",
+     "size": 34,
+     "color": "idea",
+     "in": "Teil für Teil+0.45",
+     "states": [
+      {
+       "at": "Teil für Teil+0.45",
+       "state": "dim"
+      },
+      {
+       "at": "Wandern und+0.3",
+       "state": "glow"
+      },
+      {
+       "at": "Geht+0.2",
+       "state": "check"
+      }
+     ],
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "lk_essen",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_essen",
+     "style": "line",
+     "in": "Teil für Teil+0.45",
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "n_schlaf",
+     "type": "node",
+     "x": 950,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Einschlafen",
+     "size": 28,
+     "color": "#C9C5D4",
+     "in": "Teil für Teil+0.60",
+     "states": [
+      {
+       "at": "Teil für Teil+0.60",
+       "state": "dim"
+      }
+     ],
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "lk_schlaf",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_schlaf",
+     "style": "line",
+     "in": "Teil für Teil+0.60",
+     "keep": true,
+     "out": "Mama geht mit ihm"
+    },
+    {
+     "id": "m_bus",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Der *Bus*?",
+     "x": 770,
+     "y": 905,
+     "maxW": 260,
+     "size": 40,
+     "in": "Der Bus",
+     "out": "Da sitzt"
+    },
+    {
+     "id": "l_bus",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Neben *Ben*!",
+     "x": 400,
+     "y": 950,
+     "maxW": 260,
+     "size": 40,
+     "in": "Da sitzt",
+     "out": "Das Zimmer"
+    },
+    {
+     "id": "m_zim",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Das *Zimmer*?",
+     "x": 770,
+     "y": 905,
+     "maxW": 260,
+     "size": 40,
+     "in": "Das Zimmer",
+     "out": "Mit Ben"
+    },
+    {
+     "id": "l_zim",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Mit Ben und *Tobi*!",
+     "x": 400,
+     "y": 950,
+     "maxW": 330,
+     "size": 40,
+     "in": "Mit Ben",
+     "out": "Wandern und"
+    },
+    {
+     "id": "t_we",
+     "type": "tag",
+     "text": "Wandern? Essen?",
+     "x": 760,
+     "y": 905,
+     "color": "plum",
+     "in": "Wandern und"
+    },
+    {
+     "id": "l_geht",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "*Geht.*",
+     "x": 400,
+     "y": 950,
+     "maxW": 200,
+     "size": 40,
+     "in": "Geht",
+     "out": null
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist Folgendes",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "moods": [
+      {
+       "at": "Lukas wird still",
+       "mood": "sad"
+      }
+     ],
+     "talk": [
+      [
+       "Da bist du",
+       "end:nicht da"
+      ]
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Lukas wird still",
+       "mood": "worried"
+      }
+     ],
+     "talk": [
+      [
+       "Und das Einschlafen",
+       "end:Und das Einschlafen"
+      ]
+     ]
+    },
+    {
+     "id": "t_dann",
+     "type": "tag",
+     "text": "und dann …",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "Und das Einschlafen"
+    },
+    {
+     "id": "m_schlaf",
+     "type": "bubble",
+     "from": "mama",
+     "text": "Und das *Einschlafen*?",
+     "x": 760,
+     "y": 905,
+     "maxW": 300,
+     "size": 40,
+     "in": "Und das Einschlafen",
+     "out": "Da bist du"
+    },
+    {
+     "id": "l_schlaf",
+     "type": "bubble",
+     "from": "lukas",
+     "text": "Da bist du *nicht* da.",
+     "x": 400,
+     "y": 950,
+     "maxW": 330,
+     "size": 40,
+     "in": "Da bist du",
+     "out": "Nur diese eine"
+    },
+    {
+     "id": "n_schlaf",
+     "type": "node",
+     "x": 950,
+     "y": 770,
+     "w": 180,
+     "h": 84,
+     "label": "Einschlafen",
+     "size": 28,
+     "color": "#C9C5D4",
+     "states": [
+      {
+       "at": "Und das Einschlafen",
+       "state": "glow"
+      },
+      {
+       "at": "Da bist du",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Nur diese eine",
+       "state": "glow+heavy+red"
+      },
+      {
+       "at": "färbt den ganzen",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "wolke_s",
+     "type": "icon",
+     "kind": "rain",
+     "x": 960,
+     "y": 668,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "Da bist du",
+     "out": "kleines Nachtlicht+1",
+     "keep": true
+    },
+    {
+     "id": "st_eine",
+     "type": "stamp",
+     "text": "nur diese eine",
+     "x": 540,
+     "y": 930,
+     "rot": -0.06,
+     "size": 52,
+     "in": "Nur diese eine",
+     "out": "Und es wird"
+    },
+    {
+     "id": "l_rot",
+     "type": "link",
+     "from": "n_schlaf",
+     "to": "n_top",
+     "style": "red",
+     "in": "färbt den ganzen",
+     "out": "Mama geht mit ihm",
+     "keep": true
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 470,
+     "h": 110,
+     "label": "Landschul*woche*",
+     "size": 48,
+     "color": "#D6D2DE",
+     "in": null,
+     "states": [
+      {
+       "at": "färbt den ganzen",
+       "state": "heavy+red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Und es wird noch besser",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_besser",
+     "type": "tag",
+     "text": "es wird noch besser",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Und es wird"
+    }
+   ]
+  },
+  {
+   "at": "Mama geht mit ihm",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "lukas",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "moods": [
+      {
+       "at": "Mama geht mit ihm",
+       "mood": "neutral"
+      },
+      {
+       "at": "Der Igel",
+       "mood": "smile"
+      },
+      {
+       "at": "passen in den Rucksack",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "mama",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "shirt": "#E8B4C6",
+     "pants": "#6B5B7B",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Mama geht mit ihm",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Zettel mit dem Satz",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "wolke_s",
+     "type": "icon",
+     "kind": "rain",
+     "x": 760,
+     "y": 520,
+     "size": 64,
+     "color": "#B7B3C8",
+     "in": null,
+     "out": "kleines Nachtlicht+1"
+    },
+    {
+     "id": "n_schlaf_top",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 380,
+     "h": 108,
+     "label": "Ein*schlafen*",
+     "sub": "daheim",
+     "size": 46,
+     "color": "#C9C5D4",
+     "in": "Mama geht mit ihm",
+     "keep": true,
+     "states": [
+      {
+       "at": "Mama geht mit ihm",
+       "state": "heavy+red"
+      },
+      {
+       "at": "kleines Nachtlicht+1",
+       "state": "gold"
+      }
+     ],
+     "out": "Abend kommt kurz"
+    },
+    {
+     "id": "g_igel",
+     "type": "node",
+     "x": 205,
+     "y": 790,
+     "w": 250,
+     "h": 92,
+     "label": "Plüsch*igel*",
+     "size": 38,
+     "color": "kids",
+     "in": "Der Igel",
+     "states": [
+      {
+       "at": "Der Igel",
+       "state": "glow"
+      },
+      {
+       "at": "Rucksack der Igel+0.9",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "g_satz",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 300,
+     "h": 92,
+     "label": "„Schlaf gut,“",
+     "sub": "mein Großer.",
+     "size": 34,
+     "color": "idea",
+     "in": "Ihr Satz",
+     "states": [
+      {
+       "at": "Ihr Satz",
+       "state": "glow"
+      },
+      {
+       "at": "Zettel mit dem Satz+0.8",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "g_licht",
+     "type": "node",
+     "x": 875,
+     "y": 790,
+     "w": 250,
+     "h": 92,
+     "label": "Licht im *Gang*",
+     "size": 36,
+     "color": "food",
+     "in": "Licht im Gang",
+     "states": [
+      {
+       "at": "Licht im Gang",
+       "state": "glow"
+      },
+      {
+       "at": "kleines Nachtlicht+0.9",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "gl_igel",
+     "type": "link",
+     "from": "n_schlaf_top",
+     "to": "g_igel",
+     "style": "gold",
+     "in": "Der Igel"
+    },
+    {
+     "id": "gl_satz",
+     "type": "link",
+     "from": "n_schlaf_top",
+     "to": "g_satz",
+     "style": "gold",
+     "in": "Ihr Satz"
+    },
+    {
+     "id": "gl_licht",
+     "type": "link",
+     "from": "n_schlaf_top",
+     "to": "g_licht",
+     "style": "gold",
+     "in": "Licht im Gang"
+    },
+    {
+     "id": "igel_flug",
+     "type": "icon",
+     "kind": "hedgehog",
+     "x": 165,
+     "y": 1346,
+     "size": 84,
+     "z": 3.4,
+     "in": "Rucksack der Igel",
+     "enter": "none",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Rucksack der Igel",
+       "x": 585,
+       "y": 1292,
+       "dur": 0.9
+      }
+     ],
+     "out": "Abend kommt kurz"
+    },
+    {
+     "id": "zettel",
+     "type": "card",
+     "lines": [
+      "Schlaf gut,",
+      "mein *Großer*."
+     ],
+     "size": 26,
+     "x": 690,
+     "y": 1020,
+     "z": 3.5,
+     "in": "ein Zettel mit",
+     "moves": [
+      {
+       "at": "Zettel mit dem Satz+0.4",
+       "x": 640,
+       "y": 1340,
+       "dur": 0.8
+      }
+     ],
+     "out": "Zettel mit dem Satz+1.40"
+    },
+    {
+     "id": "licht",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 440,
+     "y": 1010,
+     "size": 70,
+     "z": 3.45,
+     "in": "kleines Nachtlicht",
+     "keep": true,
+     "moves": [
+      {
+       "at": "kleines Nachtlicht+0.5",
+       "x": 648,
+       "y": 1300,
+       "dur": 0.8
+      }
+     ],
+     "out": "Abend kommt kurz"
+    }
+   ]
+  },
+  {
+   "at": "Abend kommt kurz",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "fenster6",
+     "type": "prop",
+     "kind": "window",
+     "x": 900,
+     "y": 700,
+     "w": 170,
+     "h": 170,
+     "night": true,
+     "enter": "fade"
+    },
+    {
+     "id": "mond6",
+     "type": "icon",
+     "kind": "moon",
+     "x": 935,
+     "y": 668,
+     "size": 40,
+     "enter": "fade"
+    },
+    {
+     "id": "sterne6",
+     "type": "icon",
+     "kind": "star",
+     "x": 860,
+     "y": 735,
+     "size": 26,
+     "enter": "fade"
+    },
+    {
+     "id": "bett6",
+     "type": "prop",
+     "kind": "bed",
+     "x": 330,
+     "w": 480,
+     "h": 210,
+     "enter": "fade"
+    },
+    {
+     "id": "igel6",
+     "type": "icon",
+     "kind": "hedgehog",
+     "x": 210,
+     "y": 1340,
+     "size": 84,
+     "z": 2,
+     "enter": "fade"
+    },
+    {
+     "id": "licht6",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 620,
+     "y": 1380,
+     "size": 64,
+     "enter": "fade"
+    },
+    {
+     "id": "lukas6",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "scale": 1.15,
+     "shirt": "#A9C8E8",
+     "pants": "#7F93C4",
+     "x": 720,
+     "look": "left",
+     "mood": "neutral",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "kurz das Heimweh",
+       "mood": "sad"
+      },
+      {
+       "at": "Er liest",
+       "mood": "smile"
+      },
+      {
+       "at": "Und schläft ein",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "t_abend2",
+     "type": "tag",
+     "text": "Landschulwoche, zweiter Abend",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Abend kommt kurz"
+    },
+    {
+     "id": "wolke6",
+     "type": "icon",
+     "kind": "rain",
+     "x": 840,
+     "y": 990,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "kurz das Heimweh",
+     "out": "Er liest"
+    },
+    {
+     "id": "zettel6",
+     "type": "card",
+     "lines": [
+      "Schlaf gut,",
+      "mein *Großer*."
+     ],
+     "x": 520,
+     "y": 820,
+     "size": 48,
+     "in": "Er liest",
+     "out": "Und schläft ein+1.2"
+    },
+    {
+     "id": "zzz6",
+     "type": "icon",
+     "kind": "zzz",
+     "x": 820,
+     "y": 990,
+     "size": 70,
+     "in": "Und schläft ein"
+    },
+    {
+     "id": "n_schlaf6",
+     "type": "node",
+     "x": 540,
+     "y": 640,
+     "w": 380,
+     "h": 108,
+     "label": "Ein*schlafen*",
+     "sub": "Landschulwoche",
+     "size": 46,
+     "color": "#C9C5D4",
+     "in": "Und schläft ein",
+     "states": [
+      {
+       "at": "Und schläft ein",
+       "state": "gold+glow"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Aus seinem Rucksack",
+   "x": 548,
+   "y": 1270
+  },
+  {
+   "at": "ganze Knoten ist grau",
+   "x": 540,
+   "y": 560
+  },
+  {
+   "at": "neben Ben",
+   "x": 130,
+   "y": 770
+  },
+  {
+   "at": "Da bist du",
+   "x": 950,
+   "y": 770
+  },
+  {
+   "at": "färbt den ganzen",
+   "x": 540,
+   "y": 560
+  },
+  {
+   "at": "Rucksack der Igel",
+   "x": 585,
+   "y": 1290
+  },
+  {
+   "at": "kleines Nachtlicht",
+   "x": 540,
+   "y": 560
+  },
+  {
+   "at": "Und schläft ein",
+   "x": 540,
+   "y": 640
+  }
+ ]
+}

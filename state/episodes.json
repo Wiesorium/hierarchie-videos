@@ -2,6 +2,147 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-05",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-05-morgen-ich-fahr-nicht-auf-landschulwoche",
+   "slug": "ich-fahr-nicht-auf-landschulwoche",
+   "titel": "Ich fahr nicht auf Landschulwoche!",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Heimweh-Angst vor der ersten Landschulwoche: Von oben sieht das Kind nur einen Knoten („Landschulwoche“), und der ist ganz grau. Fragt man Teil für Teil nach unten (Bus, Zimmer, Wandern, Essen, Einschlafen), ist nur eine Schublade grau, das Einschlafen ohne Mama („die graue Schublade“); sie färbt von unten den ganzen Knoten darüber. „Warum denn nicht?“ fragt nach oben, wo nur Grau ist; „Was genau?“ fragt nach unten. Mit einer Schublade kann man arbeiten: eine Ebene tiefer liegen Plüschigel, Mamas Gute-Nacht-Satz und das Licht im Gang; mit kommen Igel, ein Zettel und ein Nachtlicht. Ehrlich: Heimweh kann trotzdem kommen. Lukas, neun, beim Zubettgehen im Kinderzimmer mit Mama; bester Freund Ben, im Zimmer auch Tobi.",
+   "reihe": "Lukas und die Landschulwoche (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Kinderzitat",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn dein Kind auch bald zum ersten Mal wegfährt.",
+   "hooks": {
+    "a": "„Ich fahr nicht auf Landschulwoche.“"
+   },
+   "dauer": {
+    "a": 88.2
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/HRDXlwItwvyfoup32nHX",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 3.720 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Engine unverändert.",
+   "fertig_am": "2026-12-05 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-05 11:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/LAE3l1zMIe.mp4",
+    "antwort": [
+     {
+      "postId": "cmx9w3z550ek4of07txpwavgi",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmx9w3z5t0ek5of07vm40boe3",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmx9w3z6b0ek6of07yd7bl0eb",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-05",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-05-morgen-der-igel-faehrt-mit",
+   "slug": "der-igel-faehrt-mit",
+   "titel": "Der Igel fährt mit",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Heimweh-Angst vor der ersten Landschulwoche: Von oben sieht das Kind nur einen Knoten („Landschulwoche“), und der ist ganz grau. Fragt man Teil für Teil nach unten (Bus, Zimmer, Wandern, Essen, Einschlafen), ist nur eine Schublade grau, das Einschlafen ohne Mama („die graue Schublade“); sie färbt von unten den ganzen Knoten darüber. „Warum denn nicht?“ fragt nach oben, wo nur Grau ist; „Was genau?“ fragt nach unten. Mit einer Schublade kann man arbeiten: eine Ebene tiefer liegen Plüschigel, Mamas Gute-Nacht-Satz und das Licht im Gang; mit kommen Igel, ein Zettel und ein Nachtlicht. Ehrlich: Heimweh kann trotzdem kommen. Lukas, neun, beim Zubettgehen im Kinderzimmer mit Mama; bester Freund Ben, im Zimmer auch Tobi.",
+   "reihe": "Lukas und die Landschulwoche (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Ergebnis zuerst",
+   "cta": "follow",
+   "cta_text": "Folg mir für mehr Kinder, die doch mitfahren.",
+   "hooks": {
+    "b": "Lukas fährt mit. Sein Igel auch."
+   },
+   "dauer": {
+    "b": 76.9
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/HRDXlwItwvyfoup32nHX",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 3.720 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Engine unverändert.",
+   "fertig_am": "2026-12-05 morgen",
+   "postiz": {
+    "typ": "entwurf",
+    "zeit": "2026-12-05 11:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/RUKt2dbPnn.mp4",
+    "antwort": [
+     {
+      "postId": "cmx9w43ga0dmso7086s3h6yv8",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmx9w43gl0dmto708dhekvd8c",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmx9w43gt0dmuo70860vmvplg",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-05",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-05-morgen-warum-denn-nicht",
+   "slug": "warum-denn-nicht",
+   "titel": "„Warum denn nicht?“",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Heimweh-Angst vor der ersten Landschulwoche: Von oben sieht das Kind nur einen Knoten („Landschulwoche“), und der ist ganz grau. Fragt man Teil für Teil nach unten (Bus, Zimmer, Wandern, Essen, Einschlafen), ist nur eine Schublade grau, das Einschlafen ohne Mama („die graue Schublade“); sie färbt von unten den ganzen Knoten darüber. „Warum denn nicht?“ fragt nach oben, wo nur Grau ist; „Was genau?“ fragt nach unten. Mit einer Schublade kann man arbeiten: eine Ebene tiefer liegen Plüschigel, Mamas Gute-Nacht-Satz und das Licht im Gang; mit kommen Igel, ein Zettel und ein Nachtlicht. Ehrlich: Heimweh kann trotzdem kommen. Lukas, neun, beim Zubettgehen im Kinderzimmer mit Mama; bester Freund Ben, im Zimmer auch Tobi.",
+   "reihe": "Lukas und die Landschulwoche (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Du-Fehler",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn du lieber eine Schublade tiefer fragst.",
+   "hooks": {
+    "c": "„Warum denn nicht?“ ist die falsche Frage."
+   },
+   "dauer": {
+    "c": 81.73
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/HRDXlwItwvyfoup32nHX",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 3.720 Credits), Anker passten ohne Änderung, gerendert, Captions in Drive. Engine unverändert.",
+   "fertig_am": "2026-12-05 morgen",
+   "postiz": {
+    "typ": "entwurf",
+    "zeit": "2026-12-05 11:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/vd971p6p3s.mp4",
+    "antwort": [
+     {
+      "postId": "cmx9w44g40dmvo708a3u5jhkq",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmx9w44gc0dmwo708tkc4nq3y",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmx9w44gi0dmxo708agm2ftdv",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-04",
    "slot": "abend",
    "ordner": "episodes/2026-12-04-abend-morgen-schauen-mich-alle-an",
