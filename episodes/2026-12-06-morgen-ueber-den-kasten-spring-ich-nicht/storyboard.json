@@ -1,0 +1,1382 @@
+{
+ "slug": "ueber-den-kasten-spring-ich-nicht",
+ "title": "Über den Kasten spring ich nicht!",
+ "cta": "follow",
+ "hero": "frieda0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Über den Kasten spring ich nicht!“",
+   "card": [
+    "Morgen Turnen.",
+    "*Noch nie drüber.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Frieda beim Abendessen. Sie ist neun. Morgen in Turnen springen alle über den Kasten. Frieda war noch nie drüber. Für sie ist das völlig neu. Das stimmt aber nur ganz oben.",
+  "block1": "Schau dir das als Knoten an. Oben steht: Kastensprung. Der ist wirklich neu. Darunter hängen die Teile: anlaufen, abspringen, aufstützen, landen. Und fast alle davon kann Frieda längst. Sie heißen nur anders.",
+  "rehook1": "Und jetzt wird’s spannend.",
+  "block2": "Papa fragt nach unten. „Kannst du schnell laufen?“ „Beim Fangen erwischt mich keiner!“ „Und springen?“ „Über jede Pfütze!“ „Und landen?“ „Vom Klettergerüst, voll oft.“ Das ist, was ich Kann-ich-schon-Schubladen nenne. Neu ist nur eine: aufstützen.",
+  "rehook2": "Und die übt man in zehn Minuten im Wohnzimmer.",
+  "block3": "Papa stapelt die Sofakissen. „Hände drauf, Beine auseinander, drüber!“ Frieda lacht. Zehnmal hintereinander. Am Donnerstag ist der Kasten höher als die Kissen. Aber jede Schublade darunter ist schon voll. Und wenn sie trotzdem stehen bleibt? Dann nimmt Frau Lehner ein Teil vom Kasten weg. Auch ein Kasten hat Schubladen.",
+  "closing": "Was kann dein Kind längst, ohne es zu wissen?",
+  "cta": "Folg mir, wenn dein Kind auch Angst vor Neuem hat."
+ },
+ "question": [
+  "Was kann dein Kind längst,",
+  "ohne es zu wissen?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn dein Kind auch",
+   "Angst vor Neuem hat"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "k0_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true
+    },
+    {
+     "id": "k0_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "z": 0.5
+    },
+    {
+     "id": "k0_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 590,
+     "w": 560,
+     "h": 180,
+     "z": 3.5
+    },
+    {
+     "id": "k0_tellerF",
+     "type": "prop",
+     "kind": "plate",
+     "x": 440,
+     "y": 1298,
+     "w": 130,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B04A"
+    },
+    {
+     "id": "k0_tellerP",
+     "type": "prop",
+     "kind": "plate",
+     "x": 760,
+     "y": 1298,
+     "w": 130,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B04A"
+    },
+    {
+     "id": "k0_tasse",
+     "type": "prop",
+     "kind": "cup",
+     "x": 600,
+     "y": 1298,
+     "w": 56,
+     "h": 64,
+     "z": 3.6
+    },
+    {
+     "id": "frieda0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "shirt": "#F7B9A0",
+     "pants": "#6F86B8",
+     "x": 270,
+     "look": "right",
+     "mood": "worried",
+     "talk": [
+      [
+       "@-2.4",
+       "@-0.2"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Sie ist",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "shirt": "#BFD9F2",
+     "pants": "#6B5B7B",
+     "x": 900,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Das sagt Frieda",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1085,
+     "size": 80,
+     "in": "always",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "frieda0",
+     "text": "Über den *Kasten* spring ich *nicht*!",
+     "x": 480,
+     "y": 1030,
+     "maxW": 360,
+     "size": 40,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_frieda",
+     "type": "tag",
+     "text": "Frieda, neun",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Sie ist"
+    }
+   ]
+  },
+  {
+   "at": "Morgen in Turnen",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "g1_kasten",
+     "type": "prop",
+     "kind": "vault",
+     "x": 610,
+     "w": 280,
+     "h": 200,
+     "segments": 5
+    },
+    {
+     "id": "g1_brett",
+     "type": "prop",
+     "kind": "springboard",
+     "x": 425,
+     "w": 150,
+     "h": 44
+    },
+    {
+     "id": "g1_matte",
+     "type": "prop",
+     "kind": "mat",
+     "x": 835,
+     "w": 260,
+     "h": 36
+    },
+    {
+     "id": "frieda1",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "shirt": "#F7B9A0",
+     "pants": "#6F86B8",
+     "x": 220,
+     "look": "right",
+     "mood": "worried",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "noch nie",
+       "mood": "scared"
+      },
+      {
+       "at": "Das stimmt aber",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "id": "t_morgen",
+     "type": "tag",
+     "text": "morgen in Turnen",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Morgen in Turnen",
+     "out": "Das stimmt aber"
+    },
+    {
+     "id": "x1",
+     "type": "icon",
+     "kind": "cross",
+     "x": 610,
+     "y": 1170,
+     "size": 80,
+     "in": "noch nie drüber",
+     "out": "Das stimmt aber"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 220,
+     "y": 1085,
+     "size": 80,
+     "in": "noch nie",
+     "out": "Das stimmt aber",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "st_neu",
+     "type": "stamp",
+     "text": "völlig neu",
+     "x": 610,
+     "y": 900,
+     "rot": -0.06,
+     "size": 56,
+     "in": "völlig neu",
+     "out": "Das stimmt aber"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "stimmt nur *ganz oben*",
+     "x": 540,
+     "y": 760,
+     "color": "rose",
+     "in": "Das stimmt aber"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als Knoten",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "k2_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa stapelt"
+    },
+    {
+     "id": "k2_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "z": 0.5,
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa stapelt"
+    },
+    {
+     "id": "k2_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 590,
+     "w": 560,
+     "h": 180,
+     "z": 3.5,
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa stapelt"
+    },
+    {
+     "id": "k2_tellerF",
+     "type": "prop",
+     "kind": "plate",
+     "x": 440,
+     "y": 1298,
+     "w": 130,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B04A",
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa stapelt"
+    },
+    {
+     "id": "k2_tellerP",
+     "type": "prop",
+     "kind": "plate",
+     "x": 760,
+     "y": 1298,
+     "w": 130,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B04A",
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa stapelt"
+    },
+    {
+     "id": "k2_tasse",
+     "type": "prop",
+     "kind": "cup",
+     "x": 600,
+     "y": 1298,
+     "w": 56,
+     "h": 64,
+     "z": 3.6,
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa stapelt"
+    },
+    {
+     "id": "frieda2",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "shirt": "#F7B9A0",
+     "pants": "#6F86B8",
+     "x": 270,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa stapelt",
+     "moods": [
+      {
+       "at": "fast alle",
+       "mood": "open"
+      },
+      {
+       "at": "Beim Fangen",
+       "mood": "grin"
+      },
+      {
+       "at": "Über jede",
+       "mood": "happy"
+      },
+      {
+       "at": "Vom Klettergerüst",
+       "mood": "laugh"
+      },
+      {
+       "at": "Neu ist nur",
+       "mood": "open"
+      }
+     ],
+     "talk": [
+      [
+       "Beim Fangen",
+       "end:mich keiner"
+      ],
+      [
+       "Über jede",
+       "end:jede Pfütze"
+      ],
+      [
+       "Vom Klettergerüst",
+       "end:voll oft"
+      ]
+     ]
+    },
+    {
+     "id": "papa2",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "shirt": "#BFD9F2",
+     "pants": "#6B5B7B",
+     "x": 900,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa stapelt",
+     "talk": [
+      [
+       "Kannst du schnell",
+       "end:schnell laufen"
+      ],
+      [
+       "Und springen",
+       "end:Und springen"
+      ],
+      [
+       "Und landen",
+       "end:Und landen"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa fragt nach unten",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Beim Fangen",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 420,
+     "h": 100,
+     "label": "Kasten*sprung*",
+     "size": 46,
+     "color": "idea",
+     "in": "Kastensprung",
+     "states": [
+      {
+       "at": "Kastensprung",
+       "state": "glow"
+      },
+      {
+       "at": "wirklich neu",
+       "state": "red"
+      },
+      {
+       "at": "Darunter",
+       "state": "normal"
+      },
+      {
+       "at": "schon voll",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Auch ein Kasten",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_neu",
+     "type": "tag",
+     "text": "*neu*",
+     "x": 880,
+     "y": 520,
+     "color": "rose",
+     "in": "wirklich neu",
+     "out": "schon voll"
+    },
+    {
+     "id": "m1",
+     "type": "node",
+     "x": 160,
+     "y": 680,
+     "w": 220,
+     "h": 80,
+     "label": "anlaufen",
+     "size": 36,
+     "color": "people",
+     "in": "anlaufen",
+     "states": [
+      {
+       "at": "anlaufen",
+       "state": "glow"
+      },
+      {
+       "at": "abspringen",
+       "state": "normal"
+      },
+      {
+       "at": "schnell laufen",
+       "state": "glow"
+      },
+      {
+       "at": "Beim Fangen",
+       "state": "check"
+      },
+      {
+       "at": "schon voll",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lm1",
+     "type": "link",
+     "from": "n_top",
+     "to": "m1",
+     "style": "line",
+     "in": "anlaufen",
+     "keep": true
+    },
+    {
+     "id": "m2",
+     "type": "node",
+     "x": 400,
+     "y": 680,
+     "w": 220,
+     "h": 80,
+     "label": "abspringen",
+     "size": 36,
+     "color": "people",
+     "in": "abspringen",
+     "states": [
+      {
+       "at": "abspringen",
+       "state": "glow"
+      },
+      {
+       "at": "aufstützen",
+       "state": "normal"
+      },
+      {
+       "at": "Und springen",
+       "state": "glow"
+      },
+      {
+       "at": "Über jede",
+       "state": "check"
+      },
+      {
+       "at": "schon voll",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lm2",
+     "type": "link",
+     "from": "n_top",
+     "to": "m2",
+     "style": "line",
+     "in": "abspringen",
+     "keep": true
+    },
+    {
+     "id": "m3",
+     "type": "node",
+     "x": 680,
+     "y": 680,
+     "w": 220,
+     "h": 80,
+     "label": "aufstützen",
+     "size": 36,
+     "color": "people",
+     "in": "aufstützen",
+     "states": [
+      {
+       "at": "aufstützen",
+       "state": "glow"
+      },
+      {
+       "at": "landen",
+       "state": "normal"
+      },
+      {
+       "at": "Neu ist nur",
+       "state": "red+glow"
+      },
+      {
+       "at": "Und die übt",
+       "state": "red"
+      },
+      {
+       "at": "end:auseinander",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lm3",
+     "type": "link",
+     "from": "n_top",
+     "to": "m3",
+     "style": "line",
+     "in": "aufstützen",
+     "keep": true
+    },
+    {
+     "id": "m4",
+     "type": "node",
+     "x": 920,
+     "y": 680,
+     "w": 220,
+     "h": 80,
+     "label": "landen",
+     "size": 36,
+     "color": "people",
+     "in": "landen",
+     "states": [
+      {
+       "at": "landen",
+       "state": "glow"
+      },
+      {
+       "at": "Und fast",
+       "state": "normal"
+      },
+      {
+       "at": "Und landen",
+       "state": "glow"
+      },
+      {
+       "at": "Vom Klettergerüst",
+       "state": "check"
+      },
+      {
+       "at": "schon voll",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lm4",
+     "type": "link",
+     "from": "n_top",
+     "to": "m4",
+     "style": "line",
+     "in": "landen",
+     "keep": true
+    },
+    {
+     "id": "t_laengst",
+     "type": "tag",
+     "text": "kann sie *längst*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "fast alle",
+     "out": "Sie heißen"
+    },
+    {
+     "id": "t_anders",
+     "type": "tag",
+     "text": "heißen nur *anders*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Sie heißen",
+     "out": "Und jetzt"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt wird’s spannend",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_spannend",
+     "type": "tag",
+     "text": "jetzt wird’s *spannend*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und jetzt",
+     "out": "Papa fragt"
+    },
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "papa2",
+     "text": "Kannst du schnell *laufen*?",
+     "x": 640,
+     "y": 975,
+     "maxW": 330,
+     "size": 40,
+     "in": "Kannst du schnell",
+     "out": "Beim Fangen"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "frieda2",
+     "text": "Beim *Fangen* erwischt mich keiner!",
+     "x": 470,
+     "y": 1062,
+     "maxW": 360,
+     "size": 40,
+     "in": "Beim Fangen",
+     "out": "Und springen"
+    },
+    {
+     "id": "q2",
+     "type": "bubble",
+     "from": "papa2",
+     "text": "Und *springen*?",
+     "x": 660,
+     "y": 975,
+     "maxW": 260,
+     "size": 40,
+     "in": "Und springen",
+     "out": "Über jede"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "frieda2",
+     "text": "Über jede *Pfütze*!",
+     "x": 450,
+     "y": 1062,
+     "maxW": 320,
+     "size": 40,
+     "in": "Über jede",
+     "out": "Und landen"
+    },
+    {
+     "id": "q3",
+     "type": "bubble",
+     "from": "papa2",
+     "text": "Und *landen*?",
+     "x": 660,
+     "y": 975,
+     "maxW": 260,
+     "size": 40,
+     "in": "Und landen",
+     "out": "Vom Klettergerüst"
+    },
+    {
+     "id": "a3",
+     "type": "bubble",
+     "from": "frieda2",
+     "text": "Vom *Klettergerüst*, voll oft.",
+     "x": 470,
+     "y": 1062,
+     "maxW": 360,
+     "size": 40,
+     "in": "Vom Klettergerüst",
+     "out": "was ich"
+    },
+    {
+     "id": "u1",
+     "type": "node",
+     "x": 160,
+     "y": 840,
+     "w": 224,
+     "h": 96,
+     "label": "Fangen",
+     "size": 34,
+     "color": "fresh",
+     "in": "Beim Fangen",
+     "states": [
+      {
+       "at": "Beim Fangen",
+       "state": "glow"
+      },
+      {
+       "at": "was ich",
+       "state": "gold+check"
+      },
+      {
+       "at": "schon voll",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Auch ein Kasten",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "im Hof"
+    },
+    {
+     "id": "lu1",
+     "type": "link",
+     "from": "m1",
+     "to": "u1",
+     "style": "gold",
+     "in": "Beim Fangen",
+     "keep": true
+    },
+    {
+     "id": "u2",
+     "type": "node",
+     "x": 400,
+     "y": 840,
+     "w": 224,
+     "h": 96,
+     "label": "Pfütze",
+     "size": 34,
+     "color": "fresh",
+     "in": "Über jede",
+     "states": [
+      {
+       "at": "Über jede",
+       "state": "glow"
+      },
+      {
+       "at": "was ich",
+       "state": "gold+check"
+      },
+      {
+       "at": "schon voll",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Auch ein Kasten",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "drüberspringen"
+    },
+    {
+     "id": "lu2",
+     "type": "link",
+     "from": "m2",
+     "to": "u2",
+     "style": "gold",
+     "in": "Über jede",
+     "keep": true
+    },
+    {
+     "id": "u4",
+     "type": "node",
+     "x": 920,
+     "y": 840,
+     "w": 224,
+     "h": 96,
+     "label": "Klettergerüst",
+     "size": 34,
+     "color": "fresh",
+     "in": "Vom Klettergerüst",
+     "states": [
+      {
+       "at": "Vom Klettergerüst",
+       "state": "glow"
+      },
+      {
+       "at": "was ich",
+       "state": "gold+check"
+      },
+      {
+       "at": "schon voll",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Auch ein Kasten",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "runterspringen"
+    },
+    {
+     "id": "lu4",
+     "type": "link",
+     "from": "m4",
+     "to": "u4",
+     "style": "gold",
+     "in": "Vom Klettergerüst",
+     "keep": true
+    },
+    {
+     "id": "st_kann",
+     "type": "stamp",
+     "text": "Kann-ich-schon-Schubladen",
+     "x": 540,
+     "y": 985,
+     "rot": -0.06,
+     "size": 42,
+     "in": "was ich",
+     "out": "Neu ist nur"
+    },
+    {
+     "id": "u3",
+     "type": "node",
+     "x": 680,
+     "y": 840,
+     "w": 224,
+     "h": 96,
+     "label": "Kissenberg",
+     "size": 34,
+     "color": "fresh",
+     "in": "Neu ist nur",
+     "states": [
+      {
+       "at": "Neu ist nur",
+       "state": "empty"
+      },
+      {
+       "at": "end:auseinander",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Zehnmal",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "Hände drauf"
+    },
+    {
+     "id": "lu3",
+     "type": "link",
+     "from": "m3",
+     "to": "u3",
+     "style": "dashed",
+     "in": "Neu ist nur",
+     "keep": true
+    },
+    {
+     "id": "t_nur",
+     "type": "tag",
+     "text": "nur eine ist *neu*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Neu ist nur",
+     "out": "Und die übt"
+    }
+   ]
+  },
+  {
+   "at": "Und die übt man",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_wohn",
+     "type": "tag",
+     "text": "zehn Minuten im *Wohnzimmer*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und die übt",
+     "out": "Papa stapelt"
+    }
+   ]
+  },
+  {
+   "at": "Papa stapelt die Sofakissen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "w_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 1120,
+     "w": 150,
+     "h": 150,
+     "night": true
+    },
+    {
+     "id": "w_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 160,
+     "y": 1092,
+     "size": 36,
+     "z": 0.5
+    },
+    {
+     "id": "w_sofa",
+     "type": "prop",
+     "kind": "sofa",
+     "x": 900,
+     "w": 340,
+     "h": 190
+    },
+    {
+     "id": "frieda5",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "shirt": "#F7B9A0",
+     "pants": "#6F86B8",
+     "x": 240,
+     "look": "right",
+     "mood": "happy",
+     "enter": "fade",
+     "moves": [
+      {
+       "at": "end:auseinander",
+       "x": 540,
+       "y": 1318,
+       "dur": 0.36
+      },
+      {
+       "at": "end:auseinander+0.36",
+       "x": 745,
+       "y": 1478,
+       "dur": 0.36
+      },
+      {
+       "at": "Zehnmal",
+       "x": 540,
+       "y": 1318,
+       "dur": 0.36
+      },
+      {
+       "at": "Zehnmal+0.36",
+       "x": 240,
+       "y": 1478,
+       "dur": 0.36
+      }
+     ],
+     "moods": [
+      {
+       "at": "Frieda lacht",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "end:auseinander+0.72",
+       "kind": "cheer",
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "papa5",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "shirt": "#BFD9F2",
+     "pants": "#6B5B7B",
+     "x": 920,
+     "look": "left",
+     "mood": "happy",
+     "enter": "fade",
+     "gestures": [
+      {
+       "at": "Frieda lacht",
+       "kind": "clap",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Hände drauf",
+       "end:auseinander"
+      ]
+     ]
+    },
+    {
+     "id": "w_kissen",
+     "type": "prop",
+     "kind": "cushions",
+     "x": 540,
+     "w": 280,
+     "h": 150,
+     "in": "stapelt",
+     "enter": "pop"
+    },
+    {
+     "id": "pb",
+     "type": "bubble",
+     "from": "papa5",
+     "text": "Hände *drauf*, Beine auseinander, *drüber*!",
+     "x": 640,
+     "y": 958,
+     "maxW": 380,
+     "size": 36,
+     "in": "Hände drauf",
+     "out": "end:auseinander"
+    },
+    {
+     "id": "lu3g",
+     "type": "link",
+     "from": "m3",
+     "to": "u3",
+     "style": "gold",
+     "in": "end:auseinander",
+     "keep": true
+    },
+    {
+     "id": "t_zehn",
+     "type": "tag",
+     "text": "*zehnmal!*",
+     "x": 720,
+     "y": 950,
+     "color": "rose",
+     "in": "Zehnmal",
+     "out": "Am Donnerstag"
+    },
+    {
+     "id": "star5",
+     "type": "icon",
+     "kind": "star",
+     "x": 720,
+     "y": 1060,
+     "size": 60,
+     "in": "Zehnmal",
+     "out": "Am Donnerstag",
+     "color": "#F7C948"
+    }
+   ]
+  },
+  {
+   "at": "Am Donnerstag ist",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "g6_kasten",
+     "type": "prop",
+     "kind": "vault",
+     "x": 610,
+     "w": 280,
+     "h": 200,
+     "segments": 5,
+     "enter": "fade",
+     "out": "ein Teil vom Kasten"
+    },
+    {
+     "id": "g6_brett",
+     "type": "prop",
+     "kind": "springboard",
+     "x": 425,
+     "w": 150,
+     "h": 44,
+     "enter": "fade"
+    },
+    {
+     "id": "g6_matte",
+     "type": "prop",
+     "kind": "mat",
+     "x": 835,
+     "w": 260,
+     "h": 36,
+     "enter": "fade"
+    },
+    {
+     "id": "g6_kasten4",
+     "type": "prop",
+     "kind": "vault",
+     "x": 610,
+     "w": 280,
+     "h": 160,
+     "segments": 4,
+     "in": "ein Teil vom Kasten",
+     "enter": "none"
+    },
+    {
+     "id": "g6_teil",
+     "type": "prop",
+     "kind": "vault",
+     "x": 610,
+     "y": 1358,
+     "w": 262,
+     "h": 40,
+     "segments": 1,
+     "lid": false,
+     "z": 0.5,
+     "in": "ein Teil vom Kasten",
+     "enter": "none",
+     "out": "Auch ein Kasten",
+     "moves": [
+      {
+       "at": "ein Teil vom Kasten+0.15",
+       "x": 640,
+       "y": 1175,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "frieda6",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "shirt": "#F7B9A0",
+     "pants": "#6F86B8",
+     "x": 220,
+     "look": "right",
+     "mood": "smile",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "trotzdem stehen",
+       "mood": "worried"
+      },
+      {
+       "at": "Auch ein Kasten",
+       "mood": "happy"
+      }
+     ],
+     "hop": "Auch ein Kasten"
+    },
+    {
+     "id": "lehner6",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "dark",
+     "glasses": false,
+     "shirt": "#D9C8EE",
+     "pants": "#5B6E9C",
+     "x": 960,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "gestures": [
+      {
+       "at": "Dann nimmt Frau Lehner",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "t_donn",
+     "type": "tag",
+     "text": "Donnerstag",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Am Donnerstag",
+     "out": "Aber jede"
+    },
+    {
+     "id": "t_voll",
+     "type": "tag",
+     "text": "jede Schublade *voll*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Aber jede",
+     "out": "Und wenn sie"
+    },
+    {
+     "id": "wolke6",
+     "type": "icon",
+     "kind": "rain",
+     "x": 220,
+     "y": 1085,
+     "size": 76,
+     "in": "trotzdem stehen",
+     "out": "Auch ein Kasten",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "t_teil",
+     "type": "tag",
+     "text": "ein Teil weg",
+     "x": 470,
+     "y": 1185,
+     "color": "rose",
+     "in": "ein Teil vom Kasten",
+     "out": "Auch ein Kasten"
+    },
+    {
+     "id": "st_auch",
+     "type": "stamp",
+     "text": "Auch ein Kasten hat Schubladen.",
+     "x": 540,
+     "y": 985,
+     "rot": -0.06,
+     "size": 40,
+     "in": "Auch ein Kasten"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Kastensprung",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "anlaufen",
+   "x": 160,
+   "y": 680
+  },
+  {
+   "at": "Beim Fangen",
+   "x": 160,
+   "y": 840
+  },
+  {
+   "at": "jede Pfütze",
+   "x": 400,
+   "y": 840
+  },
+  {
+   "at": "Vom Klettergerüst",
+   "x": 920,
+   "y": 840
+  },
+  {
+   "at": "was ich",
+   "x": 540,
+   "y": 985
+  },
+  {
+   "at": "end:auseinander",
+   "x": 540,
+   "y": 1296
+  },
+  {
+   "at": "Auch ein Kasten",
+   "x": 540,
+   "y": 985
+  }
+ ]
+}

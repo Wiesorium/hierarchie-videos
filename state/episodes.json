@@ -2,6 +2,147 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-06",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-06-morgen-ueber-den-kasten-spring-ich-nicht",
+   "slug": "ueber-den-kasten-spring-ich-nicht",
+   "titel": "Über den Kasten spring ich nicht!",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Angst vor dem Turnunterricht (Sprung über den Kasten): Für das Kind ist der Kastensprung völlig neu, aber neu ist nur der Knoten ganz oben. Darunter hängen die Teile (anlaufen, abspringen, aufstützen, landen), und die meisten davon kann es längst, sie heißen nur anders (Fangen im Hof, über Pfützen springen, vom Klettergerüst hüpfen): „die Kann-ich-schon-Schubladen“. Wirklich neu ist nur eine Schublade (aufstützen), und die lässt sich zu Hause üben (Kissenberg im Wohnzimmer). „Du schaffst das!“ zeigt nach oben auf morgen (ein Versprechen), „Das kannst du schon“ zeigt nach unten (eine Tatsache). Ehrlich: Bleibt sie trotzdem stehen, macht die Lehrerin den Kasten niedriger, auch ein Kasten hat Schubladen. Frieda, neun, Turnen am Donnerstag bei Frau Lehner, am Abend davor übt Papa mit ihr.",
+   "reihe": "Frieda und der Kasten (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Kinderzitat",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn dein Kind auch Angst vor Neuem hat.",
+   "hooks": {
+    "a": "„Über den Kasten spring ich nicht!“"
+   },
+   "dauer": {
+    "a": 80.07
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/QoXBSQ2zXBfW2rhZ1Euz",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 3.630 Credits), Anker passten ohne Änderung, gerendert. Neu in der Engine: Requisiten vault (Turnkasten aus Teilen), mat (Turnmatte), springboard (Sprungbrett).",
+   "fertig_am": "2026-12-06 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-06 11:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/FtEC4Gksn6.mp4",
+    "antwort": [
+     {
+      "postId": "cmxbblrkq0xnil407yenr9jm1",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxbblrl70xnjl4072s3cvomd",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxbblrlq0xnkl407c9lxarfz",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-06-morgen-frieda-springt-ueber-den-kasten",
+   "slug": "frieda-springt-ueber-den-kasten",
+   "titel": "Frieda springt über den Kasten",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Angst vor dem Turnunterricht (Sprung über den Kasten): Für das Kind ist der Kastensprung völlig neu, aber neu ist nur der Knoten ganz oben. Darunter hängen die Teile (anlaufen, abspringen, aufstützen, landen), und die meisten davon kann es längst, sie heißen nur anders (Fangen im Hof, über Pfützen springen, vom Klettergerüst hüpfen): „die Kann-ich-schon-Schubladen“. Wirklich neu ist nur eine Schublade (aufstützen), und die lässt sich zu Hause üben (Kissenberg im Wohnzimmer). „Du schaffst das!“ zeigt nach oben auf morgen (ein Versprechen), „Das kannst du schon“ zeigt nach unten (eine Tatsache). Ehrlich: Bleibt sie trotzdem stehen, macht die Lehrerin den Kasten niedriger, auch ein Kasten hat Schubladen. Frieda, neun, Turnen am Donnerstag bei Frau Lehner, am Abend davor übt Papa mit ihr.",
+   "reihe": "Frieda und der Kasten (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Ergebnis zuerst",
+   "cta": "follow",
+   "cta_text": "Folg mir für mehr Kinder, die doch springen.",
+   "hooks": {
+    "b": "Frieda springt. Geübt hat sie über Kissen."
+   },
+   "dauer": {
+    "b": 75.5
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/QoXBSQ2zXBfW2rhZ1Euz",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 3.630 Credits), Anker passten ohne Änderung, gerendert. Neu in der Engine: Requisiten vault (Turnkasten aus Teilen), mat (Turnmatte), springboard (Sprungbrett).",
+   "fertig_am": "2026-12-06 morgen",
+   "postiz": {
+    "typ": "entwurf",
+    "zeit": "2026-12-06 11:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/MVnmURu7lm.mp4",
+    "antwort": [
+     {
+      "postId": "cmxbblub204ixlh08k9fijun7",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxbblubb04iylh08tm3hkh1s",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxbblubk04izlh08a9839huv",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-06-morgen-du-schaffst-das",
+   "slug": "du-schaffst-das",
+   "titel": "„Du schaffst das!“",
+   "idee": "eigenes Thema (keine Idee offen)",
+   "thema": "Angst vor dem Turnunterricht (Sprung über den Kasten): Für das Kind ist der Kastensprung völlig neu, aber neu ist nur der Knoten ganz oben. Darunter hängen die Teile (anlaufen, abspringen, aufstützen, landen), und die meisten davon kann es längst, sie heißen nur anders (Fangen im Hof, über Pfützen springen, vom Klettergerüst hüpfen): „die Kann-ich-schon-Schubladen“. Wirklich neu ist nur eine Schublade (aufstützen), und die lässt sich zu Hause üben (Kissenberg im Wohnzimmer). „Du schaffst das!“ zeigt nach oben auf morgen (ein Versprechen), „Das kannst du schon“ zeigt nach unten (eine Tatsache). Ehrlich: Bleibt sie trotzdem stehen, macht die Lehrerin den Kasten niedriger, auch ein Kasten hat Schubladen. Frieda, neun, Turnen am Donnerstag bei Frau Lehner, am Abend davor übt Papa mit ihr.",
+   "reihe": "Frieda und der Kasten (drei eigene Videos nach der Leitlinie vom 22.11.2026)",
+   "hook_typ": "Du-Fehler",
+   "cta": "follow",
+   "cta_text": "Folg mir, wenn du lieber von unten Mut machst.",
+   "hooks": {
+    "c": "„Du schaffst das!“ macht ihr keinen Mut."
+   },
+   "dauer": {
+    "c": 78.37
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/QoXBSQ2zXBfW2rhZ1Euz",
+   "status": "fertig",
+   "hinweis": "Ideenliste leer, Thema selbst gewählt nach dem Auftrag der geplanten Aufgabe (Schulängste von Kindern und Jugendlichen abbauen). Stimme über den vollen ElevenLabs-Connector (ein Take pro Text, für die Reihe etwa 3.630 Credits), Anker passten ohne Änderung, gerendert. Neu in der Engine: Requisiten vault (Turnkasten aus Teilen), mat (Turnmatte), springboard (Sprungbrett).",
+   "fertig_am": "2026-12-06 morgen",
+   "postiz": {
+    "typ": "entwurf",
+    "zeit": "2026-12-06 11:30 Wiener Zeit",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/WkBpZoHt1Y.mp4",
+    "antwort": [
+     {
+      "postId": "cmxbblvet0xnll407wd1l6x2k",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxbblvf80xnml40731t3uy4o",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxbblvfn0xnnl407bapqajav",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-05",
    "slot": "abend",
    "ordner": "episodes/2026-12-05-abend-ich-hab-alles-gewusst",
