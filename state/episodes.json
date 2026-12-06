@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-06",
    "slot": "abend",
+   "ordner": "episodes/2026-12-06-abend-keiner-sagt-hallo-wenn-ich-reinkomm",
+   "slug": "keiner-sagt-hallo-wenn-ich-reinkomm",
+   "titel": "Keiner sagt Hallo, wenn ich reinkomm.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 2",
+   "thema": "Um zehn vor acht schaut keiner auf, Anton legt den stillen Moment ganz oben ab („Keiner mag mich“). Unten steckt jeder in seiner eigenen Schublade (Max sucht die Hausübung, Sara erzählt vom Hund, Jonas spitzt Stifte), keiner hat Nein gesagt. Kleiner Schritt: Anton sagt als Erster Hallo, nur zu Max.",
+   "reihe": "Angst, überhaupt in die Schule zu gehen",
+   "angst": "Angst, überhaupt in die Schule zu gehen",
+   "zeile": 2,
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Keiner sagt Hallo, wenn ich reinkomm.",
+   "kind": "Anton, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Dann schreib mir „Angst“ als Nachricht.",
+   "hooks": {
+    "a": "„Keiner sagt Hallo, wenn ich reinkomm.“"
+   },
+   "dauer": {
+    "a": 78.57
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/XjnehySVjP1Qnz9G2yzZ",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die drei Videos des Laufs etwa 3.800 Credits). Von Martin vorgezogener Lauf um 17:20, als Abendlauf geführt.",
+   "fertig_am": "2026-12-06 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-15 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/sKTSnW9b9v.mp4",
+    "antwort": [
+     {
+      "postId": "cmxc2567c039epc07thhlu99m",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxc2567y039fpc07km1k8g6l",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxc2568g039gpc07m92bx4sw",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxc25691039hpc07a7rub6i6",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "abend",
    "ordner": "episodes/2026-12-06-abend-was-wenn-die-lehrerin-wieder-schimpft",
    "slug": "was-wenn-die-lehrerin-wieder-schimpft",
    "titel": "Was, wenn die Lehrerin wieder mit mir schimpft?",

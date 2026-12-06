@@ -64,10 +64,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "Keiner sagt Hallo, wenn ich reinkomm.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-keiner-sagt-hallo-wenn-ich-reinkomm",
+     "titel": "Keiner sagt Hallo, wenn ich reinkomm.",
+     "online": "2026-12-15 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-06"
     },
     {
      "winkel": "Zukunftslabel",

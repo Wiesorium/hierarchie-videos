@@ -1,0 +1,1133 @@
+{
+ "slug": "keiner-sagt-hallo-wenn-ich-reinkomm",
+ "title": "Keiner sagt Hallo, wenn ich reinkomm.",
+ "cta": "nachricht",
+ "hero": "anton0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Keiner sagt Hallo, wenn ich reinkomm.“",
+   "card": [
+    "Zehn vor acht.",
+    "*Klassentür.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Anton beim Abendessen. Er ist acht. Jeden Morgen um zehn vor acht macht er die Klassentür auf. Keiner schaut auf. Und Anton legt das ganz oben ab: Keiner mag mich.",
+  "block1": "Schau dir das als Knoten an. Oben steht jetzt: Keiner mag mich. Darunter hängt nur ein einziger Moment: Die Tür geht auf, und es ist still. Ein stiller Moment. Und darüber ein riesiges Schild.",
+  "rehook1": "Mal ehrlich: Machst du das auch?",
+  "block2": "Papa fragt nach unten. „Was machen die anderen um zehn vor acht?“ Anton überlegt. „Max sucht seine Hausübung. Sara erzählt von ihrem Hund. Jonas spitzt seine Stifte.“ Jeder steckt gerade in seiner eigenen Schublade. Keiner hat Nein gesagt. Keiner hat überhaupt etwas gesagt.",
+  "rehook2": "Und der nächste Schritt dauert zwei Sekunden.",
+  "block3": "Am nächsten Morgen sagt Anton als Erster Hallo. Nicht zu allen. Nur zu Max. Max schaut hoch. „Hallo! Schau, mein neues Pickerl.“ Am Mittwoch sagt Max zuerst Hallo. Ein Hallo ist eine Schublade, die man selbst aufmachen kann.",
+  "closing": "Wem könnte dein Kind morgen als Erstes Hallo sagen?",
+  "cta": "Steckt ihr gerade mitten drin? Dann schreib mir „Angst“ als Nachricht."
+ },
+ "question": [
+  "Wem könnte dein Kind morgen",
+  "als Erstes Hallo sagen?"
+ ],
+ "endcard": {
+  "title": "Schreib mir „Angst“",
+  "pill": "für Eltern",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht schreiben"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "k0_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true
+    },
+    {
+     "id": "k0_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "z": 0.5
+    },
+    {
+     "id": "k0_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 590,
+     "w": 560,
+     "h": 180,
+     "z": 3.5
+    },
+    {
+     "id": "k0_tellerA",
+     "type": "prop",
+     "kind": "plate",
+     "x": 440,
+     "y": 1298,
+     "w": 130,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B04A"
+    },
+    {
+     "id": "k0_tellerP",
+     "type": "prop",
+     "kind": "plate",
+     "x": 760,
+     "y": 1298,
+     "w": 130,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B04A"
+    },
+    {
+     "id": "anton0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 270,
+     "look": "right",
+     "mood": "sad",
+     "talk": [
+      [
+       "@-2.2",
+       "@-0.2"
+      ]
+     ]
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 900,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Das sagt Anton",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1085,
+     "size": 80,
+     "in": "always",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Keiner sagt *Hallo*, wenn ich reinkomm.",
+     "x": 480,
+     "y": 1030,
+     "maxW": 330,
+     "size": 40,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_anton",
+     "type": "tag",
+     "text": "Anton, acht",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Er ist acht"
+    }
+   ]
+  },
+  {
+   "at": "Jeden Morgen um",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "c1_tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 150,
+     "w": 200,
+     "h": 400,
+     "color": "#C9B6E4",
+     "text": "2b",
+     "size": 34,
+     "keep": true,
+     "out": "Papa fragt nach unten",
+     "enter": "fade"
+    },
+    {
+     "id": "c1_bankJ",
+     "type": "prop",
+     "kind": "desk",
+     "x": 470,
+     "w": 210,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "Papa fragt nach unten",
+     "enter": "fade"
+    },
+    {
+     "id": "c1_bankM",
+     "type": "prop",
+     "kind": "desk",
+     "x": 900,
+     "w": 230,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "Papa fragt nach unten",
+     "enter": "fade"
+    },
+    {
+     "id": "anton1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 170,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa fragt nach unten",
+     "moods": [
+      {
+       "at": "Keiner schaut",
+       "mood": "sad"
+      },
+      {
+       "at": "Ein stiller Moment",
+       "mood": "worried"
+      },
+      {
+       "at": "Mal ehrlich",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "id": "jonas1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "shirt": "#C9B6E4",
+     "pants": "#5B6E9C",
+     "x": 440,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa fragt nach unten"
+    },
+    {
+     "id": "sara1",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#F7D774",
+     "pants": "#8E7CC3",
+     "x": 680,
+     "look": "right",
+     "mood": "laugh",
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa fragt nach unten"
+    },
+    {
+     "id": "max1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#F5A3A3",
+     "pants": "#6F86B8",
+     "x": 920,
+     "look": "left",
+     "mood": "worried",
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa fragt nach unten"
+    },
+    {
+     "id": "uhr1",
+     "type": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 700,
+     "size": 90,
+     "in": "zehn vor acht",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_zeit",
+     "type": "tag",
+     "text": "zehn vor acht",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "zehn vor acht",
+     "out": "Keiner schaut"
+    },
+    {
+     "id": "t_still",
+     "type": "tag",
+     "text": "Keiner schaut *auf*.",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Keiner schaut",
+     "out": "Und Anton legt"
+    },
+    {
+     "id": "st_mag",
+     "type": "stamp",
+     "text": "Keiner mag mich.",
+     "x": 540,
+     "y": 760,
+     "rot": -0.06,
+     "size": 54,
+     "in": "Keiner mag mich",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 170,
+     "y": 1080,
+     "size": 70,
+     "in": "Keiner schaut",
+     "out": "Papa fragt nach unten",
+     "color": "#B7B3C8",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 420,
+     "h": 100,
+     "label": "Keiner mag mich",
+     "size": 40,
+     "color": "kids",
+     "in": "Oben steht jetzt",
+     "states": [
+      {
+       "at": "Oben steht jetzt",
+       "state": "glow"
+      },
+      {
+       "at": "riesiges Schild",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Mal ehrlich",
+       "state": "red"
+      },
+      {
+       "at": "Keiner hat Nein",
+       "state": "dim"
+      },
+      {
+       "at": "Am nächsten Morgen",
+       "state": "dim"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_tuer",
+     "type": "node",
+     "x": 540,
+     "y": 690,
+     "w": 300,
+     "h": 90,
+     "label": "Tür auf",
+     "size": 36,
+     "color": "people",
+     "in": "Die Tür geht",
+     "states": [
+      {
+       "at": "Die Tür geht",
+       "state": "glow"
+      },
+      {
+       "at": "Ein stiller Moment",
+       "state": "normal"
+      },
+      {
+       "at": "eigenen Schublade",
+       "state": "glow"
+      },
+      {
+       "at": "Keiner hat Nein",
+       "state": "normal"
+      }
+     ],
+     "sub": "und es ist still",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_tuer",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_tuer",
+     "style": "line",
+     "in": "Die Tür geht",
+     "keep": true
+    },
+    {
+     "id": "t_moment",
+     "type": "tag",
+     "text": "ein *stiller* Moment",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ein stiller Moment",
+     "out": "Und darüber"
+    },
+    {
+     "id": "t_schild",
+     "type": "tag",
+     "text": "darüber ein *riesiges* Schild",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Und darüber",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_ehrlich",
+     "type": "tag",
+     "text": "Mal ehrlich: *du auch*?",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "Papa fragt nach unten"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt nach unten",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "k4_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "Am nächsten Morgen",
+     "enter": "fade"
+    },
+    {
+     "id": "k4_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "out": "Am nächsten Morgen",
+     "z": 0.5,
+     "keep": true,
+     "enter": "fade"
+    },
+    {
+     "id": "k4_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 590,
+     "w": 560,
+     "h": 180,
+     "z": 3.5,
+     "keep": true,
+     "out": "Am nächsten Morgen",
+     "enter": "fade"
+    },
+    {
+     "id": "k4_tellerA",
+     "type": "prop",
+     "kind": "plate",
+     "x": 440,
+     "y": 1298,
+     "w": 130,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B04A",
+     "keep": true,
+     "out": "Am nächsten Morgen",
+     "enter": "fade"
+    },
+    {
+     "id": "k4_tellerP",
+     "type": "prop",
+     "kind": "plate",
+     "x": 760,
+     "y": 1298,
+     "w": 130,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B04A",
+     "keep": true,
+     "out": "Am nächsten Morgen",
+     "enter": "fade"
+    },
+    {
+     "id": "anton4",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 270,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Am nächsten Morgen",
+     "talk": [
+      [
+       "Max sucht",
+       "end:seine Stifte"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Anton überlegt",
+       "kind": "think",
+       "dur": 1.2
+      }
+     ],
+     "moods": [
+      {
+       "at": "Max sucht",
+       "mood": "open"
+      },
+      {
+       "at": "Sara erzählt",
+       "mood": "smile"
+      },
+      {
+       "at": "Keiner hat Nein",
+       "mood": "wow"
+      },
+      {
+       "at": "Und der nächste",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "papa4",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 900,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "Am nächsten Morgen",
+     "talk": [
+      [
+       "Was machen die",
+       "end:vor acht"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa fragt nach unten",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "papa4",
+     "text": "Was machen die *anderen* um zehn vor acht?",
+     "x": 620,
+     "y": 975,
+     "maxW": 360,
+     "size": 40,
+     "in": "Was machen die",
+     "out": "Anton überlegt"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "anton4",
+     "text": "Max sucht seine *Hausübung*.",
+     "x": 470,
+     "y": 1062,
+     "maxW": 340,
+     "size": 40,
+     "in": "Max sucht",
+     "out": "Sara erzählt"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "anton4",
+     "text": "Sara erzählt von ihrem *Hund*.",
+     "x": 470,
+     "y": 1062,
+     "maxW": 340,
+     "size": 40,
+     "in": "Sara erzählt",
+     "out": "Jonas spitzt"
+    },
+    {
+     "id": "a3",
+     "type": "bubble",
+     "from": "anton4",
+     "text": "Jonas spitzt seine *Stifte*.",
+     "x": 470,
+     "y": 1062,
+     "maxW": 340,
+     "size": 40,
+     "in": "Jonas spitzt",
+     "out": "Jeder steckt"
+    },
+    {
+     "id": "k_jonas",
+     "type": "node",
+     "x": 200,
+     "y": 855,
+     "w": 260,
+     "h": 96,
+     "label": "Jonas",
+     "size": 34,
+     "color": "people",
+     "in": "Jonas spitzt",
+     "states": [
+      {
+       "at": "Jonas spitzt",
+       "state": "glow"
+      },
+      {
+       "at": "Jeder steckt",
+       "state": "normal"
+      },
+      {
+       "at": "eigenen Schublade",
+       "state": "glow"
+      },
+      {
+       "at": "Keiner hat Nein",
+       "state": "normal"
+      }
+     ],
+     "sub": "spitzt Stifte",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_jonas",
+     "type": "link",
+     "from": "n_tuer",
+     "to": "k_jonas",
+     "style": "line",
+     "in": "Jonas spitzt",
+     "keep": true
+    },
+    {
+     "id": "k_sara",
+     "type": "node",
+     "x": 540,
+     "y": 855,
+     "w": 260,
+     "h": 96,
+     "label": "Sara",
+     "size": 34,
+     "color": "people",
+     "in": "Sara erzählt",
+     "states": [
+      {
+       "at": "Sara erzählt",
+       "state": "glow"
+      },
+      {
+       "at": "Jonas spitzt",
+       "state": "normal"
+      },
+      {
+       "at": "eigenen Schublade",
+       "state": "glow"
+      },
+      {
+       "at": "Keiner hat Nein",
+       "state": "normal"
+      }
+     ],
+     "sub": "erzählt vom Hund",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_sara",
+     "type": "link",
+     "from": "n_tuer",
+     "to": "k_sara",
+     "style": "line",
+     "in": "Sara erzählt",
+     "keep": true
+    },
+    {
+     "id": "k_max",
+     "type": "node",
+     "x": 880,
+     "y": 855,
+     "w": 260,
+     "h": 96,
+     "label": "Max",
+     "size": 34,
+     "color": "people",
+     "in": "Max sucht",
+     "states": [
+      {
+       "at": "Max sucht",
+       "state": "glow"
+      },
+      {
+       "at": "Sara erzählt",
+       "state": "normal"
+      },
+      {
+       "at": "eigenen Schublade",
+       "state": "glow"
+      },
+      {
+       "at": "Keiner hat Nein",
+       "state": "normal"
+      },
+      {
+       "at": "Max schaut hoch",
+       "state": "gold+check"
+      }
+     ],
+     "sub": "sucht sein Heft",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_max",
+     "type": "link",
+     "from": "n_tuer",
+     "to": "k_max",
+     "style": "line",
+     "in": "Max sucht",
+     "keep": true
+    },
+    {
+     "id": "t_eigen",
+     "type": "tag",
+     "text": "jeder in seiner *eigenen* Schublade",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Jeder steckt",
+     "out": "Keiner hat Nein"
+    },
+    {
+     "id": "x_top",
+     "type": "icon",
+     "kind": "cross",
+     "x": 770,
+     "y": 500,
+     "size": 60,
+     "in": "Keiner hat Nein",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "t_nein",
+     "type": "tag",
+     "text": "Keiner hat *Nein* gesagt.",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Keiner hat Nein",
+     "out": "Und der nächste"
+    }
+   ]
+  },
+  {
+   "at": "Und der nächste",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "dauert *zwei Sekunden*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Und der nächste",
+     "out": "Am nächsten Morgen"
+    }
+   ]
+  },
+  {
+   "at": "Am nächsten Morgen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "c6_tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 150,
+     "w": 200,
+     "h": 400,
+     "color": "#C9B6E4",
+     "text": "2b",
+     "size": 34,
+     "enter": "fade"
+    },
+    {
+     "id": "c6_bankJ",
+     "type": "prop",
+     "kind": "desk",
+     "x": 470,
+     "w": 210,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "c6_bankM",
+     "type": "prop",
+     "kind": "desk",
+     "x": 900,
+     "w": 230,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "jonas6",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "shirt": "#C9B6E4",
+     "pants": "#5B6E9C",
+     "x": 380,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "Am Mittwoch",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "sara6",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#F7D774",
+     "pants": "#8E7CC3",
+     "x": 540,
+     "look": "right",
+     "mood": "smile",
+     "enter": "fade"
+    },
+    {
+     "id": "max6",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#F5A3A3",
+     "pants": "#6F86B8",
+     "x": 920,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "Max schaut hoch",
+       "mood": "happy"
+      },
+      {
+       "at": "Am Mittwoch",
+       "mood": "laugh"
+      }
+     ],
+     "talk": [
+      [
+       "Hallo Schau",
+       "end:neues Pickerl"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Am Mittwoch",
+       "kind": "wave",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "anton6",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 170,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "moves": [
+      {
+       "at": "Nur zu Max",
+       "x": 730,
+       "dur": 1.0
+      }
+     ],
+     "moods": [
+      {
+       "at": "Nicht zu allen",
+       "mood": "open"
+      },
+      {
+       "at": "Max schaut hoch",
+       "mood": "happy"
+      },
+      {
+       "at": "Am Mittwoch",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "als Erster Hallo",
+       "kind": "wave",
+       "dur": 1.4
+      }
+     ],
+     "hop": "Ein Hallo ist"
+    },
+    {
+     "id": "b_hallo",
+     "type": "bubble",
+     "from": "anton6",
+     "text": "*Hallo*, Max!",
+     "x": 380,
+     "y": 1062,
+     "maxW": 240,
+     "size": 40,
+     "in": "als Erster Hallo",
+     "out": "Max schaut"
+    },
+    {
+     "id": "n_hallo",
+     "type": "node",
+     "x": 880,
+     "y": 690,
+     "w": 240,
+     "h": 90,
+     "label": "Hallo!",
+     "size": 38,
+     "color": "fresh",
+     "in": "als Erster Hallo",
+     "states": [
+      {
+       "at": "als Erster Hallo",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Max schaut hoch",
+       "state": "gold"
+      },
+      {
+       "at": "Ein Hallo ist",
+       "state": "gold+glow"
+      }
+     ],
+     "sub": "Anton zuerst",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_hallo",
+     "type": "link",
+     "from": "n_hallo",
+     "to": "k_max",
+     "style": "gold",
+     "in": "als Erster Hallo",
+     "keep": true
+    },
+    {
+     "id": "t_allen",
+     "type": "tag",
+     "text": "nicht zu allen: *nur zu Max*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Nicht zu allen",
+     "out": "Max schaut"
+    },
+    {
+     "id": "b_max",
+     "type": "bubble",
+     "from": "max6",
+     "text": "Hallo! Schau, mein neues *Pickerl*.",
+     "x": 700,
+     "y": 1010,
+     "maxW": 330,
+     "size": 38,
+     "in": "Hallo Schau",
+     "out": "Am Mittwoch"
+    },
+    {
+     "id": "pickerl",
+     "type": "icon",
+     "kind": "star",
+     "x": 990,
+     "y": 1300,
+     "size": 50,
+     "in": "Hallo Schau",
+     "out": "Am Mittwoch",
+     "color": "#F7C948"
+    },
+    {
+     "id": "t_mittwoch",
+     "type": "tag",
+     "text": "Mittwoch: *Max zuerst*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Am Mittwoch",
+     "out": "Ein Hallo ist"
+    },
+    {
+     "id": "st_hallo",
+     "type": "stamp",
+     "text": "Ein Hallo ist eine Schublade.",
+     "x": 540,
+     "y": 1000,
+     "rot": -0.06,
+     "size": 42,
+     "in": "Ein Hallo ist"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Oben steht jetzt",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Die Tür geht",
+   "x": 540,
+   "y": 690
+  },
+  {
+   "at": "Max sucht",
+   "x": 880,
+   "y": 855
+  },
+  {
+   "at": "Sara erzählt",
+   "x": 540,
+   "y": 855
+  },
+  {
+   "at": "Jonas spitzt",
+   "x": 200,
+   "y": 855
+  },
+  {
+   "at": "Keiner hat Nein",
+   "x": 770,
+   "y": 500
+  },
+  {
+   "at": "als Erster Hallo",
+   "x": 880,
+   "y": 690
+  },
+  {
+   "at": "Ein Hallo ist",
+   "x": 540,
+   "y": 1000
+  }
+ ]
+}
