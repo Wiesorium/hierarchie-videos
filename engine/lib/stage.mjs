@@ -479,6 +479,42 @@ const PROPS = {
     }
     ctx.restore();
   },
+  // A school vaulting box (Turnkasten) standing on y: "segments" stacked wooden frames (default 5), a little narrower at
+  // the top, with a hand hole in each frame, and a padded lid ("pad" colour) on top. w = width at the bottom, h = height.
+  // "lid": false draws frames only, e.g. one loose frame ("segments": 1) that is lifted off when the box gets lower.
+  vault(ctx, x, y, w = 300, h = 220, p = {}) {
+    const n = Math.max(1, Math.round(p.segments ?? 5)); const wood = p.color ? col(p.color) : C.wood;
+    const pad = p.pad ? col(p.pad) : '#F6E4C6'; const sh = h / n; const wt = w * 0.84;
+    const wAt = yy => wt + (w - wt) * ((yy - (y - h)) / h);
+    const lid = p.lid !== false; // "lid": false = only wooden frames (a loose frame lifted off the box)
+    for (let i = 0; i < (lid ? n - 1 : n); i++) {
+      const bot = y - i * sh, top = bot - sh + 3, wb = wAt(bot), wtp = wAt(top);
+      fillShape(ctx, () => { ctx.beginPath(); ctx.moveTo(x - wb / 2, bot); ctx.lineTo(x + wb / 2, bot);
+        ctx.lineTo(x + wtp / 2, top); ctx.lineTo(x - wtp / 2, top); ctx.closePath(); }, i % 2 ? wood : C.woodLeg, { depth: 0.55 });
+      const hw = Math.min(wtp * 0.34, 120), hh = Math.min(sh * 0.36, 22);
+      ctx.save(); ctx.fillStyle = 'rgba(90,62,48,0.38)'; rrect(ctx, x - hw / 2, top + (sh - 3) / 2 - hh / 2, hw, hh, hh / 2); ctx.fill(); ctx.restore();
+    }
+    if (!lid) return;
+    const lt = y - h, lw = wAt(lt) + 14;
+    fillShape(ctx, () => rrect(ctx, x - lw / 2, lt, lw, sh + 2, Math.min(sh * 0.5, 26)), pad, { depth: 0.6 });
+    ctx.save(); ctx.strokeStyle = 'rgba(160,120,90,0.55)'; ctx.lineWidth = 3; ctx.setLineDash([9, 8]);
+    rrect(ctx, x - lw / 2 + 10, lt + 8, lw - 20, sh - 14, Math.min(sh * 0.4, 18)); ctx.stroke(); ctx.restore();
+  },
+  // A soft gym mat lying on the ground, w × h (top at y - h), "color" (default pale blue), with a stitched seam.
+  mat(ctx, x, y, w = 360, h = 44, p = {}) {
+    const c1 = p.color ? col(p.color) : '#AFCBEB';
+    fillShape(ctx, () => rrect(ctx, x - w / 2, y - h, w, h, h * 0.45), c1, { depth: 0.6 });
+    ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,0.6)'; ctx.lineWidth = 3; ctx.setLineDash([10, 8]);
+    rrect(ctx, x - w / 2 + 10, y - h + 9, w - 20, h - 18, (h - 18) * 0.45); ctx.stroke(); ctx.restore();
+  },
+  // A springboard (Sprungbrett): a wooden wedge, low at the back and high at the front (towards "look", default right).
+  springboard(ctx, x, y, w = 200, h = 56, p = {}) {
+    const d = p.look === 'left' ? -1 : 1; const xb = x - d * w / 2, xf = x + d * w / 2;
+    fillShape(ctx, () => { ctx.beginPath(); ctx.moveTo(xb, y); ctx.lineTo(xf, y); ctx.lineTo(xf, y - h + 12); ctx.closePath(); }, C.woodDark, { depth: 0.5 });
+    const ang = Math.atan2(h - 10, w) * d;
+    fillShape(ctx, () => { ctx.save(); ctx.translate(x, y - h / 2 - 2); ctx.rotate(-ang); rrect(ctx, -w * 0.54, -10, w * 1.08, 20, 10); ctx.restore(); },
+      p.color ? col(p.color) : '#F2D2A4', { depth: 0.5 });
+  },
   // A pile of sofa cushions on the ground (three, two, one); its top is at y - h, so a figure can stand on it with "y".
   cushions(ctx, x, y, w = 420, h = 250, p) {
     const cols = p.colors || ['#F9C6D3', '#C9A3D9', '#BFD9F2', '#FBE3A0', '#B5DFC9', '#F8D5C8'];

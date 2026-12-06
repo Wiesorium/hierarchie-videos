@@ -135,7 +135,11 @@ z. B. `"w": 150, "h": 70`, die Räder wachsen mit), `sink` (Waschbecken auf eine
 `"foodColor"` färbt das Curry, `"nuts": true` streut drei Cashews darüber, `"potatoes": true` häuft Kartoffelsalat darauf), `casserole` (Auflaufform aus hellem Glas; `"layers"`: Farben von unten nach oben als
 gewellte Schichten, `"slots"`: wie viele Schichten hineinpassen, damit mehrere Formen mit wachsender Füllung ineinander
 überblenden, `"crumbs": true` streut Fetawürfel obenauf, `"steam": true` lässt es dampfen) (y = Boden, Standard 1478; Topf/Tasse/Teller auf einem Tisch: y = Tischplatte) sowie `blackboard`, `notebook`, `phone`, `book`, `clock`, `window` (`"night": true` = Abendhimmel, `"pane"` = eigene Scheibenfarbe), `tv`, `laptop`, `stars`,
-`paper` (Kinderzeichnung: weißes Blatt, leicht schräg (`"rot"`), oben Buntstift-Himmel (`"sky"`: Farbe oder `false`), unten Wiese
+`vault` (Turnkasten aus `segments` Holzteilen, Standard 5, oben schmaler, mit Griffloch, gepolsterter Deckel in `pad`; w = Breite
+unten, h = Höhe, z. B. `"w": 280, "h": 200` neben einem Kind; niedriger machen: zweiten Kasten mit weniger Teilen am selben Anker
+einblenden (`"enter": "none"`) und ein loses Teil `"segments": 1, "lid": false` mit `moves` abheben), `mat` (Turnmatte, Standard
+hellblau, w × h, Oberkante y − h; ein Kind landet mit y = 1478 − h darauf), `springboard` (Sprungbrett, hinten flach, vorn hoch,
+Richtung `look`), `paper` (Kinderzeichnung: weißes Blatt, leicht schräg (`"rot"`), oben Buntstift-Himmel (`"sky"`: Farbe oder `false`), unten Wiese
 (`"grass"`); darauf mit Icons wie `house`/`sun` und einer kleinen `tree`-Requisite malen) (y = Mitte). `text` (Zeile oder Liste), `size`, `color`, `screen` (Bildschirmfarbe).
 
 ### cabinet – der Wissensschrank
