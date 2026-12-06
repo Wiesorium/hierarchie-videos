@@ -18,7 +18,7 @@
  "aengste": [
   {
    "angst": "Angst, überhaupt in die Schule zu gehen",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Anton, acht, 2. Klasse Volksschule; Papa Stefan (bringt ihn jeden Morgen zur Schule), Mama Katrin, Schwester Emma (4); Lehrerin Frau Huber; Banknachbar Max (Fußball), Sara aus der Klasse; blonde kurze Haare, mintgrünes Shirt, blaue Hose; Papa senffarbener Pulli, Mama lange braune Haare, rosa Pulli; Frau Huber Brille, Pferdeschwanz, türkise Jacke; Orte: Flur zu Hause am Morgen, rotes Schultor, Klassenzimmer, Garderobe",
    "videos": [
     {
@@ -84,10 +84,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Mama versteht nicht, warum ich nicht gehen will.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-mama-versteht-nicht-warum-ich-nicht-gehen-will",
+     "titel": "Mama versteht nicht, warum ich nicht gehen will.",
+     "online": "2026-12-19 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-06"
     }
    ],
    "zeile": 2,

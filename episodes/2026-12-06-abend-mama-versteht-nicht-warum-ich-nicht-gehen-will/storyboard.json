@@ -1,0 +1,977 @@
+{
+ "slug": "mama-versteht-nicht-warum-ich-nicht-gehen-will",
+ "title": "Mama versteht nicht, warum ich nicht gehen will.",
+ "cta": "eltern",
+ "hero": "anton0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Mama versteht nicht, warum ich nicht gehen will.“",
+   "card": [
+    "Er sagt nur:",
+    "*„Einfach so.“*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Anton leise zu Papa. Er ist acht. Heute Früh hat Mama gefragt: „Was ist denn los?“ Anton hat nur gesagt: „Einfach so.“ Dann hat Mama traurig geschaut. Seitdem denkt Anton: Ich enttäusche sie.",
+  "block1": "Schau dir das als Knoten an. Anton hat nur das Wort ganz oben gesagt: nicht in die Schule. Mehr hat Mama nicht gehört. Auf so ein großes Wort gibt es keine gute Antwort. Vielleicht schaut sie darum traurig. Weil sie nicht weiß, wo sie helfen kann. Nicht, weil Anton sie enttäuscht.",
+  "rehook1": "Es gibt zwei Arten von Antworten: oben und unten.",
+  "block2": "„Einfach so“ ist eine Antwort von oben. Papa hat eine Idee: „Zeig Mama deinen Schrank.“ Am Abend legt Anton die Schubladen auf den Tisch. Die Sekunde am Tor. Die Garderobe nach dem Turnen. Das vergessene Heft.",
+  "rehook2": "Und dann ist Folgendes passiert:",
+  "block3": "Mama hört zu. Dann sagt sie: „Ach so. Das versteh ich.“ Sie ist nicht enttäuscht. Sie ist erleichtert. Endlich weiß sie, wo sie helfen kann. Am Freitag bringt Mama ihn zum Tor. Das Zeichen kennt sie schon: zweimal Hand drücken.",
+  "closing": "Welche Antwort von oben hörst du bei euch am öftesten?",
+  "cta": "Frag heute Abend nicht „Wie war’s?“, sondern „Wann war es heute am schwersten?“ Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Welche Antwort von oben",
+  "hörst du bei euch am öftesten?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "„Wann war es heute",
+   "am schwersten?“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "w_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true
+    },
+    {
+     "id": "w_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "z": 0.5
+    },
+    {
+     "id": "w_sofa",
+     "type": "prop",
+     "kind": "sofa",
+     "x": 900,
+     "w": 340,
+     "h": 190
+    },
+    {
+     "id": "anton0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "talk": [
+      [
+       "@-2.6",
+       "@-0.2"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Er ist acht",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Das sagt Anton",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 220,
+     "y": 1080,
+     "size": 76,
+     "in": "always",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Mama versteht *nicht*, warum ich nicht gehen will.",
+     "x": 480,
+     "y": 1010,
+     "maxW": 330,
+     "size": 38,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_anton",
+     "type": "tag",
+     "text": "Anton, acht",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Er ist acht"
+    }
+   ]
+  },
+  {
+   "at": "Heute Früh hat",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "f_tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 940,
+     "w": 200,
+     "h": 400,
+     "color": "#A9C4DE",
+     "enter": "fade",
+     "keep": true,
+     "out": "eine Antwort von oben"
+    },
+    {
+     "id": "f_rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 520,
+     "w": 110,
+     "h": 140,
+     "color": "#F7B9A0",
+     "z": 3.6,
+     "enter": "fade",
+     "keep": true,
+     "out": "eine Antwort von oben"
+    },
+    {
+     "id": "anton1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 300,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "eine Antwort von oben",
+     "talk": [
+      [
+       "Anton hat nur",
+       "end:Einfach so"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Anton hat nur",
+       "mood": "worried"
+      },
+      {
+       "at": "Seitdem denkt",
+       "mood": "sad"
+      },
+      {
+       "at": "Nicht weil Anton",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "id": "mama1",
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "shirt": "#F4B6C2",
+     "pants": "#6F86B8",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "eine Antwort von oben",
+     "talk": [
+      [
+       "Mama gefragt",
+       "end:denn los"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "traurig geschaut",
+       "mood": "sad"
+      },
+      {
+       "at": "keine gute Antwort",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "t_frueh",
+     "type": "tag",
+     "text": "heute Früh",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Heute Früh hat",
+     "out": "Mama gefragt"
+    },
+    {
+     "id": "b_los",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "Was ist denn *los*?",
+     "x": 560,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "Mama gefragt",
+     "out": "Anton hat nur"
+    },
+    {
+     "id": "b_so",
+     "type": "bubble",
+     "from": "anton1",
+     "text": "Einfach *so*.",
+     "x": 420,
+     "y": 1062,
+     "maxW": 220,
+     "size": 40,
+     "in": "Anton hat nur",
+     "out": "Dann hat Mama"
+    },
+    {
+     "id": "th_ent",
+     "type": "thought",
+     "from": "anton1",
+     "text": "Ich *enttäusche* sie.",
+     "x": 460,
+     "y": 1040,
+     "maxW": 300,
+     "size": 38,
+     "in": "Seitdem denkt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 240,
+     "y": 1085,
+     "size": 70,
+     "in": "Seitdem denkt",
+     "out": "Nicht weil Anton",
+     "color": "#B7B3C8"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 440,
+     "h": 100,
+     "label": "nicht in die Schule",
+     "size": 38,
+     "color": "kids",
+     "in": "das Wort ganz",
+     "states": [
+      {
+       "at": "das Wort ganz",
+       "state": "glow"
+      },
+      {
+       "at": "Mehr hat Mama",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Es gibt zwei",
+       "state": "red"
+      },
+      {
+       "at": "Die Sekunde am",
+       "state": "normal"
+      },
+      {
+       "at": "Das versteh ich",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Am Freitag",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "q_mama",
+     "type": "icon",
+     "kind": "question",
+     "x": 800,
+     "y": 690,
+     "size": 70,
+     "in": "keine gute Antwort",
+     "out": "Vielleicht schaut"
+    },
+    {
+     "id": "t_gehoert",
+     "type": "tag",
+     "text": "Mama hört nur *das Oben*",
+     "x": 540,
+     "y": 690,
+     "color": "plum",
+     "in": "Mehr hat Mama",
+     "out": "Auf so ein"
+    },
+    {
+     "id": "t_helfen",
+     "type": "tag",
+     "text": "weiß nicht, *wo* sie helfen kann",
+     "x": 540,
+     "y": 690,
+     "color": "plum",
+     "in": "Weil sie nicht",
+     "out": "Nicht weil Anton"
+    },
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "Nicht *enttäuscht*.",
+     "x": 540,
+     "y": 690,
+     "color": "rose",
+     "in": "Nicht weil Anton",
+     "out": "Es gibt zwei"
+    }
+   ]
+  },
+  {
+   "at": "Es gibt zwei",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "Antwort von *oben*",
+     "x": 300,
+     "y": 690,
+     "color": "plum",
+     "in": "oben und unten",
+     "out": "eine Antwort von oben"
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "Antwort von *unten*",
+     "x": 780,
+     "y": 850,
+     "color": "plum",
+     "in": "und unten",
+     "out": "eine Antwort von oben"
+    }
+   ]
+  },
+  {
+   "at": "eine Antwort von oben",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "s_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "enter": "fade"
+    },
+    {
+     "id": "s_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "z": 0.5,
+     "enter": "fade"
+    },
+    {
+     "id": "s_sofa",
+     "type": "prop",
+     "kind": "sofa",
+     "x": 900,
+     "w": 340,
+     "h": 190,
+     "enter": "fade"
+    },
+    {
+     "id": "anton4",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 300,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "Zeig Mama",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "id": "papa4",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "talk": [
+      [
+       "Zeig Mama",
+       "end:deinen Schrank"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa hat eine",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "t_vonoben",
+     "type": "tag",
+     "text": "„Einfach so“ = *oben*",
+     "x": 540,
+     "y": 690,
+     "color": "plum",
+     "in": "eine Antwort von oben",
+     "out": "Papa hat eine"
+    },
+    {
+     "id": "b_idee",
+     "type": "bubble",
+     "from": "papa4",
+     "text": "Zeig Mama deinen *Schrank*.",
+     "x": 560,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "Zeig Mama",
+     "out": "Am Abend legt"
+    },
+    {
+     "id": "bulb4",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 700,
+     "y": 900,
+     "size": 70,
+     "in": "Papa hat eine",
+     "out": "Am Abend legt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend legt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "enter": "fade",
+     "keep": true,
+     "out": "Am Freitag bringt"
+    },
+    {
+     "id": "t_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "out": "Am Freitag bringt",
+     "z": 0.5,
+     "enter": "fade",
+     "keep": true
+    },
+    {
+     "id": "t_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 590,
+     "w": 560,
+     "h": 180,
+     "z": 3.5,
+     "enter": "fade",
+     "keep": true,
+     "out": "Am Freitag bringt"
+    },
+    {
+     "id": "t_tasse",
+     "type": "prop",
+     "kind": "cup",
+     "x": 600,
+     "y": 1298,
+     "w": 56,
+     "h": 64,
+     "z": 3.6,
+     "enter": "fade",
+     "keep": true,
+     "out": "Am Freitag bringt"
+    },
+    {
+     "id": "anton5",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 270,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Am Freitag bringt",
+     "moods": [
+      {
+       "at": "Mama hört zu",
+       "mood": "open"
+      },
+      {
+       "at": "Das versteh ich",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "mama5",
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "shirt": "#F4B6C2",
+     "pants": "#6F86B8",
+     "x": 900,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Am Freitag bringt",
+     "talk": [
+      [
+       "Ach so",
+       "end:versteh ich"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Mama hört zu",
+       "mood": "open"
+      },
+      {
+       "at": "Ach so",
+       "mood": "smile"
+      },
+      {
+       "at": "Sie ist erleichtert",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "u_tor",
+     "type": "node",
+     "x": 200,
+     "y": 700,
+     "w": 260,
+     "h": 90,
+     "label": "Sekunde",
+     "size": 34,
+     "color": "kids",
+     "in": "Die Sekunde am",
+     "states": [
+      {
+       "at": "Die Sekunde am",
+       "state": "glow"
+      },
+      {
+       "at": "Die Garderobe",
+       "state": "normal"
+      },
+      {
+       "at": "Endlich weiß",
+       "state": "gold"
+      }
+     ],
+     "sub": "am Tor",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_tor",
+     "type": "link",
+     "from": "n_top",
+     "to": "u_tor",
+     "style": "line",
+     "in": "Die Sekunde am",
+     "keep": true
+    },
+    {
+     "id": "u_gard",
+     "type": "node",
+     "x": 540,
+     "y": 700,
+     "w": 260,
+     "h": 90,
+     "label": "Garderobe",
+     "size": 34,
+     "color": "kids",
+     "in": "Die Garderobe",
+     "states": [
+      {
+       "at": "Die Garderobe",
+       "state": "glow"
+      },
+      {
+       "at": "Das vergessene",
+       "state": "normal"
+      },
+      {
+       "at": "Endlich weiß",
+       "state": "gold"
+      }
+     ],
+     "sub": "nach dem Turnen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_gard",
+     "type": "link",
+     "from": "n_top",
+     "to": "u_gard",
+     "style": "line",
+     "in": "Die Garderobe",
+     "keep": true
+    },
+    {
+     "id": "u_heft",
+     "type": "node",
+     "x": 880,
+     "y": 700,
+     "w": 260,
+     "h": 90,
+     "label": "Heft",
+     "size": 34,
+     "color": "kids",
+     "in": "Das vergessene",
+     "states": [
+      {
+       "at": "Das vergessene",
+       "state": "glow"
+      },
+      {
+       "at": "Und dann ist",
+       "state": "normal"
+      },
+      {
+       "at": "Endlich weiß",
+       "state": "gold"
+      }
+     ],
+     "sub": "vergessen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_heft",
+     "type": "link",
+     "from": "n_top",
+     "to": "u_heft",
+     "style": "line",
+     "in": "Das vergessene",
+     "keep": true
+    },
+    {
+     "id": "t_unten5",
+     "type": "tag",
+     "text": "die Antwort von *unten*",
+     "x": 540,
+     "y": 850,
+     "color": "plum",
+     "in": "Die Sekunde am",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_dann",
+     "type": "tag",
+     "text": "Und dann:",
+     "x": 540,
+     "y": 850,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "Mama hört zu"
+    }
+   ]
+  },
+  {
+   "at": "Mama hört zu",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b_ach",
+     "type": "bubble",
+     "from": "mama5",
+     "text": "Ach so. Das *versteh* ich.",
+     "x": 640,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "Ach so",
+     "out": "Sie ist nicht"
+    },
+    {
+     "id": "t_erleichtert",
+     "type": "tag",
+     "text": "nicht enttäuscht: *erleichtert*",
+     "x": 540,
+     "y": 850,
+     "color": "plum",
+     "in": "Sie ist nicht",
+     "out": "Endlich weiß"
+    },
+    {
+     "id": "t_wo",
+     "type": "tag",
+     "text": "weiß, *wo* sie helfen kann",
+     "x": 540,
+     "y": 850,
+     "color": "plum",
+     "in": "Endlich weiß",
+     "out": "Am Freitag bringt"
+    },
+    {
+     "id": "herz6",
+     "type": "icon",
+     "kind": "heart",
+     "x": 820,
+     "y": 860,
+     "size": 60,
+     "in": "Sie ist erleichtert",
+     "out": "Am Freitag bringt",
+     "beat": true,
+     "bpm": 90
+    }
+   ]
+  },
+  {
+   "at": "Am Freitag bringt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "g_tor",
+     "type": "prop",
+     "kind": "door",
+     "x": 890,
+     "w": 220,
+     "h": 400,
+     "color": "#E58E8E",
+     "text": "Schule",
+     "size": 36,
+     "enter": "fade"
+    },
+    {
+     "id": "mama7",
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "shirt": "#F4B6C2",
+     "pants": "#6F86B8",
+     "x": 180,
+     "look": "right",
+     "mood": "smile",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "zweimal Hand",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "anton7",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 390,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "Das Zeichen",
+       "mood": "smile"
+      },
+      {
+       "at": "zweimal Hand",
+       "mood": "happy"
+      }
+     ],
+     "hop": "zweimal Hand"
+    },
+    {
+     "id": "herz7",
+     "type": "icon",
+     "kind": "heart",
+     "x": 290,
+     "y": 1330,
+     "size": 58,
+     "in": "zweimal Hand",
+     "beat": true,
+     "bpm": 96
+    },
+    {
+     "id": "t_freitag",
+     "type": "tag",
+     "text": "Freitag, *mit Mama*",
+     "x": 540,
+     "y": 850,
+     "color": "plum",
+     "in": "Am Freitag bringt",
+     "out": "Das Zeichen"
+    },
+    {
+     "id": "t_zeichen",
+     "type": "tag",
+     "text": "zweimal drücken",
+     "x": 540,
+     "y": 850,
+     "color": "rose",
+     "in": "Das Zeichen"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "das Wort ganz",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Nicht weil Anton",
+   "x": 540,
+   "y": 690
+  },
+  {
+   "at": "Zeig Mama",
+   "x": 700,
+   "y": 900
+  },
+  {
+   "at": "Die Sekunde am",
+   "x": 200,
+   "y": 700
+  },
+  {
+   "at": "Die Garderobe",
+   "x": 540,
+   "y": 700
+  },
+  {
+   "at": "Das vergessene",
+   "x": 880,
+   "y": 700
+  },
+  {
+   "at": "Das versteh ich",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "zweimal Hand",
+   "x": 290,
+   "y": 1330
+  }
+ ]
+}

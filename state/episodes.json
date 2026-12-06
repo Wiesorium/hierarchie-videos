@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-06",
    "slot": "abend",
+   "ordner": "episodes/2026-12-06-abend-mama-versteht-nicht-warum-ich-nicht-gehen-will",
+   "slug": "mama-versteht-nicht-warum-ich-nicht-gehen-will",
+   "titel": "Mama versteht nicht, warum ich nicht gehen will.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 2",
+   "thema": "„Einfach so“ ist eine Antwort von oben; darauf gibt es keine gute Antwort, deshalb schaut Mama traurig (nicht, weil Anton sie enttäuscht). Anton zeigt Mama seinen Schrank (Tor, Garderobe, Heft); Mama ist erleichtert und bringt ihn am Freitag zum Tor.",
+   "reihe": "Angst, überhaupt in die Schule zu gehen",
+   "angst": "Angst, überhaupt in die Schule zu gehen",
+   "zeile": 2,
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Mama versteht nicht, warum ich nicht gehen will.",
+   "kind": "Anton, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "eltern",
+   "cta_text": "Frag heute Abend nicht „Wie war’s?“, sondern „Wann war es heute am schwersten?“ Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Mama versteht nicht, warum ich nicht gehen will.“"
+   },
+   "dauer": {
+    "a": 84.7
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/XjnehySVjP1Qnz9G2yzZ",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die drei Videos des Laufs etwa 3.800 Credits). Von Martin vorgezogener Lauf um 17:20, als Abendlauf geführt.",
+   "fertig_am": "2026-12-06 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-19 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/biM3zxo3Hv.mp4",
+    "antwort": [
+     {
+      "postId": "cmxc25l4o03a0pc071ucx45gp",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxc25l5903a1pc0707g618qv",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxc25l5s03a2pc07gm6tn59y",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxc25l6d03a3pc07i7exn4re",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "abend",
    "ordner": "episodes/2026-12-06-abend-ich-bin-einfach-kein-schulkind",
    "slug": "ich-bin-einfach-kein-schulkind",
    "titel": "Ich bin einfach kein Schulkind.",
