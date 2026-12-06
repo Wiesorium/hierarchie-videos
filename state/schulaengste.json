@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-06 16:58",
+  "eingelesen": "2026-12-06 19:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -103,16 +103,18 @@
   },
   {
    "angst": "Angst, etwas nicht sofort zu verstehen",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Nora, elf, 1. Klasse Mittelschule; Mama Julia, Papa Markus, Bruder Paul (7); Mathelehrerin Frau Lindner; Banknachbarin Selin; Max aus der Klasse; lange rote Haare, fliederfarbenes Shirt, blaue Hose; spielt Klavier",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich les es dreimal und check's trotzdem nicht. Was stimmt nicht mit mir?",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-ich-les-es-dreimal-und-checks-trotzdem-nicht",
+     "titel": "Ich les es dreimal und check’s trotzdem nicht.",
+     "online": "2026-12-07 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-06"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

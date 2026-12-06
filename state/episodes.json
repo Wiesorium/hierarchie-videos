@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-06",
    "slot": "abend",
+   "ordner": "episodes/2026-12-06-abend-ich-les-es-dreimal-und-checks-trotzdem-nicht",
+   "slug": "ich-les-es-dreimal-und-checks-trotzdem-nicht",
+   "titel": "Ich les es dreimal und check’s trotzdem nicht.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 7",
+   "thema": "Dreimal lesen heißt dreimal oben bleiben; Verstehen kommt von unten. Satz für Satz nach unten wohnt die Angst in einem Wort mit zwei Buchstaben („je“); aufmalen (drei Reihen, je vier Punkte) – je heißt „in jeder“.",
+   "reihe": "Angst, etwas nicht sofort zu verstehen",
+   "angst": "Angst, etwas nicht sofort zu verstehen",
+   "zeile": 7,
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich les es dreimal und check's trotzdem nicht. Was stimmt nicht mit mir?",
+   "kind": "Nora, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind auch manchmal dreimal liest.",
+   "hooks": {
+    "a": "„Ich les es dreimal und check’s trotzdem nicht.“"
+   },
+   "dauer": {
+    "a": 82.57
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/gtAasWJJsLGDeD2Oh3wC",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf: erste vier von sieben Videos der Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.400 Credits).",
+   "fertig_am": "2026-12-06 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-07 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/DnCUpkUzLX.mp4",
+    "antwort": [
+     {
+      "postId": "cmxc7n66405bcr107qfq8ueq5",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxc7n66y05bdr1072njeuznq",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxc7n67i05ber107x117orpg",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxc7n68205bfr1079818iuyi",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "abend",
    "ordner": "episodes/2026-12-06-abend-mama-versteht-nicht-warum-ich-nicht-gehen-will",
    "slug": "mama-versteht-nicht-warum-ich-nicht-gehen-will",
    "titel": "Mama versteht nicht, warum ich nicht gehen will.",

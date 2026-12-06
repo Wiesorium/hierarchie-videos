@@ -1,0 +1,1063 @@
+{
+ "slug": "ich-les-es-dreimal-und-checks-trotzdem-nicht",
+ "title": "Ich les es dreimal und check’s trotzdem nicht.",
+ "cta": "folgen",
+ "hero": "nora0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich les es dreimal und check’s trotzdem nicht.“",
+   "card": [
+    "Dienstag, Hausübung.",
+    "*Seit zwanzig Minuten.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Nora am Küchentisch. Sie ist elf. Dienstag, Mathe-Hausübung, seit zwanzig Minuten dieselbe Aufgabe. Dann fragt sie ganz leise: „Was stimmt nicht mit mir?“ Was da wirklich nicht stimmt, zeig ich dir am Ende.",
+  "block1": "Mama setzt sich dazu. Nora will die Aufgabe ein viertes Mal lesen. Aber wer dreimal liest, bleibt dreimal oben. Oben stehen nur Wörter. Verstehen kommt von unten: von etwas, das man sich vorstellen kann.",
+  "rehook1": "Genau hier machen es die meisten falsch: Sie lesen einfach noch einmal.",
+  "block2": "Mama geht mit Nora nach unten, Satz für Satz. „Im Bus sind zwölf Reihen. Siehst du die?“ „Ja.“ „Mit je vier Sitzen.“ Nora stockt. „Was heißt eigentlich je?“ Da wohnt die Angst. Nicht in der ganzen Aufgabe. In einem Wort mit zwei Buchstaben.",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "Mama sagt nicht die Lösung. Sie sagt: „Mal es auf.“ Nora malt drei Reihen und in jede Reihe vier Punkte. „Ach so! Je heißt: in jeder!“ Den Rest rechnet sie allein. Mit Nora stimmt alles. Ihr hat nur ein Wort gefehlt.",
+  "closing": "Bei welchem kleinen Wort bleibt dein Kind gerade hängen?",
+  "cta": "Folg mir, wenn dein Kind auch manchmal dreimal liest."
+ },
+ "question": [
+  "Bei welchem kleinen Wort",
+  "bleibt dein Kind gerade hängen?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn dein Kind auch",
+   "manchmal dreimal liest"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "k_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 150,
+     "y": 1110,
+     "w": 150,
+     "h": 150,
+     "pane": "#FBE3B8",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "k_sonne",
+     "type": "icon",
+     "kind": "sun",
+     "x": 178,
+     "y": 1082,
+     "size": 46,
+     "z": 0.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "k_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 640,
+     "w": 420,
+     "h": 190,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "k_heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 560,
+     "y": 1272,
+     "w": 130,
+     "h": 50,
+     "text": [
+      "Mathe"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "keep": true,
+     "out": "Nora malt"
+    },
+    {
+     "id": "k_tasse",
+     "type": "prop",
+     "kind": "cup",
+     "x": 760,
+     "y": 1288,
+     "w": 60,
+     "h": 70,
+     "color": "kids",
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "nora0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "@-3.0",
+       "@-0.2"
+      ],
+      [
+       "Was stimmt nicht",
+       "end:mit mir"
+      ],
+      [
+       "Ja",
+       "end:Ja"
+      ],
+      [
+       "Was heißt eigentlich",
+       "end:eigentlich je"
+      ],
+      [
+       "Ach so",
+       "end:in jeder"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Was stimmt nicht",
+       "mood": "sad"
+      },
+      {
+       "at": "Mama setzt sich",
+       "mood": "neutral"
+      },
+      {
+       "at": "Siehst du die",
+       "mood": "open"
+      },
+      {
+       "at": "Nora stockt",
+       "mood": "worried"
+      },
+      {
+       "at": "Mal es auf",
+       "mood": "open"
+      },
+      {
+       "at": "Ach so",
+       "mood": "wow"
+      },
+      {
+       "at": "Den Rest rechnet",
+       "mood": "happy"
+      },
+      {
+       "at": "Mit Nora stimmt",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Nora stockt",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Ach so",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "moves": [
+      {
+       "at": "Mama sagt nicht",
+       "x": 290,
+       "dur": 0.8
+      }
+     ],
+     "hop": "Ach so"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 230,
+     "y": 1070,
+     "size": 80,
+     "in": "always",
+     "out": "Mama setzt sich",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Ich les es *dreimal* und check’s trotzdem *nicht*.",
+     "x": 540,
+     "y": 1010,
+     "maxW": 380,
+     "size": 38,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_nora",
+     "type": "tag",
+     "text": "Nora, elf",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Sie ist elf",
+     "out": "Dienstag"
+    },
+    {
+     "id": "t_zeit",
+     "type": "tag",
+     "text": "Dienstag, *Mathe*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Dienstag",
+     "out": "seit zwanzig"
+    },
+    {
+     "id": "uhr",
+     "type": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 700,
+     "size": 90,
+     "in": "seit zwanzig",
+     "out": "Dann fragt"
+    },
+    {
+     "id": "t_min",
+     "type": "tag",
+     "text": "seit *zwanzig* Minuten",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "seit zwanzig",
+     "out": "Dann fragt"
+    },
+    {
+     "id": "b_was",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Was stimmt nicht mit *mir*?",
+     "x": 520,
+     "y": 1010,
+     "maxW": 330,
+     "size": 40,
+     "in": "Was stimmt nicht",
+     "out": "Was da wirklich"
+    },
+    {
+     "id": "t_ende",
+     "type": "tag",
+     "text": "Was wirklich nicht stimmt: *am Ende*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Was da wirklich",
+     "out": "Mama setzt sich"
+    },
+    {
+     "id": "q_ende",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 700,
+     "size": 80,
+     "in": "Was da wirklich",
+     "out": "Mama setzt sich"
+    }
+   ]
+  },
+  {
+   "at": "Mama setzt sich",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "mama1",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "red",
+     "shirt": "#F2C6A0",
+     "pants": "#6B5B7B",
+     "x": 880,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Im Bus sind",
+       "end:Siehst du die"
+      ],
+      [
+       "Mit je vier",
+       "end:vier Sitzen"
+      ],
+      [
+       "Mal es auf",
+       "end:Mal es auf"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Was heißt eigentlich",
+       "mood": "open"
+      },
+      {
+       "at": "Ach so",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama geht mit",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "n_aufgabe",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 380,
+     "h": 100,
+     "label": "Aufgabe",
+     "size": 44,
+     "color": "idea",
+     "in": "die Aufgabe ein",
+     "states": [
+      {
+       "at": "die Aufgabe ein",
+       "state": "glow"
+      },
+      {
+       "at": "dreimal oben",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Verstehen kommt",
+       "state": "red"
+      },
+      {
+       "at": "Da wohnt die",
+       "state": "normal"
+      },
+      {
+       "at": "Ihr hat nur",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "icon": "book"
+    },
+    {
+     "id": "t_vier",
+     "type": "tag",
+     "text": "zum *vierten* Mal?",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "ein viertes Mal",
+     "out": "Aber wer dreimal"
+    },
+    {
+     "id": "w_top",
+     "type": "icon",
+     "kind": "rain",
+     "x": 740,
+     "y": 470,
+     "size": 66,
+     "in": "dreimal oben",
+     "out": "Ach so",
+     "color": "#B7B3C8",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Da wohnt die",
+       "x": 650,
+       "y": 630,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "dreimal lesen = dreimal *oben*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "dreimal oben",
+     "out": "Oben stehen"
+    },
+    {
+     "id": "t_woerter",
+     "type": "tag",
+     "text": "oben: nur *Wörter*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Oben stehen",
+     "out": "Verstehen kommt"
+    },
+    {
+     "id": "a_unten",
+     "type": "arrow",
+     "from": {
+      "x": 110,
+      "y": 900
+     },
+     "to": {
+      "x": 110,
+      "y": 600
+     },
+     "style": "arrow",
+     "in": "von unten",
+     "out": "Mama geht mit"
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "Verstehen kommt von *unten*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Verstehen kommt",
+     "out": "Genau hier"
+    },
+    {
+     "id": "bulb1",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 110,
+     "y": 940,
+     "size": 64,
+     "in": "vorstellen kann",
+     "out": "Mama geht mit"
+    }
+   ]
+  },
+  {
+   "at": "Genau hier machen",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_falsch",
+     "type": "tag",
+     "text": "Genau hier machen es die *meisten falsch*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Genau hier",
+     "out": "Sie lesen einfach"
+    },
+    {
+     "id": "t_nochmal",
+     "type": "tag",
+     "text": "einfach noch *einmal* lesen",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Sie lesen einfach",
+     "out": "Mama geht mit"
+    }
+   ]
+  },
+  {
+   "at": "Mama geht mit Nora",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "m_reihen",
+     "type": "node",
+     "x": 190,
+     "y": 690,
+     "w": 280,
+     "h": 90,
+     "label": "zwölf Reihen",
+     "size": 34,
+     "color": "people",
+     "in": "Im Bus sind",
+     "states": [
+      {
+       "at": "Im Bus sind",
+       "state": "glow"
+      },
+      {
+       "at": "Ja",
+       "state": "check"
+      },
+      {
+       "at": "Den Rest rechnet",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_reihen",
+     "type": "link",
+     "from": "n_aufgabe",
+     "to": "m_reihen",
+     "style": "line",
+     "in": "Im Bus sind",
+     "keep": true
+    },
+    {
+     "id": "m_je",
+     "type": "node",
+     "x": 540,
+     "y": 690,
+     "w": 160,
+     "h": 90,
+     "label": "je",
+     "size": 52,
+     "color": "kids",
+     "in": "Mit je",
+     "states": [
+      {
+       "at": "Mit je",
+       "state": "glow"
+      },
+      {
+       "at": "Nora stockt",
+       "state": "question"
+      },
+      {
+       "at": "Was heißt eigentlich",
+       "state": "red+glow"
+      },
+      {
+       "at": "Ich zeig dir",
+       "state": "red"
+      },
+      {
+       "at": "Ach so",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_je",
+     "type": "link",
+     "from": "n_aufgabe",
+     "to": "m_je",
+     "style": "line",
+     "in": "Mit je",
+     "keep": true
+    },
+    {
+     "id": "m_sitze",
+     "type": "node",
+     "x": 890,
+     "y": 690,
+     "w": 260,
+     "h": 90,
+     "label": "vier Sitze",
+     "size": 34,
+     "color": "people",
+     "in": "vier Sitzen",
+     "states": [
+      {
+       "at": "vier Sitzen",
+       "state": "glow"
+      },
+      {
+       "at": "Nora stockt",
+       "state": "normal"
+      },
+      {
+       "at": "Den Rest rechnet",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_sitze",
+     "type": "link",
+     "from": "n_aufgabe",
+     "to": "m_sitze",
+     "style": "line",
+     "in": "vier Sitzen",
+     "keep": true
+    },
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "Im Bus sind *zwölf Reihen*. Siehst du die?",
+     "x": 640,
+     "y": 975,
+     "maxW": 380,
+     "size": 40,
+     "in": "Im Bus sind",
+     "out": "Ja"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Ja.",
+     "x": 420,
+     "y": 1062,
+     "maxW": 140,
+     "size": 40,
+     "in": "Ja",
+     "out": "Mit je"
+    },
+    {
+     "id": "q2",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "Mit *je* vier Sitzen.",
+     "x": 660,
+     "y": 975,
+     "maxW": 320,
+     "size": 40,
+     "in": "Mit je",
+     "out": "Nora stockt"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Was heißt eigentlich *je*?",
+     "x": 460,
+     "y": 1050,
+     "maxW": 320,
+     "size": 40,
+     "in": "Was heißt eigentlich",
+     "out": "Da wohnt die"
+    },
+    {
+     "id": "t_wohnt",
+     "type": "tag",
+     "text": "Da wohnt die *Angst*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Da wohnt die",
+     "out": "Nicht in der ganzen"
+    },
+    {
+     "id": "t_ganz",
+     "type": "tag",
+     "text": "nicht in der *ganzen* Aufgabe",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Nicht in der ganzen",
+     "out": "In einem Wort"
+    },
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "ein Wort, *zwei Buchstaben*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "In einem Wort",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_zeig",
+     "type": "tag",
+     "text": "Ich zeig dir, wie das *aussieht*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "Mama sagt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Mama sagt nicht",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_loesung",
+     "type": "tag",
+     "text": "nicht die *Lösung*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Mama sagt nicht",
+     "out": "Sie sagt Mal"
+    },
+    {
+     "id": "b_mal",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "*Mal* es auf.",
+     "x": 700,
+     "y": 975,
+     "maxW": 240,
+     "size": 40,
+     "in": "Mal es auf",
+     "out": "Nora malt"
+    },
+    {
+     "id": "blatt",
+     "type": "prop",
+     "kind": "paper",
+     "x": 600,
+     "y": 1084,
+     "w": 270,
+     "h": 190,
+     "rot": 0,
+     "sky": false,
+     "grass": false,
+     "in": "Nora malt",
+     "out": "Den Rest rechnet",
+     "z": 3.65
+    },
+    {
+     "id": "t_reihen",
+     "type": "tag",
+     "text": "drei Reihen, je *vier* Punkte",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Nora malt",
+     "out": "Ach so"
+    },
+    {
+     "id": "dot00",
+     "type": "node",
+     "x": 528,
+     "y": 1040,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "in jede Reihe+0.00",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot01",
+     "type": "node",
+     "x": 576,
+     "y": 1040,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "in jede Reihe+0.08",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot02",
+     "type": "node",
+     "x": 624,
+     "y": 1040,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "in jede Reihe+0.16",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot03",
+     "type": "node",
+     "x": 672,
+     "y": 1040,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "in jede Reihe+0.24",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot10",
+     "type": "node",
+     "x": 528,
+     "y": 1084,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "Reihe vier+0.00",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot11",
+     "type": "node",
+     "x": 576,
+     "y": 1084,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "Reihe vier+0.08",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot12",
+     "type": "node",
+     "x": 624,
+     "y": 1084,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "Reihe vier+0.16",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot13",
+     "type": "node",
+     "x": 672,
+     "y": 1084,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "Reihe vier+0.24",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot20",
+     "type": "node",
+     "x": 528,
+     "y": 1128,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "vier Punkte+0.00",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot21",
+     "type": "node",
+     "x": 576,
+     "y": 1128,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "vier Punkte+0.08",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot22",
+     "type": "node",
+     "x": 624,
+     "y": 1128,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "vier Punkte+0.16",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "dot23",
+     "type": "node",
+     "x": 672,
+     "y": 1128,
+     "w": 30,
+     "h": 30,
+     "label": "",
+     "size": 20,
+     "color": "rose",
+     "in": "vier Punkte+0.24",
+     "out": "Den Rest rechnet",
+     "z": 3.7
+    },
+    {
+     "id": "m_jeder",
+     "type": "node",
+     "x": 540,
+     "y": 850,
+     "w": 240,
+     "h": 90,
+     "label": "in jeder",
+     "size": 34,
+     "color": "fresh",
+     "in": "in jeder",
+     "states": [
+      {
+       "at": "in jeder",
+       "state": "glow"
+      },
+      {
+       "at": "Den Rest rechnet",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_jeder",
+     "type": "link",
+     "from": "m_je",
+     "to": "m_jeder",
+     "style": "gold",
+     "in": "in jeder",
+     "keep": true
+    },
+    {
+     "id": "b_ach",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Ach so! *Je* heißt: in *jeder*!",
+     "x": 330,
+     "y": 990,
+     "maxW": 300,
+     "size": 38,
+     "in": "Ach so",
+     "out": "Den Rest rechnet"
+    },
+    {
+     "id": "t_rest",
+     "type": "tag",
+     "text": "Den Rest rechnet sie *allein*.",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Den Rest rechnet",
+     "out": "Mit Nora stimmt"
+    },
+    {
+     "id": "t_stimmt",
+     "type": "tag",
+     "text": "Mit Nora stimmt *alles*.",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Mit Nora stimmt",
+     "out": "Ihr hat nur"
+    },
+    {
+     "id": "t_wort",
+     "type": "tag",
+     "text": "Ihr hat nur *ein Wort* gefehlt.",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Ihr hat nur"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "dreimal oben",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "von unten",
+   "x": 110,
+   "y": 760
+  },
+  {
+   "at": "Im Bus sind",
+   "x": 190,
+   "y": 690
+  },
+  {
+   "at": "Mit je",
+   "x": 540,
+   "y": 690
+  },
+  {
+   "at": "Was heißt eigentlich",
+   "x": 540,
+   "y": 690
+  },
+  {
+   "at": "Mal es auf",
+   "x": 700,
+   "y": 975
+  },
+  {
+   "at": "in jeder",
+   "x": 540,
+   "y": 850
+  },
+  {
+   "at": "Ihr hat nur",
+   "x": 540,
+   "y": 1000
+  }
+ ]
+}

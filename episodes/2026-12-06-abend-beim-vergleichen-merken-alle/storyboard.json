@@ -1,0 +1,861 @@
+{
+ "slug": "beim-vergleichen-merken-alle",
+ "title": "Beim Vergleichen merken alle, dass ich was ganz anderes rausgekriegt hab.",
+ "cta": "teilen",
+ "hero": "nora0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Beim Vergleichen merken alle, dass ich was ganz anderes rausgekriegt hab.“",
+   "card": [
+    "Alle: zwanzig.",
+    "*Nora: vierundzwanzig.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das denkt Nora in der Mathestunde. Sie ist elf. Die Aufgabe: ein Rechteck, sechs mal vier Zentimeter. Frau Lindner sagt: „Vergleicht mit eurem Nachbarn.“ Selin hat zwanzig. Die ganze Reihe hat zwanzig. Nora hat vierundzwanzig. Ihr Gesicht wird heiß.",
+  "block1": "Ein anderes Ergebnis fühlt sich an wie: alles falsch. Aber das Ergebnis steht nur ganz oben. Darunter liegt der Weg dorthin: die Frage lesen, die Seiten finden, rechnen.",
+  "rehook1": "Und dann ist Folgendes passiert:",
+  "block2": "Nora geht ihren Weg Schritt für Schritt durch. Sechs mal vier ist vierundzwanzig? Richtig. Die Seiten, sechs und vier? Auch richtig. Dann liest sie die Frage noch einmal: Wie lang ist der Umfang? Nora hat die Fläche ausgerechnet. Ihre Antwort stimmt. Nur für eine andere Frage.",
+  "rehook2": "Das ist, was ich einen Abbieger nenne. Keinen Absturz.",
+  "block3": "Ein Abbieger passiert an einer Stelle. Und die Stelle kann man finden. Ab jetzt unterstreicht Nora zuerst die Frage, dann rechnet sie. Und beim nächsten Vergleich sagt sie nicht: „Ich hab’s falsch.“ Sie sagt: „Ich hab die Fläche. Wo bin ich abgebogen?“ Selin beugt sich rüber. Zusammen finden sie es sofort.",
+  "closing": "Was sagt dein Kind, wenn es beim Vergleichen etwas anderes hat?",
+  "cta": "Schick das jemandem, dessen Kind beim Vergleichen rot wird."
+ },
+ "question": [
+  "Was sagt dein Kind, wenn es",
+  "beim Vergleichen etwas anderes hat?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an jemanden, dessen Kind",
+   "beim Vergleichen rot wird"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "c_tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 560,
+     "y": 690,
+     "w": 500,
+     "h": 240,
+     "text": [
+      "Rechteck",
+      "6 cm und 4 cm"
+     ],
+     "size": 50,
+     "in": "Die Aufgabe",
+     "enter": "fade",
+     "keep": true,
+     "out": "Ein anderes Ergebnis"
+    },
+    {
+     "id": "c_bank1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 290,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "c_bank2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 560,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "c_heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 300,
+     "y": 1372,
+     "w": 110,
+     "h": 46,
+     "text": [
+      "24"
+     ],
+     "size": 22,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "nora0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "x": 290,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "@-4.4",
+       "@-0.2"
+      ],
+      [
+       "Ich hab’s falsch",
+       "end:hab’s falsch"
+      ],
+      [
+       "Ich hab die",
+       "end:bin ich abgebogen"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Sie ist elf",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nora hat",
+       "mood": "scared"
+      },
+      {
+       "at": "Ihr Gesicht",
+       "mood": "sad"
+      },
+      {
+       "at": "Und dann ist",
+       "mood": "neutral"
+      },
+      {
+       "at": "Richtig",
+       "mood": "open"
+      },
+      {
+       "at": "die Fläche ausgerechnet",
+       "mood": "wow"
+      },
+      {
+       "at": "Ihre Antwort",
+       "mood": "smile"
+      },
+      {
+       "at": "Ab jetzt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ich hab die",
+       "mood": "open"
+      },
+      {
+       "at": "Zusammen finden",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Schritt für Schritt",
+       "kind": "think",
+       "dur": 1.8
+      }
+     ],
+     "hop": "Zusammen finden"
+    },
+    {
+     "id": "selin0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F4D58D",
+     "pants": "#6F86B8",
+     "x": 560,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Selin hat",
+       "end:Selin hat"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Nora hat",
+       "mood": "neutral"
+      },
+      {
+       "at": "Selin beugt",
+       "mood": "smile"
+      },
+      {
+       "at": "Zusammen finden",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Selin beugt",
+       "x": 470,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "lindner0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "dark",
+     "shirt": "#B5D3A7",
+     "pants": "#5B5470",
+     "x": 880,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Vergleicht mit",
+       "end:eurem Nachbarn"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1070,
+     "size": 74,
+     "in": "always",
+     "out": "Ein anderes Ergebnis",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "th_hook",
+     "type": "thought",
+     "from": "nora0",
+     "text": "Beim Vergleichen merken *alle*, dass ich was ganz *anderes* rausgekriegt hab.",
+     "x": 470,
+     "y": 990,
+     "maxW": 430,
+     "size": 34,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_nora",
+     "type": "tag",
+     "text": "Nora, elf",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sie ist elf",
+     "out": "Die Aufgabe"
+    },
+    {
+     "id": "t_rechteck",
+     "type": "tag",
+     "text": "ein *Rechteck*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Die Aufgabe",
+     "out": "Frau Lindner sagt"
+    },
+    {
+     "id": "b_lindner",
+     "type": "bubble",
+     "from": "lindner0",
+     "text": "Vergleicht mit eurem *Nachbarn*.",
+     "x": 700,
+     "y": 975,
+     "maxW": 320,
+     "size": 40,
+     "in": "Vergleicht mit",
+     "out": "Selin hat"
+    },
+    {
+     "id": "b_selin",
+     "type": "bubble",
+     "from": "selin0",
+     "text": "*Zwanzig.*",
+     "x": 620,
+     "y": 1060,
+     "maxW": 200,
+     "size": 40,
+     "in": "Selin hat",
+     "out": "Die ganze Reihe"
+    },
+    {
+     "id": "t_reihe",
+     "type": "tag",
+     "text": "die ganze Reihe: *zwanzig*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Die ganze Reihe",
+     "out": "Nora hat"
+    },
+    {
+     "id": "t_nora24",
+     "type": "tag",
+     "text": "Nora: *vierundzwanzig*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Nora hat",
+     "out": "Ein anderes Ergebnis"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 275,
+     "y": 1335,
+     "size": 48,
+     "in": "Ihr Gesicht",
+     "out": "Ein anderes Ergebnis",
+     "beat": true,
+     "bpm": 130
+    },
+    {
+     "id": "t_heiss",
+     "type": "tag",
+     "text": "Gesicht wird *heiß*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ihr Gesicht",
+     "out": "Ein anderes Ergebnis"
+    }
+   ]
+  },
+  {
+   "at": "Ein anderes Ergebnis",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "e_top",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 400,
+     "h": 100,
+     "label": "vierundzwanzig",
+     "size": 40,
+     "color": "idea",
+     "in": "Ein anderes Ergebnis",
+     "states": [
+      {
+       "at": "Ein anderes Ergebnis",
+       "state": "glow"
+      },
+      {
+       "at": "alles falsch",
+       "state": "heavy+red"
+      },
+      {
+       "at": "steht nur ganz",
+       "state": "normal"
+      },
+      {
+       "at": "Ihre Antwort",
+       "state": "check"
+      },
+      {
+       "at": "Zusammen finden",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "Ergebnis"
+    },
+    {
+     "id": "t_falsch",
+     "type": "tag",
+     "text": "fühlt sich an wie: *alles falsch*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "fühlt sich an",
+     "out": "Aber das Ergebnis"
+    },
+    {
+     "id": "w_top",
+     "type": "icon",
+     "kind": "rain",
+     "x": 770,
+     "y": 470,
+     "size": 64,
+     "in": "alles falsch",
+     "out": "Ab jetzt",
+     "color": "#B7B3C8",
+     "keep": true,
+     "moves": [
+      {
+       "at": "die Fläche ausgerechnet",
+       "x": 330,
+       "y": 625,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "steht nur ganz *oben*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "steht nur ganz",
+     "out": "Darunter liegt"
+    },
+    {
+     "id": "t_weg",
+     "type": "tag",
+     "text": "darunter: der *Weg*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Darunter liegt",
+     "out": "Und dann ist"
+    },
+    {
+     "id": "s_frage",
+     "type": "node",
+     "x": 190,
+     "y": 690,
+     "w": 270,
+     "h": 90,
+     "label": "Frage lesen",
+     "size": 34,
+     "color": "people",
+     "in": "die Frage lesen",
+     "states": [
+      {
+       "at": "die Frage lesen",
+       "state": "glow"
+      },
+      {
+       "at": "die Seiten finden",
+       "state": "normal"
+      },
+      {
+       "at": "Dann liest sie",
+       "state": "glow"
+      },
+      {
+       "at": "der Umfang",
+       "state": "red+glow"
+      },
+      {
+       "at": "Ihre Antwort",
+       "state": "red"
+      },
+      {
+       "at": "kann man finden",
+       "state": "gold"
+      },
+      {
+       "at": "unterstreicht",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Ich hab die",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_frage",
+     "type": "link",
+     "from": "e_top",
+     "to": "s_frage",
+     "style": "line",
+     "in": "die Frage lesen",
+     "keep": true
+    },
+    {
+     "id": "s_seiten",
+     "type": "node",
+     "x": 540,
+     "y": 690,
+     "w": 270,
+     "h": 90,
+     "label": "Seiten finden",
+     "size": 34,
+     "color": "people",
+     "in": "die Seiten finden",
+     "states": [
+      {
+       "at": "die Seiten finden",
+       "state": "glow"
+      },
+      {
+       "at": "rechnen",
+       "state": "normal"
+      },
+      {
+       "at": "Auch richtig",
+       "state": "check"
+      },
+      {
+       "at": "Zusammen finden",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_seiten",
+     "type": "link",
+     "from": "e_top",
+     "to": "s_seiten",
+     "style": "line",
+     "in": "die Seiten finden",
+     "keep": true
+    },
+    {
+     "id": "s_rechnen",
+     "type": "node",
+     "x": 890,
+     "y": 690,
+     "w": 240,
+     "h": 90,
+     "label": "rechnen",
+     "size": 34,
+     "color": "people",
+     "in": "rechnen",
+     "states": [
+      {
+       "at": "rechnen",
+       "state": "glow"
+      },
+      {
+       "at": "Und dann ist",
+       "state": "normal"
+      },
+      {
+       "at": "Richtig",
+       "state": "check"
+      },
+      {
+       "at": "Zusammen finden",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_rechnen",
+     "type": "link",
+     "from": "e_top",
+     "to": "s_rechnen",
+     "style": "line",
+     "in": "rechnen",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist Folgendes",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_dann",
+     "type": "tag",
+     "text": "Und dann *…*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "Nora geht ihren"
+    }
+   ]
+  },
+  {
+   "at": "Nora geht ihren Weg",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_schritt",
+     "type": "tag",
+     "text": "Schritt für *Schritt*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Schritt für",
+     "out": "Richtig"
+    },
+    {
+     "id": "t_r1",
+     "type": "tag",
+     "text": "rechnen: *richtig*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Richtig",
+     "out": "Die Seiten"
+    },
+    {
+     "id": "t_r2",
+     "type": "tag",
+     "text": "Seiten: *richtig*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Auch richtig",
+     "out": "Dann liest sie"
+    },
+    {
+     "id": "t_umfang",
+     "type": "tag",
+     "text": "Wie lang ist der *Umfang*?",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Wie lang ist",
+     "out": "Nora hat die"
+    },
+    {
+     "id": "f_flaeche",
+     "type": "node",
+     "x": 190,
+     "y": 850,
+     "w": 240,
+     "h": 90,
+     "label": "Fläche",
+     "size": 34,
+     "color": "kids",
+     "in": "die Fläche ausgerechnet",
+     "states": [
+      {
+       "at": "die Fläche ausgerechnet",
+       "state": "glow"
+      },
+      {
+       "at": "Ihre Antwort",
+       "state": "normal"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "statt Umfang"
+    },
+    {
+     "id": "l_flaeche",
+     "type": "link",
+     "from": "s_frage",
+     "to": "f_flaeche",
+     "style": "dashed",
+     "in": "die Fläche ausgerechnet",
+     "keep": true
+    },
+    {
+     "id": "t_stimmt",
+     "type": "tag",
+     "text": "Ihre Antwort *stimmt*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ihre Antwort",
+     "out": "Nur für eine"
+    },
+    {
+     "id": "t_andere",
+     "type": "tag",
+     "text": "nur für eine *andere Frage*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Nur für eine",
+     "out": "Das ist was"
+    }
+   ]
+  },
+  {
+   "at": "Das ist was ich",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "st_abbieger",
+     "type": "stamp",
+     "text": "Abbieger.",
+     "x": 540,
+     "y": 975,
+     "rot": -0.06,
+     "size": 60,
+     "in": "einen Abbieger",
+     "out": "Keinen Absturz"
+    },
+    {
+     "id": "t_absturz",
+     "type": "tag",
+     "text": "Abbieger. *Kein Absturz.*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Keinen Absturz",
+     "out": "Ein Abbieger passiert"
+    }
+   ]
+  },
+  {
+   "at": "Ein Abbieger passiert",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_stelle",
+     "type": "tag",
+     "text": "an *einer* Stelle",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ein Abbieger passiert",
+     "out": "Und die Stelle"
+    },
+    {
+     "id": "t_finden",
+     "type": "tag",
+     "text": "Die Stelle kann man *finden*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Und die Stelle",
+     "out": "Ab jetzt"
+    },
+    {
+     "id": "c_plan",
+     "type": "card",
+     "x": 540,
+     "y": 960,
+     "lines": [
+      "zuerst die Frage *unterstreichen*",
+      "dann rechnen"
+     ],
+     "size": 42,
+     "in": "unterstreicht",
+     "out": "Und beim nächsten"
+    },
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "nicht: „Ich hab’s *falsch*.“",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "sagt sie nicht",
+     "out": "Sie sagt Ich"
+    },
+    {
+     "id": "x_falsch",
+     "type": "icon",
+     "kind": "cross",
+     "x": 820,
+     "y": 960,
+     "size": 56,
+     "in": "sagt sie nicht",
+     "out": "Sie sagt Ich"
+    },
+    {
+     "id": "b_wo",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Ich hab die *Fläche*. Wo bin ich *abgebogen*?",
+     "x": 420,
+     "y": 1000,
+     "maxW": 380,
+     "size": 38,
+     "in": "Ich hab die",
+     "out": "Zusammen finden"
+    },
+    {
+     "id": "t_zusammen",
+     "type": "tag",
+     "text": "*Zusammen* finden sie es sofort.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Zusammen finden"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "alles falsch",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "die Frage lesen",
+   "x": 190,
+   "y": 690
+  },
+  {
+   "at": "Richtig",
+   "x": 890,
+   "y": 690
+  },
+  {
+   "at": "Auch richtig",
+   "x": 540,
+   "y": 690
+  },
+  {
+   "at": "der Umfang",
+   "x": 190,
+   "y": 690
+  },
+  {
+   "at": "die Fläche ausgerechnet",
+   "x": 190,
+   "y": 850
+  },
+  {
+   "at": "einen Abbieger",
+   "x": 540,
+   "y": 975
+  },
+  {
+   "at": "Zusammen finden",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}

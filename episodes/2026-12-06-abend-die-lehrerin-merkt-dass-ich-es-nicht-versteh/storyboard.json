@@ -1,0 +1,786 @@
+{
+ "slug": "die-lehrerin-merkt-dass-ich-es-nicht-versteh",
+ "title": "Die Lehrerin merkt, dass ich es nicht versteh.",
+ "cta": "kommentieren",
+ "hero": "nora0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die Lehrerin merkt, dass ich es nicht versteh.“",
+   "card": [
+    "Morgen ist Mathe.",
+    "*Licht schon aus.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Nora am Abend im Bett. Sie ist elf. Morgen kommt in Mathe das Kürzen dran. Nora sieht es schon vor sich: Frau Lindner schaut sie an, und Nora weiß nichts. Bleib bis zum letzten Satz. Der verändert am meisten.",
+  "block1": "Mama setzt sich ans Bett. „Was genau verstehst du nicht?“ „Alles!“ Oben im Schrank steht das Wort Kürzen. Darunter liegen Stufen: Was ein Bruch ist. Oben und unten durch dieselbe Zahl teilen. Und: Durch welche Zahl?",
+  "rehook1": "Es gibt zwei Arten von „Ich versteh’s nicht“.",
+  "block2": "Die große heißt „alles“. Darauf kann keine Lehrerin antworten. Die kleine heißt „bis hier“. Mama geht mit Nora die Stufen durch. Was ein Bruch ist? Weiß sie. Oben und unten teilen? Kann sie. Durch welche Zahl? Da stockt sie. Da wohnt die Angst. Auf einer Stufe. Nicht auf allen.",
+  "rehook2": "Schau, was passiert, wenn ich nur eine Sache ändere.",
+  "block3": "Nora schreibt einen Zettel: „Bis zum Teilen versteh ich’s. Aber durch welche Zahl?“ In der Mathestunde legt sie ihn Frau Lindner hin. Frau Lindner liest und nickt: „Gute Frage. Da fangen wir an.“ Eine genaue Frage zeigt nicht, was du nicht kannst. Sie zeigt, wie weit du schon bist.",
+  "closing": "Bei welcher Stufe stockt dein Kind gerade?",
+  "cta": "Schreib mir in die Kommentare: in welchem Fach und bei welcher Stufe."
+ },
+ "question": [
+  "Bei welcher Stufe",
+  "stockt dein Kind gerade?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Welches Fach?",
+   "Welche Stufe?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "b_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 900,
+     "y": 620,
+     "w": 170,
+     "h": 170,
+     "night": true,
+     "keep": true,
+     "out": "Oben im Schrank"
+    },
+    {
+     "id": "b_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 930,
+     "y": 596,
+     "size": 40,
+     "z": 0.5,
+     "keep": true,
+     "out": "Oben im Schrank"
+    },
+    {
+     "id": "b_bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 330,
+     "w": 520,
+     "h": 210,
+     "keep": true,
+     "out": "In der Mathestunde"
+    },
+    {
+     "id": "nora0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "pose": "sit",
+     "y": 1373,
+     "keep": true,
+     "out": "In der Mathestunde",
+     "talk": [
+      [
+       "@-3.0",
+       "@-0.2"
+      ],
+      [
+       "Alles",
+       "end:Alles"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Nora sieht es",
+       "mood": "scared"
+      },
+      {
+       "at": "Mama setzt sich",
+       "mood": "neutral"
+      },
+      {
+       "at": "Alles",
+       "mood": "sad"
+      },
+      {
+       "at": "Weiß sie",
+       "mood": "open"
+      },
+      {
+       "at": "Kann sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Da stockt",
+       "mood": "worried"
+      },
+      {
+       "at": "Nora schreibt",
+       "mood": "open"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Da stockt",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1140,
+     "size": 74,
+     "in": "always",
+     "out": "Mama setzt sich",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Die *Lehrerin* merkt, dass ich es *nicht* versteh.",
+     "x": 520,
+     "y": 1070,
+     "maxW": 380,
+     "size": 38,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_nora",
+     "type": "tag",
+     "text": "Nora, elf",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Sie ist elf",
+     "out": "Morgen kommt"
+    },
+    {
+     "id": "t_morgen",
+     "type": "tag",
+     "text": "Morgen in Mathe: *Kürzen*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Morgen kommt",
+     "out": "Nora sieht es"
+    },
+    {
+     "id": "th_angst",
+     "type": "thought",
+     "from": "nora0",
+     "text": "Frau Lindner schaut *mich* an …",
+     "x": 520,
+     "y": 1070,
+     "maxW": 360,
+     "size": 38,
+     "in": "Nora sieht es",
+     "out": "Bleib bis"
+    },
+    {
+     "id": "lupe",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 540,
+     "y": 720,
+     "size": 110,
+     "in": "Frau Lindner schaut",
+     "out": "Bleib bis"
+    },
+    {
+     "id": "t_nichts",
+     "type": "tag",
+     "text": "und Nora weiß *nichts*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "und Nora weiß",
+     "out": "Bleib bis"
+    },
+    {
+     "id": "t_bleib",
+     "type": "tag",
+     "text": "Bleib bis zum *letzten Satz*.",
+     "x": 540,
+     "y": 560,
+     "color": "rose",
+     "in": "Bleib bis",
+     "out": "Mama setzt sich"
+    }
+   ]
+  },
+  {
+   "at": "Mama setzt sich",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "mama1",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "red",
+     "shirt": "#F2C6A0",
+     "pants": "#6B5B7B",
+     "x": 900,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "In der Mathestunde",
+     "talk": [
+      [
+       "Was genau verstehst",
+       "end:du nicht"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Alles",
+       "mood": "neutral"
+      },
+      {
+       "at": "Darunter liegen",
+       "mood": "smile"
+      },
+      {
+       "at": "Kann sie",
+       "mood": "happy"
+      },
+      {
+       "at": "Da stockt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama geht mit",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "Was *genau* verstehst du nicht?",
+     "x": 700,
+     "y": 1000,
+     "maxW": 340,
+     "size": 40,
+     "in": "Was genau",
+     "out": "Alles"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "*Alles!*",
+     "x": 430,
+     "y": 1110,
+     "maxW": 180,
+     "size": 40,
+     "in": "Alles",
+     "out": "Oben im Schrank"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 480,
+     "y": 470,
+     "w": 520,
+     "rowH": 92,
+     "legs": 0,
+     "ground": 964,
+     "rows": [
+      [
+       "kuerzen"
+      ],
+      [
+       "zahl"
+      ],
+      [
+       "teilen"
+      ],
+      [
+       "bruch"
+      ]
+     ],
+     "in": "Oben im Schrank",
+     "keep": true,
+     "out": "end",
+     "drawers": {
+      "kuerzen": {
+       "label": "Kürzen",
+       "color": "idea",
+       "size": 44,
+       "in": "das Wort Kürzen",
+       "states": [
+        {
+         "at": "das Wort Kürzen",
+         "state": "glow"
+        },
+        {
+         "at": "Die große heißt",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Die kleine heißt",
+         "state": "normal"
+        },
+        {
+         "at": "Gute Frage",
+         "state": "gold"
+        }
+       ]
+      },
+      "zahl": {
+       "label": "Durch welche Zahl?",
+       "color": "kids",
+       "size": 34,
+       "in": "Und Durch welche",
+       "states": [
+        {
+         "at": "Und Durch welche",
+         "state": "question"
+        },
+        {
+         "at": "Mama geht mit",
+         "state": "normal"
+        },
+        {
+         "at": "Da stockt",
+         "state": "red+shake"
+        },
+        {
+         "at": "Da wohnt die",
+         "state": "red+glow"
+        },
+        {
+         "at": "Schau was passiert",
+         "state": "red"
+        },
+        {
+         "at": "Gute Frage",
+         "state": "glow"
+        },
+        {
+         "at": "Da fangen wir",
+         "state": "gold"
+        }
+       ]
+      },
+      "teilen": {
+       "label": "oben und unten teilen",
+       "color": "people",
+       "size": 34,
+       "in": "Oben und unten",
+       "states": [
+        {
+         "at": "Oben und unten",
+         "state": "glow"
+        },
+        {
+         "at": "Und Durch welche",
+         "state": "normal"
+        },
+        {
+         "at": "Kann sie",
+         "state": "check"
+        },
+        {
+         "at": "Gute Frage",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "bruch": {
+       "label": "Was ein Bruch ist",
+       "color": "people",
+       "size": 34,
+       "in": "Was ein Bruch",
+       "states": [
+        {
+         "at": "Was ein Bruch",
+         "state": "glow"
+        },
+        {
+         "at": "Oben und unten",
+         "state": "normal"
+        },
+        {
+         "at": "Weiß sie",
+         "state": "check"
+        },
+        {
+         "at": "Gute Frage",
+         "state": "gold+check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "a_stufen",
+     "type": "arrow",
+     "from": {
+      "x": 160,
+      "y": 900
+     },
+     "to": {
+      "x": 160,
+      "y": 540
+     },
+     "style": "arrow",
+     "in": "Darunter liegen",
+     "out": "Es gibt zwei"
+    },
+    {
+     "id": "t_stufen",
+     "type": "tag",
+     "text": "darunter: *Stufen*",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "Darunter liegen",
+     "out": "Es gibt zwei"
+    }
+   ]
+  },
+  {
+   "at": "Es gibt zwei Arten",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "zwei Arten von *„Ich versteh’s nicht“*",
+     "x": 540,
+     "y": 1010,
+     "color": "rose",
+     "in": "Es gibt zwei",
+     "out": "Die große heißt"
+    }
+   ]
+  },
+  {
+   "at": "Die große heißt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_gross",
+     "type": "tag",
+     "text": "die große: *„alles“*",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "Die große heißt",
+     "out": "Darauf kann"
+    },
+    {
+     "id": "t_keine",
+     "type": "tag",
+     "text": "darauf kann keine Lehrerin *antworten*",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "Darauf kann",
+     "out": "Die kleine heißt"
+    },
+    {
+     "id": "t_klein",
+     "type": "tag",
+     "text": "die kleine: *„bis hier“*",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "Die kleine heißt",
+     "out": "Mama geht mit"
+    },
+    {
+     "id": "w_zahl",
+     "type": "icon",
+     "kind": "rain",
+     "x": 790,
+     "y": 600,
+     "size": 60,
+     "in": "Da wohnt die",
+     "out": "Gute Frage",
+     "color": "#B7B3C8",
+     "keep": true
+    },
+    {
+     "id": "t_wohnt",
+     "type": "tag",
+     "text": "Da wohnt die *Angst*.",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "Da wohnt die",
+     "out": "Auf einer Stufe"
+    },
+    {
+     "id": "t_einer",
+     "type": "tag",
+     "text": "auf *einer* Stufe, nicht auf allen",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "Auf einer Stufe",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_eine",
+     "type": "tag",
+     "text": "nur *eine* Sache ändern",
+     "x": 540,
+     "y": 1010,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Nora schreibt"
+    }
+   ]
+  },
+  {
+   "at": "Nora schreibt einen Zettel",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "c_zettel",
+     "type": "card",
+     "x": 600,
+     "y": 1050,
+     "lines": [
+      "Bis zum Teilen versteh ich’s.",
+      "Aber durch welche *Zahl*?"
+     ],
+     "size": 36,
+     "in": "Nora schreibt",
+     "out": "In der Mathestunde"
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 400,
+     "y": 1250,
+     "size": 60,
+     "in": "Nora schreibt",
+     "out": "In der Mathestunde"
+    }
+   ]
+  },
+  {
+   "at": "In der Mathestunde",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "m_tisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 760,
+     "w": 320,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "lindner6",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "dark",
+     "shirt": "#B5D3A7",
+     "pants": "#5B5470",
+     "x": 880,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "talk": [
+      [
+       "Gute Frage",
+       "end:fangen wir an"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "liest und nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "Gute Frage",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "liest und nickt",
+       "kind": "think",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "nora6",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "x": 360,
+     "look": "right",
+     "mood": "worried",
+     "enter": "fade",
+     "moves": [
+      {
+       "at": "legt sie ihn",
+       "x": 540,
+       "dur": 0.8
+      }
+     ],
+     "moods": [
+      {
+       "at": "Gute Frage",
+       "mood": "happy"
+      },
+      {
+       "at": "Eine genaue",
+       "mood": "grin"
+      }
+     ],
+     "hop": "Da fangen wir"
+    },
+    {
+     "id": "m_zettel",
+     "type": "card",
+     "x": 700,
+     "y": 1345,
+     "lines": [
+      "bis hier ...",
+      "welche *Zahl*?"
+     ],
+     "size": 22,
+     "in": "Frau Lindner hin",
+     "z": 3.6
+    },
+    {
+     "id": "t_stunde",
+     "type": "tag",
+     "text": "in der *Mathestunde*",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "In der Mathestunde",
+     "out": "Frau Lindner liest"
+    },
+    {
+     "id": "b_gute",
+     "type": "bubble",
+     "from": "lindner6",
+     "text": "*Gute Frage.* Da fangen wir an.",
+     "x": 690,
+     "y": 975,
+     "maxW": 330,
+     "size": 40,
+     "in": "Gute Frage",
+     "out": "Eine genaue"
+    },
+    {
+     "id": "t_kannst",
+     "type": "tag",
+     "text": "zeigt nicht, was du *nicht kannst*",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "Eine genaue",
+     "out": "Sie zeigt wie"
+    },
+    {
+     "id": "t_weit",
+     "type": "tag",
+     "text": "zeigt, wie weit du *schon bist*",
+     "x": 540,
+     "y": 1010,
+     "color": "rose",
+     "in": "Sie zeigt wie"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Alles",
+   "x": 430,
+   "y": 1110
+  },
+  {
+   "at": "das Wort Kürzen",
+   "x": 480,
+   "y": 540
+  },
+  {
+   "at": "Was ein Bruch",
+   "x": 480,
+   "y": 865
+  },
+  {
+   "at": "Und Durch welche",
+   "x": 480,
+   "y": 650
+  },
+  {
+   "at": "Die große heißt",
+   "x": 540,
+   "y": 1010
+  },
+  {
+   "at": "Da stockt",
+   "x": 480,
+   "y": 650
+  },
+  {
+   "at": "Gute Frage",
+   "x": 690,
+   "y": 975
+  },
+  {
+   "at": "Sie zeigt wie",
+   "x": 540,
+   "y": 1010
+  }
+ ]
+}

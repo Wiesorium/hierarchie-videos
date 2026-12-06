@@ -1,0 +1,946 @@
+{
+ "slug": "max-kapiert-alles-schneller",
+ "title": "Max kapiert alles schneller – und muss nie lernen.",
+ "cta": "teaser",
+ "hero": "nora0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max kapiert alles schneller – und muss nie lernen.“",
+   "card": [
+    "Und Nora?",
+    "*Lernt jeden Tag.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Nora auf dem Heimweg zu Papa. Sie ist elf. Heute in Mathe: Brüche. Frau Lindner fragt, was ein Viertel von zwölf ist. Max ruft sofort: „Drei!“ Nora rechnet noch. Und denkt: Ich bin zu langsam.",
+  "block1": "Schau dir das als Knoten an. Bei Max sieht Nora nur das Oben: schnell kapiert. Bei sich selbst sieht sie das Unten: üben, radieren, nochmal üben. Sie vergleicht ihr Unten mit dem Oben von Max. Und denkt: Max muss nie lernen.",
+  "rehook1": "Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "Papa fragt nach unten: „Wo hat Max Viertel schon mal gesehen?“ Nora überlegt. „Am Samstag hilft er in der Pizzeria von seinem Onkel. Da schneidet er die Pizzas in Viertel.“ Max hat also gelernt. Hunderte Male. Nur nicht am Schreibtisch. Darum hängt der Bruch bei ihm sofort: Unten liegt schon eine Pizza.",
+  "rehook2": "Und jetzt wird’s spannend.",
+  "block3": "„Und wo hast du Viertel schon hundertmal gemacht?“ Nora lacht. „Beim Klavier! Viertelnoten!“ Sie klatscht: eins, zwei, drei, vier. Vier Viertel sind ein ganzer Takt. Jetzt hängt der Bruch auch bei ihr. Nora ist nicht zu langsam. Ihr Unten liegt nur woanders.",
+  "closing": "Wo ist dein Kind so schnell wie Max in der Pizzeria?",
+  "cta": "Im nächsten Teil: was passiert, wenn beim Vergleichen alle etwas anderes haben als Nora. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Wo ist dein Kind so schnell",
+  "wie Max in der Pizzeria?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Wenn beim Vergleichen",
+   "alle was anderes haben"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "w_baum",
+     "type": "prop",
+     "kind": "tree",
+     "x": 980,
+     "w": 200,
+     "h": 420,
+     "keep": true,
+     "out": "Frau Lindner fragt"
+    },
+    {
+     "id": "w_rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 250,
+     "w": 90,
+     "h": 118,
+     "color": "#9FD3C7",
+     "z": 2.9,
+     "keep": true,
+     "out": "Frau Lindner fragt"
+    },
+    {
+     "id": "nora0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "Frau Lindner fragt",
+     "talk": [
+      [
+       "@-3.7",
+       "@-0.2"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Sie ist elf",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "shirt": "#9DB8D9",
+     "pants": "#4F4A5C",
+     "x": 760,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "Frau Lindner fragt",
+     "moods": [
+      {
+       "at": "Heute in Mathe",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 250,
+     "y": 1075,
+     "size": 78,
+     "in": "always",
+     "out": "Frau Lindner fragt",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "*Max* kapiert alles schneller – und muss *nie* lernen.",
+     "x": 540,
+     "y": 1010,
+     "maxW": 390,
+     "size": 36,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_nora",
+     "type": "tag",
+     "text": "Nora, elf",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Sie ist elf",
+     "out": "Heute in Mathe"
+    },
+    {
+     "id": "t_bruch",
+     "type": "tag",
+     "text": "Heute in Mathe: *Brüche*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Heute in Mathe",
+     "out": "Frau Lindner fragt"
+    }
+   ]
+  },
+  {
+   "at": "Frau Lindner fragt",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "c_tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 560,
+     "y": 690,
+     "w": 500,
+     "h": 240,
+     "text": [
+      "ein Viertel",
+      "von zwölf?"
+     ],
+     "size": 54,
+     "enter": "fade"
+    },
+    {
+     "id": "c_bank1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 260,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "c_bank2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 590,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "nora1",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "x": 260,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "Nora rechnet",
+       "mood": "worried"
+      },
+      {
+       "at": "Ich bin zu",
+       "mood": "sad"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Nora rechnet",
+       "kind": "think",
+       "dur": 2.2
+      }
+     ]
+    },
+    {
+     "id": "max1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "shirt": "#F0A868",
+     "pants": "#5B6E9C",
+     "x": 590,
+     "look": "right",
+     "mood": "smile",
+     "enter": "fade",
+     "talk": [
+      [
+       "Max ruft",
+       "Nora rechnet-0.3"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Max ruft",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Max ruft-0.3",
+       "kind": "raise",
+       "dur": 2.0
+      }
+     ]
+    },
+    {
+     "id": "lindner1",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "dark",
+     "shirt": "#B5D3A7",
+     "pants": "#5B5470",
+     "x": 880,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "talk": [
+      [
+       "was ein Viertel",
+       "end:von zwölf ist"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Max ruft",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "b_max",
+     "type": "bubble",
+     "from": "max1",
+     "text": "*Drei!*",
+     "x": 680,
+     "y": 1000,
+     "maxW": 150,
+     "size": 40,
+     "in": "Max ruft",
+     "out": "Nora rechnet"
+    },
+    {
+     "id": "t_lindner",
+     "type": "tag",
+     "text": "Frau *Lindner*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Frau Lindner fragt",
+     "out": "Max ruft"
+    },
+    {
+     "id": "t_max",
+     "type": "tag",
+     "text": "*Max*: sofort",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Max ruft",
+     "out": "Nora rechnet"
+    },
+    {
+     "id": "t_rechnet",
+     "type": "tag",
+     "text": "Nora rechnet *noch*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Nora rechnet",
+     "out": "Ich bin zu"
+    },
+    {
+     "id": "th_langsam",
+     "type": "thought",
+     "from": "nora1",
+     "text": "Ich bin zu *langsam*.",
+     "x": 330,
+     "y": 1010,
+     "maxW": 300,
+     "size": 38,
+     "in": "Ich bin zu",
+     "out": "Schau dir das"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "w_baum2",
+     "type": "prop",
+     "kind": "tree",
+     "x": 990,
+     "w": 180,
+     "h": 400,
+     "enter": "fade",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "nora2",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Am Samstag hilft",
+       "end:in Viertel"
+      ],
+      [
+       "Beim Klavier",
+       "end:Viertelnoten"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Papa fragt nach",
+       "mood": "neutral"
+      },
+      {
+       "at": "Am Samstag",
+       "mood": "open"
+      },
+      {
+       "at": "Max hat also",
+       "mood": "smile"
+      },
+      {
+       "at": "Nora lacht",
+       "mood": "laugh"
+      },
+      {
+       "at": "Jetzt hängt",
+       "mood": "happy"
+      },
+      {
+       "at": "Nora ist nicht",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Nora überlegt",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "eins-0.22",
+       "kind": "clap",
+       "dur": 2.4,
+       "rate": 1.75
+      }
+     ],
+     "hop": "Jetzt hängt"
+    },
+    {
+     "id": "papa2",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "shirt": "#9DB8D9",
+     "pants": "#4F4A5C",
+     "x": 800,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Wo hat Max",
+       "end:schon mal gesehen"
+      ],
+      [
+       "Und wo hast",
+       "end:hundertmal gemacht"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Nora lacht",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Papa fragt nach",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "m_top",
+     "type": "node",
+     "x": 810,
+     "y": 520,
+     "w": 400,
+     "h": 100,
+     "label": "schnell kapiert",
+     "size": 40,
+     "color": "idea",
+     "in": "Bei Max sieht",
+     "states": [
+      {
+       "at": "Bei Max sieht",
+       "state": "glow"
+      },
+      {
+       "at": "Sie vergleicht",
+       "state": "normal"
+      },
+      {
+       "at": "Darum hängt",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "Max"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 270,
+     "y": 520,
+     "w": 380,
+     "h": 100,
+     "label": "Brüche",
+     "size": 42,
+     "color": "idea",
+     "in": "Bei sich selbst",
+     "states": [
+      {
+       "at": "Bei sich selbst",
+       "state": "glow"
+      },
+      {
+       "at": "Sie vergleicht",
+       "state": "red"
+      },
+      {
+       "at": "Papa fragt nach",
+       "state": "normal"
+      },
+      {
+       "at": "Jetzt hängt",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "Nora"
+    },
+    {
+     "id": "n_ueben",
+     "type": "node",
+     "x": 175,
+     "y": 690,
+     "w": 270,
+     "h": 90,
+     "label": "üben, radieren",
+     "size": 32,
+     "color": "kids",
+     "in": "üben radieren",
+     "states": [
+      {
+       "at": "üben radieren",
+       "state": "glow"
+      },
+      {
+       "at": "Sie vergleicht",
+       "state": "normal"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "nochmal üben"
+    },
+    {
+     "id": "l_ueben",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_ueben",
+     "style": "line",
+     "in": "üben radieren",
+     "keep": true
+    },
+    {
+     "id": "w_n",
+     "type": "icon",
+     "kind": "rain",
+     "x": 450,
+     "y": 470,
+     "size": 60,
+     "in": "Bei sich selbst",
+     "out": "Jetzt hängt",
+     "color": "#B7B3C8",
+     "keep": true
+    },
+    {
+     "id": "l_vergl",
+     "type": "link",
+     "from": "n_ueben",
+     "to": "m_top",
+     "style": "red",
+     "in": "Sie vergleicht",
+     "out": "Klingt logisch",
+     "bend": -0.15
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "ihr *Unten* gegen das *Oben* von Max",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Sie vergleicht",
+     "out": "Und denkt Max"
+    },
+    {
+     "id": "th_nie",
+     "type": "thought",
+     "from": "nora2",
+     "text": "Max muss *nie* lernen.",
+     "x": 400,
+     "y": 1030,
+     "maxW": 300,
+     "size": 38,
+     "in": "Und denkt Max",
+     "out": "Klingt logisch"
+    }
+   ]
+  },
+  {
+   "at": "Klingt logisch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_logisch",
+     "type": "tag",
+     "text": "Klingt *logisch*?",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Klingt logisch",
+     "out": "Ist es aber"
+    },
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "Ist es aber *nicht*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ist es aber",
+     "out": "Papa fragt"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt nach unten",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "papa2",
+     "text": "Wo hat Max *Viertel* schon mal gesehen?",
+     "x": 620,
+     "y": 975,
+     "maxW": 360,
+     "size": 40,
+     "in": "Wo hat Max",
+     "out": "Nora überlegt"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "nora2",
+     "text": "Am Samstag hilft er in der *Pizzeria*.",
+     "x": 450,
+     "y": 1040,
+     "maxW": 340,
+     "size": 38,
+     "in": "Am Samstag",
+     "out": "Max hat also"
+    },
+    {
+     "id": "m_pizza",
+     "type": "node",
+     "x": 820,
+     "y": 690,
+     "w": 300,
+     "h": 90,
+     "label": "Pizza in Vierteln",
+     "size": 32,
+     "color": "fresh",
+     "in": "Da schneidet",
+     "states": [
+      {
+       "at": "Da schneidet",
+       "state": "glow"
+      },
+      {
+       "at": "Darum hängt",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "Samstag, Pizzeria"
+    },
+    {
+     "id": "l_pizza",
+     "type": "link",
+     "from": "m_top",
+     "to": "m_pizza",
+     "style": "gold",
+     "in": "Da schneidet",
+     "keep": true
+    },
+    {
+     "id": "t_gelernt",
+     "type": "tag",
+     "text": "Max hat *gelernt*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Max hat also",
+     "out": "Hunderte Male"
+    },
+    {
+     "id": "t_hundert",
+     "type": "tag",
+     "text": "*Hunderte* Male",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Hunderte",
+     "out": "Nur nicht am"
+    },
+    {
+     "id": "t_tisch",
+     "type": "tag",
+     "text": "nur nicht am *Schreibtisch*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Nur nicht am",
+     "out": "Darum hängt"
+    },
+    {
+     "id": "t_pizza",
+     "type": "tag",
+     "text": "Unten liegt schon eine *Pizza*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Unten liegt",
+     "out": "Und jetzt wirds"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt wirds",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_spann",
+     "type": "tag",
+     "text": "Jetzt wird’s *spannend*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und jetzt wirds",
+     "out": "Und wo hast"
+    }
+   ]
+  },
+  {
+   "at": "Und wo hast du",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "q2",
+     "type": "bubble",
+     "from": "papa2",
+     "text": "Und wo hast *du* Viertel schon gemacht?",
+     "x": 600,
+     "y": 975,
+     "maxW": 360,
+     "size": 40,
+     "in": "Und wo hast",
+     "out": "Nora lacht"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "nora2",
+     "text": "Beim *Klavier*! Viertelnoten!",
+     "x": 450,
+     "y": 1040,
+     "maxW": 320,
+     "size": 38,
+     "in": "Beim Klavier",
+     "out": "Sie klatscht"
+    },
+    {
+     "id": "n_klavier",
+     "type": "node",
+     "x": 440,
+     "y": 690,
+     "w": 230,
+     "h": 90,
+     "label": "Klavier",
+     "size": 34,
+     "color": "fresh",
+     "in": "Beim Klavier",
+     "states": [
+      {
+       "at": "Beim Klavier",
+       "state": "glow"
+      },
+      {
+       "at": "Jetzt hängt",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "sub": "Viertelnoten",
+     "icon": "note"
+    },
+    {
+     "id": "l_klavier",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_klavier",
+     "style": "gold",
+     "in": "Beim Klavier",
+     "keep": true
+    },
+    {
+     "id": "note0",
+     "type": "icon",
+     "kind": "note",
+     "x": 390,
+     "y": 870,
+     "size": 56,
+     "in": "eins",
+     "out": "Jetzt hängt"
+    },
+    {
+     "id": "note1",
+     "type": "icon",
+     "kind": "note",
+     "x": 490,
+     "y": 870,
+     "size": 56,
+     "in": "zwei",
+     "out": "Jetzt hängt"
+    },
+    {
+     "id": "note2",
+     "type": "icon",
+     "kind": "note",
+     "x": 590,
+     "y": 870,
+     "size": 56,
+     "in": "drei",
+     "out": "Jetzt hängt"
+    },
+    {
+     "id": "note3",
+     "type": "icon",
+     "kind": "note",
+     "x": 690,
+     "y": 870,
+     "size": 56,
+     "in": "vier",
+     "out": "Jetzt hängt"
+    },
+    {
+     "id": "t_takt",
+     "type": "tag",
+     "text": "vier Viertel = *ein ganzer Takt*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Viertel sind",
+     "out": "Jetzt hängt"
+    },
+    {
+     "id": "t_haengt",
+     "type": "tag",
+     "text": "Jetzt hängt der Bruch *auch bei ihr*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Jetzt hängt",
+     "out": "Nora ist nicht"
+    },
+    {
+     "id": "t_langsam",
+     "type": "tag",
+     "text": "Nora ist *nicht* zu langsam.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Nora ist nicht",
+     "out": "Ihr Unten liegt"
+    },
+    {
+     "id": "t_woanders",
+     "type": "tag",
+     "text": "Ihr Unten liegt nur *woanders*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Ihr Unten liegt"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "schnell kapiert",
+   "x": 810,
+   "y": 520
+  },
+  {
+   "at": "üben radieren",
+   "x": 175,
+   "y": 690
+  },
+  {
+   "at": "Sie vergleicht",
+   "x": 540,
+   "y": 605
+  },
+  {
+   "at": "Da schneidet",
+   "x": 820,
+   "y": 690
+  },
+  {
+   "at": "Unten liegt",
+   "x": 820,
+   "y": 690
+  },
+  {
+   "at": "Beim Klavier",
+   "x": 440,
+   "y": 690
+  },
+  {
+   "at": "ganzer Takt",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "Ihr Unten liegt",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}
