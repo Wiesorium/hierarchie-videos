@@ -1,0 +1,1312 @@
+{
+"words": [
+{
+"text": "[warmly]",
+"start": 0,
+"end": 0.067,
+"type": "word"
+},
+{
+"text": "Das",
+"start": 0.08,
+"end": 0.24,
+"type": "word"
+},
+{
+"text": "sagt",
+"start": 0.32,
+"end": 0.56,
+"type": "word"
+},
+{
+"text": "Anton",
+"start": 0.64,
+"end": 0.96,
+"type": "word"
+},
+{
+"text": "am",
+"start": 1.04,
+"end": 1.12,
+"type": "word"
+},
+{
+"text": "Abend",
+"start": 1.2,
+"end": 1.44,
+"type": "word"
+},
+{
+"text": "im",
+"start": 1.52,
+"end": 1.6,
+"type": "word"
+},
+{
+"text": "Bett.",
+"start": 1.64,
+"end": 2.32,
+"type": "word"
+},
+{
+"text": "Er",
+"start": 2.4,
+"end": 2.48,
+"type": "word"
+},
+{
+"text": "ist",
+"start": 2.56,
+"end": 2.64,
+"type": "word"
+},
+{
+"text": "acht.",
+"start": 2.72,
+"end": 3.6,
+"type": "word"
+},
+{
+"text": "„Und",
+"start": 3.653,
+"end": 3.76,
+"type": "word"
+},
+{
+"text": "ich",
+"start": 3.84,
+"end": 3.92,
+"type": "word"
+},
+{
+"text": "muss",
+"start": 4,
+"end": 4.16,
+"type": "word"
+},
+{
+"text": "noch",
+"start": 4.28,
+"end": 4.4,
+"type": "word"
+},
+{
+"text": "jahrelang",
+"start": 4.48,
+"end": 5.04,
+"type": "word"
+},
+{
+"text": "hin.“",
+"start": 5.16,
+"end": 5.84,
+"type": "word"
+},
+{
+"text": "Das",
+"start": 5.96,
+"end": 6.08,
+"type": "word"
+},
+{
+"text": "klingt",
+"start": 6.133,
+"end": 6.32,
+"type": "word"
+},
+{
+"text": "wie",
+"start": 6.36,
+"end": 6.4,
+"type": "word"
+},
+{
+"text": "ein",
+"start": 6.48,
+"end": 6.56,
+"type": "word"
+},
+{
+"text": "Urteil.",
+"start": 6.64,
+"end": 7.44,
+"type": "word"
+},
+{
+"text": "Für",
+"start": 7.52,
+"end": 7.6,
+"type": "word"
+},
+{
+"text": "immer.",
+"start": 7.76,
+"end": 8.48,
+"type": "word"
+},
+{
+"text": "Dabei",
+"start": 8.613,
+"end": 8.88,
+"type": "word"
+},
+{
+"text": "ist",
+"start": 8.96,
+"end": 9.04,
+"type": "word"
+},
+{
+"text": "es",
+"start": 9.12,
+"end": 9.2,
+"type": "word"
+},
+{
+"text": "nur",
+"start": 9.28,
+"end": 9.36,
+"type": "word"
+},
+{
+"text": "ein",
+"start": 9.4,
+"end": 9.44,
+"type": "word"
+},
+{
+"text": "Etikett.",
+"start": 9.52,
+"end": 10.027,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 10.053,
+"end": 11.2,
+"type": "word"
+},
+{
+"text": "Schau",
+"start": 11.28,
+"end": 11.44,
+"type": "word"
+},
+{
+"text": "dir",
+"start": 11.52,
+"end": 11.6,
+"type": "word"
+},
+{
+"text": "das",
+"start": 11.68,
+"end": 11.76,
+"type": "word"
+},
+{
+"text": "als",
+"start": 11.84,
+"end": 11.92,
+"type": "word"
+},
+{
+"text": "Knoten",
+"start": 12,
+"end": 12.4,
+"type": "word"
+},
+{
+"text": "an.",
+"start": 12.48,
+"end": 13.04,
+"type": "word"
+},
+{
+"text": "Ganz",
+"start": 13.08,
+"end": 13.28,
+"type": "word"
+},
+{
+"text": "oben",
+"start": 13.36,
+"end": 13.52,
+"type": "word"
+},
+{
+"text": "klebt:",
+"start": 13.6,
+"end": 14.24,
+"type": "word"
+},
+{
+"text": "kein",
+"start": 14.32,
+"end": 14.56,
+"type": "word"
+},
+{
+"text": "Schulkind.",
+"start": 14.64,
+"end": 15.6,
+"type": "word"
+},
+{
+"text": "Aber",
+"start": 15.64,
+"end": 15.84,
+"type": "word"
+},
+{
+"text": "worauf",
+"start": 16.08,
+"end": 16.48,
+"type": "word"
+},
+{
+"text": "klebt",
+"start": 16.56,
+"end": 16.8,
+"type": "word"
+},
+{
+"text": "es?",
+"start": 16.92,
+"end": 17.44,
+"type": "word"
+},
+{
+"text": "Darunter",
+"start": 17.56,
+"end": 17.92,
+"type": "word"
+},
+{
+"text": "liegen",
+"start": 18,
+"end": 18.24,
+"type": "word"
+},
+{
+"text": "einzelne",
+"start": 18.36,
+"end": 18.72,
+"type": "word"
+},
+{
+"text": "Erlebnisse.",
+"start": 18.8,
+"end": 19.76,
+"type": "word"
+},
+{
+"text": "Das",
+"start": 19.8,
+"end": 19.84,
+"type": "word"
+},
+{
+"text": "Bauchweh",
+"start": 20,
+"end": 20.36,
+"type": "word"
+},
+{
+"text": "am",
+"start": 20.4,
+"end": 20.48,
+"type": "word"
+},
+{
+"text": "Tor.",
+"start": 20.56,
+"end": 21.28,
+"type": "word"
+},
+{
+"text": "Das",
+"start": 21.4,
+"end": 21.52,
+"type": "word"
+},
+{
+"text": "„Baby“",
+"start": 21.76,
+"end": 22.24,
+"type": "word"
+},
+{
+"text": "in",
+"start": 22.28,
+"end": 22.32,
+"type": "word"
+},
+{
+"text": "der",
+"start": 22.4,
+"end": 22.48,
+"type": "word"
+},
+{
+"text": "Garderobe.",
+"start": 22.533,
+"end": 23.24,
+"type": "word"
+},
+{
+"text": "Der",
+"start": 23.44,
+"end": 23.52,
+"type": "word"
+},
+{
+"text": "Schimpfer",
+"start": 23.6,
+"end": 23.92,
+"type": "word"
+},
+{
+"text": "wegen",
+"start": 24,
+"end": 24.16,
+"type": "word"
+},
+{
+"text": "dem",
+"start": 24.24,
+"end": 24.32,
+"type": "word"
+},
+{
+"text": "Heft.",
+"start": 24.4,
+"end": 25.04,
+"type": "word"
+},
+{
+"text": "Drei",
+"start": 25.08,
+"end": 25.36,
+"type": "word"
+},
+{
+"text": "schwere",
+"start": 25.52,
+"end": 25.84,
+"type": "word"
+},
+{
+"text": "Tage.",
+"start": 26,
+"end": 26.8,
+"type": "word"
+},
+{
+"text": "Und",
+"start": 26.88,
+"end": 26.96,
+"type": "word"
+},
+{
+"text": "darüber",
+"start": 27.08,
+"end": 27.52,
+"type": "word"
+},
+{
+"text": "ein",
+"start": 27.6,
+"end": 27.68,
+"type": "word"
+},
+{
+"text": "Etikett",
+"start": 27.76,
+"end": 28.24,
+"type": "word"
+},
+{
+"text": "für",
+"start": 28.36,
+"end": 28.48,
+"type": "word"
+},
+{
+"text": "viele",
+"start": 28.56,
+"end": 28.8,
+"type": "word"
+},
+{
+"text": "Jahre.",
+"start": 28.88,
+"end": 29.28,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 30.32,
+"end": 30.368,
+"type": "word"
+},
+{
+"text": "Dafür",
+"start": 30.384,
+"end": 30.64,
+"type": "word"
+},
+{
+"text": "gibt",
+"start": 30.693,
+"end": 30.8,
+"type": "word"
+},
+{
+"text": "es",
+"start": 30.88,
+"end": 30.96,
+"type": "word"
+},
+{
+"text": "einen",
+"start": 31.04,
+"end": 31.2,
+"type": "word"
+},
+{
+"text": "Namen.",
+"start": 31.28,
+"end": 31.92,
+"type": "word"
+},
+{
+"text": "Und",
+"start": 32,
+"end": 32.08,
+"type": "word"
+},
+{
+"text": "wenn",
+"start": 32.107,
+"end": 32.16,
+"type": "word"
+},
+{
+"text": "du",
+"start": 32.24,
+"end": 32.32,
+"type": "word"
+},
+{
+"text": "ihn",
+"start": 32.36,
+"end": 32.4,
+"type": "word"
+},
+{
+"text": "kennst,",
+"start": 32.48,
+"end": 33.12,
+"type": "word"
+},
+{
+"text": "siehst",
+"start": 33.16,
+"end": 33.36,
+"type": "word"
+},
+{
+"text": "du",
+"start": 33.4,
+"end": 33.44,
+"type": "word"
+},
+{
+"text": "es",
+"start": 33.56,
+"end": 33.68,
+"type": "word"
+},
+{
+"text": "überall.",
+"start": 33.76,
+"end": 34.72,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 35.2,
+"end": 35.26,
+"type": "word"
+},
+{
+"text": "Ich",
+"start": 35.28,
+"end": 35.36,
+"type": "word"
+},
+{
+"text": "nenne",
+"start": 35.44,
+"end": 35.6,
+"type": "word"
+},
+{
+"text": "das",
+"start": 35.68,
+"end": 35.92,
+"type": "word"
+},
+{
+"text": "ein",
+"start": 36,
+"end": 36.16,
+"type": "word"
+},
+{
+"text": "Zukunftsetikett.",
+"start": 36.32,
+"end": 37.36,
+"type": "word"
+},
+{
+"text": "Es",
+"start": 37.68,
+"end": 37.84,
+"type": "word"
+},
+{
+"text": "klebt",
+"start": 37.92,
+"end": 38.16,
+"type": "word"
+},
+{
+"text": "oben",
+"start": 38.28,
+"end": 38.48,
+"type": "word"
+},
+{
+"text": "und",
+"start": 38.56,
+"end": 38.64,
+"type": "word"
+},
+{
+"text": "sortiert",
+"start": 38.72,
+"end": 39.04,
+"type": "word"
+},
+{
+"text": "alles",
+"start": 39.2,
+"end": 39.44,
+"type": "word"
+},
+{
+"text": "darunter",
+"start": 39.52,
+"end": 39.84,
+"type": "word"
+},
+{
+"text": "ein:",
+"start": 39.92,
+"end": 40.48,
+"type": "word"
+},
+{
+"text": "Siehst",
+"start": 40.56,
+"end": 40.72,
+"type": "word"
+},
+{
+"text": "du,",
+"start": 40.8,
+"end": 41.2,
+"type": "word"
+},
+{
+"text": "kein",
+"start": 41.28,
+"end": 41.52,
+"type": "word"
+},
+{
+"text": "Schulkind.",
+"start": 41.6,
+"end": 42.16,
+"type": "word"
+},
+{
+"text": "Papa",
+"start": 42.88,
+"end": 43.12,
+"type": "word"
+},
+{
+"text": "fragt",
+"start": 43.2,
+"end": 43.44,
+"type": "word"
+},
+{
+"text": "nach",
+"start": 43.493,
+"end": 43.6,
+"type": "word"
+},
+{
+"text": "unten.",
+"start": 43.68,
+"end": 44.24,
+"type": "word"
+},
+{
+"text": "„Gab",
+"start": 44.48,
+"end": 44.64,
+"type": "word"
+},
+{
+"text": "es",
+"start": 44.72,
+"end": 44.8,
+"type": "word"
+},
+{
+"text": "diese",
+"start": 44.853,
+"end": 44.96,
+"type": "word"
+},
+{
+"text": "Woche",
+"start": 45.04,
+"end": 45.28,
+"type": "word"
+},
+{
+"text": "auch",
+"start": 45.32,
+"end": 45.44,
+"type": "word"
+},
+{
+"text": "was",
+"start": 45.52,
+"end": 45.6,
+"type": "word"
+},
+{
+"text": "Gutes?“",
+"start": 45.68,
+"end": 46.4,
+"type": "word"
+},
+{
+"text": "Anton",
+"start": 46.56,
+"end": 46.88,
+"type": "word"
+},
+{
+"text": "überlegt.",
+"start": 46.96,
+"end": 47.72,
+"type": "word"
+},
+{
+"text": "„Das",
+"start": 48,
+"end": 48.24,
+"type": "word"
+},
+{
+"text": "Vogelhaus",
+"start": 48.4,
+"end": 48.88,
+"type": "word"
+},
+{
+"text": "in",
+"start": 48.96,
+"end": 49.04,
+"type": "word"
+},
+{
+"text": "Werken.“",
+"start": 49.12,
+"end": 49.76,
+"type": "word"
+},
+{
+"text": "„Und?“",
+"start": 50,
+"end": 50.693,
+"type": "word"
+},
+{
+"text": "„Max",
+"start": 50.88,
+"end": 51.12,
+"type": "word"
+},
+{
+"text": "hat",
+"start": 51.2,
+"end": 51.28,
+"type": "word"
+},
+{
+"text": "Hallo",
+"start": 51.4,
+"end": 51.52,
+"type": "word"
+},
+{
+"text": "gesagt.“",
+"start": 51.6,
+"end": 52.08,
+"type": "word"
+},
+{
+"text": "„Und?“",
+"start": 52.48,
+"end": 53.12,
+"type": "word"
+},
+{
+"text": "„Frau",
+"start": 53.28,
+"end": 53.52,
+"type": "word"
+},
+{
+"text": "Huber",
+"start": 53.6,
+"end": 53.92,
+"type": "word"
+},
+{
+"text": "hat",
+"start": 54.04,
+"end": 54.16,
+"type": "word"
+},
+{
+"text": "‚Na",
+"start": 54.32,
+"end": 54.48,
+"type": "word"
+},
+{
+"text": "bitte‘",
+"start": 54.56,
+"end": 54.84,
+"type": "word"
+},
+{
+"text": "gesagt.“",
+"start": 54.88,
+"end": 55.36,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 56.4,
+"end": 56.46,
+"type": "word"
+},
+{
+"text": "Meine",
+"start": 56.48,
+"end": 56.64,
+"type": "word"
+},
+{
+"text": "Methode",
+"start": 56.68,
+"end": 57.04,
+"type": "word"
+},
+{
+"text": "dafür",
+"start": 57.12,
+"end": 57.52,
+"type": "word"
+},
+{
+"text": "hat",
+"start": 57.6,
+"end": 57.68,
+"type": "word"
+},
+{
+"text": "einen",
+"start": 57.76,
+"end": 58,
+"type": "word"
+},
+{
+"text": "Namen.",
+"start": 58.04,
+"end": 58.48,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 59.12,
+"end": 59.216,
+"type": "word"
+},
+{
+"text": "Nach",
+"start": 59.248,
+"end": 59.28,
+"type": "word"
+},
+{
+"text": "unten",
+"start": 59.44,
+"end": 59.68,
+"type": "word"
+},
+{
+"text": "fragen.",
+"start": 59.76,
+"end": 60.36,
+"type": "word"
+},
+{
+"text": "Erst",
+"start": 60.56,
+"end": 60.72,
+"type": "word"
+},
+{
+"text": "die",
+"start": 60.8,
+"end": 60.88,
+"type": "word"
+},
+{
+"text": "Erlebnisse,",
+"start": 60.96,
+"end": 61.76,
+"type": "word"
+},
+{
+"text": "dann",
+"start": 61.8,
+"end": 62,
+"type": "word"
+},
+{
+"text": "das",
+"start": 62.08,
+"end": 62.16,
+"type": "word"
+},
+{
+"text": "Etikett.",
+"start": 62.24,
+"end": 62.72,
+"type": "word"
+},
+{
+"text": "Anton",
+"start": 63.28,
+"end": 63.6,
+"type": "word"
+},
+{
+"text": "legt",
+"start": 63.72,
+"end": 63.84,
+"type": "word"
+},
+{
+"text": "sie",
+"start": 63.88,
+"end": 63.92,
+"type": "word"
+},
+{
+"text": "nebeneinander:",
+"start": 64,
+"end": 64.96,
+"type": "word"
+},
+{
+"text": "drei",
+"start": 65.04,
+"end": 65.2,
+"type": "word"
+},
+{
+"text": "schwere,",
+"start": 65.28,
+"end": 66,
+"type": "word"
+},
+{
+"text": "drei",
+"start": 66.08,
+"end": 66.24,
+"type": "word"
+},
+{
+"text": "gute.",
+"start": 66.32,
+"end": 66.88,
+"type": "word"
+},
+{
+"text": "Dann",
+"start": 67.12,
+"end": 67.28,
+"type": "word"
+},
+{
+"text": "zieht",
+"start": 67.36,
+"end": 67.52,
+"type": "word"
+},
+{
+"text": "er",
+"start": 67.56,
+"end": 67.6,
+"type": "word"
+},
+{
+"text": "das",
+"start": 67.68,
+"end": 67.84,
+"type": "word"
+},
+{
+"text": "alte",
+"start": 67.96,
+"end": 68.08,
+"type": "word"
+},
+{
+"text": "Etikett",
+"start": 68.16,
+"end": 68.56,
+"type": "word"
+},
+{
+"text": "ab.",
+"start": 68.64,
+"end": 68.96,
+"type": "word"
+},
+{
+"text": "Und",
+"start": 69.12,
+"end": 69.2,
+"type": "word"
+},
+{
+"text": "schreibt",
+"start": 69.24,
+"end": 69.44,
+"type": "word"
+},
+{
+"text": "ein",
+"start": 69.52,
+"end": 69.6,
+"type": "word"
+},
+{
+"text": "neues:",
+"start": 69.68,
+"end": 70.48,
+"type": "word"
+},
+{
+"text": "Manche",
+"start": 70.56,
+"end": 70.8,
+"type": "word"
+},
+{
+"text": "Tage",
+"start": 70.88,
+"end": 71.12,
+"type": "word"
+},
+{
+"text": "sind",
+"start": 71.2,
+"end": 71.36,
+"type": "word"
+},
+{
+"text": "blöd.",
+"start": 71.44,
+"end": 72.08,
+"type": "word"
+},
+{
+"text": "Manche",
+"start": 72.16,
+"end": 72.4,
+"type": "word"
+},
+{
+"text": "nicht.",
+"start": 72.44,
+"end": 73.04,
+"type": "word"
+},
+{
+"text": "Das",
+"start": 73.12,
+"end": 73.2,
+"type": "word"
+},
+{
+"text": "hält",
+"start": 73.28,
+"end": 73.36,
+"type": "word"
+},
+{
+"text": "man",
+"start": 73.44,
+"end": 73.52,
+"type": "word"
+},
+{
+"text": "aus.",
+"start": 73.68,
+"end": 74.16,
+"type": "word"
+},
+{
+"text": "Auch",
+"start": 74.24,
+"end": 74.4,
+"type": "word"
+},
+{
+"text": "jahrelang.",
+"start": 74.56,
+"end": 75.12,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 76.08,
+"end": 76.176,
+"type": "word"
+},
+{
+"text": "Welches",
+"start": 76.208,
+"end": 76.4,
+"type": "word"
+},
+{
+"text": "Etikett",
+"start": 76.48,
+"end": 76.96,
+"type": "word"
+},
+{
+"text": "hat",
+"start": 77.04,
+"end": 77.12,
+"type": "word"
+},
+{
+"text": "sich",
+"start": 77.173,
+"end": 77.28,
+"type": "word"
+},
+{
+"text": "dein",
+"start": 77.36,
+"end": 77.6,
+"type": "word"
+},
+{
+"text": "Kind",
+"start": 77.68,
+"end": 77.84,
+"type": "word"
+},
+{
+"text": "schon",
+"start": 77.88,
+"end": 78,
+"type": "word"
+},
+{
+"text": "aufgeklebt?",
+"start": 78.12,
+"end": 78.747,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 78.773,
+"end": 78.88,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 79.12,
+"end": 79.84,
+"type": "word"
+},
+{
+"text": "Wie",
+"start": 80.64,
+"end": 80.72,
+"type": "word"
+},
+{
+"text": "du",
+"start": 80.76,
+"end": 80.8,
+"type": "word"
+},
+{
+"text": "mit",
+"start": 80.88,
+"end": 80.96,
+"type": "word"
+},
+{
+"text": "deinem",
+"start": 81,
+"end": 81.2,
+"type": "word"
+},
+{
+"text": "Kind",
+"start": 81.28,
+"end": 81.44,
+"type": "word"
+},
+{
+"text": "so",
+"start": 81.52,
+"end": 81.6,
+"type": "word"
+},
+{
+"text": "nach",
+"start": 81.64,
+"end": 81.84,
+"type": "word"
+},
+{
+"text": "unten",
+"start": 81.92,
+"end": 82.16,
+"type": "word"
+},
+{
+"text": "fragst,",
+"start": 82.24,
+"end": 82.8,
+"type": "word"
+},
+{
+"text": "zeig",
+"start": 82.88,
+"end": 83.04,
+"type": "word"
+},
+{
+"text": "ich",
+"start": 83.12,
+"end": 83.2,
+"type": "word"
+},
+{
+"text": "dir",
+"start": 83.28,
+"end": 83.36,
+"type": "word"
+},
+{
+"text": "in",
+"start": 83.4,
+"end": 83.44,
+"type": "word"
+},
+{
+"text": "meinem",
+"start": 83.52,
+"end": 83.76,
+"type": "word"
+},
+{
+"text": "Minikurs",
+"start": 83.84,
+"end": 84.24,
+"type": "word"
+},
+{
+"text": "für",
+"start": 84.32,
+"end": 84.4,
+"type": "word"
+},
+{
+"text": "Eltern.",
+"start": 84.48,
+"end": 85.12,
+"type": "word"
+},
+{
+"text": "Der",
+"start": 85.16,
+"end": 85.2,
+"type": "word"
+},
+{
+"text": "Link",
+"start": 85.28,
+"end": 85.52,
+"type": "word"
+},
+{
+"text": "ist",
+"start": 85.6,
+"end": 85.68,
+"type": "word"
+},
+{
+"text": "in",
+"start": 85.72,
+"end": 85.76,
+"type": "word"
+},
+{
+"text": "meiner",
+"start": 85.84,
+"end": 86,
+"type": "word"
+},
+{
+"text": "Bio.",
+"start": 86.08,
+"end": 86.64,
+"type": "word"
+}
+]
+}

@@ -1,0 +1,877 @@
+{
+ "slug": "ich-bin-einfach-kein-schulkind",
+ "title": "Ich bin einfach kein Schulkind.",
+ "cta": "kurs-bio",
+ "hero": "anton0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1150
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich bin einfach kein Schulkind.“",
+   "card": [
+    "Acht Jahre alt.",
+    "*Schon ein Etikett.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Anton am Abend im Bett. Er ist acht. „Und ich muss noch jahrelang hin.“ Das klingt wie ein Urteil. Für immer. Dabei ist es nur ein Etikett.",
+  "block1": "Schau dir das als Knoten an. Ganz oben klebt: kein Schulkind. Aber worauf klebt es? Darunter liegen einzelne Erlebnisse. Das Bauchweh am Tor. Das „Baby“ in der Garderobe. Der Schimpfer wegen dem Heft. Drei schwere Tage. Und darüber ein Etikett für viele Jahre.",
+  "rehook1": "Dafür gibt es einen Namen. Und wenn du ihn kennst, siehst du es überall.",
+  "block2": "Ich nenne das ein Zukunftsetikett. Es klebt oben und sortiert alles darunter ein: Siehst du, kein Schulkind. Papa fragt nach unten. „Gab es diese Woche auch was Gutes?“ Anton überlegt. „Das Vogelhaus in Werken.“ „Und?“ „Max hat Hallo gesagt.“ „Und?“ „Frau Huber hat ‚Na bitte‘ gesagt.“",
+  "rehook2": "Meine Methode dafür hat einen Namen.",
+  "block3": "Nach unten fragen. Erst die Erlebnisse, dann das Etikett. Anton legt sie nebeneinander: drei schwere, drei gute. Dann zieht er das alte Etikett ab. Und schreibt ein neues: Manche Tage sind blöd. Manche nicht. Das hält man aus. Auch jahrelang.",
+  "closing": "Welches Etikett hat sich dein Kind schon aufgeklebt?",
+  "cta": "Wie du mit deinem Kind so nach unten fragst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Welches Etikett hat sich",
+  "dein Kind schon aufgeklebt?"
+ ],
+ "endcard": {
+  "title": "Zurück zur Entdeckerfreude",
+  "pill": "Minikurs für Eltern",
+  "lines": [
+   "So fragst du mit",
+   "deinem Kind nach unten"
+  ],
+  "button": "Link in meiner Bio"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "z_bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 300,
+     "w": 520,
+     "h": 210,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "z_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 960,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "z_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 990,
+     "y": 1122,
+     "size": 36,
+     "out": "end",
+     "z": 0.5,
+     "keep": true
+    },
+    {
+     "id": "anton0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#9DB3E0",
+     "x": 290,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "pose": "sit",
+     "y": 1373,
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3
+     },
+     "talk": [
+      [
+       "@-1.9",
+       "@-0.2"
+      ],
+      [
+       "Und ich muss",
+       "end:jahrelang hin"
+      ],
+      [
+       "Das Vogelhaus",
+       "end:in Werken"
+      ],
+      [
+       "Max hat Hallo",
+       "end:Hallo gesagt"
+      ],
+      [
+       "Frau Huber hat",
+       "end:bitte gesagt"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Das klingt wie",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei ist es",
+       "mood": "open"
+      },
+      {
+       "at": "Das Bauchweh am",
+       "mood": "sad"
+      },
+      {
+       "at": "Anton überlegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Das Vogelhaus",
+       "mood": "smile"
+      },
+      {
+       "at": "Max hat Hallo",
+       "mood": "happy"
+      },
+      {
+       "at": "Frau Huber hat",
+       "mood": "grin"
+      },
+      {
+       "at": "zieht er das",
+       "mood": "open"
+      },
+      {
+       "at": "schreibt ein neues",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Anton überlegt",
+       "kind": "think",
+       "dur": 1.2
+      },
+      {
+       "at": "Auch jahrelang",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 900,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Das sagt Anton",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa fragt",
+       "mood": "smile"
+      },
+      {
+       "at": "schreibt ein neues",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Gab es diese",
+       "end:was Gutes"
+      ],
+      [
+       "Und Max",
+       "end:Und"
+      ],
+      [
+       "Und Frau",
+       "end:Und"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa fragt nach unten",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 210,
+     "y": 1110,
+     "size": 76,
+     "in": "always",
+     "out": "Schau dir das",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Ich bin einfach *kein* Schulkind.",
+     "x": 480,
+     "y": 1010,
+     "maxW": 330,
+     "size": 40,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_anton",
+     "type": "tag",
+     "text": "Anton, acht",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Er ist acht",
+     "out": "Und ich muss"
+    },
+    {
+     "id": "b_jahre",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Und ich muss noch *jahrelang* hin.",
+     "x": 480,
+     "y": 1010,
+     "maxW": 330,
+     "size": 40,
+     "in": "Und ich muss",
+     "out": "Das klingt"
+    },
+    {
+     "id": "t_urteil",
+     "type": "tag",
+     "text": "ein Urteil? *Für immer?*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Das klingt wie",
+     "out": "Dabei ist es"
+    },
+    {
+     "id": "st_etikett",
+     "type": "stamp",
+     "text": "nur ein Etikett",
+     "x": 540,
+     "y": 700,
+     "rot": -0.06,
+     "size": 56,
+     "in": "Dabei ist es",
+     "out": "Schau dir das"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "n_alt",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 420,
+     "h": 100,
+     "label": "kein Schulkind",
+     "size": 42,
+     "color": "kids",
+     "in": "Ganz oben klebt",
+     "states": [
+      {
+       "at": "Ganz oben klebt",
+       "state": "glow"
+      },
+      {
+       "at": "Aber worauf",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Drei schwere Tage",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Und darüber ein",
+       "state": "heavy+red+glow"
+      },
+      {
+       "at": "Dafür gibt es",
+       "state": "red"
+      },
+      {
+       "at": "Siehst du kein",
+       "state": "heavy+red+shake"
+      }
+     ],
+     "sub": "für viele Jahre",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "zieht er das",
+       "x": 1400,
+       "y": 470,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "w_alt",
+     "type": "icon",
+     "kind": "rain",
+     "x": 720,
+     "y": 470,
+     "size": 64,
+     "in": "Aber worauf",
+     "out": "zieht er das",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "s_tor",
+     "type": "node",
+     "x": 270,
+     "y": 670,
+     "w": 300,
+     "h": 80,
+     "label": "Bauchweh",
+     "size": 32,
+     "color": "kids",
+     "in": "Das Bauchweh am",
+     "states": [
+      {
+       "at": "Das Bauchweh am",
+       "state": "glow"
+      },
+      {
+       "at": "Das Baby",
+       "state": "normal"
+      },
+      {
+       "at": "schreibt ein neues",
+       "state": "normal"
+      }
+     ],
+     "sub": "am Tor",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ls_tor",
+     "type": "link",
+     "from": "n_alt",
+     "to": "s_tor",
+     "style": "line",
+     "in": "Das Bauchweh am",
+     "keep": true,
+     "out": "zieht er das"
+    },
+    {
+     "id": "s_baby",
+     "type": "node",
+     "x": 270,
+     "y": 775,
+     "w": 300,
+     "h": 80,
+     "label": "„Baby“",
+     "size": 32,
+     "color": "kids",
+     "in": "Das Baby",
+     "states": [
+      {
+       "at": "Das Baby",
+       "state": "glow"
+      },
+      {
+       "at": "Der Schimpfer wegen",
+       "state": "normal"
+      }
+     ],
+     "sub": "in der Garderobe",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ls_baby",
+     "type": "link",
+     "from": "n_alt",
+     "to": "s_baby",
+     "style": "line",
+     "in": "Das Baby",
+     "keep": true,
+     "out": "zieht er das"
+    },
+    {
+     "id": "s_heft",
+     "type": "node",
+     "x": 270,
+     "y": 880,
+     "w": 300,
+     "h": 80,
+     "label": "Schimpfer",
+     "size": 32,
+     "color": "kids",
+     "in": "Der Schimpfer wegen",
+     "states": [
+      {
+       "at": "Der Schimpfer wegen",
+       "state": "glow"
+      },
+      {
+       "at": "Drei schwere",
+       "state": "normal"
+      }
+     ],
+     "sub": "wegen dem Heft",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ls_heft",
+     "type": "link",
+     "from": "n_alt",
+     "to": "s_heft",
+     "style": "line",
+     "in": "Der Schimpfer wegen",
+     "keep": true,
+     "out": "zieht er das"
+    },
+    {
+     "id": "t_drei",
+     "type": "tag",
+     "text": "drei *schwere* Tage",
+     "x": 780,
+     "y": 775,
+     "color": "plum",
+     "in": "Drei schwere Tage",
+     "out": "Und darüber"
+    },
+    {
+     "id": "t_jahre",
+     "type": "tag",
+     "text": "ein Etikett für *viele Jahre*",
+     "x": 780,
+     "y": 775,
+     "color": "plum",
+     "in": "Und darüber",
+     "out": "Dafür gibt"
+    }
+   ]
+  },
+  {
+   "at": "Dafür gibt es",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_name",
+     "type": "tag",
+     "text": "Dafür gibt es *einen Namen*.",
+     "x": 780,
+     "y": 775,
+     "color": "plum",
+     "in": "Dafür gibt es",
+     "out": "Ich nenne das"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_zukunft",
+     "type": "stamp",
+     "text": "Zukunftsetikett",
+     "x": 780,
+     "y": 775,
+     "rot": -0.06,
+     "size": 48,
+     "in": "Ich nenne das",
+     "out": "Papa fragt"
+    },
+    {
+     "id": "x_sort",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 800,
+     "y": 880,
+     "size": 56,
+     "in": "Siehst du kein",
+     "out": "Papa fragt"
+    },
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Gab es diese Woche auch was *Gutes*?",
+     "x": 560,
+     "y": 980,
+     "maxW": 330,
+     "size": 38,
+     "in": "Gab es diese",
+     "out": "Anton überlegt"
+    },
+    {
+     "id": "g_vogel",
+     "type": "node",
+     "x": 810,
+     "y": 670,
+     "w": 300,
+     "h": 80,
+     "label": "Vogelhaus",
+     "size": 32,
+     "color": "fresh",
+     "in": "Das Vogelhaus",
+     "states": [
+      {
+       "at": "Das Vogelhaus",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Max hat Hallo",
+       "state": "gold"
+      }
+     ],
+     "sub": "in Werken",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lg_vogel",
+     "type": "link",
+     "from": "n_alt",
+     "to": "g_vogel",
+     "style": "gold",
+     "in": "Das Vogelhaus",
+     "keep": true,
+     "out": "zieht er das"
+    },
+    {
+     "id": "g_hallo",
+     "type": "node",
+     "x": 810,
+     "y": 775,
+     "w": 300,
+     "h": 80,
+     "label": "Hallo",
+     "size": 32,
+     "color": "fresh",
+     "in": "Max hat Hallo",
+     "states": [
+      {
+       "at": "Max hat Hallo",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Frau Huber hat",
+       "state": "gold"
+      }
+     ],
+     "sub": "von Max",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lg_hallo",
+     "type": "link",
+     "from": "n_alt",
+     "to": "g_hallo",
+     "style": "gold",
+     "in": "Max hat Hallo",
+     "keep": true,
+     "out": "zieht er das"
+    },
+    {
+     "id": "g_bitte",
+     "type": "node",
+     "x": 810,
+     "y": 880,
+     "w": 300,
+     "h": 80,
+     "label": "„Na bitte“",
+     "size": 32,
+     "color": "fresh",
+     "in": "Frau Huber hat",
+     "states": [
+      {
+       "at": "Frau Huber hat",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Meine Methode",
+       "state": "gold"
+      }
+     ],
+     "sub": "von Frau Huber",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lg_bitte",
+     "type": "link",
+     "from": "n_alt",
+     "to": "g_bitte",
+     "style": "gold",
+     "in": "Frau Huber hat",
+     "keep": true,
+     "out": "zieht er das"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Das *Vogelhaus* in Werken.",
+     "x": 470,
+     "y": 1010,
+     "maxW": 320,
+     "size": 38,
+     "in": "Das Vogelhaus",
+     "out": "Max hat Hallo"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Max hat *Hallo* gesagt.",
+     "x": 470,
+     "y": 1010,
+     "maxW": 320,
+     "size": 38,
+     "in": "Max hat Hallo",
+     "out": "Frau Huber hat"
+    },
+    {
+     "id": "a3",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Frau Huber hat „Na *bitte*“ gesagt.",
+     "x": 470,
+     "y": 1010,
+     "maxW": 340,
+     "size": 38,
+     "in": "Frau Huber hat",
+     "out": "Meine Methode"
+    }
+   ]
+  },
+  {
+   "at": "Meine Methode",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_methode",
+     "type": "tag",
+     "text": "Meine Methode hat *einen Namen*:",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Meine Methode",
+     "out": "Nach unten fragen"
+    }
+   ]
+  },
+  {
+   "at": "Nach unten fragen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "st_unten",
+     "type": "stamp",
+     "text": "Nach unten fragen.",
+     "x": 540,
+     "y": 1000,
+     "rot": -0.06,
+     "size": 50,
+     "in": "Nach unten fragen",
+     "out": "Anton legt"
+    },
+    {
+     "id": "t_erst",
+     "type": "tag",
+     "text": "erst die *Erlebnisse*, dann das Etikett",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Erst die Erlebnisse",
+     "out": "Anton legt"
+    },
+    {
+     "id": "t_neben",
+     "type": "tag",
+     "text": "*drei* schwere, *drei* gute",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Anton legt",
+     "out": "zieht er das"
+    },
+    {
+     "id": "n_neu",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 480,
+     "h": 100,
+     "label": "Manche Tage sind blöd.",
+     "size": 36,
+     "color": "idea",
+     "in": "schreibt ein neues",
+     "states": [
+      {
+       "at": "schreibt ein neues",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Das hält man",
+       "state": "gold"
+      },
+      {
+       "at": "Auch jahrelang",
+       "state": "gold+glow"
+      }
+     ],
+     "sub": "Manche nicht.",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ln1",
+     "type": "link",
+     "from": "n_neu",
+     "to": "s_tor",
+     "style": "line",
+     "in": "schreibt ein neues",
+     "keep": true
+    },
+    {
+     "id": "ln2",
+     "type": "link",
+     "from": "n_neu",
+     "to": "s_baby",
+     "style": "line",
+     "in": "schreibt ein neues",
+     "keep": true
+    },
+    {
+     "id": "ln3",
+     "type": "link",
+     "from": "n_neu",
+     "to": "s_heft",
+     "style": "line",
+     "in": "schreibt ein neues",
+     "keep": true
+    },
+    {
+     "id": "ln4",
+     "type": "link",
+     "from": "n_neu",
+     "to": "g_vogel",
+     "style": "gold",
+     "in": "schreibt ein neues",
+     "keep": true
+    },
+    {
+     "id": "ln5",
+     "type": "link",
+     "from": "n_neu",
+     "to": "g_hallo",
+     "style": "gold",
+     "in": "schreibt ein neues",
+     "keep": true
+    },
+    {
+     "id": "ln6",
+     "type": "link",
+     "from": "n_neu",
+     "to": "g_bitte",
+     "style": "gold",
+     "in": "schreibt ein neues",
+     "keep": true
+    },
+    {
+     "id": "t_aus",
+     "type": "tag",
+     "text": "Das hält man *aus*.",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Das hält man"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ganz oben klebt",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Das Bauchweh am",
+   "x": 270,
+   "y": 670
+  },
+  {
+   "at": "Der Schimpfer wegen",
+   "x": 270,
+   "y": 880
+  },
+  {
+   "at": "Ich nenne das",
+   "x": 780,
+   "y": 775
+  },
+  {
+   "at": "Das Vogelhaus",
+   "x": 810,
+   "y": 670
+  },
+  {
+   "at": "Frau Huber hat",
+   "x": 810,
+   "y": 880
+  },
+  {
+   "at": "schreibt ein neues",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Auch jahrelang",
+   "x": 540,
+   "y": 1000
+  }
+ ]
+}

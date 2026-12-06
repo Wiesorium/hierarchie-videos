@@ -74,10 +74,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Ich bin einfach kein Schulkind – und muss noch jahrelang hin.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-ich-bin-einfach-kein-schulkind",
+     "titel": "Ich bin einfach kein Schulkind.",
+     "online": "2026-12-17 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-06"
     },
     {
      "winkel": "Versagensangst vor Eltern",

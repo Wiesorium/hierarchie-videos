@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-06",
    "slot": "abend",
+   "ordner": "episodes/2026-12-06-abend-ich-bin-einfach-kein-schulkind",
+   "slug": "ich-bin-einfach-kein-schulkind",
+   "titel": "Ich bin einfach kein Schulkind.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 2",
+   "thema": "Das Zukunftsetikett „kein Schulkind“ klebt oben auf drei schweren Tagen. Nach unten gefragt kommen drei gute dazu; Anton zieht das alte Etikett ab und schreibt ein neues: „Manche Tage sind blöd. Manche nicht.“ Brücke zum Minikurs.",
+   "reihe": "Angst, überhaupt in die Schule zu gehen",
+   "angst": "Angst, überhaupt in die Schule zu gehen",
+   "zeile": 2,
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ich bin einfach kein Schulkind – und muss noch jahrelang hin.",
+   "kind": "Anton, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so nach unten fragst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Ich bin einfach kein Schulkind.“"
+   },
+   "dauer": {
+    "a": 89.87
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/XjnehySVjP1Qnz9G2yzZ",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die drei Videos des Laufs etwa 3.800 Credits). Von Martin vorgezogener Lauf um 17:20, als Abendlauf geführt.",
+   "fertig_am": "2026-12-06 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-17 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/VwAlKos5kA.mp4",
+    "antwort": [
+     {
+      "postId": "cmxc25dqs039ppc0728f3kruc",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxc25dre039qpc07ufwwmkyk",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxc25drv039rpc07gcq9kuiz",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxc25dsg039spc07fpkqu8yn",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "abend",
    "ordner": "episodes/2026-12-06-abend-keiner-sagt-hallo-wenn-ich-reinkomm",
    "slug": "keiner-sagt-hallo-wenn-ich-reinkomm",
    "titel": "Keiner sagt Hallo, wenn ich reinkomm.",
