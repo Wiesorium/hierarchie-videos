@@ -16,7 +16,10 @@ Unten liegen Erlebnisse, Dinge und Personen, oben Ideen und Begriffe. Verbindung
 - Papierschnitt-Pastell, runde Figuren, Patrick Hand, Rosé #C14E78 für das Wichtigste.
 - Text-Hook und Stimme ab dem ersten Bild; im ersten Bild bewegt sich schon etwas.
 - Zoom am Anfang aus dem Universum hinein in die Situation; am Ende aus der Situation hinaus ins Universum vor dem CTA.
-- Jedes Video in drei Varianten mit eigenem Text-Hook und Audio-Hook, gleicher Hauptteil.
+- Schulangst-Reihe (seit 6.12.2026): ein Video pro Kinderzitat aus Martins Tabelle (eine Angst, meist sieben Winkel),
+  jedes Video einzeln geschrieben, ein Hook pro Video (Kinderzitat, Schlüssel `a`). Start mitten in der Situation mit dem
+  Satz des Kindes, gleich danach Name und Alter als erster Rehook, Rehooks zwischen allen Blöcken. Details im RUNBOOK.
+  (Davor: drei Videos pro Thema mit je eigenem Hook-Typ; noch davor drei Hook-Varianten mit gleichem Hauptteil.)
 - Jede Geschichte baut den Fall mit einer Alltagssituation mit Familie oder Freunden auf.
 - Erklärt wird in hierarchischen Knoten (z. B. „Laufen → Montag früh laufen → Schuhe vor die Tür“).
 - Nie: die Zeile „Martin Wieser · Informatiker mit sozialem Gewissen“, der Turmbau zu Babel, Fotos, echte Marken
@@ -27,8 +30,8 @@ Unten liegen Erlebnisse, Dinge und Personen, oben Ideen und Begriffe. Verbindung
 
 | Teil | Länge | Aufgabe |
 | --- | --- | --- |
-| Hook (3 Varianten) | 1 Satz | Thema und Einsatz, einfach und superklar; Varianten z. B. Situation, Umdeutung, Zahl/Zitat |
-| Lock-In | 2–4 Sätze | die Szene und ein Kontrast, der hängen lässt |
+| Hook | 1 Satz | in der Schulangst-Reihe das Kinderzitat aus der Tabelle, wörtlich; Text-Karte ergänzt es (max. 6 Wörter) |
+| Lock-In | 2–4 Sätze | Name und Alter (erster Rehook), die Szene mit der Bezugsperson des Winkels, ein Kontrast, der hängen lässt |
 | Block 1 | 3–5 Sätze | die überraschende Einsicht, gegen die übliche Meinung, mit Knoten erklärt |
 | Rehook 1 | 1 Satz | eine Tür zum nächsten Teil |
 | Block 2 | 3–5 Sätze | was in der Szene passiert |
@@ -43,6 +46,8 @@ Der Ton ist warm, neugierig und urteilt nie über Eltern oder Kinder. Ältere Me
 
 ## CTA
 
+- Seit 22.11.2026 der Folge-CTA (Produktions-Doc): ein Satz, der Situation und Identität der Zuschauer bestätigt,
+  z. B. „Folg mir, wenn dein Kind auch Angst vor Neuem hat.“ Die beiden CTAs unten nur, wenn Martin es so sagt.
 - WhatsApp-Gruppe (Eltern-, Kinder-, Schulthemen; Martins Elternkurs „Entdeckerfreunde“):
   „Mehr solche Lerngeschichten gibt es in meiner WhatsApp-Gruppe Entdeckerfreunde: Schreib mir „Entdecker“, dann schick ich dir den Link.“
 - Kurs Vertikales Wissen (Erwachsene, Selbstreflexion):
@@ -52,7 +57,8 @@ Der Ton ist warm, neugierig und urteilt nie über Eltern oder Kinder. Ältere Me
 
 Eröffnungsfrage, dann kurze Zeilen mit harten Umbrüchen, die die Geschichte nacherzählen, die Frage des Videos, eine Zeile
 Aufruf passend zum Video, fünf Hashtags, immer zuerst #hierarchie. Dazu für die Tabelle: YouTube-Titel,
-YouTube-Beschreibung (Aufruf verweist auf Instagram hierarchologie, weil es dort keine DMs gibt), LinkedIn, TikTok (kurz).
+YouTube-Beschreibung (Aufruf verweist auf Instagram hierarchologie, weil es dort keine DMs gibt), LinkedIn, TikTok (kurz)
+und X (Wiesorium, seit 6.12.2026): höchstens 280 Zeichen, keine Links, das Zitat, eine Zeile Einsicht, die Frage, zwei Hashtags.
 
 Beispiel (Instagram):
 
@@ -74,5 +80,5 @@ Teil 2 zeigt, wie Jakob denkt und was ihm dabei fehlt. Folge meinem Kanal, damit
 
 ## Dateinamen
 
-Die Frage oder der Titel des Videos, klein, mit Bindestrichen, Umlaute ausgeschrieben, plus `-hook-a`, `-hook-b`, `-hook-c`:
+Die Frage oder der Titel des Videos, klein, mit Bindestrichen, Umlaute ausgeschrieben, plus `-hook-a`:
 `das-abgemalte-zeichen-hook-a.mp4`.

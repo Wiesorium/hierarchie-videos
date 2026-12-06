@@ -1,21 +1,30 @@
 #!/usr/bin/env python3
-"""Ein fertiges Video über Postiz auf Instagram (hierarchologie), TikTok (hierarchologe) und YouTube (Wiesorium) bringen.
+"""Ein fertiges Video über Postiz auf Instagram (hierarchologie), TikTok (hierarchologe), YouTube (Wiesorium) und
+X (Wiesorium) einplanen.
 
-Martins Regel (3.12.2026): Pro Lauf wird nur Video a (Kinderzitat) gepostet, b und c landen als Entwurf in Postiz.
-Zeiten (Wiener Zeit): Morgenlauf → 11:30 am selben Tag, Abendlauf → 18:30 am nächsten Tag. Liegt die Zeit weniger als
-20 Minuten in der Zukunft, wird sie auf jetzt + 20 Minuten geschoben.
+Martins Regel (6.12.2026, Schulangst-Reihe): Jedes fertige Video wird eingeplant (keine Entwürfe mehr). Drei Plätze pro
+Tag, Wiener Zeit: Vormittag 09:30, Mittag 12:30, Nachmittag 16:30. Die Videos einer Angst (Feld "angst" im Eintrag in
+state/episodes.json) kommen an verschiedenen Tagen, mindestens zwei Tage auseinander. Jedes Video nimmt den ersten freien
+Platz ab dem frühesten erlaubten Tag (frühestens morgen). Belegte Plätze kommen aus state/episodes.json und aus Postiz
+(siehe tools/kalender.py). Die Videos einer Angst in der Reihenfolge der Tabellen-Spalten einplanen.
 
 Usage:
-  python3 tools/postiz_post.py EPISODE --mode schedule   # Video a: einplanen (Zeit aus dem Ordnernamen)
-  python3 tools/postiz_post.py EPISODE --mode draft      # Video b, c: Entwurf zur selben Zeit
-  Optionen: --at 2026-12-04T11:30 (Wiener Zeit, statt der Regel), --dry-run (nichts hochladen/anlegen), --force
+  python3 tools/postiz_post.py EPISODE                   # einplanen: nächster freier Platz nach der Regel oben
+  python3 tools/postiz_post.py EPISODE --mode draft      # nur als Entwurf (gleiche Zeitwahl)
+  Optionen: --at 2026-12-08T09:30 (Wiener Zeit, statt der Regel), --dry-run (nichts hochladen/anlegen; liest den
+  Postiz-Kalender trotzdem), --offline (nur mit --dry-run: Postiz nicht lesen), --force
 
 Braucht Netz zu api.postiz.com; der API-Schlüssel wird vom Proxy der Umgebung eingesetzt (Header Authorization).
-Schreibt das Ergebnis in state/episodes.json (Feld "postiz") und bricht ab, wenn dort schon ein Eintrag steht (ohne --force).
+Schreibt das Ergebnis in state/episodes.json (Feld "postiz") und in state/schulaengste.json (Feld "online") und bricht ab,
+wenn schon ein Eintrag steht (ohne --force).
 """
 import argparse, datetime as dt, html, json, re, subprocess, sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kalender  # noqa: E402
+import schulaengste  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 API = 'https://api.postiz.com/public/v1'
@@ -24,8 +33,8 @@ CHANNELS = {
     'instagram': {'id': 'cmvycdtnd0cjqqs07k1rp862v', 'identifier': 'instagram-standalone', 'profile': 'hierarchologie'},
     'tiktok': {'id': 'cmvycakek0cemqs07omz77plx', 'identifier': 'tiktok-business', 'profile': 'hierarchologe'},
     'youtube': {'id': 'cmt22f8ms0i31pg0yi6o33l0p', 'identifier': 'youtube', 'profile': '@wiesorium'},
+    'x': {'id': 'cmvycvhms0dyunk07m8zvgzml', 'identifier': 'x', 'profile': 'Wiesorium'},
 }
-SLOT_TIME = {'morgen': (0, 11, 30), 'abend': (1, 18, 30)}  # (Tage nach dem Lauf, Stunde, Minute), Wiener Zeit
 
 
 def curl(args, data=None):
@@ -43,28 +52,37 @@ def to_html(text):
     return ''.join(f'<p>{html.escape(line, quote=False)}</p>' if line.strip() else '<p></p>' for line in text.split('\n'))
 
 
-def post_time(ep, at):
-    now = dt.datetime.now(VIENNA)
+def post_time(state, entry, at, offline):
+    """Zeit nach Martins Regel: erster freier Platz, frühestens morgen und 2 Tage nach dem letzten Video derselben Angst."""
     if at:
-        t = dt.datetime.fromisoformat(at).replace(tzinfo=VIENNA)
-    else:
-        m = re.match(r'(\d{4}-\d{2}-\d{2})-(morgen|abend)-', ep.name)
-        if not m:
-            sys.exit('Ordnername ohne Datum/Slot (JJJJ-MM-TT-morgen|abend-…): bitte --at angeben')
-        days, hh, mm = SLOT_TIME[m.group(2)]
-        t = dt.datetime.combine(dt.date.fromisoformat(m.group(1)) + dt.timedelta(days=days), dt.time(hh, mm), VIENNA)
-    earliest = now + dt.timedelta(minutes=20)
-    if t < earliest:
-        t = (earliest + dt.timedelta(minutes=4)).replace(second=0, microsecond=0)
-        t = t.replace(minute=t.minute - t.minute % 5)
-    return t
+        t = dt.datetime.fromisoformat(at).replace(tzinfo=kalender.VIENNA)
+        if t < dt.datetime.now(kalender.VIENNA) + dt.timedelta(minutes=20):
+            sys.exit('--at liegt in der Vergangenheit oder zu knapp (weniger als 20 Minuten)')
+        return t, kalender.slot_of(t) or 'frei gewählt'
+    try:
+        occ = kalender.load_occupied(offline)
+    except RuntimeError as e:
+        sys.exit(f'{e} – ohne Kalender wird nichts eingeplant (sonst drohen Doppelbelegungen)')
+    series = []
+    if entry.get('angst'):
+        for v in state['videos']:
+            p = v.get('postiz') or {}
+            if v is not entry and v.get('angst') == entry['angst'] and p.get('typ') == 'geplant':
+                t = kalender.parse_zeit(p.get('zeit'))
+                if t:
+                    series.append(t.date())
+    day, name, t = kalender.first_free(occ, kalender.earliest_for(series))
+    return t, name
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('episode'); ap.add_argument('--mode', choices=['schedule', 'draft'], required=True)
+    ap.add_argument('episode'); ap.add_argument('--mode', choices=['schedule', 'draft'], default='schedule')
     ap.add_argument('--at'); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--force', action='store_true')
+    ap.add_argument('--offline', action='store_true')
     a = ap.parse_args()
+    if a.offline and not a.dry_run:
+        sys.exit('--offline nur zusammen mit --dry-run')
     ep = Path(a.episode).resolve()
     sb = json.loads((ep / 'storyboard.json').read_text()); cap = json.loads((ep / 'captions.json').read_text())
     videos = sorted((ep / 'out').glob(f"{sb['slug']}-hook-*.mp4"))
@@ -87,12 +105,14 @@ def main():
     if len(cap['tiktok']) > 2200: problems.append('TikTok-Text > 2200 Zeichen')
     if len(cap['youtube_titel']) > 100: problems.append('YouTube-Titel > 100 Zeichen')
     if len(cap['youtube_beschreibung']) > 5000: problems.append('YouTube-Beschreibung > 5000 Zeichen')
+    x_text = cap.get('x') or cap['tiktok']
+    if len(x_text) > 280: problems.append('X-Text > 280 Zeichen (Feld "x" in captions.json kürzen)')
     if problems:
         sys.exit('Captions anpassen: ' + '; '.join(problems))
 
-    when = post_time(ep, a.at)
+    when, slot = post_time(state, entry, a.at, a.offline)
     date_utc = when.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
-    print(f'{video.name}: {a.mode} für {when:%d.%m.%Y %H:%M} Wiener Zeit ({date_utc})')
+    print(f'{video.name}: {a.mode} für {when:%a %d.%m.%Y %H:%M} Wiener Zeit ({slot}, {date_utc})')
 
     # Kanäle prüfen
     if not a.dry_run:
@@ -116,22 +136,31 @@ def main():
         {'integration': {'id': CHANNELS['youtube']['id']}, 'value': [{'content': to_html(cap['youtube_beschreibung']), 'image': img}],
          'settings': {'__type': 'youtube', 'title': cap['youtube_titel'], 'type': 'public', 'selfDeclaredMadeForKids': 'no',
                       'made_with_ai': True}},
+        {'integration': {'id': CHANNELS['x']['id']}, 'value': [{'content': to_html(x_text), 'image': img}],
+         'settings': {'__type': 'x', 'who_can_reply_post': 'everyone', 'post_type': 'post', 'made_with_ai': True}},
     ]
     body = {'type': a.mode, 'date': date_utc, 'shortLink': False, 'tags': [], 'posts': posts}
     if a.dry_run:
-        print(json.dumps(body, ensure_ascii=False, indent=1)[:3000]); return
+        for post in posts:
+            st = post['settings']
+            print(f"- {st['__type']:<21} {post['integration']['id']}  Text {len(post['value'][0]['content'])} Zeichen (HTML)  "
+                  f"{ {k: v for k, v in st.items() if k in ('title', 'post_type', 'made_with_ai', 'video_made_with_ai', 'who_can_reply_post')} }")
+        print('Trockenlauf: nichts hochgeladen, nichts angelegt'); return
     res = curl(['-H', 'Content-Type: application/json', '-X', 'POST', '--data-binary', '@-', f'{API}/posts'],
                data=json.dumps(body, ensure_ascii=False))
     print(json.dumps(res, ensure_ascii=False))
     entry['postiz'] = {
         'typ': 'geplant' if a.mode == 'schedule' else 'entwurf',
         'zeit': f'{when:%Y-%m-%d %H:%M} Wiener Zeit',
-        'kanaele': ['instagram hierarchologie', 'tiktok hierarchologe', 'youtube Wiesorium'],
+        'slot': slot,
+        'kanaele': ['instagram hierarchologie', 'tiktok hierarchologe', 'youtube Wiesorium', 'x Wiesorium'],
         'video': media['path'],
         'antwort': res,
     }
     state_p.write_text(json.dumps(state, ensure_ascii=False, indent=1) + '\n')
     print('ok: in state/episodes.json eingetragen')
+    if a.mode == 'schedule' and schulaengste.mark_online(rel, entry['postiz']['zeit']):
+        print('ok: in state/schulaengste.json als eingeplant abgehakt')
 
 
 if __name__ == '__main__':
