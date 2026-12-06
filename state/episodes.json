@@ -3,6 +3,65 @@
  "videos": [
   {
    "datum": "2026-12-06",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-06-abend-ich-will-da-heute-nicht-hin",
+   "slug": "ich-will-da-heute-nicht-hin",
+   "titel": "Ich will da heute nicht hin.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 2",
+   "thema": "Das Bauchweh sagt nur „Schule“; darunter hängt ein ganzer Tag. Die Angst wohnt in einer Sekunde am Schultor (Papa lässt die Hand los); kleiner Schritt: ein Zeichen (zweimal Hand drücken = „Um zwölf steh ich wieder da“).",
+   "reihe": "Angst, überhaupt in die Schule zu gehen",
+   "angst": "Angst, überhaupt in die Schule zu gehen",
+   "zeile": 2,
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich will da heute nicht hin. Mir ist jetzt schon schlecht.",
+   "kind": "Anton, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn du diesen Satz von zu Hause kennst.",
+   "hooks": {
+    "a": "„Ich will da heute nicht hin.“"
+   },
+   "dauer": {
+    "a": 80.53
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/PvCs0YFeNsYwRlXlXtrM",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.100 Credits). Lauf startete 16:58 Wiener Zeit, als Abendlauf geführt.",
+   "fertig_am": "2026-12-06 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-07 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/hxIMA9nF58.mp4",
+    "antwort": [
+     {
+      "postId": "cmxc1peu802unpc07z7j4abuk",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxc1peut02uopc07r2voijp5",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxc1pevc02uppc07xd39qe1j",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxc1pevx02uqpc07hk6youtg",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
    "slot": "morgen",
    "ordner": "episodes/2026-12-06-morgen-ueber-den-kasten-spring-ich-nicht",
    "slug": "ueber-den-kasten-spring-ich-nicht",

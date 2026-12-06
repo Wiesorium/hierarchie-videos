@@ -1,0 +1,1009 @@
+{
+ "slug": "ich-will-da-heute-nicht-hin",
+ "title": "Ich will da heute nicht hin.",
+ "cta": "folgen",
+ "hero": "anton0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich will da heute nicht hin.“",
+   "card": [
+    "Montag früh.",
+    "*Schuhe schon an.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Anton im Flur. Er ist acht. Montag, kurz vor halb acht, die Schuhe sind schon an. „Mir ist jetzt schon schlecht.“ Warum, weiß er selbst nicht. Merk dir das. Das wird gleich wichtig.",
+  "block1": "Papa nimmt sich eine Minute. Das Bauchweh ist echt. Aber es sagt nur ein Wort: Schule. Und Schule ist ein großes Wort. Darunter hängt ein ganzer Tag: der Weg, das Schultor, die Klasse, die Pause.",
+  "rehook1": "Klingt, als wär der ganze Tag schwer. Ist er aber nicht.",
+  "block2": "Papa fragt nach unten. „Spul den Tag mal ab. Wo zwickt es am meisten? Beim Weg?“ „Nein.“ „In der Klasse?“ „Geht schon.“ „Am Tor?“ Anton nickt. „Da lässt du meine Hand los.“ Da wohnt die Angst. Nicht in der ganzen Schule. In einer Sekunde am Tor. Das wusste Anton vorher selbst nicht.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Für eine Sekunde braucht es keinen großen Plan. Nur einen kleinen. Papa und Anton erfinden ein Zeichen: zweimal Hand drücken heißt: Um zwölf steh ich wieder da. Am Tor drückt Anton zweimal. Papa drückt zurück. Anton geht rein. Der Bauch zwickt noch ein bisschen. Aber jetzt weiß er, wo.",
+  "closing": "Wo im Tag zwickt es bei deinem Kind am meisten?",
+  "cta": "Folg mir, wenn du diesen Satz von zu Hause kennst."
+ },
+ "question": [
+  "Wo im Tag zwickt es",
+  "bei deinem Kind am meisten?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn du diesen Satz",
+   "von zu Hause kennst"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "f_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 150,
+     "y": 1120,
+     "w": 150,
+     "h": 150,
+     "pane": "#FBE3B8",
+     "keep": true,
+     "out": "Für eine Sekunde"
+    },
+    {
+     "id": "f_sonne",
+     "type": "icon",
+     "kind": "sun",
+     "x": 178,
+     "y": 1092,
+     "size": 46,
+     "out": "Für eine Sekunde",
+     "z": 0.5,
+     "keep": true
+    },
+    {
+     "id": "f_tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 940,
+     "w": 200,
+     "h": 400,
+     "color": "#A9C4DE",
+     "keep": true,
+     "out": "Für eine Sekunde"
+    },
+    {
+     "id": "f_rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 520,
+     "w": 110,
+     "h": 140,
+     "color": "#F7B9A0",
+     "z": 3.6,
+     "keep": true,
+     "out": "Für eine Sekunde"
+    },
+    {
+     "id": "anton0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "Für eine Sekunde",
+     "talk": [
+      [
+       "@-2.0",
+       "@-0.2"
+      ],
+      [
+       "Mir ist jetzt",
+       "end:schon schlecht"
+      ],
+      [
+       "Nein",
+       "end:Nein"
+      ],
+      [
+       "Geht schon",
+       "end:Geht schon"
+      ],
+      [
+       "Da lässt du",
+       "end:Hand los"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Mir ist jetzt",
+       "mood": "sad"
+      },
+      {
+       "at": "weiß er selbst",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa nimmt sich",
+       "mood": "neutral"
+      },
+      {
+       "at": "Beim Weg",
+       "mood": "open"
+      },
+      {
+       "at": "Anton nickt",
+       "mood": "sad"
+      },
+      {
+       "at": "Das wusste Anton",
+       "mood": "wow"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Anton nickt",
+       "kind": "think",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "f_schuhe",
+     "type": "icon",
+     "kind": "shoes",
+     "x": 300,
+     "y": 1460,
+     "size": 92,
+     "out": "Für eine Sekunde",
+     "color": "#F2A5A5",
+     "z": 3.5,
+     "keep": true
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 800,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "Für eine Sekunde",
+     "moods": [
+      {
+       "at": "Mir ist jetzt",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa nimmt sich",
+       "mood": "smile"
+      },
+      {
+       "at": "Da lässt du",
+       "mood": "open"
+      },
+      {
+       "at": "Das wusste Anton",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Spul den Tag",
+       "end:Beim Weg"
+      ],
+      [
+       "In der Klasse",
+       "end:In der Klasse"
+      ],
+      [
+       "Am Tor",
+       "end:Am Tor"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa fragt nach unten",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 220,
+     "y": 1075,
+     "size": 80,
+     "in": "always",
+     "out": "Papa nimmt",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Ich will da *heute* nicht hin.",
+     "x": 500,
+     "y": 1030,
+     "maxW": 330,
+     "size": 40,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_anton",
+     "type": "tag",
+     "text": "Anton, acht",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Er ist acht",
+     "out": "Montag kurz"
+    },
+    {
+     "id": "t_zeit",
+     "type": "tag",
+     "text": "Montag, *halb acht*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Montag kurz",
+     "out": "Mir ist jetzt"
+    },
+    {
+     "id": "uhr",
+     "type": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 700,
+     "size": 90,
+     "in": "Montag kurz",
+     "out": "Mir ist jetzt"
+    },
+    {
+     "id": "b_schlecht",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Mir ist jetzt schon *schlecht*.",
+     "x": 500,
+     "y": 1030,
+     "maxW": 330,
+     "size": 40,
+     "in": "Mir ist jetzt",
+     "out": "weiß er selbst"
+    },
+    {
+     "id": "t_warum",
+     "type": "tag",
+     "text": "Warum? *Weiß er selbst nicht.*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "weiß er selbst",
+     "out": "Papa nimmt"
+    },
+    {
+     "id": "st_merk",
+     "type": "stamp",
+     "text": "Merk dir das.",
+     "x": 540,
+     "y": 760,
+     "rot": -0.06,
+     "size": 54,
+     "in": "Merk dir das",
+     "out": "Papa nimmt"
+    }
+   ]
+  },
+  {
+   "at": "Papa nimmt sich",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_echt",
+     "type": "tag",
+     "text": "Das Bauchweh ist *echt*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Das Bauchweh",
+     "out": "Aber es sagt"
+    },
+    {
+     "id": "bauch",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 300,
+     "y": 1330,
+     "size": 56,
+     "in": "Das Bauchweh",
+     "out": "Klingt als"
+    },
+    {
+     "id": "n_schule",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 360,
+     "h": 100,
+     "label": "Schule",
+     "size": 46,
+     "color": "idea",
+     "in": "Wort Schule",
+     "states": [
+      {
+       "at": "Wort Schule",
+       "state": "glow"
+      },
+      {
+       "at": "großes Wort",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Darunter hängt",
+       "state": "red"
+      },
+      {
+       "at": "Da wohnt die",
+       "state": "normal"
+      },
+      {
+       "at": "jetzt weiß er",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end",
+     "icon": "house"
+    },
+    {
+     "id": "w_top",
+     "type": "icon",
+     "kind": "rain",
+     "x": 700,
+     "y": 470,
+     "size": 70,
+     "in": "großes Wort",
+     "out": "end",
+     "color": "#B7B3C8",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Da wohnt die",
+       "x": 520,
+       "y": 795,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "m_weg",
+     "type": "node",
+     "x": 160,
+     "y": 680,
+     "w": 220,
+     "h": 84,
+     "label": "Weg",
+     "size": 36,
+     "color": "people",
+     "in": "der Weg",
+     "states": [
+      {
+       "at": "der Weg",
+       "state": "glow"
+      },
+      {
+       "at": "das Schultor",
+       "state": "normal"
+      },
+      {
+       "at": "Beim Weg",
+       "state": "glow"
+      },
+      {
+       "at": "Nein",
+       "state": "check"
+      },
+      {
+       "at": "jetzt weiß er",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_weg",
+     "type": "link",
+     "from": "n_schule",
+     "to": "m_weg",
+     "style": "line",
+     "in": "der Weg",
+     "keep": true
+    },
+    {
+     "id": "m_tor",
+     "type": "node",
+     "x": 400,
+     "y": 680,
+     "w": 220,
+     "h": 84,
+     "label": "Schultor",
+     "size": 36,
+     "color": "people",
+     "in": "das Schultor",
+     "states": [
+      {
+       "at": "das Schultor",
+       "state": "glow"
+      },
+      {
+       "at": "die Klasse",
+       "state": "normal"
+      },
+      {
+       "at": "Am Tor",
+       "state": "glow"
+      },
+      {
+       "at": "Da lässt du",
+       "state": "red+glow"
+      },
+      {
+       "at": "So Jetzt",
+       "state": "red"
+      },
+      {
+       "at": "Papa drückt zurück",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_tor",
+     "type": "link",
+     "from": "n_schule",
+     "to": "m_tor",
+     "style": "line",
+     "in": "das Schultor",
+     "keep": true
+    },
+    {
+     "id": "m_klasse",
+     "type": "node",
+     "x": 680,
+     "y": 680,
+     "w": 220,
+     "h": 84,
+     "label": "Klasse",
+     "size": 36,
+     "color": "people",
+     "in": "die Klasse",
+     "states": [
+      {
+       "at": "die Klasse",
+       "state": "glow"
+      },
+      {
+       "at": "die Pause",
+       "state": "normal"
+      },
+      {
+       "at": "In der Klasse",
+       "state": "glow"
+      },
+      {
+       "at": "Geht schon",
+       "state": "check"
+      },
+      {
+       "at": "jetzt weiß er",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_klasse",
+     "type": "link",
+     "from": "n_schule",
+     "to": "m_klasse",
+     "style": "line",
+     "in": "die Klasse",
+     "keep": true
+    },
+    {
+     "id": "m_pause",
+     "type": "node",
+     "x": 920,
+     "y": 680,
+     "w": 220,
+     "h": 84,
+     "label": "Pause",
+     "size": 36,
+     "color": "people",
+     "in": "die Pause",
+     "states": [
+      {
+       "at": "die Pause",
+       "state": "glow"
+      },
+      {
+       "at": "Klingt als",
+       "state": "normal"
+      },
+      {
+       "at": "Nicht in der ganzen",
+       "state": "check"
+      },
+      {
+       "at": "jetzt weiß er",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_pause",
+     "type": "link",
+     "from": "n_schule",
+     "to": "m_pause",
+     "style": "line",
+     "in": "die Pause",
+     "keep": true
+    },
+    {
+     "id": "t_tag",
+     "type": "tag",
+     "text": "ein ganzer *Tag*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Darunter hängt",
+     "out": "Klingt als"
+    }
+   ]
+  },
+  {
+   "at": "Klingt als",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_klingt",
+     "type": "tag",
+     "text": "der *ganze* Tag schwer?",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Klingt als",
+     "out": "Ist er aber"
+    },
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "Ist er *nicht*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ist er aber",
+     "out": "Papa fragt"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt nach unten",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Wo zwickt es? Beim *Weg*?",
+     "x": 560,
+     "y": 975,
+     "maxW": 320,
+     "size": 40,
+     "in": "Spul den Tag",
+     "out": "Nein"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Nein.",
+     "x": 420,
+     "y": 1062,
+     "maxW": 160,
+     "size": 40,
+     "in": "Nein",
+     "out": "In der Klasse"
+    },
+    {
+     "id": "q2",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "In der *Klasse*?",
+     "x": 560,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "In der Klasse",
+     "out": "Geht schon"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Geht schon.",
+     "x": 420,
+     "y": 1062,
+     "maxW": 220,
+     "size": 40,
+     "in": "Geht schon",
+     "out": "Am Tor"
+    },
+    {
+     "id": "q3",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Am *Tor*?",
+     "x": 580,
+     "y": 975,
+     "maxW": 200,
+     "size": 40,
+     "in": "Am Tor",
+     "out": "Anton nickt"
+    },
+    {
+     "id": "a3",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Da lässt du meine *Hand* los.",
+     "x": 470,
+     "y": 1062,
+     "maxW": 340,
+     "size": 40,
+     "in": "Da lässt du",
+     "out": "Da wohnt die"
+    },
+    {
+     "id": "u_hand",
+     "type": "node",
+     "x": 400,
+     "y": 840,
+     "w": 250,
+     "h": 96,
+     "label": "Hand loslassen",
+     "size": 32,
+     "color": "kids",
+     "in": "Da lässt du",
+     "states": [
+      {
+       "at": "Da lässt du",
+       "state": "red+glow"
+      },
+      {
+       "at": "So Jetzt",
+       "state": "red"
+      },
+      {
+       "at": "Papa drückt zurück",
+       "state": "gold+check"
+      }
+     ],
+     "sub": "eine Sekunde",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_hand",
+     "type": "link",
+     "from": "m_tor",
+     "to": "u_hand",
+     "style": "dashed",
+     "in": "Da lässt du",
+     "keep": true
+    },
+    {
+     "id": "t_wohnt",
+     "type": "tag",
+     "text": "Da wohnt die *Angst*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Da wohnt die",
+     "out": "In einer Sekunde"
+    },
+    {
+     "id": "t_sek",
+     "type": "tag",
+     "text": "nur *eine Sekunde*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "In einer Sekunde",
+     "out": "Das wusste Anton"
+    },
+    {
+     "id": "t_wusste",
+     "type": "tag",
+     "text": "wusste er *selbst nicht*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Das wusste Anton",
+     "out": "So Jetzt"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "Jetzt der *wichtige* Teil",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "So Jetzt",
+     "out": "Für eine Sekunde"
+    }
+   ]
+  },
+  {
+   "at": "Für eine Sekunde",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "s_tor",
+     "type": "prop",
+     "kind": "door",
+     "x": 890,
+     "w": 220,
+     "h": 400,
+     "color": "#E58E8E",
+     "text": "Schule",
+     "size": 36,
+     "enter": "fade"
+    },
+    {
+     "id": "papa5",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 180,
+     "look": "right",
+     "mood": "smile",
+     "enter": "fade",
+     "gestures": [
+      {
+       "at": "Papa drückt zurück",
+       "kind": "wave",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Anton geht rein",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "anton5",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 380,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "zweimal Hand",
+       "mood": "open"
+      },
+      {
+       "at": "Papa drückt zurück",
+       "mood": "smile"
+      },
+      {
+       "at": "Der Bauch zwickt",
+       "mood": "neutral"
+      },
+      {
+       "at": "jetzt weiß er",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Anton geht rein",
+       "x": 760,
+       "dur": 1.4
+      }
+     ],
+     "hop": "jetzt weiß er"
+    },
+    {
+     "id": "t_plan",
+     "type": "tag",
+     "text": "kein großer Plan. *Ein kleiner.*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "keinen großen",
+     "out": "Papa und Anton"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 285,
+     "y": 1330,
+     "size": 58,
+     "in": "zweimal Hand",
+     "out": "Anton geht rein",
+     "beat": true,
+     "bpm": 96
+    },
+    {
+     "id": "c_zeichen",
+     "type": "card",
+     "x": 540,
+     "y": 960,
+     "lines": [
+      "zweimal drücken =",
+      "*Um zwölf bin ich da.*"
+     ],
+     "size": 44,
+     "in": "zweimal Hand",
+     "out": "Am Tor drückt"
+    },
+    {
+     "id": "u_zeichen",
+     "type": "node",
+     "x": 680,
+     "y": 840,
+     "w": 250,
+     "h": 96,
+     "label": "zweimal drücken",
+     "size": 32,
+     "color": "fresh",
+     "in": "zweimal Hand",
+     "states": [
+      {
+       "at": "zweimal Hand",
+       "state": "glow"
+      },
+      {
+       "at": "Papa drückt zurück",
+       "state": "gold+check"
+      }
+     ],
+     "sub": "Papa kommt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_zeichen",
+     "type": "link",
+     "from": "u_hand",
+     "to": "u_zeichen",
+     "style": "gold",
+     "in": "zweimal Hand",
+     "keep": true
+    },
+    {
+     "id": "t_zurueck",
+     "type": "tag",
+     "text": "Papa drückt *zurück*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Papa drückt zurück",
+     "out": "Der Bauch zwickt"
+    },
+    {
+     "id": "t_zwickt",
+     "type": "tag",
+     "text": "zwickt noch *ein bisschen*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Der Bauch zwickt",
+     "out": "Aber jetzt weiß"
+    },
+    {
+     "id": "t_wo",
+     "type": "tag",
+     "text": "Jetzt weiß er, *wo*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Aber jetzt weiß"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Wort Schule",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "das Schultor",
+   "x": 400,
+   "y": 680
+  },
+  {
+   "at": "Geht schon",
+   "x": 680,
+   "y": 680
+  },
+  {
+   "at": "Da lässt du",
+   "x": 400,
+   "y": 840
+  },
+  {
+   "at": "Da wohnt die",
+   "x": 520,
+   "y": 795
+  },
+  {
+   "at": "zweimal Hand",
+   "x": 285,
+   "y": 1330
+  },
+  {
+   "at": "Papa drückt zurück",
+   "x": 680,
+   "y": 840
+  },
+  {
+   "at": "jetzt weiß er",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}

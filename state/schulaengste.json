@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-06 16:24",
+  "eingelesen": "2026-12-06 16:58",
   "statusspalte": "O"
  },
  "winkel": [
@@ -18,16 +18,18 @@
  "aengste": [
   {
    "angst": "Angst, überhaupt in die Schule zu gehen",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Anton, acht, 2. Klasse Volksschule; Papa Stefan (bringt ihn jeden Morgen zur Schule), Mama Katrin, Schwester Emma (4); Lehrerin Frau Huber; Banknachbar Max (Fußball), Sara aus der Klasse; blonde kurze Haare, mintgrünes Shirt, blaue Hose; Papa senffarbener Pulli, Mama lange braune Haare, rosa Pulli; Frau Huber Brille, Pferdeschwanz, türkise Jacke; Orte: Flur zu Hause am Morgen, rotes Schultor, Klassenzimmer, Garderobe",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich will da heute nicht hin. Mir ist jetzt schon schlecht.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-ich-will-da-heute-nicht-hin",
+     "titel": "Ich will da heute nicht hin.",
+     "online": "2026-12-07 09:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-06"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",
