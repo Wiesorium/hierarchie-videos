@@ -119,10 +119,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max kapiert alles schneller – und muss nie lernen.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-max-kapiert-alles-schneller",
+     "titel": "Max kapiert alles schneller – und muss nie lernen.",
+     "online": "2026-12-09 12:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-06"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",

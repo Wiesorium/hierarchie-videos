@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-06",
    "slot": "abend",
+   "ordner": "episodes/2026-12-06-abend-max-kapiert-alles-schneller",
+   "slug": "max-kapiert-alles-schneller",
+   "titel": "Max kapiert alles schneller – und muss nie lernen.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 7",
+   "thema": "Nora vergleicht ihr Unten (üben, radieren) mit dem Oben von Max (schnell kapiert). Max hat gelernt – beim Pizza-Vierteln in der Pizzeria seines Onkels, nur nicht am Schreibtisch. Noras Unten für Viertel liegt woanders: beim Klavier (Viertelnoten).",
+   "reihe": "Angst, etwas nicht sofort zu verstehen",
+   "angst": "Angst, etwas nicht sofort zu verstehen",
+   "zeile": 7,
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max kapiert alles schneller – und muss nie lernen.",
+   "kind": "Nora, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: was passiert, wenn beim Vergleichen alle etwas anderes haben als Nora. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max kapiert alles schneller – und muss nie lernen.“"
+   },
+   "dauer": {
+    "a": 91.5
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/gtAasWJJsLGDeD2Oh3wC",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf: erste vier von sieben Videos der Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.400 Credits).",
+   "fertig_am": "2026-12-06 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-09 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/mj7JAPS5B0.mp4",
+    "antwort": [
+     {
+      "postId": "cmxc7nlaw05bqr107jf3qikcm",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxc7nlb905brr107odaj6tk6",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxc7nlbk05bsr107nb7z9lnf",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxc7nlbx05btr107hzwb0un4",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "abend",
    "ordner": "episodes/2026-12-06-abend-ich-les-es-dreimal-und-checks-trotzdem-nicht",
    "slug": "ich-les-es-dreimal-und-checks-trotzdem-nicht",
    "titel": "Ich les es dreimal und check’s trotzdem nicht.",
