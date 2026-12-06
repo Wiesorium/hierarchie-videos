@@ -129,10 +129,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Beim Vergleichen merken alle, dass ich was ganz anderes rausgekriegt hab.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-beim-vergleichen-merken-alle",
+     "titel": "Beim Vergleichen merken alle, dass ich was ganz anderes rausgekriegt hab.",
+     "online": "2026-12-11 12:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-06"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

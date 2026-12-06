@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-06",
    "slot": "abend",
+   "ordner": "episodes/2026-12-06-abend-beim-vergleichen-merken-alle",
+   "slug": "beim-vergleichen-merken-alle",
+   "titel": "Beim Vergleichen merken alle, dass ich was ganz anderes rausgekriegt hab.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 7",
+   "thema": "Ein anderes Ergebnis steht nur oben; darunter liegt ein Weg aus Schritten. Rechnen und Seiten waren richtig, Nora hat die Fläche statt dem Umfang gerechnet: richtige Antwort auf eine andere Frage, ein Abbieger, kein Absturz. Schritt: Frage zuerst unterstreichen, beim Vergleichen „Wo bin ich abgebogen?“.",
+   "reihe": "Angst, etwas nicht sofort zu verstehen",
+   "angst": "Angst, etwas nicht sofort zu verstehen",
+   "zeile": 7,
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Beim Vergleichen merken alle, dass ich was ganz anderes rausgekriegt hab.",
+   "kind": "Nora, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind beim Vergleichen rot wird.",
+   "hooks": {
+    "a": "„Beim Vergleichen merken alle, dass ich was ganz anderes rausgekriegt hab.“"
+   },
+   "dauer": {
+    "a": 92.17
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/gtAasWJJsLGDeD2Oh3wC",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf: erste vier von sieben Videos der Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.400 Credits).",
+   "fertig_am": "2026-12-06 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-11 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/jE2p9s3l3H.mp4",
+    "antwort": [
+     {
+      "postId": "cmxc7nsox05bvr107jy9ito27",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxc7nspb05bwr107gg2ibzxg",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxc7nspk05bxr107gtcnkro4",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxc7nspu05byr107qjwzffz0",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "abend",
    "ordner": "episodes/2026-12-06-abend-max-kapiert-alles-schneller",
    "slug": "max-kapiert-alles-schneller",
    "titel": "Max kapiert alles schneller – und muss nie lernen.",
