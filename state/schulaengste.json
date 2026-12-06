@@ -44,10 +44,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Was, wenn heute wieder jemand gemein zu mir ist?",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-was-wenn-heute-wieder-jemand-gemein-ist",
+     "titel": "Was, wenn heute wieder jemand gemein zu mir ist?",
+     "online": "2026-12-11 09:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-06"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

@@ -1,0 +1,1099 @@
+{
+ "slug": "was-wenn-heute-wieder-jemand-gemein-ist",
+ "title": "Was, wenn heute wieder jemand gemein zu mir ist?",
+ "cta": "teilen",
+ "hero": "anton0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Was, wenn heute wieder jemand gemein zu mir ist?“",
+   "card": [
+    "Wer genau?",
+    "*Und wo?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das fragt Anton beim Frühstück. Er ist acht. Letzte Woche hat in der Garderobe einer „Baby“ zu ihm gesagt. Seitdem steht für Anton fest: In der Schule sind alle gemein.",
+  "block1": "Schau dir das als Knoten an. Oben steht jetzt: alle. Das ist ein riesiges Wort. Gegen alle kann niemand etwas tun. Kein Kind, keine Lehrerin. Darunter hängt aber eine ganze Klasse: Max, Sara, Jonas und noch zwanzig andere.",
+  "rehook1": "Ich zeig dir, wie das konkret aussieht.",
+  "block2": "Papa fragt nach unten. „Wer war gemein?“ „Einer aus der Dritten.“ „Wo?“ „In der Garderobe. Nach dem Turnen.“ „Und Max?“ „Max leiht mir seinen Spitzer.“ „Und Sara?“ „Die lacht über meine Witze.“ Aus alle wird: einer. An einem Ort. Zu einer Zeit.",
+  "rehook2": "Schau, was passiert, wenn ich nur eine Sache ändere.",
+  "block3": "Anton sagt Frau Huber nicht: Alle sind gemein. Er sagt: In der Garderobe, nach dem Turnen. Damit kann sie etwas tun. Ab jetzt schaut sie nach dem Turnen in die Garderobe. Und wenn es nicht aufhört: Das ist nichts Kleines. Holt euch Hilfe, bei der Lehrerin oder der Schulpsychologie.",
+  "closing": "Sagt dein Kind auch manchmal „alle“, wenn es einer war?",
+  "cta": "Schick das jemandem, dessen Kind gerade sagt: Alle sind gemein."
+ },
+ "question": [
+  "Sagt dein Kind auch manchmal",
+  "„alle“, wenn es einer war?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an jemanden, dessen Kind",
+   "„alle sind gemein“ sagt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "k0_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "pane": "#FBE3B8"
+    },
+    {
+     "id": "k0_sonne",
+     "type": "icon",
+     "kind": "sun",
+     "x": 148,
+     "y": 1122,
+     "size": 44,
+     "z": 0.5
+    },
+    {
+     "id": "k0_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 590,
+     "w": 560,
+     "h": 180,
+     "z": 3.5
+    },
+    {
+     "id": "k0_tasse",
+     "type": "prop",
+     "kind": "cup",
+     "x": 470,
+     "y": 1298,
+     "w": 56,
+     "h": 64,
+     "z": 3.6,
+     "steam": true
+    },
+    {
+     "id": "k0_teller",
+     "type": "prop",
+     "kind": "plate",
+     "x": 720,
+     "y": 1298,
+     "w": 130,
+     "z": 3.6
+    },
+    {
+     "id": "anton0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 270,
+     "look": "right",
+     "mood": "worried",
+     "talk": [
+      [
+       "@-2.6",
+       "@-0.2"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Er ist acht",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 900,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Das fragt Anton",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1085,
+     "size": 80,
+     "in": "always",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Was, wenn heute wieder jemand *gemein* zu mir ist?",
+     "x": 480,
+     "y": 1010,
+     "maxW": 320,
+     "size": 38,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_anton",
+     "type": "tag",
+     "text": "Anton, acht",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Er ist acht"
+    }
+   ]
+  },
+  {
+   "at": "Letzte Woche",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "g_bank",
+     "type": "prop",
+     "kind": "bench",
+     "x": 540,
+     "w": 420,
+     "h": 150,
+     "enter": "fade"
+    },
+    {
+     "id": "g_schal1",
+     "type": "icon",
+     "kind": "scarf",
+     "x": 400,
+     "y": 1010,
+     "size": 120,
+     "color": "#9FB8D9",
+     "stripe": "#F7D774",
+     "hang": true,
+     "enter": "fade"
+    },
+    {
+     "id": "g_schal2",
+     "type": "icon",
+     "kind": "scarf",
+     "x": 680,
+     "y": 1010,
+     "size": 120,
+     "color": "#F5A3A3",
+     "stripe": "#FFF6D6",
+     "hang": true,
+     "enter": "fade"
+    },
+    {
+     "id": "t_garderobe",
+     "type": "tag",
+     "text": "Garderobe",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Letzte Woche"
+    },
+    {
+     "id": "anton1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 300,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "Baby",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "id": "dritter1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "shirt": "#B7B3C8",
+     "pants": "#5B6E9C",
+     "scale": 1.1,
+     "x": 800,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "talk": [
+      [
+       "Baby",
+       "end:Baby"
+      ]
+     ]
+    },
+    {
+     "id": "b_baby",
+     "type": "bubble",
+     "from": "dritter1",
+     "text": "„Baby!“",
+     "x": 640,
+     "y": 1030,
+     "maxW": 200,
+     "size": 44,
+     "in": "Baby",
+     "out": "Seitdem"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 300,
+     "y": 1080,
+     "size": 76,
+     "in": "Seitdem steht",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "st_alle",
+     "type": "stamp",
+     "text": "alle gemein",
+     "x": 540,
+     "y": 760,
+     "rot": -0.08,
+     "size": 60,
+     "in": "alle gemein"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "k2_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "pane": "#FBE3B8",
+     "keep": true,
+     "out": "Anton sagt Frau",
+     "enter": "fade"
+    },
+    {
+     "id": "k2_sonne",
+     "type": "icon",
+     "kind": "sun",
+     "x": 148,
+     "y": 1122,
+     "size": 44,
+     "out": "Anton sagt Frau",
+     "z": 0.5,
+     "keep": true,
+     "enter": "fade"
+    },
+    {
+     "id": "k2_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 590,
+     "w": 560,
+     "h": 180,
+     "z": 3.5,
+     "keep": true,
+     "out": "Anton sagt Frau",
+     "enter": "fade"
+    },
+    {
+     "id": "k2_tasse",
+     "type": "prop",
+     "kind": "cup",
+     "x": 470,
+     "y": 1298,
+     "w": 56,
+     "h": 64,
+     "z": 3.6,
+     "steam": true,
+     "keep": true,
+     "out": "Anton sagt Frau",
+     "enter": "fade"
+    },
+    {
+     "id": "k2_teller",
+     "type": "prop",
+     "kind": "plate",
+     "x": 720,
+     "y": 1298,
+     "w": 130,
+     "z": 3.6,
+     "keep": true,
+     "out": "Anton sagt Frau",
+     "enter": "fade"
+    },
+    {
+     "id": "anton2",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 270,
+     "look": "right",
+     "mood": "sad",
+     "enter": "fade",
+     "keep": true,
+     "out": "Anton sagt Frau",
+     "talk": [
+      [
+       "Einer aus",
+       "end:der Dritten"
+      ],
+      [
+       "In der Garderobe",
+       "end:dem Turnen"
+      ],
+      [
+       "Max leiht",
+       "end:seinen Spitzer"
+      ],
+      [
+       "Die lacht",
+       "end:meine Witze"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Papa fragt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Max leiht",
+       "mood": "smile"
+      },
+      {
+       "at": "Die lacht",
+       "mood": "laugh"
+      },
+      {
+       "at": "Aus alle wird",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "id": "papa2",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 900,
+     "look": "left",
+     "mood": "worried",
+     "enter": "fade",
+     "keep": true,
+     "out": "Anton sagt Frau",
+     "talk": [
+      [
+       "Wer war",
+       "end:war gemein"
+      ],
+      [
+       "Wo",
+       "end:Wo"
+      ],
+      [
+       "Und Max",
+       "end:Und Max"
+      ],
+      [
+       "Und Sara",
+       "end:Und Sara"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa fragt nach unten",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Papa fragt",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "n_alle",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 340,
+     "h": 100,
+     "label": "alle",
+     "size": 48,
+     "color": "kids",
+     "in": "Oben steht jetzt",
+     "states": [
+      {
+       "at": "Oben steht jetzt",
+       "state": "glow"
+      },
+      {
+       "at": "riesiges Wort",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Darunter hängt",
+       "state": "red"
+      },
+      {
+       "at": "Aus alle wird",
+       "state": "dim"
+      }
+     ],
+     "sub": "sind gemein",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "w_alle",
+     "type": "icon",
+     "kind": "rain",
+     "x": 700,
+     "y": 470,
+     "size": 70,
+     "in": "riesiges Wort",
+     "out": "end",
+     "color": "#B7B3C8",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Aus alle wird",
+       "x": 720,
+       "y": 815,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "t_riesig",
+     "type": "tag",
+     "text": "ein *riesiges* Wort",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "riesiges Wort",
+     "out": "Gegen alle"
+    },
+    {
+     "id": "t_niemand",
+     "type": "tag",
+     "text": "Da kann *niemand* etwas tun.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Gegen alle",
+     "out": "Darunter hängt"
+    },
+    {
+     "id": "k_max",
+     "type": "node",
+     "x": 160,
+     "y": 690,
+     "w": 200,
+     "h": 84,
+     "label": "Max",
+     "size": 36,
+     "color": "people",
+     "in": "Max Sara",
+     "states": [
+      {
+       "at": "Max leiht",
+       "state": "glow"
+      },
+      {
+       "at": "seinen Spitzer",
+       "state": "check"
+      },
+      {
+       "at": "Aus alle wird",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_max",
+     "type": "link",
+     "from": "n_alle",
+     "to": "k_max",
+     "style": "line",
+     "in": "Max Sara",
+     "keep": true
+    },
+    {
+     "id": "k_sara",
+     "type": "node",
+     "x": 400,
+     "y": 690,
+     "w": 200,
+     "h": 84,
+     "label": "Sara",
+     "size": 36,
+     "color": "people",
+     "in": "Sara Jonas",
+     "states": [
+      {
+       "at": "Die lacht",
+       "state": "glow"
+      },
+      {
+       "at": "meine Witze",
+       "state": "check"
+      },
+      {
+       "at": "Aus alle wird",
+       "state": "gold+check"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_sara",
+     "type": "link",
+     "from": "n_alle",
+     "to": "k_sara",
+     "style": "line",
+     "in": "Sara Jonas",
+     "keep": true
+    },
+    {
+     "id": "k_jonas",
+     "type": "node",
+     "x": 680,
+     "y": 690,
+     "w": 200,
+     "h": 84,
+     "label": "Jonas",
+     "size": 36,
+     "color": "people",
+     "in": "Jonas und",
+     "states": [
+      {
+       "at": "Aus alle wird",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_jonas",
+     "type": "link",
+     "from": "n_alle",
+     "to": "k_jonas",
+     "style": "line",
+     "in": "Jonas und",
+     "keep": true
+    },
+    {
+     "id": "k_rest",
+     "type": "node",
+     "x": 920,
+     "y": 690,
+     "w": 200,
+     "h": 84,
+     "label": "+ zwanzig",
+     "size": 36,
+     "color": "people",
+     "in": "zwanzig andere",
+     "states": [
+      {
+       "at": "Aus alle wird",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_rest",
+     "type": "link",
+     "from": "n_alle",
+     "to": "k_rest",
+     "style": "line",
+     "in": "zwanzig andere",
+     "keep": true
+    },
+    {
+     "id": "t_klasse",
+     "type": "tag",
+     "text": "eine ganze *Klasse*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Darunter hängt",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_konkret",
+     "type": "tag",
+     "text": "ganz *konkret*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "Papa fragt"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt nach unten",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "papa2",
+     "text": "Wer war *gemein*?",
+     "x": 650,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "Wer war",
+     "out": "Einer aus"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "anton2",
+     "text": "Einer aus der *Dritten*.",
+     "x": 470,
+     "y": 1062,
+     "maxW": 320,
+     "size": 40,
+     "in": "Einer aus",
+     "out": "Wo"
+    },
+    {
+     "id": "q2",
+     "type": "bubble",
+     "from": "papa2",
+     "text": "*Wo?*",
+     "x": 680,
+     "y": 975,
+     "maxW": 160,
+     "size": 40,
+     "in": "Wo",
+     "out": "In der Garderobe"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "anton2",
+     "text": "In der *Garderobe*. Nach dem *Turnen*.",
+     "x": 480,
+     "y": 1062,
+     "maxW": 360,
+     "size": 40,
+     "in": "In der Garderobe",
+     "out": "Und Max"
+    },
+    {
+     "id": "n_einer",
+     "type": "node",
+     "x": 540,
+     "y": 862,
+     "w": 420,
+     "h": 100,
+     "label": "einer aus der Dritten",
+     "size": 32,
+     "color": "kids",
+     "in": "In der Garderobe",
+     "states": [
+      {
+       "at": "In der Garderobe",
+       "state": "glow"
+      },
+      {
+       "at": "Und Max",
+       "state": "normal"
+      },
+      {
+       "at": "Aus alle wird",
+       "state": "red+glow"
+      },
+      {
+       "at": "Schau was",
+       "state": "red"
+      },
+      {
+       "at": "Ab jetzt schaut",
+       "state": "gold"
+      }
+     ],
+     "sub": "Garderobe, nach dem Turnen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_einer",
+     "type": "link",
+     "from": "n_alle",
+     "to": "n_einer",
+     "style": "dashed",
+     "in": "In der Garderobe",
+     "keep": true
+    },
+    {
+     "id": "q3",
+     "type": "bubble",
+     "from": "papa2",
+     "text": "Und *Max*?",
+     "x": 680,
+     "y": 975,
+     "maxW": 220,
+     "size": 40,
+     "in": "Und Max",
+     "out": "Max leiht"
+    },
+    {
+     "id": "a3",
+     "type": "bubble",
+     "from": "anton2",
+     "text": "Max leiht mir seinen *Spitzer*.",
+     "x": 480,
+     "y": 1062,
+     "maxW": 340,
+     "size": 40,
+     "in": "Max leiht",
+     "out": "Und Sara"
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 160,
+     "y": 775,
+     "size": 54,
+     "in": "seinen Spitzer",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "q4",
+     "type": "bubble",
+     "from": "papa2",
+     "text": "Und *Sara*?",
+     "x": 680,
+     "y": 975,
+     "maxW": 220,
+     "size": 40,
+     "in": "Und Sara",
+     "out": "Die lacht"
+    },
+    {
+     "id": "a4",
+     "type": "bubble",
+     "from": "anton2",
+     "text": "Die lacht über meine *Witze*.",
+     "x": 480,
+     "y": 1062,
+     "maxW": 340,
+     "size": 40,
+     "in": "Die lacht",
+     "out": "Aus alle wird"
+    },
+    {
+     "id": "herzS",
+     "type": "icon",
+     "kind": "heart",
+     "x": 400,
+     "y": 775,
+     "size": 50,
+     "in": "meine Witze",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t_einer",
+     "type": "tag",
+     "text": "*einer*. Ein Ort. Eine Zeit.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Aus alle wird",
+     "out": "Schau was"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_aendern",
+     "type": "tag",
+     "text": "nur *ein Wort* ändern",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Schau was",
+     "out": "Anton sagt Frau"
+    }
+   ]
+  },
+  {
+   "at": "Anton sagt Frau",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "c_tisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 860,
+     "w": 320,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "c_heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 820,
+     "y": 1372,
+     "w": 110,
+     "h": 46,
+     "text": [
+      "Turnen"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "enter": "fade"
+    },
+    {
+     "id": "huber6",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "glasses": true,
+     "shirt": "#8FC9C0",
+     "pants": "#5B6E9C",
+     "x": 900,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "Er sagt",
+       "mood": "open"
+      },
+      {
+       "at": "Damit kann sie",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Ab jetzt schaut",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "anton6",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 320,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "talk": [
+      [
+       "Er sagt In",
+       "end:dem Turnen"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Damit kann sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Und wenn es",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "id": "t_alle6",
+     "type": "tag",
+     "text": "„alle sind gemein“",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Anton sagt Frau",
+     "out": "Er sagt"
+    },
+    {
+     "id": "x_alle6",
+     "type": "icon",
+     "kind": "cross",
+     "x": 760,
+     "y": 960,
+     "size": 60,
+     "in": "Anton sagt Frau",
+     "out": "Er sagt"
+    },
+    {
+     "id": "b_anton6",
+     "type": "bubble",
+     "from": "anton6",
+     "text": "In der *Garderobe*, nach dem *Turnen*.",
+     "x": 540,
+     "y": 1062,
+     "maxW": 360,
+     "size": 40,
+     "in": "Er sagt",
+     "out": "Damit kann sie"
+    },
+    {
+     "id": "t_tun",
+     "type": "tag",
+     "text": "Damit kann sie *etwas tun*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Damit kann sie",
+     "out": "Ab jetzt"
+    },
+    {
+     "id": "t_schaut",
+     "type": "tag",
+     "text": "Frau Huber schaut *nach*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ab jetzt schaut",
+     "out": "Und wenn es"
+    },
+    {
+     "id": "c_hilfe",
+     "type": "card",
+     "x": 500,
+     "y": 1000,
+     "lines": [
+      "*Hilfe holen:* Lehrerin",
+      "oder Schulpsychologie"
+     ],
+     "size": 40,
+     "in": "Holt euch Hilfe"
+    },
+    {
+     "id": "t_klein",
+     "type": "tag",
+     "text": "Das ist *nichts Kleines*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Und wenn es",
+     "out": "Holt euch Hilfe"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Oben steht jetzt",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "riesiges Wort",
+   "x": 700,
+   "y": 470
+  },
+  {
+   "at": "Max Sara",
+   "x": 160,
+   "y": 690
+  },
+  {
+   "at": "Einer aus der",
+   "x": 470,
+   "y": 1062
+  },
+  {
+   "at": "seinen Spitzer",
+   "x": 160,
+   "y": 775
+  },
+  {
+   "at": "meine Witze",
+   "x": 400,
+   "y": 775
+  },
+  {
+   "at": "Aus alle wird",
+   "x": 540,
+   "y": 862
+  },
+  {
+   "at": "Damit kann sie",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}
