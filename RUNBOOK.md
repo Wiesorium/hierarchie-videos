@@ -163,19 +163,20 @@ Zeichen mit zwei Hashtags, keine Links – das Zitat, eine Zeile Einsicht, die F
    Schlägt es fehl (z. B. 401/403, „CONNECT tunnel failed“ oder der Kalender ist nicht lesbar): höchstens einmal neu
    versuchen, dann nicht weiter probieren, sondern Martin sagen, was fehlt. Die Videos sind trotzdem fertig und abgehakt
    und gehen per `SendUserFile` an Martin; ein späterer Lauf kann sie nicht nachposten (MP3/MP4 liegen nur in diesem Lauf).
+4. **Gleich sichern:** nach jedem eingeplanten Video committen und pushen (Storyboard, Skript, tts.json, captions, words.json,
+   state – keine MP3/MP4), damit der Haken nicht verloren geht, falls der Lauf später abbricht:
+   `git add -A && git commit -m "Schulangst: <Angst> – Video <nr>: <Titel>" && git -c push.negotiate=true push origin main`.
 
-Nach allen Videos des Laufs:
+Nach allen Videos des Laufs (erst wenn alles gepusht ist):
 
-4. **Tabelle abhaken:** `python3 tools/schulaengste.py spalte --zeile <N>` gibt Zelle und Text; mit dem Sheets-Connector
+5. **Tabelle abhaken:** `python3 tools/schulaengste.py spalte --zeile <N>` gibt Zelle und Text; mit dem Sheets-Connector
    `update_values` in genau diese Zelle schreiben (Spalte „Videos (automatisch)“, z. B. „✓ 7/7 Videos · Lena · online
    7.12.–19.12.2026“). Sonst nichts in der Tabelle ändern. Ohne Sheets-Connector: überspringen und Martin sagen.
-5. Google Drive: die `captions.md` der Videos des Laufs in eine Datei in den Ordner „Hierarchie-Videos“
+6. Google Drive: die `captions.md` der Videos des Laufs in eine Datei in den Ordner „Hierarchie-Videos“
    (ID `1vuUTAMKfdyS9zqHCiM_xE3WyDc8lckOO`) hochladen (`mcp__Google_Drive__create_file`, `textContent`, Titel
    `<datum>-<morgen|abend>-<angst-slug>-captions`). Die Videos selbst passen nicht durch den Drive-Connector.
-6. Produktions-Doc: am Ende einen Abschnitt `## Fertig (automatisch): <Angst> – Videos <von>–<bis>` anfügen mit Datum, Figur,
+7. Produktions-Doc: am Ende einen Abschnitt `## Fertig (automatisch): <Angst> – Videos <von>–<bis>` anfügen mit Datum, Figur,
    je Video Winkel, Zitat, Titel, Rehooks und Sendetermin (Docs-Tool `update`, `insert` mit `{"kind": "root"}`, `"side": "end"`).
-7. Committen und pushen (Storyboards, Skripte, tts.json, captions, words.json, state – keine MP3/MP4):
-   `git add -A && git commit -m "Schulangst: <Angst> – Videos <von>–<bis>" && git -c push.negotiate=true push origin main`.
 8. `SendUserFile` mit den MP4s des Laufs (`display: "attach"`, `status: "proactive"`) und einer Zeile Kontext.
 9. Zum Schluss `SendUserMessage` an Martin, kurz und ohne Fachjargon: welche Angst (Rang, Zeile), welche Figur, je Video
    Winkel, Zitat, Titel und wann es erscheint; die Instagram-Caption des ersten Videos; wie weit der Kalender gefüllt ist
