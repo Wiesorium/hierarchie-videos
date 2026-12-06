@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-06",
    "slot": "abend",
+   "ordner": "episodes/2026-12-06-abend-was-wenn-die-lehrerin-wieder-schimpft",
+   "slug": "was-wenn-die-lehrerin-wieder-schimpft",
+   "titel": "Was, wenn die Lehrerin wieder mit mir schimpft?",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 2",
+   "thema": "Ein Schimpfer wegen des vergessenen Hefts liegt ganz oben bei „Frau Huber und ich“ („Sie mag mich nicht“) – falsch abgelegt. Er gehört zum Heft; bei Frau Huber und Anton liegen zwei schöne Sachen. Kleiner Schritt: Tasche mit Papa packen, Heft rein, Haken dran.",
+   "reihe": "Angst, überhaupt in die Schule zu gehen",
+   "angst": "Angst, überhaupt in die Schule zu gehen",
+   "zeile": 2,
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Was, wenn die Lehrerin wieder mit mir schimpft?",
+   "kind": "Anton, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "kommentieren",
+   "cta_text": "Schreib es mir in die Kommentare.",
+   "hooks": {
+    "a": "„Was, wenn die Lehrerin wieder mit mir schimpft?“"
+   },
+   "dauer": {
+    "a": 82.7
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/PvCs0YFeNsYwRlXlXtrM",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.100 Credits). Lauf startete 16:58 Wiener Zeit, als Abendlauf geführt.",
+   "fertig_am": "2026-12-06 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-13 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/i2ifcUaW8z.mp4",
+    "antwort": [
+     {
+      "postId": "cmxc1q29h02z6o607oyd3nrse",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxc1q29v02z7o607d9xlglda",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxc1q2ab02z8o607ioqs5hhb",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxc1q2ap02z9o607ikebv4t9",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "abend",
    "ordner": "episodes/2026-12-06-abend-was-wenn-heute-wieder-jemand-gemein-ist",
    "slug": "was-wenn-heute-wieder-jemand-gemein-ist",
    "titel": "Was, wenn heute wieder jemand gemein zu mir ist?",

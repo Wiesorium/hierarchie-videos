@@ -54,10 +54,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Was, wenn die Lehrerin wieder mit mir schimpft?",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-was-wenn-die-lehrerin-wieder-schimpft",
+     "titel": "Was, wenn die Lehrerin wieder mit mir schimpft?",
+     "online": "2026-12-13 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-06"
     },
     {
      "winkel": "Reaktion Mitschüler",

@@ -1,0 +1,1045 @@
+{
+ "slug": "was-wenn-die-lehrerin-wieder-schimpft",
+ "title": "Was, wenn die Lehrerin wieder mit mir schimpft?",
+ "cta": "kommentieren",
+ "hero": "anton0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Was, wenn die Lehrerin wieder mit mir schimpft?“",
+   "card": [
+    "Einmal geschimpft.",
+    "*Jeden Tag Angst.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das fragt Anton auf dem Schulweg. Er ist acht. Am Donnerstag hat Frau Huber mit ihm geschimpft. Das Hausübungsheft war wieder nicht dabei. Seitdem sitzt Anton jeden Morgen ganz still in seiner Bank.",
+  "block1": "Schau, wo Anton das abgelegt hat. Ganz oben steht: Frau Huber und ich. Und genau dort klebt jetzt: Sie mag mich nicht. Dabei gehört der Schimpfer nach unten, in eine kleine Schublade: das vergessene Heft. Geschimpft hat sie wegen dem Heft. Nicht wegen Anton.",
+  "rehook1": "Weißt du, wie ich das nenne?",
+  "block2": "Falsch abgelegt. Papa fragt nach unten. „Was macht Frau Huber sonst mit dir?“ „Sie hat mein Bild aufgehängt.“ „Und?“ „Ich darf die Blumen gießen.“ „Und wann schimpft sie?“ „Wenn das Heft fehlt.“ Oben bei Frau Huber und Anton liegen also zwei schöne Sachen. Der Schimpfer liegt bei einem Heft.",
+  "rehook2": "Ganz kurz noch das, dann kommt das Beste.",
+  "block3": "Für eine kleine Schublade reicht ein kleiner Schritt. Am Abend packt Anton die Tasche mit Papa. Heft rein, Haken dran. Am Montag legt er es Frau Huber auf den Tisch. Sie lächelt. „Na bitte, Anton.“ Ganz weg ist die Angst noch nicht. Aber sie liegt wieder dort, wo sie hingehört.",
+  "closing": "Was vergisst dein Kind am öftesten?",
+  "cta": "Schreib es mir in die Kommentare."
+ },
+ "question": [
+  "Was vergisst dein Kind",
+  "am öftesten?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Was vergisst",
+   "dein Kind am öftesten?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "w_baum",
+     "type": "prop",
+     "kind": "tree",
+     "x": 980,
+     "w": 200,
+     "h": 420
+    },
+    {
+     "id": "w_sonne",
+     "type": "icon",
+     "kind": "sun",
+     "x": 150,
+     "y": 640,
+     "size": 90
+    },
+    {
+     "id": "anton0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "talk": [
+      [
+       "@-2.4",
+       "@-0.2"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Er ist acht",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "id": "w_rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 250,
+     "w": 90,
+     "h": 118,
+     "color": "#F7B9A0",
+     "z": 2.9
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 760,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Das fragt Anton",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 230,
+     "y": 1080,
+     "size": 80,
+     "in": "always",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Was, wenn die Lehrerin wieder mit mir *schimpft*?",
+     "x": 500,
+     "y": 1010,
+     "maxW": 350,
+     "size": 38,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_anton",
+     "type": "tag",
+     "text": "Anton, acht",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Er ist acht"
+    }
+   ]
+  },
+  {
+   "at": "Am Donnerstag hat",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "c_tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 560,
+     "y": 700,
+     "w": 560,
+     "h": 260,
+     "text": [
+      "Hausübung"
+     ],
+     "size": 60,
+     "enter": "fade",
+     "out": "Schau wo"
+    },
+    {
+     "id": "c_bank",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 300,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa fragt nach unten"
+    },
+    {
+     "id": "anton1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 320,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa fragt nach unten",
+     "moods": [
+      {
+       "at": "mit ihm geschimpft",
+       "mood": "scared"
+      },
+      {
+       "at": "Seitdem sitzt",
+       "mood": "sad"
+      },
+      {
+       "at": "Nicht wegen Anton",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "id": "huber1",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "glasses": true,
+     "shirt": "#8FC9C0",
+     "pants": "#5B6E9C",
+     "x": 840,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Papa fragt nach unten",
+     "talk": [
+      [
+       "mit ihm geschimpft",
+       "end:nicht dabei"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "mit ihm geschimpft",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Seitdem sitzt",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "t_donn",
+     "type": "tag",
+     "text": "Donnerstag",
+     "x": 540,
+     "y": 530,
+     "color": "plum",
+     "in": "Am Donnerstag",
+     "out": "mit ihm geschimpft"
+    },
+    {
+     "id": "b_huber",
+     "type": "bubble",
+     "from": "huber1",
+     "text": "Schon wieder kein *Heft*?",
+     "x": 640,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "mit ihm geschimpft",
+     "out": "Seitdem sitzt"
+    },
+    {
+     "id": "x_heft",
+     "type": "icon",
+     "kind": "cross",
+     "x": 330,
+     "y": 1330,
+     "size": 60,
+     "in": "Hausübungsheft",
+     "out": "Seitdem sitzt"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 240,
+     "y": 1085,
+     "size": 70,
+     "in": "Seitdem sitzt",
+     "out": "Papa fragt nach unten",
+     "color": "#B7B3C8",
+     "keep": true
+    },
+    {
+     "id": "t_still",
+     "type": "tag",
+     "text": "jeden Morgen *ganz still*",
+     "x": 540,
+     "y": 530,
+     "color": "plum",
+     "in": "Seitdem sitzt",
+     "out": "Schau wo"
+    }
+   ]
+  },
+  {
+   "at": "Schau wo Anton",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 440,
+     "h": 100,
+     "label": "Frau Huber & ich",
+     "size": 40,
+     "color": "idea",
+     "in": "Ganz oben steht",
+     "states": [
+      {
+       "at": "Ganz oben steht",
+       "state": "glow"
+      },
+      {
+       "at": "Sie mag mich",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Geschimpft hat sie",
+       "state": "normal"
+      },
+      {
+       "at": "zwei schöne",
+       "state": "gold"
+      },
+      {
+       "at": "Für eine kleine",
+       "state": "normal"
+      },
+      {
+       "at": "Na bitte",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Aber sie liegt",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_mag",
+     "type": "tag",
+     "text": "Sie mag mich *nicht*.",
+     "x": 540,
+     "y": 612,
+     "color": "rose",
+     "in": "Sie mag mich",
+     "out": "Dabei gehört"
+    },
+    {
+     "id": "schimpfer",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 790,
+     "y": 500,
+     "size": 64,
+     "in": "Sie mag mich",
+     "out": "end",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Geschimpft hat sie",
+       "x": 960,
+       "y": 650,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "u_heft",
+     "type": "node",
+     "x": 860,
+     "y": 700,
+     "w": 290,
+     "h": 96,
+     "label": "Heft vergessen",
+     "size": 34,
+     "color": "kids",
+     "in": "das vergessene Heft",
+     "states": [
+      {
+       "at": "das vergessene Heft",
+       "state": "red+glow"
+      },
+      {
+       "at": "Nicht wegen Anton",
+       "state": "red"
+      },
+      {
+       "at": "Wenn das Heft",
+       "state": "red+glow"
+      },
+      {
+       "at": "Der Schimpfer liegt",
+       "state": "red"
+      },
+      {
+       "at": "Haken dran",
+       "state": "gold+check"
+      }
+     ],
+     "sub": "Donnerstag",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_heft",
+     "type": "link",
+     "from": "n_top",
+     "to": "u_heft",
+     "style": "dashed",
+     "in": "das vergessene Heft",
+     "keep": true
+    },
+    {
+     "id": "t_wegen",
+     "type": "tag",
+     "text": "wegen dem *Heft*. Nicht wegen *Anton*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Geschimpft hat sie",
+     "out": "Weißt du wie"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_nenne",
+     "type": "tag",
+     "text": "Weißt du, wie ich das *nenne*?",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Weißt du wie",
+     "out": "Falsch abgelegt"
+    },
+    {
+     "id": "st_falsch",
+     "type": "stamp",
+     "text": "Falsch abgelegt.",
+     "x": 540,
+     "y": 985,
+     "rot": -0.06,
+     "size": 54,
+     "in": "Falsch abgelegt",
+     "out": "Papa fragt nach unten"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt nach unten",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "h_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1150,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "enter": "fade",
+     "keep": true,
+     "out": "Am Montag legt"
+    },
+    {
+     "id": "h_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 1122,
+     "size": 36,
+     "out": "Am Montag legt",
+     "z": 0.5,
+     "enter": "fade",
+     "keep": true
+    },
+    {
+     "id": "anton4",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 300,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Am Montag legt",
+     "talk": [
+      [
+       "Sie hat mein",
+       "end:Bild aufgehängt"
+      ],
+      [
+       "Ich darf",
+       "end:Blumen gießen"
+      ],
+      [
+       "Wenn das Heft",
+       "end:Heft fehlt"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Sie hat mein",
+       "mood": "smile"
+      },
+      {
+       "at": "Ich darf",
+       "mood": "happy"
+      },
+      {
+       "at": "Wenn das Heft",
+       "mood": "neutral"
+      },
+      {
+       "at": "Heft rein",
+       "mood": "happy"
+      },
+      {
+       "at": "Haken dran",
+       "mood": "grin"
+      }
+     ],
+     "moves": [
+      {
+       "at": "packt Anton",
+       "x": 380,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "papa4",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "Am Montag legt",
+     "talk": [
+      [
+       "Was macht Frau",
+       "end:mit dir"
+      ],
+      [
+       "Und Ich darf",
+       "Ich darf-0.1"
+      ],
+      [
+       "Und wann",
+       "end:schimpft sie"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa fragt nach unten",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Haken dran",
+       "kind": "clap",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "papa4",
+     "text": "Was macht Frau Huber *sonst* mit dir?",
+     "x": 600,
+     "y": 975,
+     "maxW": 360,
+     "size": 40,
+     "in": "Was macht Frau",
+     "out": "Sie hat mein"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "anton4",
+     "text": "Sie hat mein *Bild* aufgehängt.",
+     "x": 470,
+     "y": 1062,
+     "maxW": 340,
+     "size": 40,
+     "in": "Sie hat mein",
+     "out": "Und Ich darf"
+    },
+    {
+     "id": "u_bild",
+     "type": "node",
+     "x": 210,
+     "y": 700,
+     "w": 290,
+     "h": 96,
+     "label": "Bild aufgehängt",
+     "size": 32,
+     "color": "fresh",
+     "in": "Sie hat mein",
+     "states": [
+      {
+       "at": "Sie hat mein",
+       "state": "glow"
+      },
+      {
+       "at": "zwei schöne",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Der Schimpfer liegt",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_bild",
+     "type": "link",
+     "from": "n_top",
+     "to": "u_bild",
+     "style": "gold",
+     "in": "Sie hat mein",
+     "keep": true
+    },
+    {
+     "id": "q2",
+     "type": "bubble",
+     "from": "papa4",
+     "text": "*Und?*",
+     "x": 640,
+     "y": 975,
+     "maxW": 160,
+     "size": 40,
+     "in": "Und Ich darf",
+     "out": "Ich darf"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "anton4",
+     "text": "Ich darf die *Blumen* gießen.",
+     "x": 470,
+     "y": 1062,
+     "maxW": 340,
+     "size": 40,
+     "in": "Ich darf",
+     "out": "Und wann"
+    },
+    {
+     "id": "u_blumen",
+     "type": "node",
+     "x": 540,
+     "y": 700,
+     "w": 290,
+     "h": 96,
+     "label": "Blumen gießen",
+     "size": 32,
+     "color": "fresh",
+     "in": "Ich darf",
+     "states": [
+      {
+       "at": "Ich darf",
+       "state": "glow"
+      },
+      {
+       "at": "zwei schöne",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Der Schimpfer liegt",
+       "state": "gold"
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_blumen",
+     "type": "link",
+     "from": "n_top",
+     "to": "u_blumen",
+     "style": "gold",
+     "in": "Ich darf",
+     "keep": true
+    },
+    {
+     "id": "q3",
+     "type": "bubble",
+     "from": "papa4",
+     "text": "Und wann *schimpft* sie?",
+     "x": 620,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "Und wann",
+     "out": "Wenn das Heft"
+    },
+    {
+     "id": "a3",
+     "type": "bubble",
+     "from": "anton4",
+     "text": "Wenn das *Heft* fehlt.",
+     "x": 470,
+     "y": 1062,
+     "maxW": 300,
+     "size": 40,
+     "in": "Wenn das Heft",
+     "out": "Oben bei"
+    },
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "zwei *schöne* Sachen",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "zwei schöne",
+     "out": "Der Schimpfer liegt"
+    },
+    {
+     "id": "t_beimheft",
+     "type": "tag",
+     "text": "Der Schimpfer liegt *beim Heft*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Der Schimpfer liegt",
+     "out": "Ganz kurz"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_beste",
+     "type": "tag",
+     "text": "dann kommt das *Beste*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Ganz kurz",
+     "out": "Für eine kleine"
+    }
+   ]
+  },
+  {
+   "at": "Für eine kleine",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_schritt",
+     "type": "tag",
+     "text": "kleine Schublade, *kleiner Schritt*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Für eine kleine",
+     "out": "Am Abend"
+    },
+    {
+     "id": "h_rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 580,
+     "w": 130,
+     "h": 160,
+     "color": "#F7B9A0",
+     "z": 3.6,
+     "in": "packt Anton",
+     "out": "Am Montag legt"
+    },
+    {
+     "id": "h_heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 580,
+     "y": 1180,
+     "w": 120,
+     "h": 50,
+     "text": [
+      "Hausübung"
+     ],
+     "size": 18,
+     "z": 3.5,
+     "in": "Heft rein",
+     "out": "Haken dran+0.6",
+     "moves": [
+      {
+       "at": "Heft rein+0.2",
+       "x": 580,
+       "y": 1360,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "id": "h_check",
+     "type": "icon",
+     "kind": "check",
+     "x": 580,
+     "y": 1230,
+     "size": 70,
+     "in": "Haken dran",
+     "out": "Am Montag legt"
+    },
+    {
+     "id": "t_abend",
+     "type": "tag",
+     "text": "am Abend, *mit Papa*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Am Abend",
+     "out": "Heft rein"
+    }
+   ]
+  },
+  {
+   "at": "Am Montag legt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "m_tisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 820,
+     "w": 320,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "m_heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 740,
+     "y": 1372,
+     "w": 110,
+     "h": 46,
+     "text": [
+      "Hausübung"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "in": "auf den Tisch"
+    },
+    {
+     "id": "huber7",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "glasses": true,
+     "shirt": "#8FC9C0",
+     "pants": "#5B6E9C",
+     "x": 880,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "moods": [
+      {
+       "at": "Sie lächelt",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Na bitte",
+       "end:bitte Anton"
+      ]
+     ]
+    },
+    {
+     "id": "anton7",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 380,
+     "look": "right",
+     "mood": "worried",
+     "enter": "fade",
+     "moves": [
+      {
+       "at": "auf den Tisch",
+       "x": 560,
+       "dur": 0.8
+      }
+     ],
+     "moods": [
+      {
+       "at": "Sie lächelt",
+       "mood": "smile"
+      },
+      {
+       "at": "Na bitte",
+       "mood": "happy"
+      },
+      {
+       "at": "Ganz weg",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber sie liegt",
+       "mood": "smile"
+      }
+     ],
+     "hop": "Na bitte"
+    },
+    {
+     "id": "t_montag",
+     "type": "tag",
+     "text": "Montag",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Am Montag legt",
+     "out": "Sie lächelt"
+    },
+    {
+     "id": "b_bitte",
+     "type": "bubble",
+     "from": "huber7",
+     "text": "Na bitte, *Anton*.",
+     "x": 660,
+     "y": 975,
+     "maxW": 260,
+     "size": 40,
+     "in": "Na bitte",
+     "out": "Ganz weg"
+    },
+    {
+     "id": "t_weg",
+     "type": "tag",
+     "text": "noch nicht *ganz weg*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ganz weg",
+     "out": "Aber sie liegt"
+    },
+    {
+     "id": "wolke7",
+     "type": "icon",
+     "kind": "rain",
+     "x": 470,
+     "y": 1080,
+     "size": 52,
+     "in": "Ganz weg",
+     "out": "Aber sie liegt",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "t_hin",
+     "type": "tag",
+     "text": "liegt, *wo sie hingehört*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Aber sie liegt"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ganz oben steht",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Sie mag mich",
+   "x": 540,
+   "y": 612
+  },
+  {
+   "at": "das vergessene Heft",
+   "x": 860,
+   "y": 700
+  },
+  {
+   "at": "Falsch abgelegt",
+   "x": 540,
+   "y": 985
+  },
+  {
+   "at": "Sie hat mein",
+   "x": 210,
+   "y": 700
+  },
+  {
+   "at": "Ich darf",
+   "x": 540,
+   "y": 700
+  },
+  {
+   "at": "Haken dran",
+   "x": 580,
+   "y": 1230
+  },
+  {
+   "at": "Na bitte",
+   "x": 540,
+   "y": 520
+  }
+ ]
+}
