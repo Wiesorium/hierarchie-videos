@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-06",
    "slot": "abend",
+   "ordner": "episodes/2026-12-06-abend-die-lehrerin-merkt-dass-ich-es-nicht-versteh",
+   "slug": "die-lehrerin-merkt-dass-ich-es-nicht-versteh",
+   "titel": "Die Lehrerin merkt, dass ich es nicht versteh.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 7",
+   "thema": "Zwei Arten von „Ich versteh’s nicht“: „alles“ (darauf kann keine Lehrerin antworten) und „bis hier“. Die Stufen unter „Kürzen“: Bruch ✓, oben und unten teilen ✓, durch welche Zahl? – da wohnt die Angst. Zettel mit der genauen Frage für Frau Lindner: „Gute Frage. Da fangen wir an.“",
+   "reihe": "Angst, etwas nicht sofort zu verstehen",
+   "angst": "Angst, etwas nicht sofort zu verstehen",
+   "zeile": 7,
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Die Lehrerin merkt, dass ich es nicht versteh.",
+   "kind": "Nora, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir in die Kommentare: in welchem Fach und bei welcher Stufe.",
+   "hooks": {
+    "a": "„Die Lehrerin merkt, dass ich es nicht versteh.“"
+   },
+   "dauer": {
+    "a": 91.27
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/gtAasWJJsLGDeD2Oh3wC",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf: erste vier von sieben Videos der Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.400 Credits).",
+   "fertig_am": "2026-12-06 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-13 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/k91FdKJ7uj.mp4",
+    "antwort": [
+     {
+      "postId": "cmxc7o7rb09d5o607fgvp2x8k",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxc7o7rx09d6o6079p8db7p3",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxc7o7sd09d7o607nndi7nxd",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxc7o7st09d8o6071ofr3cli",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "abend",
    "ordner": "episodes/2026-12-06-abend-beim-vergleichen-merken-alle",
    "slug": "beim-vergleichen-merken-alle",
    "titel": "Beim Vergleichen merken alle, dass ich was ganz anderes rausgekriegt hab.",

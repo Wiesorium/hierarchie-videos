@@ -139,10 +139,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Die Lehrerin merkt, dass ich es nicht versteh.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-die-lehrerin-merkt-dass-ich-es-nicht-versteh",
+     "titel": "Die Lehrerin merkt, dass ich es nicht versteh.",
+     "online": "2026-12-13 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-06"
     },
     {
      "winkel": "Reaktion Mitschüler",
