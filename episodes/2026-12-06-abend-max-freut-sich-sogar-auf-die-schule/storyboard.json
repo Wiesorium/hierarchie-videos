@@ -1,0 +1,827 @@
+{
+ "slug": "max-freut-sich-sogar-auf-die-schule",
+ "title": "Max freut sich sogar auf die Schule.",
+ "cta": "teaser",
+ "hero": "anton0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max freut sich sogar auf die Schule.“",
+   "card": [
+    "Und Anton?",
+    "*Bauchweh.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Anton am Schultor. Er ist acht. Sein Banknachbar Max rennt an ihm vorbei, winkt und lacht. Anton hält Papas Hand ganz fest. Und denkt: Mit mir stimmt was nicht.",
+  "block1": "Schau dir das als Schrank an. Bei Max sieht Anton nur das Schild ganz oben: freut sich auf die Schule. Bei sich selbst sieht er ganz unten: Bauchweh am Tor. Er vergleicht sein Unten mit dem Oben von Max. Dieser Vergleich kann nur schiefgehen.",
+  "rehook1": "Und jetzt vergleich das mal damit.",
+  "block2": "Papa fragt nach unten. „Worauf freut sich Max denn genau?“ „Auf Fußball in der Pause. Da ist er der Schnellste.“ Max freut sich also nicht auf die ganze Schule. Er freut sich auf eine Schublade. „Und du?“ Anton überlegt. „Am Freitag bauen wir in Werken ein Vogelhaus.“",
+  "rehook2": "Und jetzt wird’s spannend.",
+  "block3": "Nach der Schule erzählt Max: „Morgen ist Diktat. Da krieg ich immer Bauchweh.“ Auch Max hat eine Angst-Schublade. Nur eine andere als Anton. Und Diktat kann Anton ziemlich gut. Zwei Kinder, zwei Schränke. Jeder hat oben ein Schild und darunter viele Fächer.",
+  "closing": "Auf welche Schublade in der Schule freut sich dein Kind?",
+  "cta": "Im nächsten Teil: Was Anton macht, wenn jemand gemein zu ihm ist. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Auf welche Schublade in der Schule",
+  "freut sich dein Kind?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Wenn jemand gemein",
+   "zu Anton ist"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "s_tor",
+     "type": "prop",
+     "kind": "door",
+     "x": 890,
+     "w": 220,
+     "h": 400,
+     "color": "#E58E8E",
+     "text": "Schule",
+     "size": 36,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "shirt": "#E8C77A",
+     "pants": "#6B5B7B",
+     "x": 140,
+     "look": "right",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Worauf freut",
+       "end:denn genau"
+      ],
+      [
+       "Und du",
+       "end:Und du"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa fragt nach unten",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Und denkt",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa fragt",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Freitag",
+       "mood": "happy"
+      },
+      {
+       "at": "Zwei Kinder",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "anton0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "shirt": "#A8D8B9",
+     "pants": "#5B6E9C",
+     "x": 340,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "@-2.0",
+       "@-0.2"
+      ],
+      [
+       "Auf Fußball",
+       "end:der Schnellste"
+      ],
+      [
+       "Am Freitag",
+       "end:ein Vogelhaus"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Und denkt",
+       "mood": "sad"
+      },
+      {
+       "at": "Und jetzt vergleich",
+       "mood": "open"
+      },
+      {
+       "at": "Auf Fußball",
+       "mood": "neutral"
+      },
+      {
+       "at": "Am Freitag",
+       "mood": "happy"
+      },
+      {
+       "at": "Morgen ist Diktat",
+       "mood": "wow"
+      },
+      {
+       "at": "Diktat kann Anton",
+       "mood": "grin"
+      },
+      {
+       "at": "Zwei Kinder",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Anton überlegt",
+       "kind": "think",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#F5A3A3",
+     "pants": "#6F86B8",
+     "x": 600,
+     "look": "right",
+     "mood": "laugh",
+     "in": "Sein Banknachbar",
+     "out": "Anton hält",
+     "enter": "hop",
+     "moves": [
+      {
+       "at": "rennt an ihm",
+       "x": 860,
+       "dur": 1.3
+      }
+     ],
+     "gestures": [
+      {
+       "at": "winkt",
+       "kind": "wave",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 260,
+     "y": 1080,
+     "size": 76,
+     "in": "always",
+     "out": "Schau dir das",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "*Max* freut sich *sogar* auf die Schule.",
+     "x": 540,
+     "y": 1030,
+     "maxW": 360,
+     "size": 40,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_anton",
+     "type": "tag",
+     "text": "Anton, acht",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Er ist acht",
+     "out": "Sein Banknachbar"
+    },
+    {
+     "id": "t_max",
+     "type": "tag",
+     "text": "Banknachbar *Max*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Sein Banknachbar",
+     "out": "Anton hält"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 245,
+     "y": 1330,
+     "size": 50,
+     "in": "Anton hält",
+     "out": "Schau dir das",
+     "beat": true,
+     "bpm": 130
+    },
+    {
+     "id": "th_denkt",
+     "type": "thought",
+     "from": "anton0",
+     "text": "Mit mir stimmt was *nicht*.",
+     "x": 520,
+     "y": 1030,
+     "maxW": 330,
+     "size": 38,
+     "in": "Und denkt",
+     "out": "Schau dir das"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "a_top",
+     "type": "node",
+     "x": 270,
+     "y": 520,
+     "w": 380,
+     "h": 100,
+     "label": "Schule",
+     "size": 42,
+     "color": "idea",
+     "in": "Schau dir das",
+     "states": [
+      {
+       "at": "Bei sich selbst",
+       "state": "glow"
+      },
+      {
+       "at": "ganz unten",
+       "state": "normal"
+      },
+      {
+       "at": "Zwei Kinder",
+       "state": "gold"
+      }
+     ],
+     "sub": "Anton",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "m_top",
+     "type": "node",
+     "x": 810,
+     "y": 520,
+     "w": 400,
+     "h": 100,
+     "label": "freut sich",
+     "size": 42,
+     "color": "idea",
+     "in": "Bei Max sieht",
+     "states": [
+      {
+       "at": "das Schild",
+       "state": "glow"
+      },
+      {
+       "at": "Er vergleicht",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Und jetzt vergleich",
+       "state": "normal"
+      },
+      {
+       "at": "Er freut sich auf",
+       "state": "glow"
+      },
+      {
+       "at": "Und du",
+       "state": "normal"
+      },
+      {
+       "at": "Zwei Kinder",
+       "state": "gold"
+      }
+     ],
+     "sub": "Max",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "a_tor",
+     "type": "node",
+     "x": 160,
+     "y": 690,
+     "w": 210,
+     "h": 90,
+     "label": "Bauchweh",
+     "size": 34,
+     "color": "kids",
+     "in": "ganz unten",
+     "states": [
+      {
+       "at": "ganz unten",
+       "state": "red+glow"
+      },
+      {
+       "at": "Und jetzt vergleich",
+       "state": "red"
+      }
+     ],
+     "sub": "am Tor",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_a_tor",
+     "type": "link",
+     "from": "a_top",
+     "to": "a_tor",
+     "style": "line",
+     "in": "ganz unten",
+     "keep": true
+    },
+    {
+     "id": "w_a",
+     "type": "icon",
+     "kind": "rain",
+     "x": 245,
+     "y": 640,
+     "size": 58,
+     "in": "Bauchweh am Tor",
+     "out": "end",
+     "color": "#B7B3C8",
+     "keep": true
+    },
+    {
+     "id": "l_vergl",
+     "type": "link",
+     "from": "a_tor",
+     "to": "m_top",
+     "style": "red",
+     "in": "Er vergleicht",
+     "out": "Und jetzt vergleich",
+     "bend": -0.15
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "sein *Unten* gegen das *Oben* von Max",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Er vergleicht",
+     "out": "Dieser Vergleich"
+    },
+    {
+     "id": "x_vergl",
+     "type": "icon",
+     "kind": "cross",
+     "x": 540,
+     "y": 620,
+     "size": 70,
+     "in": "schiefgehen",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "t_schief",
+     "type": "tag",
+     "text": "kann nur *schiefgehen*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Dieser Vergleich",
+     "out": "Und jetzt vergleich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_damit",
+     "type": "tag",
+     "text": "Und jetzt *das*:",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und jetzt vergleich",
+     "out": "Papa fragt"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt nach unten",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Worauf freut sich Max *genau*?",
+     "x": 520,
+     "y": 975,
+     "maxW": 340,
+     "size": 40,
+     "in": "Worauf freut",
+     "out": "Auf Fußball"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Auf *Fußball* in der Pause!",
+     "x": 580,
+     "y": 1062,
+     "maxW": 340,
+     "size": 40,
+     "in": "Auf Fußball",
+     "out": "Max freut sich also"
+    },
+    {
+     "id": "m_fuss",
+     "type": "node",
+     "x": 700,
+     "y": 690,
+     "w": 210,
+     "h": 90,
+     "label": "Fußball",
+     "size": 34,
+     "color": "fresh",
+     "in": "Auf Fußball",
+     "states": [
+      {
+       "at": "Auf Fußball",
+       "state": "glow"
+      },
+      {
+       "at": "eine Schublade",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Und du",
+       "state": "gold"
+      }
+     ],
+     "sub": "in der Pause",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_m_fuss",
+     "type": "link",
+     "from": "m_top",
+     "to": "m_fuss",
+     "style": "gold",
+     "in": "Auf Fußball",
+     "keep": true
+    },
+    {
+     "id": "t_ganze",
+     "type": "tag",
+     "text": "nicht die *ganze* Schule",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "nicht auf die ganze",
+     "out": "Er freut sich auf"
+    },
+    {
+     "id": "t_eine",
+     "type": "tag",
+     "text": "freut sich auf *eine Schublade*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Er freut sich auf",
+     "out": "Und du"
+    },
+    {
+     "id": "q2",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Und *du*?",
+     "x": 420,
+     "y": 975,
+     "maxW": 200,
+     "size": 40,
+     "in": "Und du",
+     "out": "Anton überlegt"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "anton0",
+     "text": "Am Freitag bauen wir ein *Vogelhaus*!",
+     "x": 580,
+     "y": 1062,
+     "maxW": 360,
+     "size": 40,
+     "in": "Am Freitag",
+     "out": "Und jetzt wirds"
+    },
+    {
+     "id": "a_werken",
+     "type": "node",
+     "x": 380,
+     "y": 690,
+     "w": 210,
+     "h": 90,
+     "label": "Werken",
+     "size": 34,
+     "color": "fresh",
+     "in": "in Werken",
+     "states": [
+      {
+       "at": "in Werken",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Und jetzt wirds",
+       "state": "gold"
+      }
+     ],
+     "sub": "Vogelhaus",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_a_werken",
+     "type": "link",
+     "from": "a_top",
+     "to": "a_werken",
+     "style": "gold",
+     "in": "in Werken",
+     "keep": true
+    },
+    {
+     "id": "vogel",
+     "type": "icon",
+     "kind": "bird",
+     "x": 470,
+     "y": 1250,
+     "size": 64,
+     "in": "in Werken",
+     "out": "Und jetzt wirds",
+     "color": "#B48A66"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt wirds",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_spann",
+     "type": "tag",
+     "text": "Jetzt wird’s *spannend*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und jetzt wirds",
+     "out": "Nach der Schule"
+    }
+   ]
+  },
+  {
+   "at": "Nach der Schule erzählt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "max5",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#F5A3A3",
+     "pants": "#6F86B8",
+     "x": 880,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "moves": [
+      {
+       "at": "Nach der Schule+0.3",
+       "x": 640,
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Morgen ist Diktat",
+       "end:immer Bauchweh"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Morgen ist Diktat",
+       "mood": "worried"
+      },
+      {
+       "at": "Zwei Kinder",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "b_max",
+     "type": "bubble",
+     "from": "max5",
+     "text": "Morgen ist *Diktat*. Da krieg ich immer *Bauchweh*.",
+     "x": 660,
+     "y": 975,
+     "maxW": 380,
+     "size": 38,
+     "in": "Morgen ist Diktat",
+     "out": "Auch Max hat"
+    },
+    {
+     "id": "m_diktat",
+     "type": "node",
+     "x": 920,
+     "y": 690,
+     "w": 210,
+     "h": 90,
+     "label": "Diktat",
+     "size": 34,
+     "color": "kids",
+     "in": "Morgen ist Diktat",
+     "states": [
+      {
+       "at": "Morgen ist Diktat",
+       "state": "red+glow"
+      },
+      {
+       "at": "Nur eine andere",
+       "state": "red"
+      }
+     ],
+     "sub": "Bauchweh",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_m_diktat",
+     "type": "link",
+     "from": "m_top",
+     "to": "m_diktat",
+     "style": "line",
+     "in": "Morgen ist Diktat",
+     "keep": true
+    },
+    {
+     "id": "w_m",
+     "type": "icon",
+     "kind": "rain",
+     "x": 1000,
+     "y": 640,
+     "size": 54,
+     "in": "Auch Max hat",
+     "out": "end",
+     "color": "#B7B3C8",
+     "keep": true
+    },
+    {
+     "id": "t_auch",
+     "type": "tag",
+     "text": "Auch Max hat eine *Angst-Schublade*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Auch Max hat",
+     "out": "Und Diktat kann"
+    },
+    {
+     "id": "a_diktat",
+     "type": "node",
+     "x": 270,
+     "y": 850,
+     "w": 210,
+     "h": 90,
+     "label": "Diktat",
+     "size": 34,
+     "color": "fresh",
+     "in": "Diktat kann Anton",
+     "states": [
+      {
+       "at": "Diktat kann Anton",
+       "state": "gold+check"
+      }
+     ],
+     "sub": "kann er gut",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_a_diktat",
+     "type": "link",
+     "from": "a_top",
+     "to": "a_diktat",
+     "style": "gold",
+     "in": "Diktat kann Anton",
+     "keep": true
+    },
+    {
+     "id": "st_zwei",
+     "type": "stamp",
+     "text": "Zwei Kinder, zwei Schränke.",
+     "x": 540,
+     "y": 985,
+     "rot": -0.06,
+     "size": 44,
+     "in": "Zwei Kinder"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Bei Max sieht",
+   "x": 810,
+   "y": 520
+  },
+  {
+   "at": "Bauchweh am Tor",
+   "x": 160,
+   "y": 690
+  },
+  {
+   "at": "Er vergleicht",
+   "x": 540,
+   "y": 620
+  },
+  {
+   "at": "Auf Fußball",
+   "x": 700,
+   "y": 690
+  },
+  {
+   "at": "in Werken",
+   "x": 380,
+   "y": 690
+  },
+  {
+   "at": "Morgen ist Diktat",
+   "x": 920,
+   "y": 690
+  },
+  {
+   "at": "Diktat kann Anton",
+   "x": 270,
+   "y": 850
+  },
+  {
+   "at": "Zwei Kinder",
+   "x": 540,
+   "y": 985
+  }
+ ]
+}

@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-06",
    "slot": "abend",
+   "ordner": "episodes/2026-12-06-abend-max-freut-sich-sogar-auf-die-schule",
+   "slug": "max-freut-sich-sogar-auf-die-schule",
+   "titel": "Max freut sich sogar auf die Schule.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 2",
+   "thema": "Anton vergleicht sein Unten (Bauchweh am Tor) mit dem Oben von Max (freut sich auf die Schule). Max freut sich auf eine Schublade (Fußball in der Pause), Anton hat auch eine (Werken), und Max hat eine Angst-Schublade (Diktat). Zwei Kinder, zwei Schränke.",
+   "reihe": "Angst, überhaupt in die Schule zu gehen",
+   "angst": "Angst, überhaupt in die Schule zu gehen",
+   "zeile": 2,
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max freut sich sogar auf die Schule.",
+   "kind": "Anton, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: Was Anton macht, wenn jemand gemein zu ihm ist. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max freut sich sogar auf die Schule.“"
+   },
+   "dauer": {
+    "a": 82.9
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/PvCs0YFeNsYwRlXlXtrM",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.100 Credits). Lauf startete 16:58 Wiener Zeit, als Abendlauf geführt.",
+   "fertig_am": "2026-12-06 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-09 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/YqQg4CXY0Y.mp4",
+    "antwort": [
+     {
+      "postId": "cmxc1ppki02v1pc07xhr4q4wf",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxc1ppl002v2pc07a1napfe4",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxc1pplh02v3pc07hr65xr3j",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxc1ppm102v4pc07wxxvkgai",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-06",
+   "slot": "abend",
    "ordner": "episodes/2026-12-06-abend-ich-will-da-heute-nicht-hin",
    "slug": "ich-will-da-heute-nicht-hin",
    "titel": "Ich will da heute nicht hin.",

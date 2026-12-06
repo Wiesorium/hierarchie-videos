@@ -34,10 +34,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max freut sich sogar auf die Schule.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-06-abend-max-freut-sich-sogar-auf-die-schule",
+     "titel": "Max freut sich sogar auf die Schule.",
+     "online": "2026-12-09 09:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-06"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
