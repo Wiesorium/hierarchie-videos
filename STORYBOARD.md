@@ -17,7 +17,7 @@ Wörter der Stimme und rendert drei Varianten (Hook a, b, c). Ein vollständiges
 | --- | --- |
 | `slug` | Dateiname aus der Frage des Videos, klein, Bindestriche, Umlaute ausgeschrieben |
 | `title` | Titel |
-| `cta` | `whatsapp` (Entdeckerfreunde, Eltern/Kinder-Themen), `kurs` (Vertikales Wissen, Erwachsenen-Themen) oder `follow` (Teil 1 eines Zweiteilers) |
+| `cta` | Schulangst-Reihe: `folgen`, `teaser`, `teilen`, `kommentieren`, `nachricht`, `kurs-bio` oder `eltern` (Katalog in STYLE.md); älter: `whatsapp`, `kurs`, `follow`. Eigene Endkarten-Texte mit `endcard` (`title`, `pill`, `lines`, `button`) |
 | `hero` | id der Hauptfigur; der Zoom am Anfang landet bei ihr |
 | `hooks` | `a`, `b`, `c`: je `label`, `audio` (gesprochener Hook-Satz) und `card` (1–2 Zeilen Text-Karte, Zeile 2 in Rosé) |
 | `script` | `lockin`, `block1`, `rehook1`, `block2`, `rehook2`, `block3` (optional), `closing` (die Frage), `cta` |

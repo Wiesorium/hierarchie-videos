@@ -16,7 +16,7 @@ Usage:
   python3 tools/schulaengste.py sync DATEI          # Tabelle einlesen (JSON von Sheets get_values oder CSV), Liste ergänzen
   python3 tools/schulaengste.py naechste [--max 4]  # das nächste Arbeitspaket (Angst + offene Winkel) als JSON
   python3 tools/schulaengste.py kind --zeile N "Lena, neun, …"     # Hauptfigur einer Angst festhalten
-  python3 tools/schulaengste.py fertig --zeile N --winkel "Ich (ohne Reveal)" --ordner episodes/… [--titel "…"]
+  python3 tools/schulaengste.py fertig --zeile N --winkel "Ich (ohne Reveal)" --ordner episodes/… [--titel "…"] [--cta teilen]
   python3 tools/schulaengste.py spalte --zeile N    # Zelle und Text für die Statusspalte der Tabelle
   python3 tools/schulaengste.py liste [--n 10]      # Überblick: die nächsten Ängste mit Stand
 """
@@ -183,7 +183,7 @@ def naechste(max_n):
         'kind': a.get('kind'),
         'videos_gesamt': len(a['videos']),
         'schon_fertig': [{'nr': a['videos'].index(v) + 1, 'winkel': v['winkel'], 'zitat': v['zitat'], 'ordner': v['ordner'],
-                          'titel': v.get('titel'), 'online': v.get('online')} for v in a['videos'] if v['status'] != 'offen'],
+                          'titel': v.get('titel'), 'cta': v.get('cta'), 'online': v.get('online')} for v in a['videos'] if v['status'] != 'offen'],
         'jetzt_machen': [{'nr': a['videos'].index(v) + 1, 'winkel': v['winkel'], 'zitat': v['zitat']} for v in offen[:max_n]],
         'danach_noch_offen': max(0, len(offen) - max_n),
     }
@@ -194,12 +194,14 @@ def set_kind(zeile, text):
     s = load(); a = get(s, zeile); a['kind'] = text; save(s); print('ok')
 
 
-def fertig(zeile, winkel, ordner, titel):
+def fertig(zeile, winkel, ordner, titel, cta=None):
     s = load(); a = get(s, zeile)
     v = next((v for v in a['videos'] if v['winkel'] == winkel), None)
     if v is None:
         sys.exit(f'Winkel „{winkel}“ gibt es bei „{a["angst"]}“ nicht: {[x["winkel"] for x in a["videos"]]}')
     v['status'] = 'fertig'; v['ordner'] = ordner; v['titel'] = titel or v.get('titel')
+    if cta:
+        v['cta'] = cta
     v['fertig_am'] = dt.datetime.now(VIENNA).strftime('%Y-%m-%d')
     update_status(a); save(s)
     print(f'ok: {a["angst"]} – {sum(x["status"] != "offen" for x in a["videos"])}/{len(a["videos"])} fertig ({a["status"]})')
@@ -266,14 +268,14 @@ def main():
     p = sub.add_parser('naechste'); p.add_argument('--max', type=int, default=4)
     p = sub.add_parser('kind'); p.add_argument('--zeile', type=int, required=True); p.add_argument('text')
     p = sub.add_parser('fertig'); p.add_argument('--zeile', type=int, required=True); p.add_argument('--winkel', required=True)
-    p.add_argument('--ordner', required=True); p.add_argument('--titel')
+    p.add_argument('--ordner', required=True); p.add_argument('--titel'); p.add_argument('--cta')
     p = sub.add_parser('spalte'); p.add_argument('--zeile', type=int, required=True)
     p = sub.add_parser('liste'); p.add_argument('--n', type=int, default=10)
     a = ap.parse_args()
     if a.cmd == 'sync': sync(a.datei)
     elif a.cmd == 'naechste': naechste(a.max)
     elif a.cmd == 'kind': set_kind(a.zeile, a.text)
-    elif a.cmd == 'fertig': fertig(a.zeile, a.winkel, a.ordner, a.titel)
+    elif a.cmd == 'fertig': fertig(a.zeile, a.winkel, a.ordner, a.titel, a.cta)
     elif a.cmd == 'spalte': spalte(a.zeile)
     elif a.cmd == 'liste': liste(a.n)
 

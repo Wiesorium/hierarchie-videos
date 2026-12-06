@@ -38,8 +38,13 @@ CHORDS = set(A.CHORDS)
 class StoryError(Exception):
     pass
 
+# Endkarten-Typen (engine/lib/overlay.mjs ENDCARDS); die Schulangst-Reihe nutzt die unteren sieben
+CTA_TYPES = ('whatsapp', 'kurs', 'follow', 'folgen', 'teaser', 'teilen', 'kommentieren', 'nachricht', 'kurs-bio', 'eltern')
+
 
 # ---------------- audio helpers ----------------
+
+
 def speech_span(wav, sr=A.SR):
     """(start, end) of the audible speech in seconds: first/last 10-ms window louder than -32 dB below the loud parts."""
     hop = sr // 100
@@ -161,8 +166,8 @@ def validate_static(sb):
             errs.append(f'Feld fehlt: {k}')
     if errs:
         raise StoryError('\n'.join(errs))
-    if sb['cta'] not in ('whatsapp', 'kurs', 'follow'):
-        errs.append('cta muss whatsapp, kurs oder follow sein')
+    if sb['cta'] not in CTA_TYPES:
+        errs.append('cta muss einer von ' + ', '.join(CTA_TYPES) + ' sein')
     for k in ('lockin', 'block1', 'closing', 'cta'):
         if not sb['script'].get(k):
             errs.append(f'script.{k} fehlt')

@@ -56,7 +56,9 @@ hierarchologe, YouTube Wiesorium und X Wiesorium. Ein Lauf läuft ohne Freigaben
    Speichern: `python3 tools/schulaengste.py kind --zeile <N> "Lena, neun, 3. Klasse VS; Mama Sabine, Papa Tom, Bruder Jakob (6);
    Lehrerin Frau Berger; Banknachbar Max; braune Zöpfe, gelbes Shirt"`.
    Ist `kind` gesetzt, die `script.md` der schon fertigen Videos dieser Angst lesen und Figur, Orte und Look übernehmen.
-5. CTA ist der Folge-CTA (Produktions-Doc, seit 22.11.2026): ein Satz, der Situation und Identität der Zuschauer bestätigt.
+5. CTA: pro Video der passende aus dem CTA-Katalog in STYLE.md (folgen, teaser, teilen, kommentieren, nachricht, kurs-bio,
+   eltern). Im Paket steht bei `schon_fertig`, welche CTAs diese Angst schon hatte; innerhalb einer Angst abwechseln und
+   mindestens einmal teilen, kommentieren und kurs-bio.
 
 ## 2. Skripte schreiben (erst alle Videos des Pakets, dann weiter)
 
@@ -92,7 +94,10 @@ damit jedes Video eine eigene Einsicht und eigene Rehooks bekommt. Ordner je Vid
 - **Immer wieder re-hooken:** zwischen allen Blöcken ein Rehook aus Martins Katalog (Nummer ins Skript schreiben), im Lauf und
   in der Reihe abwechseln; in den ersten zwei Sekunden eine offene Schleife, die später aufgelöst wird.
 - **Aufbau nach dem Script-Guide (STYLE.md):** Hook (Kinderzitat) → Lock-In mit Alters-Rehook → Block 1 → Rehook 1 → Block 2 →
-  Rehook 2 → Block 3 → Closing-Frage → Folge-CTA. Hauptteil etwa 140–200 Wörter, Zahlen als Wort.
+  Rehook 2 → Block 3 → Closing-Frage → CTA aus dem Katalog. Hauptteil etwa 140–200 Wörter, Zahlen als Wort.
+- **CTA passend wählen** (Katalog und Regeln in STYLE.md): z. B. Wiedererkennen → folgen, die Reihe geht weiter → teaser
+  auf einen Winkel, der noch kommt, Video zum Weiterschicken → teilen, leicht beantwortbare Frage → kommentieren, Methode
+  deutlich gezeigt → kurs-bio (Minikurs, Link in Bio, kein Preis), Eltern-Winkel → eltern. Im Skript den Typ notieren.
 - **Ton:** warm, einfach, urteilt nie über Kind, Eltern, Lehrerin oder Mitschüler. Ehrlich bleiben, nichts versprechen. Bei
   schweren Themen (Mobbing, Krankheit, Trennung, Gewalt) einen Satz, dass man sich Hilfe holen darf (Lehrerin,
   Schulpsychologie, Beratungsstelle).
@@ -151,9 +156,9 @@ Zeichen mit zwei Hashtags, keine Links – das Zitat, eine Zeile Einsicht, die F
 ## 7. Abhaken, posten, festhalten (je Video, in der Reihenfolge der Nummern)
 
 1. `state/episodes.json`: Eintrag oben anfügen (datum, slot morgen/abend, ordner, slug, titel, `reihe` „<Angst>“,
-   `angst` (genau der Text aus der Tabelle), `zeile`, `winkel`, `winkel_nr`, `zitat`, `hook_typ` „Kinderzitat“, cta, cta_text,
+   `angst` (genau der Text aus der Tabelle), `zeile`, `winkel`, `winkel_nr`, `zitat`, `hook_typ` „Kinderzitat“, `cta` (Typ), cta_text,
    hooks, dauer, flow_url, `"status": "fertig"`).
-2. Abhaken: `python3 tools/schulaengste.py fertig --zeile <N> --winkel "<Winkel>" --ordner <Ordner> --titel "<Titel>"`.
+2. Abhaken: `python3 tools/schulaengste.py fertig --zeile <N> --winkel "<Winkel>" --ordner <Ordner> --titel "<Titel>" --cta <Typ>`.
 3. **Posten:** `python3 tools/postiz_post.py <Ordner>` – plant das Video auf Instagram hierarchologie, TikTok hierarchologe,
    YouTube Wiesorium und X Wiesorium ein. Das Skript sucht selbst den ersten freien Platz (Vormittag 09:30, Mittag 12:30,
    Nachmittag 16:30, Wiener Zeit), frühestens morgen und mindestens zwei Tage nach dem letzten Video derselben Angst; belegte
@@ -176,10 +181,10 @@ Nach allen Videos des Laufs (erst wenn alles gepusht ist):
    (ID `1vuUTAMKfdyS9zqHCiM_xE3WyDc8lckOO`) hochladen (`mcp__Google_Drive__create_file`, `textContent`, Titel
    `<datum>-<morgen|abend>-<angst-slug>-captions`). Die Videos selbst passen nicht durch den Drive-Connector.
 7. Produktions-Doc: am Ende einen Abschnitt `## Fertig (automatisch): <Angst> – Videos <von>–<bis>` anfügen mit Datum, Figur,
-   je Video Winkel, Zitat, Titel, Rehooks und Sendetermin (Docs-Tool `update`, `insert` mit `{"kind": "root"}`, `"side": "end"`).
+   je Video Winkel, Zitat, Titel, Rehooks, CTA und Sendetermin (Docs-Tool `update`, `insert` mit `{"kind": "root"}`, `"side": "end"`).
 8. `SendUserFile` mit den MP4s des Laufs (`display: "attach"`, `status: "proactive"`) und einer Zeile Kontext.
 9. Zum Schluss `SendUserMessage` an Martin, kurz und ohne Fachjargon: welche Angst (Rang, Zeile), welche Figur, je Video
-   Winkel, Zitat, Titel und wann es erscheint; die Instagram-Caption des ersten Videos; wie weit der Kalender gefüllt ist
+   Winkel, Zitat, Titel, CTA und wann es erscheint; die Instagram-Caption des ersten Videos; wie weit der Kalender gefüllt ist
    (letzter belegter Tag aus `tools/kalender.py`); welche Angst als Nächstes kommt; was selbst entschieden wurde und ob
    etwas fehlt.
 

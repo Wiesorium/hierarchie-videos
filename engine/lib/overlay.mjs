@@ -51,6 +51,14 @@ export const ENDCARDS = {
   whatsapp: { title: 'Entdeckerfreunde', pill: 'WhatsApp-Gruppe', lines: ['Lerngeschichten für Eltern', 'mit Neugier statt Druck'], button: 'Schreib mir „Entdecker“' },
   kurs: { title: 'Vertikales Wissen', pill: '2-Stunden-Kurs', lines: ['Wie dein Wissen', 'oben und unten wächst'], button: 'Schreib mir eine DM' },
   follow: { title: 'Teil 2 folgt', pill: 'hierarchologie', lines: ['Folg mir, dann', 'verpasst du ihn nicht'], button: 'Folgen' },
+  // Schulangst-Reihe (seit 6.12.2026): ein CTA pro Video, passend gewählt; Texte meist per "endcard" im Storyboard
+  folgen: { title: 'Folg mir', pill: 'hierarchologie', lines: ['wenn du das', 'von zu Hause kennst'], button: 'Folgen', icon: 'heart' },
+  teaser: { title: 'Im nächsten Teil', pill: 'hierarchologie', lines: ['Folg mir, dann', 'verpasst du ihn nicht'], button: 'Folgen', icon: 'heart' },
+  teilen: { title: 'Schick das weiter', pill: 'hierarchologie', lines: ['an jemanden, dessen Kind', 'das auch kennt'], button: 'Teilen', icon: 'plane' },
+  kommentieren: { title: 'Schreib\u2019s mir', pill: 'in die Kommentare', lines: ['Welcher Satz', 'fällt bei euch?'], button: 'Kommentieren', icon: 'pencil' },
+  nachricht: { title: 'Schreib mir „Angst“', pill: 'für Eltern', lines: ['wenn dein Kind gerade', 'so etwas erlebt'], button: 'Nachricht schreiben', icon: 'plane' },
+  'kurs-bio': { title: 'Zurück zur Entdeckerfreude', pill: 'Minikurs für Eltern', lines: ['Schulängste an der', 'Wurzel lösen'], button: 'Link in meiner Bio', icon: 'star' },
+  eltern: { title: 'Probier\u2019s heute Abend', pill: 'für Eltern', lines: ['Eine Frage', 'statt „Wie war\u2019s?“'], button: 'Folgen', icon: 'heart' },
 };
 
 export function drawEndCard(ctx, spec, t, tIn) {
@@ -65,6 +73,6 @@ export function drawEndCard(ctx, spec, t, tIn) {
   let bpx = 48; const bwText = () => measure(ctx, spec.button, bpx); while (bpx > 34 && bwText() > w - 230) bpx -= 2;
   const bw = bwText() + 150, bh = 104, by = h / 2 - 150; const pulse = 1 + 0.025 * Math.sin((t - tIn) * 4);
   ctx.save(); ctx.translate(0, by + bh / 2); ctx.scale(pulse, pulse); fillShape(ctx, () => rrect(ctx, -bw / 2, -bh / 2, bw, bh, 52), C.rose, { depth: 0.9 });
-  drawIcon(ctx, { kind: 'plane', x: -bw / 2 + 62, y: 2, size: 58 }, t); richText(ctx, spec.button, 26, 4, bpx, C.paper); ctx.restore();
+  drawIcon(ctx, { kind: spec.icon || 'plane', x: -bw / 2 + 62, y: 2, size: 58, color: 'paper' }, t); richText(ctx, spec.button, 26, 4, bpx, C.paper); ctx.restore();
   ctx.restore();
 }

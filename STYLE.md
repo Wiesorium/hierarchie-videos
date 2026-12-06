@@ -46,12 +46,42 @@ Der Ton ist warm, neugierig und urteilt nie über Eltern oder Kinder. Ältere Me
 
 ## CTA
 
-- Seit 22.11.2026 der Folge-CTA (Produktions-Doc): ein Satz, der Situation und Identität der Zuschauer bestätigt,
-  z. B. „Folg mir, wenn dein Kind auch Angst vor Neuem hat.“ Die beiden CTAs unten nur, wenn Martin es so sagt.
-- WhatsApp-Gruppe (Eltern-, Kinder-, Schulthemen; Martins Elternkurs „Entdeckerfreunde“):
-  „Mehr solche Lerngeschichten gibt es in meiner WhatsApp-Gruppe Entdeckerfreunde: Schreib mir „Entdecker“, dann schick ich dir den Link.“
-- Kurs Vertikales Wissen (Erwachsene, Selbstreflexion):
-  „Genau darum geht es in meinem Zwei-Stunden-Kurs zu vertikalem Wissen. Schreib mir eine DM.“
+### Schulangst-Reihe (seit 6.12.2026, Martins Vorgabe)
+
+Ein CTA pro Video, gesprochen nach der Schlussfrage (ein bis zwei Sätze) und als Endkarte (`cta` und `endcard` im
+Storyboard). Gewählt wird, was zum Video passt:
+
+| `cta` | Passt, wenn … | Gesprochen (Beispiel) |
+| --- | --- | --- |
+| `folgen` | Zuschauer die Situation wiedererkennen | „Folg mir, wenn du diesen Satz von zu Hause kennst.“ |
+| `teaser` | die Reihe weitergeht: auf einen Winkel dieser Angst verweisen, der noch kommt (ohne Tag) | „Im nächsten Teil: was passiert, wenn Max es merkt. Folg mir, damit du ihn nicht verpasst.“ |
+| `teilen` | man das Video jemandem schicken will | „Schick das jemandem, dessen Kind das auch kennt.“ |
+| `kommentieren` | Eltern leicht antworten können: die Schlussfrage wird zur Kommentar-Frage | „Welcher Satz fällt bei euch am Sonntagabend? Schreib ihn mir in die Kommentare.“ |
+| `nachricht` | Eltern gerade mitten drin stecken; immer an Eltern gerichtet, mit Stichwort | „Steckt ihr gerade mitten drin? Schreib mir ‚Angst‘.“ |
+| `kurs-bio` | das Video die Methode deutlich zeigt; Brücke zum Minikurs „Von Schulängsten zurück zur Entdeckerfreude“ | „Wie du mit deinem Kind so nach unten fragst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.“ |
+| `eltern` | Eltern etwas Konkretes ausprobieren können (eine Frage, ein Satz) | „Frag heute Abend nicht ‚Wie war’s?‘, sondern ‚Was war das Blödeste?‘ Folg mir für mehr solche Fragen.“ |
+
+Regeln:
+- Innerhalb einer Angst abwechseln: jeden Typ höchstens zweimal; in jeder Reihe mindestens einmal `teilen`,
+  `kommentieren` und `kurs-bio`. Welche schon dran waren, steht im Paket (`schon_fertig`, Feld `cta`).
+- Orientierung, die abweichen darf, wenn etwas anderes besser passt: Ich → `folgen`, Max → `teaser`,
+  Insuffizienzen Mitschüler → `teilen`, Insuffizienzen Lehrerin → `kommentieren`, Reaktion Mitschüler → `nachricht` oder
+  `teilen`, Zukunftslabel → `kurs-bio`, Eltern → `eltern` oder `kurs-bio`.
+- Kein Preis, kein Rabattcode, kein Datum im Video – die Videos laufen oft erst Wochen später.
+- `teaser` nie beim letzten Video einer Angst. `nachricht` höchstens einmal pro Angst (Martin beantwortet die Nachrichten
+  selbst).
+- Endkarte: `endcard` im Storyboard mit eigenen Texten (`title`, `pill`, zwei `lines`, `button`); das Symbol auf dem Knopf
+  kommt vom Typ. Vorlagen in `engine/lib/overlay.mjs` (ENDCARDS).
+- Caption: die letzte Zeile vor den Hashtags ist derselbe Aufruf. YouTube hat keine Bio-Links und keine DMs: dort auf
+  Instagram hierarchologie verweisen. X: keine Links, bei `kurs-bio` „Link im Profil“.
+
+### Ältere CTAs (nur, wenn Martin es so sagt)
+
+- `follow`: Folge-CTA seit 22.11.2026, ein Satz, der Situation und Identität der Zuschauer bestätigt.
+- `whatsapp`: „Mehr solche Lerngeschichten gibt es in meiner WhatsApp-Gruppe Entdeckerfreunde: Schreib mir „Entdecker“,
+  dann schick ich dir den Link.“
+- `kurs` (Vertikales Wissen, Erwachsene): „Genau darum geht es in meinem Zwei-Stunden-Kurs zu vertikalem Wissen. Schreib
+  mir eine DM.“
 
 ## Caption (Instagram, Kanal hierarchologie)
 
