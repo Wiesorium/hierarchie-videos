@@ -2,6 +2,65 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-07",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-07-morgen-das-ist-doch-voll-einfach",
+   "slug": "das-ist-doch-voll-einfach",
+   "titel": "Das ist doch voll einfach!",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 7",
+   "thema": "Ein Satz aus der Klasse landet bei Nora ganz oben („Ich bin dumm“), gehört aber in die kleine Schublade „Kommazahlen vergleichen“ – falsch einsortiert. Dort fehlt nur ein Bild: Geld (fünfzig Cent > fünfundvierzig Cent). Am Freitag hängt Max beim Kürzen, Nora sagt: „Bei mir hat’s auch gedauert. Schau, so.“ Einfach sagt man oft, wenn man vergessen hat, wie lang es gedauert hat.",
+   "reihe": "Angst, etwas nicht sofort zu verstehen",
+   "angst": "Angst, etwas nicht sofort zu verstehen",
+   "zeile": 7,
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Das ist doch voll einfach!“",
+   "kind": "Nora, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Dann schreib mir „Angst“ als Nachricht.",
+   "hooks": {
+    "a": "„Das ist doch voll einfach!“"
+   },
+   "dauer": {
+    "a": 87.63
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/rksLSaOCWAddYJqAKSG6",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf: Videos 5–7 von 7, damit ist die Angst fertig. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die drei Videos des Laufs etwa 3.900 Credits). Neu: Klavier als Requisite.",
+   "fertig_am": "2026-12-07 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-15 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/h4Oyodv8Gy.mp4",
+    "antwort": [
+     {
+      "postId": "cmxcr2f1o0jp0r107xxj53c7p",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxcr2f1z0jp1r107xki8e7gc",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxcr2f270jp2r1078mcbt8yw",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxcr2f2g0jp3r107ucbiumz1",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-06",
    "slot": "abend",
    "ordner": "episodes/2026-12-06-abend-die-lehrerin-merkt-dass-ich-es-nicht-versteh",

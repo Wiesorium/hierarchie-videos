@@ -1,0 +1,875 @@
+{
+ "slug": "das-ist-doch-voll-einfach",
+ "title": "Das ist doch voll einfach!",
+ "cta": "nachricht",
+ "hero": "nora0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Das ist doch voll einfach!“",
+   "card": [
+    "Max ruft’s laut.",
+    "*Nora wird rot.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das ruft Max quer durch die Klasse. Gemeint ist Nora. Sie ist elf. An der Tafel steht: Was ist mehr, null Komma fünf oder null Komma vier fünf? Nora hat vier fünf gesagt. Hinten kichert jemand. Und Nora denkt: Jetzt wissen es alle.",
+  "block1": "Am Abend erzählt sie es Mama. Schau, wo der Satz gelandet ist. Ganz oben, bei Nora selbst: Ich bin dumm. Aber Max hat nicht über Nora geredet. Er hat über eine Aufgabe geredet. Und die liegt ganz unten, in einer kleinen Schublade: Kommazahlen vergleichen.",
+  "rehook1": "Weißt du, wie ich das nenne? Falsch einsortiert.",
+  "block2": "Mama legt den Satz nach unten, in die kleine Schublade. Dann fragt sie: „Null Komma fünf Euro. Wie viel Cent sind das?“ „Fünfzig.“ „Und null Komma vier fünf?“ „Fünfundvierzig. Ach so! Fünfzig ist mehr!“ In der kleinen Schublade hat nur ein Bild gefehlt: Geld. Oben bei Nora fehlt gar nichts.",
+  "rehook2": "Und das hat mich selbst überrascht.",
+  "block3": "Am Freitag hängt Max. Beim Kürzen. Nora könnte jetzt sagen: Das ist doch voll einfach. Sie sagt: „Bei mir hat’s auch gedauert. Schau, so.“ Einfach sagt man oft, wenn man vergessen hat, wie lang es gedauert hat.",
+  "closing": "Welcher Satz aus der Klasse liegt bei deinem Kind gerade ganz oben?",
+  "cta": "Steckt ihr gerade mitten drin? Dann schreib mir „Angst“ als Nachricht."
+ },
+ "question": [
+  "Welcher Satz aus der Klasse liegt",
+  "bei deinem Kind gerade ganz oben?"
+ ],
+ "endcard": {
+  "title": "Schreib mir „Angst“",
+  "pill": "für Eltern",
+  "lines": [
+   "wenn ein Satz aus der Klasse",
+   "gerade ganz oben liegt"
+  ],
+  "button": "Nachricht schreiben"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "c_tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 560,
+     "y": 690,
+     "w": 500,
+     "h": 240,
+     "text": [
+      "Was ist mehr?",
+      "0,5 oder 0,45"
+     ],
+     "size": 54,
+     "keep": true,
+     "out": "Am Abend erzählt",
+     "enter": "fade",
+     "in": "Das ruft Max"
+    },
+    {
+     "id": "c_bank1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 260,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "Am Abend erzählt"
+    },
+    {
+     "id": "c_bank2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 840,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "Am Abend erzählt"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "id": "nora0",
+     "x": 260,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "Am Abend erzählt",
+     "moods": [
+      {
+       "at": "Gemeint ist",
+       "mood": "scared"
+      },
+      {
+       "at": "An der Tafel",
+       "mood": "worried"
+      },
+      {
+       "at": "Hinten kichert",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "shirt": "#F0A868",
+     "pants": "#5B6E9C",
+     "id": "max0",
+     "x": 840,
+     "look": "left",
+     "mood": "grin",
+     "keep": true,
+     "out": "Am Abend erzählt",
+     "talk": [
+      [
+       "@-2.0",
+       "@-0.25"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Und Nora denkt",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 160,
+     "y": 1075,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Am Abend erzählt"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 245,
+     "y": 1335,
+     "size": 46,
+     "beat": true,
+     "bpm": 130,
+     "in": "always",
+     "out": "Am Abend erzählt"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Das ist doch *voll* *einfach!*",
+     "x": 480,
+     "y": 990,
+     "maxW": 330,
+     "size": 42,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_gemeint",
+     "type": "tag",
+     "text": "gemeint: *Nora*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Gemeint ist",
+     "out": "Sie ist elf"
+    },
+    {
+     "id": "t_nora",
+     "type": "tag",
+     "text": "Nora, elf",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sie ist elf",
+     "out": "An der Tafel"
+    },
+    {
+     "id": "t_antwort",
+     "type": "tag",
+     "text": "Nora sagt: *0,45*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Nora hat vier",
+     "out": "Hinten kichert"
+    },
+    {
+     "id": "t_kichern",
+     "type": "tag",
+     "text": "hinten: *Kichern*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Hinten kichert",
+     "out": "Und Nora denkt"
+    },
+    {
+     "id": "th_alle",
+     "type": "thought",
+     "from": "nora0",
+     "text": "Jetzt wissen es *alle*.",
+     "x": 470,
+     "y": 1020,
+     "maxW": 300,
+     "size": 38,
+     "in": "Und Nora denkt",
+     "out": "Am Abend erzählt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend erzählt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "k_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 960,
+     "y": 600,
+     "w": 130,
+     "h": 130,
+     "night": true,
+     "keep": true,
+     "out": "Am Freitag"
+    },
+    {
+     "id": "k_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 982,
+     "y": 580,
+     "size": 32,
+     "z": 0.5,
+     "keep": true,
+     "out": "Am Freitag"
+    },
+    {
+     "id": "k_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 560,
+     "w": 420,
+     "h": 190,
+     "z": 3.5,
+     "keep": true,
+     "out": "Am Freitag"
+    },
+    {
+     "id": "k_tasse",
+     "type": "prop",
+     "kind": "cup",
+     "x": 680,
+     "y": 1288,
+     "w": 56,
+     "h": 64,
+     "color": "kids",
+     "z": 3.6,
+     "keep": true,
+     "out": "Am Freitag"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "id": "nora1",
+     "x": 260,
+     "look": "right",
+     "mood": "sad",
+     "enter": "fade",
+     "keep": true,
+     "out": "Am Freitag",
+     "hop": "Ach so",
+     "moods": [
+      {
+       "at": "Aber Max hat",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dann fragt sie",
+       "mood": "open"
+      },
+      {
+       "at": "Ach so",
+       "mood": "happy"
+      },
+      {
+       "at": "Oben bei Nora fehlt",
+       "mood": "grin"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "red",
+     "shirt": "#F2C6A0",
+     "pants": "#6B5B7B",
+     "id": "mama1",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "Am Freitag",
+     "gestures": [
+      {
+       "at": "Mama legt den",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Ach so",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 565,
+     "y": 470,
+     "w": 470,
+     "rowH": 88,
+     "legs": 0,
+     "ground": 844,
+     "rows": [
+      [
+       "ich"
+      ],
+      [
+       "mathe"
+      ],
+      [
+       "komma"
+      ]
+     ],
+     "keep": true,
+     "out": "Am Freitag",
+     "in": "Schau wo der",
+     "drawers": {
+      "ich": {
+       "label": "Ich",
+       "sub": "Nora",
+       "color": "kids",
+       "size": 44,
+       "in": "Ganz oben bei",
+       "states": [
+        {
+         "at": "Ich bin dumm",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Aber Max hat",
+         "state": "red"
+        },
+        {
+         "at": "Mama legt den",
+         "state": "normal"
+        },
+        {
+         "at": "Oben bei Nora fehlt",
+         "state": "gold"
+        }
+       ]
+      },
+      "mathe": {
+       "label": "Mathe",
+       "color": "idea",
+       "size": 40,
+       "in": "über eine Aufgabe",
+       "states": [
+        {
+         "at": "über eine Aufgabe",
+         "state": "glow"
+        },
+        {
+         "at": "Und die liegt",
+         "state": "normal"
+        }
+       ]
+      },
+      "komma": {
+       "label": "Kommazahlen vergleichen",
+       "color": "people",
+       "size": 32,
+       "in": "kleinen Schublade",
+       "states": [
+        {
+         "at": "kleinen Schublade",
+         "state": "glow"
+        },
+        {
+         "at": "Weißt du wie",
+         "state": "normal"
+        },
+        {
+         "at": "Mama legt den",
+         "state": "red"
+        },
+        {
+         "at": "Ach so",
+         "state": "check"
+        },
+        {
+         "at": "Oben bei Nora fehlt",
+         "state": "gold+check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "c_satz",
+     "type": "card",
+     "x": 172,
+     "y": 564,
+     "lines": [
+      "„Das ist doch",
+      "*voll einfach!*“"
+     ],
+     "size": 38,
+     "keep": true,
+     "out": "Am Freitag",
+     "moves": [
+      {
+       "at": "Mama legt den",
+       "x": 172,
+       "y": 776,
+       "dur": 1.0
+      }
+     ],
+     "in": "Schau wo der"
+    },
+    {
+     "id": "t_satz",
+     "type": "tag",
+     "text": "Wo ist der Satz *gelandet*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau wo der",
+     "out": "Ganz oben bei"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz oben: *Ich bin dumm*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben bei",
+     "out": "Aber Max hat"
+    },
+    {
+     "id": "t_aufgabe",
+     "type": "tag",
+     "text": "Max meint eine *Aufgabe*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Aber Max hat",
+     "out": "Und die liegt"
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "ganz *unten*: eine kleine Schublade",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und die liegt",
+     "out": "Weißt du wie"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_nenne",
+     "type": "tag",
+     "text": "Weißt du, wie ich das *nenne*?",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Weißt du wie",
+     "out": "Falsch einsortiert"
+    },
+    {
+     "id": "st_falsch",
+     "type": "stamp",
+     "text": "Falsch einsortiert.",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Falsch einsortiert",
+     "out": "Mama legt den"
+    }
+   ]
+  },
+  {
+   "at": "Mama legt den",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_runter",
+     "type": "tag",
+     "text": "der Satz kommt *nach unten*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama legt den",
+     "out": "Dann fragt sie"
+    },
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "*0,5* *Euro.* Wie viel Cent?",
+     "x": 700,
+     "y": 975,
+     "maxW": 320,
+     "size": 40,
+     "in": "Dann fragt sie",
+     "out": "Fünfzig"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "nora1",
+     "text": "*Fünfzig.*",
+     "x": 400,
+     "y": 1060,
+     "maxW": 200,
+     "size": 40,
+     "in": "Fünfzig",
+     "out": "Und null"
+    },
+    {
+     "id": "q2",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "Und *0,45*?",
+     "x": 700,
+     "y": 975,
+     "maxW": 260,
+     "size": 40,
+     "in": "Und null",
+     "out": "Fünfundvierzig"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "nora1",
+     "text": "Fünfundvierzig. *Ach* *so!* Fünfzig ist mehr!",
+     "x": 420,
+     "y": 1050,
+     "maxW": 330,
+     "size": 36,
+     "in": "Fünfundvierzig",
+     "out": "In der kleinen"
+    },
+    {
+     "id": "n_geld",
+     "type": "node",
+     "x": 940,
+     "y": 772,
+     "w": 230,
+     "h": 88,
+     "label": "Geld",
+     "sub": "50 Cent > 45 Cent",
+     "size": 34,
+     "color": "fresh",
+     "keep": true,
+     "out": "Am Freitag",
+     "states": [
+      {
+       "at": "nur ein Bild",
+       "state": "glow"
+      },
+      {
+       "at": "Oben bei Nora fehlt",
+       "state": "gold"
+      }
+     ],
+     "in": "nur ein Bild"
+    },
+    {
+     "id": "l_geld",
+     "type": "link",
+     "from": "komma",
+     "to": "n_geld",
+     "style": "gold",
+     "keep": true,
+     "out": "Am Freitag",
+     "in": "nur ein Bild"
+    },
+    {
+     "id": "t_bild",
+     "type": "tag",
+     "text": "Es fehlte nur ein *Bild*: Geld",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der kleinen",
+     "out": "Oben bei Nora fehlt"
+    },
+    {
+     "id": "t_nichts",
+     "type": "tag",
+     "text": "Oben bei Nora fehlt *gar nichts*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Oben bei Nora fehlt",
+     "out": "Und das hat"
+    }
+   ]
+  },
+  {
+   "at": "Und das hat",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_ueber",
+     "type": "tag",
+     "text": "Und das hat mich *überrascht*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und das hat",
+     "out": "Am Freitag"
+    }
+   ]
+  },
+  {
+   "at": "Am Freitag",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "f_tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 560,
+     "y": 690,
+     "w": 500,
+     "h": 240,
+     "text": [
+      "Kürze:",
+      "6/8"
+     ],
+     "size": 60,
+     "enter": "fade"
+    },
+    {
+     "id": "f_bank1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "id": "f_bank2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 760,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "id": "nora4",
+     "x": 300,
+     "look": "right",
+     "mood": "smile",
+     "enter": "fade",
+     "talk": [
+      [
+       "Bei mir hats",
+       "end:Schau so"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Nora könnte jetzt",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Schau so",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "moods": [
+      {
+       "at": "Sie sagt",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "shirt": "#F0A868",
+     "pants": "#5B6E9C",
+     "id": "max4",
+     "x": 760,
+     "look": "left",
+     "mood": "worried",
+     "enter": "fade",
+     "hop": "Einfach sagt man",
+     "moods": [
+      {
+       "at": "Bei mir hats",
+       "mood": "open"
+      },
+      {
+       "at": "Schau so",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "t_freitag",
+     "type": "tag",
+     "text": "Am Freitag hängt *Max*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Am Freitag",
+     "out": "Beim Kürzen"
+    },
+    {
+     "id": "t_kuerzen",
+     "type": "tag",
+     "text": "beim *Kürzen*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Beim Kürzen",
+     "out": "Nora könnte jetzt"
+    },
+    {
+     "id": "th_nora",
+     "type": "thought",
+     "from": "nora4",
+     "text": "Das ist doch *voll* *einfach* …",
+     "x": 440,
+     "y": 1020,
+     "maxW": 320,
+     "size": 36,
+     "in": "Nora könnte jetzt",
+     "out": "Sie sagt"
+    },
+    {
+     "id": "b_nora",
+     "type": "bubble",
+     "from": "nora4",
+     "text": "Bei mir hat’s auch *gedauert*. Schau, so.",
+     "x": 470,
+     "y": 1010,
+     "maxW": 340,
+     "size": 38,
+     "in": "Bei mir hats",
+     "out": "Einfach sagt man"
+    },
+    {
+     "id": "c_einfach",
+     "type": "card",
+     "x": 540,
+     "y": 960,
+     "lines": [
+      "*Einfach* sagt man oft,",
+      "wenn man vergessen hat,",
+      "wie lang es *gedauert* hat."
+     ],
+     "size": 46,
+     "in": "Einfach sagt man"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Hinten kichert",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Ich bin dumm",
+   "x": 560,
+   "y": 564
+  },
+  {
+   "at": "kleinen Schublade",
+   "x": 560,
+   "y": 772
+  },
+  {
+   "at": "Falsch einsortiert",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ach so",
+   "x": 560,
+   "y": 772
+  },
+  {
+   "at": "Oben bei Nora fehlt",
+   "x": 560,
+   "y": 564
+  },
+  {
+   "at": "Bei mir hats",
+   "x": 470,
+   "y": 1010
+  },
+  {
+   "at": "Einfach sagt man",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}
