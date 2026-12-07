@@ -204,10 +204,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max macht nie Fehler.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-07-abend-max-macht-nie-fehler",
+     "titel": "Max macht nie Fehler.",
+     "online": "2026-12-10 09:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-07"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",

@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-07",
    "slot": "abend",
+   "ordner": "episodes/2026-12-07-abend-max-macht-nie-fehler",
+   "slug": "max-macht-nie-fehler",
+   "titel": "Max macht nie Fehler.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 9",
+   "thema": "Elias vergleicht sein Unten (jeder Fehler, jedes Zögern) mit dem Oben von Max (alles richtig). Unter Max’ Oben liegt eine Schublade, die Elias nie sieht: Fehler im Auto (die Schwester fragt ihn ab). Elias rechnet nur, wenn es zählt; kleiner Schritt: Mama fragt die Siebener ab, Fehler, die nicht zählen. Wer nie Fehler macht, hat sie meistens schon woanders gemacht.",
+   "reihe": "Angst, einen Fehler zu machen",
+   "angst": "Angst, einen Fehler zu machen",
+   "zeile": 9,
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max macht nie Fehler.",
+   "kind": "Elias, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil steht ein Fehler von Elias an der Tafel. Für alle sichtbar. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max macht nie Fehler.“"
+   },
+   "dauer": {
+    "a": 85.3
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/sRim0LOcdRVjHIqaOHre",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf: Videos 1–4 von 7 einer neuen Angst (Rang 3). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.300 Credits).",
+   "fertig_am": "2026-12-07 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-10 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/sH8nqlnUt2.mp4",
+    "antwort": [
+     {
+      "postId": "cmxdn3avw04pnpn08eudoc77c",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxdn3ax004popn08eauuhpjw",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxdn3axl04pppn08dcuylwuv",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxdn3ay504pqpn08pjz0at9e",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-07",
+   "slot": "abend",
    "ordner": "episodes/2026-12-07-abend-ich-haetts-wissen-muessen",
    "slug": "ich-haetts-wissen-muessen",
    "titel": "Ich hab’s falsch gemacht – ich hätt’s wissen müssen.",
