@@ -103,7 +103,7 @@
   },
   {
    "angst": "Angst, etwas nicht sofort zu verstehen",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Nora, elf, 1. Klasse Mittelschule; Mama Julia, Papa Markus, Bruder Paul (7); Mathelehrerin Frau Lindner; Banknachbarin Selin; Max aus der Klasse; lange rote Haare, fliederfarbenes Shirt, blaue Hose; spielt Klavier",
    "videos": [
     {
@@ -169,10 +169,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Zu Hause heißt es wieder, ich muss mehr üben.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-07-morgen-zu-hause-heisst-es-wieder-mehr-ueben",
+     "titel": "Zu Hause heißt es wieder, ich muss mehr üben.",
+     "online": "2026-12-19 12:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-07"
     }
    ],
    "zeile": 7,

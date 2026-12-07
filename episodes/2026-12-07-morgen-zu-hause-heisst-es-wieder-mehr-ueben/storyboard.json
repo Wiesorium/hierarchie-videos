@@ -1,0 +1,876 @@
+{
+ "slug": "zu-hause-heisst-es-wieder-mehr-ueben",
+ "title": "Zu Hause heißt es wieder, ich muss mehr üben.",
+ "cta": "eltern",
+ "hero": "nora0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Zu Hause heißt es wieder, ich muss mehr üben.“",
+   "card": [
+    "Im Rucksack:",
+    "*ein Vierer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Nora am Heimweg zu Selin. Sie ist elf. Im Rucksack liegt der Mathetest. Ein Vierer. Dabei hat Nora jeden Tag geübt. Und trotzdem hört sie Papa schon sagen: Mehr üben.",
+  "block1": "Am Abend liegt der Test auf dem Küchentisch. Papa sagt wirklich: „Da musst du mehr üben.“ Nora schaut weg. Für sie klingt das wie: Du hast mich enttäuscht. Schau dir das als Knoten an. Oben steht: mehr üben. Mehr wovon?",
+  "rehook1": "Aber genau da liegt das Problem: Mehr ist eine Menge, keine Richtung.",
+  "block2": "Papa und Nora gehen den Test Aufgabe für Aufgabe durch. Plus kann sie. Minus kann sie. Mal kann sie. Nur beim Dividieren fehlt jedes Mal dieselbe Null. Immer dann, wenn die Zahl nicht hineinpasst. Der ganze Vierer hängt an einer kleinen Schublade.",
+  "rehook2": "Ich nenne das die Klavier-Regel.",
+  "block3": "Beim Klavier übt Nora nie das ganze Stück. Nur die eine schwere Stelle. Langsam. Fünfmal. Also machen Papa und Nora es genauso: zehn Minuten, nur die Null. Und Papa sieht jetzt nicht mehr nur den Vierer. Er sieht, was Nora alles kann. Und die eine Stelle, die noch fehlt.",
+  "closing": "Welche eine Stelle könnte dein Kind heute üben?",
+  "cta": "Sag heute nicht „Üb mehr“, sondern „Zeig mir die eine Stelle, wo’s hakt.“ Folg mir für mehr solche Sätze."
+ },
+ "question": [
+  "Welche eine Stelle könnte",
+  "dein Kind heute üben?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "„Zeig mir die eine",
+   "Stelle, wo’s hakt.“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "w_baum",
+     "type": "prop",
+     "kind": "tree",
+     "x": 980,
+     "w": 200,
+     "h": 420,
+     "keep": true,
+     "out": "Am Abend liegt"
+    },
+    {
+     "id": "w_rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 250,
+     "w": 90,
+     "h": 118,
+     "color": "#9FD3C7",
+     "z": 2.9,
+     "keep": true,
+     "out": "Am Abend liegt"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "id": "nora0",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "Am Abend liegt",
+     "talk": [
+      [
+       "@-3.0",
+       "@-0.2"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Ein Vierer",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei hat Nora",
+       "mood": "worried"
+      },
+      {
+       "at": "Und trotzdem",
+       "mood": "scared"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F4D58D",
+     "pants": "#6F86B8",
+     "id": "selin0",
+     "x": 720,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Am Abend liegt",
+     "moods": [
+      {
+       "at": "Ein Vierer",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 230,
+     "y": 1075,
+     "size": 78,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Am Abend liegt"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Zu Hause heißt es wieder, ich muss *mehr* *üben*.",
+     "x": 500,
+     "y": 1000,
+     "maxW": 400,
+     "size": 38,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_nora",
+     "type": "tag",
+     "text": "Nora, elf",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Sie ist elf",
+     "out": "Im Rucksack"
+    },
+    {
+     "id": "t_test",
+     "type": "tag",
+     "text": "im Rucksack: der *Mathetest*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Im Rucksack",
+     "out": "Ein Vierer"
+    },
+    {
+     "id": "st_vierer",
+     "type": "stamp",
+     "text": "ein Vierer",
+     "x": 540,
+     "y": 720,
+     "rot": -0.08,
+     "size": 66,
+     "in": "Ein Vierer",
+     "out": "Am Abend liegt"
+    },
+    {
+     "id": "t_geuebt",
+     "type": "tag",
+     "text": "jeden Tag *geübt*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Dabei hat Nora",
+     "out": "Und trotzdem"
+    },
+    {
+     "id": "th_papa",
+     "type": "thought",
+     "from": "nora0",
+     "text": "Papa: „*Mehr* *üben!*“",
+     "x": 470,
+     "y": 1010,
+     "maxW": 300,
+     "size": 38,
+     "in": "Und trotzdem",
+     "out": "Am Abend liegt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend liegt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "k_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1050,
+     "w": 120,
+     "h": 120,
+     "night": true,
+     "keep": true,
+     "out": "end",
+     "enter": "fade"
+    },
+    {
+     "id": "k_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 130,
+     "y": 1030,
+     "size": 30,
+     "z": 0.5,
+     "keep": true,
+     "out": "end",
+     "enter": "fade"
+    },
+    {
+     "id": "k_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 560,
+     "w": 440,
+     "h": 190,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "k_test",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 540,
+     "y": 1268,
+     "w": 150,
+     "h": 50,
+     "text": [
+      "Test: *4*"
+     ],
+     "size": 22,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "id": "nora1",
+     "x": 270,
+     "look": "right",
+     "mood": "worried",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "hop": "Er sieht was",
+     "gestures": [
+      {
+       "at": "Nur beim Dividieren",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ],
+     "moods": [
+      {
+       "at": "Nora schaut weg",
+       "mood": "sad"
+      },
+      {
+       "at": "Plus kann",
+       "mood": "open"
+      },
+      {
+       "at": "Mal kann",
+       "mood": "smile"
+      },
+      {
+       "at": "Nur beim Dividieren",
+       "mood": "worried"
+      },
+      {
+       "at": "Beim Klavier übt",
+       "mood": "open"
+      },
+      {
+       "at": "Also machen",
+       "mood": "happy"
+      },
+      {
+       "at": "Er sieht was",
+       "mood": "grin"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "shirt": "#9DB8D9",
+     "pants": "#4F4A5C",
+     "id": "papa1",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Da musst du",
+       "end:mehr üben"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa und Nora gehen",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Plus kann",
+       "mood": "smile"
+      },
+      {
+       "at": "Beim Klavier übt",
+       "mood": "open"
+      },
+      {
+       "at": "Er sieht was",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "b_papa",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "Da musst du *mehr* *üben*.",
+     "x": 690,
+     "y": 975,
+     "maxW": 320,
+     "size": 40,
+     "in": "Da musst du",
+     "out": "Nora schaut weg"
+    },
+    {
+     "id": "th_ent",
+     "type": "thought",
+     "from": "nora1",
+     "text": "Du hast mich *enttäuscht*.",
+     "x": 420,
+     "y": 1060,
+     "maxW": 300,
+     "size": 38,
+     "in": "Für sie klingt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_abend",
+     "type": "tag",
+     "text": "am Abend: der *Test* am Tisch",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Am Abend liegt",
+     "out": "Papa sagt wirklich"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 380,
+     "h": 100,
+     "label": "mehr üben",
+     "size": 44,
+     "color": "idea",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Oben steht",
+       "state": "glow"
+      },
+      {
+       "at": "Mehr wovon",
+       "state": "question"
+      },
+      {
+       "at": "Aber genau da",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Papa und Nora gehen",
+       "state": "normal"
+      },
+      {
+       "at": "nicht mehr nur",
+       "state": "dim"
+      }
+     ],
+     "in": "Oben steht"
+    },
+    {
+     "id": "t_wovon",
+     "type": "tag",
+     "text": "Mehr *wovon*?",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Mehr wovon",
+     "out": "Aber genau da"
+    }
+   ]
+  },
+  {
+   "at": "Aber genau da",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_problem",
+     "type": "tag",
+     "text": "Genau da liegt das *Problem*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Aber genau da",
+     "out": "Mehr ist eine"
+    },
+    {
+     "id": "t_menge",
+     "type": "tag",
+     "text": "eine *Menge*, keine *Richtung*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Mehr ist eine",
+     "out": "Papa und Nora gehen"
+    }
+   ]
+  },
+  {
+   "at": "Papa und Nora gehen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_aufgabe",
+     "type": "tag",
+     "text": "Aufgabe für *Aufgabe*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Papa und Nora gehen",
+     "out": "Plus kann"
+    },
+    {
+     "id": "n_plus",
+     "type": "node",
+     "x": 160,
+     "y": 690,
+     "w": 200,
+     "h": 90,
+     "label": "Plus",
+     "size": 36,
+     "color": "people",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "end:Plus kann sie",
+       "state": "check"
+      },
+      {
+       "at": "Er sieht was",
+       "state": "gold+check"
+      }
+     ],
+     "in": "Plus kann"
+    },
+    {
+     "id": "l_plus",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_plus",
+     "style": "line",
+     "keep": true,
+     "out": "end",
+     "in": "Plus kann"
+    },
+    {
+     "id": "n_minus",
+     "type": "node",
+     "x": 390,
+     "y": 690,
+     "w": 200,
+     "h": 90,
+     "label": "Minus",
+     "size": 36,
+     "color": "people",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "end:Minus kann sie",
+       "state": "check"
+      },
+      {
+       "at": "Er sieht was",
+       "state": "gold+check"
+      }
+     ],
+     "in": "Minus kann"
+    },
+    {
+     "id": "l_minus",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_minus",
+     "style": "line",
+     "keep": true,
+     "out": "end",
+     "in": "Minus kann"
+    },
+    {
+     "id": "n_mal",
+     "type": "node",
+     "x": 620,
+     "y": 690,
+     "w": 200,
+     "h": 90,
+     "label": "Mal",
+     "size": 36,
+     "color": "people",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "end:Mal kann sie",
+       "state": "check"
+      },
+      {
+       "at": "Er sieht was",
+       "state": "gold+check"
+      }
+     ],
+     "in": "Mal kann"
+    },
+    {
+     "id": "l_mal",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_mal",
+     "style": "line",
+     "keep": true,
+     "out": "end",
+     "in": "Mal kann"
+    }
+   ]
+  },
+  {
+   "at": "Nur beim Dividieren",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_div",
+     "type": "node",
+     "x": 870,
+     "y": 690,
+     "w": 250,
+     "h": 90,
+     "label": "Dividieren",
+     "size": 32,
+     "color": "kids",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Nur beim Dividieren",
+       "state": "question"
+      },
+      {
+       "at": "dieselbe Null",
+       "state": "red"
+      },
+      {
+       "at": "Ich nenne das",
+       "state": "normal"
+      },
+      {
+       "at": "Und die eine Stelle",
+       "state": "gold"
+      }
+     ],
+     "in": "Nur beim Dividieren"
+    },
+    {
+     "id": "l_div",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_div",
+     "style": "line",
+     "keep": true,
+     "out": "end",
+     "in": "Nur beim Dividieren"
+    },
+    {
+     "id": "n_null",
+     "type": "node",
+     "x": 870,
+     "y": 850,
+     "w": 200,
+     "h": 80,
+     "label": "die Null",
+     "size": 34,
+     "color": "kids",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "dieselbe Null",
+       "state": "red+shake"
+      },
+      {
+       "at": "Der ganze Vierer",
+       "state": "red+glow"
+      },
+      {
+       "at": "Ich nenne das",
+       "state": "red"
+      },
+      {
+       "at": "Also machen",
+       "state": "glow"
+      },
+      {
+       "at": "Und die eine Stelle",
+       "state": "gold+glow"
+      }
+     ],
+     "in": "dieselbe Null"
+    },
+    {
+     "id": "l_null",
+     "type": "link",
+     "from": "n_div",
+     "to": "n_null",
+     "style": "line",
+     "keep": true,
+     "out": "end",
+     "in": "dieselbe Null"
+    },
+    {
+     "id": "w_null",
+     "type": "icon",
+     "kind": "rain",
+     "x": 1000,
+     "y": 780,
+     "size": 58,
+     "color": "#B7B3C8",
+     "in": "dieselbe Null",
+     "out": "Also machen"
+    },
+    {
+     "id": "t_hinein",
+     "type": "tag",
+     "text": "wenn die Zahl *nicht hineinpasst*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Immer dann",
+     "out": "Der ganze Vierer"
+    },
+    {
+     "id": "t_vierer",
+     "type": "tag",
+     "text": "der ganze Vierer: *eine Schublade*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Der ganze Vierer",
+     "out": "Ich nenne das"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_regel",
+     "type": "stamp",
+     "text": "Klavier-Regel",
+     "x": 540,
+     "y": 950,
+     "rot": -0.06,
+     "size": 62,
+     "in": "Ich nenne das+0.5",
+     "out": "Beim Klavier übt"
+    }
+   ]
+  },
+  {
+   "at": "Beim Klavier übt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "n_klavier",
+     "type": "node",
+     "x": 520,
+     "y": 850,
+     "w": 330,
+     "h": 84,
+     "label": "Klavier",
+     "sub": "eine Stelle, langsam",
+     "size": 34,
+     "color": "fresh",
+     "icon": "note",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Beim Klavier übt",
+       "state": "glow"
+      },
+      {
+       "at": "Also machen",
+       "state": "gold"
+      }
+     ],
+     "in": "Beim Klavier übt"
+    },
+    {
+     "id": "l_klavier",
+     "type": "link",
+     "from": "n_klavier",
+     "to": "n_null",
+     "style": "gold",
+     "keep": true,
+     "out": "end",
+     "in": "Also machen"
+    },
+    {
+     "id": "t_stueck",
+     "type": "tag",
+     "text": "nie das *ganze* Stück",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Beim Klavier übt",
+     "out": "Nur die eine"
+    },
+    {
+     "id": "t_stelle",
+     "type": "tag",
+     "text": "nur die *eine* Stelle. Langsam.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Nur die eine",
+     "out": "Also machen"
+    },
+    {
+     "id": "t_zehn",
+     "type": "tag",
+     "text": "*zehn Minuten*, nur die Null",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Also machen",
+     "out": "Und Papa sieht"
+    },
+    {
+     "id": "t_nurvierer",
+     "type": "tag",
+     "text": "nicht mehr nur den *Vierer*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Und Papa sieht",
+     "out": "Er sieht was"
+    },
+    {
+     "id": "t_alles",
+     "type": "tag",
+     "text": "was Nora *alles kann*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Er sieht was",
+     "out": "Und die eine Stelle"
+    },
+    {
+     "id": "t_fehlt",
+     "type": "tag",
+     "text": "und die *eine* Stelle, die noch fehlt",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Und die eine Stelle",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ein Vierer",
+   "x": 540,
+   "y": 720
+  },
+  {
+   "at": "Oben steht",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Aber genau da",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "Plus kann",
+   "x": 160,
+   "y": 690
+  },
+  {
+   "at": "Nur beim Dividieren",
+   "x": 870,
+   "y": 690
+  },
+  {
+   "at": "Ich nenne das",
+   "x": 540,
+   "y": 950
+  },
+  {
+   "at": "Beim Klavier übt",
+   "x": 520,
+   "y": 850
+  },
+  {
+   "at": "Er sieht was",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}

@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-07",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-07-morgen-zu-hause-heisst-es-wieder-mehr-ueben",
+   "slug": "zu-hause-heisst-es-wieder-mehr-ueben",
+   "titel": "Zu Hause heißt es wieder, ich muss mehr üben.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 7",
+   "thema": "„Mehr üben“ ist ein Wort von oben: eine Menge, keine Richtung (und für Nora klingt es wie „Du hast mich enttäuscht“). Aufgabe für Aufgabe: Plus, Minus, Mal kann sie; beim Dividieren fehlt jedes Mal dieselbe Null. Klavier-Regel: nur die eine schwere Stelle üben, langsam – zehn Minuten, nur die Null. Papa sieht, was Nora alles kann.",
+   "reihe": "Angst, etwas nicht sofort zu verstehen",
+   "angst": "Angst, etwas nicht sofort zu verstehen",
+   "zeile": 7,
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Zu Hause heißt es wieder, ich muss mehr üben.",
+   "kind": "Nora, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "eltern",
+   "cta_text": "Sag heute nicht „Üb mehr“, sondern „Zeig mir die eine Stelle, wo’s hakt.“ Folg mir für mehr solche Sätze.",
+   "hooks": {
+    "a": "„Zu Hause heißt es wieder, ich muss mehr üben.“"
+   },
+   "dauer": {
+    "a": 88.0
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/rksLSaOCWAddYJqAKSG6",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf: Videos 5–7 von 7, damit ist die Angst fertig. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die drei Videos des Laufs etwa 3.900 Credits). Neu: Klavier als Requisite.",
+   "fertig_am": "2026-12-07 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-19 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/jIEpTbLGrw.mp4",
+    "antwort": [
+     {
+      "postId": "cmxcr2zc00jper107jjmb1i9r",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxcr2zcb0jpfr1077vy59kdg",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxcr2zcj0jpgr1071vukdoz2",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxcr2zct0jphr1070qllr9xw",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-07",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-07-morgen-vielleicht-bin-ich-einfach-zu-dumm-dafuer",
    "slug": "vielleicht-bin-ich-einfach-zu-dumm-dafuer",
    "titel": "Vielleicht bin ich einfach zu dumm dafür.",
