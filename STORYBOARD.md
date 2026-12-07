@@ -139,7 +139,8 @@ gewellte Schichten, `"slots"`: wie viele Schichten hineinpassen, damit mehrere F
 unten, h = Höhe, z. B. `"w": 280, "h": 200` neben einem Kind; niedriger machen: zweiten Kasten mit weniger Teilen am selben Anker
 einblenden (`"enter": "none"`) und ein loses Teil `"segments": 1, "lid": false` mit `moves` abheben), `mat` (Turnmatte, Standard
 hellblau, w × h, Oberkante y − h; ein Kind landet mit y = 1478 − h darauf), `springboard` (Sprungbrett, hinten flach, vorn hoch,
-Richtung `look`), `paper` (Kinderzeichnung: weißes Blatt, leicht schräg (`"rot"`), oben Buntstift-Himmel (`"sky"`: Farbe oder `false`), unten Wiese
+Richtung `look`), `piano` (Klavier, aufrecht von vorn: Holzgehäuse in `color`, Notenblatt mit Linien (`text` schreibt
+darauf), Tastatur bei y − 0,48·h; Standard `"w": 380, "h": 330`; ein Kind sitzt davor auf einer `bench` mit `pose: "sit"`), `paper` (Kinderzeichnung: weißes Blatt, leicht schräg (`"rot"`), oben Buntstift-Himmel (`"sky"`: Farbe oder `false`), unten Wiese
 (`"grass"`); darauf mit Icons wie `house`/`sun` und einer kleinen `tree`-Requisite malen) (y = Mitte). `text` (Zeile oder Liste), `size`, `color`, `screen` (Bildschirmfarbe).
 
 ### cabinet – der Wissensschrank

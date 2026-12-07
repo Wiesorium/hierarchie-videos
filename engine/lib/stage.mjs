@@ -248,6 +248,31 @@ const PROPS = {
     fillShape(ctx, () => { rrect(ctx, x - w / 2, y - h / 2, w, h, 10); }, pane, { sh: false });
     ctx.fillStyle = C.paper; ctx.fillRect(x - 6, y - h / 2, 12, h); ctx.fillRect(x - w / 2, y - 6, w, 12);
   },
+  // Upright piano (Klavier) standing on y, w wide, h high (lid at y - h): wooden case in "color" (default warm brown),
+  // a music stand with a sheet of staff lines ("text" writes on the sheet), the keyboard at y - 0.48 h with white and
+  // black keys, a lower panel and two toe blocks. A child sits in front on a bench (pose "sit").
+  piano(ctx, x, y, w = 380, h = 330, p = {}) {
+    const body = p.color ? col(p.color) : '#B88A73', dark = '#9A7060';
+    const top = y - h, ky = y - h * 0.48, kh = h * 0.09;
+    for (const s of [-1, 1]) fillShape(ctx, () => rrect(ctx, x + s * (w / 2 - 34) - 18, y - 46, 36, 46, 8), dark, { depth: 0.5 });
+    fillShape(ctx, () => rrect(ctx, x - w / 2 + 22, ky + kh, w - 44, y - 30 - (ky + kh), 12), body, { depth: 0.9 });
+    fillShape(ctx, () => rrect(ctx, x - w / 2, top, w, ky - top + 4, 16), body, { depth: 1.1 });
+    fillShape(ctx, () => rrect(ctx, x - w / 2 - 10, top - 6, w + 20, 22, 10), dark, { depth: 0.6 });
+    const sw = w * 0.46, sh = (ky - top) * 0.56, sy = top + (ky - top) * 0.2;
+    fillShape(ctx, () => rrect(ctx, x - sw / 2, sy, sw, sh, 8), C.paper, { depth: 0.4 });
+    ctx.save(); ctx.strokeStyle = 'rgba(74,53,82,0.35)'; ctx.lineWidth = 2;
+    for (const off of [0.2, 0.6]) for (let k = 0; k < 5; k++) { const ly = sy + sh * off + k * sh * 0.055; ctx.beginPath(); ctx.moveTo(x - sw / 2 + 12, ly); ctx.lineTo(x + sw / 2 - 12, ly); ctx.stroke(); }
+    ctx.restore();
+    if (p.text) textLines(ctx, p.text, x, sy + sh * 0.5, p.size || 26, C.ink);
+    const kx0 = x - w / 2 - 14, kw0 = w + 28, n = 14, kw = kw0 / n;
+    fillShape(ctx, () => rrect(ctx, kx0, ky, kw0, kh, 6), C.paper, { depth: 0.6 });
+    ctx.save(); ctx.strokeStyle = 'rgba(74,53,82,0.25)'; ctx.lineWidth = 2;
+    for (let i = 1; i < n; i++) { ctx.beginPath(); ctx.moveTo(kx0 + i * kw, ky + 3); ctx.lineTo(kx0 + i * kw, ky + kh - 3); ctx.stroke(); }
+    ctx.fillStyle = C.ink;
+    for (let i = 1; i < n; i++) { const m = i % 7; if (m === 3 || m === 0) continue; rrect(ctx, kx0 + i * kw - kw * 0.3, ky + 1, kw * 0.6, kh * 0.58, 3); ctx.fill(); }
+    ctx.restore();
+    fillShape(ctx, () => rrect(ctx, kx0, ky + kh - 2, kw0, 14, 6), dark, { depth: 0.5 });
+  },
   bed(ctx, x, y, w = 520, h = 210) {
     fillShape(ctx, () => { rrect(ctx, x - w / 2, y - h, 40, h, 14); }, C.wood);
     fillShape(ctx, () => { rrect(ctx, x - w / 2, y - h * 0.5, w, h * 0.38, 18); }, C.paper);
