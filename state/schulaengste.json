@@ -214,10 +214,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Mein Fehler steht jetzt für alle sichtbar an der Tafel.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-07-abend-mein-fehler-steht-an-der-tafel",
+     "titel": "Mein Fehler steht jetzt für alle sichtbar an der Tafel.",
+     "online": "2026-12-12 09:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-07"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

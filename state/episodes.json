@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-07",
    "slot": "abend",
+   "ordner": "episodes/2026-12-07-abend-mein-fehler-steht-an-der-tafel",
+   "slug": "mein-fehler-steht-an-der-tafel",
+   "titel": "Mein Fehler steht jetzt für alle sichtbar an der Tafel.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 9",
+   "thema": "Elias glaubt, die Klasse sieht ganz oben „Elias kann nicht rechnen“. An der Tafel steht eine Rechnung mit einer einzigen Stelle: die gemerkte Eins. Die Kinder schauen kaum auf ihn, sondern ins eigene Heft; Max hat denselben Fehler. Ein Fehler an der Tafel gehört nie nur einem Kind, die ganze Klasse lernt daran.",
+   "reihe": "Angst, einen Fehler zu machen",
+   "angst": "Angst, einen Fehler zu machen",
+   "zeile": 9,
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Mein Fehler steht jetzt für alle sichtbar an der Tafel.",
+   "kind": "Elias, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind sich nicht mehr an die Tafel traut.",
+   "hooks": {
+    "a": "„Mein Fehler steht jetzt für alle sichtbar an der Tafel.“"
+   },
+   "dauer": {
+    "a": 85.5
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/sRim0LOcdRVjHIqaOHre",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf: Videos 1–4 von 7 einer neuen Angst (Rang 3). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.300 Credits).",
+   "fertig_am": "2026-12-07 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-12 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/SrHKL6QdEi.mp4",
+    "antwort": [
+     {
+      "postId": "cmxdn5g1q04tcpn08o9h5odbs",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxdn5g2b04tdpn08i97ckptb",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxdn5g2v04tepn08ernsva40",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxdn5g3f04tfpn08lxhm69up",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-07",
+   "slot": "abend",
    "ordner": "episodes/2026-12-07-abend-max-macht-nie-fehler",
    "slug": "max-macht-nie-fehler",
    "titel": "Max macht nie Fehler.",
