@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-07",
    "slot": "abend",
+   "ordner": "episodes/2026-12-07-abend-sie-streicht-es-rot-an-schon-wieder",
+   "slug": "sie-streicht-es-rot-an-schon-wieder",
+   "titel": "Sie streicht es rot an und sagt: „Schon wieder.“",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 9",
+   "thema": "Elias hört in „Schon wieder“ „Du lernst es nie“. Im Schrank Rechtschreiben: groß/klein und doppelte Buchstaben kann er, jeder rote Strich liegt in „das oder dass“. Ein Lieblingsfehler ist eine gute Nachricht: Schon wieder heißt „genau hier“. Frau Wagner zeigt die Ersatzprobe mit „dieses“; beim nächsten Diktat: „Schon wieder richtig.“",
+   "reihe": "Angst, einen Fehler zu machen",
+   "angst": "Angst, einen Fehler zu machen",
+   "zeile": 9,
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie streicht es rot an und sagt: „Schon wieder.“",
+   "kind": "Elias, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "kommentieren",
+   "cta_text": "Schreib ihn mir in die Kommentare. Ich bin gespannt, welcher am häufigsten kommt.",
+   "hooks": {
+    "a": "„Sie streicht es rot an und sagt: ‚Schon wieder.‘“"
+   },
+   "dauer": {
+    "a": 89.0
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/sRim0LOcdRVjHIqaOHre",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf: Videos 1–4 von 7 einer neuen Angst (Rang 3). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.300 Credits).",
+   "fertig_am": "2026-12-07 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-14 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/YS8CBoN6fR.mp4",
+    "antwort": [
+     {
+      "postId": "cmxdn5osg04rtnt07et5n9u2k",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxdn5osr04runt078adbt1k1",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxdn5ot104rvnt07huuhmzom",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxdn5ot904rwnt07s3px27xa",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-07",
+   "slot": "abend",
    "ordner": "episodes/2026-12-07-abend-mein-fehler-steht-an-der-tafel",
    "slug": "mein-fehler-steht-an-der-tafel",
    "titel": "Mein Fehler steht jetzt für alle sichtbar an der Tafel.",

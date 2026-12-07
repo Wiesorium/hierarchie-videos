@@ -224,10 +224,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie streicht es rot an und sagt: „Schon wieder.“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-07-abend-sie-streicht-es-rot-an-schon-wieder",
+     "titel": "Sie streicht es rot an und sagt: „Schon wieder.“",
+     "online": "2026-12-14 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-07"
     },
     {
      "winkel": "Reaktion Mitschüler",
