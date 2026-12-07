@@ -159,10 +159,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Vielleicht bin ich einfach zu dumm dafür.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-07-morgen-vielleicht-bin-ich-einfach-zu-dumm-dafuer",
+     "titel": "Vielleicht bin ich einfach zu dumm dafür.",
+     "online": "2026-12-17 12:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-07"
     },
     {
      "winkel": "Versagensangst vor Eltern",

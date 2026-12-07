@@ -1,0 +1,837 @@
+{
+ "slug": "vielleicht-bin-ich-einfach-zu-dumm-dafuer",
+ "title": "Vielleicht bin ich einfach zu dumm dafür.",
+ "cta": "kurs-bio",
+ "hero": "nora0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Vielleicht bin ich einfach zu dumm dafür.“",
+   "card": [
+    "Heute: Winkel.",
+    "*Nichts getroffen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Nora am Abend am Klavier. Sie ist elf. Auf dem Klavier liegt das Mathe-Heft. Heute waren Winkel dran, und Nora hat keinen einzigen richtig gemessen. Jetzt klebt sie sich ein Etikett auf. Merk dir das Wort dafür. Das wird gleich wichtig.",
+  "block1": "Ganz oben klebt jetzt: zu dumm dafür. Papa setzt sich zu ihr und fragt nur: „Wofür genau?“ „Für Mathe.“ Papa holt ihr Heft. Unter Mathe liegen Schubladen. Das Wort je. Die Viertel. Der Umfang. Das Kürzen. Die Kommazahlen.",
+  "rehook1": "So. Jetzt der wichtige Teil.",
+  "block2": "Bei jeder Schublade fragt Papa: „Sofort verstanden?“ „Nein.“ „Und jetzt?“ „Ja.“ Fünfmal nein. Fünfmal ja. Unter dem Etikett liegt kein einziges Nie. Nur lauter Nicht-sofort.",
+  "rehook2": "Und jetzt vergleich das mal mit dem Klavier.",
+  "block3": "Das Stück, das Nora gerade spielt, konnte sie im September keinen Takt lang. Hat sie da gesagt: zu dumm? Nein. Sie hat gesagt: noch nicht. Nora zieht das alte Etikett ab. Und schreibt ein neues: Ich versteh’s nicht sofort. Aber ich versteh’s.",
+  "closing": "Was hat dein Kind auch nicht sofort verstanden – und dann doch?",
+  "cta": "Wie du mit deinem Kind so nach unten schaust, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Was hat dein Kind auch nicht",
+  "sofort verstanden – und dann doch?"
+ ],
+ "endcard": {
+  "title": "Zurück zur Entdeckerfreude",
+  "pill": "Minikurs für Eltern",
+  "lines": [
+   "Von „zu dumm“",
+   "zu „nicht sofort“"
+  ],
+  "button": "Link in meiner Bio"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "z_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 170,
+     "y": 640,
+     "w": 160,
+     "h": 160,
+     "night": true,
+     "keep": true,
+     "out": "Ganz oben klebt"
+    },
+    {
+     "id": "z_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 198,
+     "y": 614,
+     "size": 38,
+     "z": 0.5,
+     "keep": true,
+     "out": "Ganz oben klebt"
+    },
+    {
+     "id": "z_klavier",
+     "type": "prop",
+     "kind": "piano",
+     "x": 780,
+     "w": 380,
+     "h": 330,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "z_heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 700,
+     "y": 1122,
+     "w": 130,
+     "h": 46,
+     "text": [
+      "Mathe"
+     ],
+     "size": 22,
+     "z": 0.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "z_bank",
+     "type": "prop",
+     "kind": "bench",
+     "x": 460,
+     "w": 230,
+     "h": 100,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "shirt": "#C9B6E4",
+     "pants": "#4E6A8F",
+     "id": "nora0",
+     "x": 450,
+     "look": "right",
+     "mood": "sad",
+     "pose": "sit",
+     "y": 1418,
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "@-2.6",
+       "@-0.2"
+      ]
+     ],
+     "hop": "Aber ich",
+     "moods": [
+      {
+       "at": "Heute waren",
+       "mood": "worried"
+      },
+      {
+       "at": "Jetzt klebt",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa setzt sich",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und jetzt Ja",
+       "mood": "open"
+      },
+      {
+       "at": "Nur lauter",
+       "mood": "smile"
+      },
+      {
+       "at": "Nora zieht",
+       "mood": "happy"
+      },
+      {
+       "at": "Aber ich",
+       "mood": "grin"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 340,
+     "y": 1090,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Ganz oben klebt"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Vielleicht bin ich einfach *zu* *dumm* dafür.",
+     "x": 580,
+     "y": 990,
+     "maxW": 380,
+     "size": 38,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_nora",
+     "type": "tag",
+     "text": "Nora, elf",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Sie ist elf",
+     "out": "Auf dem Klavier"
+    },
+    {
+     "id": "t_heft",
+     "type": "tag",
+     "text": "auf dem Klavier: das *Mathe-Heft*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Auf dem Klavier",
+     "out": "Heute waren"
+    },
+    {
+     "id": "t_winkel",
+     "type": "tag",
+     "text": "heute: *Winkel*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Heute waren",
+     "out": "und Nora hat"
+    },
+    {
+     "id": "t_keinen",
+     "type": "tag",
+     "text": "*keinen* richtig gemessen",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "und Nora hat",
+     "out": "Jetzt klebt"
+    },
+    {
+     "id": "st_etikett",
+     "type": "stamp",
+     "text": "zu dumm dafür",
+     "x": 560,
+     "y": 760,
+     "rot": -0.08,
+     "size": 62,
+     "in": "ein Etikett",
+     "out": "Ganz oben klebt"
+    },
+    {
+     "id": "t_merk",
+     "type": "tag",
+     "text": "Merk dir: *dafür*",
+     "x": 540,
+     "y": 560,
+     "color": "rose",
+     "in": "Merk dir",
+     "out": "Ganz oben klebt"
+    }
+   ]
+  },
+  {
+   "at": "Ganz oben klebt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 800,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "etikett"
+      ],
+      [
+       "mathe"
+      ],
+      [
+       "je",
+       "viertel",
+       "umfang",
+       "kuerzen",
+       "komma"
+      ]
+     ],
+     "keep": true,
+     "out": "end",
+     "drawers": {
+      "etikett": {
+       "label": "zu dumm dafür",
+       "color": "kids",
+       "size": 46,
+       "emptyLabel": " ",
+       "states": [
+        {
+         "at": "Ganz oben klebt",
+         "state": "heavy+red"
+        },
+        {
+         "at": "kein einziges",
+         "state": "red+shake"
+        },
+        {
+         "at": "Nur lauter",
+         "state": "red"
+        },
+        {
+         "at": "zieht das alte",
+         "state": "empty"
+        }
+       ]
+      },
+      "mathe": {
+       "label": "Mathe",
+       "color": "idea",
+       "size": 42,
+       "in": "Für Mathe",
+       "states": [
+        {
+         "at": "Für Mathe",
+         "state": "glow"
+        },
+        {
+         "at": "Papa holt",
+         "state": "normal"
+        }
+       ]
+      },
+      "je": {
+       "label": "je",
+       "color": "people",
+       "size": 34,
+       "noKnob": true,
+       "in": "Das Wort je",
+       "states": [
+        {
+         "at": "Das Wort je",
+         "state": "glow"
+        },
+        {
+         "at": "So Jetzt der",
+         "state": "normal"
+        },
+        {
+         "at": "Sofort verstanden",
+         "state": "question"
+        },
+        {
+         "at": "Und jetzt Ja",
+         "state": "check"
+        },
+        {
+         "at": "Aber ich",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "viertel": {
+       "label": "Viertel",
+       "color": "people",
+       "size": 34,
+       "noKnob": true,
+       "in": "Die Viertel",
+       "states": [
+        {
+         "at": "Die Viertel",
+         "state": "glow"
+        },
+        {
+         "at": "So Jetzt der",
+         "state": "normal"
+        },
+        {
+         "at": "Sofort verstanden",
+         "state": "question"
+        },
+        {
+         "at": "Und jetzt Ja",
+         "state": "check"
+        },
+        {
+         "at": "Aber ich",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "umfang": {
+       "label": "Umfang",
+       "color": "people",
+       "size": 34,
+       "noKnob": true,
+       "in": "Der Umfang",
+       "states": [
+        {
+         "at": "Der Umfang",
+         "state": "glow"
+        },
+        {
+         "at": "So Jetzt der",
+         "state": "normal"
+        },
+        {
+         "at": "Sofort verstanden",
+         "state": "question"
+        },
+        {
+         "at": "Und jetzt Ja",
+         "state": "check"
+        },
+        {
+         "at": "Aber ich",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "kuerzen": {
+       "label": "Kürzen",
+       "color": "people",
+       "size": 34,
+       "noKnob": true,
+       "in": "Das Kürzen",
+       "states": [
+        {
+         "at": "Das Kürzen",
+         "state": "glow"
+        },
+        {
+         "at": "So Jetzt der",
+         "state": "normal"
+        },
+        {
+         "at": "Sofort verstanden",
+         "state": "question"
+        },
+        {
+         "at": "Und jetzt Ja",
+         "state": "check"
+        },
+        {
+         "at": "Aber ich",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "komma": {
+       "label": "Komma",
+       "color": "people",
+       "size": 34,
+       "noKnob": true,
+       "in": "Die Kommazahlen",
+       "states": [
+        {
+         "at": "Die Kommazahlen",
+         "state": "glow"
+        },
+        {
+         "at": "So Jetzt der",
+         "state": "normal"
+        },
+        {
+         "at": "Sofort verstanden",
+         "state": "question"
+        },
+        {
+         "at": "Und jetzt Ja",
+         "state": "check"
+        },
+        {
+         "at": "Aber ich",
+         "state": "gold+check"
+        }
+       ]
+      }
+     },
+     "in": "Ganz oben klebt"
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "shirt": "#9DB8D9",
+     "pants": "#4F4A5C",
+     "id": "papa1",
+     "x": 170,
+     "look": "right",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Wofür genau",
+       "end:Wofür genau"
+      ],
+      [
+       "Sofort verstanden",
+       "end:Sofort verstanden"
+      ],
+      [
+       "Und jetzt Ja",
+       "end:Und jetzt"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Bei jeder Schublade",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Und jetzt Ja",
+       "mood": "happy"
+      },
+      {
+       "at": "Und jetzt vergleich",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber ich",
+       "mood": "happy"
+      }
+     ],
+     "in": "Papa setzt sich"
+    },
+    {
+     "id": "q_wofuer",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "*Wofür* genau?",
+     "x": 330,
+     "y": 950,
+     "maxW": 260,
+     "size": 40,
+     "in": "Wofür genau",
+     "out": "Für Mathe"
+    },
+    {
+     "id": "a_mathe",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Für *Mathe*.",
+     "x": 620,
+     "y": 1040,
+     "maxW": 220,
+     "size": 40,
+     "in": "Für Mathe",
+     "out": "Papa holt"
+    },
+    {
+     "id": "t_wofuer",
+     "type": "tag",
+     "text": "zu dumm *wofür*?",
+     "x": 600,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa setzt sich",
+     "out": "Wofür genau"
+    },
+    {
+     "id": "t_holt",
+     "type": "tag",
+     "text": "Papa holt ihr *Heft*",
+     "x": 600,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa holt",
+     "out": "Unter Mathe"
+    },
+    {
+     "id": "t_unter",
+     "type": "tag",
+     "text": "unter Mathe: *Schubladen*",
+     "x": 600,
+     "y": 940,
+     "color": "plum",
+     "in": "Unter Mathe",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "So. Jetzt der *wichtige* Teil.",
+     "x": 600,
+     "y": 940,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Bei jeder Schublade"
+    }
+   ]
+  },
+  {
+   "at": "Bei jeder Schublade",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "q_sofort",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "*Sofort* verstanden?",
+     "x": 330,
+     "y": 950,
+     "maxW": 280,
+     "size": 40,
+     "in": "Sofort verstanden",
+     "out": "Nein"
+    },
+    {
+     "id": "a_nein",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "Nein.",
+     "x": 600,
+     "y": 1040,
+     "maxW": 160,
+     "size": 40,
+     "in": "Nein",
+     "out": "Und jetzt Ja"
+    },
+    {
+     "id": "q_jetzt",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "Und *jetzt*?",
+     "x": 330,
+     "y": 950,
+     "maxW": 240,
+     "size": 40,
+     "in": "Und jetzt Ja",
+     "out": "end:Und jetzt Ja"
+    },
+    {
+     "id": "a_ja",
+     "type": "bubble",
+     "from": "nora0",
+     "text": "*Ja!*",
+     "x": 600,
+     "y": 1040,
+     "maxW": 140,
+     "size": 42,
+     "in": "end:Und jetzt Ja",
+     "out": "Fünfmal nein"
+    },
+    {
+     "id": "t_fuenf",
+     "type": "tag",
+     "text": "fünfmal *nein*, fünfmal *ja*",
+     "x": 600,
+     "y": 940,
+     "color": "plum",
+     "in": "Fünfmal nein",
+     "out": "Unter dem Etikett"
+    },
+    {
+     "id": "t_nie",
+     "type": "tag",
+     "text": "kein einziges *Nie*",
+     "x": 600,
+     "y": 940,
+     "color": "plum",
+     "in": "Unter dem Etikett",
+     "out": "Nur lauter"
+    },
+    {
+     "id": "t_nichtsofort",
+     "type": "tag",
+     "text": "nur lauter *Nicht-sofort*",
+     "x": 600,
+     "y": 940,
+     "color": "rose",
+     "in": "Nur lauter",
+     "out": "Und jetzt vergleich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_klavier",
+     "type": "tag",
+     "text": "Und jetzt: das *Klavier*",
+     "x": 600,
+     "y": 940,
+     "color": "rose",
+     "in": "Und jetzt vergleich",
+     "out": "Das Stück"
+    }
+   ]
+  },
+  {
+   "at": "Das Stück",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "note1",
+     "type": "icon",
+     "kind": "note",
+     "x": 660,
+     "y": 1030,
+     "size": 58,
+     "in": "Das Stück"
+    },
+    {
+     "id": "note2",
+     "type": "icon",
+     "kind": "note",
+     "x": 780,
+     "y": 1010,
+     "size": 58,
+     "in": "Das Stück+0.3"
+    },
+    {
+     "id": "note3",
+     "type": "icon",
+     "kind": "note",
+     "x": 900,
+     "y": 1030,
+     "size": 58,
+     "in": "Das Stück+0.6"
+    },
+    {
+     "id": "t_sept",
+     "type": "tag",
+     "text": "im September: *keinen* Takt",
+     "x": 600,
+     "y": 940,
+     "color": "plum",
+     "in": "Das Stück",
+     "out": "Hat sie da"
+    },
+    {
+     "id": "t_dumm",
+     "type": "tag",
+     "text": "„zu dumm“?",
+     "x": 600,
+     "y": 940,
+     "color": "plum",
+     "in": "Hat sie da",
+     "out": "Sie hat gesagt"
+    },
+    {
+     "id": "x_dumm",
+     "type": "icon",
+     "kind": "cross",
+     "x": 800,
+     "y": 940,
+     "size": 56,
+     "in": "Nein",
+     "out": "Sie hat gesagt"
+    },
+    {
+     "id": "st_noch",
+     "type": "stamp",
+     "text": "noch nicht.",
+     "x": 600,
+     "y": 940,
+     "rot": -0.06,
+     "size": 60,
+     "in": "noch nicht",
+     "out": "Nora zieht"
+    },
+    {
+     "id": "t_ab",
+     "type": "tag",
+     "text": "altes Etikett: *ab*",
+     "x": 600,
+     "y": 940,
+     "color": "plum",
+     "in": "Nora zieht",
+     "out": "Und schreibt"
+    },
+    {
+     "id": "c_neu",
+     "type": "card",
+     "x": 540,
+     "y": 568,
+     "lines": [
+      "Ich versteh’s nicht sofort.",
+      "*Aber ich versteh’s.*"
+     ],
+     "size": 44,
+     "in": "Und schreibt"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "ein Etikett",
+   "x": 560,
+   "y": 760
+  },
+  {
+   "at": "Für Mathe",
+   "x": 540,
+   "y": 680
+  },
+  {
+   "at": "Das Wort je",
+   "x": 226,
+   "y": 792
+  },
+  {
+   "at": "kein einziges",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "x": 600,
+   "y": 940
+  },
+  {
+   "at": "noch nicht",
+   "x": 600,
+   "y": 940
+  },
+  {
+   "at": "zieht das alte",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Aber ich",
+   "x": 540,
+   "y": 568
+  }
+ ]
+}
