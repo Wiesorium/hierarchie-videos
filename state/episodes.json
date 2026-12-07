@@ -3,6 +3,65 @@
  "videos": [
   {
    "datum": "2026-12-07",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-07-abend-ich-haetts-wissen-muessen",
+   "slug": "ich-haetts-wissen-muessen",
+   "titel": "Ich hab’s falsch gemacht – ich hätt’s wissen müssen.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 9",
+   "thema": "„Ich hätt’s wissen müssen“ legt den Fehler ganz oben ab, beim Wissen. Unter dem Teilen liegen zwei Schubladen: wissen, wie es geht (voll) und nachschauen, ob es stimmt (leer). Elias wusste es; es fehlte nur das Nachschauen. Kleiner Schritt: zurückrechnen (21 × 4 = 84, nicht 840).",
+   "reihe": "Angst, einen Fehler zu machen",
+   "angst": "Angst, einen Fehler zu machen",
+   "zeile": 9,
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich hab's falsch gemacht – ich hätt's wissen müssen.",
+   "kind": "Elias, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn du „Ich hätt’s wissen müssen“ von zu Hause kennst.",
+   "hooks": {
+    "a": "„Ich hab’s falsch gemacht – ich hätt’s wissen müssen.“"
+   },
+   "dauer": {
+    "a": 81.3
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/sRim0LOcdRVjHIqaOHre",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf: Videos 1–4 von 7 einer neuen Angst (Rang 3). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die vier Videos des Laufs etwa 5.300 Credits).",
+   "fertig_am": "2026-12-07 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-08 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/y4ygMyCx7p.mp4",
+    "antwort": [
+     {
+      "postId": "cmxdn2xhx04o6nt07c7i3dts3",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxdn2xjf04o7nt07z9wotb9x",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxdn2xjv04o8nt07v2nvugf9",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxdn2xkk04o9nt07v2w44qiv",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-07",
    "slot": "morgen",
    "ordner": "episodes/2026-12-07-morgen-zu-hause-heisst-es-wieder-mehr-ueben",
    "slug": "zu-hause-heisst-es-wieder-mehr-ueben",

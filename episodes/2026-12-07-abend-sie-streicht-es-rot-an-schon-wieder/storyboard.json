@@ -1,0 +1,936 @@
+{
+ "slug": "sie-streicht-es-rot-an-schon-wieder",
+ "title": "Sie streicht es rot an und sagt: „Schon wieder.“",
+ "cta": "kommentieren",
+ "hero": "elias0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie streicht es rot an und sagt: ‚Schon wieder.‘“",
+   "card": [
+    "Diktat zurück.",
+    "*Elias wird ganz still.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das erzählt Elias beim Abendessen. Er ist zehn. Im Diktat hat Frau Wagner ein Wort rot angestrichen. Gesagt hat sie nur zwei Wörter: Schon wieder. Gehört hat Elias: Du lernst es nie.",
+  "block1": "Mama holt die alten Diktate. Schau, was oben im Schrank steht: Rechtschreiben. Darunter die Schubladen. Groß und klein? Kann Elias. Doppelte Buchstaben? Kann er. Und dann eine kleine Schublade: das oder dass. Jeder rote Strich der letzten Wochen liegt genau da.",
+  "rehook1": "Dafür gibt’s einen Namen. Wenn du ihn kennst, siehst du ihn überall.",
+  "block2": "Das ist ein Lieblingsfehler. Er kommt immer wieder, an derselben Stelle. Und genau das ist eine gute Nachricht. Schon wieder heißt nicht: Du kannst es nie. Schon wieder heißt: Hier. Genau hier. Die Angst wohnt nicht im ganzen Schreiben. Sie wohnt in einer kleinen Schublade.",
+  "rehook2": "Das dauert zwei Minuten und löst den Großteil.",
+  "block3": "Am nächsten Tag fragt Elias Frau Wagner: „Wie merk ich mir das?“ Sie lächelt. „Kannst du statt das auch dieses sagen? Dann mit einem Es. Sonst mit zwei.“ Elias probiert es, Satz für Satz. Beim nächsten Diktat schreibt Frau Wagner daneben: Schon wieder richtig.",
+  "closing": "Welcher Lieblingsfehler kommt bei deinem Kind immer wieder?",
+  "cta": "Schreib ihn mir in die Kommentare. Ich bin gespannt, welcher am häufigsten kommt."
+ },
+ "question": [
+  "Welcher Lieblingsfehler kommt",
+  "bei deinem Kind immer wieder?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Welcher Lieblingsfehler",
+   "kommt bei euch immer wieder?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "k_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 960,
+     "y": 600,
+     "w": 130,
+     "h": 130,
+     "night": true,
+     "keep": true,
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "k_mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 982,
+     "y": 580,
+     "size": 32,
+     "z": 0.5,
+     "keep": true,
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "k_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 560,
+     "w": 420,
+     "h": 190,
+     "z": 3.5,
+     "keep": true,
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "k_teller1",
+     "type": "prop",
+     "kind": "plate",
+     "x": 470,
+     "y": 1288,
+     "w": 110,
+     "h": 30,
+     "food": true,
+     "z": 3.6,
+     "keep": true,
+     "out": "Mama holt die"
+    },
+    {
+     "id": "k_heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 640,
+     "y": 1272,
+     "w": 130,
+     "h": 50,
+     "text": [
+      "Diktat"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "keep": true,
+     "out": "Am nächsten Tag"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#A9CBEA",
+     "pants": "#6B6F7E",
+     "id": "elias0",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "Am nächsten Tag",
+     "moods": [
+      {
+       "at": "Gehört hat Elias",
+       "mood": "sad"
+      },
+      {
+       "at": "Kann Elias",
+       "mood": "smile"
+      },
+      {
+       "at": "das oder dass",
+       "mood": "worried"
+      },
+      {
+       "at": "Dafür gibts",
+       "mood": "open"
+      },
+      {
+       "at": "Schon wieder heißt Hier",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "@-3.0",
+       "@-0.2"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#EFA58F",
+     "pants": "#5E5470",
+     "id": "mama0",
+     "x": 840,
+     "look": "left",
+     "mood": "worried",
+     "keep": true,
+     "out": "Am nächsten Tag",
+     "moods": [
+      {
+       "at": "Mama holt die",
+       "mood": "smile"
+      },
+      {
+       "at": "Und genau das",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama holt die",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Jeder rote Strich",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1075,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Mama holt die"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 285,
+     "y": 1335,
+     "size": 46,
+     "beat": true,
+     "bpm": 120,
+     "in": "always",
+     "out": "Mama holt die"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "elias0",
+     "text": "Sie streicht es *rot* an und sagt: *Schon wieder.*",
+     "x": 470,
+     "y": 1000,
+     "maxW": 330,
+     "size": 36,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_elias",
+     "type": "tag",
+     "text": "Elias, zehn",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Er ist zehn",
+     "out": "Im Diktat"
+    },
+    {
+     "id": "t_wort",
+     "type": "tag",
+     "text": "im Diktat: ein Wort, *rot*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Im Diktat",
+     "out": "Gesagt hat sie"
+    },
+    {
+     "id": "t_gesagt",
+     "type": "tag",
+     "text": "gesagt: *Schon wieder.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Gesagt hat sie",
+     "out": "Gehört hat Elias"
+    },
+    {
+     "id": "th_nie",
+     "type": "thought",
+     "from": "elias0",
+     "text": "Du lernst es *nie*.",
+     "x": 470,
+     "y": 1030,
+     "maxW": 280,
+     "size": 42,
+     "in": "Gehört hat Elias",
+     "out": "Mama holt die"
+    }
+   ]
+  },
+  {
+   "at": "Mama holt die",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "hf_a",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 450,
+     "y": 1272,
+     "w": 110,
+     "h": 44,
+     "text": [
+      "Diktat"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "enter": "pop",
+     "keep": true,
+     "out": "Am nächsten Tag",
+     "in": "Mama holt die"
+    },
+    {
+     "id": "hf_b",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 540,
+     "y": 1262,
+     "w": 110,
+     "h": 44,
+     "text": [
+      "Diktat"
+     ],
+     "size": 18,
+     "z": 3.55,
+     "enter": "pop",
+     "keep": true,
+     "out": "Am nächsten Tag",
+     "in": "end:Mama holt die+0.3"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 600,
+     "rowH": 100,
+     "legs": 0,
+     "ground": 764,
+     "rows": [
+      [
+       "recht"
+      ],
+      [
+       "gross",
+       "doppel",
+       "dass"
+      ]
+     ],
+     "keep": true,
+     "out": "end",
+     "in": "Schau was oben",
+     "drawers": {
+      "recht": {
+       "label": "Rechtschreiben",
+       "color": "idea",
+       "size": 40,
+       "in": "Rechtschreiben",
+       "states": [
+        {
+         "at": "Rechtschreiben",
+         "state": "heavy"
+        },
+        {
+         "at": "Groß und klein",
+         "state": "normal"
+        },
+        {
+         "at": "Schon wieder heißt nicht",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Schon wieder heißt Hier",
+         "state": "normal"
+        },
+        {
+         "at": "Schon wieder richtig",
+         "state": "gold"
+        }
+       ]
+      },
+      "gross": {
+       "label": "groß / klein",
+       "color": "fresh",
+       "size": 30,
+       "in": "Groß und klein",
+       "states": [
+        {
+         "at": "Kann Elias",
+         "state": "check"
+        }
+       ]
+      },
+      "doppel": {
+       "label": "doppelte",
+       "sub": "Buchstaben",
+       "color": "fresh",
+       "size": 30,
+       "in": "Doppelte Buchstaben",
+       "states": [
+        {
+         "at": "Kann er",
+         "state": "check"
+        }
+       ]
+      },
+      "dass": {
+       "label": "das oder",
+       "sub": "dass",
+       "color": "kids",
+       "size": 30,
+       "in": "das oder dass",
+       "states": [
+        {
+         "at": "das oder dass",
+         "state": "shake"
+        },
+        {
+         "at": "Jeder rote Strich",
+         "state": "red"
+        },
+        {
+         "at": "Lieblingsfehler",
+         "state": "red+glow"
+        },
+        {
+         "at": "Die Angst wohnt",
+         "state": "glow"
+        },
+        {
+         "at": "Elias probiert",
+         "state": "check"
+        },
+        {
+         "at": "Schon wieder richtig",
+         "state": "gold+check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t_diktate",
+     "type": "tag",
+     "text": "die alten *Diktate*",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Mama holt die",
+     "out": "Schau was oben"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz oben: *Rechtschreiben*",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Schau was oben",
+     "out": "Darunter die"
+    },
+    {
+     "id": "t_darunter",
+     "type": "tag",
+     "text": "darunter: die *Schubladen*",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Darunter die",
+     "out": "Groß und klein"
+    },
+    {
+     "id": "t_klein",
+     "type": "tag",
+     "text": "eine *kleine* Schublade",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Und dann eine",
+     "out": "Jeder rote Strich"
+    },
+    {
+     "id": "rx1",
+     "type": "icon",
+     "kind": "cross",
+     "x": 430,
+     "y": 1200,
+     "size": 44,
+     "moves": [
+      {
+       "at": "end:Jeder rote Strich",
+       "x": 680,
+       "y": 690,
+       "dur": 0.8
+      }
+     ],
+     "in": "Jeder rote Strich",
+     "out": "Dafür gibts"
+    },
+    {
+     "id": "rx2",
+     "type": "icon",
+     "kind": "cross",
+     "x": 540,
+     "y": 1190,
+     "size": 44,
+     "moves": [
+      {
+       "at": "end:Jeder rote Strich+0.25",
+       "x": 725,
+       "y": 690,
+       "dur": 0.8
+      }
+     ],
+     "in": "Jeder rote Strich",
+     "out": "Dafür gibts"
+    },
+    {
+     "id": "rx3",
+     "type": "icon",
+     "kind": "cross",
+     "x": 650,
+     "y": 1200,
+     "size": 44,
+     "moves": [
+      {
+       "at": "end:Jeder rote Strich+0.5",
+       "x": 770,
+       "y": 690,
+       "dur": 0.8
+      }
+     ],
+     "in": "Jeder rote Strich",
+     "out": "Dafür gibts"
+    },
+    {
+     "id": "t_da",
+     "type": "tag",
+     "text": "jeder rote Strich: *genau da*",
+     "x": 540,
+     "y": 880,
+     "color": "rose",
+     "in": "Jeder rote Strich",
+     "out": "Dafür gibts"
+    }
+   ]
+  },
+  {
+   "at": "Dafür gibts",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_name",
+     "type": "tag",
+     "text": "Dafür gibt’s einen *Namen*.",
+     "x": 540,
+     "y": 880,
+     "color": "rose",
+     "in": "Dafür gibts",
+     "out": "Lieblingsfehler"
+    }
+   ]
+  },
+  {
+   "at": "Lieblingsfehler",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "st_lieb",
+     "type": "stamp",
+     "text": "Lieblingsfehler",
+     "x": 540,
+     "y": 890,
+     "rot": -0.06,
+     "size": 62,
+     "in": "Lieblingsfehler",
+     "out": "Er kommt immer"
+    },
+    {
+     "id": "t_stelle",
+     "type": "tag",
+     "text": "immer wieder, an *derselben* Stelle",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Er kommt immer",
+     "out": "Und genau das"
+    },
+    {
+     "id": "t_gut",
+     "type": "tag",
+     "text": "eine *gute* Nachricht",
+     "x": 540,
+     "y": 880,
+     "color": "rose",
+     "in": "Und genau das",
+     "out": "Schon wieder heißt nicht"
+    },
+    {
+     "id": "c_nie",
+     "type": "card",
+     "x": 540,
+     "y": 900,
+     "lines": [
+      "„Schon wieder“",
+      "heißt *nicht*: nie."
+     ],
+     "size": 46,
+     "in": "Schon wieder heißt nicht",
+     "out": "Schon wieder heißt Hier"
+    },
+    {
+     "id": "c_hier",
+     "type": "card",
+     "x": 540,
+     "y": 900,
+     "lines": [
+      "„Schon wieder“",
+      "heißt: *genau hier.*"
+     ],
+     "size": 46,
+     "in": "Schon wieder heißt Hier",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "t_wohnt",
+     "type": "tag",
+     "text": "Die Angst wohnt in *einer* Schublade.",
+     "x": 540,
+     "y": 880,
+     "color": "rose",
+     "in": "Die Angst wohnt",
+     "out": "Das dauert"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 850,
+     "y": 610,
+     "size": 60,
+     "color": "#B7B3C8",
+     "in": "Die Angst wohnt",
+     "out": "Elias probiert"
+    }
+   ]
+  },
+  {
+   "at": "Das dauert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "uhr",
+     "type": "icon",
+     "kind": "clock",
+     "x": 360,
+     "y": 880,
+     "size": 70,
+     "in": "Das dauert",
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "*zwei Minuten*",
+     "x": 580,
+     "y": 880,
+     "color": "rose",
+     "in": "Das dauert",
+     "out": "Am nächsten Tag"
+    }
+   ]
+  },
+  {
+   "at": "Am nächsten Tag",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 830,
+     "w": 280,
+     "h": 110,
+     "z": 3.5,
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "in": "Am nächsten Tag"
+    },
+    {
+     "id": "pult_heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 830,
+     "y": 1352,
+     "w": 130,
+     "h": 46,
+     "text": [
+      "Diktat"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "in": "Am nächsten Tag"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#A9CBEA",
+     "pants": "#6B6F7E",
+     "id": "elias6",
+     "x": 300,
+     "look": "right",
+     "mood": "open",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "in": "Am nächsten Tag",
+     "hop": "Schon wieder richtig",
+     "talk": [
+      [
+       "Wie merk ich",
+       "end:mir das"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Elias probiert",
+       "kind": "think",
+       "dur": 1.8
+      }
+     ],
+     "moods": [
+      {
+       "at": "Sie lächelt",
+       "mood": "smile"
+      },
+      {
+       "at": "Elias probiert",
+       "mood": "neutral"
+      },
+      {
+       "at": "Schon wieder richtig",
+       "mood": "laugh"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "blond",
+     "glasses": true,
+     "shirt": "#E3B86A",
+     "pants": "#5B5F7A",
+     "id": "wagner6",
+     "x": 830,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "in": "Am nächsten Tag",
+     "talk": [
+      [
+       "Kannst du statt",
+       "end:mit zwei"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Kannst du statt",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Sie lächelt",
+       "mood": "happy"
+      },
+      {
+       "at": "Schon wieder richtig",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "t_tag",
+     "type": "tag",
+     "text": "am nächsten Tag",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Am nächsten Tag",
+     "out": "Wie merk ich"
+    },
+    {
+     "id": "b_merk",
+     "type": "bubble",
+     "from": "elias6",
+     "text": "Wie *merk* ich mir das?",
+     "x": 420,
+     "y": 1040,
+     "maxW": 280,
+     "size": 40,
+     "in": "Wie merk ich",
+     "out": "Kannst du statt"
+    },
+    {
+     "id": "b_dieses",
+     "type": "bubble",
+     "from": "wagner6",
+     "text": "Kannst du statt *das* auch *dieses* sagen? Dann mit einem s. Sonst mit zwei.",
+     "x": 600,
+     "y": 960,
+     "maxW": 400,
+     "size": 34,
+     "in": "Kannst du statt",
+     "out": "Elias probiert"
+    },
+    {
+     "id": "n_dieses",
+     "type": "node",
+     "x": 945,
+     "y": 668,
+     "w": 200,
+     "h": 88,
+     "label": "dieses?",
+     "sub": "dann nur ein s",
+     "size": 32,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "Kannst du statt",
+     "states": [
+      {
+       "at": "Dann mit einem",
+       "state": "glow"
+      },
+      {
+       "at": "Schon wieder richtig",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "l_dieses",
+     "type": "link",
+     "from": "dass",
+     "to": "n_dieses",
+     "style": "gold",
+     "keep": true,
+     "out": "end",
+     "in": "Kannst du statt"
+    },
+    {
+     "id": "t_probiert",
+     "type": "tag",
+     "text": "Satz für *Satz*",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Elias probiert",
+     "out": "Beim nächsten Diktat"
+    },
+    {
+     "id": "t_naechstes",
+     "type": "tag",
+     "text": "nächstes *Diktat*",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Beim nächsten Diktat",
+     "out": "Schon wieder richtig"
+    },
+    {
+     "id": "c_richtig",
+     "type": "card",
+     "x": 540,
+     "y": 960,
+     "lines": [
+      "*Schon wieder*",
+      "*richtig.*"
+     ],
+     "size": 58,
+     "in": "Schon wieder richtig"
+    },
+    {
+     "id": "ok",
+     "type": "icon",
+     "kind": "check",
+     "x": 760,
+     "y": 900,
+     "size": 70,
+     "in": "end:Schon wieder richtig"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Gehört hat Elias",
+   "x": 470,
+   "y": 1030
+  },
+  {
+   "at": "das oder dass",
+   "x": 725,
+   "y": 686
+  },
+  {
+   "at": "Jeder rote Strich",
+   "x": 725,
+   "y": 686
+  },
+  {
+   "at": "Lieblingsfehler",
+   "x": 540,
+   "y": 890
+  },
+  {
+   "at": "Schon wieder heißt Hier",
+   "x": 540,
+   "y": 900
+  },
+  {
+   "at": "Die Angst wohnt",
+   "x": 725,
+   "y": 686
+  },
+  {
+   "at": "Kannst du statt",
+   "x": 945,
+   "y": 668
+  },
+  {
+   "at": "Schon wieder richtig",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}

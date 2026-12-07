@@ -1,0 +1,1276 @@
+{
+"words": [
+{
+"text": "[warmly]",
+"start": 0,
+"end": 0.067,
+"type": "word"
+},
+{
+"text": "Das",
+"start": 0.08,
+"end": 0.24,
+"type": "word"
+},
+{
+"text": "erzählt",
+"start": 0.32,
+"end": 0.64,
+"type": "word"
+},
+{
+"text": "Elias",
+"start": 0.72,
+"end": 1.12,
+"type": "word"
+},
+{
+"text": "beim",
+"start": 1.12,
+"end": 1.28,
+"type": "word"
+},
+{
+"text": "Abendessen.",
+"start": 1.36,
+"end": 2.32,
+"type": "word"
+},
+{
+"text": "Er",
+"start": 2.4,
+"end": 2.48,
+"type": "word"
+},
+{
+"text": "ist",
+"start": 2.6,
+"end": 2.72,
+"type": "word"
+},
+{
+"text": "zehn.",
+"start": 2.76,
+"end": 3.68,
+"type": "word"
+},
+{
+"text": "Im",
+"start": 3.76,
+"end": 3.84,
+"type": "word"
+},
+{
+"text": "Diktat",
+"start": 3.88,
+"end": 4.32,
+"type": "word"
+},
+{
+"text": "hat",
+"start": 4.4,
+"end": 4.48,
+"type": "word"
+},
+{
+"text": "Frau",
+"start": 4.52,
+"end": 4.64,
+"type": "word"
+},
+{
+"text": "Wagner",
+"start": 4.72,
+"end": 5.12,
+"type": "word"
+},
+{
+"text": "ein",
+"start": 5.24,
+"end": 5.36,
+"type": "word"
+},
+{
+"text": "Wort",
+"start": 5.44,
+"end": 5.68,
+"type": "word"
+},
+{
+"text": "rot",
+"start": 5.8,
+"end": 5.92,
+"type": "word"
+},
+{
+"text": "angestrichen.",
+"start": 6,
+"end": 7.04,
+"type": "word"
+},
+{
+"text": "Gesagt",
+"start": 7.08,
+"end": 7.44,
+"type": "word"
+},
+{
+"text": "hat",
+"start": 7.52,
+"end": 7.6,
+"type": "word"
+},
+{
+"text": "sie",
+"start": 7.68,
+"end": 7.76,
+"type": "word"
+},
+{
+"text": "nur",
+"start": 7.813,
+"end": 7.92,
+"type": "word"
+},
+{
+"text": "zwei",
+"start": 7.96,
+"end": 8.16,
+"type": "word"
+},
+{
+"text": "Wörter:",
+"start": 8.24,
+"end": 8.96,
+"type": "word"
+},
+{
+"text": "Schon",
+"start": 9,
+"end": 9.28,
+"type": "word"
+},
+{
+"text": "wieder.",
+"start": 9.36,
+"end": 10.24,
+"type": "word"
+},
+{
+"text": "Gehört",
+"start": 10.28,
+"end": 10.64,
+"type": "word"
+},
+{
+"text": "hat",
+"start": 10.72,
+"end": 10.8,
+"type": "word"
+},
+{
+"text": "Elias:",
+"start": 10.84,
+"end": 11.48,
+"type": "word"
+},
+{
+"text": "Du",
+"start": 11.68,
+"end": 11.84,
+"type": "word"
+},
+{
+"text": "lernst",
+"start": 11.88,
+"end": 12.24,
+"type": "word"
+},
+{
+"text": "es",
+"start": 12.32,
+"end": 12.4,
+"type": "word"
+},
+{
+"text": "nie.",
+"start": 12.56,
+"end": 12.853,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 12.907,
+"end": 14.24,
+"type": "word"
+},
+{
+"text": "Mama",
+"start": 14.32,
+"end": 14.56,
+"type": "word"
+},
+{
+"text": "holt",
+"start": 14.6,
+"end": 14.8,
+"type": "word"
+},
+{
+"text": "die",
+"start": 14.84,
+"end": 14.88,
+"type": "word"
+},
+{
+"text": "alten",
+"start": 15,
+"end": 15.12,
+"type": "word"
+},
+{
+"text": "Diktate.",
+"start": 15.2,
+"end": 15.84,
+"type": "word"
+},
+{
+"text": "Schau,",
+"start": 16.24,
+"end": 16.48,
+"type": "word"
+},
+{
+"text": "was",
+"start": 16.56,
+"end": 16.64,
+"type": "word"
+},
+{
+"text": "oben",
+"start": 16.68,
+"end": 16.8,
+"type": "word"
+},
+{
+"text": "im",
+"start": 16.88,
+"end": 16.96,
+"type": "word"
+},
+{
+"text": "Schrank",
+"start": 17,
+"end": 17.2,
+"type": "word"
+},
+{
+"text": "steht:",
+"start": 17.28,
+"end": 17.84,
+"type": "word"
+},
+{
+"text": "Rechtschreiben.",
+"start": 17.92,
+"end": 18.72,
+"type": "word"
+},
+{
+"text": "Darunter",
+"start": 19.12,
+"end": 19.6,
+"type": "word"
+},
+{
+"text": "die",
+"start": 19.64,
+"end": 19.68,
+"type": "word"
+},
+{
+"text": "Schubladen.",
+"start": 19.76,
+"end": 20.52,
+"type": "word"
+},
+{
+"text": "Groß",
+"start": 20.72,
+"end": 20.96,
+"type": "word"
+},
+{
+"text": "und",
+"start": 21.04,
+"end": 21.12,
+"type": "word"
+},
+{
+"text": "klein?",
+"start": 21.2,
+"end": 21.72,
+"type": "word"
+},
+{
+"text": "Kann",
+"start": 21.92,
+"end": 22.08,
+"type": "word"
+},
+{
+"text": "Elias.",
+"start": 22.16,
+"end": 22.64,
+"type": "word"
+},
+{
+"text": "Doppelte",
+"start": 22.96,
+"end": 23.36,
+"type": "word"
+},
+{
+"text": "Buchstaben?",
+"start": 23.4,
+"end": 24.08,
+"type": "word"
+},
+{
+"text": "Kann",
+"start": 24.24,
+"end": 24.48,
+"type": "word"
+},
+{
+"text": "er.",
+"start": 24.56,
+"end": 24.72,
+"type": "word"
+},
+{
+"text": "Und",
+"start": 25.2,
+"end": 25.36,
+"type": "word"
+},
+{
+"text": "dann",
+"start": 25.44,
+"end": 25.6,
+"type": "word"
+},
+{
+"text": "eine",
+"start": 25.68,
+"end": 25.92,
+"type": "word"
+},
+{
+"text": "kleine",
+"start": 26,
+"end": 26.24,
+"type": "word"
+},
+{
+"text": "Schublade:",
+"start": 26.32,
+"end": 27.12,
+"type": "word"
+},
+{
+"text": "das",
+"start": 27.28,
+"end": 27.44,
+"type": "word"
+},
+{
+"text": "oder",
+"start": 27.68,
+"end": 27.84,
+"type": "word"
+},
+{
+"text": "dass.",
+"start": 27.92,
+"end": 28.32,
+"type": "word"
+},
+{
+"text": "Jeder",
+"start": 28.8,
+"end": 29.04,
+"type": "word"
+},
+{
+"text": "rote",
+"start": 29.12,
+"end": 29.36,
+"type": "word"
+},
+{
+"text": "Strich",
+"start": 29.44,
+"end": 29.68,
+"type": "word"
+},
+{
+"text": "der",
+"start": 29.76,
+"end": 29.84,
+"type": "word"
+},
+{
+"text": "letzten",
+"start": 29.92,
+"end": 30.16,
+"type": "word"
+},
+{
+"text": "Wochen",
+"start": 30.24,
+"end": 30.56,
+"type": "word"
+},
+{
+"text": "liegt",
+"start": 30.6,
+"end": 30.8,
+"type": "word"
+},
+{
+"text": "genau",
+"start": 30.92,
+"end": 31.28,
+"type": "word"
+},
+{
+"text": "da.",
+"start": 31.36,
+"end": 31.627,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 31.653,
+"end": 32.8,
+"type": "word"
+},
+{
+"text": "Dafür",
+"start": 32.84,
+"end": 33.12,
+"type": "word"
+},
+{
+"text": "gibt’s",
+"start": 33.2,
+"end": 33.36,
+"type": "word"
+},
+{
+"text": "einen",
+"start": 33.4,
+"end": 33.6,
+"type": "word"
+},
+{
+"text": "Namen.",
+"start": 33.68,
+"end": 34.08,
+"type": "word"
+},
+{
+"text": "Wenn",
+"start": 34.4,
+"end": 34.48,
+"type": "word"
+},
+{
+"text": "du",
+"start": 34.52,
+"end": 34.56,
+"type": "word"
+},
+{
+"text": "ihn",
+"start": 34.64,
+"end": 34.72,
+"type": "word"
+},
+{
+"text": "kennst,",
+"start": 34.8,
+"end": 35.36,
+"type": "word"
+},
+{
+"text": "siehst",
+"start": 35.4,
+"end": 35.6,
+"type": "word"
+},
+{
+"text": "du",
+"start": 35.64,
+"end": 35.68,
+"type": "word"
+},
+{
+"text": "ihn",
+"start": 35.76,
+"end": 35.84,
+"type": "word"
+},
+{
+"text": "überall.",
+"start": 35.92,
+"end": 36.507,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 36.533,
+"end": 37.52,
+"type": "word"
+},
+{
+"text": "Das",
+"start": 37.6,
+"end": 37.68,
+"type": "word"
+},
+{
+"text": "ist",
+"start": 37.76,
+"end": 37.84,
+"type": "word"
+},
+{
+"text": "ein",
+"start": 37.92,
+"end": 38,
+"type": "word"
+},
+{
+"text": "Lieblingsfehler.",
+"start": 38.08,
+"end": 38.88,
+"type": "word"
+},
+{
+"text": "Er",
+"start": 39.12,
+"end": 39.2,
+"type": "word"
+},
+{
+"text": "kommt",
+"start": 39.28,
+"end": 39.52,
+"type": "word"
+},
+{
+"text": "immer",
+"start": 39.64,
+"end": 39.76,
+"type": "word"
+},
+{
+"text": "wieder,",
+"start": 39.84,
+"end": 40.32,
+"type": "word"
+},
+{
+"text": "an",
+"start": 40.36,
+"end": 40.4,
+"type": "word"
+},
+{
+"text": "derselben",
+"start": 40.48,
+"end": 40.8,
+"type": "word"
+},
+{
+"text": "Stelle.",
+"start": 40.88,
+"end": 41.28,
+"type": "word"
+},
+{
+"text": "Und",
+"start": 41.6,
+"end": 41.76,
+"type": "word"
+},
+{
+"text": "genau",
+"start": 41.88,
+"end": 42.16,
+"type": "word"
+},
+{
+"text": "das",
+"start": 42.24,
+"end": 42.48,
+"type": "word"
+},
+{
+"text": "ist",
+"start": 42.56,
+"end": 42.64,
+"type": "word"
+},
+{
+"text": "eine",
+"start": 42.72,
+"end": 42.88,
+"type": "word"
+},
+{
+"text": "gute",
+"start": 42.96,
+"end": 43.2,
+"type": "word"
+},
+{
+"text": "Nachricht.",
+"start": 43.28,
+"end": 43.76,
+"type": "word"
+},
+{
+"text": "Schon",
+"start": 44.16,
+"end": 44.32,
+"type": "word"
+},
+{
+"text": "wieder",
+"start": 44.4,
+"end": 44.64,
+"type": "word"
+},
+{
+"text": "heißt",
+"start": 44.72,
+"end": 44.96,
+"type": "word"
+},
+{
+"text": "nicht:",
+"start": 45,
+"end": 45.28,
+"type": "word"
+},
+{
+"text": "Du",
+"start": 45.44,
+"end": 45.52,
+"type": "word"
+},
+{
+"text": "kannst",
+"start": 45.56,
+"end": 45.84,
+"type": "word"
+},
+{
+"text": "es",
+"start": 45.92,
+"end": 46,
+"type": "word"
+},
+{
+"text": "nie.",
+"start": 46.08,
+"end": 46.4,
+"type": "word"
+},
+{
+"text": "Schon",
+"start": 46.8,
+"end": 46.96,
+"type": "word"
+},
+{
+"text": "wieder",
+"start": 47.04,
+"end": 47.28,
+"type": "word"
+},
+{
+"text": "heißt:",
+"start": 47.36,
+"end": 47.84,
+"type": "word"
+},
+{
+"text": "Hier.",
+"start": 48,
+"end": 48.48,
+"type": "word"
+},
+{
+"text": "Genau",
+"start": 48.64,
+"end": 49.04,
+"type": "word"
+},
+{
+"text": "hier.",
+"start": 49.2,
+"end": 49.52,
+"type": "word"
+},
+{
+"text": "Die",
+"start": 50,
+"end": 50.08,
+"type": "word"
+},
+{
+"text": "Angst",
+"start": 50.16,
+"end": 50.4,
+"type": "word"
+},
+{
+"text": "wohnt",
+"start": 50.48,
+"end": 50.64,
+"type": "word"
+},
+{
+"text": "nicht",
+"start": 50.68,
+"end": 50.88,
+"type": "word"
+},
+{
+"text": "im",
+"start": 50.92,
+"end": 50.96,
+"type": "word"
+},
+{
+"text": "ganzen",
+"start": 51.04,
+"end": 51.36,
+"type": "word"
+},
+{
+"text": "Schreiben.",
+"start": 51.4,
+"end": 51.84,
+"type": "word"
+},
+{
+"text": "Sie",
+"start": 52.08,
+"end": 52.16,
+"type": "word"
+},
+{
+"text": "wohnt",
+"start": 52.24,
+"end": 52.48,
+"type": "word"
+},
+{
+"text": "in",
+"start": 52.52,
+"end": 52.56,
+"type": "word"
+},
+{
+"text": "einer",
+"start": 52.64,
+"end": 52.88,
+"type": "word"
+},
+{
+"text": "kleinen",
+"start": 52.96,
+"end": 53.28,
+"type": "word"
+},
+{
+"text": "Schublade.",
+"start": 53.36,
+"end": 53.92,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 54.56,
+"end": 54.656,
+"type": "word"
+},
+{
+"text": "Das",
+"start": 54.688,
+"end": 54.72,
+"type": "word"
+},
+{
+"text": "dauert",
+"start": 54.76,
+"end": 55.04,
+"type": "word"
+},
+{
+"text": "zwei",
+"start": 55.08,
+"end": 55.2,
+"type": "word"
+},
+{
+"text": "Minuten",
+"start": 55.36,
+"end": 55.76,
+"type": "word"
+},
+{
+"text": "und",
+"start": 55.92,
+"end": 56,
+"type": "word"
+},
+{
+"text": "löst",
+"start": 56.08,
+"end": 56.32,
+"type": "word"
+},
+{
+"text": "den",
+"start": 56.36,
+"end": 56.4,
+"type": "word"
+},
+{
+"text": "Großteil.",
+"start": 56.48,
+"end": 57.12,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 58.24,
+"end": 58.336,
+"type": "word"
+},
+{
+"text": "Am",
+"start": 58.368,
+"end": 58.4,
+"type": "word"
+},
+{
+"text": "nächsten",
+"start": 58.44,
+"end": 58.72,
+"type": "word"
+},
+{
+"text": "Tag",
+"start": 58.8,
+"end": 59.04,
+"type": "word"
+},
+{
+"text": "fragt",
+"start": 59.12,
+"end": 59.36,
+"type": "word"
+},
+{
+"text": "Elias",
+"start": 59.4,
+"end": 59.68,
+"type": "word"
+},
+{
+"text": "Frau",
+"start": 59.76,
+"end": 59.88,
+"type": "word"
+},
+{
+"text": "Wagner:",
+"start": 59.92,
+"end": 60.52,
+"type": "word"
+},
+{
+"text": "„Wie",
+"start": 60.72,
+"end": 60.88,
+"type": "word"
+},
+{
+"text": "merk",
+"start": 60.96,
+"end": 61.08,
+"type": "word"
+},
+{
+"text": "ich",
+"start": 61.12,
+"end": 61.2,
+"type": "word"
+},
+{
+"text": "mir",
+"start": 61.28,
+"end": 61.36,
+"type": "word"
+},
+{
+"text": "das?“",
+"start": 61.48,
+"end": 61.92,
+"type": "word"
+},
+{
+"text": "Sie",
+"start": 62.16,
+"end": 62.24,
+"type": "word"
+},
+{
+"text": "lächelt.",
+"start": 62.32,
+"end": 62.96,
+"type": "word"
+},
+{
+"text": "„Kannst",
+"start": 63.2,
+"end": 63.44,
+"type": "word"
+},
+{
+"text": "du",
+"start": 63.48,
+"end": 63.52,
+"type": "word"
+},
+{
+"text": "statt",
+"start": 63.6,
+"end": 63.84,
+"type": "word"
+},
+{
+"text": "das",
+"start": 63.92,
+"end": 64.24,
+"type": "word"
+},
+{
+"text": "auch",
+"start": 64.32,
+"end": 64.56,
+"type": "word"
+},
+{
+"text": "dieses",
+"start": 64.64,
+"end": 65.04,
+"type": "word"
+},
+{
+"text": "sagen?",
+"start": 65.08,
+"end": 65.68,
+"type": "word"
+},
+{
+"text": "Dann",
+"start": 65.72,
+"end": 65.84,
+"type": "word"
+},
+{
+"text": "mit",
+"start": 65.92,
+"end": 66,
+"type": "word"
+},
+{
+"text": "einem",
+"start": 66.08,
+"end": 66.24,
+"type": "word"
+},
+{
+"text": "Es.",
+"start": 66.32,
+"end": 66.8,
+"type": "word"
+},
+{
+"text": "Sonst",
+"start": 66.96,
+"end": 67.28,
+"type": "word"
+},
+{
+"text": "mit",
+"start": 67.36,
+"end": 67.44,
+"type": "word"
+},
+{
+"text": "zwei.“",
+"start": 67.48,
+"end": 67.84,
+"type": "word"
+},
+{
+"text": "Elias",
+"start": 68.4,
+"end": 68.72,
+"type": "word"
+},
+{
+"text": "probiert",
+"start": 68.8,
+"end": 69.12,
+"type": "word"
+},
+{
+"text": "es,",
+"start": 69.2,
+"end": 69.6,
+"type": "word"
+},
+{
+"text": "Satz",
+"start": 69.64,
+"end": 69.92,
+"type": "word"
+},
+{
+"text": "für",
+"start": 70,
+"end": 70.08,
+"type": "word"
+},
+{
+"text": "Satz.",
+"start": 70.16,
+"end": 70.68,
+"type": "word"
+},
+{
+"text": "Beim",
+"start": 70.88,
+"end": 71.04,
+"type": "word"
+},
+{
+"text": "nächsten",
+"start": 71.093,
+"end": 71.36,
+"type": "word"
+},
+{
+"text": "Diktat",
+"start": 71.4,
+"end": 71.76,
+"type": "word"
+},
+{
+"text": "schreibt",
+"start": 71.84,
+"end": 72.08,
+"type": "word"
+},
+{
+"text": "Frau",
+"start": 72.12,
+"end": 72.24,
+"type": "word"
+},
+{
+"text": "Wagner",
+"start": 72.32,
+"end": 72.56,
+"type": "word"
+},
+{
+"text": "daneben:",
+"start": 72.6,
+"end": 73.2,
+"type": "word"
+},
+{
+"text": "Schon",
+"start": 73.36,
+"end": 73.6,
+"type": "word"
+},
+{
+"text": "wieder",
+"start": 73.68,
+"end": 73.92,
+"type": "word"
+},
+{
+"text": "richtig.",
+"start": 74,
+"end": 74.507,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 74.533,
+"end": 75.76,
+"type": "word"
+},
+{
+"text": "Welcher",
+"start": 75.84,
+"end": 76.08,
+"type": "word"
+},
+{
+"text": "Lieblingsfehler",
+"start": 76.16,
+"end": 76.72,
+"type": "word"
+},
+{
+"text": "kommt",
+"start": 76.8,
+"end": 76.96,
+"type": "word"
+},
+{
+"text": "bei",
+"start": 77.04,
+"end": 77.12,
+"type": "word"
+},
+{
+"text": "deinem",
+"start": 77.2,
+"end": 77.44,
+"type": "word"
+},
+{
+"text": "Kind",
+"start": 77.52,
+"end": 77.68,
+"type": "word"
+},
+{
+"text": "immer",
+"start": 77.76,
+"end": 77.92,
+"type": "word"
+},
+{
+"text": "wieder?",
+"start": 78,
+"end": 78.32,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 78.36,
+"end": 79.68,
+"type": "word"
+},
+{
+"text": "[pause]",
+"start": 80.48,
+"end": 80.528,
+"type": "word"
+},
+{
+"text": "Schreib",
+"start": 80.544,
+"end": 80.72,
+"type": "word"
+},
+{
+"text": "ihn",
+"start": 80.8,
+"end": 80.88,
+"type": "word"
+},
+{
+"text": "mir",
+"start": 80.92,
+"end": 80.96,
+"type": "word"
+},
+{
+"text": "in",
+"start": 81,
+"end": 81.04,
+"type": "word"
+},
+{
+"text": "die",
+"start": 81.12,
+"end": 81.16,
+"type": "word"
+},
+{
+"text": "Kommentare.",
+"start": 81.2,
+"end": 81.96,
+"type": "word"
+},
+{
+"text": "Ich",
+"start": 82.08,
+"end": 82.16,
+"type": "word"
+},
+{
+"text": "bin",
+"start": 82.24,
+"end": 82.32,
+"type": "word"
+},
+{
+"text": "gespannt,",
+"start": 82.4,
+"end": 82.8,
+"type": "word"
+},
+{
+"text": "welcher",
+"start": 82.88,
+"end": 83.12,
+"type": "word"
+},
+{
+"text": "am",
+"start": 83.2,
+"end": 83.28,
+"type": "word"
+},
+{
+"text": "häufigsten",
+"start": 83.32,
+"end": 83.76,
+"type": "word"
+},
+{
+"text": "kommt.",
+"start": 83.84,
+"end": 84.4,
+"type": "word"
+}
+]
+}

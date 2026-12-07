@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-07 04:44",
+  "eingelesen": "2026-12-07 19:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -188,16 +188,18 @@
   },
   {
    "angst": "Angst, einen Fehler zu machen",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Elias, zehn, 4. Klasse Volksschule; Mama Sandra, Papa Daniel, Schwester Mia (6); Klassenlehrerin Frau Wagner; Banknachbar Max; Elias: dunkle kurze Haare, babyblaues Shirt, graue Hose; Mama braune Haare mit Pferdeschwanz, korallfarbenes Shirt; Papa schwarze kurze Haare, olivgrünes Hemd; Frau Wagner blonde kurze Haare, Brille, ockerfarbene Weste; Max blonde Stachelhaare, grünes Shirt; Orte: Elias' Schreibtisch im Kinderzimmer, Küchentisch mit Fenster, Klassenzimmer mit Tafel, Pausenhof mit Baum",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich hab's falsch gemacht – ich hätt's wissen müssen.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-07-abend-ich-haetts-wissen-muessen",
+     "titel": "Ich hab’s falsch gemacht – ich hätt’s wissen müssen.",
+     "online": "2026-12-08 09:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-07"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",
@@ -1669,7 +1671,7 @@
     }
    ],
    "zeile": 115,
-   "kategorie": "Schul-Apps (SchoolFox und Co.)",
+   "kategorie": "Schul-Apps",
    "haeufigkeit": 4.0,
    "intensitaet": 4.0,
    "kurs": 4.0,
@@ -1953,7 +1955,7 @@
     }
    ],
    "zeile": 117,
-   "kategorie": "Schul-Apps (SchoolFox und Co.)",
+   "kategorie": "Schul-Apps",
    "haeufigkeit": 4.0,
    "intensitaet": 3.0,
    "kurs": 4.0,
@@ -3018,7 +3020,7 @@
     }
    ],
    "zeile": 116,
-   "kategorie": "Schul-Apps (SchoolFox und Co.)",
+   "kategorie": "Schul-Apps",
    "haeufigkeit": 2.0,
    "intensitaet": 4.0,
    "kurs": 4.0,
@@ -4438,7 +4440,7 @@
     }
    ],
    "zeile": 119,
-   "kategorie": "Schul-Apps (SchoolFox und Co.)",
+   "kategorie": "Schul-Apps",
    "haeufigkeit": 2.0,
    "intensitaet": 4.0,
    "kurs": 3.0,
@@ -8627,7 +8629,7 @@
     }
    ],
    "zeile": 118,
-   "kategorie": "Schul-Apps (SchoolFox und Co.)",
+   "kategorie": "Schul-Apps",
    "haeufigkeit": 2.0,
    "intensitaet": 3.0,
    "kurs": 2.0,

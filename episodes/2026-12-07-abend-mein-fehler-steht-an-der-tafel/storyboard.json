@@ -1,0 +1,856 @@
+{
+ "slug": "mein-fehler-steht-an-der-tafel",
+ "title": "Mein Fehler steht jetzt für alle sichtbar an der Tafel.",
+ "cta": "teilen",
+ "hero": "elias0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Mein Fehler steht jetzt für alle sichtbar an der Tafel.“",
+   "card": [
+    "Fünfundzwanzig Kinder.",
+    "*Alle schauen her.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das denkt Elias vorne an der Tafel. Er ist zehn. Mathe, dritte Stunde. Achtundfünfzig plus siebenundsechzig. Er schreibt: hundertfünfzehn. Frau Wagner sagt ruhig: „Lass es kurz stehen.“ Und Elias denkt: Jetzt sehen alle, dass ich es nicht kann.",
+  "block1": "Schau, was Elias glaubt, was die anderen sehen. Ganz oben: Elias kann nicht rechnen. Aber was steht wirklich an der Tafel? Eine Rechnung. Darin eine einzige Stelle. Acht plus sieben ist fünfzehn: fünf hin, eins gemerkt. Die kleine Eins fehlt. Mehr nicht.",
+  "rehook1": "Darüber redet kaum jemand.",
+  "block2": "Wenn ein Fehler an der Tafel steht, schauen die Kinder nicht lange auf den, der vorne steht. Jedes schaut in sein eigenes Heft. Hab ich das auch? Max in der ersten Reihe radiert ganz schnell. Er hat auch hundertfünfzehn.",
+  "rehook2": "Ganz kurz noch das – dann kommt das Beste.",
+  "block3": "Elias nimmt die Kreide und schreibt die kleine Eins dazu. Hundertfünfundzwanzig. In der Pause sagt Max: „Danke. Sonst hätt ich’s falsch gelernt.“ Ein Fehler an der Tafel gehört nie nur einem Kind. Die ganze Klasse lernt daran.",
+  "closing": "Was glaubt dein Kind, was die anderen bei einem Fehler sehen?",
+  "cta": "Schick das jemandem, dessen Kind sich nicht mehr an die Tafel traut."
+ },
+ "question": [
+  "Was glaubt dein Kind, was die",
+  "anderen bei einem Fehler sehen?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an jemanden, dessen Kind",
+   "sich nicht an die Tafel traut"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "c_tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 600,
+     "y": 700,
+     "w": 560,
+     "h": 260,
+     "text": [
+      "58 + 67",
+      "= 115"
+     ],
+     "size": 66,
+     "keep": true,
+     "out": "Schau was Elias",
+     "enter": "fade",
+     "in": "@-1.2"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#A9CBEA",
+     "pants": "#6B6F7E",
+     "id": "elias0",
+     "x": 290,
+     "look": "right",
+     "mood": "scared",
+     "keep": true,
+     "out": "Wenn ein Fehler",
+     "moods": [
+      {
+       "at": "Er ist zehn",
+       "mood": "worried"
+      },
+      {
+       "at": "Lass es kurz",
+       "mood": "scared"
+      },
+      {
+       "at": "Und Elias denkt",
+       "mood": "sad"
+      },
+      {
+       "at": "Aber was steht",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mehr nicht",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er schreibt",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-3.2",
+       "@-0.2"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "blond",
+     "glasses": true,
+     "shirt": "#E3B86A",
+     "pants": "#5B5F7A",
+     "id": "wagner0",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Wenn ein Fehler",
+     "talk": [
+      [
+       "Lass es kurz",
+       "end:kurz stehen"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Lass es kurz",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 170,
+     "y": 1075,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Aber was steht"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 275,
+     "y": 1335,
+     "size": 46,
+     "beat": true,
+     "bpm": 140,
+     "in": "always",
+     "out": "Aber was steht"
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "elias0",
+     "text": "Mein Fehler steht jetzt für *alle* sichtbar an der Tafel.",
+     "x": 470,
+     "y": 1010,
+     "maxW": 340,
+     "size": 34,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_elias",
+     "type": "tag",
+     "text": "Elias, zehn",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Er ist zehn",
+     "out": "Mathe"
+    },
+    {
+     "id": "t_mathe",
+     "type": "tag",
+     "text": "Mathe, *dritte* Stunde",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mathe",
+     "out": "Er schreibt"
+    },
+    {
+     "id": "t_schreibt",
+     "type": "tag",
+     "text": "Er schreibt: *115*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Er schreibt",
+     "out": "Frau Wagner sagt"
+    },
+    {
+     "id": "b_stehen",
+     "type": "bubble",
+     "from": "wagner0",
+     "text": "Lass es kurz *stehen*.",
+     "x": 620,
+     "y": 890,
+     "maxW": 280,
+     "size": 40,
+     "in": "Lass es kurz",
+     "out": "Und Elias denkt"
+    },
+    {
+     "id": "th_alle",
+     "type": "thought",
+     "from": "elias0",
+     "text": "Jetzt sehen *alle*, dass ich es nicht kann.",
+     "x": 500,
+     "y": 1030,
+     "maxW": 360,
+     "size": 36,
+     "in": "Und Elias denkt",
+     "out": "Schau was Elias"
+    }
+   ]
+  },
+  {
+   "at": "Schau was Elias",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 565,
+     "y": 470,
+     "w": 470,
+     "rowH": 88,
+     "legs": 0,
+     "ground": 844,
+     "rows": [
+      [
+       "ich"
+      ],
+      [
+       "plus"
+      ],
+      [
+       "eins"
+      ]
+     ],
+     "keep": true,
+     "out": "end",
+     "in": "Schau was Elias",
+     "drawers": {
+      "ich": {
+       "label": "Elias kann nicht rechnen",
+       "color": "kids",
+       "size": 32,
+       "in": "Ganz oben",
+       "states": [
+        {
+         "at": "Ganz oben",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Mehr nicht",
+         "state": "normal"
+        },
+        {
+         "at": "Die ganze Klasse",
+         "state": "gold"
+        }
+       ]
+      },
+      "plus": {
+       "label": "Plus rechnen",
+       "color": "idea",
+       "size": 36,
+       "in": "Eine Rechnung",
+       "states": [
+        {
+         "at": "Eine Rechnung",
+         "state": "glow"
+        },
+        {
+         "at": "Darin eine",
+         "state": "normal"
+        }
+       ]
+      },
+      "eins": {
+       "label": "die gemerkte Eins",
+       "color": "people",
+       "size": 32,
+       "in": "Darin eine",
+       "states": [
+        {
+         "at": "Darin eine",
+         "state": "glow"
+        },
+        {
+         "at": "Die kleine",
+         "state": "red+question"
+        },
+        {
+         "at": "dazu",
+         "state": "check"
+        },
+        {
+         "at": "Die ganze Klasse",
+         "state": "gold+check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t_sehen",
+     "type": "tag",
+     "text": "Was sehen die *anderen*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau was Elias",
+     "out": "Ganz oben"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "Das glaubt Elias: *ganz oben*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ganz oben",
+     "out": "Aber was steht"
+    },
+    {
+     "id": "t_wirklich",
+     "type": "tag",
+     "text": "Was steht *wirklich* da?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Aber was steht",
+     "out": "Eine Rechnung"
+    },
+    {
+     "id": "t_rechnung",
+     "type": "tag",
+     "text": "eine *Rechnung*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Eine Rechnung",
+     "out": "Darin eine"
+    },
+    {
+     "id": "t_stelle",
+     "type": "tag",
+     "text": "darin eine einzige *Stelle*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darin eine",
+     "out": "plus"
+    },
+    {
+     "id": "c_calc",
+     "type": "card",
+     "x": 172,
+     "y": 640,
+     "lines": [
+      "8 + 7 = 15",
+      "5 hin,",
+      "*1 gemerkt*"
+     ],
+     "size": 36,
+     "keep": true,
+     "out": "dazu",
+     "in": "plus"
+    },
+    {
+     "id": "t_fehlt",
+     "type": "tag",
+     "text": "Die kleine Eins *fehlt*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Die kleine",
+     "out": "Mehr nicht"
+    },
+    {
+     "id": "t_mehr",
+     "type": "tag",
+     "text": "*Mehr nicht.*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Mehr nicht",
+     "out": "Darüber redet"
+    }
+   ]
+  },
+  {
+   "at": "Darüber redet",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_redet",
+     "type": "tag",
+     "text": "Darüber redet kaum *jemand*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Darüber redet",
+     "out": "Wenn ein Fehler"
+    }
+   ]
+  },
+  {
+   "at": "Wenn ein Fehler",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 290,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade",
+     "keep": true,
+     "out": "Elias nimmt die",
+     "in": "Wenn ein Fehler"
+    },
+    {
+     "id": "b2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 790,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "enter": "fade",
+     "keep": true,
+     "out": "Elias nimmt die",
+     "in": "Wenn ein Fehler"
+    },
+    {
+     "id": "hf1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 290,
+     "y": 1374,
+     "w": 130,
+     "h": 44,
+     "text": [
+      "Heft"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "enter": "fade",
+     "keep": true,
+     "out": "Elias nimmt die",
+     "in": "Wenn ein Fehler"
+    },
+    {
+     "id": "hf2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 790,
+     "y": 1374,
+     "w": 130,
+     "h": 44,
+     "text": [
+      "Heft"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "enter": "fade",
+     "keep": true,
+     "out": "Elias nimmt die",
+     "in": "Wenn ein Fehler"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "shirt": "#F2C6D8",
+     "pants": "#5E6A8F",
+     "id": "lea4",
+     "x": 290,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Elias nimmt die",
+     "in": "Wenn ein Fehler",
+     "gestures": [
+      {
+       "at": "Jedes schaut",
+       "kind": "think",
+       "dur": 1.8
+      }
+     ],
+     "moods": [
+      {
+       "at": "Max in der",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "shirt": "#9CCB8E",
+     "pants": "#4E6A8F",
+     "id": "max4",
+     "x": 790,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "keep": true,
+     "out": "Elias nimmt die",
+     "in": "Wenn ein Fehler",
+     "moods": [
+      {
+       "at": "Hab ich das",
+       "mood": "worried"
+      },
+      {
+       "at": "Max in der",
+       "mood": "scared"
+      },
+      {
+       "at": "Er hat auch",
+       "mood": "open"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "radiert",
+       "kind": "shrug",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "t_vorne",
+     "type": "tag",
+     "text": "nicht lange auf den, der *vorne* steht",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Wenn ein Fehler",
+     "out": "Jedes schaut"
+    },
+    {
+     "id": "t_heft",
+     "type": "tag",
+     "text": "Jedes schaut ins *eigene* Heft.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Jedes schaut",
+     "out": "Hab ich das"
+    },
+    {
+     "id": "lupe1",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 330,
+     "y": 1300,
+     "size": 70,
+     "in": "Jedes schaut",
+     "out": "Elias nimmt die"
+    },
+    {
+     "id": "lupe2",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 830,
+     "y": 1300,
+     "size": 70,
+     "in": "end:Jedes schaut+0.3",
+     "out": "Elias nimmt die"
+    },
+    {
+     "id": "th_auch",
+     "type": "thought",
+     "from": "max4",
+     "text": "Hab ich das *auch*?",
+     "x": 620,
+     "y": 1030,
+     "maxW": 300,
+     "size": 40,
+     "in": "Hab ich das",
+     "out": "Max in der"
+    },
+    {
+     "id": "t_radiert",
+     "type": "tag",
+     "text": "Max *radiert* ganz schnell",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Max in der",
+     "out": "Er hat auch"
+    },
+    {
+     "id": "t_auch",
+     "type": "tag",
+     "text": "Max hat *auch* 115",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Er hat auch",
+     "out": "Ganz kurz noch"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_kurz",
+     "type": "tag",
+     "text": "Ganz kurz noch das … dann kommt das *Beste*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ganz kurz noch",
+     "out": "Elias nimmt die"
+    }
+   ]
+  },
+  {
+   "at": "Elias nimmt die",
+   "chord": "G",
+   "elements": [
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#A9CBEA",
+     "pants": "#6B6F7E",
+     "id": "elias6",
+     "x": 300,
+     "look": "right",
+     "mood": "open",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "in": "Elias nimmt die",
+     "hop": "dazu",
+     "gestures": [
+      {
+       "at": "Elias nimmt die",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "moods": [
+      {
+       "at": "dazu",
+       "mood": "happy"
+      },
+      {
+       "at": "Danke",
+       "mood": "grin"
+      }
+     ]
+    },
+    {
+     "id": "c_calc2",
+     "type": "card",
+     "x": 172,
+     "y": 640,
+     "lines": [
+      "58 + 67",
+      "= *125*"
+     ],
+     "size": 44,
+     "keep": true,
+     "out": "end",
+     "enter": "pop",
+     "in": "dazu"
+    },
+    {
+     "id": "ok2",
+     "type": "icon",
+     "kind": "check",
+     "x": 250,
+     "y": 560,
+     "size": 56,
+     "keep": true,
+     "out": "end",
+     "in": "end:dazu+0.6"
+    },
+    {
+     "id": "t_kreide",
+     "type": "tag",
+     "text": "Elias holt die *Kreide*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Elias nimmt die",
+     "out": "dazu"
+    },
+    {
+     "id": "p_ball",
+     "type": "prop",
+     "kind": "ball",
+     "x": 560,
+     "y": 1440,
+     "w": 70,
+     "h": 70,
+     "enter": "pop",
+     "keep": true,
+     "out": "end",
+     "in": "In der Pause"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "shirt": "#9CCB8E",
+     "pants": "#4E6A8F",
+     "id": "max6",
+     "x": 800,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "in": "In der Pause",
+     "talk": [
+      [
+       "Danke",
+       "end:falsch gelernt"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Ein Fehler an der",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "b_danke",
+     "type": "bubble",
+     "from": "max6",
+     "text": "*Danke.* Sonst hätt ich’s falsch gelernt.",
+     "x": 650,
+     "y": 1000,
+     "maxW": 340,
+     "size": 38,
+     "in": "Danke",
+     "out": "Ein Fehler an der"
+    },
+    {
+     "id": "c_regel",
+     "type": "card",
+     "x": 540,
+     "y": 980,
+     "lines": [
+      "Ein Fehler an der Tafel",
+      "gehört *nie* nur einem Kind."
+     ],
+     "size": 46,
+     "in": "Ein Fehler an der",
+     "out": "Die ganze Klasse"
+    },
+    {
+     "id": "c_klasse",
+     "type": "card",
+     "x": 540,
+     "y": 980,
+     "lines": [
+      "Die ganze Klasse",
+      "*lernt* daran."
+     ],
+     "size": 52,
+     "in": "Die ganze Klasse"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Lass es kurz",
+   "x": 720,
+   "y": 975
+  },
+  {
+   "at": "Ganz oben",
+   "x": 565,
+   "y": 564
+  },
+  {
+   "at": "Die kleine",
+   "x": 565,
+   "y": 772
+  },
+  {
+   "at": "Darüber redet",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Jedes schaut",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Er hat auch",
+   "x": 790,
+   "y": 1150
+  },
+  {
+   "at": "dazu",
+   "x": 172,
+   "y": 640
+  },
+  {
+   "at": "Die ganze Klasse",
+   "x": 540,
+   "y": 980
+  }
+ ]
+}

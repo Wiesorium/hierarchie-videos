@@ -1,0 +1,816 @@
+{
+ "slug": "ich-haetts-wissen-muessen",
+ "title": "Ich hab’s falsch gemacht – ich hätt’s wissen müssen.",
+ "cta": "folgen",
+ "hero": "elias0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich hab’s falsch gemacht – ich hätt’s wissen müssen.“",
+   "card": [
+    "Dienstagabend.",
+    "*Nur eine Aufgabe.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Elias am Schreibtisch. Er ist zehn, vierte Klasse. Papa hat die Hausübung angeschaut. Neunzehn Rechnungen stimmen. Eine nicht. Und nur die sieht Elias an. Was ihm da wirklich gefehlt hat, zeig ich dir am Ende.",
+  "block1": "Papa fragt: „Was hättest du denn wissen müssen?“ „Wie man teilt!“ Schau, wo Elias den Fehler ablegt. Ganz oben, bei sich selbst. Ich kann das nicht. Ein Fehler, also fehlt das Wissen.",
+  "rehook1": "Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "Unter dem Teilen liegen zwei kleine Schubladen: Wissen, wie es geht. Und nachschauen, ob es stimmt. Papa lässt ihn laut rechnen. Achthundertvierzig durch vier. „Acht durch vier: zwei. Vier durch vier: eins. Und die Null … die hab ich vergessen.“ Elias weiß, wie es geht. Leer ist die andere Schublade: nachschauen.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Papa sagt nicht: Pass besser auf. Er zeigt ihm einen Trick: zurückrechnen. Einundzwanzig mal vier? „Vierundachtzig. Nicht achthundertvierzig! Da fehlt die Null.“ Das dauert zehn Sekunden. Elias hätte es nicht wissen müssen. Er hat es gewusst. Ihm hat nur das Nachschauen gefehlt.",
+  "closing": "Fehlt deinem Kind das Wissen – oder nur das Nachschauen?",
+  "cta": "Folg mir, wenn du „Ich hätt’s wissen müssen“ von zu Hause kennst."
+ },
+ "question": [
+  "Fehlt deinem Kind das Wissen –",
+  "oder nur das Nachschauen?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn du „Ich hätt’s wissen müssen“",
+   "von zu Hause kennst"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "win",
+     "type": "prop",
+     "kind": "window",
+     "x": 960,
+     "y": 600,
+     "w": 130,
+     "h": 130,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "moon",
+     "type": "icon",
+     "kind": "moon",
+     "x": 982,
+     "y": 580,
+     "size": 32,
+     "z": 0.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "desk",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 300,
+     "h": 110,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 300,
+     "y": 1352,
+     "w": 140,
+     "h": 50,
+     "text": [
+      "Mathe"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#A9CBEA",
+     "pants": "#6B6F7E",
+     "id": "elias0",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "hop": "Da fehlt die Null",
+     "moods": [
+      {
+       "at": "Papa hat die",
+       "mood": "worried"
+      },
+      {
+       "at": "Und nur die",
+       "mood": "sad"
+      },
+      {
+       "at": "Wie man teilt",
+       "mood": "open"
+      },
+      {
+       "at": "Ich kann das nicht",
+       "mood": "sad"
+      },
+      {
+       "at": "Klingt logisch",
+       "mood": "neutral"
+      },
+      {
+       "at": "Papa lässt ihn",
+       "mood": "open"
+      },
+      {
+       "at": "die hab ich vergessen",
+       "mood": "worried"
+      },
+      {
+       "at": "Elias weiß wie",
+       "mood": "smile"
+      },
+      {
+       "at": "Leer ist die",
+       "mood": "neutral"
+      },
+      {
+       "at": "Er zeigt ihm",
+       "mood": "open"
+      },
+      {
+       "at": "Da fehlt die Null",
+       "mood": "happy"
+      },
+      {
+       "at": "Ihm hat nur",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er zeigt ihm",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "@-3.0",
+       "@-0.2"
+      ],
+      [
+       "Wie man teilt",
+       "end:Wie man teilt"
+      ],
+      [
+       "durch#2",
+       "end:hab ich vergessen"
+      ],
+      [
+       "end:mal+0.55",
+       "end:fehlt die Null"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#A7B47A",
+     "pants": "#4F5566",
+     "id": "papa0",
+     "x": 830,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "in": "Papa hat die",
+     "talk": [
+      [
+       "Was hättest du",
+       "end:wissen müssen"
+      ],
+      [
+       "Er zeigt ihm",
+       "end:mal+0.5"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa lässt ihn",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Er hat es gewusst",
+       "kind": "clap",
+       "dur": 1.2
+      }
+     ],
+     "moods": [
+      {
+       "at": "Da fehlt die Null",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1075,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Papa fragt"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 285,
+     "y": 1335,
+     "size": 46,
+     "beat": true,
+     "bpm": 130,
+     "in": "always",
+     "out": "Papa fragt"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "elias0",
+     "text": "Ich hab’s *falsch* gemacht – ich hätt’s *wissen* müssen.",
+     "x": 480,
+     "y": 1000,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_elias",
+     "type": "tag",
+     "text": "Elias, zehn, *vierte Klasse*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Er ist zehn",
+     "out": "Papa hat die"
+    },
+    {
+     "id": "t_haken",
+     "type": "tag",
+     "text": "Hausübung: neunzehn *Haken*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Papa hat die",
+     "out": "Und nur die"
+    },
+    {
+     "id": "t_eine",
+     "type": "tag",
+     "text": "nur *eine* ist falsch",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Und nur die",
+     "out": "Was ihm da"
+    },
+    {
+     "id": "lupe",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 345,
+     "y": 1290,
+     "size": 76,
+     "in": "Und nur die",
+     "out": "Papa fragt"
+    },
+    {
+     "id": "t_ende",
+     "type": "tag",
+     "text": "Was wirklich gefehlt hat: *am Ende*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was ihm da",
+     "out": "Papa fragt"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "q1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Was hättest du denn *wissen* müssen?",
+     "x": 700,
+     "y": 975,
+     "maxW": 330,
+     "size": 38,
+     "in": "Papa fragt",
+     "out": "Wie man teilt"
+    },
+    {
+     "id": "a1",
+     "type": "bubble",
+     "from": "elias0",
+     "text": "Wie man *teilt*!",
+     "x": 400,
+     "y": 1060,
+     "maxW": 240,
+     "size": 40,
+     "in": "Wie man teilt",
+     "out": "Schau wo Elias"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 565,
+     "y": 470,
+     "w": 470,
+     "rowH": 88,
+     "legs": 0,
+     "ground": 844,
+     "rows": [
+      [
+       "ich"
+      ],
+      [
+       "teilen"
+      ],
+      [
+       "wissen",
+       "nach"
+      ]
+     ],
+     "keep": true,
+     "out": "end",
+     "in": "Schau wo Elias",
+     "drawers": {
+      "ich": {
+       "label": "Ich",
+       "sub": "Elias",
+       "color": "kids",
+       "size": 44,
+       "in": "Ganz oben bei",
+       "states": [
+        {
+         "at": "Ich kann das nicht",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Klingt logisch",
+         "state": "red"
+        },
+        {
+         "at": "Unter dem Teilen",
+         "state": "normal"
+        },
+        {
+         "at": "Ihm hat nur",
+         "state": "gold"
+        }
+       ]
+      },
+      "teilen": {
+       "label": "Teilen",
+       "color": "idea",
+       "size": 40,
+       "states": [
+        {
+         "at": "Unter dem Teilen",
+         "state": "glow"
+        },
+        {
+         "at": "Wissen wie es",
+         "state": "normal"
+        }
+       ]
+      },
+      "wissen": {
+       "label": "wissen, wie’s geht",
+       "color": "fresh",
+       "size": 27,
+       "in": "Wissen wie es",
+       "states": [
+        {
+         "at": "Elias weiß wie",
+         "state": "check"
+        },
+        {
+         "at": "Ihm hat nur",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "nach": {
+       "label": "nachschauen",
+       "emptyLabel": "nachschauen",
+       "color": "people",
+       "size": 29,
+       "in": "nachschauen ob es",
+       "states": [
+        {
+         "at": "Leer ist die",
+         "state": "empty"
+        },
+        {
+         "at": "zurückrechnen",
+         "state": "glow"
+        },
+        {
+         "at": "Da fehlt die Null",
+         "state": "check"
+        },
+        {
+         "at": "Ihm hat nur",
+         "state": "gold+check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t_wo",
+     "type": "tag",
+     "text": "Wo legt Elias den Fehler *ab*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau wo Elias",
+     "out": "Ganz oben bei"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz *oben*: bei sich selbst",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben bei",
+     "out": "Ich kann das nicht"
+    },
+    {
+     "id": "t_kann",
+     "type": "tag",
+     "text": "Ich kann das *nicht*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ich kann das nicht",
+     "out": "Ein Fehler also"
+    },
+    {
+     "id": "t_wissen",
+     "type": "tag",
+     "text": "ein Fehler, also fehlt das *Wissen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ein Fehler also",
+     "out": "Klingt logisch"
+    }
+   ]
+  },
+  {
+   "at": "Klingt logisch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_logisch",
+     "type": "tag",
+     "text": "Klingt *logisch*, oder?",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Klingt logisch",
+     "out": "Ist es aber"
+    },
+    {
+     "id": "st_nicht",
+     "type": "stamp",
+     "text": "Ist es aber nicht.",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Ist es aber",
+     "out": "Unter dem Teilen"
+    }
+   ]
+  },
+  {
+   "at": "Unter dem Teilen",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "zwei kleine *Schubladen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Unter dem Teilen",
+     "out": "Papa lässt ihn"
+    },
+    {
+     "id": "c_rech",
+     "type": "card",
+     "x": 172,
+     "y": 640,
+     "lines": [
+      "840 : 4",
+      "= *21*"
+     ],
+     "size": 44,
+     "keep": true,
+     "out": "Da fehlt die Null",
+     "in": "laut rechnen"
+    },
+    {
+     "id": "t_laut",
+     "type": "tag",
+     "text": "Papa: *laut* rechnen",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa lässt ihn",
+     "out": "durch#2"
+    },
+    {
+     "id": "a2",
+     "type": "bubble",
+     "from": "elias0",
+     "text": "Acht durch vier: zwei. Vier durch vier: eins. Und die *Null* …",
+     "x": 430,
+     "y": 1030,
+     "maxW": 370,
+     "size": 34,
+     "in": "durch#2",
+     "out": "Elias weiß wie"
+    },
+    {
+     "id": "t_weiss",
+     "type": "tag",
+     "text": "Elias *weiß*, wie es geht.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Elias weiß wie",
+     "out": "Leer ist die"
+    },
+    {
+     "id": "t_leer",
+     "type": "tag",
+     "text": "leer: *nachschauen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Leer ist die",
+     "out": "So Jetzt der"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 850,
+     "y": 700,
+     "size": 64,
+     "color": "#B7B3C8",
+     "in": "Leer ist die",
+     "out": "Da fehlt die Null"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "Jetzt der *wichtige* Teil.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Papa sagt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Papa sagt nicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_passauf",
+     "type": "tag",
+     "text": "nicht: *Pass besser auf!*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa sagt nicht",
+     "out": "Er zeigt ihm"
+    },
+    {
+     "id": "t_trick",
+     "type": "tag",
+     "text": "ein Trick: *zurückrechnen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Er zeigt ihm",
+     "out": "end:mal+0.5"
+    },
+    {
+     "id": "n_zurueck",
+     "type": "node",
+     "x": 940,
+     "y": 772,
+     "w": 230,
+     "h": 88,
+     "label": "zurückrechnen",
+     "sub": "21 × 4 = 84",
+     "size": 30,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "zurückrechnen",
+     "states": [
+      {
+       "at": "Da fehlt die Null",
+       "state": "glow"
+      },
+      {
+       "at": "Ihm hat nur",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "l_zurueck",
+     "type": "link",
+     "from": "nach",
+     "to": "n_zurueck",
+     "style": "gold",
+     "keep": true,
+     "out": "end",
+     "in": "zurückrechnen"
+    },
+    {
+     "id": "q3",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "*21* mal *4*?",
+     "x": 700,
+     "y": 975,
+     "maxW": 240,
+     "size": 42,
+     "in": "end:zurückrechnen+0.2",
+     "out": "end:mal+0.55"
+    },
+    {
+     "id": "a3",
+     "type": "bubble",
+     "from": "elias0",
+     "text": "*84.* Nicht 840! Da fehlt die *Null.*",
+     "x": 430,
+     "y": 1040,
+     "maxW": 330,
+     "size": 36,
+     "in": "end:mal+0.55",
+     "out": "Das dauert"
+    },
+    {
+     "id": "c_rech2",
+     "type": "card",
+     "x": 172,
+     "y": 640,
+     "lines": [
+      "840 : 4",
+      "= *210*"
+     ],
+     "size": 44,
+     "keep": true,
+     "out": "end",
+     "enter": "pop",
+     "in": "Da fehlt die Null"
+    },
+    {
+     "id": "t_zehn",
+     "type": "tag",
+     "text": "dauert *zehn Sekunden*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das dauert",
+     "out": "Elias hätte es"
+    },
+    {
+     "id": "t_haette",
+     "type": "tag",
+     "text": "Er hätte es *nicht* wissen müssen.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Elias hätte es",
+     "out": "Er hat es gewusst"
+    },
+    {
+     "id": "t_gewusst",
+     "type": "tag",
+     "text": "Er hat es *gewusst*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Er hat es gewusst",
+     "out": "Ihm hat nur"
+    },
+    {
+     "id": "t_nach",
+     "type": "tag",
+     "text": "Es fehlte nur das *Nachschauen*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ihm hat nur",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Und nur die",
+   "x": 345,
+   "y": 1290
+  },
+  {
+   "at": "Ich kann das nicht",
+   "x": 565,
+   "y": 564
+  },
+  {
+   "at": "Ist es aber",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "nachschauen ob es",
+   "x": 683,
+   "y": 772
+  },
+  {
+   "at": "Leer ist die",
+   "x": 683,
+   "y": 772
+  },
+  {
+   "at": "zurückrechnen",
+   "x": 940,
+   "y": 772
+  },
+  {
+   "at": "Da fehlt die Null",
+   "x": 172,
+   "y": 640
+  },
+  {
+   "at": "Ihm hat nur",
+   "x": 565,
+   "y": 564
+  }
+ ]
+}
