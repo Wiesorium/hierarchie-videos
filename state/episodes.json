@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-08",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-08-morgen-zu-hause-fragen-sie-warum-ich-das-nicht-kann",
+   "slug": "zu-hause-fragen-sie-warum-ich-das-nicht-kann",
+   "titel": "Zu Hause fragen sie, warum ich das nicht kann.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 9",
+   "thema": "Ein Vierer. „Warum kannst du das nicht?“ zielt ganz nach oben, auf Elias selbst – darum „Weiß nicht“. Papa hört sich selbst (sein Vater hat ihn dasselbe gefragt). Frage nach unten: „Welche Aufgabe zeigst du mir?“ Ganz unten, unter allen Noten: „Wir haben dich lieb. Mit jedem Test.“",
+   "reihe": "Angst, einen Fehler zu machen",
+   "angst": "Angst, einen Fehler zu machen",
+   "zeile": 9,
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Zu Hause fragen sie, warum ich das nicht kann.",
+   "kind": "Elias, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "eltern",
+   "cta_text": "Frag beim nächsten Test nicht: Warum? Sondern: Welche Aufgabe zeigst du mir? Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Zu Hause fragen sie, warum ich das nicht kann.“"
+   },
+   "dauer": {
+    "a": 74.8
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/a8brJwTzI91MRLxE570J",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf: Videos 5–7 von 7 (Rang 3, Angst damit fertig). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die drei Videos des Laufs etwa 3.900 Credits).",
+   "fertig_am": "2026-12-08 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-20 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/PE7k72iLRV.mp4",
+    "antwort": [
+     {
+      "postId": "cmxe6e8jt0bqgo406g9k8qrc2",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxe6e8ka0bqho406qqnl2shk",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxe6e8kp0bqio406suyise52",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxe6e8l70bqjo406t2djljdo",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-08",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-08-morgen-wenn-ich-das-verhau-ist-alles-aus",
    "slug": "wenn-ich-das-verhau-ist-alles-aus",
    "titel": "Wenn ich das verhau, ist alles aus.",

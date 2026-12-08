@@ -188,7 +188,7 @@
   },
   {
    "angst": "Angst, einen Fehler zu machen",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Elias, zehn, 4. Klasse Volksschule; Mama Sandra, Papa Daniel, Schwester Mia (6); Klassenlehrerin Frau Wagner; Banknachbar Max; Elias: dunkle kurze Haare, babyblaues Shirt, graue Hose; Mama braune Haare mit Pferdeschwanz, korallfarbenes Shirt; Papa schwarze kurze Haare, olivgrünes Hemd; Frau Wagner blonde kurze Haare, Brille, ockerfarbene Weste; Max blonde Stachelhaare, grünes Shirt; Orte: Elias' Schreibtisch im Kinderzimmer, Küchentisch mit Fenster, Klassenzimmer mit Tafel, Pausenhof mit Baum",
    "videos": [
     {
@@ -254,10 +254,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Zu Hause fragen sie, warum ich das nicht kann.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-08-morgen-zu-hause-fragen-sie-warum-ich-das-nicht-kann",
+     "titel": "Zu Hause fragen sie, warum ich das nicht kann.",
+     "online": "2026-12-20 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-08"
     }
    ],
    "zeile": 9,
