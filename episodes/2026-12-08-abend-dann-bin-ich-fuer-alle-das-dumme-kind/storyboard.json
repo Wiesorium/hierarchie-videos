@@ -1,0 +1,765 @@
+{
+ "slug": "dann-bin-ich-fuer-alle-das-dumme-kind",
+ "title": "Dann bin ich für alle das dumme Kind.",
+ "cta": "kurs-bio",
+ "hero": "clara0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Dann bin ich für alle das dumme Kind.“",
+   "card": [
+    "Ein Etikett",
+    "*für immer?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Clara am Abend zu ihrer großen Schwester Lisa. Clara ist zwölf. Nächste Woche ist Deutsch-Schularbeit. Bei den Satzgliedern versteht sie fast nichts. Jetzt noch fragen? Zu spät, denkt sie. Dann klebt das für immer.",
+  "block1": "Schau, was Clara da baut. Ganz oben hängt ein Etikett: das dumme Kind. Für alle. Für immer. Gebaut aus lauter kleinen Momenten, in denen sie gefragt hat.",
+  "rehook1": "Weißt du, wie ich das nenne? Ein Zukunfts-Etikett.",
+  "block2": "Lisa macht etwas ganz Einfaches. Sie fragt: „Wer hat bei euch letzte Woche was gefragt?“ Clara überlegt. Und weiß es nicht. Keiner in der Klasse führt eine Liste. Dann holt Lisa Claras Momente einzeln heraus. Wem oder wen. Nach ‚für‘. Der Beistrich. Drei Fragen. Und alle drei kann Clara jetzt.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Dieselben Momente passen unter ein ganz anderes Etikett. Nicht: das dumme Kind. Sondern: Clara fragt nach. Und dann kann sie es. Clara schreibt das neue Etikett selbst. Morgen fragt sie nach den Satzgliedern. Gleich in der ersten Stunde.",
+  "closing": "Welches Etikett hat sich dein Kind schon für die Zukunft aufgeklebt?",
+  "cta": "Wie du mit deinem Kind solche Etiketten neu sortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Welches Etikett hat sich dein Kind",
+  "schon für die Zukunft aufgeklebt?"
+ ],
+ "endcard": {
+  "title": "Zurück zur Entdeckerfreude",
+  "pill": "Minikurs für Eltern",
+  "lines": [
+   "Von „das dumme Kind“",
+   "zu „Ich frag nach“"
+  ],
+  "button": "Link in meiner Bio"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 800,
+     "w": 140,
+     "h": 140,
+     "night": true,
+     "out": "Schau was Clara"
+    },
+    {
+     "id": "tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 965,
+     "w": 170,
+     "h": 400,
+     "text": "Lisa",
+     "size": 36,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "desk",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 300,
+     "h": 110,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 300,
+     "y": 1352,
+     "w": 150,
+     "h": 50,
+     "text": [
+      "Satzglieder"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "clara0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E9B949",
+     "pants": "#4F5B7A",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "hop": "Gleich in der ersten",
+     "moods": [
+      {
+       "at": "Nächste Woche",
+       "mood": "worried"
+      },
+      {
+       "at": "Jetzt noch fragen",
+       "mood": "sad"
+      },
+      {
+       "at": "Lisa macht",
+       "mood": "open"
+      },
+      {
+       "at": "Clara überlegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und weiß es nicht",
+       "mood": "wow"
+      },
+      {
+       "at": "kann Clara jetzt",
+       "mood": "smile"
+      },
+      {
+       "at": "Sondern Clara fragt",
+       "mood": "happy"
+      },
+      {
+       "at": "Gleich in der ersten",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Clara überlegt",
+       "kind": "think",
+       "dur": 1.8
+      },
+      {
+       "at": "Morgen fragt sie",
+       "kind": "raise",
+       "dur": 2.0
+      }
+     ],
+     "talk": [
+      [
+       "@-2.4",
+       "@-0.2"
+      ]
+     ]
+    },
+    {
+     "id": "lisa0",
+     "type": "figure",
+     "role": "teen",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#8CCFC4",
+     "pants": "#5A6380",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "none",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "Lisa macht",
+       "x": 760,
+       "dur": 1.2
+      }
+     ],
+     "moods": [
+      {
+       "at": "Lisa macht",
+       "mood": "smile"
+      },
+      {
+       "at": "kann Clara jetzt",
+       "mood": "happy"
+      },
+      {
+       "at": "Clara schreibt das",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Dann holt Lisa",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "Clara schreibt das",
+       "kind": "clap",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Wer hat bei euch",
+       "end:was gefragt"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1075,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Lisa macht"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 285,
+     "y": 1335,
+     "size": 46,
+     "beat": true,
+     "bpm": 120,
+     "in": "always",
+     "out": "Schau was Clara"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "clara0",
+     "text": "Dann bin ich für alle das *dumme Kind*.",
+     "x": 480,
+     "y": 990,
+     "maxW": 330,
+     "size": 36,
+     "in": "always",
+     "out": "Clara ist"
+    },
+    {
+     "id": "t_lisa",
+     "type": "tag",
+     "text": "zu ihrer großen Schwester *Lisa*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "always",
+     "out": "Clara ist"
+    },
+    {
+     "id": "t_clara",
+     "type": "tag",
+     "text": "Clara, zwölf · *am Abend*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Clara ist",
+     "out": "Nächste Woche"
+    },
+    {
+     "id": "t_sa",
+     "type": "tag",
+     "text": "nächste Woche: *Schularbeit*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Nächste Woche",
+     "out": "Bei den Satzgliedern"
+    },
+    {
+     "id": "t_satz",
+     "type": "tag",
+     "text": "Satzglieder: *fast nichts* verstanden",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Bei den Satzgliedern",
+     "out": "Jetzt noch fragen"
+    },
+    {
+     "id": "th_spaet",
+     "type": "thought",
+     "from": "clara0",
+     "text": "Jetzt noch fragen? *Zu spät.*",
+     "x": 470,
+     "y": 1010,
+     "maxW": 300,
+     "size": 38,
+     "in": "Jetzt noch fragen",
+     "out": "Dann klebt das"
+    },
+    {
+     "id": "st_immer",
+     "type": "stamp",
+     "text": "für immer",
+     "x": 560,
+     "y": 1000,
+     "rot": -0.08,
+     "size": 66,
+     "in": "für immer",
+     "out": "Schau was Clara"
+    }
+   ]
+  },
+  {
+   "at": "Schau was Clara",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 640,
+     "y": 470,
+     "w": 560,
+     "rowH": 88,
+     "legs": 0,
+     "ground": 844,
+     "rows": [
+      [
+       "etikett"
+      ],
+      [
+       "wem",
+       "fuer",
+       "beistrich"
+      ],
+      [
+       "satz"
+      ]
+     ],
+     "keep": true,
+     "out": "end",
+     "in": "Schau was Clara",
+     "drawers": {
+      "etikett": {
+       "label": "das dumme Kind",
+       "sub": "für alle, für immer",
+       "color": "kids",
+       "size": 38,
+       "in": "hängt ein Etikett",
+       "states": [
+        {
+         "at": "das dumme Kind",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Lisa macht",
+         "state": "red"
+        },
+        {
+         "at": "Nicht das dumme",
+         "state": "cross"
+        }
+       ]
+      },
+      "wem": {
+       "label": "wem oder wen",
+       "color": "people",
+       "size": 24,
+       "in": "lauter kleinen Momenten",
+       "states": [
+        {
+         "at": "lauter kleinen Momenten",
+         "state": "red"
+        },
+        {
+         "at": "Wem oder wen",
+         "state": "glow"
+        },
+        {
+         "at": "kann Clara jetzt",
+         "state": "check"
+        },
+        {
+         "at": "Sondern Clara fragt",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "fuer": {
+       "label": "nach „für“",
+       "color": "people",
+       "size": 24,
+       "in": "lauter kleinen Momenten+0.25",
+       "states": [
+        {
+         "at": "lauter kleinen Momenten",
+         "state": "red"
+        },
+        {
+         "at": "Nach für",
+         "state": "glow"
+        },
+        {
+         "at": "kann Clara jetzt",
+         "state": "check"
+        },
+        {
+         "at": "Sondern Clara fragt",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "beistrich": {
+       "label": "der Beistrich",
+       "color": "people",
+       "size": 24,
+       "in": "lauter kleinen Momenten+0.5",
+       "states": [
+        {
+         "at": "lauter kleinen Momenten",
+         "state": "red"
+        },
+        {
+         "at": "Der Beistrich",
+         "state": "glow"
+        },
+        {
+         "at": "kann Clara jetzt",
+         "state": "check"
+        },
+        {
+         "at": "Sondern Clara fragt",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "satz": {
+       "label": "Satzglieder",
+       "emptyLabel": "Satzglieder?",
+       "color": "fresh",
+       "size": 30,
+       "in": "Morgen fragt sie",
+       "states": [
+        {
+         "at": "Morgen fragt sie",
+         "state": "glow+question"
+        },
+        {
+         "at": "Gleich in der ersten",
+         "state": "gold"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "n_neu",
+     "type": "node",
+     "x": 640,
+     "y": 562,
+     "w": 520,
+     "h": 92,
+     "label": "Clara fragt nach.",
+     "sub": "Und dann kann sie es.",
+     "size": 36,
+     "color": "fresh",
+     "in": "Sondern Clara fragt",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Und dann kann sie",
+       "state": "glow"
+      },
+      {
+       "at": "Clara schreibt das",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "t_baut",
+     "type": "tag",
+     "text": "Was baut Clara *da*?",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Schau was Clara",
+     "out": "Ganz oben hängt"
+    },
+    {
+     "id": "t_etikett",
+     "type": "tag",
+     "text": "ganz oben: ein *Etikett*",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "Ganz oben hängt",
+     "out": "Für alle"
+    },
+    {
+     "id": "t_alle",
+     "type": "tag",
+     "text": "für *alle* · für *immer*",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Für alle",
+     "out": "Gebaut aus"
+    },
+    {
+     "id": "t_momente",
+     "type": "tag",
+     "text": "gebaut aus kleinen *Momenten*",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Gebaut aus",
+     "out": "Weißt du wie"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_nenne",
+     "type": "tag",
+     "text": "Weißt du, wie ich das *nenne*?",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Weißt du wie",
+     "out": "end:ich das nenne+0.2"
+    },
+    {
+     "id": "st_zukunft",
+     "type": "stamp",
+     "text": "Zukunfts-Etikett",
+     "x": 540,
+     "y": 930,
+     "rot": -0.07,
+     "size": 60,
+     "in": "end:ich das nenne+0.2",
+     "out": "Lisa macht"
+    }
+   ]
+  },
+  {
+   "at": "Lisa macht",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "n_liste",
+     "type": "node",
+     "x": 180,
+     "y": 650,
+     "w": 230,
+     "h": 104,
+     "label": "Liste:",
+     "sub": "wer was fragt",
+     "size": 32,
+     "color": "paper",
+     "in": "führt eine Liste",
+     "out": "So Jetzt der",
+     "states": [
+      {
+       "at": "führt eine Liste",
+       "state": "question"
+      },
+      {
+       "at": "Dann holt Lisa",
+       "state": "cross"
+      }
+     ]
+    },
+    {
+     "id": "b_lisa",
+     "type": "bubble",
+     "from": "lisa0",
+     "text": "Wer hat bei euch letzte Woche was *gefragt*?",
+     "x": 650,
+     "y": 990,
+     "maxW": 340,
+     "size": 34,
+     "in": "Wer hat bei euch",
+     "out": "Clara überlegt"
+    },
+    {
+     "id": "t_einfach",
+     "type": "tag",
+     "text": "etwas ganz *Einfaches*",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Lisa macht",
+     "out": "Wer hat bei euch"
+    },
+    {
+     "id": "th_weiss",
+     "type": "thought",
+     "from": "clara0",
+     "text": "Weiß ich *nicht*.",
+     "x": 470,
+     "y": 1010,
+     "maxW": 260,
+     "size": 40,
+     "in": "Und weiß es nicht",
+     "out": "Keiner in der"
+    },
+    {
+     "id": "t_liste",
+     "type": "tag",
+     "text": "Keiner führt eine *Liste*.",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "Keiner in der",
+     "out": "Dann holt Lisa"
+    },
+    {
+     "id": "t_einzeln",
+     "type": "tag",
+     "text": "Claras Momente – *einzeln*",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Dann holt Lisa",
+     "out": "end:Der Beistrich+0.3"
+    },
+    {
+     "id": "t_kann",
+     "type": "tag",
+     "text": "Drei Fragen. Alle drei *kann sie jetzt*.",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "end:Der Beistrich+0.3",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "Jetzt der *wichtige* Teil.",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Dieselben Momente"
+    }
+   ]
+  },
+  {
+   "at": "Dieselben Momente",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_selbe",
+     "type": "tag",
+     "text": "dieselben Momente – *anderes Etikett*",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Dieselben Momente",
+     "out": "Clara schreibt das"
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 380,
+     "y": 1290,
+     "size": 70,
+     "z": 7,
+     "in": "Clara schreibt das",
+     "out": "Morgen fragt sie"
+    },
+    {
+     "id": "t_selbst",
+     "type": "tag",
+     "text": "Clara schreibt es *selbst*.",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Clara schreibt das",
+     "out": "Morgen fragt sie"
+    },
+    {
+     "id": "t_morgen",
+     "type": "tag",
+     "text": "morgen: gleich in der *ersten Stunde*",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "Morgen fragt sie",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "für immer",
+   "x": 560,
+   "y": 1000
+  },
+  {
+   "at": "das dumme Kind",
+   "x": 640,
+   "y": 564
+  },
+  {
+   "at": "end:ich das nenne+0.2",
+   "x": 540,
+   "y": 930
+  },
+  {
+   "at": "führt eine Liste",
+   "x": 180,
+   "y": 650
+  },
+  {
+   "at": "Wem oder wen",
+   "x": 453,
+   "y": 668
+  },
+  {
+   "at": "kann Clara jetzt",
+   "x": 640,
+   "y": 668
+  },
+  {
+   "at": "Sondern Clara fragt",
+   "x": 640,
+   "y": 562
+  },
+  {
+   "at": "Gleich in der ersten",
+   "x": 640,
+   "y": 772
+  }
+ ]
+}

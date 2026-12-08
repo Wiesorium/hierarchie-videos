@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-08",
    "slot": "abend",
+   "ordner": "episodes/2026-12-08-abend-dann-bin-ich-fuer-alle-das-dumme-kind",
+   "slug": "dann-bin-ich-fuer-alle-das-dumme-kind",
+   "titel": "Dann bin ich für alle das dumme Kind.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 65",
+   "thema": "Ganz oben klebt ein Zukunfts-Etikett „das dumme Kind – für alle, für immer“, gebaut aus einzelnen Momenten. Lisa fragt nach unten: Wer hat letzte Woche was gefragt? Keiner führt eine Liste. Claras Momente (wem oder wen, nach „für“, Beistrich) kann sie alle jetzt. Dieselben Momente passen unter ein anderes Etikett: „Clara fragt nach. Und dann kann sie es.“ Kleiner Schritt: morgen in der ersten Stunde nach den Satzgliedern fragen.",
+   "reihe": "Angst, nachzufragen oder um Hilfe zu bitten",
+   "angst": "Angst, nachzufragen oder um Hilfe zu bitten",
+   "zeile": 65,
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Dann bin ich für alle das dumme Kind.",
+   "kind": "Clara, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind solche Etiketten neu sortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Dann bin ich für alle das dumme Kind.“"
+   },
+   "dauer": {
+    "a": 83.4
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/aLuZTe52QTnXiUTWWQl4",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf am 8.12. (19:44 Wiener Zeit): Videos 5–7 von 7 (Rang 4). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-08 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-19 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/vksglR3zHW.mp4",
+    "antwort": [
+     {
+      "postId": "cmxf2f3uo007sms076b7rudxo",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxf2f3vb007tms07kr3eve06",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxf2f3vx007ums0754l71tz2",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxf2f3wi007vms07ldgmy0mi",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-08",
+   "slot": "abend",
    "ordner": "episodes/2026-12-08-abend-schon-wieder-alle-stoehnen",
    "slug": "schon-wieder-alle-stoehnen",
    "titel": "Stöhnen: „Schon wieder!“",

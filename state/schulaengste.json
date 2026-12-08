@@ -329,10 +329,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Dann bin ich für alle das dumme Kind.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-08-abend-dann-bin-ich-fuer-alle-das-dumme-kind",
+     "titel": "Dann bin ich für alle das dumme Kind.",
+     "online": "2026-12-19 16:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-08"
     },
     {
      "winkel": "Versagensangst vor Eltern",
