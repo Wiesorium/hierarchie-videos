@@ -289,10 +289,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max muss nie fragen, der versteht's sofort.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-08-morgen-max-muss-nie-fragen",
+     "titel": "Max muss nie fragen, der versteht’s sofort.",
+     "online": "2026-12-11 16:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-08"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
