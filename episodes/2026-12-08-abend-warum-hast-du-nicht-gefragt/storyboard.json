@@ -1,0 +1,817 @@
+{
+ "slug": "warum-hast-du-nicht-gefragt",
+ "title": "Daheim kann ich’s dann nicht – „Warum hast du nicht gefragt?“",
+ "cta": "eltern",
+ "hero": "clara0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Daheim kann ich’s dann nicht.“",
+   "card": [
+    "„Warum hast du",
+    "*nicht gefragt?*“"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das denkt Clara am Küchentisch. Sie ist zwölf. Mathe-Hausübung, Brüche kürzen. Bei Aufgabe drei hängt sie fest. Gleich kommt Papa. Und dann kommt die Frage: „Warum hast du nicht gefragt?“ Davor hat Clara mehr Angst als vor den Brüchen.",
+  "block1": "Schau, wo Clara das ablegt. Ganz oben: Papa ist stolz auf mich. Und darunter liegt ein alter Moment. Radfahren, mit sechs. Papa lässt los und ruft: „Super. Ganz allein!“ Seitdem steht in der Schublade: ganz allein.",
+  "rehook1": "Das ist, was ich falsch abgelegtes Lob nenne.",
+  "block2": "Papa setzt sich dazu. „Warum hast du denn nicht gefragt?“ Clara flüstert: „Ich wollt’s allein schaffen. Wie beim Radfahren.“ Papa schaut sie lange an. „Beim Radfahren hab ich dich zwei Wochen lang festgehalten. Stolz war ich, weil du jeden Tag wieder aufgestiegen bist.“",
+  "rehook2": "Ganz kurz noch das – dann kommt das Beste.",
+  "block3": "Das Lob gehört in eine andere Schublade: wieder aufsteigen. Und Fragen ist genau das. Clara fragt bei Aufgabe drei, und Papa zeigt es ihr mit einer Pizza in Achteln. Beim Abendessen gibt es jetzt eine neue Runde: Jeder erzählt eine Frage von heute. Papa fängt an. Er hat heute im Büro dreimal nachgefragt.",
+  "closing": "Was glaubt dein Kind: Worauf bist du stolz?",
+  "cta": "Erzähl heute beim Abendessen eine Frage, die du selbst gestellt hast. Folg mir für mehr solche Ideen."
+ },
+ "question": [
+  "Was glaubt dein Kind:",
+  "Worauf bist du stolz?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "Erzähl eine Frage,",
+   "die du selbst gestellt hast"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "k_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1000,
+     "w": 120,
+     "h": 120,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "k_tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 975,
+     "w": 180,
+     "h": 400,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "k_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 560,
+     "w": 440,
+     "h": 190,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "k_heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 520,
+     "y": 1268,
+     "w": 160,
+     "h": 50,
+     "text": [
+      "Mathe: *Brüche*"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "clara0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E9B949",
+     "pants": "#4F5B7A",
+     "x": 280,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "hop": "im Büro",
+     "moods": [
+      {
+       "at": "Davor hat Clara",
+       "mood": "scared"
+      },
+      {
+       "at": "Schau wo Clara",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa lässt los",
+       "mood": "smile"
+      },
+      {
+       "at": "Seitdem steht",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa setzt sich",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa schaut sie",
+       "mood": "sad"
+      },
+      {
+       "at": "Stolz war ich",
+       "mood": "wow"
+      },
+      {
+       "at": "Das Lob gehört",
+       "mood": "smile"
+      },
+      {
+       "at": "mit einer Pizza",
+       "mood": "happy"
+      },
+      {
+       "at": "im Büro",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Clara fragt bei",
+       "kind": "raise",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "end:Clara flüstert",
+       "end:Wie beim Radfahren"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 175,
+     "y": 1075,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Stolz war ich"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 265,
+     "y": 1335,
+     "size": 46,
+     "beat": true,
+     "bpm": 135,
+     "in": "always",
+     "out": "Schau wo Clara"
+    },
+    {
+     "id": "th_hook",
+     "type": "thought",
+     "from": "clara0",
+     "text": "Daheim kann ich’s dann *nicht*.",
+     "x": 470,
+     "y": 990,
+     "maxW": 320,
+     "size": 38,
+     "in": "always",
+     "out": "Sie ist"
+    },
+    {
+     "id": "t_kueche",
+     "type": "tag",
+     "text": "am *Küchentisch*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "always",
+     "out": "Sie ist"
+    },
+    {
+     "id": "t_clara",
+     "type": "tag",
+     "text": "Clara, zwölf",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sie ist",
+     "out": "Brüche kürzen"
+    },
+    {
+     "id": "t_mathe",
+     "type": "tag",
+     "text": "Mathe: *Brüche kürzen*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Brüche kürzen",
+     "out": "Bei Aufgabe"
+    },
+    {
+     "id": "t_a3",
+     "type": "tag",
+     "text": "Aufgabe drei: *hängt fest*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Bei Aufgabe",
+     "out": "Gleich kommt Papa"
+    },
+    {
+     "id": "t_papa",
+     "type": "tag",
+     "text": "Gleich kommt *Papa* …",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Gleich kommt Papa",
+     "out": "Und dann kommt"
+    },
+    {
+     "id": "c_frage",
+     "type": "card",
+     "x": 560,
+     "y": 760,
+     "lines": [
+      "„Warum hast du",
+      "*nicht gefragt?*“"
+     ],
+     "size": 52,
+     "in": "Und dann kommt",
+     "out": "Schau wo Clara"
+    },
+    {
+     "id": "t_angst",
+     "type": "tag",
+     "text": "mehr Angst als vor den *Brüchen*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Davor hat Clara",
+     "out": "Schau wo Clara"
+    }
+   ]
+  },
+  {
+   "at": "Schau wo Clara",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 640,
+     "y": 470,
+     "w": 560,
+     "rowH": 88,
+     "legs": 0,
+     "ground": 844,
+     "rows": [
+      [
+       "stolz"
+      ],
+      [
+       "allein",
+       "auf"
+      ],
+      [
+       "fragen"
+      ]
+     ],
+     "keep": true,
+     "out": "end",
+     "in": "Schau wo Clara",
+     "drawers": {
+      "stolz": {
+       "label": "Papa ist stolz auf mich",
+       "color": "kids",
+       "size": 34,
+       "in": "Ganz oben Papa",
+       "states": [
+        {
+         "at": "Ganz oben Papa",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Papa setzt sich",
+         "state": "red"
+        },
+        {
+         "at": "Stolz war ich",
+         "state": "normal"
+        },
+        {
+         "at": "Papa fängt an",
+         "state": "gold"
+        }
+       ]
+      },
+      "allein": {
+       "label": "ganz allein",
+       "color": "people",
+       "size": 34,
+       "in": "Seitdem steht in",
+       "states": [
+        {
+         "at": "Seitdem steht in",
+         "state": "red"
+        },
+        {
+         "at": "falsch abgelegtes",
+         "state": "shake+red"
+        },
+        {
+         "at": "allein schaffen",
+         "state": "red"
+        },
+        {
+         "at": "Das Lob gehört",
+         "state": "dim"
+        }
+       ]
+      },
+      "auf": {
+       "label": "wieder aufsteigen",
+       "color": "fresh",
+       "size": 30,
+       "in": "jeden Tag wieder",
+       "states": [
+        {
+         "at": "jeden Tag wieder",
+         "state": "glow"
+        },
+        {
+         "at": "Das Lob gehört",
+         "state": "gold"
+        }
+       ]
+      },
+      "fragen": {
+       "label": "Fragen",
+       "sub": "ist auch wieder aufsteigen",
+       "color": "idea",
+       "size": 32,
+       "in": "Und Fragen ist",
+       "states": [
+        {
+         "at": "Und Fragen ist",
+         "state": "glow"
+        },
+        {
+         "at": "Papa fängt an",
+         "state": "gold+check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "n_rad",
+     "type": "node",
+     "x": 180,
+     "y": 650,
+     "w": 240,
+     "h": 104,
+     "label": "Radfahren,",
+     "sub": "mit sechs",
+     "size": 34,
+     "color": "paper",
+     "in": "Radfahren",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Seitdem steht in",
+       "state": "red"
+      },
+      {
+       "at": "Das Lob gehört",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "c_super",
+     "type": "card",
+     "x": 180,
+     "y": 830,
+     "lines": [
+      "„Super.",
+      "*Ganz allein!*“"
+     ],
+     "size": 38,
+     "in": "Papa lässt los",
+     "out": "Seitdem steht in"
+    },
+    {
+     "id": "l_rot",
+     "type": "link",
+     "from": "n_rad",
+     "to": "allein",
+     "style": "red",
+     "keep": true,
+     "in": "Seitdem steht in",
+     "out": "Das Lob gehört"
+    },
+    {
+     "id": "l_gold",
+     "type": "link",
+     "from": "n_rad",
+     "to": "auf",
+     "style": "gold",
+     "keep": true,
+     "in": "Das Lob gehört",
+     "out": "end"
+    },
+    {
+     "id": "t_wo",
+     "type": "tag",
+     "text": "Wo legt Clara das *ab*?",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Schau wo Clara",
+     "out": "Ganz oben Papa"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz *oben*: Papa ist stolz",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "Ganz oben Papa",
+     "out": "Und darunter liegt"
+    },
+    {
+     "id": "t_moment",
+     "type": "tag",
+     "text": "darunter: ein *alter Moment*",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Und darunter liegt",
+     "out": "Seitdem steht in"
+    },
+    {
+     "id": "t_seit",
+     "type": "tag",
+     "text": "seitdem: *ganz allein*",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "Seitdem steht in",
+     "out": "Das ist was ich"
+    }
+   ]
+  },
+  {
+   "at": "Das ist was ich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_lob",
+     "type": "stamp",
+     "text": "falsch abgelegtes Lob",
+     "x": 540,
+     "y": 930,
+     "rot": -0.06,
+     "size": 54,
+     "in": "falsch abgelegtes",
+     "out": "Papa setzt sich"
+    }
+   ]
+  },
+  {
+   "at": "Papa setzt sich",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "papa1",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#B9A7D6",
+     "pants": "#4F5566",
+     "x": 975,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "Papa setzt sich",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "Papa setzt sich+0.2",
+       "x": 840,
+       "dur": 1.2
+      }
+     ],
+     "moods": [
+      {
+       "at": "Warum hast du denn",
+       "mood": "open"
+      },
+      {
+       "at": "end:Clara flüstert",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa schaut sie",
+       "mood": "neutral"
+      },
+      {
+       "at": "Beim Radfahren hab",
+       "mood": "smile"
+      },
+      {
+       "at": "Stolz war ich",
+       "mood": "happy"
+      },
+      {
+       "at": "Papa fängt an",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Papa schaut sie",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "mit einer Pizza",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Papa fängt an",
+       "kind": "raise",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Warum hast du denn",
+       "end:denn nicht gefragt"
+      ],
+      [
+       "Beim Radfahren hab",
+       "end:aufgestiegen bist"
+      ]
+     ]
+    },
+    {
+     "id": "b_papa1",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "Warum hast du *denn* nicht gefragt?",
+     "x": 590,
+     "y": 930,
+     "maxW": 320,
+     "size": 36,
+     "in": "Warum hast du denn",
+     "out": "end:Clara flüstert"
+    },
+    {
+     "id": "b_clara",
+     "type": "bubble",
+     "from": "clara0",
+     "text": "Ich wollt’s *allein* schaffen. Wie beim Radfahren.",
+     "x": 450,
+     "y": 1010,
+     "maxW": 320,
+     "size": 34,
+     "in": "end:Clara flüstert",
+     "out": "Papa schaut sie"
+    },
+    {
+     "id": "b_papa2",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "Beim Radfahren hab ich dich *zwei Wochen* lang festgehalten.",
+     "x": 590,
+     "y": 930,
+     "maxW": 320,
+     "size": 32,
+     "in": "Beim Radfahren hab",
+     "out": "Stolz war ich"
+    },
+    {
+     "id": "b_papa3",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "Stolz war ich, weil du jeden Tag *wieder aufgestiegen* bist.",
+     "x": 590,
+     "y": 930,
+     "maxW": 320,
+     "size": 32,
+     "in": "Stolz war ich",
+     "out": "Ganz kurz noch"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_kurz",
+     "type": "tag",
+     "text": "Ganz kurz noch das …",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Ganz kurz noch",
+     "out": "dann kommt das Beste"
+    },
+    {
+     "id": "t_beste",
+     "type": "tag",
+     "text": "… dann kommt das *Beste*.",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "dann kommt das Beste",
+     "out": "Das Lob gehört"
+    }
+   ]
+  },
+  {
+   "at": "Das Lob gehört",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_lob",
+     "type": "tag",
+     "text": "Das Lob gehört zu: *wieder aufsteigen*",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "Das Lob gehört",
+     "out": "Und Fragen ist"
+    },
+    {
+     "id": "t_fragen",
+     "type": "tag",
+     "text": "Fragen ist *genau das*.",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Und Fragen ist",
+     "out": "Clara fragt bei"
+    },
+    {
+     "id": "t_fragt",
+     "type": "tag",
+     "text": "Clara *fragt*.",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Clara fragt bei",
+     "out": "mit einer Pizza"
+    },
+    {
+     "id": "c_pizza",
+     "type": "card",
+     "x": 560,
+     "y": 990,
+     "lines": [
+      "Pizza in Achteln:",
+      "4/8 = *1/2*"
+     ],
+     "size": 44,
+     "in": "mit einer Pizza",
+     "out": "Beim Abendessen"
+    },
+    {
+     "id": "mama1",
+     "type": "figure",
+     "role": "mama",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#C9705A",
+     "pants": "#5E5470",
+     "x": 985,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "Beim Abendessen",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "im Büro",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "im Büro",
+       "kind": "clap",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "id": "t_runde",
+     "type": "tag",
+     "text": "neue Runde: *eine Frage von heute*",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Beim Abendessen",
+     "out": "Papa fängt an"
+    },
+    {
+     "id": "b_papa4",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "Ich hab heute *dreimal* nachgefragt!",
+     "x": 590,
+     "y": 930,
+     "maxW": 320,
+     "size": 36,
+     "in": "Papa fängt an",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Und dann kommt",
+   "x": 560,
+   "y": 760
+  },
+  {
+   "at": "Ganz oben Papa",
+   "x": 640,
+   "y": 564
+  },
+  {
+   "at": "Papa lässt los",
+   "x": 180,
+   "y": 830
+  },
+  {
+   "at": "falsch abgelegtes",
+   "x": 540,
+   "y": 930
+  },
+  {
+   "at": "Warum hast du denn",
+   "x": 660,
+   "y": 990
+  },
+  {
+   "at": "jeden Tag wieder",
+   "x": 780,
+   "y": 668
+  },
+  {
+   "at": "Das Lob gehört",
+   "x": 780,
+   "y": 668
+  },
+  {
+   "at": "Papa fängt an",
+   "x": 640,
+   "y": 772
+  }
+ ]
+}

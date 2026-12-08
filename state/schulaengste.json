@@ -273,7 +273,7 @@
   },
   {
    "angst": "Angst, nachzufragen oder um Hilfe zu bitten",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Clara, zwölf, 2. Klasse Gymnasium; Mama Eva, Papa Michael, große Schwester Lisa (16); Deutschlehrerin Frau Steiner; Banknachbarin Jana; Max aus der Klasse; Clara: braune Haare mit Pferdeschwanz, senfgelbes Shirt, dunkelblaue Hose; Lisa: lange blonde Haare, türkises Shirt; Mama Eva kurze braune Haare, rostrotes Shirt; Papa Michael dunkle kurze Haare, Brille, fliederfarbener Pulli; Frau Steiner graue Haare im Dutt, Brille, blaue Strickjacke; Jana schwarze lange Haare, mintgrünes Shirt; Max rote Stachelhaare, hellblaues Shirt; Orte: Claras Schreibtisch mit Fenster, Klassenzimmer mit Tafel (Deutsch), Lehrerpult, Gang/Pausenhof mit Baum, Küche",
    "videos": [
     {
@@ -339,10 +339,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Daheim kann ich's dann nicht, und sie fragen: „Warum hast du nicht gefragt?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-08-abend-warum-hast-du-nicht-gefragt",
+     "titel": "Daheim kann ich’s dann nicht – „Warum hast du nicht gefragt?“",
+     "online": "2026-12-21 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-08"
     }
    ],
    "zeile": 65,
