@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-08",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-08-morgen-eine-frage-und-alle-wissens",
+   "slug": "eine-frage-und-alle-wissens",
+   "titel": "Eine Frage – und alle wissen, dass ich’s nicht check.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 65",
+   "thema": "Clara legt die Frage ganz oben ab und stellt sie im Kopf auch von oben („Ich versteh das nicht“ – klingt nach gar nichts). Ihre Frage wohnt in einer kleinen Schublade (für). Von unten gefragt („Bis hier hab ich’s …“) zeigt sie, wie weit man schon ist; Jana wollte es auch wissen.",
+   "reihe": "Angst, nachzufragen oder um Hilfe zu bitten",
+   "angst": "Angst, nachzufragen oder um Hilfe zu bitten",
+   "zeile": 65,
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Eine Frage – und alle wissen, dass ich's nicht check.",
+   "kind": "Clara, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind lieber still bleibt, als zu fragen.",
+   "hooks": {
+    "a": "„Eine Frage – und alle wissen, dass ich’s nicht check.“"
+   },
+   "dauer": {
+    "a": 82.87
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/UQGhL8OogUR9yfN2lAkM",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Lauf am 8.12. vormittags (von Hand gestartet, 10:49 Wiener Zeit): Videos 1–4 von 7 (Rang 4). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-08 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-13 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/8TRRIOenJr.mp4",
+    "antwort": [
+     {
+      "postId": "cmxejdw2d03yzpf071kufj5y6",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxejdw2u03z0pf07ed589ocn",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxejdw3803z1pf07r82fljjw",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxejdw3p03z2pf07dco1poog",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-08",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-08-morgen-max-muss-nie-fragen",
    "slug": "max-muss-nie-fragen",
    "titel": "Max muss nie fragen, der versteht’s sofort.",

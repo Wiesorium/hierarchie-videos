@@ -1,0 +1,753 @@
+{
+ "slug": "eine-frage-und-alle-wissens",
+ "title": "Eine Frage – und alle wissen, dass ich’s nicht check.",
+ "cta": "teilen",
+ "hero": "clara0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Eine Frage – und alle wissen, dass ich’s nicht check.“",
+   "card": [
+    "„Noch Fragen?“",
+    "*Fünfundzwanzig Kinder still.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das denkt Clara, als Frau Steiner fragt: „Noch Fragen?“ Clara ist zwölf. Deutschstunde, es geht um die Vorwörter. Ihre Hand ist schon fast oben. Dann bleibt sie unten. Fünfundzwanzig Kinder, und keins meldet sich. Wie es auch anders geht, zeig ich dir am Ende.",
+  "block1": "Schau, wo Clara ihre Frage ablegt. Ganz oben, bei sich selbst: Clara checkt es nicht. Und so klingt die Frage in ihrem Kopf auch: Ich versteh das nicht. Das klingt nach gar nichts.",
+  "rehook1": "Genau hier machen es die meisten falsch.",
+  "block2": "Sie fragen von ganz oben. Dabei weiß Clara schon viel. Nach ‚mit‘ kommt der dritte Fall. Das hat sie von Jana. Nur bei ‚für‘ ist sie unsicher. Ihre Frage wohnt in einer einzigen kleinen Schublade.",
+  "rehook2": "Schau, was passiert, wenn sie nur eine Sache ändert.",
+  "block3": "Clara fragt von unten. „Bis hier hab ich’s: Nach ‚mit‘ kommt der dritte Fall. Aber was kommt nach ‚für‘?“ Frau Steiner nickt. „Nach ‚für‘ immer der vierte.“ Und Jana flüstert: „Danke. Das wollte ich auch wissen.“ Eine Frage von unten zeigt nicht, was fehlt. Sie zeigt, wie weit man schon ist.",
+  "closing": "Sagt dein Kind „Ich versteh’s nicht“ – oder schon „Bis hier hab ich’s“?",
+  "cta": "Schick das jemandem, dessen Kind lieber still bleibt, als zu fragen."
+ },
+ "question": [
+  "Sagt dein Kind „Ich versteh’s nicht“ –",
+  "oder schon „Bis hier hab ich’s“?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an jemanden, dessen Kind",
+   "lieber still bleibt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 580,
+     "y": 705,
+     "w": 540,
+     "h": 210,
+     "text": [
+      "mit · für",
+      "welcher Fall?"
+     ],
+     "size": 54,
+     "out": "Schau wo Clara"
+    },
+    {
+     "id": "bank",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 380,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 220,
+     "y": 1374,
+     "w": 110,
+     "h": 40,
+     "text": [
+      "Deutsch"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 385,
+     "y": 1374,
+     "w": 110,
+     "h": 40,
+     "text": [
+      "Deutsch"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "clara0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E9B949",
+     "pants": "#4F5B7A",
+     "x": 220,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "hop": "Sie zeigt wie",
+     "moods": [
+      {
+       "at": "Clara ist",
+       "mood": "worried"
+      },
+      {
+       "at": "Dann bleibt sie",
+       "mood": "sad"
+      },
+      {
+       "at": "Schau wo Clara",
+       "mood": "neutral"
+      },
+      {
+       "at": "Clara checkt es",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei weiß Clara",
+       "mood": "smile"
+      },
+      {
+       "at": "Nur bei",
+       "mood": "neutral"
+      },
+      {
+       "at": "Clara fragt von",
+       "mood": "open"
+      },
+      {
+       "at": "Frau Steiner nickt",
+       "mood": "happy"
+      },
+      {
+       "at": "Sie zeigt wie",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Ihre Hand ist",
+       "kind": "raise",
+       "dur": 1.1
+      },
+      {
+       "at": "Clara fragt von",
+       "kind": "raise",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "@-3.2",
+       "@-0.2"
+      ],
+      [
+       "Bis hier hab",
+       "end:was kommt nach für"
+      ]
+     ]
+    },
+    {
+     "id": "jana0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#A8D8B9",
+     "pants": "#5E6A8F",
+     "x": 385,
+     "look": "right",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Das hat sie von",
+       "mood": "smile"
+      },
+      {
+       "at": "Und Jana flüstert",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Das hat sie von",
+       "kind": "wave",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Danke",
+       "end:auch wissen"
+      ]
+     ]
+    },
+    {
+     "id": "steiner0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#7FA3C9",
+     "pants": "#5B5F7A",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Steiner nickt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Frau Steiner nickt",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Noch Fragen",
+       "end:Noch Fragen"
+      ],
+      [
+       "Nach für immer",
+       "end:immer der vierte"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 120,
+     "y": 1075,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Clara fragt von"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 215,
+     "y": 1335,
+     "size": 44,
+     "beat": true,
+     "bpm": 130,
+     "in": "always",
+     "out": "Schau wo Clara"
+    },
+    {
+     "id": "th_hook",
+     "type": "thought",
+     "from": "clara0",
+     "text": "Eine Frage – und *alle* wissen, dass ich’s *nicht check*.",
+     "x": 400,
+     "y": 990,
+     "maxW": 340,
+     "size": 32,
+     "in": "always",
+     "out": "Frau Steiner fragt"
+    },
+    {
+     "id": "b_st1",
+     "type": "bubble",
+     "from": "steiner0",
+     "text": "Noch *Fragen*?",
+     "x": 760,
+     "y": 900,
+     "maxW": 260,
+     "size": 42,
+     "in": "Frau Steiner fragt",
+     "out": "Clara ist"
+    },
+    {
+     "id": "t_clara",
+     "type": "tag",
+     "text": "Clara, zwölf · *Deutschstunde*",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Clara ist",
+     "out": "es geht um"
+    },
+    {
+     "id": "t_vor",
+     "type": "tag",
+     "text": "Thema: *Vorwörter*",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "es geht um",
+     "out": "Ihre Hand ist"
+    },
+    {
+     "id": "t_hand",
+     "type": "tag",
+     "text": "Die Hand ist *fast oben* …",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Ihre Hand ist",
+     "out": "Dann bleibt sie"
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "… und bleibt *unten*.",
+     "x": 540,
+     "y": 500,
+     "color": "rose",
+     "in": "Dann bleibt sie",
+     "out": "keins meldet"
+    },
+    {
+     "id": "t_kinder",
+     "type": "tag",
+     "text": "fünfundzwanzig Kinder, *keins* meldet sich",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "keins meldet",
+     "out": "Wie es auch"
+    },
+    {
+     "id": "t_ende",
+     "type": "tag",
+     "text": "Wie es *anders* geht: am Ende",
+     "x": 540,
+     "y": 500,
+     "color": "rose",
+     "in": "Wie es auch",
+     "out": "Schau wo Clara"
+    }
+   ]
+  },
+  {
+   "at": "Schau wo Clara",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 560,
+     "y": 470,
+     "w": 470,
+     "rowH": 88,
+     "legs": 0,
+     "ground": 844,
+     "rows": [
+      [
+       "ich"
+      ],
+      [
+       "vor"
+      ],
+      [
+       "mit",
+       "fuer"
+      ]
+     ],
+     "keep": true,
+     "out": "end",
+     "in": "Schau wo Clara",
+     "drawers": {
+      "ich": {
+       "label": "Clara",
+       "sub": "checkt’s nicht?",
+       "color": "kids",
+       "size": 40,
+       "in": "Ganz oben bei",
+       "states": [
+        {
+         "at": "Clara checkt es",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Dabei weiß Clara",
+         "state": "normal"
+        },
+        {
+         "at": "Sie zeigt wie",
+         "state": "gold"
+        }
+       ]
+      },
+      "vor": {
+       "label": "Vorwörter",
+       "color": "idea",
+       "size": 36,
+       "in": "Dabei weiß Clara",
+       "states": [
+        {
+         "at": "Dabei weiß Clara",
+         "state": "glow"
+        },
+        {
+         "at": "Nach mit kommt",
+         "state": "normal"
+        },
+        {
+         "at": "Sie zeigt wie",
+         "state": "gold"
+        }
+       ]
+      },
+      "mit": {
+       "label": "mit",
+       "sub": "dritter Fall",
+       "color": "fresh",
+       "size": 32,
+       "in": "Nach mit kommt",
+       "states": [
+        {
+         "at": "Das hat sie von",
+         "state": "check"
+        },
+        {
+         "at": "Sie zeigt wie",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "fuer": {
+       "label": "für",
+       "sub": "vierter Fall",
+       "emptyLabel": "für ?",
+       "color": "people",
+       "size": 32,
+       "in": "Nur bei",
+       "states": [
+        {
+         "at": "Nur bei",
+         "state": "empty"
+        },
+        {
+         "at": "Ihre Frage wohnt",
+         "state": "empty+glow"
+        },
+        {
+         "at": "Frau Steiner nickt",
+         "state": "empty"
+        },
+        {
+         "at": "immer der vierte",
+         "state": "check"
+        },
+        {
+         "at": "Sie zeigt wie",
+         "state": "gold+check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t_wo",
+     "type": "tag",
+     "text": "Wo legt Clara die Frage *ab*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau wo Clara",
+     "out": "Ganz oben bei"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz *oben*: bei sich selbst",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben bei",
+     "out": "Und so klingt"
+    },
+    {
+     "id": "th_nicht",
+     "type": "thought",
+     "from": "clara0",
+     "text": "Ich versteh das *nicht*.",
+     "x": 400,
+     "y": 1010,
+     "maxW": 300,
+     "size": 38,
+     "in": "Ich versteh das",
+     "out": "Das klingt nach"
+    },
+    {
+     "id": "t_kopf",
+     "type": "tag",
+     "text": "So klingt die Frage im *Kopf*:",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und so klingt",
+     "out": "Das klingt nach"
+    },
+    {
+     "id": "st_nichts",
+     "type": "stamp",
+     "text": "gar nichts",
+     "x": 540,
+     "y": 940,
+     "rot": -0.07,
+     "size": 58,
+     "in": "Das klingt nach",
+     "out": "Genau hier"
+    }
+   ]
+  },
+  {
+   "at": "Genau hier",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_falsch",
+     "type": "tag",
+     "text": "Genau *hier* machen es die meisten falsch.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Genau hier",
+     "out": "Sie fragen von"
+    }
+   ]
+  },
+  {
+   "at": "Sie fragen von",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_vonoben",
+     "type": "tag",
+     "text": "Sie fragen von ganz *oben*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie fragen von",
+     "out": "Dabei weiß Clara"
+    },
+    {
+     "id": "t_viel",
+     "type": "tag",
+     "text": "Dabei weiß Clara *schon viel*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Dabei weiß Clara",
+     "out": "Das hat sie von"
+    },
+    {
+     "id": "t_jana",
+     "type": "tag",
+     "text": "das hat sie von *Jana*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das hat sie von",
+     "out": "Nur bei"
+    },
+    {
+     "id": "t_fuer",
+     "type": "tag",
+     "text": "unsicher nur bei *„für“*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nur bei",
+     "out": "Ihre Frage wohnt"
+    },
+    {
+     "id": "t_klein",
+     "type": "tag",
+     "text": "eine einzige *kleine* Schublade",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ihre Frage wohnt",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_sache",
+     "type": "tag",
+     "text": "nur *eine* Sache ändern",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Clara fragt von"
+    }
+   ]
+  },
+  {
+   "at": "Clara fragt von",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_unten2",
+     "type": "tag",
+     "text": "Clara fragt von *unten*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Clara fragt von",
+     "out": "Bis hier hab"
+    },
+    {
+     "id": "b_c1",
+     "type": "bubble",
+     "from": "clara0",
+     "text": "*Bis hier* hab ich’s: nach „mit“ der dritte Fall. Aber was kommt nach *„für“*?",
+     "x": 420,
+     "y": 990,
+     "maxW": 380,
+     "size": 30,
+     "in": "Bis hier hab",
+     "out": "Frau Steiner nickt"
+    },
+    {
+     "id": "b_st2",
+     "type": "bubble",
+     "from": "steiner0",
+     "text": "Nach „für“ immer der *vierte*.",
+     "x": 740,
+     "y": 940,
+     "maxW": 300,
+     "size": 36,
+     "in": "Frau Steiner nickt",
+     "out": "Und Jana flüstert"
+    },
+    {
+     "id": "b_j1",
+     "type": "bubble",
+     "from": "jana0",
+     "text": "Danke. Das wollte ich *auch* wissen.",
+     "x": 560,
+     "y": 1030,
+     "maxW": 300,
+     "size": 34,
+     "in": "Und Jana flüstert",
+     "out": "Eine Frage von"
+    },
+    {
+     "id": "t_fehlt",
+     "type": "tag",
+     "text": "Sie zeigt nicht, was *fehlt* …",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Eine Frage von",
+     "out": "Sie zeigt wie"
+    },
+    {
+     "id": "t_weit",
+     "type": "tag",
+     "text": "… sondern wie *weit* man schon ist.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sie zeigt wie",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Frau Steiner fragt",
+   "x": 760,
+   "y": 900
+  },
+  {
+   "at": "Dann bleibt sie",
+   "x": 540,
+   "y": 500
+  },
+  {
+   "at": "Clara checkt es",
+   "x": 560,
+   "y": 564
+  },
+  {
+   "at": "Genau hier",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Nur bei",
+   "x": 677,
+   "y": 772
+  },
+  {
+   "at": "Bis hier hab",
+   "x": 443,
+   "y": 772
+  },
+  {
+   "at": "immer der vierte",
+   "x": 677,
+   "y": 772
+  },
+  {
+   "at": "Sie zeigt wie",
+   "x": 560,
+   "y": 564
+  }
+ ]
+}

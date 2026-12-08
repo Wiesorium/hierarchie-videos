@@ -299,10 +299,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Eine Frage – und alle wissen, dass ich's nicht check.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-08-morgen-eine-frage-und-alle-wissens",
+     "titel": "Eine Frage – und alle wissen, dass ich’s nicht check.",
+     "online": "2026-12-13 16:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-08"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
