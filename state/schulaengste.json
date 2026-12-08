@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-08 10:50",
+  "eingelesen": "2026-12-08 19:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -319,10 +319,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "Stöhnen: „Schon wieder!“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-08-abend-schon-wieder-alle-stoehnen",
+     "titel": "Stöhnen: „Schon wieder!“",
+     "online": "2026-12-17 16:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-08"
     },
     {
      "winkel": "Zukunftslabel",

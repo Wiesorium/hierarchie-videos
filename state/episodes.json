@@ -3,6 +3,65 @@
  "videos": [
   {
    "datum": "2026-12-08",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-08-abend-schon-wieder-alle-stoehnen",
+   "slug": "schon-wieder-alle-stoehnen",
+   "titel": "Stöhnen: „Schon wieder!“",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 65",
+   "thema": "Clara legt das Stöhnen ganz oben ab („Ich nerve alle.“). Darunter zwei Arten von Reaktionen: laut (Max’ Stöhnen – er hatte nur Hunger, es galt der Pausenglocke) und leise (vier Stifte haben nach Claras Frage mitgeschrieben, Jana auch). Laut heißt nicht viele. Kleiner Schritt: nach einer Frage auf die Stifte schauen, nicht nach hinten.",
+   "reihe": "Angst, nachzufragen oder um Hilfe zu bitten",
+   "angst": "Angst, nachzufragen oder um Hilfe zu bitten",
+   "zeile": 65,
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Stöhnen: „Schon wieder!“",
+   "kind": "Clara, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Dann schreib mir „Fragen“ als Nachricht.",
+   "hooks": {
+    "a": "„Schon wieder!“"
+   },
+   "dauer": {
+    "a": 70.8
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/aLuZTe52QTnXiUTWWQl4",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf am 8.12. (19:44 Wiener Zeit): Videos 5–7 von 7 (Rang 4). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-08 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-17 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/kHsQibpsd2.mp4",
+    "antwort": [
+     {
+      "postId": "cmxf2detk0bxwmn07yu08kl5j",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxf2dety0bxxmn07egkq94jl",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxf2deua0bxymn07sy5irgb0",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxf2deus0bxzmn07fd4zm3qq",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-08",
    "slot": "morgen",
    "ordner": "episodes/2026-12-08-morgen-sie-findet-mich-anstrengend",
    "slug": "sie-findet-mich-anstrengend",

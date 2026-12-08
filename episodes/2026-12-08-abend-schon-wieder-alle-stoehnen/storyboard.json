@@ -1,0 +1,140 @@
+{
+ "slug": "schon-wieder-alle-stoehnen",
+ "title": "Stöhnen: „Schon wieder!“",
+ "cta": "nachricht",
+ "hero": "clara0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 330, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Schon wieder!“", "card": ["Claras Hand ist oben.", "*Alle stöhnen?*"]}
+ },
+ "script": {
+  "lockin": "Das stöhnt es aus der letzten Reihe. Clara ist zwölf. Deutschstunde, zwei Minuten vor der Pause. Ihre Hand ist oben, zum zweiten Mal heute. Und Clara hört nur eins: Alle stöhnen.",
+  "block1": "Schau, wo Clara das ablegt. Ganz oben: Ich nerve alle. Sie zieht die Hand runter. Die Frage bleibt im Heft. Und morgen bleibt die Hand gleich unten.",
+  "rehook1": "Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "In der Pause kommt Max vorbei. „Sorry wegen vorhin. Ich hatte einfach Hunger.“ Sein Stöhnen war gar nicht für Clara. Es war für die Pausenglocke.",
+  "rehook2": "Es gibt nämlich zwei Arten von Reaktionen.",
+  "block3": "Die lauten. Und die leisen. Jana zeigt Clara ihr Heft. Da steht Claras Frage, mit Antwort. „Hab ich mitgeschrieben. Ich hab’s auch nicht gewusst.“ Und Jana war nicht die Einzige. Vier Stifte haben nach Claras Frage geschrieben. Laut heißt nicht viele. Ab jetzt schaut Clara nach einer Frage nicht nach hinten. Sondern auf die Stifte.",
+  "closing": "Hört dein Kind nur das Stöhnen – oder auch das leise Mitschreiben?",
+  "cta": "Steckt ihr gerade mitten drin? Dann schreib mir „Fragen“ als Nachricht."
+ },
+ "question": ["Hört dein Kind nur das Stöhnen –", "oder auch das leise Mitschreiben?"],
+ "endcard": {"title": "Schreib mir „Fragen“", "pill": "für Eltern", "lines": ["wenn dein Kind lieber", "still bleibt, als zu fragen"], "button": "Nachricht schreiben"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "tafel", "type": "prop", "kind": "blackboard", "x": 540, "y": 690, "w": 500, "h": 200, "text": ["wörtliche Rede", "„ … “"], "size": 48, "out": "Schau wo Clara"},
+    {"id": "uhr", "type": "icon", "kind": "clock", "x": 900, "y": 600, "size": 96, "in": "Deutschstunde", "out": "Schau wo Clara"},
+    {"id": "bank1", "type": "prop", "kind": "desk", "x": 315, "w": 330, "h": 92, "z": 3.5, "out": "In der Pause"},
+    {"id": "bank2", "type": "prop", "kind": "desk", "x": 880, "w": 320, "h": 92, "z": 3.5, "out": "In der Pause"},
+    {"id": "heft1", "type": "prop", "kind": "notebook", "x": 240, "y": 1374, "w": 110, "h": 40, "text": ["Deutsch"], "size": 16, "z": 3.6, "out": "In der Pause"},
+    {"id": "heft2", "type": "prop", "kind": "notebook", "x": 395, "y": 1374, "w": 110, "h": 40, "text": ["Deutsch"], "size": 16, "z": 3.6, "out": "In der Pause"},
+    {"id": "clara0", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "brown", "skin": "light", "shirt": "#E9B949", "pants": "#4F5B7A",
+     "x": 240, "look": "right", "mood": "worried", "keep": true, "out": "end", "hop": "Sondern auf die Stifte",
+     "moves": [{"at": "In der Pause", "x": 260, "dur": 1.0}],
+     "moods": [{"at": "Alle stöhnen", "mood": "sad"}, {"at": "Klingt logisch", "mood": "neutral"}, {"at": "Sorry wegen", "mood": "wow"}, {"at": "Es war für die", "mood": "smile"}, {"at": "Jana zeigt", "mood": "open"}, {"at": "Ich hab’s auch", "mood": "wow"}, {"at": "Laut heißt", "mood": "happy"}, {"at": "Sondern auf die Stifte", "mood": "grin"}],
+     "gestures": [{"at": "@-1.3", "kind": "raise", "dur": 6.0}, {"at": "Ab jetzt schaut", "kind": "raise", "dur": 2.2}]},
+    {"id": "jana0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "black", "skin": "tan", "shirt": "#A8D8B9", "pants": "#5E6A8F",
+     "x": 395, "look": "left", "mood": "neutral", "enter": "none", "keep": true, "out": "end",
+     "moves": [{"at": "In der Pause", "x": 420, "dur": 1.0}],
+     "moods": [{"at": "Sorry wegen", "mood": "smile"}, {"at": "Jana zeigt", "mood": "smile"}, {"at": "Laut heißt", "mood": "happy"}],
+     "gestures": [{"at": "Jana zeigt", "kind": "point", "dur": 1.6}],
+     "talk": [["Hab ich mitgeschrieben", "end:nicht gewusst"]]},
+    {"id": "max0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "red", "skin": "light", "shirt": "#9EC8E8", "pants": "#4E5A70",
+     "x": 800, "look": "left", "mood": "neutral", "enter": "none", "keep": true, "out": "Jana zeigt",
+     "moves": [{"at": "In der Pause", "x": 680, "dur": 1.4}],
+     "moods": [{"at": "In der Pause", "mood": "smile"}, {"at": "Sorry wegen", "mood": "open"}, {"at": "Es war für die", "mood": "grin"}],
+     "gestures": [{"at": "Sorry wegen", "kind": "shrug", "dur": 1.4}],
+     "talk": [["@-1.1", "@-0.15"], ["Sorry wegen", "end:einfach Hunger"]]},
+    {"id": "tobias0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "blond", "skin": "light", "shirt": "#F2B27A", "pants": "#5A6178",
+     "x": 960, "look": "left", "mood": "neutral", "enter": "none", "keep": true, "out": "In der Pause"},
+    {"id": "wolke0", "type": "icon", "kind": "rain", "x": 120, "y": 1075, "size": 66, "color": "#B7B3C8", "in": "always", "out": "Sorry wegen"},
+    {"id": "herz0", "type": "icon", "kind": "heart", "x": 235, "y": 1335, "size": 44, "beat": true, "bpm": 130, "in": "always", "out": "Schau wo Clara"},
+    {"id": "b_hook", "type": "bubble", "from": "max0", "text": "Schon *wieder*!", "x": 470, "y": 960, "maxW": 280, "size": 46, "in": "always", "out": "Clara ist"},
+    {"id": "t_reihe", "type": "tag", "text": "aus der *letzten Reihe*", "x": 540, "y": 500, "color": "plum", "in": "always", "out": "Clara ist"},
+    {"id": "t_clara", "type": "tag", "text": "Clara, zwölf · *Deutsch*", "x": 540, "y": 500, "color": "plum", "in": "Clara ist", "out": "Deutschstunde"},
+    {"id": "t_pause", "type": "tag", "text": "kurz vor der *Pause*", "x": 540, "y": 500, "color": "plum", "in": "Deutschstunde", "out": "Ihre Hand ist"},
+    {"id": "t_hand", "type": "tag", "text": "Hand oben – *zum zweiten Mal* heute", "x": 540, "y": 500, "color": "plum", "in": "Ihre Hand ist", "out": "Und Clara hört"},
+    {"id": "t_hoert", "type": "tag", "text": "Clara hört nur *eins*:", "x": 540, "y": 500, "color": "plum", "in": "Und Clara hört", "out": "Schau wo Clara"},
+    {"id": "st_alle", "type": "stamp", "text": "Alle stöhnen.", "x": 560, "y": 940, "rot": -0.07, "size": 64, "in": "Alle stöhnen", "out": "Schau wo Clara"}
+   ]
+  },
+  {
+   "at": "Schau wo Clara",
+   "chord": "Bm",
+   "elements": [
+    {"id": "schrank", "type": "cabinet", "x": 640, "y": 470, "w": 560, "rowH": 88, "legs": 0, "ground": 844,
+     "rows": [["oben"], ["laut", "leise"], ["hunger", "stifte"]],
+     "keep": true, "out": "end", "in": "Schau wo Clara",
+     "drawers": {
+      "oben": {"label": "Ich nerve alle.", "color": "kids", "size": 40, "in": "Ganz oben",
+               "states": [{"at": "Ich nerve alle", "state": "heavy+red"}, {"at": "Ist es aber nicht", "state": "shake+red"}, {"at": "Sorry wegen", "state": "red"}, {"at": "Laut heißt", "state": "cross"}, {"at": "Sondern auf die Stifte", "state": "dim+cross"}]},
+      "laut": {"label": "laut", "sub": "Stöhnen", "color": "people", "size": 34, "in": "Sie zieht die Hand",
+               "states": [{"at": "Sie zieht die Hand", "state": "red"}, {"at": "Sorry wegen", "state": "glow"}, {"at": "Es gibt nämlich", "state": "normal"}]},
+      "leise": {"label": "leise", "sub": "Mitschreiben", "emptyLabel": "?", "color": "fresh", "size": 34, "in": "Es gibt nämlich",
+               "states": [{"at": "Es gibt nämlich", "state": "empty"}, {"at": "Und die leisen", "state": "glow"}, {"at": "Laut heißt", "state": "gold"}]},
+      "hunger": {"label": "Max: Hunger", "color": "idea", "size": 28, "in": "einfach Hunger",
+               "states": [{"at": "Es war für die", "state": "glow"}, {"at": "Es gibt nämlich", "state": "normal"}]},
+      "stifte": {"label": "vier Stifte", "icon": "pencil", "color": "baby", "size": 28, "in": "Stifte haben nach",
+               "states": [{"at": "Stifte haben nach", "state": "glow"}, {"at": "Laut heißt", "state": "gold+check"}]}
+     }},
+    {"id": "t_wo", "type": "tag", "text": "Wo legt Clara das *ab*?", "x": 540, "y": 920, "color": "plum", "in": "Schau wo Clara", "out": "Ganz oben"},
+    {"id": "t_oben", "type": "tag", "text": "ganz *oben*: Ich nerve alle.", "x": 540, "y": 920, "color": "rose", "in": "Ganz oben", "out": "Sie zieht die Hand"},
+    {"id": "t_runter", "type": "tag", "text": "Hand *runter* – Frage bleibt im Heft", "x": 540, "y": 920, "color": "plum", "in": "Sie zieht die Hand", "out": "Und morgen"},
+    {"id": "th_morgen", "type": "thought", "from": "clara0", "text": "Morgen bleibt die Hand *unten*.", "x": 470, "y": 1010, "maxW": 300, "size": 36, "in": "Und morgen", "out": "Klingt logisch"}
+   ]
+  },
+  {
+   "at": "Klingt logisch",
+   "chord": "A",
+   "elements": [
+    {"id": "t_logisch", "type": "tag", "text": "Klingt *logisch*, oder?", "x": 540, "y": 920, "color": "plum", "in": "Klingt logisch", "out": "Ist es aber nicht"},
+    {"id": "st_nicht", "type": "stamp", "text": "Ist es aber nicht.", "x": 540, "y": 930, "rot": -0.06, "size": 56, "in": "Ist es aber nicht", "out": "In der Pause"}
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "D",
+   "elements": [
+    {"id": "baum", "type": "prop", "kind": "tree", "x": 990, "w": 220, "h": 420, "z": 0.5, "in": "In der Pause", "enter": "fade", "keep": true, "out": "end"},
+    {"id": "t_pause2", "type": "tag", "text": "in der *Pause*", "x": 540, "y": 920, "color": "plum", "in": "In der Pause", "out": "Sorry wegen"},
+    {"id": "b_max", "type": "bubble", "from": "max0", "text": "Sorry wegen vorhin. Ich hatte einfach *Hunger*.", "x": 640, "y": 990, "maxW": 330, "size": 36, "in": "Sorry wegen", "out": "Sein Stöhnen"},
+    {"id": "t_nichtclara", "type": "tag", "text": "*nicht* für Clara …", "x": 540, "y": 920, "color": "plum", "in": "Sein Stöhnen", "out": "Es war für die"},
+    {"id": "t_glocke", "type": "tag", "text": "… für die *Pausenglocke*", "x": 540, "y": 920, "color": "rose", "in": "Es war für die", "out": "Es gibt nämlich"}
+   ]
+  },
+  {
+   "at": "Es gibt nämlich",
+   "chord": "A",
+   "elements": [
+    {"id": "st_arten", "type": "stamp", "text": "zwei Arten", "x": 540, "y": 930, "rot": -0.07, "size": 60, "in": "zwei Arten", "out": "Jana zeigt"}
+   ]
+  },
+  {
+   "at": "Die lauten",
+   "chord": "G",
+   "elements": [
+    {"id": "janaheft", "type": "prop", "kind": "notebook", "x": 560, "y": 1250, "w": 150, "h": 54, "text": ["Claras *Frage*"], "size": 20, "z": 3.6, "in": "Jana zeigt", "out": "Laut heißt"},
+    {"id": "b_jana", "type": "bubble", "from": "jana0", "text": "Hab ich *mitgeschrieben*. Ich hab’s auch nicht gewusst.", "x": 650, "y": 990, "maxW": 340, "size": 34, "in": "Hab ich mitgeschrieben", "out": "Und Jana war"},
+    {"id": "t_einzige", "type": "tag", "text": "nicht die *Einzige*", "x": 540, "y": 920, "color": "plum", "in": "Und Jana war", "out": "Stifte haben nach"},
+    {"id": "s1", "type": "icon", "kind": "pencil", "x": 600, "y": 1010, "size": 64, "in": "Stifte haben nach", "out": "Laut heißt"},
+    {"id": "s2", "type": "icon", "kind": "pencil", "x": 690, "y": 1010, "size": 64, "in": "Stifte haben nach+0.2", "out": "Laut heißt"},
+    {"id": "s3", "type": "icon", "kind": "pencil", "x": 780, "y": 1010, "size": 64, "in": "Stifte haben nach+0.4", "out": "Laut heißt"},
+    {"id": "s4", "type": "icon", "kind": "pencil", "x": 870, "y": 1010, "size": 64, "in": "Stifte haben nach+0.6", "out": "Laut heißt"},
+    {"id": "c_laut", "type": "card", "x": 560, "y": 960, "lines": ["Laut heißt", "*nicht viele*."], "size": 50, "in": "Laut heißt", "out": "Ab jetzt schaut"},
+    {"id": "t_stifte", "type": "tag", "text": "nicht nach hinten – auf die *Stifte*", "x": 540, "y": 920, "color": "rose", "in": "Ab jetzt schaut", "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "Alle stöhnen", "x": 560, "y": 940},
+  {"at": "Ich nerve alle", "x": 640, "y": 564},
+  {"at": "Ist es aber nicht", "x": 540, "y": 930},
+  {"at": "einfach Hunger", "x": 640, "y": 990},
+  {"at": "zwei Arten", "x": 540, "y": 930},
+  {"at": "mitgeschrieben", "x": 650, "y": 990},
+  {"at": "Stifte haben nach", "x": 780, "y": 772},
+  {"at": "Laut heißt", "x": 560, "y": 960}
+ ]
+}
