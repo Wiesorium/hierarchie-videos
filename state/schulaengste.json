@@ -309,10 +309,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "„Das hab ich doch gerade erklärt!“ – sie findet mich anstrengend.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-08-morgen-sie-findet-mich-anstrengend",
+     "titel": "„Das hab ich doch gerade erklärt!“ – Sie findet mich anstrengend.",
+     "online": "2026-12-15 16:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-08"
     },
     {
      "winkel": "Reaktion Mitschüler",

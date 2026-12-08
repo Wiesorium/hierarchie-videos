@@ -1,0 +1,854 @@
+{
+ "slug": "sie-findet-mich-anstrengend",
+ "title": "„Das hab ich doch gerade erklärt!“ – Sie findet mich anstrengend.",
+ "cta": "kommentieren",
+ "hero": "clara0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie findet mich anstrengend.“",
+   "card": [
+    "„Das hab ich doch",
+    "*gerade erklärt!*“"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das flüstert Clara ihrer Banknachbarin Jana zu. Clara ist zwölf. Sechste Stunde, Deutsch. Sie hat nachgefragt, wo der Beistrich hinkommt. Und Frau Steiner hat geseufzt: „Das hab ich doch gerade erklärt!“ Merk dir diesen Satz. Der wird gleich wichtig.",
+  "block1": "Schau, wo Clara den Satz ablegt. Ganz oben, bei sich selbst: Ich bin anstrengend. Und gleich darunter macht sie eine neue Schublade auf: nie wieder fragen. Lieber allein.",
+  "rehook1": "Erinnerst du dich an die Allein-Regel? Da ist sie wieder.",
+  "block2": "Nach der Stunde geht Clara trotzdem zum Pult. Ganz leise. „Bin ich anstrengend?“ Frau Steiner schaut überrascht. „Nein! Ich hab nur gemerkt: Ich hab es dreimal gleich erklärt. Da braucht es ein anderes Beispiel.“ Der Satz gehörte gar nicht in Claras Schublade. Er gehörte in die Schublade: Erklärung.",
+  "rehook2": "Und dann ist Folgendes passiert.",
+  "block3": "Frau Steiner erklärt es neu. Mit einem Satz von Clara. „Ich bleib drinnen, weil es regnet. Wo machst du beim Sprechen eine kleine Pause?“ „Vor weil.“ „Genau da kommt der Beistrich.“ Einmal anders erklärt, und es sitzt. Beim nächsten Mal fragt Clara gleich: Können Sie mir ein anderes Beispiel geben?",
+  "closing": "Welcher Satz einer Lehrerin ist bei deinem Kind ganz oben gelandet?",
+  "cta": "Schreib ihn mir in die Kommentare."
+ },
+ "question": [
+  "Welcher Satz einer Lehrerin ist",
+  "bei deinem Kind ganz oben gelandet?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Welcher Lehrer-Satz ist bei",
+   "deinem Kind hängen geblieben?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 580,
+     "y": 705,
+     "w": 540,
+     "h": 210,
+     "text": [
+      "Hauptsatz, Nebensatz",
+      "Beistrich?"
+     ],
+     "size": 46,
+     "out": "Schau wo Clara"
+    },
+    {
+     "id": "bank",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 380,
+     "h": 92,
+     "z": 3.5,
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "heft1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 220,
+     "y": 1374,
+     "w": 110,
+     "h": 40,
+     "text": [
+      "Deutsch"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "heft2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 385,
+     "y": 1374,
+     "w": 110,
+     "h": 40,
+     "text": [
+      "Deutsch"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "clara0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E9B949",
+     "pants": "#4F5B7A",
+     "x": 220,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "hop": "es sitzt",
+     "moves": [
+      {
+       "at": "Nach der Stunde",
+       "x": 560,
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Frau Steiner hat",
+       "mood": "worried"
+      },
+      {
+       "at": "Schau wo Clara",
+       "mood": "sad"
+      },
+      {
+       "at": "Nach der Stunde",
+       "mood": "worried"
+      },
+      {
+       "at": "Nein",
+       "mood": "wow"
+      },
+      {
+       "at": "Da braucht es",
+       "mood": "smile"
+      },
+      {
+       "at": "Frau Steiner erklärt",
+       "mood": "open"
+      },
+      {
+       "at": "Genau da kommt",
+       "mood": "happy"
+      },
+      {
+       "at": "es sitzt",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Wo machst du",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "@-1.9",
+       "@-0.2"
+      ],
+      [
+       "Bin ich anstrengend",
+       "end:Bin ich anstrengend"
+      ],
+      [
+       "Vor weil",
+       "end:Vor weil"
+      ]
+     ]
+    },
+    {
+     "id": "jana0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#A8D8B9",
+     "pants": "#5E6A8F",
+     "x": 385,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "none",
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "steiner0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#7FA3C9",
+     "pants": "#5B5F7A",
+     "x": 870,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Merk dir",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nach der Stunde",
+       "mood": "smile"
+      },
+      {
+       "at": "Frau Steiner schaut",
+       "mood": "wow"
+      },
+      {
+       "at": "Ich hab nur",
+       "mood": "smile"
+      },
+      {
+       "at": "Genau da kommt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Frau Steiner hat",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "Genau da kommt",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Das hab ich doch",
+       "end:gerade erklärt"
+      ],
+      [
+       "Nein",
+       "end:anderes Beispiel"
+      ],
+      [
+       "Ich bleib drinnen",
+       "end:kleine Pause"
+      ],
+      [
+       "Genau da kommt",
+       "end:der Beistrich#2"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 120,
+     "y": 1075,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Frau Steiner schaut"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 215,
+     "y": 1335,
+     "size": 44,
+     "beat": true,
+     "bpm": 125,
+     "in": "always",
+     "out": "Schau wo Clara"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "clara0",
+     "text": "Sie findet mich *anstrengend*.",
+     "x": 420,
+     "y": 1000,
+     "maxW": 300,
+     "size": 38,
+     "in": "always",
+     "out": "Clara ist"
+    },
+    {
+     "id": "t_jana",
+     "type": "tag",
+     "text": "geflüstert zu *Jana*",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "always",
+     "out": "Clara ist"
+    },
+    {
+     "id": "t_clara",
+     "type": "tag",
+     "text": "Clara, zwölf · *sechste Stunde*",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Clara ist",
+     "out": "Sie hat nachgefragt"
+    },
+    {
+     "id": "t_frage",
+     "type": "tag",
+     "text": "gefragt: Wo kommt der *Beistrich* hin?",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Sie hat nachgefragt",
+     "out": "Und Frau Steiner"
+    },
+    {
+     "id": "b_st1",
+     "type": "bubble",
+     "from": "steiner0",
+     "text": "Das hab ich doch *gerade* erklärt!",
+     "x": 640,
+     "y": 870,
+     "maxW": 300,
+     "size": 38,
+     "in": "Das hab ich doch",
+     "out": "Merk dir"
+    },
+    {
+     "id": "t_seufz",
+     "type": "tag",
+     "text": "Frau Steiner *seufzt*.",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Und Frau Steiner",
+     "out": "Merk dir"
+    },
+    {
+     "id": "t_merk",
+     "type": "tag",
+     "text": "Merk dir diesen *Satz*.",
+     "x": 540,
+     "y": 500,
+     "color": "rose",
+     "in": "Merk dir",
+     "out": "Schau wo Clara"
+    }
+   ]
+  },
+  {
+   "at": "Schau wo Clara",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 640,
+     "y": 470,
+     "w": 560,
+     "rowH": 88,
+     "legs": 0,
+     "ground": 844,
+     "rows": [
+      [
+       "ich"
+      ],
+      [
+       "nie"
+      ],
+      [
+       "frage",
+       "erkl",
+       "beisp"
+      ]
+     ],
+     "keep": true,
+     "out": "end",
+     "in": "Schau wo Clara",
+     "drawers": {
+      "ich": {
+       "label": "Clara",
+       "sub": "anstrengend?",
+       "color": "kids",
+       "size": 40,
+       "in": "Ganz oben bei",
+       "states": [
+        {
+         "at": "Ich bin anstrengend",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Nein",
+         "state": "normal"
+        },
+        {
+         "at": "es sitzt",
+         "state": "gold"
+        }
+       ]
+      },
+      "nie": {
+       "label": "nie wieder fragen",
+       "color": "people",
+       "size": 32,
+       "in": "eine neue Schublade",
+       "states": [
+        {
+         "at": "eine neue Schublade",
+         "state": "red"
+        },
+        {
+         "at": "Da ist sie wieder",
+         "state": "shake+red"
+        },
+        {
+         "at": "Nein",
+         "state": "cross"
+        },
+        {
+         "at": "Können Sie mir",
+         "state": "dim+cross"
+        }
+       ]
+      },
+      "frage": {
+       "label": "Claras Frage",
+       "color": "baby",
+       "size": 26,
+       "states": [
+        {
+         "at": "Nach der Stunde",
+         "state": "glow"
+        },
+        {
+         "at": "Nein",
+         "state": "check"
+        },
+        {
+         "at": "es sitzt",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "erkl": {
+       "label": "Erklärung",
+       "color": "idea",
+       "size": 28,
+       "states": [
+        {
+         "at": "Schublade Erklärung",
+         "state": "glow"
+        },
+        {
+         "at": "Frau Steiner erklärt",
+         "state": "open"
+        },
+        {
+         "at": "es sitzt",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "beisp": {
+       "label": "anderes Beispiel",
+       "color": "fresh",
+       "size": 24,
+       "in": "Können Sie mir",
+       "states": [
+        {
+         "at": "Können Sie mir",
+         "state": "glow"
+        },
+        {
+         "at": "end:Beispiel geben",
+         "state": "gold"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "n_satz",
+     "type": "node",
+     "x": 190,
+     "y": 660,
+     "w": 262,
+     "h": 124,
+     "label": "„Das hab ich doch",
+     "sub": "gerade erklärt!“",
+     "size": 30,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "in": "Schau wo Clara",
+     "states": [
+      {
+       "at": "Ganz oben bei",
+       "state": "red"
+      },
+      {
+       "at": "Schublade Erklärung",
+       "state": "glow"
+      },
+      {
+       "at": "Frau Steiner erklärt",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l_rot",
+     "type": "link",
+     "from": "n_satz",
+     "to": "ich",
+     "style": "red",
+     "keep": true,
+     "in": "Ganz oben bei",
+     "out": "Schublade Erklärung"
+    },
+    {
+     "id": "l_gold",
+     "type": "link",
+     "from": "n_satz",
+     "to": "erkl",
+     "style": "gold",
+     "keep": true,
+     "out": "end",
+     "in": "Schublade Erklärung"
+    },
+    {
+     "id": "t_wo",
+     "type": "tag",
+     "text": "Wo legt Clara den Satz *ab*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau wo Clara",
+     "out": "Ganz oben bei"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz *oben*: Ich bin anstrengend.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ganz oben bei",
+     "out": "Und gleich darunter"
+    },
+    {
+     "id": "t_neu",
+     "type": "tag",
+     "text": "neue Schublade: *nie wieder fragen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und gleich darunter",
+     "out": "Lieber allein"
+    },
+    {
+     "id": "t_allein",
+     "type": "tag",
+     "text": "lieber *allein*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Lieber allein",
+     "out": "Erinnerst du dich"
+    }
+   ]
+  },
+  {
+   "at": "Erinnerst du dich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_regel",
+     "type": "tag",
+     "text": "Erinnerst du dich an die *Allein-Regel*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Erinnerst du dich",
+     "out": "Da ist sie wieder"
+    },
+    {
+     "id": "st_wieder",
+     "type": "stamp",
+     "text": "Da ist sie wieder.",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 56,
+     "in": "Da ist sie wieder",
+     "out": "Nach der Stunde"
+    }
+   ]
+  },
+  {
+   "at": "Nach der Stunde",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 870,
+     "w": 260,
+     "h": 110,
+     "z": 3.5,
+     "in": "Nach der Stunde",
+     "enter": "fade",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "pult_heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 870,
+     "y": 1352,
+     "w": 120,
+     "h": 44,
+     "text": [
+      "Deutsch"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "in": "Nach der Stunde",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_pult",
+     "type": "tag",
+     "text": "nach der Stunde: *zum Pult*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nach der Stunde",
+     "out": "Bin ich anstrengend"
+    },
+    {
+     "id": "b_c1",
+     "type": "bubble",
+     "from": "clara0",
+     "text": "Bin ich *anstrengend*?",
+     "x": 500,
+     "y": 1030,
+     "maxW": 280,
+     "size": 40,
+     "in": "Bin ich anstrengend",
+     "out": "Nein"
+    },
+    {
+     "id": "b_st2",
+     "type": "bubble",
+     "from": "steiner0",
+     "text": "*Nein!* Ich hab es dreimal *gleich* erklärt.",
+     "x": 720,
+     "y": 930,
+     "maxW": 330,
+     "size": 34,
+     "in": "Nein",
+     "out": "Da braucht es"
+    },
+    {
+     "id": "b_st3",
+     "type": "bubble",
+     "from": "steiner0",
+     "text": "Da braucht es ein *anderes* Beispiel.",
+     "x": 720,
+     "y": 930,
+     "maxW": 330,
+     "size": 34,
+     "in": "Da braucht es",
+     "out": "Der Satz gehörte"
+    },
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "nicht in *Claras* Schublade …",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Der Satz gehörte",
+     "out": "Er gehörte in"
+    },
+    {
+     "id": "t_erkl",
+     "type": "tag",
+     "text": "… sondern zur *Erklärung*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Er gehörte in",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_folg",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes* passiert:",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "Frau Steiner erklärt"
+    }
+   ]
+  },
+  {
+   "at": "Frau Steiner erklärt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_neu2",
+     "type": "tag",
+     "text": "neu erklärt – mit *Claras* Satz",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Frau Steiner erklärt",
+     "out": "Ich bleib drinnen"
+    },
+    {
+     "id": "b_st4",
+     "type": "bubble",
+     "from": "steiner0",
+     "text": "„Ich bleib drinnen, weil es regnet.“ Wo machst du eine kleine *Pause*?",
+     "x": 700,
+     "y": 920,
+     "maxW": 360,
+     "size": 30,
+     "in": "Ich bleib drinnen",
+     "out": "Vor weil"
+    },
+    {
+     "id": "b_c2",
+     "type": "bubble",
+     "from": "clara0",
+     "text": "Vor *„weil“*!",
+     "x": 420,
+     "y": 1040,
+     "maxW": 220,
+     "size": 42,
+     "in": "Vor weil",
+     "out": "Genau da kommt"
+    },
+    {
+     "id": "c_satz",
+     "type": "card",
+     "x": 540,
+     "y": 950,
+     "lines": [
+      "Ich bleib drinnen*,*",
+      "weil es regnet."
+     ],
+     "size": 44,
+     "in": "Genau da kommt",
+     "out": "Beim nächsten"
+    },
+    {
+     "id": "t_sitzt",
+     "type": "tag",
+     "text": "Einmal anders erklärt – *es sitzt*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Beim nächsten",
+     "out": "Können Sie mir"
+    },
+    {
+     "id": "t_beisp",
+     "type": "tag",
+     "text": "„Können Sie mir ein *anderes Beispiel* geben?“",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Können Sie mir",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Das hab ich doch",
+   "x": 740,
+   "y": 920
+  },
+  {
+   "at": "Ich bin anstrengend",
+   "x": 640,
+   "y": 564
+  },
+  {
+   "at": "eine neue Schublade",
+   "x": 640,
+   "y": 668
+  },
+  {
+   "at": "Da ist sie wieder",
+   "x": 640,
+   "y": 668
+  },
+  {
+   "at": "Nein",
+   "x": 720,
+   "y": 930
+  },
+  {
+   "at": "Schublade Erklärung",
+   "x": 640,
+   "y": 772
+  },
+  {
+   "at": "Genau da kommt",
+   "x": 540,
+   "y": 950
+  },
+  {
+   "at": "Können Sie mir",
+   "x": 827,
+   "y": 772
+  }
+ ]
+}
