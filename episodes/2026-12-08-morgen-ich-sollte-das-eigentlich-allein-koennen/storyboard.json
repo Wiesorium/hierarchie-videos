@@ -1,0 +1,157 @@
+{
+ "slug": "ich-sollte-das-eigentlich-allein-koennen",
+ "title": "Ich sollte das eigentlich allein können – also frag ich nicht.",
+ "cta": "folgen",
+ "hero": "clara0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 330, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Ich sollte das eigentlich allein können.“", "card": ["Deutsch-Hausübung.", "*Seit einer Stunde.*"]}
+ },
+ "script": {
+  "lockin": "„Also frag ich nicht.“ Das sagt Clara am Schreibtisch. Sie ist zwölf, zweite Klasse Gymnasium. Mittwochnachmittag. Ihre große Schwester Lisa ist gleich nebenan. Was genau Clara nicht versteht, sagt sie keinem. Das ergibt gleich Sinn, wenn du den Rest siehst.",
+  "block1": "Schau, wo Clara den Satz ablegt. Ganz oben steht: allein können. Und darunter hat sie sich eine Regel gebaut: Wer fragt, kann es nicht allein. Also bleibt nur eins. Allein sitzen. Eine ganze Stunde.",
+  "rehook1": "Ich nenne das die Allein-Regel. Und sie hat einen Haken.",
+  "block2": "Dann kommt Lisa herein. Sie sucht ihr Ladekabel und sieht das Blatt. „Die vier Fälle! Wo hängst du?“ „Überall.“ „Zeig mal.“ Unter den vier Fällen liegen vier Schubladen. Wer oder was. Wessen. Wem. Wen oder was. Drei davon kann Clara. Sie hängt nur an einer Stelle: wem oder wen.",
+  "rehook2": "Und jetzt wird’s spannend.",
+  "block3": "Lisa lacht. „Das hab ich in deinem Alter auch dreimal gefragt.“ Allein können steht ganz oben. Aber es ist nicht der Anfang. Es ist das Ende. Darunter liegt: einmal fragen, einmal zeigen lassen, selbst probieren. Clara fragt ganz klein: „Dem Hund – ist das wem oder wen?“ „Wem. Dritter Fall.“ Die restlichen Sätze schafft sie allein.",
+  "closing": "Was kann dein Kind heute allein – weil es einmal gefragt hat?",
+  "cta": "Folg mir, wenn du die Allein-Regel von deinem Kind kennst."
+ },
+ "question": ["Was kann dein Kind heute allein –", "weil es einmal gefragt hat?"],
+ "endcard": {"title": "Folg mir", "pill": "hierarchologie", "lines": ["wenn du die Allein-Regel", "von deinem Kind kennst"], "button": "Folgen"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "tuer", "type": "prop", "kind": "door", "x": 965, "w": 170, "h": 400, "text": "Lisa", "size": 36, "keep": true, "out": "end"},
+    {"id": "desk", "type": "prop", "kind": "desk", "x": 300, "w": 300, "h": 110, "z": 3.5, "keep": true, "out": "end"},
+    {"id": "heft", "type": "prop", "kind": "notebook", "x": 300, "y": 1352, "w": 140, "h": 50, "text": ["Deutsch"], "size": 20, "z": 3.6, "keep": true, "out": "end"},
+    {"id": "clara0", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "brown", "skin": "light", "shirt": "#E9B949", "pants": "#4F5B7A",
+     "x": 300, "look": "right", "mood": "sad", "keep": true, "out": "end", "hop": "Die restlichen",
+     "moods": [
+      {"at": "Das sagt Clara", "mood": "worried"},
+      {"at": "Schau wo Clara", "mood": "neutral"},
+      {"at": "Allein sitzen", "mood": "sad"},
+      {"at": "Dann kommt Lisa", "mood": "open"},
+      {"at": "Überall", "mood": "worried"},
+      {"at": "Drei davon", "mood": "smile"},
+      {"at": "Sie hängt nur", "mood": "neutral"},
+      {"at": "Lisa lacht", "mood": "smile"},
+      {"at": "Dem Hund", "mood": "open"},
+      {"at": "Dritter Fall", "mood": "happy"},
+      {"at": "Die restlichen", "mood": "grin"}
+     ],
+     "gestures": [{"at": "Sie hängt nur", "kind": "think", "dur": 1.6}],
+     "talk": [["@-2.6", "@-0.2"], ["Also frag ich", "end:frag ich nicht"], ["Überall", "end:Überall"], ["Dem Hund", "end:wem oder wen#2"]]},
+    {"id": "wolke0", "type": "icon", "kind": "rain", "x": 190, "y": 1075, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Schau wo Clara"},
+    {"id": "herz0", "type": "icon", "kind": "heart", "x": 285, "y": 1335, "size": 46, "beat": true, "bpm": 120, "in": "always", "out": "Schau wo Clara"},
+    {"id": "b_hook", "type": "bubble", "from": "clara0", "text": "Ich sollte das *eigentlich* allein können …", "x": 480, "y": 1000, "maxW": 330, "size": 34, "in": "always", "out": "Also frag ich"},
+    {"id": "b_also", "type": "bubble", "from": "clara0", "text": "… also frag ich *nicht*.", "x": 480, "y": 1010, "maxW": 330, "size": 38, "in": "Also frag ich", "out": "Sie ist"},
+    {"id": "t_clara", "type": "tag", "text": "Clara, zwölf, *2. Klasse Gymnasium*", "x": 540, "y": 520, "color": "plum", "in": "Sie ist", "out": "Mittwochnachmittag"},
+    {"id": "t_mittwoch", "type": "tag", "text": "Mittwoch, *Deutsch-Hausübung*", "x": 540, "y": 520, "color": "plum", "in": "Mittwochnachmittag", "out": "Ihre große"},
+    {"id": "t_lisa", "type": "tag", "text": "gleich nebenan: Schwester *Lisa*", "x": 540, "y": 520, "color": "plum", "in": "Ihre große", "out": "Was genau"},
+    {"id": "t_keinem", "type": "tag", "text": "Was genau? *Sagt sie keinem.*", "x": 540, "y": 520, "color": "plum", "in": "Was genau", "out": "Das ergibt"},
+    {"id": "t_sinn", "type": "tag", "text": "Das ergibt gleich *Sinn*.", "x": 540, "y": 520, "color": "rose", "in": "Das ergibt", "out": "Schau wo Clara"}
+   ]
+  },
+  {
+   "at": "Schau wo Clara",
+   "chord": "G",
+   "elements": [
+    {"id": "schrank", "type": "cabinet", "x": 640, "y": 470, "w": 560, "rowH": 88, "legs": 0, "ground": 844,
+     "rows": [["allein"], ["faelle"], ["wer", "wessen", "wem", "wen"]],
+     "keep": true, "out": "end", "in": "Schau wo Clara",
+     "drawers": {
+      "allein": {"label": "allein können", "color": "kids", "size": 40, "in": "Ganz oben steht",
+       "states": [{"at": "allein können", "state": "heavy+red"}, {"at": "Dann kommt Lisa", "state": "normal"}, {"at": "Allein können steht", "state": "glow"}, {"at": "Die restlichen", "state": "gold+check"}]},
+      "faelle": {"label": "die vier Fälle", "color": "idea", "size": 36, "in": "Unter den vier",
+       "states": [{"at": "Unter den vier", "state": "glow"}, {"at": "Wer oder was", "state": "normal"}, {"at": "Die restlichen", "state": "gold"}]},
+      "wer": {"label": "wer/was", "color": "fresh", "size": 26, "in": "Wer oder was",
+       "states": [{"at": "Drei davon", "state": "check"}, {"at": "Die restlichen", "state": "gold+check"}]},
+      "wessen": {"label": "wessen", "color": "fresh", "size": 26, "in": "Wessen",
+       "states": [{"at": "Drei davon", "state": "check"}, {"at": "Die restlichen", "state": "gold+check"}]},
+      "wem": {"label": "wem", "emptyLabel": "wem?", "color": "people", "size": 28, "in": "Wem",
+       "states": [{"at": "Sie hängt nur", "state": "glow+question"}, {"at": "Dritter Fall", "state": "check"}, {"at": "Die restlichen", "state": "gold+check"}]},
+      "wen": {"label": "wen/was", "color": "fresh", "size": 26, "in": "Wen oder was",
+       "states": [{"at": "Drei davon", "state": "check"}, {"at": "Die restlichen", "state": "gold+check"}]}
+     }},
+    {"id": "n_regel", "type": "node", "x": 190, "y": 640, "w": 250, "h": 104, "label": "Wer fragt,", "sub": "kann’s nicht allein.", "size": 30, "color": "kids", "keep": true,
+     "in": "Wer fragt", "out": "Darunter liegt",
+     "states": [{"at": "Wer fragt", "state": "red"}, {"at": "Und sie hat", "state": "shake"}, {"at": "Es ist das Ende", "state": "cross"}]},
+    {"id": "l_regel", "type": "link", "from": "n_regel", "to": "allein", "style": "red", "keep": true, "in": "Wer fragt", "out": "Darunter liegt"},
+    {"id": "t_wo", "type": "tag", "text": "Wo legt Clara den Satz *ab*?", "x": 540, "y": 940, "color": "plum", "in": "Schau wo Clara", "out": "Ganz oben steht"},
+    {"id": "t_oben", "type": "tag", "text": "ganz oben: *allein können*", "x": 540, "y": 940, "color": "plum", "in": "Ganz oben steht", "out": "Und darunter"},
+    {"id": "t_regel", "type": "tag", "text": "eine Regel: Wer fragt, kann’s *nicht*.", "x": 540, "y": 940, "color": "rose", "in": "Und darunter", "out": "Also bleibt"},
+    {"id": "t_sitzen", "type": "tag", "text": "also: *allein sitzen*", "x": 540, "y": 940, "color": "plum", "in": "Also bleibt", "out": "Eine ganze"},
+    {"id": "t_stunde", "type": "tag", "text": "eine *ganze Stunde*", "x": 540, "y": 940, "color": "plum", "in": "Eine ganze", "out": "Ich nenne das"}
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {"id": "st_regel", "type": "stamp", "text": "Allein-Regel", "x": 540, "y": 940, "rot": -0.06, "size": 62, "in": "Ich nenne das", "out": "Und sie hat"},
+    {"id": "t_haken", "type": "tag", "text": "Und sie hat einen *Haken*.", "x": 540, "y": 940, "color": "rose", "in": "Und sie hat", "out": "Dann kommt Lisa"}
+   ]
+  },
+  {
+   "at": "Dann kommt Lisa",
+   "chord": "D",
+   "elements": [
+    {"id": "lisa0", "type": "figure", "role": "teen", "hair": "long", "hairColor": "blond", "skin": "light", "shirt": "#8CCFC4", "pants": "#5A6380",
+     "x": 830, "look": "left", "mood": "smile", "enter": "fade", "in": "Dann kommt Lisa", "keep": true, "out": "end",
+     "moods": [{"at": "Lisa lacht", "mood": "laugh"}, {"at": "Allein können steht", "mood": "smile"}, {"at": "Die restlichen", "mood": "happy"}],
+     "gestures": [{"at": "Zeig mal", "kind": "point", "dur": 1.4}, {"at": "Die restlichen", "kind": "clap", "dur": 1.2}],
+     "talk": [["Die vier Fälle", "end:Wo hängst du"], ["Zeig mal", "end:Zeig mal"], ["Das hab ich in", "end:dreimal gefragt"], ["Wem Dritter", "end:Dritter Fall"]]},
+    {"id": "t_kabel", "type": "tag", "text": "Lisa sucht ihr *Ladekabel* …", "x": 540, "y": 940, "color": "plum", "in": "Dann kommt Lisa", "out": "Die vier Fälle"},
+    {"id": "b_l1", "type": "bubble", "from": "lisa0", "text": "Die vier *Fälle*! Wo hängst du?", "x": 700, "y": 975, "maxW": 330, "size": 38, "in": "Die vier Fälle", "out": "Überall"},
+    {"id": "b_c1", "type": "bubble", "from": "clara0", "text": "*Überall.*", "x": 420, "y": 1060, "maxW": 220, "size": 42, "in": "Überall", "out": "Zeig mal"},
+    {"id": "b_l2", "type": "bubble", "from": "lisa0", "text": "Zeig mal.", "x": 700, "y": 975, "maxW": 260, "size": 40, "in": "Zeig mal", "out": "Unter den vier"},
+    {"id": "t_vier", "type": "tag", "text": "vier *Schubladen*", "x": 540, "y": 940, "color": "plum", "in": "Unter den vier", "out": "Drei davon"},
+    {"id": "t_drei", "type": "tag", "text": "drei kann sie *schon*", "x": 540, "y": 940, "color": "plum", "in": "Drei davon", "out": "Sie hängt nur"},
+    {"id": "t_eine", "type": "tag", "text": "nur eine Stelle: *wem oder wen?*", "x": 540, "y": 940, "color": "rose", "in": "Sie hängt nur", "out": "Und jetzt wirds"},
+    {"id": "wolke1", "type": "icon", "kind": "rain", "x": 710, "y": 882, "size": 54, "color": "#B7B3C8", "in": "Sie hängt nur", "out": "Dritter Fall"}
+   ]
+  },
+  {
+   "at": "Und jetzt wirds",
+   "chord": "A",
+   "elements": [
+    {"id": "t_spannend", "type": "tag", "text": "Jetzt wird’s *spannend*.", "x": 540, "y": 940, "color": "rose", "in": "Und jetzt wirds", "out": "Lisa lacht"}
+   ]
+  },
+  {
+   "at": "Lisa lacht",
+   "chord": "G",
+   "elements": [
+    {"id": "b_l3", "type": "bubble", "from": "lisa0", "text": "Das hab ich in deinem Alter auch *dreimal* gefragt.", "x": 690, "y": 960, "maxW": 360, "size": 34, "in": "Das hab ich in", "out": "Allein können steht"},
+    {"id": "t_ganzoben", "type": "tag", "text": "allein können: *ganz oben*", "x": 540, "y": 940, "color": "plum", "in": "Allein können steht", "out": "Aber es ist"},
+    {"id": "t_ende", "type": "tag", "text": "nicht der Anfang. *Das Ende.*", "x": 540, "y": 940, "color": "rose", "in": "Aber es ist", "out": "Darunter liegt"},
+    {"id": "n_probieren", "type": "node", "x": 190, "y": 560, "w": 240, "h": 80, "label": "selbst probieren", "size": 28, "color": "idea", "keep": true, "out": "end", "in": "selbst probieren",
+     "states": [{"at": "Die restlichen", "state": "gold"}]},
+    {"id": "n_zeigen", "type": "node", "x": 190, "y": 680, "w": 240, "h": 80, "label": "zeigen lassen", "size": 28, "color": "baby", "keep": true, "out": "end", "in": "einmal zeigen",
+     "states": [{"at": "Die restlichen", "state": "gold"}]},
+    {"id": "n_fragen", "type": "node", "x": 190, "y": 800, "w": 240, "h": 80, "label": "einmal fragen", "size": 28, "color": "fresh", "keep": true, "out": "end", "in": "einmal fragen",
+     "states": [{"at": "Clara fragt ganz", "state": "glow"}, {"at": "Dritter Fall", "state": "check"}, {"at": "Die restlichen", "state": "gold+check"}]},
+    {"id": "l_l1", "type": "link", "from": "n_fragen", "to": "n_zeigen", "style": "gold", "keep": true, "out": "end", "in": "einmal zeigen"},
+    {"id": "l_l2", "type": "link", "from": "n_zeigen", "to": "n_probieren", "style": "gold", "keep": true, "out": "end", "in": "selbst probieren"},
+    {"id": "l_l3", "type": "link", "from": "n_probieren", "to": "allein", "style": "gold", "keep": true, "out": "end", "in": "selbst probieren+0.5"},
+    {"id": "t_darunter", "type": "tag", "text": "darunter: *fragen*, zeigen, probieren", "x": 540, "y": 940, "color": "plum", "in": "Darunter liegt", "out": "Clara fragt ganz"},
+    {"id": "b_c2", "type": "bubble", "from": "clara0", "text": "*Dem Hund* – ist das wem oder wen?", "x": 430, "y": 1040, "maxW": 330, "size": 34, "in": "Dem Hund", "out": "Wem Dritter"},
+    {"id": "b_l4", "type": "bubble", "from": "lisa0", "text": "*Wem.* Dritter Fall.", "x": 700, "y": 975, "maxW": 260, "size": 40, "in": "Wem Dritter", "out": "Die restlichen"},
+    {"id": "t_allein", "type": "tag", "text": "Den Rest schafft sie *allein*.", "x": 540, "y": 940, "color": "rose", "in": "Die restlichen", "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "Ihre große", "x": 965, "y": 1010},
+  {"at": "allein können", "x": 640, "y": 564},
+  {"at": "Wer fragt", "x": 190, "y": 640},
+  {"at": "Ich nenne das", "x": 540, "y": 940},
+  {"at": "Sie hängt nur", "x": 710, "y": 772},
+  {"at": "Es ist das Ende", "x": 540, "y": 940},
+  {"at": "Dritter Fall", "x": 710, "y": 772},
+  {"at": "Die restlichen", "x": 640, "y": 564}
+ ]
+}

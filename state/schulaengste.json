@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-08 04:44",
+  "eingelesen": "2026-12-08 10:50",
   "statusspalte": "O"
  },
  "winkel": [
@@ -273,16 +273,18 @@
   },
   {
    "angst": "Angst, nachzufragen oder um Hilfe zu bitten",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Clara, zwölf, 2. Klasse Gymnasium; Mama Eva, Papa Michael, große Schwester Lisa (16); Deutschlehrerin Frau Steiner; Banknachbarin Jana; Max aus der Klasse; Clara: braune Haare mit Pferdeschwanz, senfgelbes Shirt, dunkelblaue Hose; Lisa: lange blonde Haare, türkises Shirt; Mama Eva kurze braune Haare, rostrotes Shirt; Papa Michael dunkle kurze Haare, Brille, fliederfarbener Pulli; Frau Steiner graue Haare im Dutt, Brille, blaue Strickjacke; Jana schwarze lange Haare, mintgrünes Shirt; Max rote Stachelhaare, hellblaues Shirt; Orte: Claras Schreibtisch mit Fenster, Klassenzimmer mit Tafel (Deutsch), Lehrerpult, Gang/Pausenhof mit Baum, Küche",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich sollte das eigentlich allein können – also frag ich nicht.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-08-morgen-ich-sollte-das-eigentlich-allein-koennen",
+     "titel": "Ich sollte das eigentlich allein können – also frag ich nicht.",
+     "online": "2026-12-09 16:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-08"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

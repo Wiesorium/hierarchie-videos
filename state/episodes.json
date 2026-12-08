@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-08",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-08-morgen-ich-sollte-das-eigentlich-allein-koennen",
+   "slug": "ich-sollte-das-eigentlich-allein-koennen",
+   "titel": "Ich sollte das eigentlich allein können – also frag ich nicht.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 65",
+   "thema": "„Allein können“ steht ganz oben – es ist das Ende, nicht der Anfang. Darunter: einmal fragen, zeigen lassen, selbst probieren. Clara hängt nicht überall, nur bei wem oder wen. Die Allein-Regel (Wer fragt, kann es nicht allein) hat einen Haken.",
+   "reihe": "Angst, nachzufragen oder um Hilfe zu bitten",
+   "angst": "Angst, nachzufragen oder um Hilfe zu bitten",
+   "zeile": 65,
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich sollte das eigentlich allein können – also frag ich nicht.",
+   "kind": "Clara, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn du die Allein-Regel von deinem Kind kennst.",
+   "hooks": {
+    "a": "„Ich sollte das eigentlich allein können.“"
+   },
+   "dauer": {
+    "a": 92.8
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/UQGhL8OogUR9yfN2lAkM",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Lauf am 8.12. vormittags (von Hand gestartet, 10:49 Wiener Zeit): Videos 1–4 von 7 (Rang 4). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-08 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-09 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/1i82fEDGPI.mp4",
+    "antwort": [
+     {
+      "postId": "cmxejcxqt03y5pf07xa3u67hg",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxejcxra03y6pf07xj6h978x",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxejcxrq03y7pf07nlqyeasc",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxejcxs603y8pf073zrjm9sy",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-08",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-08-morgen-zu-hause-fragen-sie-warum-ich-das-nicht-kann",
    "slug": "zu-hause-fragen-sie-warum-ich-das-nicht-kann",
    "titel": "Zu Hause fragen sie, warum ich das nicht kann.",
