@@ -244,10 +244,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Wenn ich das verhau, ist alles aus.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-08-morgen-wenn-ich-das-verhau-ist-alles-aus",
+     "titel": "Wenn ich das verhau, ist alles aus.",
+     "online": "2026-12-18 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-08"
     },
     {
      "winkel": "Versagensangst vor Eltern",

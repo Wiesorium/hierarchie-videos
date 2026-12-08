@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-08",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-08-morgen-wenn-ich-das-verhau-ist-alles-aus",
+   "slug": "wenn-ich-das-verhau-ist-alles-aus",
+   "titel": "Wenn ich das verhau, ist alles aus.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 9",
+   "thema": "Abend vor dem Mathetest: Etikett „alles aus“. Mama fragt nach unten: „Was ist denn alles?“ – Max, Fußball, Mia, Buch, Test. „Alles“ ist ein Deckelwort; nur der Test hängt am Ergebnis, und darin nur eine Textaufgabe. Neues Etikett: „Wenn ich das verhau, ist ein Test verhaut.“",
+   "reihe": "Angst, einen Fehler zu machen",
+   "angst": "Angst, einen Fehler zu machen",
+   "zeile": 9,
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Wenn ich das verhau, ist alles aus.",
+   "kind": "Elias, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so nach unten fragst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Wenn ich das verhau, ist alles aus.“"
+   },
+   "dauer": {
+    "a": 90.03
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/a8brJwTzI91MRLxE570J",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf: Videos 5–7 von 7 (Rang 3, Angst damit fertig). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die drei Videos des Laufs etwa 3.900 Credits).",
+   "fertig_am": "2026-12-08 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-18 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/0jxsMzxWpF.mp4",
+    "antwort": [
+     {
+      "postId": "cmxe6e1d0083olw079poqps33",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxe6e1d7083plw07rfon331m",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxe6e1de083qlw0785s3ofyh",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxe6e1dm083rlw07hvzv0itw",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-08",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-08-morgen-die-anderen-lachen-mich-aus",
    "slug": "die-anderen-lachen-mich-aus",
    "titel": "Die anderen lachen mich aus.",
