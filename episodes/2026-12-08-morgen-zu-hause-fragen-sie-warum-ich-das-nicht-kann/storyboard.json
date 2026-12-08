@@ -1,0 +1,804 @@
+{
+ "slug": "zu-hause-fragen-sie-warum-ich-das-nicht-kann",
+ "title": "Zu Hause fragen sie, warum ich das nicht kann.",
+ "cta": "eltern",
+ "hero": "elias0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Zu Hause fragen sie, warum ich das nicht kann.“",
+   "card": [
+    "Im Rucksack:",
+    "*ein Vierer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Elias vor der Wohnungstür. Er ist zehn. Im Rucksack liegt der Mathetest. Ein Vierer. Und Elias weiß schon, welche Frage am Küchentisch kommt.",
+  "block1": "Papa schaut den Test an. „Warum kannst du das nicht?“ Elias zuckt mit den Schultern. „Weiß nicht.“ Schau, wohin diese Frage zielt. Nicht auf die Aufgabe. Ganz nach oben, auf Elias selbst. Und da oben gibt es nur eine Antwort: Weil ich’s halt nicht kann.",
+  "rehook1": "Und dann ist Folgendes passiert:",
+  "block2": "Papa hört sich selbst zu. Genau diese Frage hat ihm sein Vater gestellt, als er zehn war. Und Papa hat damals auch gesagt: Weiß nicht. Die Frage kommt aus Sorge. Aber sie landet ganz oben, beim Kind.",
+  "rehook2": "Gleicher Test. Völlig anderes Gespräch.",
+  "block3": "Papa fragt nach unten: „Welche Aufgabe zeigst du mir?“ Elias zeigt auf Nummer sieben. Kilo und Gramm. Die rechnen sie zusammen. Und Mama sagt den Satz, der ganz unten im Schrank liegt, unter allen Noten: „Wir haben dich lieb. Mit jedem Test.“",
+  "closing": "Wohin zielt bei euch die erste Frage nach einem Test?",
+  "cta": "Frag beim nächsten Test nicht: Warum? Sondern: Welche Aufgabe zeigst du mir? Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Wohin zielt bei euch die",
+  "erste Frage nach einem Test?"
+ ],
+ "endcard": {
+  "title": "Probier’s beim nächsten Test",
+  "pill": "für Eltern",
+  "lines": [
+   "„Welche Aufgabe",
+   "zeigst du mir?“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 800,
+     "w": 220,
+     "h": 400,
+     "keep": true,
+     "out": "Papa schaut den"
+    },
+    {
+     "id": "rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 235,
+     "w": 90,
+     "h": 118,
+     "color": "#9FD3C7",
+     "z": 2.9,
+     "keep": true,
+     "out": "Papa schaut den"
+    },
+    {
+     "id": "elias0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#A9CBEA",
+     "pants": "#6B6F7E",
+     "x": 310,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "Papa schaut den",
+     "talk": [
+      [
+       "@-2.8",
+       "@-0.2"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Ein Vierer",
+       "mood": "sad"
+      },
+      {
+       "at": "Und Elias weiß",
+       "mood": "scared"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 185,
+     "y": 1075,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Papa schaut den"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 295,
+     "y": 1335,
+     "size": 46,
+     "beat": true,
+     "bpm": 140,
+     "in": "always",
+     "out": "Papa schaut den"
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "elias0",
+     "text": "Zu Hause fragen sie, *warum* ich das nicht kann.",
+     "x": 450,
+     "y": 1000,
+     "maxW": 320,
+     "size": 34,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_elias",
+     "type": "tag",
+     "text": "Elias, zehn",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Er ist zehn",
+     "out": "Im Rucksack"
+    },
+    {
+     "id": "t_ruck",
+     "type": "tag",
+     "text": "im Rucksack: der *Mathetest*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Im Rucksack",
+     "out": "Ein Vierer"
+    },
+    {
+     "id": "st_vierer",
+     "type": "stamp",
+     "text": "ein Vierer",
+     "x": 540,
+     "y": 740,
+     "rot": -0.08,
+     "size": 66,
+     "in": "Ein Vierer",
+     "out": "Papa schaut den"
+    },
+    {
+     "id": "t_frage",
+     "type": "tag",
+     "text": "Welche *Frage* kommt gleich?",
+     "x": 540,
+     "y": 560,
+     "color": "rose",
+     "in": "Und Elias weiß",
+     "out": "Papa schaut den"
+    }
+   ]
+  },
+  {
+   "at": "Papa schaut den",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "k_fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1040,
+     "w": 120,
+     "h": 120,
+     "keep": true,
+     "out": "end",
+     "enter": "fade"
+    },
+    {
+     "id": "k_tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 560,
+     "w": 440,
+     "h": 190,
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "enter": "fade"
+    },
+    {
+     "id": "k_test",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 540,
+     "y": 1268,
+     "w": 150,
+     "h": 50,
+     "text": [
+      "Test: *4*"
+     ],
+     "size": 22,
+     "z": 3.6,
+     "keep": true,
+     "out": "end",
+     "enter": "fade"
+    },
+    {
+     "id": "elias1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#A9CBEA",
+     "pants": "#6B6F7E",
+     "x": 290,
+     "look": "right",
+     "mood": "worried",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "hop": "Mit jedem Test",
+     "moods": [
+      {
+       "at": "Warum kannst",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa hört sich",
+       "mood": "neutral"
+      },
+      {
+       "at": "Welche Aufgabe zeigst",
+       "mood": "open"
+      },
+      {
+       "at": "Die rechnen sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Wir haben dich",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "zuckt mit",
+       "kind": "shrug",
+       "dur": 1.4
+      },
+      {
+       "at": "Elias zeigt auf",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "papa1",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#A7B47A",
+     "pants": "#4F5566",
+     "x": 800,
+     "look": "left",
+     "mood": "worried",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "Warum kannst",
+       "end:das nicht"
+      ],
+      [
+       "Welche Aufgabe zeigst",
+       "end:zeigst du mir"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Papa hört sich",
+       "mood": "neutral"
+      },
+      {
+       "at": "Gleicher Test",
+       "mood": "smile"
+      },
+      {
+       "at": "Wir haben dich",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Papa hört sich",
+       "kind": "think",
+       "dur": 2.4
+      }
+     ]
+    },
+    {
+     "id": "q_warum",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "*Warum* kannst du das nicht?",
+     "x": 620,
+     "y": 890,
+     "maxW": 320,
+     "size": 38,
+     "in": "Warum kannst",
+     "out": "Weiß nicht"
+    },
+    {
+     "id": "a_weiss",
+     "type": "bubble",
+     "from": "elias1",
+     "text": "Weiß nicht.",
+     "x": 420,
+     "y": 1060,
+     "maxW": 220,
+     "size": 40,
+     "in": "Weiß nicht",
+     "out": "Schau wohin"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 565,
+     "y": 470,
+     "w": 520,
+     "rowH": 88,
+     "legs": 0,
+     "ground": 844,
+     "rows": [
+      [
+       "elias"
+      ],
+      [
+       "test"
+      ],
+      [
+       "a7",
+       "eltern"
+      ]
+     ],
+     "keep": true,
+     "out": "end",
+     "in": "Schau wohin",
+     "drawers": {
+      "elias": {
+       "label": "Elias",
+       "color": "kids",
+       "size": 44,
+       "in": "Ganz nach oben",
+       "states": [
+        {
+         "at": "Ganz nach oben",
+         "state": "heavy+red"
+        },
+        {
+         "at": "beim Kind",
+         "state": "red+shake"
+        },
+        {
+         "at": "Gleicher Test",
+         "state": "normal"
+        },
+        {
+         "at": "Wir haben dich",
+         "state": "gold"
+        }
+       ]
+      },
+      "test": {
+       "label": "Mathetest",
+       "sub": "ein Vierer",
+       "color": "idea",
+       "size": 34,
+       "in": "Schau wohin"
+      },
+      "a7": {
+       "label": "Aufgabe sieben",
+       "sub": "Kilo und Gramm",
+       "color": "people",
+       "size": 28,
+       "in": "Nicht auf die",
+       "states": [
+        {
+         "at": "Nicht auf die",
+         "state": "dim"
+        },
+        {
+         "at": "Welche Aufgabe zeigst",
+         "state": "glow"
+        },
+        {
+         "at": "Die rechnen sie",
+         "state": "check"
+        },
+        {
+         "at": "Wir haben dich",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "eltern": {
+       "label": "Mama und Papa",
+       "sub": "lieb, mit jedem Test",
+       "color": "fresh",
+       "size": 28,
+       "icon": "heart",
+       "iconColor": "rose",
+       "in": "ganz unten im",
+       "states": [
+        {
+         "at": "ganz unten im",
+         "state": "glow"
+        },
+        {
+         "at": "Wir haben dich",
+         "state": "gold"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "c_warum",
+     "type": "card",
+     "x": 172,
+     "y": 560,
+     "lines": [
+      "*Warum?*"
+     ],
+     "size": 50,
+     "in": "Schau wohin",
+     "out": "Gleicher Test"
+    },
+    {
+     "id": "a_warum",
+     "type": "link",
+     "from": {
+      "x": 262,
+      "y": 560
+     },
+     "to": "elias",
+     "style": "red",
+     "in": "Ganz nach oben",
+     "out": "Gleicher Test"
+    },
+    {
+     "id": "t_ziel",
+     "type": "tag",
+     "text": "Wohin *zielt* die Frage?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau wohin",
+     "out": "Nicht auf die"
+    },
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "*nicht* auf die Aufgabe",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nicht auf die",
+     "out": "Ganz nach oben"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz *oben*: auf Elias selbst",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ganz nach oben",
+     "out": "Und da oben"
+    },
+    {
+     "id": "th_kann",
+     "type": "thought",
+     "from": "elias1",
+     "text": "Weil ich’s *halt* nicht kann.",
+     "x": 440,
+     "y": 1030,
+     "maxW": 320,
+     "size": 38,
+     "in": "Und da oben",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_dann",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes* passiert:",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "Papa hört sich"
+    }
+   ]
+  },
+  {
+   "at": "Papa hört sich",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_selbst",
+     "type": "tag",
+     "text": "Papa hört sich *selbst* zu",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa hört sich",
+     "out": "Genau diese Frage"
+    },
+    {
+     "id": "c_papa",
+     "type": "card",
+     "x": 470,
+     "y": 930,
+     "lines": [
+      "Papa, mit zehn:",
+      "„*Weiß nicht.*“"
+     ],
+     "size": 42,
+     "in": "Genau diese Frage",
+     "out": "Die Frage kommt"
+    },
+    {
+     "id": "t_sorge",
+     "type": "tag",
+     "text": "Die Frage kommt aus *Sorge*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Frage kommt",
+     "out": "Aber sie landet"
+    },
+    {
+     "id": "herz1",
+     "type": "icon",
+     "kind": "heart",
+     "x": 900,
+     "y": 930,
+     "size": 52,
+     "beat": true,
+     "bpm": 100,
+     "in": "aus Sorge",
+     "out": "Gleicher Test"
+    },
+    {
+     "id": "t_landet",
+     "type": "tag",
+     "text": "Aber sie landet *ganz oben*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber sie landet",
+     "out": "Gleicher Test"
+    }
+   ]
+  },
+  {
+   "at": "Gleicher Test",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_gleich",
+     "type": "tag",
+     "text": "Gleicher *Test*.",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Gleicher Test",
+     "out": "Papa fragt nach"
+    },
+    {
+     "id": "st_gespraech",
+     "type": "stamp",
+     "text": "anderes Gespräch",
+     "x": 520,
+     "y": 955,
+     "rot": -0.06,
+     "size": 56,
+     "in": "Völlig anderes",
+     "out": "Papa fragt nach"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt nach",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "c_welche",
+     "type": "card",
+     "x": 172,
+     "y": 780,
+     "lines": [
+      "Welche",
+      "*Aufgabe?*"
+     ],
+     "size": 38,
+     "in": "Papa fragt nach",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "a_welche",
+     "type": "link",
+     "from": {
+      "x": 262,
+      "y": 780
+     },
+     "to": "a7",
+     "style": "gold",
+     "in": "Welche Aufgabe zeigst",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_nachunten",
+     "type": "tag",
+     "text": "Papa fragt nach *unten*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa fragt nach",
+     "out": "Welche Aufgabe zeigst"
+    },
+    {
+     "id": "q_welche",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "*Welche* Aufgabe zeigst du mir?",
+     "x": 620,
+     "y": 890,
+     "maxW": 320,
+     "size": 38,
+     "in": "Welche Aufgabe zeigst",
+     "out": "Elias zeigt auf"
+    },
+    {
+     "id": "t_sieben",
+     "type": "tag",
+     "text": "Nummer *sieben*: Kilo und Gramm",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Elias zeigt auf",
+     "out": "Die rechnen sie"
+    },
+    {
+     "id": "t_zusammen",
+     "type": "tag",
+     "text": "*zusammen* rechnen",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die rechnen sie",
+     "out": "Und Mama sagt"
+    },
+    {
+     "id": "mama1",
+     "type": "figure",
+     "role": "mama",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#EFA58F",
+     "pants": "#5E5470",
+     "x": 960,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "in": "Und Mama sagt",
+     "talk": [
+      [
+       "Wir haben dich",
+       "end:Mit jedem Test"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Wir haben dich",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Wir haben dich",
+       "kind": "hug",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "ganz *unten*, unter allen Noten",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und Mama sagt",
+     "out": "Wir haben dich"
+    },
+    {
+     "id": "b_lieb",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "Wir haben dich *lieb*. Mit jedem Test.",
+     "x": 620,
+     "y": 890,
+     "maxW": 340,
+     "size": 38,
+     "in": "Wir haben dich",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ein Vierer",
+   "x": 540,
+   "y": 740
+  },
+  {
+   "at": "Warum kannst",
+   "x": 690,
+   "y": 975
+  },
+  {
+   "at": "Ganz nach oben",
+   "x": 565,
+   "y": 564
+  },
+  {
+   "at": "Völlig anderes",
+   "x": 540,
+   "y": 980
+  },
+  {
+   "at": "Welche Aufgabe zeigst",
+   "x": 435,
+   "y": 772
+  },
+  {
+   "at": "Die rechnen sie",
+   "x": 435,
+   "y": 772
+  },
+  {
+   "at": "Wir haben dich",
+   "x": 695,
+   "y": 772
+  },
+  {
+   "at": "Mit jedem Test",
+   "x": 565,
+   "y": 564
+  }
+ ]
+}

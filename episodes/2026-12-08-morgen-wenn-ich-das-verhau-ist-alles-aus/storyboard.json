@@ -1,0 +1,839 @@
+{
+ "slug": "wenn-ich-das-verhau-ist-alles-aus",
+ "title": "Wenn ich das verhau, ist alles aus.",
+ "cta": "kurs-bio",
+ "hero": "elias0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1150
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Wenn ich das verhau, ist alles aus.“",
+   "card": [
+    "Morgen: Mathetest.",
+    "*Heute: kein Schlaf.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagt Elias am Abend im Bett. Er ist zehn. Morgen ist Mathetest. Das Licht ist aus, aber Elias schläft nicht. Er klebt sich gerade ein Etikett auf, ganz oben: alles aus. Mama setzt sich auf die Bettkante.",
+  "block1": "Sie sagt nicht: Das ist doch nur ein Test. Sie fragt nach unten: „Was ist denn alles?“ Elias zählt auf. Max. Fußball am Samstag. Mia. Sein Buch unter der Decke. Und der Mathetest.",
+  "rehook1": "Das ist, was ich ein Deckelwort nenne.",
+  "block2": "Alles liegt oben drauf wie ein Deckel und versteckt, was drunter ist. Mama hebt den Deckel. „Ist Max weg, wenn der Test schiefgeht?“ „Nein.“ „Fußball?“ „Nein.“ „Mia? Dein Buch?“ „Nein.“ Übrig bleibt eine einzige Schublade. Der Mathetest.",
+  "rehook2": "Hier hören die meisten auf. Genau das ist der Fehler.",
+  "block3": "Denn auch der Test hat Schubladen. Zwölf Aufgaben. Elf kann Elias. Eine macht ihm Angst: die Textaufgabe. Die rechnen sie noch einmal zusammen, mit der Taschenlampe. Dann zieht Elias das alte Etikett ab und schreibt ein neues, viel kleineres: Wenn ich das verhau, ist ein Test verhaut. Fünf Minuten später schläft er.",
+  "closing": "Was liegt bei deinem Kind unter dem Wort alles?",
+  "cta": "Wie du mit deinem Kind so nach unten fragst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Was liegt bei deinem Kind",
+  "unter dem Wort alles?"
+ ],
+ "endcard": {
+  "title": "Zurück zur Entdeckerfreude",
+  "pill": "Minikurs für Eltern",
+  "lines": [
+   "Von „alles aus“",
+   "zu „ein Test“"
+  ],
+  "button": "Link in meiner Bio"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 300,
+     "w": 520,
+     "h": 210,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 950,
+     "y": 1120,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 978,
+     "y": 1094,
+     "size": 36,
+     "z": 0.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "elias0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#A9CBEA",
+     "pants": "#6B6F7E",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3
+     },
+     "pose": "sit",
+     "x": 260,
+     "y": 1373,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "talk": [
+      [
+       "@-2.4",
+       "@-0.2"
+      ]
+     ],
+     "hop": "ein Test verhaut",
+     "moods": [
+      {
+       "at": "Mama setzt sich",
+       "mood": "worried"
+      },
+      {
+       "at": "Elias zählt auf",
+       "mood": "neutral"
+      },
+      {
+       "at": "Fußball am",
+       "mood": "smile"
+      },
+      {
+       "at": "Übrig bleibt",
+       "mood": "worried"
+      },
+      {
+       "at": "kann Elias",
+       "mood": "open"
+      },
+      {
+       "at": "Die rechnen sie",
+       "mood": "smile"
+      },
+      {
+       "at": "ein Test verhaut",
+       "mood": "happy"
+      },
+      {
+       "at": "später schläft",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Elias zählt auf",
+       "kind": "think",
+       "dur": 2.0
+      },
+      {
+       "at": "schreibt ein neues",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#EFA58F",
+     "pants": "#5E5470",
+     "pose": "sit",
+     "x": 500,
+     "y": 1373,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "in": "Mama setzt sich",
+     "talk": [
+      [
+       "Was ist denn",
+       "end:Was ist denn alles"
+      ],
+      [
+       "Ist Max weg",
+       "end:Test schiefgeht"
+      ],
+      [
+       "Fußball",
+       "end:Fußball"
+      ],
+      [
+       "Mia Dein",
+       "end:Dein Buch"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Übrig bleibt",
+       "mood": "open"
+      },
+      {
+       "at": "ein Test verhaut",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama hebt den",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 150,
+     "y": 1040,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Sie fragt nach"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "elias0",
+     "text": "Wenn ich das verhau, ist *alles aus*.",
+     "x": 420,
+     "y": 980,
+     "maxW": 290,
+     "size": 36,
+     "in": "always",
+     "out": "@0.4"
+    },
+    {
+     "id": "t_elias",
+     "type": "tag",
+     "text": "Elias, zehn",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Er ist zehn",
+     "out": "Morgen ist"
+    },
+    {
+     "id": "t_test",
+     "type": "tag",
+     "text": "morgen: *Mathetest*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Morgen ist",
+     "out": "Das Licht ist"
+    },
+    {
+     "id": "t_licht",
+     "type": "tag",
+     "text": "Licht aus. *Kein Schlaf.*",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Das Licht ist",
+     "out": "Er klebt sich"
+    },
+    {
+     "id": "t_etikett",
+     "type": "tag",
+     "text": "ein *Etikett* für ganz oben",
+     "x": 540,
+     "y": 560,
+     "color": "plum",
+     "in": "Er klebt sich",
+     "out": "Sie sagt nicht"
+    },
+    {
+     "id": "st_alles",
+     "type": "stamp",
+     "text": "alles aus",
+     "x": 540,
+     "y": 760,
+     "rot": -0.08,
+     "size": 70,
+     "in": "ganz oben alles",
+     "out": "Sie sagt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Sie sagt nicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 880,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "etikett"
+      ],
+      [
+       "max",
+       "fussball",
+       "mia",
+       "buch",
+       "test"
+      ]
+     ],
+     "keep": true,
+     "out": "end",
+     "in": "Sie sagt nicht",
+     "drawers": {
+      "etikett": {
+       "label": "alles aus",
+       "color": "kids",
+       "size": 48,
+       "in": "Sie sagt nicht",
+       "states": [
+        {
+         "at": "Was ist denn",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Mama hebt den",
+         "state": "shake"
+        },
+        {
+         "at": "Übrig bleibt",
+         "state": "red"
+        },
+        {
+         "at": "zieht Elias das",
+         "state": "cross"
+        },
+        {
+         "at": "ein Test verhaut",
+         "state": "dim"
+        }
+       ]
+      },
+      "max": {
+       "label": "Max",
+       "color": "people",
+       "size": 34,
+       "in": "Max",
+       "states": [
+        {
+         "at": "Ist Max weg",
+         "state": "glow"
+        },
+        {
+         "at": "Nein",
+         "state": "check"
+        },
+        {
+         "at": "später schläft",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "fussball": {
+       "label": "Fußball",
+       "color": "fresh",
+       "size": 30,
+       "in": "Fußball am",
+       "states": [
+        {
+         "at": "Fußball#2",
+         "state": "glow"
+        },
+        {
+         "at": "Nein#2",
+         "state": "check"
+        },
+        {
+         "at": "später schläft",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "mia": {
+       "label": "Mia",
+       "color": "baby",
+       "size": 34,
+       "in": "Mia",
+       "states": [
+        {
+         "at": "Mia#2",
+         "state": "glow"
+        },
+        {
+         "at": "Nein#3",
+         "state": "check"
+        },
+        {
+         "at": "später schläft",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "buch": {
+       "label": "Buch",
+       "color": "idea",
+       "size": 34,
+       "in": "Sein Buch",
+       "states": [
+        {
+         "at": "Dein Buch",
+         "state": "glow"
+        },
+        {
+         "at": "Nein#3",
+         "state": "check"
+        },
+        {
+         "at": "später schläft",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "test": {
+       "label": "Mathetest",
+       "color": "kids",
+       "size": 26,
+       "in": "Und der Mathetest",
+       "states": [
+        {
+         "at": "Übrig bleibt",
+         "state": "glow"
+        },
+        {
+         "at": "Denn auch der",
+         "state": "open"
+        },
+        {
+         "at": "Die rechnen sie",
+         "state": "normal"
+        },
+        {
+         "at": "ein Test verhaut",
+         "state": "gold"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t_nur",
+     "type": "tag",
+     "text": "nicht: *Ist doch nur ein Test.*",
+     "x": 540,
+     "y": 860,
+     "color": "plum",
+     "in": "Sie sagt nicht",
+     "out": "Sie fragt nach"
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "Mama fragt nach *unten*",
+     "x": 540,
+     "y": 860,
+     "color": "plum",
+     "in": "Sie fragt nach",
+     "out": "Was ist denn"
+    },
+    {
+     "id": "b_was",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Was ist denn *alles*?",
+     "x": 770,
+     "y": 930,
+     "maxW": 280,
+     "size": 40,
+     "in": "Was ist denn",
+     "out": "Elias zählt auf"
+    },
+    {
+     "id": "t_zaehlt",
+     "type": "tag",
+     "text": "Elias zählt *auf*",
+     "x": 540,
+     "y": 860,
+     "color": "plum",
+     "in": "Elias zählt auf",
+     "out": "Das ist was ich"
+    }
+   ]
+  },
+  {
+   "at": "Das ist was ich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_deckel",
+     "type": "stamp",
+     "text": "Deckelwort",
+     "x": 540,
+     "y": 880,
+     "rot": -0.06,
+     "size": 64,
+     "in": "Deckelwort",
+     "out": "Alles liegt oben"
+    }
+   ]
+  },
+  {
+   "at": "Alles liegt oben",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_deckel",
+     "type": "tag",
+     "text": "liegt oben drauf wie ein *Deckel*",
+     "x": 540,
+     "y": 860,
+     "color": "plum",
+     "in": "Alles liegt oben",
+     "out": "Mama hebt den"
+    },
+    {
+     "id": "t_hebt",
+     "type": "tag",
+     "text": "Mama hebt den *Deckel*",
+     "x": 540,
+     "y": 860,
+     "color": "rose",
+     "in": "Mama hebt den",
+     "out": "Übrig bleibt"
+    },
+    {
+     "id": "b_maxweg",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Ist *Max* weg, wenn der Test schiefgeht?",
+     "x": 770,
+     "y": 930,
+     "maxW": 330,
+     "size": 36,
+     "in": "Ist Max weg",
+     "out": "Fußball"
+    },
+    {
+     "id": "a_nein1",
+     "type": "bubble",
+     "from": "elias0",
+     "text": "*Nein.*",
+     "x": 200,
+     "y": 1070,
+     "maxW": 160,
+     "size": 42,
+     "in": "Nein",
+     "out": "Fußball"
+    },
+    {
+     "id": "b_fuss",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "*Fußball*?",
+     "x": 770,
+     "y": 930,
+     "maxW": 240,
+     "size": 40,
+     "in": "Fußball",
+     "out": "Mia Dein"
+    },
+    {
+     "id": "a_nein2",
+     "type": "bubble",
+     "from": "elias0",
+     "text": "*Nein.*",
+     "x": 200,
+     "y": 1070,
+     "maxW": 160,
+     "size": 42,
+     "in": "Nein#2",
+     "out": "Mia Dein"
+    },
+    {
+     "id": "b_mia",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "*Mia*? Dein *Buch*?",
+     "x": 770,
+     "y": 930,
+     "maxW": 260,
+     "size": 40,
+     "in": "Mia Dein",
+     "out": "Übrig bleibt"
+    },
+    {
+     "id": "a_nein3",
+     "type": "bubble",
+     "from": "elias0",
+     "text": "*Nein.*",
+     "x": 200,
+     "y": 1070,
+     "maxW": 160,
+     "size": 42,
+     "in": "Nein#3",
+     "out": "Übrig bleibt"
+    },
+    {
+     "id": "t_uebrig",
+     "type": "tag",
+     "text": "Übrig bleibt: der *Mathetest*",
+     "x": 540,
+     "y": 860,
+     "color": "rose",
+     "in": "Übrig bleibt",
+     "out": "Hier hören"
+    }
+   ]
+  },
+  {
+   "at": "Hier hören",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_meisten",
+     "type": "tag",
+     "text": "Hier hören die *meisten* auf.",
+     "x": 540,
+     "y": 860,
+     "color": "rose",
+     "in": "Hier hören",
+     "out": "Denn auch der"
+    },
+    {
+     "id": "st_fehler",
+     "type": "stamp",
+     "text": "Genau das ist der Fehler.",
+     "x": 540,
+     "y": 960,
+     "rot": -0.05,
+     "size": 48,
+     "in": "Genau das ist",
+     "out": "Denn auch der"
+    }
+   ]
+  },
+  {
+   "at": "Denn auch der",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "n_elf",
+     "type": "node",
+     "x": 640,
+     "y": 830,
+     "w": 220,
+     "h": 80,
+     "label": "elf kann ich",
+     "size": 32,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "kann Elias",
+     "states": [
+      {
+       "at": "kann Elias",
+       "state": "check"
+      },
+      {
+       "at": "später schläft",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_elf",
+     "type": "link",
+     "from": "test",
+     "to": "n_elf",
+     "style": "line",
+     "keep": true,
+     "out": "end",
+     "in": "kann Elias"
+    },
+    {
+     "id": "n_eine",
+     "type": "node",
+     "x": 880,
+     "y": 830,
+     "w": 220,
+     "h": 80,
+     "label": "Textaufgabe",
+     "size": 32,
+     "color": "kids",
+     "keep": true,
+     "out": "end",
+     "in": "Eine macht ihm",
+     "states": [
+      {
+       "at": "Eine macht ihm",
+       "state": "question"
+      },
+      {
+       "at": "Die rechnen sie",
+       "state": "glow"
+      },
+      {
+       "at": "Dann zieht Elias",
+       "state": "check"
+      },
+      {
+       "at": "später schläft",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_eine",
+     "type": "link",
+     "from": "test",
+     "to": "n_eine",
+     "style": "gold",
+     "keep": true,
+     "out": "end",
+     "in": "Eine macht ihm"
+    },
+    {
+     "id": "t_schub",
+     "type": "tag",
+     "text": "auch der Test hat *Schubladen*",
+     "x": 300,
+     "y": 830,
+     "color": "plum",
+     "in": "Denn auch der",
+     "out": "Eine macht ihm"
+    },
+    {
+     "id": "t_angst",
+     "type": "tag",
+     "text": "*eine* macht Angst",
+     "x": 300,
+     "y": 830,
+     "color": "rose",
+     "in": "Eine macht ihm",
+     "out": "Die rechnen sie"
+    },
+    {
+     "id": "t_zusammen",
+     "type": "tag",
+     "text": "noch einmal *zusammen*",
+     "x": 300,
+     "y": 830,
+     "color": "plum",
+     "in": "Die rechnen sie",
+     "out": "Dann zieht Elias"
+    },
+    {
+     "id": "t_ab",
+     "type": "tag",
+     "text": "das alte Etikett: *ab*",
+     "x": 300,
+     "y": 830,
+     "color": "plum",
+     "in": "Dann zieht Elias",
+     "out": "schreibt ein neues"
+    },
+    {
+     "id": "c_neu",
+     "type": "card",
+     "x": 540,
+     "y": 930,
+     "lines": [
+      "Wenn ich das verhau,",
+      "ist *ein Test* verhaut."
+     ],
+     "size": 44,
+     "in": "Wenn ich das verhau",
+     "out": "end"
+    },
+    {
+     "id": "zzz",
+     "type": "icon",
+     "kind": "zzz",
+     "x": 330,
+     "y": 1110,
+     "size": 70,
+     "in": "später schläft"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "ganz oben alles",
+   "x": 540,
+   "y": 760
+  },
+  {
+   "at": "Was ist denn",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Deckelwort",
+   "x": 540,
+   "y": 880
+  },
+  {
+   "at": "Mama hebt den",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Übrig bleibt",
+   "x": 884,
+   "y": 680
+  },
+  {
+   "at": "Eine macht ihm",
+   "x": 880,
+   "y": 830
+  },
+  {
+   "at": "Wenn ich das verhau",
+   "x": 540,
+   "y": 930
+  },
+  {
+   "at": "später schläft",
+   "x": 330,
+   "y": 1110
+  }
+ ]
+}

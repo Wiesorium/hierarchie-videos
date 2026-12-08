@@ -2,6 +2,65 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-08",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-08-morgen-die-anderen-lachen-mich-aus",
+   "slug": "die-anderen-lachen-mich-aus",
+   "titel": "Die anderen lachen mich aus.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 9",
+   "thema": "Elias liest „Hasentaschen“ statt „Hosentaschen“, die Klasse lacht. Max fragt nach unten: „Wer ist alle?“ – drei Kinder. Es gibt zwei Arten von Lachen: über ein Kind und über etwas Lustiges. Elias kennt die zweite Schublade selbst (Max’ „Spinat im Keller“). Die Angst wohnte in der falschen Schublade; wer wirklich immer wieder ausgelacht wird, darf es sagen.",
+   "reihe": "Angst, einen Fehler zu machen",
+   "angst": "Angst, einen Fehler zu machen",
+   "zeile": 9,
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Die anderen lachen mich aus.",
+   "kind": "Elias, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr da gerade mitten drin? Dann schreib mir „Lachen“ als Nachricht.",
+   "hooks": {
+    "a": "„Die anderen lachen mich aus.“"
+   },
+   "dauer": {
+    "a": 88.13
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/a8brJwTzI91MRLxE570J",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf: Videos 5–7 von 7 (Rang 3, Angst damit fertig). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text (für die drei Videos des Laufs etwa 3.900 Credits).",
+   "fertig_am": "2026-12-08 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-16 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/QuGbp6jAAa.mp4",
+    "antwort": [
+     {
+      "postId": "cmxe6dmp90bnbo406db1toub4",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxe6dmpo0bnco406w0owi93m",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxe6dmq10bndo406eqekf7y7",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxe6dmqi0bneo406acoa005g",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-07",
    "slot": "abend",
    "ordner": "episodes/2026-12-07-abend-sie-streicht-es-rot-an-schon-wieder",

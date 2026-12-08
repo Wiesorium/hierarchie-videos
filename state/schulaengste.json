@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-07 19:45",
+  "eingelesen": "2026-12-08 04:44",
   "statusspalte": "O"
  },
  "winkel": [
@@ -234,10 +234,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "Die anderen lachen mich aus.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-08-morgen-die-anderen-lachen-mich-aus",
+     "titel": "Die anderen lachen mich aus.",
+     "online": "2026-12-16 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-08"
     },
     {
      "winkel": "Zukunftslabel",
