@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-08 19:45",
+  "eingelesen": "2026-12-09 04:44",
   "statusspalte": "O"
  },
  "winkel": [
@@ -358,16 +358,18 @@
   },
   {
    "angst": "Angst am Sonntagabend",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Leon, zehn, 1. Klasse Mittelschule; Mama Anna (lange dunkle Haare, rosa Pulli), Papa Florian (kurze dunkle Haare, salbeigrüner Pulli), Schwester Lotte (7, dunkler Pferdeschwanz, gelbes Shirt); Klassenlehrerin und Mathelehrerin Frau Bauer (rote Haare im Dutt, Brille, fliederfarbene Strickjacke); Banknachbar Ben (blond, Brille, mintgrünes Shirt; zeichnet mit Leon einen Drachen-Comic); Max aus der Klasse (braune Stachelhaare, korallrotes Shirt, Fußball); Tim aus der Klasse; Leon: dunkle Stachelhaare, oranges Shirt, blaue Hose, liest gern Drachenbücher; Orte: Wohnzimmer mit Sofa und Abendfenster, Leons Zimmer mit Bett und Schreibtisch, Klassenzimmer mit Tafel, rotes Schultor",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Morgen muss ich wieder hin.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-09-morgen-morgen-muss-ich-wieder-hin",
+     "titel": "Morgen muss ich wieder hin.",
+     "online": "2026-12-10 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-09"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

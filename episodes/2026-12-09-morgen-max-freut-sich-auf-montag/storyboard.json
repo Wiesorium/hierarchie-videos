@@ -1,0 +1,168 @@
+{
+ "slug": "max-freut-sich-auf-montag",
+ "title": "Max freut sich auf Montag, weil er seine Freunde sieht.",
+ "cta": "teaser",
+ "hero": "leon0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 330, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Max freut sich auf Montag.“", "card": ["Und Leon?", "*Freut sich nicht.*"]}
+ },
+ "script": {
+  "lockin": "„Weil er seine Freunde sieht.“ Leon ist zehn. Sonntagabend, halb acht, Mama Anna sitzt an seinem Bett. Am Freitag hat Max beim Schultor gerufen: „Bis Montag, Leute!“ Und alle haben gejubelt. Wie Leon das ändert, zeig ich dir am Ende.",
+  "block1": "Schau, was Leon da vergleicht. Bei Max sieht er ganz oben: Freunde. Bei sich sieht er ganz oben: Montag. Und der ist schwer. Aber unter den Freunden von Max liegen Schubladen. Fußball in der großen Pause. Jonas, der immer Witze macht. Max freut sich gar nicht auf den Montag. Er freut sich auf die große Pause.",
+  "rehook1": "Weißt du, wie ich das nenne? Vorfreude von unten.",
+  "block2": "Mama fragt: „Und worauf freust du dich?“ „Auf nichts.“ „Und Ben?“ Leon überlegt. Ben und er zeichnen in der Pause einen Comic. Ein Drache, der sich vor Mathe fürchtet. Folge zwei ist fertig. Folge drei fehlt noch. Auch Leon hat eine Schublade ganz unten. Er hat nur nicht hineingeschaut.",
+  "rehook2": "Ganz kurz noch das, dann kommt das Beste.",
+  "block3": "Leon steht noch einmal auf. Er zeichnet das erste Bild von Folge drei: Der Drache steht vor der Tafel und schwitzt. Das Blatt kommt in den Rucksack, ganz oben. Montag ist immer noch Montag. Aber ganz unten wartet jetzt etwas: Ben, die große Pause, Folge drei. Vorfreude fällt nicht vom Himmel. Sie wächst von unten.",
+  "closing": "Worauf freut sich dein Kind am Montag – ganz unten?",
+  "cta": "Im nächsten Teil: Leon hat Angst, dass sie ihn morgen wieder ärgern. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": ["Worauf freut sich dein Kind", "am Montag – ganz unten?"],
+ "endcard": {"title": "Im nächsten Teil", "pill": "hierarchologie", "lines": ["Leon hat Angst,", "dass sie ihn ärgern"], "button": "Folgen"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "fenster0", "type": "prop", "kind": "window", "x": 120, "y": 1010, "w": 150, "h": 150, "night": true, "keep": true, "out": "Am Freitag hat"},
+    {"id": "mond0", "type": "icon", "kind": "moon", "x": 150, "y": 985, "size": 46, "keep": true, "out": "Am Freitag hat"},
+    {"id": "bett0", "type": "prop", "kind": "bed", "x": 800, "w": 420, "h": 190, "keep": true, "out": "Am Freitag hat"},
+    {"id": "leon0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "dark", "skin": "tan", "shirt": "#F3A35C", "pants": "#4F6A9A",
+     "x": 330, "look": "right", "mood": "sad", "keep": true, "out": "end", "hop": "Aber ganz unten",
+     "moods": [
+      {"at": "Weil er seine", "mood": "worried"},
+      {"at": "Mama Anna sitzt", "mood": "sad"},
+      {"at": "Schau was Leon", "mood": "neutral"},
+      {"at": "Bei sich sieht", "mood": "sad"},
+      {"at": "Max freut sich gar", "mood": "wow"},
+      {"at": "Auf nichts", "mood": "sad"},
+      {"at": "Leon überlegt", "mood": "neutral"},
+      {"at": "Ben und er zeichnen", "mood": "smile"},
+      {"at": "Ein Drache", "mood": "grin"},
+      {"at": "Leon steht noch", "mood": "happy"},
+      {"at": "Montag ist immer", "mood": "neutral"},
+      {"at": "Aber ganz unten", "mood": "grin"}
+     ],
+     "gestures": [{"at": "Leon überlegt", "kind": "think", "dur": 1.6}, {"at": "Das Blatt kommt", "kind": "point", "dur": 1.2}],
+     "talk": [["@-1.9", "@-0.2"], ["Weil er seine", "end:Freunde sieht"], ["Auf nichts", "end:Auf nichts"]]},
+    {"id": "wolke0", "type": "icon", "kind": "rain", "x": 210, "y": 1060, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Schau was Leon"},
+    {"id": "herz0", "type": "icon", "kind": "heart", "x": 318, "y": 1345, "size": 46, "beat": true, "bpm": 116, "in": "always", "out": "Am Freitag hat"},
+    {"id": "b_hook", "type": "bubble", "from": "leon0", "text": "Max freut sich auf *Montag*.", "x": 520, "y": 1000, "maxW": 330, "size": 40, "in": "always", "out": "Weil er seine"},
+    {"id": "b_weil", "type": "bubble", "from": "leon0", "text": "… weil er seine *Freunde* sieht.", "x": 520, "y": 1000, "maxW": 330, "size": 38, "in": "Weil er seine", "out": "Mama Anna sitzt"},
+    {"id": "t_leon", "type": "tag", "text": "Leon, *zehn*", "x": 540, "y": 520, "color": "plum", "in": "Leon ist", "out": "Sonntagabend"},
+    {"id": "t_zeit", "type": "tag", "text": "Sonntagabend, *halb acht*", "x": 540, "y": 520, "color": "plum", "in": "Sonntagabend", "out": "Mama Anna sitzt"},
+    {"id": "t_mama", "type": "tag", "text": "Mama Anna *am Bett*", "x": 540, "y": 520, "color": "plum", "in": "Mama Anna sitzt", "out": "Am Freitag hat"},
+    {"id": "mama0", "type": "figure", "role": "mama", "hair": "long", "hairColor": "dark", "skin": "tan", "shirt": "#E7A9C0", "pants": "#6B5B7B",
+     "x": 830, "look": "left", "mood": "smile", "enter": "fade", "in": "Mama Anna sitzt", "out": "Am Freitag hat"}
+   ]
+  },
+  {
+   "at": "Am Freitag hat",
+   "chord": "D",
+   "elements": [
+    {"id": "tor", "type": "prop", "kind": "door", "x": 920, "w": 200, "h": 380, "color": "#E58E8E", "text": "Schule", "size": 36, "in": "Am Freitag hat", "out": "Schau was Leon"},
+    {"id": "max0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "brown", "skin": "light", "shirt": "#F08C7E", "pants": "#4E5A70",
+     "x": 690, "look": "left", "mood": "grin", "enter": "fade", "in": "Am Freitag hat", "keep": true, "out": "Mama fragt",
+     "moods": [{"at": "Und alle haben", "mood": "laugh"}, {"at": "Schau was Leon", "mood": "smile"}, {"at": "Er freut sich auf die", "mood": "happy"}],
+     "gestures": [{"at": "Bis Montag", "kind": "cheer", "dur": 1.6}],
+     "moves": [{"at": "Schau was Leon", "x": 790, "y": 1478, "dur": 0.8}],
+     "talk": [["Bis Montag", "end:Leute"]]},
+    {"id": "b_max", "type": "bubble", "from": "max0", "text": "Bis Montag, *Leute*!", "x": 640, "y": 980, "maxW": 300, "size": 42, "in": "Bis Montag", "out": "Wie Leon das"},
+    {"id": "stern1", "type": "icon", "kind": "star", "x": 560, "y": 860, "size": 50, "in": "Und alle haben", "out": "Schau was Leon"},
+    {"id": "stern2", "type": "icon", "kind": "star", "x": 860, "y": 800, "size": 44, "in": "Und alle haben+0.3", "out": "Schau was Leon"},
+    {"id": "t_frei", "type": "tag", "text": "Freitag, *am Schultor*", "x": 540, "y": 520, "color": "plum", "in": "Am Freitag hat", "out": "Und alle haben"},
+    {"id": "t_jubel", "type": "tag", "text": "und alle *jubeln*", "x": 540, "y": 520, "color": "plum", "in": "Und alle haben", "out": "Wie Leon das"},
+    {"id": "t_ende", "type": "tag", "text": "Wie Leon das ändert: *am Ende*.", "x": 540, "y": 520, "color": "rose", "in": "Wie Leon das", "out": "Schau was Leon"}
+   ]
+  },
+  {
+   "at": "Schau was Leon",
+   "chord": "G",
+   "elements": [
+    {"id": "schrank_l", "type": "cabinet", "x": 300, "y": 470, "w": 420, "rowH": 96, "legs": 0, "ground": 756,
+     "rows": [["l_montag"], ["l_comic"]], "in": "Schau was Leon", "keep": true, "out": "end",
+     "drawers": {
+      "l_montag": {"label": "Montag", "color": "kids", "size": 38, "in": "Bei sich sieht",
+       "states": [{"at": "Bei sich sieht", "state": "heavy+red"}, {"at": "Montag ist immer", "state": "normal"}]},
+      "l_comic": {"label": "Comic mit Ben", "emptyLabel": "?", "color": "fresh", "size": 28, "in": "Schau was Leon",
+       "states": [{"at": "Schau was Leon", "state": "empty"}, {"at": "Ben und er zeichnen", "state": "glow"}, {"at": "Aber ganz unten", "state": "gold+check"}]}
+     }},
+    {"id": "schrank_m", "type": "cabinet", "x": 790, "y": 470, "w": 420, "rowH": 96, "legs": 0, "ground": 756,
+     "rows": [["m_freunde"], ["m_fussball", "m_jonas"]], "in": "Bei Max sieht", "out": "Mama fragt",
+     "drawers": {
+      "m_freunde": {"label": "Freunde", "color": "idea", "size": 38, "in": "Bei Max sieht", "states": [{"at": "Bei Max sieht", "state": "gold"}]},
+      "m_fussball": {"label": "Fußball", "sub": "große Pause", "color": "fresh", "size": 26, "in": "Fußball in der", "states": [{"at": "Er freut sich auf die", "state": "glow"}]},
+      "m_jonas": {"label": "Jonas", "sub": "Witze", "color": "baby", "size": 26, "in": "Jonas der immer"}
+     }},
+    {"id": "t_vergl", "type": "tag", "text": "Was *vergleicht* Leon?", "x": 540, "y": 940, "color": "plum", "in": "Schau was Leon", "out": "Bei Max sieht"},
+    {"id": "t_max", "type": "tag", "text": "bei Max ganz oben: *Freunde*", "x": 540, "y": 940, "color": "plum", "in": "Bei Max sieht", "out": "Bei sich sieht"},
+    {"id": "t_sich", "type": "tag", "text": "bei sich ganz oben: *Montag*", "x": 540, "y": 940, "color": "plum", "in": "Bei sich sieht", "out": "Und der ist schwer"},
+    {"id": "t_schwer", "type": "tag", "text": "Und der ist *schwer*.", "x": 540, "y": 940, "color": "rose", "in": "Und der ist schwer", "out": "Aber unter den"},
+    {"id": "t_unter", "type": "tag", "text": "unter den Freunden: *Schubladen*", "x": 540, "y": 940, "color": "plum", "in": "Aber unter den", "out": "Max freut sich gar"},
+    {"id": "t_pause", "type": "tag", "text": "nicht der Montag. *Die große Pause.*", "x": 540, "y": 940, "color": "rose", "in": "Max freut sich gar", "out": "Weißt du wie"}
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {"id": "t_nenne", "type": "tag", "text": "Weißt du, wie ich das *nenne*?", "x": 540, "y": 940, "color": "plum", "in": "Weißt du wie", "out": "Vorfreude von unten"},
+    {"id": "st_vorfreude", "type": "stamp", "text": "Vorfreude von unten", "x": 540, "y": 940, "rot": -0.06, "size": 58, "in": "Vorfreude von unten", "out": "Mama fragt"}
+   ]
+  },
+  {
+   "at": "Mama fragt",
+   "chord": "D",
+   "elements": [
+    {"id": "fenster1", "type": "prop", "kind": "window", "x": 120, "y": 1010, "w": 150, "h": 150, "night": true, "enter": "fade", "in": "Mama fragt", "keep": true, "out": "end"},
+    {"id": "mond1", "type": "icon", "kind": "moon", "x": 150, "y": 985, "size": 46, "enter": "fade", "in": "Mama fragt", "keep": true, "out": "end"},
+    {"id": "bett1", "type": "prop", "kind": "bed", "x": 800, "w": 420, "h": 190, "enter": "fade", "in": "Mama fragt", "keep": true, "out": "end"},
+    {"id": "mama1", "type": "figure", "role": "mama", "hair": "long", "hairColor": "dark", "skin": "tan", "shirt": "#E7A9C0", "pants": "#6B5B7B",
+     "x": 830, "look": "left", "mood": "smile", "enter": "fade", "in": "Mama fragt", "keep": true, "out": "end",
+     "moods": [{"at": "Auf nichts", "mood": "neutral"}, {"at": "Ben und er zeichnen", "mood": "smile"}, {"at": "Ein Drache", "mood": "laugh"}, {"at": "Aber ganz unten", "mood": "happy"}],
+     "gestures": [{"at": "Vorfreude fällt", "kind": "hug", "dur": 1.4}],
+     "talk": [["Und worauf", "end:freust du dich"], ["Und Ben", "end:Und Ben"]]},
+    {"id": "b_m1", "type": "bubble", "from": "mama1", "text": "Und worauf freust *du* dich?", "x": 700, "y": 980, "maxW": 320, "size": 38, "in": "Und worauf", "out": "Auf nichts"},
+    {"id": "b_l1", "type": "bubble", "from": "leon0", "text": "Auf *nichts*.", "x": 430, "y": 1040, "maxW": 240, "size": 42, "in": "Auf nichts", "out": "Und Ben"},
+    {"id": "b_m2", "type": "bubble", "from": "mama1", "text": "Und *Ben*?", "x": 720, "y": 990, "maxW": 240, "size": 42, "in": "Und Ben", "out": "Ben und er zeichnen"},
+    {"id": "c_comic", "type": "card", "x": 790, "y": 640, "lines": ["Comic mit Ben:", "*Der Drache,*", "der sich vor Mathe fürchtet"], "size": 32, "in": "Ein Drache", "keep": true, "out": "Leon steht noch"},
+    {"id": "t_ueberlegt", "type": "tag", "text": "Leon *überlegt* …", "x": 540, "y": 940, "color": "plum", "in": "Leon überlegt", "out": "Ben und er zeichnen"},
+    {"id": "t_comic", "type": "tag", "text": "in der Pause: *ein Comic*", "x": 540, "y": 940, "color": "plum", "in": "Ben und er zeichnen", "out": "ist fertig"},
+    {"id": "t_folgen", "type": "tag", "text": "Folge 2: fertig. *Folge 3: fehlt.*", "x": 540, "y": 940, "color": "plum", "in": "ist fertig", "out": "Auch Leon hat"},
+    {"id": "t_unten", "type": "tag", "text": "Auch Leon hat eine Schublade *ganz unten*.", "x": 540, "y": 940, "color": "rose", "in": "Auch Leon hat", "out": "Ganz kurz noch"}
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {"id": "t_beste", "type": "tag", "text": "Ganz kurz noch – dann das *Beste*.", "x": 540, "y": 940, "color": "rose", "in": "Ganz kurz noch", "out": "Leon steht noch"}
+   ]
+  },
+  {
+   "at": "Leon steht noch",
+   "chord": "G",
+   "elements": [
+    {"id": "rucksack", "type": "prop", "kind": "backpack", "x": 560, "w": 130, "h": 150, "color": "#F6D27A", "z": 3.5, "enter": "pop", "in": "Leon steht noch", "keep": true, "out": "end"},
+    {"id": "zeichnung", "type": "prop", "kind": "paper", "x": 790, "y": 640, "w": 300, "h": 220, "rot": -0.05, "in": "Er zeichnet das erste", "keep": true, "out": "end",
+     "moves": [{"at": "Das Blatt kommt", "x": 560, "y": 1250, "dur": 1.0}]},
+    {"id": "stift", "type": "icon", "kind": "pencil", "x": 860, "y": 610, "size": 70, "in": "Er zeichnet das erste", "out": "Das Blatt kommt"},
+    {"id": "t_bild", "type": "tag", "text": "Folge 3, *Bild eins*", "x": 540, "y": 940, "color": "plum", "in": "Er zeichnet das erste", "out": "Das Blatt kommt"},
+    {"id": "t_rucksack", "type": "tag", "text": "ganz oben in den *Rucksack*", "x": 540, "y": 940, "color": "plum", "in": "Das Blatt kommt", "out": "Montag ist immer"},
+    {"id": "t_noch", "type": "tag", "text": "Montag ist noch *Montag*.", "x": 540, "y": 940, "color": "plum", "in": "Montag ist immer", "out": "Aber ganz unten"},
+    {"id": "t_wartet", "type": "tag", "text": "ganz unten: *Ben, Pause, Folge 3*", "x": 540, "y": 940, "color": "plum", "in": "Aber ganz unten", "out": "Vorfreude fällt"},
+    {"id": "t_himmel", "type": "tag", "text": "Vorfreude wächst *von unten*.", "x": 540, "y": 940, "color": "rose", "in": "Vorfreude fällt", "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "Bis Montag", "x": 690, "y": 1000},
+  {"at": "Bei sich sieht", "x": 300, "y": 560},
+  {"at": "Max freut sich gar", "x": 540, "y": 940},
+  {"at": "Vorfreude von unten", "x": 540, "y": 940},
+  {"at": "Ben und er zeichnen", "x": 300, "y": 680},
+  {"at": "Ganz kurz noch", "x": 540, "y": 940},
+  {"at": "Das Blatt kommt", "x": 560, "y": 1300},
+  {"at": "Vorfreude fällt", "x": 540, "y": 940}
+ ]
+}

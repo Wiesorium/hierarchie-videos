@@ -1,0 +1,161 @@
+{
+ "slug": "morgen-muss-ich-wieder-hin",
+ "title": "Morgen muss ich wieder hin.",
+ "cta": "folgen",
+ "hero": "leon0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 330, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Morgen muss ich wieder hin.“", "card": ["Sonntag, sechs Uhr.", "*Noch nichts passiert.*"]}
+ },
+ "script": {
+  "lockin": "Leon ist zehn, erste Klasse Mittelschule. Sonntag, sechs Uhr abends, auf dem Sofa. Bis eben war alles gut. Jetzt zieht es im Bauch. Was genau ihm Angst macht, weiß Leon selbst nicht. Merk dir das. Das wird gleich wichtig.",
+  "block1": "Papa Florian setzt sich dazu. „Was ist denn morgen?“ „Alles.“ Schau dir das als Schrank an. Ganz oben liegt: Montag. Darunter die Stunden. Bus mit Ben. Deutsch. Mathe. Turnen. Papa und Leon gehen sie durch. Bus: lustig. Turnen: Fußball. Mathe: geht schon. Keine Schublade ist wirklich schlimm.",
+  "rehook1": "Dann müsste die Angst doch weg sein. Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "Denn die Angst wohnt gar nicht im Montag. Darum hat Leon sie dort nicht gefunden. Schau aufs Wochenende. Samstag: Fußball und Oma. Sonntag früh: Pfannkuchen. Sonntag Nachmittag: Rad fahren. Und Sonntagabend? Leer. Nichts geplant, der Rucksack liegt offen im Flur. Leere Schubladen bleiben nicht lange leer. Da zieht der Montag ein.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Papa und Leon räumen den Sonntagabend ein. Um sechs packen sie zu zweit den Rucksack. Dann ist der Montag fertig, und er bleibt im Flur. Um sieben spielen sie eine Runde Karten. Die gehört wieder dem Wochenende. Ganz weg ist das Ziehen nicht. Aber der Montag wohnt wieder im Montag.",
+  "closing": "Was liegt bei euch am Sonntagabend in der Schublade?",
+  "cta": "Folg mir, wenn du diesen Satz vom Sonntagabend kennst."
+ },
+ "question": ["Was liegt bei euch am Sonntagabend", "in der Schublade?"],
+ "endcard": {"title": "Folg mir", "pill": "hierarchologie", "lines": ["wenn du diesen Satz", "vom Sonntagabend kennst"], "button": "Folgen"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "fenster", "type": "prop", "kind": "window", "x": 120, "y": 1010, "w": 150, "h": 150, "night": true, "keep": true, "out": "end"},
+    {"id": "mond", "type": "icon", "kind": "moon", "x": 150, "y": 985, "size": 46, "keep": true, "out": "end"},
+    {"id": "sofa", "type": "prop", "kind": "sofa", "x": 560, "w": 520, "h": 200, "color": "#D9C8EE", "keep": true, "out": "end"},
+    {"id": "leon0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "dark", "skin": "tan", "shirt": "#F3A35C", "pants": "#4F6A9A",
+     "x": 330, "look": "right", "mood": "worried", "keep": true, "out": "end", "hop": "Aber der Montag wohnt",
+     "moods": [
+      {"at": "Leon ist", "mood": "sad"},
+      {"at": "Bis eben", "mood": "smile"},
+      {"at": "Jetzt zieht", "mood": "worried"},
+      {"at": "Papa Florian setzt", "mood": "neutral"},
+      {"at": "Alles", "mood": "sad"},
+      {"at": "Bus lustig", "mood": "smile"},
+      {"at": "Turnen Fußball", "mood": "happy"},
+      {"at": "Keine Schublade", "mood": "open"},
+      {"at": "Denn die Angst", "mood": "wow"},
+      {"at": "Nichts geplant", "mood": "neutral"},
+      {"at": "Da zieht der Montag", "mood": "worried"},
+      {"at": "Papa und Leon räumen", "mood": "smile"},
+      {"at": "spielen sie", "mood": "laugh"},
+      {"at": "Ganz weg", "mood": "neutral"},
+      {"at": "Aber der Montag wohnt", "mood": "grin"}
+     ],
+     "gestures": [{"at": "Keine Schublade", "kind": "think", "dur": 1.6}, {"at": "packen sie", "kind": "point", "dur": 1.4}],
+     "talk": [["@-1.9", "@-0.2"], ["Alles", "end:Alles"]]},
+    {"id": "wolke0", "type": "icon", "kind": "rain", "x": 210, "y": 1060, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Papa Florian setzt"},
+    {"id": "herz0", "type": "icon", "kind": "heart", "x": 318, "y": 1345, "size": 46, "beat": true, "bpm": 120, "in": "always", "out": "Papa Florian setzt"},
+    {"id": "b_hook", "type": "bubble", "from": "leon0", "text": "Morgen muss ich *wieder* hin.", "x": 520, "y": 1000, "maxW": 330, "size": 40, "in": "always", "out": "Bis eben"},
+    {"id": "t_leon", "type": "tag", "text": "Leon, zehn, *1. Klasse Mittelschule*", "x": 540, "y": 520, "color": "plum", "in": "Leon ist", "out": "Sonntag"},
+    {"id": "t_sonntag", "type": "tag", "text": "Sonntag, *sechs Uhr abends*", "x": 540, "y": 520, "color": "plum", "in": "Sonntag", "out": "Bis eben"},
+    {"id": "t_gut", "type": "tag", "text": "bis eben: *alles gut*", "x": 540, "y": 520, "color": "plum", "in": "Bis eben", "out": "Jetzt zieht"},
+    {"id": "t_bauch", "type": "tag", "text": "jetzt: *Ziehen im Bauch*", "x": 540, "y": 520, "color": "plum", "in": "Jetzt zieht", "out": "Was genau"},
+    {"id": "t_genau", "type": "tag", "text": "Was genau? *Weiß er nicht.*", "x": 540, "y": 520, "color": "plum", "in": "Was genau", "out": "Merk dir das"},
+    {"id": "t_merk", "type": "tag", "text": "*Merk dir das.*", "x": 540, "y": 520, "color": "rose", "in": "Merk dir das", "out": "Papa Florian setzt"},
+    {"id": "papa0", "type": "figure", "role": "papa", "hair": "short", "hairColor": "dark", "skin": "tan", "shirt": "#9FB79F", "pants": "#5B5F7A",
+     "x": 760, "look": "left", "mood": "smile", "enter": "fade", "in": "Papa Florian setzt", "keep": true, "out": "end",
+     "moods": [{"at": "Alles", "mood": "neutral"}, {"at": "Bus lustig", "mood": "smile"}, {"at": "Da zieht der Montag", "mood": "worried"}, {"at": "Papa und Leon räumen", "mood": "happy"}, {"at": "spielen sie", "mood": "laugh"}],
+     "gestures": [{"at": "Darunter die Stunden", "kind": "point", "dur": 1.4}, {"at": "Aber der Montag wohnt", "kind": "clap", "dur": 1.2}],
+     "talk": [["Was ist denn", "end:Was ist denn morgen"]]},
+    {"id": "b_p1", "type": "bubble", "from": "papa0", "text": "Was ist denn *morgen*?", "x": 700, "y": 980, "maxW": 300, "size": 40, "in": "Was ist denn", "out": "Alles"},
+    {"id": "b_l1", "type": "bubble", "from": "leon0", "text": "*Alles.*", "x": 430, "y": 1040, "maxW": 220, "size": 46, "in": "Alles", "out": "Schau dir das als"}
+   ]
+  },
+  {
+   "at": "Schau dir das als",
+   "chord": "G",
+   "elements": [
+    {"id": "schrank1", "type": "cabinet", "x": 520, "y": 470, "w": 600, "rowH": 88, "legs": 0, "ground": 740,
+     "rows": [["montag"], ["bus", "deutsch", "mathe", "turnen"]],
+     "in": "Schau dir das als", "out": "Schau aufs Wochenende",
+     "drawers": {
+      "montag": {"label": "Montag", "color": "kids", "size": 42, "in": "Ganz oben liegt",
+       "states": [{"at": "Ganz oben liegt", "state": "heavy+red"}, {"at": "Keine Schublade", "state": "normal"}]},
+      "bus": {"label": "Bus mit Ben", "color": "fresh", "size": 24, "in": "Bus mit Ben", "states": [{"at": "Bus lustig", "state": "check"}]},
+      "deutsch": {"label": "Deutsch", "color": "idea", "size": 26, "in": "Deutsch", "states": [{"at": "Keine Schublade", "state": "check"}]},
+      "mathe": {"label": "Mathe", "color": "baby", "size": 26, "in": "Mathe", "states": [{"at": "Mathe geht", "state": "check"}]},
+      "turnen": {"label": "Turnen", "color": "fresh", "size": 26, "in": "Turnen", "states": [{"at": "Turnen Fußball", "state": "check"}]}
+     }},
+    {"id": "t_schrank", "type": "tag", "text": "der Montag als *Schrank*", "x": 540, "y": 940, "color": "plum", "in": "Schau dir das als", "out": "Ganz oben liegt"},
+    {"id": "t_oben", "type": "tag", "text": "ganz oben: *Montag*", "x": 540, "y": 940, "color": "plum", "in": "Ganz oben liegt", "out": "Darunter die Stunden"},
+    {"id": "t_stunden", "type": "tag", "text": "darunter: die *Stunden*", "x": 540, "y": 940, "color": "plum", "in": "Darunter die Stunden", "out": "Papa und Leon gehen"},
+    {"id": "t_durch", "type": "tag", "text": "eine nach der anderen *durchgehen*", "x": 540, "y": 940, "color": "plum", "in": "Papa und Leon gehen", "out": "Keine Schublade"},
+    {"id": "t_kein", "type": "tag", "text": "Keine ist *wirklich schlimm*.", "x": 540, "y": 940, "color": "rose", "in": "Keine Schublade", "out": "Dann müsste"}
+   ]
+  },
+  {
+   "at": "Dann müsste",
+   "chord": "A",
+   "elements": [
+    {"id": "t_weg", "type": "tag", "text": "Dann müsste sie *weg* sein.", "x": 540, "y": 940, "color": "plum", "in": "Dann müsste", "out": "Klingt logisch"},
+    {"id": "t_logisch", "type": "tag", "text": "Klingt *logisch*, oder?", "x": 540, "y": 940, "color": "plum", "in": "Klingt logisch", "out": "Ist es aber"},
+    {"id": "st_nicht", "type": "stamp", "text": "Ist es aber nicht.", "x": 540, "y": 940, "rot": -0.06, "size": 58, "in": "Ist es aber", "out": "Denn die Angst"}
+   ]
+  },
+  {
+   "at": "Denn die Angst",
+   "chord": "Bm",
+   "elements": [
+    {"id": "schrank2", "type": "cabinet", "x": 520, "y": 470, "w": 600, "rowH": 100, "legs": 0, "ground": 764,
+     "rows": [["we"], ["sa", "so1", "so2", "abend"]],
+     "in": "Schau aufs Wochenende", "keep": true, "out": "end",
+     "drawers": {
+      "we": {"label": "Wochenende", "color": "idea", "size": 40, "in": "Schau aufs Wochenende", "states": [{"at": "Aber der Montag wohnt", "state": "gold"}]},
+      "sa": {"label": "Samstag", "sub": "Fußball, Oma", "color": "fresh", "size": 24, "in": "Samstag", "states": [{"at": "Samstag", "state": "check"}]},
+      "so1": {"label": "So. früh", "sub": "Pfannkuchen", "color": "fresh", "size": 24, "in": "Pfannkuchen", "states": [{"at": "Pfannkuchen", "state": "check"}]},
+      "so2": {"label": "Nachmittag", "sub": "Rad fahren", "color": "fresh", "size": 24, "in": "Rad fahren", "states": [{"at": "Rad fahren", "state": "check"}]},
+      "abend": {"label": "Abend", "sub": "Rucksack, Karten", "emptyLabel": "Abend?", "color": "kids", "size": 24, "in": "Und Sonntagabend",
+       "states": [{"at": "Und Sonntagabend", "state": "empty"}, {"at": "Da zieht der Montag", "state": "empty+red"}, {"at": "Papa und Leon räumen", "state": "glow"}, {"at": "Aber der Montag wohnt", "state": "gold+check"}]}
+     }},
+    {"id": "n_montag", "type": "node", "x": 935, "y": 640, "w": 180, "h": 86, "label": "Montag", "size": 34, "color": "kids", "in": "Da zieht der Montag", "keep": true, "out": "end",
+     "states": [{"at": "Da zieht der Montag", "state": "heavy+red"}, {"at": "Dann ist der Montag", "state": "normal"}],
+     "moves": [{"at": "und er bleibt im Flur", "x": 950, "y": 1236, "dur": 1.0}]},
+    {"id": "l_zieht", "type": "link", "from": "n_montag", "to": "abend", "style": "red", "in": "Da zieht der Montag", "out": "Papa und Leon räumen"},
+    {"id": "wolke1", "type": "icon", "kind": "rain", "x": 935, "y": 540, "size": 60, "color": "#B7B3C8", "in": "Da zieht der Montag", "out": "Papa und Leon räumen"},
+    {"id": "rucksack", "type": "prop", "kind": "backpack", "x": 950, "w": 120, "h": 150, "color": "#9FD3C7", "z": 3.5, "in": "der Rucksack liegt", "keep": true, "out": "end"},
+    {"id": "t_nicht", "type": "tag", "text": "*nicht* im Montag", "x": 540, "y": 940, "color": "rose", "in": "Denn die Angst", "out": "Darum hat Leon"},
+    {"id": "t_darum", "type": "tag", "text": "Darum hat er sie *nicht gefunden*.", "x": 540, "y": 940, "color": "plum", "in": "Darum hat Leon", "out": "Schau aufs Wochenende"},
+    {"id": "t_we", "type": "tag", "text": "Schau aufs *Wochenende*.", "x": 540, "y": 940, "color": "plum", "in": "Schau aufs Wochenende", "out": "Und Sonntagabend"},
+    {"id": "t_abend", "type": "tag", "text": "Und Sonntagabend? *Leer.*", "x": 540, "y": 940, "color": "plum", "in": "Und Sonntagabend", "out": "Nichts geplant"},
+    {"id": "t_geplant", "type": "tag", "text": "nichts geplant, Rucksack *offen*", "x": 540, "y": 940, "color": "plum", "in": "Nichts geplant", "out": "Leere Schubladen"},
+    {"id": "t_leer", "type": "tag", "text": "Leere Schubladen bleiben *nicht leer*.", "x": 540, "y": 940, "color": "rose", "in": "Leere Schubladen", "out": "Da zieht der Montag"},
+    {"id": "t_zieht", "type": "tag", "text": "Da zieht der *Montag* ein.", "x": 540, "y": 940, "color": "rose", "in": "Da zieht der Montag", "out": "Jetzt der wichtige"}
+   ]
+  },
+  {
+   "at": "Jetzt der wichtige",
+   "chord": "A",
+   "elements": [
+    {"id": "t_wichtig", "type": "tag", "text": "Jetzt der *wichtige Teil*.", "x": 540, "y": 940, "color": "rose", "in": "Jetzt der wichtige", "out": "Papa und Leon räumen"}
+   ]
+  },
+  {
+   "at": "Papa und Leon räumen",
+   "chord": "G",
+   "elements": [
+    {"id": "t_ein", "type": "tag", "text": "den Sonntagabend *einräumen*", "x": 540, "y": 940, "color": "plum", "in": "Papa und Leon räumen", "out": "packen sie"},
+    {"id": "t_sechs", "type": "tag", "text": "um sechs: *Rucksack packen*", "x": 540, "y": 940, "color": "plum", "in": "packen sie", "out": "Dann ist der Montag"},
+    {"id": "t_flur", "type": "tag", "text": "Der Montag bleibt *im Flur*.", "x": 540, "y": 940, "color": "plum", "in": "Dann ist der Montag", "out": "spielen sie"},
+    {"id": "t_sieben", "type": "tag", "text": "um sieben: *eine Runde Karten*", "x": 540, "y": 940, "color": "plum", "in": "spielen sie", "out": "Ganz weg"},
+    {"id": "t_ganz", "type": "tag", "text": "Ganz weg? *Nicht ganz.*", "x": 540, "y": 940, "color": "plum", "in": "Ganz weg", "out": "Aber der Montag wohnt"},
+    {"id": "t_wohnt", "type": "tag", "text": "Der Montag wohnt wieder *im Montag*.", "x": 540, "y": 940, "color": "rose", "in": "Aber der Montag wohnt", "out": "end"},
+    {"id": "stern", "type": "icon", "kind": "star", "x": 745, "y": 700, "size": 50, "in": "spielen sie", "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "Ganz oben liegt", "x": 520, "y": 564},
+  {"at": "Keine Schublade", "x": 540, "y": 940},
+  {"at": "Ist es aber", "x": 540, "y": 940},
+  {"at": "Und Sonntagabend", "x": 745, "y": 690},
+  {"at": "Da zieht der Montag", "x": 935, "y": 640},
+  {"at": "Jetzt der wichtige", "x": 540, "y": 940},
+  {"at": "packen sie", "x": 950, "y": 1330},
+  {"at": "Aber der Montag wohnt", "x": 540, "y": 940}
+ ]
+}

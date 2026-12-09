@@ -1,0 +1,165 @@
+{
+ "slug": "vielleicht-aergern-sie-mich-morgen-wieder",
+ "title": "Vielleicht ärgern sie mich morgen wieder.",
+ "cta": "teilen",
+ "hero": "leon0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 330, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Vielleicht ärgern sie mich morgen wieder.“", "card": ["Freitag, Deutsch.", "*Leon hat vorgelesen.*"]}
+ },
+ "script": {
+  "lockin": "Leon ist zehn. Sonntagabend, in seinem Zimmer. Am Freitag musste er vorlesen. Bei einem langen Wort ist er hängen geblieben. Ein paar haben gekichert. Und Tim hat gesagt: „Wie in der Volksschule.“ Seitdem denkt Leon: Jetzt wissen alle, dass ich nicht lesen kann.",
+  "block1": "Schau, wo Leon das ablegt. Ganz oben: Ich kann nicht lesen. Dabei hat Lesen viele Schubladen. Leise lesen. Verstehen, was drinsteht. Laut lesen, vor allen. Leon liest jeden Abend im Bett, ein ganzes Buch über Drachen. Leise lesen kann er. Verstehen auch.",
+  "rehook1": "Darüber redet kaum jemand.",
+  "block2": "Am Freitag haben die anderen genau eine Schublade gesehen. Laut lesen, vor allen, bei einem langen Wort. Nur dort hat Leon gehakt. Und nur dort wohnt die Angst. Nicht in: Ich kann nicht lesen. Sondern in: laut, vor allen, lange Wörter.",
+  "rehook2": "Und jetzt wird’s spannend.",
+  "block3": "Leon holt seine Schwester Lotte. Sie ist sieben. Er liest ihr die Seite für Montag laut vor. Bei „Feuerwehrauto“ hakt es wieder. Er teilt es: Feuer, Wehr, Auto. Dann noch einmal, ganz. Lotte klatscht. Ob morgen jemand kichert, weiß Leon nicht. Aber er weiß: Die anderen haben eine Schublade gesehen. Nicht den ganzen Schrank. Und wenn das Ärgern nicht aufhört, darf er es Frau Bauer sagen. Oder Mama und Papa.",
+  "closing": "Welche Schublade sehen die anderen bei deinem Kind – und welche nicht?",
+  "cta": "Schick das jemandem, dessen Kind am Sonntagabend genau das sagt."
+ },
+ "question": ["Welche Schublade sehen die anderen", "bei deinem Kind – und welche nicht?"],
+ "endcard": {"title": "Schick das weiter", "pill": "hierarchologie", "lines": ["an jemanden, dessen Kind", "das am Sonntag sagt"], "button": "Teilen"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "fenster0", "type": "prop", "kind": "window", "x": 120, "y": 1010, "w": 150, "h": 150, "night": true, "out": "Am Freitag musste"},
+    {"id": "mond0", "type": "icon", "kind": "moon", "x": 150, "y": 985, "size": 46, "out": "Am Freitag musste"},
+    {"id": "desk0", "type": "prop", "kind": "desk", "x": 330, "w": 300, "h": 110, "z": 3.5, "out": "Am Freitag musste"},
+    {"id": "buch0", "type": "prop", "kind": "book", "x": 330, "y": 1352, "w": 140, "h": 48, "text": ["Deutsch"], "size": 22, "color": "#8CCFC4", "z": 3.6, "out": "Am Freitag musste"},
+    {"id": "leon0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "dark", "skin": "tan", "shirt": "#F3A35C", "pants": "#4F6A9A",
+     "x": 330, "look": "right", "mood": "worried", "keep": true, "out": "end", "hop": "Aber er weiß",
+     "moods": [
+      {"at": "Leon ist", "mood": "sad"},
+      {"at": "Am Freitag musste", "mood": "worried"},
+      {"at": "Ein paar haben", "mood": "sad"},
+      {"at": "Schau wo Leon", "mood": "neutral"},
+      {"at": "Ganz oben", "mood": "sad"},
+      {"at": "Leon liest jeden", "mood": "smile"},
+      {"at": "Am Freitag haben die", "mood": "open"},
+      {"at": "Und nur dort", "mood": "worried"},
+      {"at": "Leon holt seine", "mood": "smile"},
+      {"at": "Bei Feuerwehrauto", "mood": "worried"},
+      {"at": "Er teilt es", "mood": "neutral"},
+      {"at": "Lotte klatscht", "mood": "laugh"},
+      {"at": "Ob morgen jemand", "mood": "neutral"},
+      {"at": "Aber er weiß", "mood": "grin"},
+      {"at": "Und wenn das Ärgern", "mood": "smile"}
+     ],
+     "gestures": [{"at": "Seitdem denkt", "kind": "think", "dur": 1.8}],
+     "talk": [["@-2.4", "@-0.2"], ["Bei einem langen", "end:hängen geblieben"], ["Er teilt es", "end:Dann noch einmal ganz"]]},
+    {"id": "wolke0", "type": "icon", "kind": "rain", "x": 210, "y": 1060, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Schau wo Leon"},
+    {"id": "herz0", "type": "icon", "kind": "heart", "x": 318, "y": 1310, "size": 46, "beat": true, "bpm": 124, "z": 3.7, "in": "always", "out": "Am Freitag musste"},
+    {"id": "b_hook", "type": "bubble", "from": "leon0", "text": "Vielleicht ärgern sie mich morgen *wieder*.", "x": 520, "y": 990, "maxW": 340, "size": 36, "in": "always", "out": "Leon ist"},
+    {"id": "t_leon", "type": "tag", "text": "Leon, *zehn*", "x": 540, "y": 520, "color": "plum", "in": "Leon ist", "out": "Sonntagabend"},
+    {"id": "t_abend", "type": "tag", "text": "Sonntagabend, *sein Zimmer*", "x": 540, "y": 520, "color": "plum", "in": "Sonntagabend", "out": "Am Freitag musste"}
+   ]
+  },
+  {
+   "at": "Am Freitag musste",
+   "chord": "Bm",
+   "elements": [
+    {"id": "tafel", "type": "prop", "kind": "blackboard", "x": 580, "y": 690, "w": 500, "h": 220, "text": ["Deutsch", "*vorlesen*"], "size": 50, "in": "Am Freitag musste", "out": "Schau wo Leon"},
+    {"id": "buch1", "type": "prop", "kind": "book", "x": 420, "y": 1270, "w": 120, "h": 90, "text": ["Lesen"], "size": 22, "color": "#8CCFC4", "z": 3.6, "in": "Am Freitag musste", "out": "Schau wo Leon"},
+    {"id": "tim0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "brown", "skin": "light", "shirt": "#A9B8D9", "pants": "#5B5F7A",
+     "x": 770, "look": "left", "mood": "neutral", "enter": "fade", "in": "Ein paar haben", "out": "Schau wo Leon",
+     "moods": [{"at": "Ein paar haben", "mood": "laugh"}, {"at": "Und Tim hat", "mood": "grin"}],
+     "talk": [["Wie in der", "end:Volksschule"]]},
+    {"id": "mia0", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "blond", "skin": "light", "shirt": "#B9D7A8", "pants": "#6B7FA8",
+     "x": 935, "look": "left", "mood": "laugh", "enter": "fade", "in": "Ein paar haben", "out": "Schau wo Leon"},
+    {"id": "b_lies", "type": "bubble", "from": "leon0", "text": "Feuer … *Feuerw* …", "x": 470, "y": 1010, "maxW": 280, "size": 40, "in": "Bei einem langen", "out": "Ein paar haben"},
+    {"id": "b_tim", "type": "bubble", "from": "tim0", "text": "Wie in der *Volksschule*.", "x": 720, "y": 960, "maxW": 300, "size": 38, "in": "Wie in der", "out": "Seitdem denkt"},
+    {"id": "th_alle", "type": "thought", "from": "leon0", "text": "Jetzt wissen *alle*, dass ich nicht lesen kann.", "x": 560, "y": 980, "maxW": 420, "size": 34, "in": "Seitdem denkt", "out": "Schau wo Leon"},
+    {"id": "t_frei", "type": "tag", "text": "Freitag: *vorlesen*", "x": 540, "y": 500, "color": "plum", "in": "Am Freitag musste", "out": "Bei einem langen"},
+    {"id": "t_wort", "type": "tag", "text": "ein *langes Wort*", "x": 540, "y": 500, "color": "plum", "in": "Bei einem langen", "out": "Ein paar haben"},
+    {"id": "t_kichern", "type": "tag", "text": "ein paar *kichern*", "x": 540, "y": 500, "color": "plum", "in": "Ein paar haben", "out": "Seitdem denkt"},
+    {"id": "t_seitdem", "type": "tag", "text": "seit Freitag: *alle wissen es*", "x": 540, "y": 500, "color": "rose", "in": "Seitdem denkt", "out": "Schau wo Leon"}
+   ]
+  },
+  {
+   "at": "Schau wo Leon",
+   "chord": "G",
+   "elements": [
+    {"id": "fenster1", "type": "prop", "kind": "window", "x": 120, "y": 1010, "w": 150, "h": 150, "night": true, "enter": "fade", "in": "Schau wo Leon", "keep": true, "out": "end"},
+    {"id": "mond1", "type": "icon", "kind": "moon", "x": 150, "y": 985, "size": 46, "enter": "fade", "in": "Schau wo Leon", "keep": true, "out": "end"},
+    {"id": "desk1", "type": "prop", "kind": "desk", "x": 330, "w": 300, "h": 110, "z": 3.5, "enter": "fade", "in": "Schau wo Leon", "keep": true, "out": "end"},
+    {"id": "buch2", "type": "prop", "kind": "book", "x": 330, "y": 1352, "w": 140, "h": 48, "text": ["Deutsch"], "size": 22, "color": "#8CCFC4", "z": 3.6, "enter": "fade", "in": "Schau wo Leon", "keep": true, "out": "end"},
+    {"id": "schrank", "type": "cabinet", "x": 640, "y": 470, "w": 560, "rowH": 96, "legs": 0, "ground": 756,
+     "rows": [["lesen"], ["leise", "verstehen", "laut"]], "in": "Schau wo Leon", "keep": true, "out": "end",
+     "drawers": {
+      "lesen": {"label": "Lesen", "color": "idea", "size": 40, "in": "Dabei hat Lesen", "states": [{"at": "Aber er weiß", "state": "gold"}]},
+      "leise": {"label": "leise lesen", "color": "fresh", "size": 26, "in": "Leise lesen", "states": [{"at": "Leise lesen kann", "state": "check"}, {"at": "Aber er weiß", "state": "gold+check"}]},
+      "verstehen": {"label": "verstehen", "color": "baby", "size": 26, "in": "Verstehen was", "states": [{"at": "Verstehen auch", "state": "check"}, {"at": "Aber er weiß", "state": "gold+check"}]},
+      "laut": {"label": "laut, vor allen", "color": "kids", "size": 24, "in": "Laut lesen vor",
+       "states": [{"at": "Am Freitag haben die", "state": "glow+question"}, {"at": "Leon holt seine", "state": "glow"}, {"at": "Lotte klatscht", "state": "gold"}]}
+     }},
+    {"id": "n_satz", "type": "node", "x": 190, "y": 640, "w": 250, "h": 104, "label": "Ich kann", "sub": "nicht lesen.", "size": 32, "color": "kids", "keep": true,
+     "in": "Ganz oben", "out": "Leon holt seine",
+     "states": [{"at": "Ganz oben", "state": "red"}, {"at": "Nicht in", "state": "cross"}]},
+    {"id": "l_satz", "type": "link", "from": "n_satz", "to": "lesen", "style": "red", "in": "Ganz oben", "out": "Nicht in"},
+    {"id": "buchicon", "type": "icon", "kind": "book", "x": 190, "y": 810, "size": 80, "color": "#8CCFC4", "in": "Leon liest jeden", "out": "Am Freitag haben die"},
+    {"id": "t_ab", "type": "tag", "text": "Wo legt Leon das *ab*?", "x": 540, "y": 940, "color": "plum", "in": "Schau wo Leon", "out": "Ganz oben"},
+    {"id": "t_oben", "type": "tag", "text": "ganz oben: *Ich kann nicht lesen.*", "x": 540, "y": 940, "color": "rose", "in": "Ganz oben", "out": "Dabei hat Lesen"},
+    {"id": "t_viele", "type": "tag", "text": "Lesen hat *viele Schubladen*.", "x": 540, "y": 940, "color": "plum", "in": "Dabei hat Lesen", "out": "Leon liest jeden"},
+    {"id": "t_bett", "type": "tag", "text": "jeden Abend: *ein Drachenbuch*", "x": 540, "y": 940, "color": "plum", "in": "Leon liest jeden", "out": "Leise lesen kann"},
+    {"id": "t_kann", "type": "tag", "text": "leise lesen, verstehen: *kann er*", "x": 540, "y": 940, "color": "plum", "in": "Leise lesen kann", "out": "Darüber redet"}
+   ]
+  },
+  {
+   "at": "Darüber redet",
+   "chord": "A",
+   "elements": [
+    {"id": "t_kaum", "type": "tag", "text": "Darüber redet *kaum jemand*.", "x": 540, "y": 940, "color": "rose", "in": "Darüber redet", "out": "Am Freitag haben die"}
+   ]
+  },
+  {
+   "at": "Am Freitag haben die",
+   "chord": "Bm",
+   "elements": [
+    {"id": "wolke1", "type": "icon", "kind": "rain", "x": 975, "y": 700, "size": 58, "color": "#B7B3C8", "in": "Und nur dort", "out": "Lotte klatscht"},
+    {"id": "t_eine", "type": "tag", "text": "Sie haben *eine* Schublade gesehen.", "x": 540, "y": 940, "color": "plum", "in": "Am Freitag haben die", "out": "Nur dort hat"},
+    {"id": "t_nur", "type": "tag", "text": "nur dort *gehakt*", "x": 540, "y": 940, "color": "plum", "in": "Nur dort hat", "out": "Und nur dort"},
+    {"id": "t_wohnt", "type": "tag", "text": "Nur dort wohnt die *Angst*.", "x": 540, "y": 940, "color": "rose", "in": "Und nur dort", "out": "Nicht in"},
+    {"id": "t_nicht", "type": "tag", "text": "nicht: Ich kann nicht lesen.", "x": 540, "y": 940, "color": "plum", "in": "Nicht in", "out": "Sondern in"},
+    {"id": "t_sondern", "type": "tag", "text": "sondern: *laut, vor allen, lange Wörter*", "x": 540, "y": 940, "color": "rose", "in": "Sondern in", "out": "Und jetzt wirds"}
+   ]
+  },
+  {
+   "at": "Und jetzt wirds",
+   "chord": "A",
+   "elements": [
+    {"id": "t_spannend", "type": "tag", "text": "Jetzt wird’s *spannend*.", "x": 540, "y": 940, "color": "rose", "in": "Und jetzt wirds", "out": "Leon holt seine"}
+   ]
+  },
+  {
+   "at": "Leon holt seine",
+   "chord": "G",
+   "elements": [
+    {"id": "lotte0", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "dark", "skin": "tan", "shirt": "#F6D27A", "pants": "#8E7CC3", "scale": 0.86,
+     "x": 760, "look": "left", "mood": "smile", "enter": "fade", "in": "Leon holt seine", "keep": true, "out": "end",
+     "moods": [{"at": "Bei Feuerwehrauto", "mood": "open"}, {"at": "Lotte klatscht", "mood": "laugh"}, {"at": "Ob morgen jemand", "mood": "smile"}],
+     "gestures": [{"at": "Lotte klatscht", "kind": "clap", "dur": 1.6}]},
+    {"id": "b_teil", "type": "bubble", "from": "leon0", "text": "Feuer – *Wehr* – Auto.", "x": 500, "y": 1010, "maxW": 300, "size": 40, "in": "Er teilt es", "out": "Dann noch einmal"},
+    {"id": "b_ganz", "type": "bubble", "from": "leon0", "text": "*Feuerwehrauto!*", "x": 500, "y": 1010, "maxW": 300, "size": 42, "in": "Dann noch einmal", "out": "Ob morgen jemand"},
+    {"id": "t_lotte", "type": "tag", "text": "Schwester Lotte, *sieben*", "x": 540, "y": 940, "color": "plum", "in": "Leon holt seine", "out": "Er liest ihr"},
+    {"id": "t_seite", "type": "tag", "text": "die Seite für Montag, *laut*", "x": 540, "y": 940, "color": "plum", "in": "Er liest ihr", "out": "Bei Feuerwehrauto"},
+    {"id": "t_hakt", "type": "tag", "text": "hakt es *wieder* …", "x": 540, "y": 940, "color": "plum", "in": "Bei Feuerwehrauto", "out": "Er teilt es"},
+    {"id": "t_teilen", "type": "tag", "text": "*teilen*, dann ganz", "x": 540, "y": 940, "color": "plum", "in": "Er teilt es", "out": "Ob morgen jemand"},
+    {"id": "t_ob", "type": "tag", "text": "Ob morgen jemand kichert? *Offen.*", "x": 540, "y": 940, "color": "plum", "in": "Ob morgen jemand", "out": "Aber er weiß"},
+    {"id": "t_schrank", "type": "tag", "text": "eine Schublade. *Nicht der ganze Schrank.*", "x": 540, "y": 940, "color": "rose", "in": "Aber er weiß", "out": "Und wenn das Ärgern"},
+    {"id": "c_hilfe", "type": "card", "x": 540, "y": 920, "lines": ["*Hilfe holen* darf er:", "Frau Bauer, Mama, Papa"], "size": 40, "in": "Und wenn das Ärgern", "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "Wie in der", "x": 720, "y": 960},
+  {"at": "Ganz oben", "x": 190, "y": 640},
+  {"at": "Leise lesen kann", "x": 560, "y": 700},
+  {"at": "Darüber redet", "x": 540, "y": 940},
+  {"at": "Und nur dort", "x": 827, "y": 690},
+  {"at": "Und jetzt wirds", "x": 540, "y": 940},
+  {"at": "Lotte klatscht", "x": 760, "y": 1250},
+  {"at": "Aber er weiß", "x": 640, "y": 560}
+ ]
+}
