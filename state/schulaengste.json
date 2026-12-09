@@ -384,10 +384,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Vielleicht ärgern sie mich morgen wieder.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-09-morgen-vielleicht-aergern-sie-mich-morgen-wieder",
+     "titel": "Vielleicht ärgern sie mich morgen wieder.",
+     "online": "2026-12-14 12:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-09"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

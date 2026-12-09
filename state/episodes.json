@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-09",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-09-morgen-vielleicht-aergern-sie-mich-morgen-wieder",
+   "slug": "vielleicht-aergern-sie-mich-morgen-wieder",
+   "titel": "Vielleicht ärgern sie mich morgen wieder.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 109",
+   "thema": "Nach dem Vorlesen am Freitag (hängen geblieben bei einem langen Wort, Kichern, Tims „Wie in der Volksschule.“) legt Leon ganz oben ab: Ich kann nicht lesen. Lesen hat aber viele Schubladen: leise lesen und verstehen kann er (jeden Abend ein Drachenbuch). Die anderen haben genau eine Schublade gesehen – laut, vor allen, lange Wörter – nur dort wohnt die Angst. Kleiner Schritt: Leon liest Lotte die Seite für Montag laut vor und teilt lange Wörter (Feuer – Wehr – Auto). Hilfe-Satz: Hört das Ärgern nicht auf, darf er es Frau Bauer oder Mama und Papa sagen.",
+   "reihe": "Angst am Sonntagabend",
+   "angst": "Angst am Sonntagabend",
+   "zeile": 109,
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Vielleicht ärgern sie mich morgen wieder.",
+   "kind": "Leon, zehn, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind am Sonntagabend genau das sagt.",
+   "hooks": {
+    "a": "„Vielleicht ärgern sie mich morgen wieder.“"
+   },
+   "dauer": {
+    "a": 99.6
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/1s8XGDjOwQ9f0bk7wTYF",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf am 9.12. (4:44 Wiener Zeit): Videos 1–4 von 7 (Rang 5). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-09 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-14 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/KnZwFTwjls.mp4",
+    "antwort": [
+     {
+      "postId": "cmxfm15kc0qtxmn075g9z7zi7",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxfm15ko0qtymn0728k2tky9",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxfm15kz0qtzmn07qjvzdwvd",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxfm15lc0qu0mn078hsv3d46",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-09",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-09-morgen-max-freut-sich-auf-montag",
    "slug": "max-freut-sich-auf-montag",
    "titel": "Max freut sich auf Montag, weil er seine Freunde sieht.",
