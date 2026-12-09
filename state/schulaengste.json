@@ -414,10 +414,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Die ganze Woche wird schlimm.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-09-abend-die-ganze-woche-wird-schlimm",
+     "titel": "Die ganze Woche wird schlimm.",
+     "online": "2026-12-20 12:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-09"
     },
     {
      "winkel": "Versagensangst vor Eltern",

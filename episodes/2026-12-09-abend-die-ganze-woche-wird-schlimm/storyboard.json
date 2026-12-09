@@ -1,0 +1,994 @@
+{
+ "slug": "die-ganze-woche-wird-schlimm",
+ "title": "Die ganze Woche wird schlimm.",
+ "cta": "kurs-bio",
+ "hero": "leon0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die ganze Woche wird schlimm.“",
+   "card": [
+    "Fünf Tage.",
+    "*Schon alle schlimm.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Leon ist zehn. Sonntagabend, halb neun. Papa Florian sagt gute Nacht. Und Leon sagt nicht: Montag wird schwer. Er sagt: die ganze Woche. Bleib bis zum letzten Schritt. Der verändert am meisten.",
+  "block1": "Schau, was Leon macht. Ganz oben klebt er ein Etikett auf: schlimm. Darunter liegen fünf Schubladen, Montag bis Freitag. Keiner dieser Tage ist schon passiert. Aber das Etikett klebt auf allen fünf.",
+  "rehook1": "Das ist, was ich ein Zukunfts-Etikett nenne.",
+  "block2": "Woher kommt es? „Letzte Woche war auch schlimm“, sagt Leon. Papa fragt: „Welcher Tag?“ Mittwoch: Mathe-Test, viele Fehler. Freitag: vorlesen, hängen geblieben. Und Montag? Ging. Dienstag: Fußball, ein Tor. Donnerstag: Comic mit Ben. Zwei schwere Tage, drei gute. Das Gefühl merkt sich die schweren. Die guten vergisst es.",
+  "rehook2": "Schau, was passiert, wenn Papa nur eine Sache ändert.",
+  "block3": "Er redet das Etikett nicht weg. Er klebt es um: nicht auf die ganze Woche, nur auf Mittwoch. Für die anderen Tage sucht Leon je eine Schublade, auf die er sich freut. Aus „Die ganze Woche wird schlimm“ wird: Mittwoch wird schwer. Das stimmt vielleicht sogar. Aber es ist nur ein Tag.",
+  "closing": "Welches Etikett klebt dein Kind am Sonntag auf die ganze Woche?",
+  "cta": "Wie du mit deinem Kind so ein Etikett umklebst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Welches Etikett klebt dein Kind am Sonntag",
+  "auf die ganze Woche?"
+ ],
+ "endcard": {
+  "title": "Zurück zur Entdeckerfreude",
+  "pill": "Minikurs für Eltern",
+  "lines": [
+   "Von „die ganze Woche“",
+   "zu „nur der Mittwoch“"
+  ],
+  "button": "Link in meiner Bio"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1010,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 985,
+     "size": 46,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 800,
+     "w": 420,
+     "h": 190,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "leon0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#F3A35C",
+     "pants": "#4F6A9A",
+     "x": 330,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "hop": "Aber es ist nur",
+     "moods": [
+      {
+       "at": "Leon ist",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa Florian sagt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Er sagt die",
+       "mood": "worried"
+      },
+      {
+       "at": "Schau was Leon",
+       "mood": "sad"
+      },
+      {
+       "at": "Keiner dieser Tage",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber das Etikett",
+       "mood": "worried"
+      },
+      {
+       "at": "Woher kommt es",
+       "mood": "neutral"
+      },
+      {
+       "at": "Letzte Woche war",
+       "mood": "sad"
+      },
+      {
+       "at": "Und Montag",
+       "mood": "open"
+      },
+      {
+       "at": "Dienstag Fußball",
+       "mood": "happy"
+      },
+      {
+       "at": "Donnerstag Comic",
+       "mood": "smile"
+      },
+      {
+       "at": "Das Gefühl merkt",
+       "mood": "wow"
+      },
+      {
+       "at": "Er redet das",
+       "mood": "neutral"
+      },
+      {
+       "at": "Für die anderen",
+       "mood": "smile"
+      },
+      {
+       "at": "auf die er sich",
+       "mood": "happy"
+      },
+      {
+       "at": "Das stimmt vielleicht",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber es ist nur",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Das Gefühl merkt",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Für die anderen",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-1.9",
+       "@-0.2"
+      ],
+      [
+       "Letzte Woche war",
+       "end:auch schlimm"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 210,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Und Montag"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 318,
+     "y": 1345,
+     "size": 46,
+     "beat": true,
+     "bpm": 120,
+     "z": 3.7,
+     "in": "always",
+     "out": "Schau was Leon"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "leon0",
+     "text": "Die *ganze* Woche wird schlimm.",
+     "x": 540,
+     "y": 990,
+     "maxW": 330,
+     "size": 40,
+     "in": "always",
+     "out": "Leon ist"
+    },
+    {
+     "id": "t_leon",
+     "type": "tag",
+     "text": "Leon, *zehn*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Leon ist",
+     "out": "Sonntagabend"
+    },
+    {
+     "id": "t_sonntag",
+     "type": "tag",
+     "text": "Sonntag, *halb neun*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sonntagabend",
+     "out": "Und Leon sagt"
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#9FB79F",
+     "pants": "#5B5F7A",
+     "x": 830,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "Papa Florian sagt",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Er sagt die",
+       "mood": "open"
+      },
+      {
+       "at": "Welcher Tag",
+       "mood": "smile"
+      },
+      {
+       "at": "Das Gefühl merkt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Er redet das",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber es ist nur",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Papa Florian sagt",
+       "kind": "wave",
+       "dur": 1.2
+      },
+      {
+       "at": "nur auf Mittwoch",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Welcher Tag",
+       "end:Welcher Tag"
+      ]
+     ]
+    },
+    {
+     "id": "b_nacht",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Gute *Nacht*, Leon.",
+     "x": 720,
+     "y": 900,
+     "maxW": 300,
+     "size": 38,
+     "in": "Papa Florian sagt",
+     "out": "Und Leon sagt"
+    },
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "nicht: *Montag* wird schwer",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Und Leon sagt",
+     "out": "Er sagt die"
+    },
+    {
+     "id": "t_ganze",
+     "type": "tag",
+     "text": "sondern: die *ganze Woche*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Er sagt die",
+     "out": "Bleib bis zum"
+    },
+    {
+     "id": "t_bleib",
+     "type": "tag",
+     "text": "Bleib bis zum *letzten Schritt*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Bleib bis zum",
+     "out": "Schau was Leon"
+    }
+   ]
+  },
+  {
+   "at": "Schau was Leon",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "woche1",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 880,
+     "rowH": 104,
+     "legs": 0,
+     "ground": 772,
+     "rows": [
+      [
+       "w1"
+      ],
+      [
+       "mo1",
+       "di1",
+       "mi1",
+       "do1",
+       "fr1"
+      ]
+     ],
+     "in": "Schau was Leon",
+     "out": "Woher kommt es",
+     "drawers": {
+      "w1": {
+       "label": "Diese Woche",
+       "color": "idea",
+       "size": 38,
+       "in": "Schau was Leon",
+       "states": [
+        {
+         "at": "Ganz oben klebt",
+         "state": "heavy+red"
+        }
+       ]
+      },
+      "mo1": {
+       "label": "Mo",
+       "color": "baby",
+       "size": 34,
+       "in": "Darunter liegen",
+       "states": [
+        {
+         "at": "Keiner dieser Tage",
+         "state": "dim"
+        },
+        {
+         "at": "Aber das Etikett",
+         "state": "red"
+        }
+       ]
+      },
+      "di1": {
+       "label": "Di",
+       "color": "fresh",
+       "size": 34,
+       "in": "Darunter liegen+0.15",
+       "states": [
+        {
+         "at": "Keiner dieser Tage",
+         "state": "dim"
+        },
+        {
+         "at": "Aber das Etikett+0.15",
+         "state": "red"
+        }
+       ]
+      },
+      "mi1": {
+       "label": "Mi",
+       "color": "idea",
+       "size": 34,
+       "in": "Darunter liegen+0.3",
+       "states": [
+        {
+         "at": "Keiner dieser Tage",
+         "state": "dim"
+        },
+        {
+         "at": "Aber das Etikett+0.3",
+         "state": "red"
+        }
+       ]
+      },
+      "do1": {
+       "label": "Do",
+       "color": "people",
+       "size": 34,
+       "in": "Darunter liegen+0.45",
+       "states": [
+        {
+         "at": "Keiner dieser Tage",
+         "state": "dim"
+        },
+        {
+         "at": "Aber das Etikett+0.45",
+         "state": "red"
+        }
+       ]
+      },
+      "fr1": {
+       "label": "Fr",
+       "color": "kids",
+       "size": 34,
+       "in": "Darunter liegen+0.6",
+       "states": [
+        {
+         "at": "Keiner dieser Tage",
+         "state": "dim"
+        },
+        {
+         "at": "Aber das Etikett+0.6",
+         "state": "red"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "etikett1",
+     "type": "stamp",
+     "text": "schlimm",
+     "x": 860,
+     "y": 566,
+     "rot": -0.12,
+     "size": 46,
+     "in": "Ganz oben klebt",
+     "out": "Woher kommt es"
+    },
+    {
+     "id": "t_was",
+     "type": "tag",
+     "text": "Was macht Leon *da*?",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Schau was Leon",
+     "out": "Ganz oben klebt"
+    },
+    {
+     "id": "t_etikett",
+     "type": "tag",
+     "text": "ganz oben ein *Etikett*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Ganz oben klebt",
+     "out": "Darunter liegen"
+    },
+    {
+     "id": "t_fuenf",
+     "type": "tag",
+     "text": "darunter: *Montag bis Freitag*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Darunter liegen",
+     "out": "Keiner dieser Tage"
+    },
+    {
+     "id": "t_passiert",
+     "type": "tag",
+     "text": "noch *keiner* passiert",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Keiner dieser Tage",
+     "out": "Aber das Etikett"
+    },
+    {
+     "id": "t_allen",
+     "type": "tag",
+     "text": "Das Etikett klebt auf *allen*.",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Aber das Etikett",
+     "out": "Das ist was ich"
+    }
+   ]
+  },
+  {
+   "at": "Das ist was ich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_zukunft",
+     "type": "stamp",
+     "text": "Zukunfts-Etikett",
+     "x": 540,
+     "y": 900,
+     "rot": -0.06,
+     "size": 60,
+     "in": "Das ist was ich",
+     "out": "Woher kommt es"
+    }
+   ]
+  },
+  {
+   "at": "Woher kommt es",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "letzte",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 880,
+     "rowH": 104,
+     "legs": 0,
+     "ground": 772,
+     "rows": [
+      [
+       "l1"
+      ],
+      [
+       "lmo",
+       "ldi",
+       "lmi",
+       "ldo",
+       "lfr"
+      ]
+     ],
+     "in": "Woher kommt es",
+     "out": "Er redet das",
+     "drawers": {
+      "l1": {
+       "label": "Letzte Woche",
+       "color": "people",
+       "size": 38,
+       "in": "Woher kommt es",
+       "states": [
+        {
+         "at": "Letzte Woche war",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Und Montag",
+         "state": "normal"
+        }
+       ]
+      },
+      "lmo": {
+       "label": "Mo",
+       "sub": "ging",
+       "color": "baby",
+       "size": 34,
+       "in": "Und Montag",
+       "states": [
+        {
+         "at": "Ging",
+         "state": "check"
+        },
+        {
+         "at": "Die guten vergisst",
+         "state": "dim"
+        }
+       ]
+      },
+      "ldi": {
+       "label": "Di",
+       "sub": "ein Tor!",
+       "color": "fresh",
+       "size": 34,
+       "in": "Dienstag Fußball",
+       "states": [
+        {
+         "at": "ein Tor",
+         "state": "check"
+        },
+        {
+         "at": "Die guten vergisst",
+         "state": "dim"
+        }
+       ]
+      },
+      "lmi": {
+       "label": "Mi",
+       "sub": "Mathe-Test",
+       "color": "kids",
+       "size": 34,
+       "in": "Mittwoch",
+       "states": [
+        {
+         "at": "viele Fehler",
+         "state": "heavy+red"
+        }
+       ]
+      },
+      "ldo": {
+       "label": "Do",
+       "sub": "Comic",
+       "color": "idea",
+       "size": 34,
+       "in": "Donnerstag Comic",
+       "states": [
+        {
+         "at": "mit Ben",
+         "state": "check"
+        },
+        {
+         "at": "Die guten vergisst",
+         "state": "dim"
+        }
+       ]
+      },
+      "lfr": {
+       "label": "Fr",
+       "sub": "vorlesen",
+       "color": "kids",
+       "size": 34,
+       "in": "Freitag vorlesen",
+       "states": [
+        {
+         "at": "hängen geblieben",
+         "state": "heavy+red"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "b_letzte",
+     "type": "bubble",
+     "from": "leon0",
+     "text": "Letzte Woche war auch *schlimm*.",
+     "x": 470,
+     "y": 1010,
+     "maxW": 320,
+     "size": 36,
+     "in": "Letzte Woche war",
+     "out": "Papa fragt"
+    },
+    {
+     "id": "b_welcher",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "*Welcher* Tag?",
+     "x": 700,
+     "y": 900,
+     "maxW": 260,
+     "size": 42,
+     "in": "Papa fragt",
+     "out": "Mittwoch"
+    },
+    {
+     "id": "t_woher",
+     "type": "tag",
+     "text": "Woher *kommt* es?",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Woher kommt es",
+     "out": "Letzte Woche war"
+    },
+    {
+     "id": "t_schwer",
+     "type": "tag",
+     "text": "*zwei* schwere Tage, *drei* gute",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "schwere Tage",
+     "out": "Das Gefühl merkt"
+    },
+    {
+     "id": "t_merkt",
+     "type": "tag",
+     "text": "Das Gefühl merkt sich die *schweren*.",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Das Gefühl merkt",
+     "out": "Die guten vergisst"
+    },
+    {
+     "id": "t_vergisst",
+     "type": "tag",
+     "text": "Die guten *vergisst* es.",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Die guten vergisst",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_eine",
+     "type": "tag",
+     "text": "nur *eine Sache* ändern",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Er redet das"
+    }
+   ]
+  },
+  {
+   "at": "Er redet das",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "woche3",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 880,
+     "rowH": 104,
+     "legs": 0,
+     "ground": 772,
+     "rows": [
+      [
+       "w3"
+      ],
+      [
+       "mo3",
+       "di3",
+       "mi3",
+       "do3",
+       "fr3"
+      ]
+     ],
+     "in": "Er redet das",
+     "keep": true,
+     "out": "end",
+     "drawers": {
+      "w3": {
+       "label": "Diese Woche",
+       "color": "idea",
+       "size": 38,
+       "states": [
+        {
+         "at": "Er redet das",
+         "state": "heavy+red"
+        },
+        {
+         "at": "nur auf Mittwoch",
+         "state": "normal"
+        },
+        {
+         "at": "Aber es ist nur",
+         "state": "gold"
+        }
+       ]
+      },
+      "mo3": {
+       "label": "Mo",
+       "sub": "Folge drei",
+       "color": "baby",
+       "size": 34,
+       "states": [
+        {
+         "at": "start",
+         "state": "empty"
+        },
+        {
+         "at": "Für die anderen",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "Mo"
+      },
+      "di3": {
+       "label": "Di",
+       "sub": "Fußball",
+       "color": "fresh",
+       "size": 34,
+       "states": [
+        {
+         "at": "start",
+         "state": "empty"
+        },
+        {
+         "at": "sucht Leon",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "Di"
+      },
+      "mi3": {
+       "label": "Mi",
+       "sub": "Mathe",
+       "color": "kids",
+       "size": 34,
+       "states": [
+        {
+         "at": "start",
+         "state": "empty"
+        },
+        {
+         "at": "nur auf Mittwoch+0.8",
+         "state": "heavy+red"
+        }
+       ],
+       "emptyLabel": "Mi"
+      },
+      "do3": {
+       "label": "Do",
+       "sub": "Bücherei",
+       "color": "idea",
+       "size": 34,
+       "states": [
+        {
+         "at": "start",
+         "state": "empty"
+        },
+        {
+         "at": "eine Schublade auf",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "Do"
+      },
+      "fr3": {
+       "label": "Fr",
+       "sub": "Pizza",
+       "color": "people",
+       "size": 34,
+       "states": [
+        {
+         "at": "start",
+         "state": "empty"
+        },
+        {
+         "at": "auf die er sich",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "Fr"
+      }
+     }
+    },
+    {
+     "id": "etikett3",
+     "type": "stamp",
+     "text": "schlimm",
+     "x": 860,
+     "y": 566,
+     "rot": -0.12,
+     "size": 46,
+     "in": "Er redet das",
+     "keep": true,
+     "out": "end",
+     "enter": "fade",
+     "moves": [
+      {
+       "at": "nur auf Mittwoch",
+       "x": 560,
+       "y": 756,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "t_um",
+     "type": "tag",
+     "text": "nicht wegreden – *umkleben*",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Er redet das",
+     "out": "Für die anderen"
+    },
+    {
+     "id": "t_freude",
+     "type": "tag",
+     "text": "jeder andere Tag: *eine Freude*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Für die anderen",
+     "out": "Aus die ganze"
+    },
+    {
+     "id": "c_mi",
+     "type": "card",
+     "x": 540,
+     "y": 880,
+     "lines": [
+      "Mittwoch wird *schwer*.",
+      "_Nur ein Tag._"
+     ],
+     "size": 44,
+     "in": "Aus die ganze",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ganz oben klebt",
+   "x": 860,
+   "y": 566
+  },
+  {
+   "at": "Aber das Etikett",
+   "x": 540,
+   "y": 692
+  },
+  {
+   "at": "Das ist was ich",
+   "x": 540,
+   "y": 900
+  },
+  {
+   "at": "viele Fehler",
+   "x": 540,
+   "y": 692
+  },
+  {
+   "at": "schwere Tage",
+   "x": 540,
+   "y": 900
+  },
+  {
+   "at": "Die guten vergisst",
+   "x": 540,
+   "y": 900
+  },
+  {
+   "at": "nur auf Mittwoch",
+   "x": 540,
+   "y": 756
+  },
+  {
+   "at": "Aber es ist nur",
+   "x": 540,
+   "y": 880
+  }
+ ]
+}
