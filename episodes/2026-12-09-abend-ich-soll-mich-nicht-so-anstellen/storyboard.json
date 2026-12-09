@@ -1,0 +1,1056 @@
+{
+ "slug": "ich-soll-mich-nicht-so-anstellen",
+ "title": "Meine Eltern sagen, ich soll mich nicht so anstellen.",
+ "cta": "eltern",
+ "hero": "leon0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich soll mich nicht so anstellen.“",
+   "card": [
+    "Gemeint: gut.",
+    "*Gehört: Ich bin falsch.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Sagen meine Eltern. Leon ist zehn. Sonntagabend, beim Essen, hat er gesagt: Ich will morgen nicht in die Schule. Und Papa Florian hat gesagt: „Jetzt stell dich nicht so an.“ Mama hat genickt. Jetzt sitzt Leon in seinem Zimmer.",
+  "block1": "Schau, wo der Satz bei Leon landet. Ganz oben: Meine Angst ist falsch. Darunter: Ich enttäusche Papa. Und ganz unten: Ich sag besser nichts mehr. Ein Satz, und drei Schubladen sind voll.",
+  "rehook1": "Gleicher Satz. Völlig andere Schublade.",
+  "block2": "Denn bei Papa liegt der Satz ganz woanders. Papa ist müde. Und er will, dass Leon sich nicht quält. Ganz oben bei ihm: Ich will, dass es dir gut geht. Darunter: Ich weiß gerade nicht, wie ich helfen soll. Bei Papa ist der Satz kein Urteil. Er ist Hilflosigkeit, die schnell spricht.",
+  "rehook2": "Mal ehrlich: Rutscht dir der Satz auch manchmal raus?",
+  "block3": "Papa klopft an Leons Tür. „Das vorhin war zu schnell. Was genau ist morgen schwer?“ Leon überlegt. „Vorlesen. Wenn ich wieder hängen bleib.“ Nicht die ganze Schule. Eine Schublade. Die schauen sie sich zusammen an. Und Leon merkt: Papa ist nicht enttäuscht. Er wusste nur nicht, wo es wehtut.",
+  "closing": "Was hört dein Kind, wenn dir der schnelle Satz rausrutscht?",
+  "cta": "Probier heute Abend statt „Stell dich nicht so an“ die Frage: „Was genau ist schwer?“ Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Was hört dein Kind,",
+  "wenn dir der schnelle Satz rausrutscht?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "Statt „Stell dich nicht so an“:",
+   "„Was genau ist schwer?“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1010,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "out": "Sonntagabend beim"
+    },
+    {
+     "id": "mond0",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 985,
+     "size": 46,
+     "out": "Sonntagabend beim"
+    },
+    {
+     "id": "tuer0",
+     "type": "prop",
+     "kind": "door",
+     "x": 920,
+     "w": 200,
+     "h": 380,
+     "color": "#C9B8E8",
+     "out": "Sonntagabend beim"
+    },
+    {
+     "id": "leon0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#F3A35C",
+     "pants": "#4F6A9A",
+     "x": 330,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "hop": "Papa ist nicht",
+     "moods": [
+      {
+       "at": "Leon ist",
+       "mood": "sad"
+      },
+      {
+       "at": "Ich will morgen",
+       "mood": "worried"
+      },
+      {
+       "at": "Jetzt stell dich",
+       "mood": "scared"
+      },
+      {
+       "at": "Jetzt sitzt Leon",
+       "mood": "sad"
+      },
+      {
+       "at": "Darunter Ich enttäusche",
+       "mood": "worried"
+      },
+      {
+       "at": "Und ganz unten",
+       "mood": "sad"
+      },
+      {
+       "at": "Denn bei Papa",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ganz oben bei ihm",
+       "mood": "open"
+      },
+      {
+       "at": "Bei Papa ist der",
+       "mood": "wow"
+      },
+      {
+       "at": "Papa klopft",
+       "mood": "neutral"
+      },
+      {
+       "at": "Was genau ist",
+       "mood": "open"
+      },
+      {
+       "at": "Vorlesen Wenn",
+       "mood": "worried"
+      },
+      {
+       "at": "Eine Schublade",
+       "mood": "open"
+      },
+      {
+       "at": "Die schauen sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Und Leon merkt",
+       "mood": "happy"
+      },
+      {
+       "at": "Er wusste nur",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Leon überlegt",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "@-1.6",
+       "@-0.2"
+      ],
+      [
+       "Sagen meine",
+       "end:Sagen meine Eltern"
+      ],
+      [
+       "Ich will morgen",
+       "end:in die Schule"
+      ],
+      [
+       "Vorlesen Wenn",
+       "end:hängen bleib"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 210,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Die schauen sie"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 318,
+     "y": 1345,
+     "size": 46,
+     "beat": true,
+     "bpm": 124,
+     "z": 3.7,
+     "in": "always",
+     "out": "Sonntagabend beim"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "leon0",
+     "text": "Ich soll mich nicht so *anstellen*.",
+     "x": 540,
+     "y": 990,
+     "maxW": 330,
+     "size": 40,
+     "in": "always",
+     "out": "Sagen meine"
+    },
+    {
+     "id": "b_eltern",
+     "type": "bubble",
+     "from": "leon0",
+     "text": "… sagen meine *Eltern*.",
+     "x": 540,
+     "y": 990,
+     "maxW": 330,
+     "size": 40,
+     "in": "Sagen meine",
+     "out": "Leon ist"
+    },
+    {
+     "id": "t_leon",
+     "type": "tag",
+     "text": "Leon, *zehn*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Leon ist",
+     "out": "Sonntagabend beim"
+    }
+   ]
+  },
+  {
+   "at": "Sonntagabend beim",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 680,
+     "w": 500,
+     "h": 190,
+     "z": 3.5,
+     "in": "Sonntagabend beim",
+     "out": "Jetzt sitzt Leon"
+    },
+    {
+     "id": "teller1",
+     "type": "prop",
+     "kind": "plate",
+     "x": 500,
+     "y": 1288,
+     "w": 110,
+     "food": true,
+     "z": 3.6,
+     "in": "Sonntagabend beim",
+     "out": "Jetzt sitzt Leon"
+    },
+    {
+     "id": "teller2",
+     "type": "prop",
+     "kind": "plate",
+     "x": 700,
+     "y": 1288,
+     "w": 110,
+     "food": true,
+     "z": 3.6,
+     "in": "Sonntagabend beim",
+     "out": "Jetzt sitzt Leon"
+    },
+    {
+     "id": "teller3",
+     "type": "prop",
+     "kind": "plate",
+     "x": 880,
+     "y": 1288,
+     "w": 110,
+     "food": true,
+     "z": 3.6,
+     "in": "Sonntagabend beim",
+     "out": "Jetzt sitzt Leon"
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#9FB79F",
+     "pants": "#5B5F7A",
+     "x": 620,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "in": "Sonntagabend beim",
+     "out": "Jetzt sitzt Leon",
+     "talk": [
+      [
+       "Jetzt stell dich",
+       "end:nicht so an"
+      ]
+     ]
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#E7A9C0",
+     "pants": "#6B5B7B",
+     "x": 870,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "in": "Sonntagabend beim",
+     "out": "Jetzt sitzt Leon",
+     "moods": [
+      {
+       "at": "Ich will morgen",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama hat genickt",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "id": "t_essen",
+     "type": "tag",
+     "text": "Sonntag, *beim Abendessen*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sonntagabend beim",
+     "out": "Ich will morgen"
+    },
+    {
+     "id": "b_will",
+     "type": "bubble",
+     "from": "leon0",
+     "text": "Ich will morgen *nicht* in die Schule.",
+     "x": 430,
+     "y": 880,
+     "maxW": 330,
+     "size": 36,
+     "in": "Ich will morgen",
+     "out": "Und Papa Florian"
+    },
+    {
+     "id": "b_papa",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Jetzt stell dich nicht so *an*.",
+     "x": 600,
+     "y": 860,
+     "maxW": 330,
+     "size": 38,
+     "in": "Jetzt stell dich",
+     "out": "Jetzt sitzt Leon"
+    },
+    {
+     "id": "t_nickt",
+     "type": "tag",
+     "text": "Mama *nickt*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mama hat genickt",
+     "out": "Jetzt sitzt Leon"
+    }
+   ]
+  },
+  {
+   "at": "Jetzt sitzt Leon",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster1",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1010,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "enter": "fade",
+     "in": "Jetzt sitzt Leon",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mond1",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 985,
+     "size": 46,
+     "enter": "fade",
+     "in": "Jetzt sitzt Leon",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tuer1",
+     "type": "prop",
+     "kind": "door",
+     "x": 920,
+     "w": 200,
+     "h": 380,
+     "color": "#C9B8E8",
+     "enter": "fade",
+     "in": "Jetzt sitzt Leon",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_zimmer",
+     "type": "tag",
+     "text": "jetzt: *allein in seinem Zimmer*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Jetzt sitzt Leon",
+     "out": "Schau wo der Satz"
+    }
+   ]
+  },
+  {
+   "at": "Schau wo der Satz",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "leonS",
+     "type": "cabinet",
+     "x": 620,
+     "y": 470,
+     "w": 560,
+     "rowH": 92,
+     "legs": 0,
+     "ground": 856,
+     "rows": [
+      [
+       "falsch"
+      ],
+      [
+       "enttaeusche"
+      ],
+      [
+       "nichts"
+      ]
+     ],
+     "in": "Schau wo der Satz",
+     "out": "Denn bei Papa",
+     "drawers": {
+      "falsch": {
+       "label": "Meine Angst ist falsch.",
+       "color": "kids",
+       "size": 34,
+       "in": "Ganz oben Meine",
+       "states": [
+        {
+         "at": "Ganz oben Meine",
+         "state": "heavy+red"
+        }
+       ]
+      },
+      "enttaeusche": {
+       "label": "Ich enttäusche Papa.",
+       "color": "people",
+       "size": 34,
+       "in": "Darunter Ich enttäusche",
+       "states": [
+        {
+         "at": "Darunter Ich enttäusche",
+         "state": "red"
+        }
+       ]
+      },
+      "nichts": {
+       "label": "Ich sag besser nichts mehr.",
+       "color": "baby",
+       "size": 34,
+       "in": "Und ganz unten",
+       "states": [
+        {
+         "at": "Und ganz unten",
+         "state": "red"
+        },
+        {
+         "at": "Ein Satz und",
+         "state": "shake"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "n_satz",
+     "type": "node",
+     "x": 175,
+     "y": 580,
+     "w": 240,
+     "h": 124,
+     "label": "Stell dich",
+     "sub": "nicht so an.",
+     "size": 34,
+     "color": "kids",
+     "in": "Schau wo der Satz",
+     "out": "Denn bei Papa",
+     "states": [
+      {
+       "at": "Ganz oben Meine",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "l_satz",
+     "type": "link",
+     "from": "n_satz",
+     "to": "falsch",
+     "style": "red",
+     "in": "Ganz oben Meine",
+     "out": "Denn bei Papa"
+    },
+    {
+     "id": "t_wo",
+     "type": "tag",
+     "text": "Wo *landet* der Satz?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau wo der Satz",
+     "out": "Ganz oben Meine"
+    },
+    {
+     "id": "t_drei",
+     "type": "tag",
+     "text": "ein Satz – *drei Schubladen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ein Satz und",
+     "out": "Gleicher Satz"
+    }
+   ]
+  },
+  {
+   "at": "Gleicher Satz",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_gleich",
+     "type": "stamp",
+     "text": "Gleicher Satz.",
+     "x": 540,
+     "y": 940,
+     "rot": -0.07,
+     "size": 60,
+     "in": "Gleicher Satz",
+     "out": "Völlig andere"
+    },
+    {
+     "id": "t_andere",
+     "type": "tag",
+     "text": "völlig *andere Schublade*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Völlig andere",
+     "out": "Denn bei Papa"
+    }
+   ]
+  },
+  {
+   "at": "Denn bei Papa",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank_l",
+     "type": "cabinet",
+     "x": 290,
+     "y": 470,
+     "w": 440,
+     "rowH": 92,
+     "legs": 0,
+     "ground": 856,
+     "rows": [
+      [
+       "l1"
+      ],
+      [
+       "l2"
+      ],
+      [
+       "l3"
+      ]
+     ],
+     "in": "Denn bei Papa",
+     "out": "Papa klopft",
+     "drawers": {
+      "l1": {
+       "label": "Angst ist falsch",
+       "color": "kids",
+       "size": 26,
+       "states": [
+        {
+         "at": "start",
+         "state": "red"
+        }
+       ]
+      },
+      "l2": {
+       "label": "Ich enttäusche",
+       "color": "people",
+       "size": 26
+      },
+      "l3": {
+       "label": "lieber still sein",
+       "color": "baby",
+       "size": 26
+      }
+     }
+    },
+    {
+     "id": "schrank_p",
+     "type": "cabinet",
+     "x": 790,
+     "y": 470,
+     "w": 440,
+     "rowH": 92,
+     "legs": 0,
+     "ground": 856,
+     "rows": [
+      [
+       "p1"
+      ],
+      [
+       "p2"
+      ]
+     ],
+     "in": "Denn bei Papa",
+     "out": "Papa klopft",
+     "drawers": {
+      "p1": {
+       "label": "Ich will, dass",
+       "sub": "es dir gut geht.",
+       "color": "idea",
+       "size": 28,
+       "in": "Ganz oben bei ihm",
+       "states": [
+        {
+         "at": "Ganz oben bei ihm+0.6",
+         "state": "gold"
+        }
+       ]
+      },
+      "p2": {
+       "label": "Ich weiß nicht,",
+       "sub": "wie ich helfe.",
+       "color": "baby",
+       "size": 28,
+       "in": "Darunter Ich weiß",
+       "states": [
+        {
+         "at": "Bei Papa ist der",
+         "state": "glow"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "papa1",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#9FB79F",
+     "pants": "#5B5F7A",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "fade",
+     "in": "Papa ist müde",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ganz oben bei ihm",
+       "mood": "smile"
+      },
+      {
+       "at": "Darunter Ich weiß",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa klopft",
+       "mood": "smile"
+      },
+      {
+       "at": "Die schauen sie",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Das vorhin war",
+       "x": 760,
+       "y": 1478,
+       "dur": 0.9
+      }
+     ],
+     "talk": [
+      [
+       "Das vorhin war",
+       "end:morgen schwer"
+      ]
+     ]
+    },
+    {
+     "id": "zzz",
+     "type": "icon",
+     "kind": "zzz",
+     "x": 960,
+     "y": 960,
+     "size": 60,
+     "in": "Papa ist müde",
+     "out": "Ganz oben bei ihm"
+    },
+    {
+     "id": "n_satz2",
+     "type": "node",
+     "x": 540,
+     "y": 975,
+     "w": 270,
+     "h": 96,
+     "label": "Stell dich nicht so an.",
+     "size": 26,
+     "color": "kids",
+     "in": "Denn bei Papa",
+     "out": "Bei Papa ist der"
+    },
+    {
+     "id": "l_l",
+     "type": "link",
+     "from": "n_satz2",
+     "to": "l1",
+     "style": "red",
+     "in": "Denn bei Papa",
+     "out": "Bei Papa ist der"
+    },
+    {
+     "id": "l_p",
+     "type": "link",
+     "from": "n_satz2",
+     "to": "p1",
+     "style": "gold",
+     "in": "Ganz oben bei ihm",
+     "out": "Bei Papa ist der"
+    },
+    {
+     "id": "t_bl",
+     "type": "tag",
+     "text": "bei *Leon*",
+     "x": 290,
+     "y": 885,
+     "color": "plum",
+     "in": "Denn bei Papa",
+     "out": "Bei Papa ist der"
+    },
+    {
+     "id": "t_bp",
+     "type": "tag",
+     "text": "bei *Papa*",
+     "x": 790,
+     "y": 885,
+     "color": "plum",
+     "in": "Denn bei Papa",
+     "out": "Bei Papa ist der"
+    },
+    {
+     "id": "c_hilf",
+     "type": "card",
+     "x": 540,
+     "y": 935,
+     "lines": [
+      "kein *Urteil*:",
+      "Hilflosigkeit, die _schnell spricht_."
+     ],
+     "size": 36,
+     "in": "Bei Papa ist der",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_ehrlich",
+     "type": "tag",
+     "text": "*Mal ehrlich:* Rutscht er dir auch raus?",
+     "x": 540,
+     "y": 935,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "Papa klopft"
+    }
+   ]
+  },
+  {
+   "at": "Papa klopft",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_klopf",
+     "type": "tag",
+     "text": "*klopf, klopf*",
+     "x": 920,
+     "y": 1040,
+     "color": "plum",
+     "in": "Papa klopft",
+     "out": "Das vorhin war"
+    },
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "Das vorhin war zu *schnell*.",
+     "x": 620,
+     "y": 880,
+     "maxW": 320,
+     "size": 38,
+     "in": "Das vorhin war",
+     "out": "Was genau ist"
+    },
+    {
+     "id": "b_p2",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "Was genau ist morgen *schwer*?",
+     "x": 620,
+     "y": 880,
+     "maxW": 320,
+     "size": 38,
+     "in": "Was genau ist",
+     "out": "Leon überlegt"
+    },
+    {
+     "id": "morgen",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 680,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "schule"
+      ],
+      [
+       "bus",
+       "vorlesen",
+       "mathe",
+       "pause"
+      ]
+     ],
+     "in": "Leon überlegt",
+     "keep": true,
+     "out": "end",
+     "drawers": {
+      "schule": {
+       "label": "Morgen: Schule",
+       "color": "people",
+       "size": 36,
+       "states": [
+        {
+         "at": "Nicht die ganze",
+         "state": "dim"
+        },
+        {
+         "at": "Und Leon merkt",
+         "state": "normal"
+        }
+       ]
+      },
+      "bus": {
+       "label": "Bus",
+       "color": "baby",
+       "size": 28,
+       "states": [
+        {
+         "at": "Nicht die ganze",
+         "state": "dim"
+        }
+       ]
+      },
+      "vorlesen": {
+       "label": "Vorlesen",
+       "color": "kids",
+       "size": 28,
+       "states": [
+        {
+         "at": "Vorlesen Wenn",
+         "state": "glow+question"
+        },
+        {
+         "at": "Die schauen sie",
+         "state": "gold"
+        }
+       ]
+      },
+      "mathe": {
+       "label": "Mathe",
+       "color": "idea",
+       "size": 28,
+       "states": [
+        {
+         "at": "Nicht die ganze",
+         "state": "dim"
+        }
+       ]
+      },
+      "pause": {
+       "label": "Pause",
+       "color": "fresh",
+       "size": 28,
+       "states": [
+        {
+         "at": "Nicht die ganze",
+         "state": "dim"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "b_l",
+     "type": "bubble",
+     "from": "leon0",
+     "text": "*Vorlesen.* Wenn ich wieder hängen bleib.",
+     "x": 450,
+     "y": 900,
+     "maxW": 330,
+     "size": 36,
+     "in": "Vorlesen Wenn",
+     "out": "Nicht die ganze"
+    },
+    {
+     "id": "t_eine",
+     "type": "tag",
+     "text": "*eine* Schublade, nicht die ganze Schule",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Nicht die ganze",
+     "out": "Die schauen sie"
+    },
+    {
+     "id": "t_zusammen",
+     "type": "tag",
+     "text": "*zusammen* anschauen",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Die schauen sie",
+     "out": "Und Leon merkt"
+    },
+    {
+     "id": "c_end",
+     "type": "card",
+     "x": 540,
+     "y": 880,
+     "lines": [
+      "Papa ist *nicht enttäuscht*.",
+      "Er wusste nur nicht, wo es _wehtut_."
+     ],
+     "size": 36,
+     "in": "Und Leon merkt",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Jetzt stell dich",
+   "x": 640,
+   "y": 860
+  },
+  {
+   "at": "Ganz oben Meine",
+   "x": 620,
+   "y": 566
+  },
+  {
+   "at": "Ein Satz und",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Gleicher Satz",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben bei ihm",
+   "x": 790,
+   "y": 566
+  },
+  {
+   "at": "Bei Papa ist der",
+   "x": 540,
+   "y": 935
+  },
+  {
+   "at": "Die schauen sie",
+   "x": 457,
+   "y": 680
+  },
+  {
+   "at": "Papa ist nicht",
+   "x": 540,
+   "y": 880
+  }
+ ]
+}

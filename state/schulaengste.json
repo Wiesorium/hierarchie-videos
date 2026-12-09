@@ -358,7 +358,7 @@
   },
   {
    "angst": "Angst am Sonntagabend",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Leon, zehn, 1. Klasse Mittelschule; Mama Anna (lange dunkle Haare, rosa Pulli), Papa Florian (kurze dunkle Haare, salbeigrüner Pulli), Schwester Lotte (7, dunkler Pferdeschwanz, gelbes Shirt); Klassenlehrerin und Mathelehrerin Frau Bauer (rote Haare im Dutt, Brille, fliederfarbene Strickjacke); Banknachbar Ben (blond, Brille, mintgrünes Shirt; zeichnet mit Leon einen Drachen-Comic); Max aus der Klasse (braune Stachelhaare, korallrotes Shirt, Fußball); Tim aus der Klasse; Leon: dunkle Stachelhaare, oranges Shirt, blaue Hose, liest gern Drachenbücher; Orte: Wohnzimmer mit Sofa und Abendfenster, Leons Zimmer mit Bett und Schreibtisch, Klassenzimmer mit Tafel, rotes Schultor",
    "videos": [
     {
@@ -424,10 +424,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Meine Eltern sagen, ich soll mich nicht so anstellen.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-09-abend-ich-soll-mich-nicht-so-anstellen",
+     "titel": "Meine Eltern sagen, ich soll mich nicht so anstellen.",
+     "online": "2026-12-22 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-09"
     }
    ],
    "zeile": 109,
