@@ -3,6 +3,65 @@
  "videos": [
   {
    "datum": "2026-12-09",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-09-abend-im-klassenchat-gehts-schon-wieder-los",
+   "slug": "im-klassenchat-gehts-schon-wieder-los",
+   "titel": "Im Klassenchat geht’s schon wieder los.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 109",
+   "thema": "Am Sonntagabend summt der Klassenchat: 47 Nachrichten, Leon liest jede, danach ist sein Bauch ganz eng. Es schreiben nur vier Kinder (die auch nervös sind), zwanzig lesen mit. Zwei Arten von Nachrichten: Info (was morgen ist) und Stimmung (wie es sich anfühlt). Fast alles ist Stimmung, genau eine Nachricht ist Info (kein Test, nur Vokabeln S. 12). Kleiner Schritt: die eine Info auf einen Zettel in den Rucksack, das Handy schläft ab jetzt in der Küche; etwas Gemeines zeigt Leon Mama oder Papa. Einsicht: 47 Nachrichten sind nicht 47 Probleme.",
+   "reihe": "Angst am Sonntagabend",
+   "angst": "Angst am Sonntagabend",
+   "zeile": 109,
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Im Klassenchat geht's schon wieder los.",
+   "kind": "Leon, zehn, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr am Sonntagabend auch mitten im Chat? Dann schreib mir „Chat“ als Nachricht.",
+   "hooks": {
+    "a": "„Im Klassenchat geht’s schon wieder los.“"
+   },
+   "dauer": {
+    "a": 92.4
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/6qFYIV55u0yiL7nbYtIa",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf am 9.12. (19:44 Wiener Zeit): Videos 5–7 von 7 (Rang 5). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-09 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-18 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/0mSTS2L1B8.mp4",
+    "antwort": [
+     {
+      "postId": "cmxgi0sz40aenme07e9abqp3h",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxgi0szo0aeome079ikv15ms",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxgi0t050aepme07ovdoe1b0",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxgi0t0w0aeqme07gecvaaj8",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-09",
    "slot": "morgen",
    "ordner": "episodes/2026-12-09-morgen-sie-fragt-morgen-bestimmt-die-hausuebung-ab",
    "slug": "sie-fragt-morgen-bestimmt-die-hausuebung-ab",

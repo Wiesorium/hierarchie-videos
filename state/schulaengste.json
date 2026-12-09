@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-09 04:44",
+  "eingelesen": "2026-12-09 19:44",
   "statusspalte": "O"
  },
  "winkel": [
@@ -404,10 +404,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "Im Klassenchat geht's schon wieder los.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-09-abend-im-klassenchat-gehts-schon-wieder-los",
+     "titel": "Im Klassenchat geht’s schon wieder los.",
+     "online": "2026-12-18 12:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-09"
     },
     {
      "winkel": "Zukunftslabel",

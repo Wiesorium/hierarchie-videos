@@ -1,0 +1,910 @@
+{
+ "slug": "im-klassenchat-gehts-schon-wieder-los",
+ "title": "Im Klassenchat geht’s schon wieder los.",
+ "cta": "nachricht",
+ "hero": "leon0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Im Klassenchat geht’s schon wieder los.“",
+   "card": [
+    "Sonntag, acht Uhr.",
+    "*47 neue Nachrichten.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Leon ist zehn. Sonntagabend, acht Uhr, auf dem Sofa. Sein Handy summt und summt. „Morgen Englisch-Test?“ „Ich kann gar nichts.“ „Wir sind so verloren.“ Siebenundvierzig Nachrichten. Leon liest jede. Danach ist sein Bauch ganz eng. Wie viele davon wichtig sind, zeig ich dir gleich.",
+  "block1": "Mama Anna setzt sich dazu. Ganz oben steht: Klassenchat. Und der fühlt sich an wie: Morgen wird schlimm. Aber schau, wer da schreibt. Tim, Mia, Max und Jonas. Vier Kinder, die auch nervös sind. Die anderen zwanzig lesen nur mit. Wie Leon.",
+  "rehook1": "Es gibt zwei Arten von Nachrichten.",
+  "block2": "Die einen sagen, was morgen ist. Die anderen, wie es sich anfühlt. Leon und Mama sortieren. Ich kann gar nichts: Stimmung. Verloren: Stimmung. Dazu dreißig Sticker. Und die Info? Kein Test, nur Vokabeln, Seite zwölf. Genau eine Nachricht. Siebenundvierzig Nachrichten sind nicht siebenundvierzig Probleme.",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "Leon schreibt die eine Info auf einen Zettel. Der kommt in den Rucksack. Das Handy schläft ab jetzt in der Küche. Der Chat summt weiter. Leon muss nicht jede Stimmung mitfühlen. Und steht dort einmal etwas Gemeines, zeigt er es Mama oder Papa.",
+  "closing": "Wie viel im Klassenchat ist bei euch Info – und wie viel Stimmung?",
+  "cta": "Steckt ihr am Sonntagabend auch mitten im Chat? Dann schreib mir „Chat“ als Nachricht."
+ },
+ "question": [
+  "Wie viel im Klassenchat ist bei euch Info –",
+  "und wie viel Stimmung?"
+ ],
+ "endcard": {
+  "title": "Schreib mir „Chat“",
+  "pill": "für Eltern",
+  "lines": [
+   "wenn der Klassenchat",
+   "euren Sonntag laut macht"
+  ],
+  "button": "Nachricht schreiben"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1010,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 985,
+     "size": 46,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "sofa",
+     "type": "prop",
+     "kind": "sofa",
+     "x": 600,
+     "w": 520,
+     "h": 200,
+     "color": "#D9C8EE",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "leon0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#F3A35C",
+     "pants": "#4F6A9A",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "hop": "Nachrichten sind nicht",
+     "moods": [
+      {
+       "at": "Leon ist",
+       "mood": "sad"
+      },
+      {
+       "at": "Sein Handy summt",
+       "mood": "worried"
+      },
+      {
+       "at": "Danach ist sein",
+       "mood": "scared"
+      },
+      {
+       "at": "Mama Anna setzt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und der fühlt",
+       "mood": "sad"
+      },
+      {
+       "at": "Aber schau wer",
+       "mood": "open"
+      },
+      {
+       "at": "die auch nervös",
+       "mood": "smile"
+      },
+      {
+       "at": "Die einen sagen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Leon und Mama sortieren",
+       "mood": "smile"
+      },
+      {
+       "at": "Genau eine Nachricht",
+       "mood": "wow"
+      },
+      {
+       "at": "Nachrichten sind nicht",
+       "mood": "grin"
+      },
+      {
+       "at": "Leon schreibt die",
+       "mood": "smile"
+      },
+      {
+       "at": "Der Chat summt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Leon muss nicht",
+       "mood": "happy"
+      },
+      {
+       "at": "Und steht dort",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Danach ist sein",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Leon und Mama sortieren",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-2.2",
+       "@-0.2"
+      ]
+     ]
+    },
+    {
+     "id": "handy",
+     "type": "prop",
+     "kind": "phone",
+     "x": 405,
+     "y": 1318,
+     "w": 54,
+     "h": 94,
+     "screen": "#CFE7F5",
+     "z": 3.6,
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "Das Handy schläft",
+       "x": 1010,
+       "y": 1330,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 210,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Aber schau wer"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 318,
+     "y": 1345,
+     "size": 46,
+     "beat": true,
+     "bpm": 124,
+     "z": 3.7,
+     "in": "always",
+     "out": "Mama Anna setzt"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "leon0",
+     "text": "Im Klassenchat geht’s *schon wieder* los.",
+     "x": 540,
+     "y": 990,
+     "maxW": 360,
+     "size": 38,
+     "in": "always",
+     "out": "Leon ist"
+    },
+    {
+     "id": "t_leon",
+     "type": "tag",
+     "text": "Leon, *zehn*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Leon ist",
+     "out": "Sonntagabend"
+    },
+    {
+     "id": "t_sonntag",
+     "type": "tag",
+     "text": "Sonntag, *acht Uhr*, Sofa",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sonntagabend",
+     "out": "Sein Handy summt"
+    },
+    {
+     "id": "t_summt",
+     "type": "tag",
+     "text": "summt und *summt*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sein Handy summt",
+     "out": "Leon liest jede"
+    },
+    {
+     "id": "c_m1",
+     "type": "card",
+     "x": 760,
+     "y": 680,
+     "lines": [
+      "_Tim:_",
+      "Morgen *Englisch-Test??*"
+     ],
+     "size": 40,
+     "in": "Morgen Englischtest",
+     "out": "Mama Anna setzt"
+    },
+    {
+     "id": "c_m2",
+     "type": "card",
+     "x": 780,
+     "y": 850,
+     "lines": [
+      "_Jonas:_",
+      "Ich kann gar *nix*"
+     ],
+     "size": 40,
+     "in": "Ich kann gar",
+     "out": "Mama Anna setzt"
+    },
+    {
+     "id": "c_m3",
+     "type": "card",
+     "x": 760,
+     "y": 1020,
+     "lines": [
+      "_Mia:_",
+      "Wir sind so *verloren*"
+     ],
+     "size": 40,
+     "in": "Wir sind so",
+     "out": "Mama Anna setzt"
+    },
+    {
+     "id": "t_47",
+     "type": "tag",
+     "text": "*47* Nachrichten – Leon liest *jede*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Leon liest jede",
+     "out": "Danach ist sein"
+    },
+    {
+     "id": "t_bauch",
+     "type": "tag",
+     "text": "danach: Bauch *ganz eng*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Danach ist sein",
+     "out": "Wie viele davon"
+    },
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "Wie viele sind *wichtig*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Wie viele davon",
+     "out": "Mama Anna setzt"
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#E7A9C0",
+     "pants": "#6B5B7B",
+     "x": 800,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "Mama Anna setzt",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Und der fühlt",
+       "mood": "neutral"
+      },
+      {
+       "at": "die auch nervös",
+       "mood": "smile"
+      },
+      {
+       "at": "Genau eine Nachricht",
+       "mood": "happy"
+      },
+      {
+       "at": "Und steht dort",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Aber schau wer",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Ganz oben steht",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "schrank1",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 680,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "chat"
+      ],
+      [
+       "tim",
+       "mia",
+       "max",
+       "jonas"
+      ]
+     ],
+     "in": "Ganz oben steht",
+     "out": "Die einen sagen",
+     "drawers": {
+      "chat": {
+       "label": "Klassenchat",
+       "sub": "Morgen wird schlimm.",
+       "color": "kids",
+       "size": 38,
+       "in": "Ganz oben steht",
+       "states": [
+        {
+         "at": "Und der fühlt",
+         "state": "heavy+red"
+        },
+        {
+         "at": "die auch nervös",
+         "state": "normal"
+        }
+       ]
+      },
+      "tim": {
+       "label": "Tim",
+       "color": "baby",
+       "size": 30,
+       "in": "Tim",
+       "states": [
+        {
+         "at": "die auch nervös",
+         "state": "glow"
+        }
+       ]
+      },
+      "mia": {
+       "label": "Mia",
+       "color": "fresh",
+       "size": 30,
+       "in": "Mia",
+       "states": [
+        {
+         "at": "die auch nervös",
+         "state": "glow"
+        }
+       ]
+      },
+      "max": {
+       "label": "Max",
+       "color": "idea",
+       "size": 30,
+       "in": "Max und",
+       "states": [
+        {
+         "at": "die auch nervös",
+         "state": "glow"
+        }
+       ]
+      },
+      "jonas": {
+       "label": "Jonas",
+       "color": "people",
+       "size": 30,
+       "in": "Jonas",
+       "states": [
+        {
+         "at": "die auch nervös",
+         "state": "glow"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz oben: *Klassenchat*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Ganz oben steht",
+     "out": "Aber schau wer"
+    },
+    {
+     "id": "t_wer",
+     "type": "tag",
+     "text": "Wer *schreibt* da?",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Aber schau wer",
+     "out": "die auch nervös"
+    },
+    {
+     "id": "t_vier",
+     "type": "tag",
+     "text": "vier Kinder – *auch nervös*",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "die auch nervös",
+     "out": "lesen nur mit"
+    },
+    {
+     "id": "t_lesen",
+     "type": "tag",
+     "text": "zwanzig *lesen nur mit*. Wie Leon.",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "lesen nur mit",
+     "out": "Es gibt zwei"
+    }
+   ]
+  },
+  {
+   "at": "Es gibt zwei",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_arten",
+     "type": "stamp",
+     "text": "zwei Arten",
+     "x": 540,
+     "y": 900,
+     "rot": -0.07,
+     "size": 60,
+     "in": "Es gibt zwei",
+     "out": "Die einen sagen"
+    }
+   ]
+  },
+  {
+   "at": "Die einen sagen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank2",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 680,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "chat2"
+      ],
+      [
+       "stimmung",
+       "info"
+      ]
+     ],
+     "in": "Die einen sagen",
+     "keep": true,
+     "out": "end",
+     "drawers": {
+      "chat2": {
+       "label": "Klassenchat",
+       "color": "idea",
+       "size": 38,
+       "in": "Die einen sagen",
+       "states": [
+        {
+         "at": "Nachrichten sind nicht",
+         "state": "gold"
+        }
+       ]
+      },
+      "info": {
+       "label": "Info",
+       "sub": "was morgen ist",
+       "color": "fresh",
+       "size": 34,
+       "in": "Die einen sagen",
+       "states": [
+        {
+         "at": "Und die Info",
+         "state": "glow"
+        },
+        {
+         "at": "Genau eine Nachricht",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "stimmung": {
+       "label": "Stimmung",
+       "sub": "wie es sich anfühlt",
+       "color": "kids",
+       "size": 34,
+       "in": "Die anderen wie",
+       "states": [
+        {
+         "at": "Verloren Stimmung",
+         "state": "heavy"
+        },
+        {
+         "at": "Dazu",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Leon schreibt die",
+         "state": "dim"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "c_s1",
+     "type": "card",
+     "x": 330,
+     "y": 900,
+     "lines": [
+      "Ich kann gar *nix*"
+     ],
+     "size": 34,
+     "in": "Ich kann gar",
+     "out": "Dazu",
+     "moves": [
+      {
+       "at": "end:Ich kann gar nichts Stimmung",
+       "x": 370,
+       "y": 690,
+       "dur": 0.7
+      }
+     ]
+    },
+    {
+     "id": "c_s2",
+     "type": "card",
+     "x": 560,
+     "y": 900,
+     "lines": [
+      "so *verloren*"
+     ],
+     "size": 34,
+     "in": "Verloren Stimmung",
+     "out": "Dazu",
+     "moves": [
+      {
+       "at": "end:Verloren Stimmung",
+       "x": 400,
+       "y": 700,
+       "dur": 0.7
+      }
+     ]
+    },
+    {
+     "id": "i_st1",
+     "type": "icon",
+     "kind": "star",
+     "x": 260,
+     "y": 820,
+     "size": 54,
+     "in": "Dazu",
+     "out": "Und die Info"
+    },
+    {
+     "id": "i_st2",
+     "type": "icon",
+     "kind": "heart",
+     "x": 370,
+     "y": 840,
+     "size": 50,
+     "in": "Dazu+0.2",
+     "out": "Und die Info"
+    },
+    {
+     "id": "i_st3",
+     "type": "icon",
+     "kind": "balloon",
+     "x": 480,
+     "y": 820,
+     "size": 54,
+     "in": "Dazu+0.4",
+     "out": "Und die Info"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 140,
+     "y": 690,
+     "size": 60,
+     "color": "#B7B3C8",
+     "in": "Dazu",
+     "out": "Leon schreibt die"
+    },
+    {
+     "id": "t_info",
+     "type": "tag",
+     "text": "*Info* oder *Stimmung*?",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Leon und Mama sortieren",
+     "out": "Ich kann gar"
+    },
+    {
+     "id": "t_sticker",
+     "type": "tag",
+     "text": "dazu *dreißig Sticker*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Dazu",
+     "out": "Und die Info"
+    },
+    {
+     "id": "c_info",
+     "type": "card",
+     "x": 700,
+     "y": 840,
+     "lines": [
+      "kein Test –",
+      "nur *Vokabeln, S. 12*"
+     ],
+     "size": 36,
+     "in": "Kein Test",
+     "out": "Nachrichten sind nicht"
+    },
+    {
+     "id": "t_eine",
+     "type": "tag",
+     "text": "genau *eine* Nachricht",
+     "x": 700,
+     "y": 955,
+     "color": "rose",
+     "in": "Genau eine Nachricht",
+     "out": "Nachrichten sind nicht"
+    },
+    {
+     "id": "st_47",
+     "type": "stamp",
+     "text": "47 Nachrichten. Nicht 47 Probleme.",
+     "x": 540,
+     "y": 880,
+     "rot": -0.05,
+     "size": 44,
+     "in": "Nachrichten sind nicht",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_konkret",
+     "type": "tag",
+     "text": "Ich zeig dir, wie das *konkret* aussieht.",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "Leon schreibt die"
+    }
+   ]
+  },
+  {
+   "at": "Leon schreibt die",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 580,
+     "w": 120,
+     "h": 150,
+     "color": "#9FD3C7",
+     "z": 3.5,
+     "enter": "pop",
+     "in": "Leon schreibt die",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "zettel",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 540,
+     "y": 880,
+     "w": 260,
+     "h": 140,
+     "text": [
+      "Vokabeln",
+      "S. 12"
+     ],
+     "size": 38,
+     "in": "Leon schreibt die",
+     "out": "Das Handy schläft",
+     "moves": [
+      {
+       "at": "Der kommt in",
+       "x": 580,
+       "y": 1340,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "zzz",
+     "type": "icon",
+     "kind": "zzz",
+     "x": 1000,
+     "y": 1200,
+     "size": 70,
+     "in": "Das Handy schläft+0.9",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_kueche",
+     "type": "tag",
+     "text": "Das Handy schläft in der *Küche*.",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Das Handy schläft",
+     "out": "Der Chat summt"
+    },
+    {
+     "id": "t_weiter",
+     "type": "tag",
+     "text": "Der Chat summt *weiter*.",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Der Chat summt",
+     "out": "Leon muss nicht"
+    },
+    {
+     "id": "t_mitfuehlen",
+     "type": "tag",
+     "text": "nicht jede Stimmung *mitfühlen*",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Leon muss nicht",
+     "out": "Und steht dort"
+    },
+    {
+     "id": "c_hilfe",
+     "type": "card",
+     "x": 540,
+     "y": 880,
+     "lines": [
+      "Etwas *Gemeines*?",
+      "Mama oder Papa zeigen."
+     ],
+     "size": 40,
+     "in": "Und steht dort",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Leon liest jede",
+   "x": 405,
+   "y": 1318
+  },
+  {
+   "at": "Ganz oben steht",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "die auch nervös",
+   "x": 540,
+   "y": 680
+  },
+  {
+   "at": "Es gibt zwei",
+   "x": 540,
+   "y": 900
+  },
+  {
+   "at": "Sticker",
+   "x": 370,
+   "y": 680
+  },
+  {
+   "at": "Genau eine Nachricht",
+   "x": 710,
+   "y": 680
+  },
+  {
+   "at": "Nachrichten sind nicht",
+   "x": 540,
+   "y": 880
+  },
+  {
+   "at": "Der kommt in",
+   "x": 580,
+   "y": 1340
+  }
+ ]
+}
