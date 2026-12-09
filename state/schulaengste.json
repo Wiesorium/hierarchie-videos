@@ -394,10 +394,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie fragt morgen bestimmt die Hausübung ab.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-09-morgen-sie-fragt-morgen-bestimmt-die-hausuebung-ab",
+     "titel": "Sie fragt morgen bestimmt die Hausübung ab.",
+     "online": "2026-12-16 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-09"
     },
     {
      "winkel": "Reaktion Mitschüler",

@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-09",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-09-morgen-sie-fragt-morgen-bestimmt-die-hausuebung-ab",
+   "slug": "sie-fragt-morgen-bestimmt-die-hausuebung-ab",
+   "titel": "Sie fragt morgen bestimmt die Hausübung ab.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 109",
+   "thema": "Leon stellt sich vor, was Frau Bauer sieht: eine leere Nummer vier – leer heißt doch nicht gemacht. Die halbe Stunde Versuche liegt auf dem Schmierzettel im Papierkorb; das Versuchen sieht keiner. Unter Nummer vier liegen vier Schubladen (lesen, was wird gesucht?, aufschreiben, ausrechnen); Leon hängt nur an einer: Was wird gesucht? Kleiner Schritt: ins Heft schreiben, was er schon hat (42 · 3), und darunter: Hier weiß ich nicht weiter. Einsicht: Leer und hängen geblieben sehen gleich aus – bis man die Stelle markiert (bis hierher).",
+   "reihe": "Angst am Sonntagabend",
+   "angst": "Angst am Sonntagabend",
+   "zeile": 109,
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie fragt morgen bestimmt die Hausübung ab.",
+   "kind": "Leon, zehn, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir die Stelle in die Kommentare.",
+   "hooks": {
+    "a": "„Sie fragt morgen bestimmt die Hausübung ab.“"
+   },
+   "dauer": {
+    "a": 92.6
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/1s8XGDjOwQ9f0bk7wTYF",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf am 9.12. (4:44 Wiener Zeit): Videos 1–4 von 7 (Rang 5). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-09 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-16 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/JtkXZQTedA.mp4",
+    "antwort": [
+     {
+      "postId": "cmxfm1eag0qu3mn073eyp8rzz",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxfm1ear0qu4mn07oo3hjo8o",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxfm1eb40qu5mn070715hgtg",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxfm1ebe0qu6mn07m8f19919",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-09",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-09-morgen-vielleicht-aergern-sie-mich-morgen-wieder",
    "slug": "vielleicht-aergern-sie-mich-morgen-wieder",
    "titel": "Vielleicht ärgern sie mich morgen wieder.",
