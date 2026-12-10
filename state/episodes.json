@@ -2,6 +2,65 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-10",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-10-morgen-ich-sag-lieber-wir-haben-nix-auf",
+   "slug": "ich-sag-lieber-wir-haben-nix-auf",
+   "titel": "Ich sag lieber, wir haben nix auf.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 13",
+   "thema": "Hanna sagt am Küchentisch „nix auf“, obwohl das Heft im Rucksack liegt („Ich weiß nicht, wie das geht“). Mama zerlegt die Hausübung: Lesen, Abschreiben, Malrechnungen kann sie, nur bei Geteilt mit Rest hängt sie – eine von vier. Unter der Rechnung liegt die Schublade „fragen“ mit dem Streit vom letzten Dienstag (lautes Wort, Tränen, Tür zu): Die Angst wohnt beim Fragen, „nix auf“ versteckt den Streit danach. Kleiner Schritt: neuer Satz „Drei kann ich. Bei einer brauch ich dich.“, Mama hört zuerst zu.",
+   "reihe": "Angst vor dem Hausübungs-Streit (allein nicht schaffen, Hilfe brauchen)",
+   "angst": "Angst vor dem Hausübungs-Streit (allein nicht schaffen, Hilfe brauchen)",
+   "zeile": 13,
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich weiß nicht, wie das geht – also sag ich lieber, wir haben nix auf.",
+   "kind": "Hanna, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn du „nix auf“ auch schon gehört hast.",
+   "hooks": {
+    "a": "„Ich sag lieber, wir haben nix auf.“"
+   },
+   "dauer": {
+    "a": 93.1
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/i50DHdgeI83FLudvsBfy",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf am 10.12. (4:44 Wiener Zeit): Videos 1–4 von 7 (Rang 6). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-10 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-12 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/cCwM3sT6PW.mp4",
+    "antwort": [
+     {
+      "postId": "cmxh1dc810h9loj08wa60ensk",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxh1dc8d0h9moj08vtovbp2m",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxh1dc8l0h9noj086n7ihm5n",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxh1dc9c0h9ooj08oe145u6o",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-09",
    "slot": "abend",
    "ordner": "episodes/2026-12-09-abend-ich-soll-mich-nicht-so-anstellen",

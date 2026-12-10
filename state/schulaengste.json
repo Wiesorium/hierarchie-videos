@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-09 19:44",
+  "eingelesen": "2026-12-10 04:44",
   "statusspalte": "O"
  },
  "winkel": [
@@ -443,16 +443,18 @@
   },
   {
    "angst": "Angst vor dem Hausübungs-Streit (allein nicht schaffen, Hilfe brauchen)",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Hanna, neun, 3. Klasse Volksschule; Papa Thomas (kommt um sechs heim, hilft meist bei der Hausübung; kurze braune Haare, Brille, ockerfarbener Pulli), Mama Karin (blonder Dutt, fliederfarbener Pulli; nachmittags zu Hause), kleiner Bruder Jonas (5); Klassenlehrerin Frau Moser (dunkler Pferdeschwanz, senfgelbe Strickjacke); Banknachbarin Lea (roter Pferdeschwanz, gelbes Shirt); Max aus der Klasse (kurze braune Haare, babyblaues Shirt); Hanna: lange schwarze Haare, türkises Shirt, dunkelblaue Hose, liebt Pferde und liest ein Pferdebuch; Stolperstelle: Geteilt mit Rest; Orte: Küchentisch mit Fenster, Hannas Bett, Garderobe/Klassenzimmer mit Tafel, Lehrerpult",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich weiß nicht, wie das geht – also sag ich lieber, wir haben nix auf.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-10-morgen-ich-sag-lieber-wir-haben-nix-auf",
+     "titel": "Ich sag lieber, wir haben nix auf.",
+     "online": "2026-12-12 16:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-10"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",
