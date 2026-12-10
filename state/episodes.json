@@ -3,6 +3,65 @@
  "videos": [
   {
    "datum": "2026-12-10",
+   "slot": "abend",
+   "ordner": "episodes/2026-12-10-abend-ich-kann-mir-das-einfach-nicht-merken",
+   "slug": "ich-kann-mir-das-einfach-nicht-merken",
+   "titel": "Ich kann mir das einfach nicht merken.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 10",
+   "thema": "Simon (11) hat die Bio-Seite über die Wirbeltiere fünfmal gelesen – nichts bleibt. Nicht sein Kopf hängt: Unter den neuen Wörtern liegt noch nichts (unterste Schrank-Reihe leer); fünfmal lesen heißt fünfmal oben bleiben. Mama fragt nicht „Kannst du’s?“, sondern „Was davon gibt’s bei Opa?“ – jedes Tier aus Opas Garten bekommt eine Schublade (Kaulquappen → Lurche, Eidechse → Kriechtiere, Fledermaus → Säugetiere, Amsel → Vögel). Ehrlich: Bei den Fischen hakt’s noch – aber Opa hat ja Goldfische.",
+   "reihe": "Angst, sich den Stoff nicht merken zu können",
+   "angst": "Angst, sich den Stoff nicht merken zu können",
+   "zeile": 10,
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich kann mir das einfach nicht merken.",
+   "kind": "Simon, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn du „Kann ich mir nicht merken“ von zu Hause kennst.",
+   "hooks": {
+    "a": "„Kann mir das einfach nicht merken.“"
+   },
+   "dauer": {
+    "a": 90.2
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/IU2xsYnj5xF3ZlkDYmgg",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf 10.12.2026 (19:44 Wiener Zeit): Videos 1–4 von 7 (Rang 7). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-10 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-21 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/EyozEqUS1G.mp4",
+    "antwort": [
+     {
+      "postId": "cmxhxi5rd09okqr07rvcgepe0",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxhxi5s009olqr0751jfjfw6",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxhxi5sg09omqr07z7i84m4u",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxhxi5t009onqr07n35qbveh",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-10",
    "slot": "morgen",
    "ordner": "episodes/2026-12-10-morgen-wenn-ich-frag-wird-papa-ungeduldig",
    "slug": "wenn-ich-frag-wird-papa-ungeduldig",

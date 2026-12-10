@@ -1,0 +1,38 @@
+{
+ "mainDur": 86.72,
+ "hits": [
+  6.4,
+  26.2,
+  30.68,
+  44.16,
+  63.36,
+  66.8,
+  74.4,
+  77.52
+ ],
+ "scenes": 6,
+ "closing": 79.584,
+ "cta": 83.05,
+ "variants": {
+  "a": {
+   "offset": 2.1,
+   "hookSpeech": [
+    0.04,
+    2.05
+   ],
+   "gap": 0.13
+  }
+ },
+ "contactSheet": "/home/claude/hierarchie-videos/episodes/2026-12-10-abend-ich-kann-mir-das-einfach-nicht-merken/qa/contact-a.png",
+ "outputs": {
+  "a": {
+   "file": "/home/claude/hierarchie-videos/episodes/2026-12-10-abend-ich-kann-mir-das-einfach-nicht-merken/out/ich-kann-mir-das-einfach-nicht-merken-hook-a.mp4",
+   "duration": 90.23,
+   "lufs": -14.0,
+   "streams": [
+    "video",
+    "audio"
+   ]
+  }
+ }
+}

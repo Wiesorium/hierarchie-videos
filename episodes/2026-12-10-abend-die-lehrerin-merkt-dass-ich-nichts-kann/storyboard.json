@@ -1,0 +1,848 @@
+{
+ "slug": "die-lehrerin-merkt-dass-ich-nichts-kann",
+ "title": "Die Lehrerin merkt, dass ich nichts kann.",
+ "cta": "kommentieren",
+ "hero": "simon0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Lehrerin merkt, dass ich nichts kann.“",
+   "card": [
+    "Stundenwiederholung.",
+    "*Simon ist dran.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Simon ist elf. Drei von fünf Wirbeltier-Klassen weiß er. Dann ist Stille. Frau Leitner schreibt etwas auf. Aber nicht das, was Simon glaubt.",
+  "block1": "Frau Leitner merkt nicht, dass Simon nichts kann. Sie merkt, wo es hängt. Schau dir das als Schrank an. Ganz oben steht bei Simon: nichts. Darunter fünf Schubladen. Fische, Vögel, Säugetiere: gewusst. Lurche und Kriechtiere: leer. Drei von fünf ist nicht nichts. Und in ihr Heft schreibt Frau Leitner genau die zwei leeren.",
+  "rehook1": "Weißt du, wie ich das nenne? Eine Landkarte.",
+  "block2": "Simon liest daraus: nichts. Frau Leitner liest daraus: Hier geht's weiter. Eine Landkarte sagt nicht, wie schlecht du bist. Sie zeigt den nächsten Weg. Nach der Stunde holt sie Simon zu sich.",
+  "rehook2": "Genau hier machen es die meisten falsch. Sie sagen gar nichts mehr.",
+  "block3": "Simon sagt etwas: „Drei weiß ich. Bei Lurchen und Kriechtieren häng ich.“ Frau Leitner nickt. „Lurche leben im Wasser und an Land. Wie ein Frosch.“ Simon denkt an Opas Teich. An die Kaulquappen. Die Lurche haben jetzt einen Platz. Die Kriechtiere kommen morgen.",
+  "closing": "Welchen Satz kann dein Kind sagen, wenn es hängt?",
+  "cta": "Schreib mir euren Satz in die Kommentare."
+ },
+ "question": [
+  "Welchen Satz kann dein Kind",
+  "sagen, wenn es hängt?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Welchen Satz sagt",
+   "dein Kind, wenn es hängt?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 400,
+     "y": 700,
+     "w": 520,
+     "h": 210,
+     "text": [
+      "Wirbeltiere:",
+      "fünf Klassen?"
+     ],
+     "size": 52,
+     "out": "Schau dir das"
+    },
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 850,
+     "w": 300,
+     "h": 110,
+     "color": "#C9A27A",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "notiz0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 850,
+     "y": 1352,
+     "w": 150,
+     "h": 46,
+     "text": [
+      "Notizen"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "stift0",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 900,
+     "y": 1325,
+     "size": 50,
+     "z": 3.9,
+     "in": "always",
+     "out": "Schau dir das",
+     "moves": [
+      {
+       "at": "Frau Leitner schreibt",
+       "x": 870,
+       "y": 1330,
+       "dur": 0.3
+      },
+      {
+       "at": "Frau Leitner schreibt+0.3",
+       "x": 905,
+       "y": 1322,
+       "dur": 0.3
+      },
+      {
+       "at": "Frau Leitner schreibt+0.6",
+       "x": 875,
+       "y": 1332,
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "simon0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#3F8A8C",
+     "pants": "#7A6A58",
+     "x": 300,
+     "look": "right",
+     "mood": "scared",
+     "keep": true,
+     "out": "end",
+     "hop": "Die Lurche haben",
+     "moods": [
+      {
+       "at": "Simon ist elf",
+       "mood": "worried"
+      },
+      {
+       "at": "Dann ist Stille",
+       "mood": "sad"
+      },
+      {
+       "at": "Frau Leitner merkt nicht",
+       "mood": "open"
+      },
+      {
+       "at": "gewusst",
+       "mood": "smile"
+      },
+      {
+       "at": "Lurche und Kriechtiere",
+       "mood": "worried"
+      },
+      {
+       "at": "ist nicht nichts",
+       "mood": "wow"
+      },
+      {
+       "at": "Eine Landkarte",
+       "mood": "open"
+      },
+      {
+       "at": "Nach der Stunde",
+       "mood": "neutral"
+      },
+      {
+       "at": "Simon sagt etwas",
+       "mood": "open"
+      },
+      {
+       "at": "Simon denkt an",
+       "mood": "happy"
+      },
+      {
+       "at": "Die Lurche haben",
+       "mood": "grin"
+      },
+      {
+       "at": "Die Kriechtiere kommen",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Dann ist Stille",
+       "kind": "shrug",
+       "dur": 1.0
+      },
+      {
+       "at": "Simon sagt etwas",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "Simon denkt an",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Die Lurche haben",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "moves": [
+      {
+       "at": "Nach der Stunde",
+       "x": 610,
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "@-2.1",
+       "@-0.2"
+      ],
+      [
+       "end:Simon ist elf+0.3",
+       "end:weiß er"
+      ],
+      [
+       "Simon sagt etwas+0.4",
+       "end:häng ich"
+      ]
+     ]
+    },
+    {
+     "id": "leitner0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "long",
+     "hairColor": "blond",
+     "glasses": false,
+     "skin": "light",
+     "shirt": "#3E9C7E",
+     "pants": "#5B5F7A",
+     "x": 880,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Sie merkt wo",
+       "mood": "smile"
+      },
+      {
+       "at": "Nach der Stunde",
+       "mood": "smile"
+      },
+      {
+       "at": "Frau Leitner nickt",
+       "mood": "happy"
+      },
+      {
+       "at": "Die Lurche haben",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Nach der Stunde",
+       "kind": "wave",
+       "dur": 1.0
+      },
+      {
+       "at": "Frau Leitner nickt",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Lurche leben",
+       "end:Frosch"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 150,
+     "y": 1060,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Sie merkt wo"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 288,
+     "y": 1300,
+     "size": 46,
+     "beat": true,
+     "bpm": 132,
+     "in": "always",
+     "out": "Frau Leitner merkt nicht"
+    },
+    {
+     "id": "th_hook",
+     "type": "thought",
+     "from": "simon0",
+     "text": "Die Lehrerin merkt, dass ich *nichts* kann.",
+     "x": 400,
+     "y": 1000,
+     "maxW": 300,
+     "size": 34,
+     "in": "always",
+     "out": "Simon ist elf"
+    },
+    {
+     "id": "t_simon",
+     "type": "tag",
+     "text": "Simon, elf · *Stundenwiederholung*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Simon ist elf",
+     "out": "end:Simon ist elf+0.3"
+    },
+    {
+     "id": "b_drei",
+     "type": "bubble",
+     "from": "simon0",
+     "text": "Fische, Vögel, Säugetiere …",
+     "x": 470,
+     "y": 1010,
+     "maxW": 300,
+     "size": 36,
+     "in": "end:Simon ist elf+0.3",
+     "out": "Dann ist Stille"
+    },
+    {
+     "id": "t_drei",
+     "type": "tag",
+     "text": "*drei* von fünf",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "end:Simon ist elf+0.3",
+     "out": "Dann ist Stille"
+    },
+    {
+     "id": "t_stille",
+     "type": "tag",
+     "text": "Dann: *Stille*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dann ist Stille",
+     "out": "Frau Leitner schreibt"
+    },
+    {
+     "id": "t_schreibt",
+     "type": "tag",
+     "text": "Frau Leitner *schreibt* etwas auf.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Frau Leitner schreibt",
+     "out": "Aber nicht das"
+    },
+    {
+     "id": "t_aber",
+     "type": "tag",
+     "text": "Aber nicht das, was Simon *glaubt*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Aber nicht das",
+     "out": "Frau Leitner merkt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Frau Leitner merkt nicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_merktnicht",
+     "type": "tag",
+     "text": "Sie merkt *nicht*: „Simon kann nichts.“",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Frau Leitner merkt nicht",
+     "out": "Sie merkt wo"
+    },
+    {
+     "id": "t_wo",
+     "type": "tag",
+     "text": "Sie merkt, *wo es hängt*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Sie merkt wo",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 100,
+     "legs": 0,
+     "ground": 764,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "fi",
+       "vo",
+       "sa",
+       "lu",
+       "kr"
+      ]
+     ],
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end",
+     "drawers": {
+      "oben": {
+       "label": "nichts",
+       "color": "kids",
+       "size": 50,
+       "in": "Ganz oben steht",
+       "states": [
+        {
+         "at": "Ganz oben steht",
+         "state": "heavy+red"
+        },
+        {
+         "at": "ist nicht nichts",
+         "state": "shake"
+        },
+        {
+         "at": "ist nicht nichts+0.8",
+         "state": "dim"
+        }
+       ]
+      },
+      "fi": {
+       "label": "Fische",
+       "color": "ice",
+       "size": 30,
+       "in": "Fische",
+       "states": [
+        {
+         "at": "gewusst",
+         "state": "check"
+        }
+       ]
+      },
+      "vo": {
+       "label": "Vögel",
+       "color": "baby",
+       "size": 30,
+       "in": "Vögel",
+       "states": [
+        {
+         "at": "gewusst",
+         "state": "check"
+        }
+       ]
+      },
+      "sa": {
+       "label": "Säugetiere",
+       "color": "kids",
+       "size": 30,
+       "in": "Säugetiere",
+       "states": [
+        {
+         "at": "gewusst",
+         "state": "check"
+        }
+       ]
+      },
+      "lu": {
+       "label": "Lurche",
+       "emptyLabel": "Lurche",
+       "color": "fresh",
+       "size": 30,
+       "in": "Lurche und Kriechtiere",
+       "states": [
+        {
+         "at": "Lurche und Kriechtiere",
+         "state": "empty"
+        },
+        {
+         "at": "Sie zeigt den",
+         "state": "empty"
+        },
+        {
+         "at": "Die Lurche haben",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "kr": {
+       "label": "Kriechtiere",
+       "emptyLabel": "Kriechtiere",
+       "color": "food",
+       "size": 28,
+       "in": "Lurche und Kriechtiere",
+       "states": [
+        {
+         "at": "Lurche und Kriechtiere",
+         "state": "empty"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben steht"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz oben bei Simon: *nichts*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ganz oben steht",
+     "out": "Darunter fünf"
+    },
+    {
+     "id": "t_fuenf",
+     "type": "tag",
+     "text": "darunter: *fünf Schubladen*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Darunter fünf",
+     "out": "gewusst"
+    },
+    {
+     "id": "t_gewusst",
+     "type": "tag",
+     "text": "drei: *gewusst*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "gewusst",
+     "out": "Lurche und Kriechtiere"
+    },
+    {
+     "id": "t_leer",
+     "type": "tag",
+     "text": "zwei: *leer*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Lurche und Kriechtiere",
+     "out": "ist nicht nichts"
+    },
+    {
+     "id": "st_nichtnichts",
+     "type": "stamp",
+     "text": "nicht nichts",
+     "x": 540,
+     "y": 960,
+     "rot": -0.06,
+     "size": 60,
+     "in": "ist nicht nichts",
+     "out": "in ihr Heft"
+    },
+    {
+     "id": "heft_gross",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 760,
+     "y": 848,
+     "w": 340,
+     "h": 130,
+     "text": [
+      "Simon:",
+      "*Lurche, Kriechtiere*"
+     ],
+     "size": 30,
+     "enter": "pop",
+     "in": "in ihr Heft",
+     "out": "Genau hier"
+    },
+    {
+     "id": "t_heft",
+     "type": "tag",
+     "text": "ins Heft: *genau die zwei leeren*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "in ihr Heft",
+     "out": "Weißt du wie"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_nenne",
+     "type": "tag",
+     "text": "Weißt du, wie ich das *nenne*?",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Weißt du wie",
+     "out": "Eine Landkarte"
+    },
+    {
+     "id": "st_karte",
+     "type": "stamp",
+     "text": "Landkarte",
+     "x": 540,
+     "y": 960,
+     "rot": -0.06,
+     "size": 64,
+     "in": "Eine Landkarte",
+     "out": "Simon liest daraus"
+    }
+   ]
+  },
+  {
+   "at": "Simon liest daraus",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_sliest",
+     "type": "tag",
+     "text": "Simon liest: *nichts*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Simon liest daraus",
+     "out": "Frau Leitner liest"
+    },
+    {
+     "id": "t_fliest",
+     "type": "tag",
+     "text": "Frau Leitner liest: *Hier geht’s weiter.*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Frau Leitner liest",
+     "out": "Landkarte sagt"
+    },
+    {
+     "id": "t_schlecht",
+     "type": "tag",
+     "text": "nicht, wie *schlecht* du bist",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Landkarte sagt",
+     "out": "Sie zeigt den"
+    },
+    {
+     "id": "t_weg",
+     "type": "tag",
+     "text": "sondern den *nächsten Weg*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Sie zeigt den",
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "pfeil",
+     "type": "link",
+     "from": {
+      "x": 700,
+      "y": 790
+     },
+     "to": "lu",
+     "style": "arrow",
+     "in": "Sie zeigt den",
+     "out": "Genau hier"
+    },
+    {
+     "id": "t_stunde",
+     "type": "tag",
+     "text": "nach der Stunde: *zu ihr ans Pult*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Nach der Stunde",
+     "out": "Genau hier"
+    }
+   ]
+  },
+  {
+   "at": "Genau hier",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_falsch",
+     "type": "tag",
+     "text": "Genau hier machen es *die meisten falsch*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Genau hier",
+     "out": "Sie sagen gar"
+    },
+    {
+     "id": "t_schweigen",
+     "type": "tag",
+     "text": "Sie sagen *gar nichts* mehr.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Sie sagen gar",
+     "out": "Simon sagt etwas"
+    }
+   ]
+  },
+  {
+   "at": "Simon sagt etwas",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "b_satz",
+     "type": "bubble",
+     "from": "simon0",
+     "text": "*Drei* weiß ich. Bei Lurchen und Kriechtieren *häng* ich.",
+     "x": 400,
+     "y": 1010,
+     "maxW": 340,
+     "size": 32,
+     "in": "Simon sagt etwas",
+     "out": "Lurche leben"
+    },
+    {
+     "id": "b_frosch",
+     "type": "bubble",
+     "from": "leitner0",
+     "text": "Lurche leben im Wasser *und* an Land. Wie ein *Frosch*.",
+     "x": 720,
+     "y": 880,
+     "maxW": 330,
+     "size": 32,
+     "in": "Lurche leben",
+     "out": "Simon denkt an"
+    },
+    {
+     "id": "th_teich",
+     "type": "thought",
+     "from": "simon0",
+     "text": "Opas Teich: *Kaulquappen*!",
+     "x": 400,
+     "y": 1010,
+     "maxW": 300,
+     "size": 36,
+     "in": "Simon denkt an",
+     "out": "Die Lurche haben"
+    },
+    {
+     "id": "t_platz",
+     "type": "tag",
+     "text": "Die Lurche haben *einen Platz*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Die Lurche haben",
+     "out": "Die Kriechtiere kommen"
+    },
+    {
+     "id": "t_morgen",
+     "type": "tag",
+     "text": "Kriechtiere: *kommen morgen*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Die Kriechtiere kommen",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dann ist Stille",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Sie merkt wo",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "gewusst",
+   "x": 359,
+   "y": 686
+  },
+  {
+   "at": "ist nicht nichts",
+   "x": 540,
+   "y": 570
+  },
+  {
+   "at": "Eine Landkarte",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "Sie zeigt den",
+   "x": 721,
+   "y": 686
+  },
+  {
+   "at": "Wie ein Frosch",
+   "x": 720,
+   "y": 880
+  },
+  {
+   "at": "Die Lurche haben",
+   "x": 721,
+   "y": 686
+  }
+ ]
+}

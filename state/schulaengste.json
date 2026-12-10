@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-10 08:59",
+  "eingelesen": "2026-12-10 19:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -528,16 +528,18 @@
   },
   {
    "angst": "Angst, sich den Stoff nicht merken zu können",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Simon, elf, 1. Klasse Gymnasium; Mama Verena (blonder Pferdeschwanz, salbeigrüner Pulli), Papa Christoph (kurze dunkle Haare, weinroter Pulli), kleine Schwester Ida (6); Opa Walter (graue Haare, Brille, ockerfarbene Weste) mit Garten: Teich mit Goldfischen und Kaulquappen, Eidechse auf der Mauer, Fledermaus im Schuppen, Amsel am Futterhaus; Biologielehrerin Frau Leitner (lange blonde Haare, smaragdgrüne Strickjacke); Banknachbar Emil (schwarze Stachelhaare, gelbes Shirt); Max aus der Klasse (kurze braune Haare, korallrotes Shirt; war im Sommer am Meer); Simon: rote kurze Haare, Brille, petrolblaues Shirt, braune Hose; Stoff der Reihe: Biologie, die fünf Wirbeltier-Klassen (Fische, Lurche, Kriechtiere, Vögel, Säugetiere), Test am Freitag; Orte: Simons Schreibtisch mit Abendfenster, Biologie-Klasse mit Tafel, Opas Garten mit Teich",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich kann mir das einfach nicht merken.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-10-abend-ich-kann-mir-das-einfach-nicht-merken",
+     "titel": "Ich kann mir das einfach nicht merken.",
+     "online": "2026-12-21 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-10"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

@@ -1,0 +1,38 @@
+{
+ "mainDur": 80.24,
+ "hits": [
+  11.2,
+  15.97,
+  26.08,
+  31.88,
+  45.44,
+  48.4,
+  63.2,
+  66.76
+ ],
+ "scenes": 6,
+ "closing": 68.96,
+ "cta": 73.77,
+ "variants": {
+  "a": {
+   "offset": 1.7666666666666666,
+   "hookSpeech": [
+    0.1,
+    1.74
+   ],
+   "gap": 0.107
+  }
+ },
+ "contactSheet": "/home/claude/hierarchie-videos/episodes/2026-12-10-abend-max-merkt-sich-alles-beim-ersten-mal/qa/contact-a.png",
+ "outputs": {
+  "a": {
+   "file": "/home/claude/hierarchie-videos/episodes/2026-12-10-abend-max-merkt-sich-alles-beim-ersten-mal/out/max-merkt-sich-alles-beim-ersten-mal-hook-a.mp4",
+   "duration": 83.43,
+   "lufs": -14.0,
+   "streams": [
+    "video",
+    "audio"
+   ]
+  }
+ }
+}

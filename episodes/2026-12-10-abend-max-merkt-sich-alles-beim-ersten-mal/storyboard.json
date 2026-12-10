@@ -1,0 +1,829 @@
+{
+ "slug": "max-merkt-sich-alles-beim-ersten-mal",
+ "title": "Max merkt sich alles beim ersten Mal.",
+ "cta": "teaser",
+ "hero": "simon0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 260,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max merkt sich alles.“",
+   "card": [
+    "Der Wal?",
+    "*Max weiß es sofort.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Beim ersten Mal. Simon ist elf. Er hat gestern länger gelernt als Max. Trotzdem: Frau Leitner fragt „Ist der Wal ein Fisch?“, und Max sagt sofort: „Nein, ein Säugetier.“",
+  "block1": "Max merkt sich nicht schneller. Er hört es nur nicht zum ersten Mal. Schau dir das als Knoten an. Oben steht bei beiden dasselbe Wort: Säugetiere. Bei Simon hängt darunter nichts. Bei Max hängt darunter ein Sommer. Max war am Meer, auf einem Boot. Neben dem Boot ist ein Delfin aufgetaucht. Um Luft zu holen.",
+  "rehook1": "Und jetzt vergleich das mal damit.",
+  "block2": "Simon sieht nur Max' schnelle Antwort. Den Sommer darunter sieht er nicht. Also vergleicht er sein leeres Unten mit Max' vollem Oben. Da kann er nur verlieren. Für Max war die Stunde gestern schon das zweite Mal.",
+  "rehook2": "Darüber redet kaum jemand.",
+  "block3": "In der Pause fragt Simon: „Woher weißt du das?“ Max erzählt. Vom Boot, vom Schnaufen, vom nassen Rücken. Jetzt hängt auch bei Simon etwas unter dem Wort: der Delfin von Max. Ein Unten kann man sich ausleihen. Man muss nur fragen.",
+  "closing": "Wen könnte dein Kind fragen: Woher weißt du das?",
+  "cta": "Im nächsten Teil: was passiert, wenn bei der Wiederholung alle aufzeigen. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Wen könnte dein Kind fragen:",
+  "Woher weißt du das?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Bei der Wiederholung",
+   "zeigen alle auf"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 600,
+     "y": 700,
+     "w": 520,
+     "h": 210,
+     "text": [
+      "Der Wal:",
+      "ein Fisch?"
+     ],
+     "size": 56,
+     "out": "Max merkt sich nicht"
+    },
+    {
+     "id": "bank_s",
+     "type": "prop",
+     "kind": "desk",
+     "x": 260,
+     "w": 260,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft_s",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 260,
+     "y": 1374,
+     "w": 120,
+     "h": 40,
+     "text": [
+      "Bio"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bank_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 590,
+     "w": 220,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "simon0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#3F8A8C",
+     "pants": "#7A6A58",
+     "x": 260,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "hop": "Woher weißt",
+     "moods": [
+      {
+       "at": "Simon ist elf",
+       "mood": "sad"
+      },
+      {
+       "at": "und Max sagt",
+       "mood": "worried"
+      },
+      {
+       "at": "Max merkt sich nicht",
+       "mood": "open"
+      },
+      {
+       "at": "Bei Simon hängt",
+       "mood": "sad"
+      },
+      {
+       "at": "Bei Max hängt",
+       "mood": "open"
+      },
+      {
+       "at": "Um Luft",
+       "mood": "wow"
+      },
+      {
+       "at": "Simon sieht nur",
+       "mood": "neutral"
+      },
+      {
+       "at": "Da kann er nur",
+       "mood": "sad"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "open"
+      },
+      {
+       "at": "Max erzählt",
+       "mood": "smile"
+      },
+      {
+       "at": "Jetzt hängt auch",
+       "mood": "happy"
+      },
+      {
+       "at": "Man muss nur",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er hat gestern",
+       "kind": "shrug",
+       "dur": 1.0
+      },
+      {
+       "at": "Woher weißt",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "Jetzt hängt auch",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Woher weißt",
+       "end:weißt du das"
+      ]
+     ]
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E8826E",
+     "pants": "#4F5E8C",
+     "x": 590,
+     "look": "right",
+     "mood": "happy",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Max merkt sich nicht",
+       "mood": "smile"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "open"
+      },
+      {
+       "at": "Max erzählt",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "@-1.4",
+       "kind": "raise",
+       "dur": 1.4
+      },
+      {
+       "at": "und Max sagt",
+       "kind": "raise",
+       "dur": 1.2
+      },
+      {
+       "at": "Max erzählt",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "und Max sagt+0.5",
+       "end:ein Säugetier"
+      ],
+      [
+       "Max erzählt",
+       "end:nassen Rücken"
+      ]
+     ]
+    },
+    {
+     "id": "leitner0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "long",
+     "hairColor": "blond",
+     "glasses": false,
+     "skin": "light",
+     "shirt": "#3E9C7E",
+     "pants": "#5B5F7A",
+     "x": 900,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "In der Pause",
+     "moods": [
+      {
+       "at": "und Max sagt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Frau Leitner fragt",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Frau Leitner fragt+0.4",
+       "end:ein Fisch"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 130,
+     "y": 1080,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "th_hook",
+     "type": "thought",
+     "from": "simon0",
+     "text": "Max merkt sich *alles*. Beim ersten Mal.",
+     "x": 360,
+     "y": 990,
+     "maxW": 300,
+     "size": 36,
+     "in": "always",
+     "out": "Simon ist elf"
+    },
+    {
+     "id": "t_simon",
+     "type": "tag",
+     "text": "Simon, elf, *1. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Simon ist elf",
+     "out": "Er hat gestern"
+    },
+    {
+     "id": "t_laenger",
+     "type": "tag",
+     "text": "gestern *länger* gelernt als Max",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Er hat gestern",
+     "out": "Trotzdem"
+    },
+    {
+     "id": "t_trotzdem",
+     "type": "tag",
+     "text": "Trotzdem …",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Trotzdem",
+     "out": "Max merkt sich nicht"
+    },
+    {
+     "id": "b_leitner",
+     "type": "bubble",
+     "from": "leitner0",
+     "text": "Ist der Wal ein *Fisch*?",
+     "x": 800,
+     "y": 900,
+     "maxW": 290,
+     "size": 40,
+     "in": "Frau Leitner fragt",
+     "out": "Max merkt sich nicht"
+    },
+    {
+     "id": "b_max",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Nein, ein *Säugetier*.",
+     "x": 520,
+     "y": 1050,
+     "maxW": 280,
+     "size": 40,
+     "in": "und Max sagt",
+     "out": "Max merkt sich nicht"
+    }
+   ]
+  },
+  {
+   "at": "Max merkt sich nicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "Max merkt sich *nicht schneller*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Max merkt sich nicht",
+     "out": "Er hört es"
+    },
+    {
+     "id": "t_erstes",
+     "type": "tag",
+     "text": "Er hört es nur *nicht zum ersten Mal*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Er hört es",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "n_simon",
+     "type": "tag",
+     "text": "Simon",
+     "x": 290,
+     "y": 490,
+     "color": "plum",
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_max",
+     "type": "tag",
+     "text": "Max",
+     "x": 790,
+     "y": 490,
+     "color": "plum",
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "baum_s",
+     "type": "tree",
+     "x": 290,
+     "y": 560,
+     "w": 380,
+     "nodeW": 340,
+     "nodeH": 84,
+     "rowGap": 130,
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "s_top",
+        "label": "Säugetiere",
+        "color": "kids",
+        "in": "dasselbe Wort"
+       }
+      ],
+      [
+       {
+        "id": "s_unten",
+        "label": "Delfin von Max",
+        "emptyLabel": "?",
+        "color": "idea",
+        "in": "Bei Simon hängt",
+        "states": [
+         {
+          "at": "Bei Simon hängt",
+          "state": "empty"
+         },
+         {
+          "at": "der Delfin von Max",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "s_top",
+       "to": "s_unten",
+       "style": "dashed",
+       "in": "Bei Simon hängt"
+      }
+     ]
+    },
+    {
+     "id": "baum_m",
+     "type": "tree",
+     "x": 790,
+     "y": 560,
+     "w": 460,
+     "nodeW": 340,
+     "nodeH": 84,
+     "rowGap": 130,
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "m_top",
+        "label": "Säugetiere",
+        "color": "kids",
+        "in": "dasselbe Wort"
+       }
+      ],
+      [
+       {
+        "id": "m_sommer",
+        "label": "Sommer am Meer",
+        "color": "ice",
+        "in": "ein Sommer",
+        "states": [
+         {
+          "at": "Den Sommer darunter",
+          "state": "dim"
+         },
+         {
+          "at": "Max erzählt",
+          "state": "normal"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "m_boot",
+        "label": "Boot",
+        "color": "food",
+        "in": "auf einem Boot",
+        "states": [
+         {
+          "at": "Den Sommer darunter",
+          "state": "dim"
+         },
+         {
+          "at": "Max erzählt",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "m_delfin",
+        "label": "Delfin holt Luft",
+        "color": "fresh",
+        "in": "Delfin aufgetaucht",
+        "states": [
+         {
+          "at": "Um Luft",
+          "state": "glow"
+         },
+         {
+          "at": "Den Sommer darunter",
+          "state": "dim"
+         },
+         {
+          "at": "Max erzählt",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "m_top",
+       "to": "m_sommer",
+       "style": "gold",
+       "in": "ein Sommer"
+      },
+      {
+       "from": "m_sommer",
+       "to": "m_boot",
+       "style": "gold",
+       "in": "auf einem Boot"
+      },
+      {
+       "from": "m_sommer",
+       "to": "m_delfin",
+       "style": "gold",
+       "in": "Delfin aufgetaucht"
+      }
+     ]
+    },
+    {
+     "id": "t_knoten",
+     "type": "tag",
+     "text": "oben bei beiden: *Säugetiere*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Bei Simon hängt"
+    },
+    {
+     "id": "t_snichts",
+     "type": "tag",
+     "text": "bei Simon darunter: *nichts*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Bei Simon hängt",
+     "out": "Bei Max hängt"
+    },
+    {
+     "id": "t_msommer",
+     "type": "tag",
+     "text": "bei Max darunter: *ein Sommer*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Bei Max hängt",
+     "out": "Um Luft"
+    },
+    {
+     "id": "t_luft",
+     "type": "tag",
+     "text": "ein Delfin holt *Luft*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Um Luft",
+     "out": "Und jetzt vergleich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_vergleich",
+     "type": "tag",
+     "text": "Und jetzt *vergleich* das mal damit.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und jetzt vergleich",
+     "out": "Simon sieht nur"
+    }
+   ]
+  },
+  {
+   "at": "Simon sieht nur",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_sieht",
+     "type": "tag",
+     "text": "Simon sieht nur die *schnelle Antwort*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Simon sieht nur",
+     "out": "Den Sommer darunter"
+    },
+    {
+     "id": "t_unsichtbar",
+     "type": "tag",
+     "text": "den Sommer darunter: *unsichtbar*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Den Sommer darunter",
+     "out": "Also vergleicht"
+    },
+    {
+     "id": "l_vgl",
+     "type": "link",
+     "from": "s_unten",
+     "to": "m_top",
+     "style": "red",
+     "in": "Also vergleicht",
+     "out": "In der Pause",
+     "bend": -0.2
+    },
+    {
+     "id": "t_leervoll",
+     "type": "tag",
+     "text": "leeres Unten gegen *volles Oben*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Also vergleicht",
+     "out": "Da kann er nur"
+    },
+    {
+     "id": "t_verlieren",
+     "type": "tag",
+     "text": "Da kann er nur *verlieren*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Da kann er nur",
+     "out": "Für Max war"
+    },
+    {
+     "id": "st_zweite",
+     "type": "stamp",
+     "text": "das zweite Mal",
+     "x": 540,
+     "y": 960,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Für Max war",
+     "out": "Darüber redet"
+    }
+   ]
+  },
+  {
+   "at": "Darüber redet",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_kaum",
+     "type": "tag",
+     "text": "Darüber redet *kaum jemand*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Darüber redet",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_pause",
+     "type": "tag",
+     "text": "in der *Pause*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "In der Pause",
+     "out": "Woher weißt"
+    },
+    {
+     "id": "b_woher",
+     "type": "bubble",
+     "from": "simon0",
+     "text": "Woher *weißt* du das?",
+     "x": 360,
+     "y": 1030,
+     "maxW": 280,
+     "size": 40,
+     "in": "Woher weißt",
+     "out": "Max erzählt"
+    },
+    {
+     "id": "b_erzaehlt",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Vom Boot, vom *Schnaufen*, vom nassen Rücken …",
+     "x": 700,
+     "y": 1040,
+     "maxW": 320,
+     "size": 34,
+     "in": "Max erzählt",
+     "out": "Jetzt hängt auch"
+    },
+    {
+     "id": "l_leih",
+     "type": "link",
+     "from": "m_delfin",
+     "to": "s_unten",
+     "style": "gold",
+     "in": "Jetzt hängt auch",
+     "out": "end",
+     "bend": 0.25
+    },
+    {
+     "id": "t_auchsimon",
+     "type": "tag",
+     "text": "jetzt auch bei Simon: *der Delfin von Max*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Jetzt hängt auch",
+     "out": "Ein Unten kann"
+    },
+    {
+     "id": "st_leihen",
+     "type": "stamp",
+     "text": "ausleihen",
+     "x": 540,
+     "y": 960,
+     "rot": -0.06,
+     "size": 62,
+     "in": "Ein Unten kann",
+     "out": "Man muss nur"
+    },
+    {
+     "id": "t_fragen",
+     "type": "tag",
+     "text": "Man muss nur *fragen*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Man muss nur",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "ein Säugetier",
+   "x": 520,
+   "y": 1050
+  },
+  {
+   "at": "nicht zum ersten Mal",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "ein Sommer",
+   "x": 790,
+   "y": 732
+  },
+  {
+   "at": "Um Luft",
+   "x": 902,
+   "y": 862
+  },
+  {
+   "at": "Da kann er nur",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "das zweite Mal",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "der Delfin von Max",
+   "x": 290,
+   "y": 732
+  },
+  {
+   "at": "Man muss nur",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}

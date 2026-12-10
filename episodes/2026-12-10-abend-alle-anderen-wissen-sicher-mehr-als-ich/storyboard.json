@@ -1,0 +1,886 @@
+{
+ "slug": "alle-anderen-wissen-sicher-mehr-als-ich",
+ "title": "Alle anderen wissen sicher mehr als ich.",
+ "cta": "teilen",
+ "hero": "simon0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 190,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Alle anderen wissen sicher mehr.“",
+   "card": [
+    "Vor dem Test.",
+    "*Wer weiß es?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Mehr als ich, denkt Simon. Er ist elf. Wiederholung in Bio: Drei Hände gehen hoch. Seine nicht. Dabei weiß er die Antwort.",
+  "block1": "„Alle anderen“ sind in Wahrheit drei Hände. Mehr sieht Simon nicht. Schau dir das als Knoten an. Ganz oben: Alle wissen mehr. Darunter die Klasse: vierundzwanzig Kinder. Drei Hände oben. Einundzwanzig unten. Und unter den einundzwanzig sitzt Simon. Mit der Antwort im Kopf.",
+  "rehook1": "Mal ehrlich: Machst du das auch?",
+  "block2": "Ein paar Hände sehen und „alle“ denken. Simon flüstert Emil zu: „Fell und Milch.“ Emil schaut ihn groß an. „Echt? Wusst ich nicht.“ Einer von „alle anderen“ weiß weniger als Simon. Und er sitzt direkt neben ihm.",
+  "rehook2": "Und jetzt wird's spannend.",
+  "block3": "Frau Leitner fragt weiter. Diesmal zählt Simon zuerst: drei Hände von vierundzwanzig. Dann hebt er seine. Halb. „Säugetiere haben Fell und trinken Milch.“ Richtig. „Alle anderen“ ist kleiner geworden. Ganz weg ist es noch nicht.",
+  "closing": "Wen meint dein Kind, wenn es „alle anderen“ sagt?",
+  "cta": "Schick das jemandem, dessen Kind auch glaubt, alle anderen wissen mehr."
+ },
+ "question": [
+  "Wen meint dein Kind, wenn",
+  "es „alle anderen“ sagt?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an jemanden, dessen Kind",
+   "„alle anderen“ kennt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 560,
+     "y": 700,
+     "w": 560,
+     "h": 210,
+     "text": [
+      "Woran erkennt man",
+      "Säugetiere?"
+     ],
+     "size": 50,
+     "out": "Schau dir das"
+    },
+    {
+     "id": "bank1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 250,
+     "w": 340,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bank2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 640,
+     "w": 420,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 170,
+     "y": 1374,
+     "w": 110,
+     "h": 40,
+     "text": [
+      "Bio"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 330,
+     "y": 1374,
+     "w": 110,
+     "h": 40,
+     "text": [
+      "Bio"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "simon0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#3F8A8C",
+     "pants": "#7A6A58",
+     "x": 170,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "hop": "Richtig",
+     "moods": [
+      {
+       "at": "Er ist elf",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei weiß er",
+       "mood": "open"
+      },
+      {
+       "at": "Mehr sieht Simon",
+       "mood": "neutral"
+      },
+      {
+       "at": "sitzt Simon",
+       "mood": "smile"
+      },
+      {
+       "at": "Simon flüstert",
+       "mood": "open"
+      },
+      {
+       "at": "Einer von",
+       "mood": "wow"
+      },
+      {
+       "at": "Diesmal zählt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dann hebt er",
+       "mood": "smile"
+      },
+      {
+       "at": "Richtig",
+       "mood": "happy"
+      },
+      {
+       "at": "Ganz weg",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Seine nicht",
+       "kind": "shrug",
+       "dur": 1.0
+      },
+      {
+       "at": "Diesmal zählt",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Dann hebt er",
+       "kind": "raise",
+       "dur": 3.2
+      }
+     ],
+     "talk": [
+      [
+       "Simon flüstert Emil zu+0.5",
+       "end:Fell und Milch"
+      ],
+      [
+       "Halb+0.3",
+       "end:trinken Milch"
+      ]
+     ]
+    },
+    {
+     "id": "emil0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F2D16B",
+     "pants": "#4F5B7A",
+     "x": 330,
+     "look": "right",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Emil schaut",
+       "mood": "wow"
+      },
+      {
+       "at": "Echt",
+       "mood": "open"
+      },
+      {
+       "at": "Richtig",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Echt",
+       "end:Wusst ich nicht"
+      ]
+     ]
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E8826E",
+     "pants": "#4F5E8C",
+     "x": 510,
+     "look": "right",
+     "mood": "happy",
+     "keep": true,
+     "out": "end",
+     "gestures": [
+      {
+       "at": "@-1.6",
+       "kind": "raise",
+       "dur": 1.6
+      },
+      {
+       "at": "Hände gehen",
+       "kind": "raise",
+       "dur": 2.6
+      },
+      {
+       "at": "Diesmal zählt",
+       "kind": "raise",
+       "dur": 2.2
+      }
+     ]
+    },
+    {
+     "id": "kind1",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#C9B6E4",
+     "pants": "#5E6A8F",
+     "x": 640,
+     "look": "right",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "gestures": [
+      {
+       "at": "@-1.5",
+       "kind": "raise",
+       "dur": 1.5
+      },
+      {
+       "at": "Hände gehen+0.15",
+       "kind": "raise",
+       "dur": 2.4
+      },
+      {
+       "at": "Diesmal zählt+0.15",
+       "kind": "raise",
+       "dur": 2.0
+      }
+     ]
+    },
+    {
+     "id": "kind2",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9CC7E8",
+     "pants": "#5B5F7A",
+     "x": 770,
+     "look": "right",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "gestures": [
+      {
+       "at": "@-1.4",
+       "kind": "raise",
+       "dur": 1.4
+      },
+      {
+       "at": "Hände gehen+0.3",
+       "kind": "raise",
+       "dur": 2.2
+      },
+      {
+       "at": "Diesmal zählt+0.3",
+       "kind": "raise",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "id": "leitner0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "long",
+     "hairColor": "blond",
+     "glasses": false,
+     "skin": "light",
+     "shirt": "#3E9C7E",
+     "pants": "#5B5F7A",
+     "x": 945,
+     "scale": 0.92,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Richtig",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Frau Leitner fragt",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Richtig",
+       "kind": "raise",
+       "dur": 0.9
+      }
+     ],
+     "talk": [
+      [
+       "Richtig",
+       "end:Richtig"
+      ]
+     ]
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 160,
+     "y": 1310,
+     "size": 44,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei weiß er"
+    },
+    {
+     "id": "th_hook",
+     "type": "thought",
+     "from": "simon0",
+     "text": "*Alle* *anderen* wissen sicher mehr als ich.",
+     "x": 300,
+     "y": 1000,
+     "maxW": 300,
+     "size": 34,
+     "in": "always",
+     "out": "Er ist elf"
+    },
+    {
+     "id": "t_simon",
+     "type": "tag",
+     "text": "Simon, elf · *Wiederholung in Bio*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Er ist elf",
+     "out": "Hände gehen"
+    },
+    {
+     "id": "t_drei",
+     "type": "tag",
+     "text": "drei Hände *oben*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Hände gehen",
+     "out": "Seine nicht"
+    },
+    {
+     "id": "t_seine",
+     "type": "tag",
+     "text": "Seine *nicht*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Seine nicht",
+     "out": "Dabei weiß er"
+    },
+    {
+     "id": "t_antwort",
+     "type": "tag",
+     "text": "Dabei weiß er *die Antwort*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei weiß er",
+     "out": "sind in Wahrheit"
+    }
+   ]
+  },
+  {
+   "at": "sind in Wahrheit",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_wahrheit",
+     "type": "tag",
+     "text": "„Alle anderen“ = *drei Hände*",
+     "x": 540,
+     "y": 965,
+     "color": "rose",
+     "in": "sind in Wahrheit",
+     "out": "Mehr sieht Simon"
+    },
+    {
+     "id": "t_mehr",
+     "type": "tag",
+     "text": "Mehr sieht Simon *nicht*.",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "Mehr sieht Simon",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 480,
+     "w": 760,
+     "nodeW": 340,
+     "nodeH": 80,
+     "rowGap": 115,
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "a_top",
+        "label": "Alle wissen mehr",
+        "color": "kids",
+        "in": "Ganz oben",
+        "states": [
+         {
+          "at": "Ganz oben",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Einer von",
+          "state": "shake"
+         },
+         {
+          "at": "kleiner geworden",
+          "state": "dim"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "a_klasse",
+        "label": "24 Kinder",
+        "color": "people",
+        "in": "die Klasse"
+       }
+      ],
+      [
+       {
+        "id": "a_oben",
+        "label": "3 Hände oben",
+        "color": "idea",
+        "in": "Hände oben",
+        "states": [
+         {
+          "at": "Diesmal zählt",
+          "state": "glow"
+         },
+         {
+          "at": "Dann hebt er",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "a_unten",
+        "label": "21 unten",
+        "color": "ice",
+        "in": "unten Und unter"
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "a_top",
+       "to": "a_klasse",
+       "style": "line",
+       "in": "die Klasse"
+      },
+      {
+       "from": "a_klasse",
+       "to": "a_oben",
+       "style": "line",
+       "in": "Hände oben"
+      },
+      {
+       "from": "a_klasse",
+       "to": "a_unten",
+       "style": "line",
+       "in": "unten Und unter"
+      }
+     ]
+    },
+    {
+     "id": "n_simon",
+     "type": "node",
+     "x": 620,
+     "y": 870,
+     "w": 210,
+     "h": 76,
+     "label": "Simon",
+     "size": 34,
+     "color": "fresh",
+     "in": "sitzt Simon",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "sitzt Simon",
+       "state": "check"
+      },
+      {
+       "at": "Mit der Antwort",
+       "state": "glow+check"
+      },
+      {
+       "at": "Dann hebt er",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "n_emil",
+     "type": "node",
+     "x": 850,
+     "y": 870,
+     "w": 210,
+     "h": 76,
+     "label": "Emil",
+     "size": 34,
+     "color": "food",
+     "in": "Einer von",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Einer von",
+       "state": "question"
+      }
+     ]
+    },
+    {
+     "id": "l_simon",
+     "type": "link",
+     "from": "a_unten",
+     "to": "n_simon",
+     "style": "gold",
+     "in": "sitzt Simon",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_emil",
+     "type": "link",
+     "from": "a_unten",
+     "to": "n_emil",
+     "style": "line",
+     "in": "Einer von",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_knoten",
+     "type": "tag",
+     "text": "Schau dir das als *Knoten* an.",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben"
+    },
+    {
+     "id": "t_klasse",
+     "type": "tag",
+     "text": "darunter: *vierundzwanzig* Kinder",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "die Klasse",
+     "out": "Hände oben"
+    },
+    {
+     "id": "t_unter",
+     "type": "tag",
+     "text": "unter den einundzwanzig: *Simon*",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "unten Und unter",
+     "out": "Mit der Antwort"
+    },
+    {
+     "id": "t_kopf",
+     "type": "tag",
+     "text": "mit der Antwort *im Kopf*",
+     "x": 540,
+     "y": 965,
+     "color": "rose",
+     "in": "Mit der Antwort",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_ehrlich",
+     "type": "tag",
+     "text": "Mal ehrlich: *Machst du das auch?*",
+     "x": 540,
+     "y": 965,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "Ein paar Hände"
+    }
+   ]
+  },
+  {
+   "at": "Ein paar Hände",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_paar",
+     "type": "tag",
+     "text": "ein paar Hände → *„alle“*",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "Ein paar Hände",
+     "out": "Simon flüstert"
+    },
+    {
+     "id": "b_fluester",
+     "type": "bubble",
+     "from": "simon0",
+     "text": "*Fell* und *Milch*.",
+     "x": 250,
+     "y": 1050,
+     "maxW": 240,
+     "size": 38,
+     "in": "Simon flüstert",
+     "out": "Echt"
+    },
+    {
+     "id": "b_emil",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "*Echt?* Wusst ich nicht.",
+     "x": 430,
+     "y": 1050,
+     "maxW": 260,
+     "size": 38,
+     "in": "Echt",
+     "out": "Einer von"
+    },
+    {
+     "id": "t_weniger",
+     "type": "tag",
+     "text": "einer von „alle anderen“ weiß *weniger*",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "Einer von",
+     "out": "Und er sitzt"
+    },
+    {
+     "id": "t_neben",
+     "type": "tag",
+     "text": "und sitzt *direkt neben ihm*",
+     "x": 540,
+     "y": 965,
+     "color": "rose",
+     "in": "Und er sitzt",
+     "out": "Und jetzt wirds"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt wirds",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_spannend",
+     "type": "tag",
+     "text": "Und jetzt wird’s *spannend*.",
+     "x": 540,
+     "y": 965,
+     "color": "rose",
+     "in": "Und jetzt wirds",
+     "out": "Frau Leitner fragt"
+    }
+   ]
+  },
+  {
+   "at": "Frau Leitner fragt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_weiter",
+     "type": "tag",
+     "text": "Frau Leitner *fragt weiter*.",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "Frau Leitner fragt",
+     "out": "Diesmal zählt"
+    },
+    {
+     "id": "t_zaehlt",
+     "type": "tag",
+     "text": "erst zählen: *3 von 24*",
+     "x": 540,
+     "y": 965,
+     "color": "rose",
+     "in": "Diesmal zählt",
+     "out": "Dann hebt er"
+    },
+    {
+     "id": "t_halb",
+     "type": "tag",
+     "text": "Dann hebt er seine. *Halb.*",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "Dann hebt er",
+     "out": "Halb+0.3"
+    },
+    {
+     "id": "b_antwort",
+     "type": "bubble",
+     "from": "simon0",
+     "text": "Säugetiere haben *Fell* und trinken *Milch*.",
+     "x": 330,
+     "y": 1040,
+     "maxW": 330,
+     "size": 34,
+     "in": "Halb+0.3",
+     "out": "kleiner geworden"
+    },
+    {
+     "id": "c_richtig",
+     "type": "icon",
+     "kind": "check",
+     "x": 520,
+     "y": 1000,
+     "size": 70,
+     "in": "Richtig",
+     "out": "end"
+    },
+    {
+     "id": "t_kleiner",
+     "type": "tag",
+     "text": "„Alle anderen“ ist *kleiner* geworden.",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "kleiner geworden",
+     "out": "Ganz weg"
+    },
+    {
+     "id": "t_weg",
+     "type": "tag",
+     "text": "Ganz weg? *Noch nicht.*",
+     "x": 540,
+     "y": 965,
+     "color": "plum",
+     "in": "Ganz weg",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Hände gehen",
+   "x": 640,
+   "y": 1100
+  },
+  {
+   "at": "Dabei weiß er",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "sind in Wahrheit",
+   "x": 540,
+   "y": 965
+  },
+  {
+   "at": "Hände oben",
+   "x": 357,
+   "y": 750
+  },
+  {
+   "at": "sitzt Simon",
+   "x": 620,
+   "y": 870
+  },
+  {
+   "at": "Echt",
+   "x": 430,
+   "y": 1050
+  },
+  {
+   "at": "Dann hebt er",
+   "x": 170,
+   "y": 1100
+  },
+  {
+   "at": "kleiner geworden",
+   "x": 540,
+   "y": 520
+  }
+ ]
+}
