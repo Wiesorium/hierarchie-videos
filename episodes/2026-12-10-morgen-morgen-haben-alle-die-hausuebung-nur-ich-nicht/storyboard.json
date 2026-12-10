@@ -1,0 +1,922 @@
+{
+ "slug": "morgen-haben-alle-die-hausuebung-nur-ich-nicht",
+ "title": "Morgen haben alle die Hausübung, nur ich nicht.",
+ "cta": "teilen",
+ "hero": "hanna0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Morgen haben alle die Hausübung, nur ich nicht.“",
+   "card": [
+    "Halb neun, im Bett.",
+    "*Heft halb leer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Hanna ist neun. Mittwoch, halb neun, im Bett. Am Küchentisch gab's wieder Tränen. Die Hausübung ist nur halb fertig. Jetzt sieht sie die Klasse vor sich: zwanzig Hefte auf dem Stapel. Und ihres, halb leer. Bleib bis zum letzten Punkt. Der verändert am meisten.",
+  "block1": "Schau dir das als Schrank an. Ganz oben: Alle haben die Hausübung. Darunter, was Hanna von den anderen kennt: ein Heft auf dem Stapel. Mehr nicht. Von sich selbst kennt sie alles. Die Tränen, das Radieren, die Tür. Sie vergleicht ihren ganzen Abend mit den Heften der anderen.",
+  "rehook1": "Dabei fehlt eine Schublade. Darüber redet kaum jemand.",
+  "block2": "Unter jedem Heft liegt auch ein Abend. Am Morgen in der Garderobe fragt Lea: „Hast du Nummer vier?“ „Nur halb.“ „Ich auch. Bei uns hat's gestern gekracht.“ Und Max sagt: „Mein Papa hat's mir dreimal erklärt.“ Unter „alle“ liegen auf einmal Schubladen: halb, gekracht, dreimal erklärt.",
+  "rehook2": "Und jetzt wird's spannend.",
+  "block3": "Frau Moser sieht die vielen halben Hefte. Sie nimmt Nummer vier gleich noch einmal durch. Für alle. Und der letzte Punkt: Den Abend daheim sieht man in keinem Heft. Darum glaubt jedes Kind: nur ich. Ein Satz zu Lea, und Hanna ist nicht mehr allein.",
+  "closing": "Wem erzählt dein Kind, wie der Abend wirklich war?",
+  "cta": "Schick das jemandem, bei dem die Hausübung auch manchmal kracht."
+ },
+ "question": [
+  "Wem erzählt dein Kind,",
+  "wie der Abend wirklich war?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an jemanden, bei dem die",
+   "Hausübung manchmal kracht"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1010,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "Am Morgen in"
+    },
+    {
+     "id": "mond0",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 985,
+     "size": 46,
+     "keep": true,
+     "out": "Am Morgen in"
+    },
+    {
+     "id": "bett0",
+     "type": "prop",
+     "kind": "bed",
+     "x": 810,
+     "w": 420,
+     "h": 190,
+     "keep": true,
+     "out": "Am Morgen in"
+    },
+    {
+     "id": "hanna0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#7CC6C0",
+     "pants": "#7CC6C0",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "Am Morgen in",
+     "moods": [
+      {
+       "at": "Hanna ist neun",
+       "mood": "sad"
+      },
+      {
+       "at": "Jetzt sieht sie",
+       "mood": "worried"
+      },
+      {
+       "at": "Und ihres",
+       "mood": "scared"
+      },
+      {
+       "at": "Schau dir das als",
+       "mood": "neutral"
+      },
+      {
+       "at": "Sie vergleicht",
+       "mood": "sad"
+      },
+      {
+       "at": "Darüber redet",
+       "mood": "open"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Sie vergleicht",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "@-2.4",
+       "@-0.2"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 210,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 318,
+     "y": 1345,
+     "size": 46,
+     "beat": true,
+     "bpm": 124,
+     "in": "always",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "hanna0",
+     "text": "Morgen haben *alle* die Hausübung, nur ich nicht.",
+     "x": 520,
+     "y": 990,
+     "maxW": 340,
+     "size": 34,
+     "in": "always",
+     "out": "Hanna ist neun"
+    },
+    {
+     "id": "t_hanna",
+     "type": "tag",
+     "text": "Hanna, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Hanna ist neun",
+     "out": "Mittwoch"
+    },
+    {
+     "id": "t_zeit",
+     "type": "tag",
+     "text": "Mittwoch, *halb neun*, im Bett",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mittwoch",
+     "out": "Am Küchentisch"
+    },
+    {
+     "id": "t_traenen",
+     "type": "tag",
+     "text": "am Küchentisch: *wieder Tränen*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Am Küchentisch",
+     "out": "Die Hausübung ist"
+    },
+    {
+     "id": "t_halb",
+     "type": "tag",
+     "text": "Hausübung: *nur halb fertig*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Die Hausübung ist",
+     "out": "Jetzt sieht sie"
+    },
+    {
+     "id": "t_klasse",
+     "type": "tag",
+     "text": "Jetzt sieht sie *die Klasse*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Jetzt sieht sie",
+     "out": "Und ihres"
+    },
+    {
+     "id": "stapel1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 800,
+     "y": 790,
+     "w": 210,
+     "h": 36,
+     "z": 2.1,
+     "in": "Hefte auf dem Stapel",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "stapel2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 806,
+     "y": 752,
+     "w": 210,
+     "h": 36,
+     "z": 2.2,
+     "in": "Hefte auf dem Stapel+0.12",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "stapel3",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 796,
+     "y": 714,
+     "w": 210,
+     "h": 36,
+     "z": 2.3,
+     "in": "Hefte auf dem Stapel+0.24",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "stapel4",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 804,
+     "y": 676,
+     "w": 210,
+     "h": 36,
+     "z": 2.4,
+     "in": "Hefte auf dem Stapel+0.36",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "stapel5",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 800,
+     "y": 638,
+     "w": 210,
+     "h": 36,
+     "z": 2.5,
+     "in": "Hefte auf dem Stapel+0.48",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "heft_h",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 470,
+     "y": 740,
+     "w": 230,
+     "h": 150,
+     "text": [
+      "*halb* leer"
+     ],
+     "size": 36,
+     "in": "Und ihres",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "t_ihres",
+     "type": "tag",
+     "text": "Und ihres: *halb leer*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Und ihres",
+     "out": "Bleib bis zum"
+    },
+    {
+     "id": "t_bleib",
+     "type": "tag",
+     "text": "Bleib bis zum *letzten Punkt*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Bleib bis zum",
+     "out": "Schau dir das als"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 680,
+     "rowH": 100,
+     "legs": 0,
+     "ground": 880,
+     "rows": [
+      [
+       "alle"
+      ],
+      [
+       "a_heft",
+       "h_heft"
+      ],
+      [
+       "a_abend",
+       "h_abend"
+      ]
+     ],
+     "in": "Schau dir das als",
+     "keep": true,
+     "out": "Frau Moser sieht",
+     "drawers": {
+      "alle": {
+       "label": "Alle haben die Hausübung.",
+       "color": "kids",
+       "size": 34,
+       "in": "Ganz oben",
+       "states": [
+        {
+         "at": "Ganz oben",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Unter alle liegen",
+         "state": "normal"
+        }
+       ]
+      },
+      "a_heft": {
+       "label": "die anderen",
+       "sub": "Heft auf dem Stapel",
+       "color": "fresh",
+       "size": 30,
+       "in": "Heft auf dem Stapel"
+      },
+      "h_heft": {
+       "label": "Hanna",
+       "sub": "Heft halb leer",
+       "color": "kids",
+       "size": 30,
+       "in": "Von sich selbst"
+      },
+      "h_abend": {
+       "label": "Abend",
+       "sub": "Tränen, Radieren, Tür",
+       "color": "kids",
+       "size": 30,
+       "in": "Die Tränen das Radieren",
+       "states": [
+        {
+         "at": "Sie vergleicht",
+         "state": "red"
+        },
+        {
+         "at": "Unter jedem Heft",
+         "state": "normal"
+        }
+       ]
+      },
+      "a_abend": {
+       "label": "Abend",
+       "sub": "halb, gekracht, dreimal",
+       "emptyLabel": "?",
+       "color": "fresh",
+       "size": 30,
+       "in": "Dabei fehlt eine",
+       "states": [
+        {
+         "at": "Dabei fehlt eine",
+         "state": "empty"
+        },
+        {
+         "at": "Darüber redet",
+         "state": "empty+glow"
+        },
+        {
+         "at": "Unter alle liegen",
+         "state": "glow"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "l_vgl",
+     "type": "link",
+     "from": "h_abend",
+     "to": "a_heft",
+     "style": "red",
+     "in": "Sie vergleicht",
+     "out": "Dabei fehlt eine"
+    },
+    {
+     "id": "t_alle",
+     "type": "tag",
+     "text": "ganz oben: *Alle haben sie.*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben",
+     "out": "Darunter was Hanna"
+    },
+    {
+     "id": "t_andere",
+     "type": "tag",
+     "text": "von den anderen: *ein Heft*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter was Hanna",
+     "out": "Mehr nicht"
+    },
+    {
+     "id": "t_mehr",
+     "type": "tag",
+     "text": "*Mehr nicht.*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mehr nicht",
+     "out": "Von sich selbst"
+    },
+    {
+     "id": "t_selbst",
+     "type": "tag",
+     "text": "von sich selbst: *alles*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Von sich selbst",
+     "out": "Sie vergleicht"
+    },
+    {
+     "id": "t_vgl",
+     "type": "tag",
+     "text": "ganzer Abend *gegen* ein Heft",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sie vergleicht",
+     "out": "Dabei fehlt eine"
+    }
+   ]
+  },
+  {
+   "at": "Dabei fehlt eine",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_fehlt",
+     "type": "tag",
+     "text": "Dabei fehlt *eine Schublade*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Dabei fehlt eine",
+     "out": "Darüber redet"
+    },
+    {
+     "id": "st_kaum",
+     "type": "stamp",
+     "text": "Darüber redet kaum jemand.",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 50,
+     "in": "Darüber redet",
+     "out": "Unter jedem Heft"
+    }
+   ]
+  },
+  {
+   "at": "Unter jedem Heft",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_abend",
+     "type": "tag",
+     "text": "Unter jedem Heft liegt *ein Abend*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Unter jedem Heft",
+     "out": "Am Morgen in"
+    },
+    {
+     "id": "t_garderobe",
+     "type": "tag",
+     "text": "Garderobe, *am Morgen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Morgen in",
+     "out": "Hast du"
+    },
+    {
+     "id": "hanna1",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#7CC6C0",
+     "pants": "#4F5E8C",
+     "x": 280,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "in": "Am Morgen in",
+     "keep": true,
+     "out": "end",
+     "hop": "nicht mehr allein",
+     "moods": [
+      {
+       "at": "Nur halb",
+       "mood": "sad"
+      },
+      {
+       "at": "Ich auch",
+       "mood": "wow"
+      },
+      {
+       "at": "Mein Papa",
+       "mood": "smile"
+      },
+      {
+       "at": "Unter alle liegen",
+       "mood": "happy"
+      },
+      {
+       "at": "Frau Moser sieht",
+       "mood": "open"
+      },
+      {
+       "at": "Für alle",
+       "mood": "smile"
+      },
+      {
+       "at": "Darum glaubt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ein Satz zu Lea",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "nicht mehr allein",
+       "kind": "hug",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Nur halb",
+       "end:Nur halb"
+      ]
+     ]
+    },
+    {
+     "id": "lea0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F6D27A",
+     "pants": "#6B7FA8",
+     "x": 540,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "Am Morgen in",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ich auch",
+       "mood": "open"
+      },
+      {
+       "at": "Mein Papa",
+       "mood": "grin"
+      },
+      {
+       "at": "Ein Satz zu Lea",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "gekracht",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "nicht mehr allein",
+       "kind": "hug",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Hast du",
+       "Nur halb-0.15"
+      ],
+      [
+       "Ich auch",
+       "Und Max sagt-0.2"
+      ]
+     ]
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#A9C8E8",
+     "pants": "#4E5A70",
+     "x": 830,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "Und Max sagt",
+     "out": "Frau Moser sieht",
+     "talk": [
+      [
+       "Mein Papa",
+       "Unter alle liegen-0.2"
+      ]
+     ]
+    },
+    {
+     "id": "b_lea1",
+     "type": "bubble",
+     "from": "lea0",
+     "text": "Hast du *Nummer vier*?",
+     "x": 620,
+     "y": 990,
+     "maxW": 300,
+     "size": 40,
+     "in": "Hast du",
+     "out": "Nur halb"
+    },
+    {
+     "id": "b_h1",
+     "type": "bubble",
+     "from": "hanna1",
+     "text": "Nur *halb*.",
+     "x": 360,
+     "y": 1040,
+     "maxW": 220,
+     "size": 44,
+     "in": "Nur halb",
+     "out": "Ich auch"
+    },
+    {
+     "id": "b_lea2",
+     "type": "bubble",
+     "from": "lea0",
+     "text": "Ich auch. Bei uns hat's gestern *gekracht*.",
+     "x": 620,
+     "y": 990,
+     "maxW": 340,
+     "size": 36,
+     "in": "Ich auch",
+     "out": "Und Max sagt"
+    },
+    {
+     "id": "b_max",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Mein Papa hat's mir *dreimal* erklärt.",
+     "x": 760,
+     "y": 990,
+     "maxW": 320,
+     "size": 36,
+     "in": "Mein Papa",
+     "out": "Unter alle liegen"
+    },
+    {
+     "id": "t_unter",
+     "type": "tag",
+     "text": "halb · gekracht · *dreimal erklärt*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Unter alle liegen",
+     "out": "Und jetzt"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_spannend",
+     "type": "tag",
+     "text": "Und jetzt wird's *spannend*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und jetzt",
+     "out": "Frau Moser sieht"
+    }
+   ]
+  },
+  {
+   "at": "Frau Moser sieht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 540,
+     "y": 650,
+     "w": 560,
+     "h": 240,
+     "text": [
+      "Nummer 4",
+      "Geteilt mit Rest"
+     ],
+     "size": 50,
+     "in": "Frau Moser sieht",
+     "out": "end"
+    },
+    {
+     "id": "moser0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#E8C77A",
+     "pants": "#5B5F7A",
+     "x": 850,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "Frau Moser sieht",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Für alle",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Sie nimmt",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "t_halbe",
+     "type": "tag",
+     "text": "Frau Moser sieht: *viele halbe Hefte*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Frau Moser sieht",
+     "out": "Sie nimmt"
+    },
+    {
+     "id": "t_fueralle",
+     "type": "tag",
+     "text": "noch einmal, *für alle*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie nimmt",
+     "out": "Und der letzte"
+    },
+    {
+     "id": "t_punkt",
+     "type": "tag",
+     "text": "der *letzte Punkt*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und der letzte",
+     "out": "Den Abend daheim"
+    },
+    {
+     "id": "t_keinem",
+     "type": "tag",
+     "text": "Den Abend sieht man in *keinem Heft*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Den Abend daheim",
+     "out": "Darum glaubt"
+    },
+    {
+     "id": "t_nurich",
+     "type": "tag",
+     "text": "Darum glaubt jedes Kind: *nur ich*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darum glaubt",
+     "out": "Ein Satz zu Lea"
+    },
+    {
+     "id": "t_allein",
+     "type": "tag",
+     "text": "Ein Satz zu Lea: *nicht mehr allein*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ein Satz zu Lea",
+     "out": "end"
+    },
+    {
+     "id": "herz1",
+     "type": "icon",
+     "kind": "heart",
+     "x": 410,
+     "y": 1110,
+     "size": 54,
+     "in": "nicht mehr allein",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Sie vergleicht",
+   "x": 540,
+   "y": 700
+  },
+  {
+   "at": "Darüber redet",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "gekracht",
+   "x": 620,
+   "y": 990
+  },
+  {
+   "at": "Unter alle liegen",
+   "x": 370,
+   "y": 770
+  },
+  {
+   "at": "Und jetzt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Für alle",
+   "x": 540,
+   "y": 650
+  },
+  {
+   "at": "nicht mehr allein",
+   "x": 410,
+   "y": 1110
+  }
+ ]
+}

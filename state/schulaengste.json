@@ -469,10 +469,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Morgen haben alle die Hausübung, nur ich nicht.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-10-morgen-morgen-haben-alle-die-hausuebung-nur-ich-nicht",
+     "titel": "Morgen haben alle die Hausübung, nur ich nicht.",
+     "online": "2026-12-16 16:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-10"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
