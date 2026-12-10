@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-10",
    "slot": "abend",
+   "ordner": "episodes/2026-12-10-abend-alle-anderen-wissen-sicher-mehr-als-ich",
+   "slug": "alle-anderen-wissen-sicher-mehr-als-ich",
+   "titel": "Alle anderen wissen sicher mehr als ich.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 10",
+   "thema": "Wiederholung in Bio: drei Hände gehen hoch, Simons nicht, obwohl er die Antwort weiß. „Alle anderen“ sind in Wahrheit drei Hände von vierundzwanzig; unter den einundzwanzig unten sitzt Simon mit der Antwort – und Emil daneben wusste es nicht. Kleiner Schritt: erst zählen, dann die Hand heben, halb. „Alle anderen“ wird kleiner, ist aber nicht weg.",
+   "reihe": "Angst, sich den Stoff nicht merken zu können",
+   "angst": "Angst, sich den Stoff nicht merken zu können",
+   "zeile": 10,
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Alle anderen wissen sicher mehr als ich.",
+   "kind": "Simon, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind auch glaubt, alle anderen wissen mehr.",
+   "hooks": {
+    "a": "„Alle anderen wissen sicher mehr.“"
+   },
+   "dauer": {
+    "a": 75.3
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/IU2xsYnj5xF3ZlkDYmgg",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf 10.12.2026 (19:44 Wiener Zeit): Videos 1–4 von 7 (Rang 7). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-10 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-25 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/r35AiCgAIX.mp4",
+    "antwort": [
+     {
+      "postId": "cmxhxkso3042aqd07dw1j70g7",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxhxksom042bqd07ebvlv5jw",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxhxksp4042cqd07x8wsbtul",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxhxkspq042dqd07nw6usixe",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-10",
+   "slot": "abend",
    "ordner": "episodes/2026-12-10-abend-max-merkt-sich-alles-beim-ersten-mal",
    "slug": "max-merkt-sich-alles-beim-ersten-mal",
    "titel": "Max merkt sich alles beim ersten Mal.",

@@ -554,10 +554,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Alle anderen wissen sicher mehr als ich.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-10-abend-alle-anderen-wissen-sicher-mehr-als-ich",
+     "titel": "Alle anderen wissen sicher mehr als ich.",
+     "online": "2026-12-25 09:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-10"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
