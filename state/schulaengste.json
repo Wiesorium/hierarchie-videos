@@ -544,10 +544,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max merkt sich alles beim ersten Mal.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-10-abend-max-merkt-sich-alles-beim-ersten-mal",
+     "titel": "Max merkt sich alles beim ersten Mal.",
+     "online": "2026-12-23 09:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-10"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
