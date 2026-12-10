@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-10",
    "slot": "abend",
+   "ordner": "episodes/2026-12-10-abend-die-lehrerin-merkt-dass-ich-nichts-kann",
+   "slug": "die-lehrerin-merkt-dass-ich-nichts-kann",
+   "titel": "Die Lehrerin merkt, dass ich nichts kann.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 10",
+   "thema": "Stundenwiederholung: Simon weiß drei von fünf Wirbeltier-Klassen, dann Stille. Frau Leitner merkt nicht, dass er nichts kann, sondern wo es hängt: Sie schreibt genau die zwei leeren Schubladen auf (Lurche, Kriechtiere) – eine Landkarte statt eines Urteils. Kleiner Schritt: statt Schweigen ein Satz („Drei weiß ich. Bei Lurchen und Kriechtieren häng ich.“); Frau Leitner gibt einen Haken nach unten (Frosch), Simon denkt an Opas Teich.",
+   "reihe": "Angst, sich den Stoff nicht merken zu können",
+   "angst": "Angst, sich den Stoff nicht merken zu können",
+   "zeile": 10,
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Die Lehrerin merkt, dass ich nichts kann.",
+   "kind": "Simon, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir euren Satz in die Kommentare.",
+   "hooks": {
+    "a": "„Lehrerin merkt, dass ich nichts kann.“"
+   },
+   "dauer": {
+    "a": 84.9
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/IU2xsYnj5xF3ZlkDYmgg",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Abendlauf 10.12.2026 (19:44 Wiener Zeit): Videos 1–4 von 7 (Rang 7). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-10 abend",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-27 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/epYfTrIcLL.mp4",
+    "antwort": [
+     {
+      "postId": "cmxhxl5l407qxp507ig83zma5",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxhxl5lg07qyp507m62dvxc6",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxhxl5lo07qzp507u8il1fbn",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxhxl5m807r0p507uys8kcev",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-10",
+   "slot": "abend",
    "ordner": "episodes/2026-12-10-abend-alle-anderen-wissen-sicher-mehr-als-ich",
    "slug": "alle-anderen-wissen-sicher-mehr-als-ich",
    "titel": "Alle anderen wissen sicher mehr als ich.",

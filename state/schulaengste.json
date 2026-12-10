@@ -564,10 +564,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Die Lehrerin merkt, dass ich nichts kann.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-10-abend-die-lehrerin-merkt-dass-ich-nichts-kann",
+     "titel": "Die Lehrerin merkt, dass ich nichts kann.",
+     "online": "2026-12-27 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-10"
     },
     {
      "winkel": "Reaktion Mitschüler",
