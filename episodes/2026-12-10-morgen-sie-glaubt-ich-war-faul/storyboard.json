@@ -1,0 +1,1205 @@
+{
+ "slug": "sie-glaubt-ich-war-faul",
+ "title": "Sie glaubt, ich war faul.",
+ "cta": "kommentieren",
+ "hero": "hanna0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie glaubt, ich war faul.“",
+   "card": [
+    "Donnerstag, acht Uhr.",
+    "*Frau Moser blättert.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Wieder ein Eintrag ins Mitteilungsheft.“ Hanna ist neun. Donnerstag, acht Uhr, in der Klasse. Frau Moser blättert die Hefte durch. Bei Hanna fehlt die letzte Rechnung. Ins Mitteilungsheft schreibt sie: Hausübung unvollständig. Merk dir dieses Heft. Das wird gleich wichtig.",
+  "block1": "Schau dir das als Knoten an. Ganz oben: unvollständig. Mehr hat Frau Moser nicht. Darunter liegt, was nur Hanna und Papa wissen. Lesen und Malrechnungen sind fertig. Beim Rest ist sie hängen geblieben. Vierzig Minuten, dann Tränen. Faul war da nichts. Nur wo es hakt, das weiß Frau Moser nicht.",
+  "rehook1": "Weißt du, wie ich das nenne? Ein Einbahnstraßen-Heft.",
+  "block2": "Die Einträge fahren nur in eine Richtung: von der Schule nach Hause. Zurück fährt nichts. Also bleibt jeder oben. Frau Moser sieht: unvollständig. Hanna rät: Sie glaubt, ich war faul. Dabei hat das Heft zwei Richtungen.",
+  "rehook2": "Diesen Schritt überspringen fast alle.",
+  "block3": "Am Abend schreibt Papa zurück, mit Hanna zusammen: „Hanna hat vierzig Minuten geübt. Beim Rest kommt sie nicht weiter.“ Am Freitag holt Frau Moser Hanna zu sich. Siebzehn Steine, immer fünf auf ein Häufchen. Drei Häufchen, zwei bleiben übrig. Das ist der Rest. Und ins Mitteilungsheft schreibt sie: „Danke fürs Schreiben.“",
+  "closing": "Was würdet ihr ins Mitteilungsheft zurückschreiben?",
+  "cta": "Schreib mir deinen Satz in die Kommentare."
+ },
+ "question": [
+  "Was würdet ihr ins",
+  "Mitteilungsheft zurückschreiben?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Was schreibt ihr ins",
+   "Mitteilungsheft zurück?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 820,
+     "w": 340,
+     "h": 110,
+     "z": 3.5,
+     "keep": true,
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "hs1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 800,
+     "y": 1352,
+     "w": 170,
+     "h": 32,
+     "z": 3.6,
+     "keep": true,
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "hs2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 808,
+     "y": 1322,
+     "w": 170,
+     "h": 32,
+     "z": 3.7,
+     "keep": true,
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "hs3",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 798,
+     "y": 1292,
+     "w": 170,
+     "h": 32,
+     "z": 3.8,
+     "keep": true,
+     "out": "Schau dir das als"
+    },
+    {
+     "type": "figure",
+     "role": "teacher",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#E8C77A",
+     "pants": "#5B5F7A",
+     "look": "left",
+     "id": "moser0",
+     "x": 830,
+     "mood": "neutral",
+     "keep": true,
+     "out": "Schau dir das als",
+     "moods": [
+      {
+       "at": "Hausübung unvollständig",
+       "mood": "worried"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Ins Mitteilungsheft schreibt",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "hanna0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#7CC6C0",
+     "pants": "#4F5E8C",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "hop": "Danke fürs",
+     "moods": [
+      {
+       "at": "Wieder ein Eintrag",
+       "mood": "sad"
+      },
+      {
+       "at": "Frau Moser blättert",
+       "mood": "worried"
+      },
+      {
+       "at": "Schau dir das als",
+       "mood": "neutral"
+      },
+      {
+       "at": "sind fertig",
+       "mood": "smile"
+      },
+      {
+       "at": "hängen geblieben",
+       "mood": "worried"
+      },
+      {
+       "at": "Faul war da",
+       "mood": "open"
+      },
+      {
+       "at": "Weißt du wie",
+       "mood": "neutral"
+      },
+      {
+       "at": "Hanna rät",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei hat das",
+       "mood": "wow"
+      },
+      {
+       "at": "Am Abend schreibt",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Freitag holt",
+       "mood": "neutral"
+      },
+      {
+       "at": "bleiben übrig",
+       "mood": "wow"
+      },
+      {
+       "at": "Das ist der Rest",
+       "mood": "happy"
+      },
+      {
+       "at": "Danke fürs",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Hanna rät",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Das ist der Rest",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-1.6",
+       "@-0.2"
+      ],
+      [
+       "Wieder ein Eintrag",
+       "end:Mitteilungsheft"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 288,
+     "y": 1345,
+     "size": 46,
+     "beat": true,
+     "bpm": 124,
+     "in": "always",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "hanna0",
+     "text": "Sie glaubt, ich war *faul*.",
+     "x": 500,
+     "y": 1000,
+     "maxW": 320,
+     "size": 42,
+     "in": "always",
+     "out": "Wieder ein Eintrag"
+    },
+    {
+     "id": "b_h2",
+     "type": "bubble",
+     "from": "hanna0",
+     "text": "Wieder ein Eintrag ins *Mitteilungsheft*.",
+     "x": 500,
+     "y": 1000,
+     "maxW": 340,
+     "size": 36,
+     "in": "Wieder ein Eintrag",
+     "out": "Hanna ist neun"
+    },
+    {
+     "id": "t_hanna",
+     "type": "tag",
+     "text": "Hanna, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Hanna ist neun",
+     "out": "Donnerstag"
+    },
+    {
+     "id": "t_zeit",
+     "type": "tag",
+     "text": "Donnerstag, *acht Uhr*, in der Klasse",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Donnerstag",
+     "out": "Frau Moser blättert"
+    },
+    {
+     "id": "t_blaettert",
+     "type": "tag",
+     "text": "Frau Moser *blättert*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Frau Moser blättert",
+     "out": "Bei Hanna fehlt"
+    },
+    {
+     "id": "t_fehlt",
+     "type": "tag",
+     "text": "bei Hanna fehlt: *die letzte Rechnung*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Bei Hanna fehlt",
+     "out": "Ins Mitteilungsheft schreibt"
+    },
+    {
+     "id": "mheft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 540,
+     "y": 700,
+     "w": 480,
+     "h": 160,
+     "text": [
+      "Mitteilungsheft"
+     ],
+     "size": 42,
+     "in": "Ins Mitteilungsheft schreibt",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "c_eintrag",
+     "type": "card",
+     "x": 540,
+     "y": 860,
+     "lines": [
+      "Hausübung *unvollständig*."
+     ],
+     "size": 42,
+     "in": "Hausübung unvollständig",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "t_merk",
+     "type": "tag",
+     "text": "*Merk dir dieses Heft.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Merk dir dieses",
+     "out": "Schau dir das als"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir das als",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "rowGap": 160,
+     "nodeH": 88,
+     "in": "Schau dir das als",
+     "out": "Weißt du wie",
+     "levels": [
+      [
+       {
+        "id": "unv",
+        "label": "unvollständig",
+        "color": "kids",
+        "in": "Ganz oben",
+        "states": [
+         {
+          "at": "Ganz oben",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Faul war da",
+          "state": "normal"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "k_lesen",
+        "label": "Lesen",
+        "color": "fresh",
+        "in": "Lesen und",
+        "states": [
+         {
+          "at": "sind fertig",
+          "state": "check"
+         }
+        ]
+       },
+       {
+        "id": "k_mal",
+        "label": "Malrechnen",
+        "color": "baby",
+        "in": "Malrechnungen",
+        "states": [
+         {
+          "at": "sind fertig",
+          "state": "check"
+         }
+        ]
+       },
+       {
+        "id": "k_rest",
+        "label": "Rest",
+        "color": "kids",
+        "in": "Beim Rest ist",
+        "states": [
+         {
+          "at": "hängen geblieben",
+          "state": "glow+question"
+         },
+         {
+          "at": "Nur wo es hakt",
+          "state": "glow+red"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "unv",
+       "to": "k_lesen",
+       "style": "line",
+       "in": "Lesen und"
+      },
+      {
+       "from": "unv",
+       "to": "k_mal",
+       "style": "line",
+       "in": "Malrechnungen"
+      },
+      {
+       "from": "unv",
+       "to": "k_rest",
+       "style": "line",
+       "in": "Beim Rest ist"
+      }
+     ]
+    },
+    {
+     "id": "n_min",
+     "type": "node",
+     "x": 820,
+     "y": 836,
+     "w": 330,
+     "h": 84,
+     "label": "40 Minuten, dann Tränen",
+     "size": 28,
+     "color": "ice",
+     "in": "Minuten dann",
+     "out": "Weißt du wie"
+    },
+    {
+     "id": "l_min",
+     "type": "link",
+     "from": "k_rest",
+     "to": "n_min",
+     "style": "gold",
+     "in": "Minuten dann",
+     "out": "Weißt du wie"
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#D9A55B",
+     "pants": "#5B5F7A",
+     "look": "left",
+     "id": "papa0",
+     "x": 830,
+     "mood": "smile",
+     "enter": "fade",
+     "in": "Hanna und Papa",
+     "keep": true,
+     "out": "Am Freitag holt",
+     "moods": [
+      {
+       "at": "Minuten dann",
+       "mood": "worried"
+      },
+      {
+       "at": "Faul war da",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dabei hat das",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Abend schreibt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Faul war da",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "schreibt Papa zurück",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz oben: *unvollständig*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben",
+     "out": "Mehr hat Frau"
+    },
+    {
+     "id": "t_mehr",
+     "type": "tag",
+     "text": "Mehr hat Frau Moser *nicht*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mehr hat Frau",
+     "out": "Darunter liegt"
+    },
+    {
+     "id": "t_wissen",
+     "type": "tag",
+     "text": "was nur *Hanna und Papa* wissen",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter liegt",
+     "out": "Lesen und"
+    },
+    {
+     "id": "t_faul",
+     "type": "tag",
+     "text": "Faul? *Nichts davon.*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Faul war da",
+     "out": "Nur wo es hakt"
+    },
+    {
+     "id": "t_hakt",
+     "type": "tag",
+     "text": "Nur wo es hakt, *weiß sie nicht*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nur wo es hakt",
+     "out": "Weißt du wie"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_nenne",
+     "type": "tag",
+     "text": "Weißt du, wie ich das *nenne*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Weißt du wie",
+     "out": "end:ich das nenne+0.2"
+    },
+    {
+     "id": "st_einbahn",
+     "type": "stamp",
+     "text": "Einbahnstraßen-Heft",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 56,
+     "in": "end:ich das nenne+0.2",
+     "out": "Die Einträge fahren"
+    }
+   ]
+  },
+  {
+   "at": "Die Einträge fahren",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_schule",
+     "type": "node",
+     "x": 270,
+     "y": 650,
+     "w": 280,
+     "h": 100,
+     "label": "Schule",
+     "size": 40,
+     "color": "baby",
+     "icon": "book",
+     "in": "Die Einträge fahren",
+     "out": "Am Abend schreibt"
+    },
+    {
+     "id": "n_daheim",
+     "type": "node",
+     "x": 810,
+     "y": 650,
+     "w": 280,
+     "h": 100,
+     "label": "Zuhause",
+     "size": 40,
+     "color": "food",
+     "icon": "house",
+     "in": "Die Einträge fahren",
+     "out": "Am Abend schreibt"
+    },
+    {
+     "id": "l_hin",
+     "type": "link",
+     "from": "n_schule",
+     "to": "n_daheim",
+     "style": "red",
+     "bend": 0.25,
+     "label": "Einträge",
+     "in": "nur in eine",
+     "out": "Am Abend schreibt"
+    },
+    {
+     "id": "q_zurueck",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 800,
+     "size": 70,
+     "in": "Zurück fährt",
+     "out": "Dabei hat das"
+    },
+    {
+     "id": "l_zur",
+     "type": "link",
+     "from": "n_daheim",
+     "to": "n_schule",
+     "style": "gold",
+     "bend": 0.25,
+     "in": "zwei Richtungen",
+     "out": "Am Abend schreibt"
+    },
+    {
+     "id": "t_richtung",
+     "type": "tag",
+     "text": "nur eine Richtung: *nach Hause*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "nur in eine",
+     "out": "Zurück fährt"
+    },
+    {
+     "id": "t_zurueck",
+     "type": "tag",
+     "text": "Zurück fährt *nichts*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Zurück fährt",
+     "out": "Also bleibt jeder"
+    },
+    {
+     "id": "t_jeder",
+     "type": "tag",
+     "text": "Also bleibt jeder *oben*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Also bleibt jeder",
+     "out": "Frau Moser sieht"
+    },
+    {
+     "id": "t_moser",
+     "type": "tag",
+     "text": "Frau Moser sieht: *unvollständig*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Frau Moser sieht",
+     "out": "Hanna rät"
+    },
+    {
+     "id": "th_faul",
+     "type": "thought",
+     "from": "hanna0",
+     "text": "Sie glaubt, ich war *faul*.",
+     "x": 500,
+     "y": 1000,
+     "maxW": 320,
+     "size": 38,
+     "in": "Hanna rät",
+     "out": "Dabei hat das"
+    },
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "Dabei hat das Heft *zwei Richtungen*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Dabei hat das",
+     "out": "Diesen Schritt"
+    }
+   ]
+  },
+  {
+   "at": "Diesen Schritt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_schritt",
+     "type": "tag",
+     "text": "Diesen Schritt überspringen *fast alle*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Diesen Schritt",
+     "out": "Am Abend schreibt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend schreibt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "fenster1",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1010,
+     "w": 140,
+     "h": 140,
+     "night": true,
+     "enter": "fade",
+     "in": "Am Abend schreibt",
+     "out": "Am Freitag holt"
+    },
+    {
+     "id": "mond1",
+     "type": "icon",
+     "kind": "moon",
+     "x": 138,
+     "y": 985,
+     "size": 44,
+     "in": "Am Abend schreibt",
+     "out": "Am Freitag holt"
+    },
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 320,
+     "h": 110,
+     "z": 3.5,
+     "enter": "fade",
+     "in": "Am Abend schreibt",
+     "out": "Am Freitag holt"
+    },
+    {
+     "id": "t_abend",
+     "type": "tag",
+     "text": "am Abend: Papa *schreibt zurück*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend schreibt",
+     "out": "Hanna hat"
+    },
+    {
+     "id": "mheft2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 540,
+     "y": 690,
+     "w": 700,
+     "h": 300,
+     "text": [
+      "Hanna hat *40 Minuten* geübt.",
+      "Beim Rest kommt sie",
+      "*nicht weiter*."
+     ],
+     "size": 42,
+     "in": "Hanna hat",
+     "out": "Am Freitag holt"
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 860,
+     "y": 820,
+     "size": 70,
+     "in": "Hanna hat",
+     "out": "Am Freitag holt"
+    },
+    {
+     "type": "figure",
+     "role": "teacher",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#E8C77A",
+     "pants": "#5B5F7A",
+     "look": "left",
+     "id": "moser1",
+     "x": 830,
+     "mood": "smile",
+     "enter": "fade",
+     "in": "Am Freitag holt",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Das ist der Rest",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Steine immer",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Danke fürs",
+       "kind": "wave",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "t_freitag",
+     "type": "tag",
+     "text": "Freitag: Frau Moser *holt Hanna*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Freitag holt",
+     "out": "Steine immer"
+    },
+    {
+     "id": "st0",
+     "type": "node",
+     "x": 216,
+     "y": 666,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.00",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st1",
+     "type": "node",
+     "x": 284,
+     "y": 666,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.06",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st2",
+     "type": "node",
+     "x": 250,
+     "y": 700,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.12",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st3",
+     "type": "node",
+     "x": 216,
+     "y": 734,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.18",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st4",
+     "type": "node",
+     "x": 284,
+     "y": 734,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.24",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st5",
+     "type": "node",
+     "x": 416,
+     "y": 666,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.30",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st6",
+     "type": "node",
+     "x": 484,
+     "y": 666,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.36",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st7",
+     "type": "node",
+     "x": 450,
+     "y": 700,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.42",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st8",
+     "type": "node",
+     "x": 416,
+     "y": 734,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.48",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st9",
+     "type": "node",
+     "x": 484,
+     "y": 734,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.54",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st10",
+     "type": "node",
+     "x": 616,
+     "y": 666,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.60",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st11",
+     "type": "node",
+     "x": 684,
+     "y": 666,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.66",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st12",
+     "type": "node",
+     "x": 650,
+     "y": 700,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.72",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st13",
+     "type": "node",
+     "x": 616,
+     "y": 734,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.78",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st14",
+     "type": "node",
+     "x": 684,
+     "y": 734,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "baby",
+     "in": "Steine immer+0.84",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop"
+    },
+    {
+     "id": "st15",
+     "type": "node",
+     "x": 850,
+     "y": 700,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "kids",
+     "in": "Steine immer+0.90",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop",
+     "states": [
+      {
+       "at": "bleiben übrig",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "st16",
+     "type": "node",
+     "x": 920,
+     "y": 700,
+     "w": 50,
+     "h": 50,
+     "label": "",
+     "color": "kids",
+     "in": "Steine immer+0.96",
+     "out": "Und ins Mitteilungsheft",
+     "enter": "pop",
+     "states": [
+      {
+       "at": "bleiben übrig",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "t_fuenf",
+     "type": "tag",
+     "text": "immer *fünf* auf ein Häufchen",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Steine immer",
+     "out": "bleiben übrig"
+    },
+    {
+     "id": "t_uebrig",
+     "type": "tag",
+     "text": "*zwei* bleiben übrig",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "bleiben übrig",
+     "out": "Das ist der Rest"
+    },
+    {
+     "id": "t_rest",
+     "type": "tag",
+     "text": "Das ist der *Rest*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das ist der Rest",
+     "out": "Und ins Mitteilungsheft"
+    },
+    {
+     "id": "mheft3",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 540,
+     "y": 690,
+     "w": 600,
+     "h": 220,
+     "text": [
+      "Danke fürs *Schreiben*!"
+     ],
+     "size": 52,
+     "in": "Danke fürs",
+     "out": "end"
+    },
+    {
+     "id": "t_zwei2",
+     "type": "tag",
+     "text": "ein Heft, *zwei Richtungen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Danke fürs",
+     "out": "end"
+    },
+    {
+     "id": "herz1",
+     "type": "icon",
+     "kind": "heart",
+     "x": 860,
+     "y": 600,
+     "size": 56,
+     "in": "Danke fürs",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Hausübung unvollständig",
+   "x": 540,
+   "y": 860
+  },
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 514
+  },
+  {
+   "at": "hängen geblieben",
+   "x": 850,
+   "y": 674
+  },
+  {
+   "at": "Faul war da",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Zurück fährt",
+   "x": 540,
+   "y": 800
+  },
+  {
+   "at": "zwei Richtungen",
+   "x": 540,
+   "y": 640
+  },
+  {
+   "at": "bleiben übrig",
+   "x": 885,
+   "y": 700
+  },
+  {
+   "at": "Danke fürs",
+   "x": 540,
+   "y": 690
+  }
+ ]
+}

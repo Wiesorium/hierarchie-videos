@@ -479,10 +479,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie glaubt, ich war faul – wieder ein Eintrag ins Mitteilungsheft.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-10-morgen-sie-glaubt-ich-war-faul",
+     "titel": "Sie glaubt, ich war faul.",
+     "online": "2026-12-18 16:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-10"
     },
     {
      "winkel": "Reaktion Mitschüler",
