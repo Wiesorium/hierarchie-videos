@@ -1,0 +1,900 @@
+{
+ "slug": "schon-wieder-nicht-gemacht",
+ "title": "Schon wieder nicht gemacht?",
+ "cta": "nachricht",
+ "hero": "hanna0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Schon wieder nicht gemacht?“",
+   "card": [
+    "Max sammelt ein.",
+    "*Die Klasse hört mit.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Max hat Heftdienst. Hanna ist neun, Montag, acht Uhr. Sie sagt schnell: „Vergessen.“ Dabei saß sie eine Stunde dran. Warum sagt sie das?",
+  "block1": "Vor der Klasse ist „vergessen“ die leichtere Schublade. Schau dir das als Schrank an. Ganz oben: nicht gemacht. Darunter zwei Schubladen. Vergessen: Da lacht keiner, da fragt keiner nach. Nicht gekonnt: Da könnte jemand lachen. Also nimmt Hanna die leichte. Das ist kein Trotz. Das ist Schutz.",
+  "rehook1": "Aber genau da liegt das Problem.",
+  "block2": "In die Schublade „vergessen“ passt keine Hilfe. Auf „vergessen“ sagt Max nur: „Ah.“ Und geht weiter. Die Hilfe wohnt nebenan, bei „nicht gekonnt“. Aber da schaut keiner rein, solange sie zu ist.",
+  "rehook2": "Und dann ist Folgendes passiert:",
+  "block3": "In der Pause steht Max neben ihr. Hanna sagt leise: „Ich hab's nicht vergessen. Ich kann den Rest nicht.“ Max nickt. „Den hat mir mein Papa dreimal erklärt. Soll ich's dir zeigen?“ Derselbe Max. Nur eine andere Schublade.",
+  "closing": "Welches Wort sagt dein Kind statt „Ich kann's nicht“?",
+  "cta": "Steckt ihr gerade mitten drin? Dann schreib mir „Vergessen“ als Nachricht."
+ },
+ "question": [
+  "Welches Wort sagt dein Kind",
+  "statt „Ich kann’s nicht“?"
+ ],
+ "endcard": {
+  "title": "Schreib mir „Vergessen“",
+  "pill": "für Eltern",
+  "lines": [
+   "wenn dein Kind lieber „vergessen“",
+   "sagt als „ich kann’s nicht“"
+  ],
+  "button": "Nachricht schreiben"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel0",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 800,
+     "y": 760,
+     "w": 420,
+     "h": 190,
+     "text": [
+      "Hausübung"
+     ],
+     "size": 44,
+     "keep": true,
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "bank0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 300,
+     "h": 110,
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 300,
+     "y": 1352,
+     "w": 140,
+     "h": 46,
+     "text": [
+      "Mathe"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "lea0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F6D27A",
+     "pants": "#6B7FA8",
+     "x": 860,
+     "look": "left",
+     "mood": "open",
+     "scale": 0.92,
+     "keep": true,
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "paul0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#B8D8A8",
+     "pants": "#5B5F7A",
+     "x": 985,
+     "look": "left",
+     "mood": "wow",
+     "scale": 0.92,
+     "keep": true,
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "hanna0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#7CC6C0",
+     "pants": "#4F5E8C",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "hop": "Derselbe Max",
+     "moods": [
+      {
+       "at": "Hanna ist neun",
+       "mood": "sad"
+      },
+      {
+       "at": "Sie sagt schnell",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dabei saß",
+       "mood": "sad"
+      },
+      {
+       "at": "Vor der Klasse",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nicht gekonnt",
+       "mood": "worried"
+      },
+      {
+       "at": "Das ist kein Trotz",
+       "mood": "neutral"
+      },
+      {
+       "at": "In die Schublade",
+       "mood": "sad"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "neutral"
+      },
+      {
+       "at": "Hanna sagt leise",
+       "mood": "worried"
+      },
+      {
+       "at": "Max nickt",
+       "mood": "open"
+      },
+      {
+       "at": "dir zeigen",
+       "mood": "happy"
+      },
+      {
+       "at": "Derselbe Max",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Warum sagt sie",
+       "kind": "shrug",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Sie sagt schnell",
+       "end:Vergessen"
+      ],
+      [
+       "nicht vergessen",
+       "end:Rest nicht"
+      ]
+     ]
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#A9C8E8",
+     "pants": "#4E5A70",
+     "x": 590,
+     "look": "left",
+     "mood": "open",
+     "keep": true,
+     "out": "Die Hilfe wohnt",
+     "moods": [
+      {
+       "at": "Max hat Heftdienst",
+       "mood": "neutral"
+      },
+      {
+       "at": "Vor der Klasse",
+       "mood": "smile"
+      },
+      {
+       "at": "sagt Max nur",
+       "mood": "neutral"
+      }
+     ],
+     "talk": [
+      [
+       "@-1.7",
+       "@-0.2"
+      ],
+      [
+       "sagt Max nur+0.5",
+       "end:Ah"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "Vor der Klasse",
+       "x": 860,
+       "dur": 1.0
+      },
+      {
+       "at": "Und geht weiter",
+       "x": 1240,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "stapel1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 590,
+     "y": 1398,
+     "w": 120,
+     "h": 26,
+     "z": 3.7,
+     "keep": true,
+     "out": "Vor der Klasse"
+    },
+    {
+     "id": "stapel2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 594,
+     "y": 1374,
+     "w": 120,
+     "h": 26,
+     "z": 3.8,
+     "keep": true,
+     "out": "Vor der Klasse"
+    },
+    {
+     "id": "stapel3",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 588,
+     "y": 1350,
+     "w": 120,
+     "h": 26,
+     "z": 3.9,
+     "keep": true,
+     "out": "Vor der Klasse"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Vor der Klasse"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 288,
+     "y": 1300,
+     "size": 46,
+     "beat": true,
+     "bpm": 126,
+     "z": 3.8,
+     "in": "always",
+     "out": "Vor der Klasse"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "max0",
+     "text": "*Schon wieder* nicht gemacht?",
+     "x": 470,
+     "y": 980,
+     "maxW": 320,
+     "size": 40,
+     "in": "always",
+     "out": "Max hat Heftdienst"
+    },
+    {
+     "id": "t_dienst",
+     "type": "tag",
+     "text": "Max hat *Heftdienst*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Max hat Heftdienst",
+     "out": "Hanna ist neun"
+    },
+    {
+     "id": "t_hanna",
+     "type": "tag",
+     "text": "Hanna, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Hanna ist neun",
+     "out": "Montag"
+    },
+    {
+     "id": "t_zeit",
+     "type": "tag",
+     "text": "Montag, *acht Uhr*, in der Klasse",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Montag",
+     "out": "Sie sagt schnell"
+    },
+    {
+     "id": "b_verg",
+     "type": "bubble",
+     "from": "hanna0",
+     "text": "*Vergessen.*",
+     "x": 440,
+     "y": 1030,
+     "maxW": 240,
+     "size": 46,
+     "in": "Sie sagt schnell",
+     "out": "Warum sagt sie"
+    },
+    {
+     "id": "t_stunde",
+     "type": "tag",
+     "text": "Dabei: *eine Stunde* dran.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Dabei saß",
+     "out": "Warum sagt sie"
+    },
+    {
+     "id": "t_warum",
+     "type": "tag",
+     "text": "Warum sagt sie *das*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Warum sagt sie",
+     "out": "Vor der Klasse"
+    },
+    {
+     "id": "q0",
+     "type": "icon",
+     "kind": "question",
+     "x": 450,
+     "y": 1010,
+     "size": 70,
+     "in": "Warum sagt sie",
+     "out": "Vor der Klasse"
+    }
+   ]
+  },
+  {
+   "at": "Vor der Klasse",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_vor",
+     "type": "tag",
+     "text": "vor der Klasse: *„vergessen“ ist leichter*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Vor der Klasse",
+     "out": "Schau dir das als"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 640,
+     "rowH": 100,
+     "legs": 0,
+     "ground": 764,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "verg",
+       "gekonnt"
+      ]
+     ],
+     "in": "Schau dir das als",
+     "keep": true,
+     "out": "end",
+     "drawers": {
+      "oben": {
+       "label": "nicht gemacht",
+       "color": "kids",
+       "size": 40,
+       "in": "Ganz oben",
+       "states": [
+        {
+         "at": "Ganz oben",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Das ist kein Trotz",
+         "state": "normal"
+        }
+       ]
+      },
+      "verg": {
+       "label": "vergessen",
+       "sub": "da lacht keiner",
+       "color": "fresh",
+       "size": 34,
+       "in": "Vergessen da",
+       "states": [
+        {
+         "at": "Also nimmt Hanna",
+         "state": "glow"
+        },
+        {
+         "at": "passt keine Hilfe",
+         "state": "cross"
+        },
+        {
+         "at": "In der Pause",
+         "state": "dim"
+        }
+       ]
+      },
+      "gekonnt": {
+       "label": "nicht gekonnt",
+       "sub": "da könnte jemand lachen",
+       "color": "kids",
+       "size": 34,
+       "in": "Nicht gekonnt",
+       "states": [
+        {
+         "at": "jemand lachen",
+         "state": "shake"
+        },
+        {
+         "at": "Also nimmt Hanna",
+         "state": "dim"
+        },
+        {
+         "at": "Die Hilfe wohnt",
+         "state": "question"
+        },
+        {
+         "at": "Ich kann den Rest",
+         "state": "open+glow"
+        },
+        {
+         "at": "Derselbe Max",
+         "state": "gold+check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 930,
+     "y": 610,
+     "size": 56,
+     "color": "#B7B3C8",
+     "in": "jemand lachen",
+     "out": "Aber genau da"
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "„nicht gemacht“ als *Schrank*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das als",
+     "out": "Ganz oben"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz oben: *nicht gemacht*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben",
+     "out": "Darunter zwei"
+    },
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "darunter: *zwei Schubladen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter zwei",
+     "out": "Vergessen da"
+    },
+    {
+     "id": "t_verg",
+     "type": "tag",
+     "text": "vergessen: da lacht *keiner*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Vergessen da",
+     "out": "Nicht gekonnt"
+    },
+    {
+     "id": "t_gek",
+     "type": "tag",
+     "text": "nicht gekonnt: da könnte *jemand lachen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nicht gekonnt",
+     "out": "Also nimmt Hanna"
+    },
+    {
+     "id": "t_leicht",
+     "type": "tag",
+     "text": "Also nimmt Hanna *die leichte*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Also nimmt Hanna",
+     "out": "Das ist kein Trotz"
+    },
+    {
+     "id": "t_schutz",
+     "type": "tag",
+     "text": "Kein Trotz. *Schutz.*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das ist kein Trotz",
+     "out": "Aber genau da"
+    }
+   ]
+  },
+  {
+   "at": "Aber genau da",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_problem",
+     "type": "stamp",
+     "text": "Da liegt das Problem.",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 54,
+     "in": "Aber genau da",
+     "out": "In die Schublade"
+    }
+   ]
+  },
+  {
+   "at": "In die Schublade",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_keine",
+     "type": "tag",
+     "text": "In „vergessen“ passt *keine Hilfe*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In die Schublade",
+     "out": "Auf vergessen sagt"
+    },
+    {
+     "id": "b_ah",
+     "type": "bubble",
+     "from": "max0",
+     "text": "*Ah.*",
+     "x": 760,
+     "y": 1010,
+     "maxW": 180,
+     "size": 48,
+     "in": "sagt Max nur",
+     "out": "Und geht weiter+0.6"
+    },
+    {
+     "id": "t_ah",
+     "type": "tag",
+     "text": "Auf „vergessen“ sagt Max nur: *„Ah.“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Auf vergessen sagt",
+     "out": "Die Hilfe wohnt"
+    },
+    {
+     "id": "n_hilfe",
+     "type": "node",
+     "x": 700,
+     "y": 850,
+     "w": 220,
+     "h": 86,
+     "label": "Hilfe",
+     "size": 38,
+     "color": "idea",
+     "icon": "heart",
+     "in": "Die Hilfe wohnt",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Die Hilfe wohnt",
+       "state": "glow"
+      },
+      {
+       "at": "Aber da schaut",
+       "state": "dim"
+      },
+      {
+       "at": "dir zeigen",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_hilfe",
+     "type": "link",
+     "from": "gekonnt",
+     "to": "n_hilfe",
+     "style": "gold",
+     "in": "Die Hilfe wohnt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_nebenan",
+     "type": "tag",
+     "text": "Die Hilfe wohnt *nebenan*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Hilfe wohnt",
+     "out": "Aber da schaut"
+    },
+    {
+     "id": "t_zu",
+     "type": "tag",
+     "text": "Da schaut keiner rein, *solange sie zu ist*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Aber da schaut",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_folgendes",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes* passiert:",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum1",
+     "type": "prop",
+     "kind": "tree",
+     "x": 990,
+     "w": 260,
+     "h": 460,
+     "enter": "fade",
+     "in": "In der Pause",
+     "out": "end"
+    },
+    {
+     "id": "max1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#A9C8E8",
+     "pants": "#4E5A70",
+     "x": 640,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "In der Pause",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Hanna sagt leise",
+       "mood": "neutral"
+      },
+      {
+       "at": "Max nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "dir zeigen",
+       "mood": "happy"
+      },
+      {
+       "at": "Derselbe Max",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "dir zeigen",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Den hat mir",
+       "end:dir zeigen"
+      ]
+     ]
+    },
+    {
+     "id": "t_pause",
+     "type": "tag",
+     "text": "in der *Pause*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der Pause",
+     "out": "Hanna sagt leise"
+    },
+    {
+     "id": "b_leise",
+     "type": "bubble",
+     "from": "hanna0",
+     "text": "Ich hab’s nicht vergessen. *Ich kann den Rest nicht.*",
+     "x": 450,
+     "y": 1010,
+     "maxW": 360,
+     "size": 33,
+     "in": "Hanna sagt leise",
+     "out": "Max nickt"
+    },
+    {
+     "id": "b_max",
+     "type": "bubble",
+     "from": "max1",
+     "text": "Den hat mir mein Papa dreimal erklärt. *Soll ich’s dir zeigen?*",
+     "x": 600,
+     "y": 1000,
+     "maxW": 400,
+     "size": 32,
+     "in": "Max nickt",
+     "out": "Derselbe Max"
+    },
+    {
+     "id": "l_max",
+     "type": "link",
+     "from": "n_hilfe",
+     "to": {
+      "x": 640,
+      "y": 1150
+     },
+     "style": "gold",
+     "in": "dir zeigen",
+     "out": "end"
+    },
+    {
+     "id": "herz1",
+     "type": "icon",
+     "kind": "heart",
+     "x": 470,
+     "y": 1130,
+     "size": 52,
+     "in": "dir zeigen",
+     "out": "end"
+    },
+    {
+     "id": "t_derselbe",
+     "type": "tag",
+     "text": "Derselbe Max. Nur eine *andere Schublade*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Derselbe Max",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "jemand lachen",
+   "x": 700,
+   "y": 690
+  },
+  {
+   "at": "Das ist kein Trotz",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Aber genau da",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "passt keine Hilfe",
+   "x": 380,
+   "y": 690
+  },
+  {
+   "at": "Die Hilfe wohnt",
+   "x": 700,
+   "y": 850
+  },
+  {
+   "at": "Ich kann den Rest",
+   "x": 700,
+   "y": 690
+  },
+  {
+   "at": "Derselbe Max",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

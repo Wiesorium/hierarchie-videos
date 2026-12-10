@@ -1,0 +1,121 @@
+{
+ "slug": "ich-schaff-das-nie-allein",
+ "title": "Ich schaff das nie allein.",
+ "cta": "kurs-bio",
+ "hero": "hanna0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 330, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Ich schaff das nie allein.“", "card": ["Fünfmal radiert.", "*Jetzt fliegt der Stift.*"]}
+ },
+ "script": {
+  "lockin": "Hanna ist neun. Sonntag, vier Uhr, Geteilt mit Rest. Papa Thomas widerspricht nicht. Er blättert im Heft zurück. Ganz nach vorn, bis September.",
+  "block1": "„Nie“ liest nur die letzte Seite. Schau dir das Heft als Schrank an. Ganz oben klebt das Etikett: nie allein. Darunter die Monate. September: Plus. Papas Pfeile auf jeder Seite. Oktober: Minus. Nur noch ein paar Pfeile. November: Malrechnungen. Kein einziger Pfeil. Und im Dezember: der Rest. Da sind sie wieder.",
+  "rehook1": "Dafür gibt's einen Namen. Und wenn du ihn kennst, siehst du ihn überall: die Bleistift-Spur.",
+  "block2": "Jede Seite, die Hanna heute allein kann, hatte früher Papas Bleistift drauf. Von Monat zu Monat wird die Spur dünner. „Nie allein“ stimmt also nur für eine Seite. Für die von heute. Und die ist erst zwei Wochen alt.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Papa macht bei jeder Hilfe einen kleinen Punkt an den Rand. Montag: vier Punkte. Mittwoch: drei. Freitag: zwei. Ganz weg sind sie noch nicht. Aber „nie“ sagt Hanna nicht mehr. Sie sagt: „Noch zwei Punkte.“",
+  "closing": "Was hat dein Kind im September noch mit Hilfe gemacht?",
+  "cta": "Wie du mit deinem Kind so eine Spur findest, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": ["Was hat dein Kind im September", "noch mit Hilfe gemacht?"],
+ "endcard": {"title": "Zurück zur Entdeckerfreude", "pill": "Minikurs für Eltern", "lines": ["Von „nie allein“", "zu „noch zwei Punkte“"], "button": "Link in meiner Bio"},
+ "scenes": [
+  {"at": "start", "chord": "Em", "elements": [
+   {"id": "fenster0", "type": "prop", "kind": "window", "x": 120, "y": 1010, "w": 150, "h": 150, "keep": true, "out": "end"},
+   {"id": "sonne0", "type": "icon", "kind": "sun", "x": 150, "y": 985, "size": 50, "keep": true, "out": "end"},
+   {"id": "tisch0", "type": "prop", "kind": "desk", "x": 330, "w": 320, "h": 110, "color": "#D9B48C", "z": 3.5, "keep": true, "out": "end"},
+   {"id": "heft0", "type": "prop", "kind": "notebook", "x": 330, "y": 1352, "w": 140, "h": 50, "text": ["Mathe"], "size": 20, "z": 3.6, "keep": true, "out": "end"},
+   {"id": "stift0", "type": "icon", "kind": "pencil", "x": 420, "y": 1300, "size": 58, "z": 3.9, "in": "always", "out": "Er blättert",
+    "moves": [{"at": "@-1.3", "x": 640, "y": 1440, "dur": 0.5}]},
+   {"id": "hanna0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "black", "skin": "medium", "shirt": "#7CC6C0", "pants": "#4F5E8C", "x": 330, "look": "right", "mood": "sad", "keep": true, "out": "end", "hop": "Sie sagt+0.3",
+    "moods": [{"at": "Hanna ist neun", "mood": "sad"}, {"at": "Er blättert", "mood": "open"}, {"at": "Nie liest", "mood": "neutral"}, {"at": "Papas Pfeile auf", "mood": "open"}, {"at": "Kein einziger", "mood": "wow"}, {"at": "Da sind sie wieder", "mood": "worried"}, {"at": "Jede Seite", "mood": "smile"}, {"at": "Und die ist erst", "mood": "wow"}, {"at": "Papa macht bei", "mood": "neutral"}, {"at": "Freitag", "mood": "smile"}, {"at": "Sie sagt", "mood": "grin"}],
+    "gestures": [{"at": "Hanna ist neun", "kind": "shrug", "dur": 1.0}, {"at": "Kein einziger", "kind": "point", "dur": 1.2}],
+    "talk": [["@-1.5", "@-0.2"], ["Sie sagt+0.3", "end:Punkte#2"]]},
+   {"id": "papa0", "type": "figure", "role": "papa", "hair": "short", "hairColor": "brown", "glasses": true, "skin": "light", "shirt": "#D9A55B", "pants": "#5B5F7A", "x": 810, "look": "left", "mood": "neutral", "keep": true, "out": "end",
+    "moods": [{"at": "Papa Thomas widerspricht", "mood": "smile"}, {"at": "Da sind sie wieder", "mood": "neutral"}, {"at": "Jede Seite", "mood": "smile"}, {"at": "Sie sagt", "mood": "happy"}],
+    "gestures": [{"at": "Er blättert", "kind": "point", "dur": 1.4}, {"at": "Papa macht bei", "kind": "point", "dur": 1.4}]},
+   {"id": "wolke0", "type": "icon", "kind": "rain", "x": 210, "y": 1060, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Nie liest"},
+   {"id": "herz0", "type": "icon", "kind": "heart", "x": 318, "y": 1310, "size": 46, "beat": true, "bpm": 122, "z": 3.8, "in": "always", "out": "Papa Thomas widerspricht"},
+   {"id": "b_hook", "type": "bubble", "from": "hanna0", "text": "Ich schaff das *nie* allein.", "x": 520, "y": 1000, "maxW": 320, "size": 42, "in": "always", "out": "Hanna ist neun"},
+   {"id": "t_hanna", "type": "tag", "text": "Hanna, neun, *3. Klasse Volksschule*", "x": 540, "y": 520, "color": "plum", "in": "Hanna ist neun", "out": "Sonntag"},
+   {"id": "t_zeit", "type": "tag", "text": "Sonntag, vier Uhr: *Geteilt mit Rest*", "x": 540, "y": 520, "color": "plum", "in": "Sonntag", "out": "Papa Thomas widerspricht"},
+   {"id": "t_nicht", "type": "tag", "text": "Papa widerspricht *nicht*.", "x": 540, "y": 520, "color": "plum", "in": "Papa Thomas widerspricht", "out": "Er blättert"},
+   {"id": "h_dez", "type": "prop", "kind": "notebook", "x": 560, "y": 760, "w": 460, "h": 200, "text": ["Dezember", "*Rest*"], "size": 44, "enter": "fade", "in": "Er blättert", "out": "Er blättert+0.7"},
+   {"id": "h_nov", "type": "prop", "kind": "notebook", "x": 560, "y": 760, "w": 460, "h": 200, "text": ["November", "Mal"], "size": 44, "enter": "none", "in": "Er blättert+0.7", "out": "Er blättert+1.3"},
+   {"id": "h_okt", "type": "prop", "kind": "notebook", "x": 560, "y": 760, "w": 460, "h": 200, "text": ["Oktober", "Minus"], "size": 44, "enter": "none", "in": "Er blättert+1.3", "out": "Ganz nach vorn"},
+   {"id": "h_sep", "type": "prop", "kind": "notebook", "x": 560, "y": 760, "w": 460, "h": 200, "text": ["*September*", "Plus"], "size": 44, "enter": "none", "in": "Ganz nach vorn", "out": "Nie liest"},
+   {"id": "t_blaettert", "type": "tag", "text": "Er blättert *zurück*.", "x": 540, "y": 520, "color": "plum", "in": "Er blättert", "out": "Ganz nach vorn"},
+   {"id": "t_vorn", "type": "tag", "text": "ganz nach vorn: *September*", "x": 540, "y": 520, "color": "rose", "in": "Ganz nach vorn", "out": "Nie liest"}
+  ]},
+  {"at": "Nie liest", "chord": "G", "elements": [
+   {"id": "t_nie", "type": "tag", "text": "„Nie“ liest nur *die letzte Seite*.", "x": 540, "y": 940, "color": "rose", "in": "Nie liest", "out": "Schau dir das Heft"},
+   {"id": "schrank", "type": "cabinet", "x": 540, "y": 470, "w": 900, "rowH": 100, "legs": 0, "ground": 764, "rows": [["etikett"], ["sep", "okt", "nov", "dez"]], "in": "Schau dir das Heft", "keep": true, "out": "Papa macht bei",
+    "drawers": {
+     "etikett": {"label": "nie allein", "color": "kids", "size": 46, "in": "Ganz oben klebt", "states": [{"at": "Ganz oben klebt", "state": "heavy+red"}, {"at": "stimmt also nur", "state": "shake"}, {"at": "Und die ist erst", "state": "dim"}]},
+     "sep": {"label": "Plus", "sub": "September", "color": "fresh", "size": 34, "in": "September", "states": [{"at": "Jede Seite", "state": "gold+check"}]},
+     "okt": {"label": "Minus", "sub": "Oktober", "color": "baby", "size": 34, "in": "Oktober", "states": [{"at": "Jede Seite", "state": "gold+check"}]},
+     "nov": {"label": "Mal", "sub": "November", "color": "idea", "size": 34, "in": "November", "states": [{"at": "Kein einziger", "state": "check"}, {"at": "Jede Seite", "state": "gold+check"}]},
+     "dez": {"label": "Rest", "sub": "Dezember", "color": "kids", "size": 34, "in": "Und im Dezember", "states": [{"at": "Da sind sie wieder", "state": "glow+question"}, {"at": "Für die von heute", "state": "glow"}]}
+    }},
+   {"id": "p_s1", "type": "icon", "kind": "pencil", "x": 160, "y": 820, "size": 44, "in": "Papas Pfeile auf", "out": "Von Monat zu"},
+   {"id": "p_s2", "type": "icon", "kind": "pencil", "x": 205, "y": 820, "size": 44, "in": "Papas Pfeile auf+0.15", "out": "Von Monat zu+0.3"},
+   {"id": "p_s3", "type": "icon", "kind": "pencil", "x": 250, "y": 820, "size": 44, "in": "Papas Pfeile auf+0.3", "out": "Von Monat zu+0.6"},
+   {"id": "p_o1", "type": "icon", "kind": "pencil", "x": 427, "y": 820, "size": 44, "in": "ein paar Pfeile", "out": "Von Monat zu+0.9"},
+   {"id": "c_nov", "type": "icon", "kind": "check", "x": 652, "y": 820, "size": 48, "in": "Kein einziger", "out": "Papa macht bei"},
+   {"id": "p_d1", "type": "icon", "kind": "pencil", "x": 855, "y": 820, "size": 44, "in": "Da sind sie wieder", "out": "Papa macht bei"},
+   {"id": "p_d2", "type": "icon", "kind": "pencil", "x": 900, "y": 820, "size": 44, "in": "Da sind sie wieder+0.15", "out": "Papa macht bei"},
+   {"id": "t_schrank", "type": "tag", "text": "das Heft als *Schrank*", "x": 540, "y": 940, "color": "plum", "in": "Schau dir das Heft", "out": "Ganz oben klebt"},
+   {"id": "t_etikett", "type": "tag", "text": "ganz oben: das Etikett *„nie allein“*", "x": 540, "y": 940, "color": "plum", "in": "Ganz oben klebt", "out": "Darunter die Monate"},
+   {"id": "t_monate", "type": "tag", "text": "darunter: *die Monate*", "x": 540, "y": 940, "color": "plum", "in": "Darunter die Monate", "out": "Papas Pfeile auf"},
+   {"id": "t_sep", "type": "tag", "text": "September: Pfeile *auf jeder Seite*", "x": 540, "y": 940, "color": "plum", "in": "Papas Pfeile auf", "out": "Oktober"},
+   {"id": "t_okt", "type": "tag", "text": "Oktober: nur noch *ein paar*", "x": 540, "y": 940, "color": "plum", "in": "Oktober", "out": "November"},
+   {"id": "t_nov", "type": "tag", "text": "November: *kein einziger Pfeil*", "x": 540, "y": 940, "color": "plum", "in": "Kein einziger", "out": "Und im Dezember"},
+   {"id": "t_dez", "type": "tag", "text": "Dezember: Da sind sie *wieder*.", "x": 540, "y": 940, "color": "plum", "in": "Da sind sie wieder", "out": "Dafür"}
+  ]},
+  {"at": "Dafür", "chord": "A", "elements": [
+   {"id": "t_namen", "type": "tag", "text": "Dafür gibt’s *einen Namen*.", "x": 540, "y": 940, "color": "plum", "in": "Dafür", "out": "end:überall+0.2"},
+   {"id": "st_spur", "type": "stamp", "text": "Bleistift-Spur", "x": 540, "y": 940, "rot": -0.06, "size": 60, "in": "end:überall+0.2", "out": "Jede Seite"}
+  ]},
+  {"at": "Jede Seite", "chord": "D", "elements": [
+   {"id": "l_so", "type": "link", "from": "sep", "to": "okt", "style": "gold", "in": "Von Monat zu", "out": "Papa macht bei"},
+   {"id": "l_on", "type": "link", "from": "okt", "to": "nov", "style": "gold", "in": "Von Monat zu+0.4", "out": "Papa macht bei"},
+   {"id": "t_jede", "type": "tag", "text": "jede Seite: früher *Papas Bleistift*", "x": 540, "y": 940, "color": "plum", "in": "Jede Seite", "out": "Von Monat zu"},
+   {"id": "t_duenner", "type": "tag", "text": "Die Spur wird *dünner*.", "x": 540, "y": 940, "color": "plum", "in": "Von Monat zu", "out": "stimmt also nur"},
+   {"id": "t_eine", "type": "tag", "text": "„nie allein“ stimmt nur für *eine Seite*", "x": 540, "y": 940, "color": "plum", "in": "stimmt also nur", "out": "Und die ist erst"},
+   {"id": "t_wochen", "type": "tag", "text": "Und die ist erst *zwei Wochen* alt.", "x": 540, "y": 940, "color": "rose", "in": "Und die ist erst", "out": "So Jetzt"}
+  ]},
+  {"at": "So Jetzt", "chord": "A", "elements": [
+   {"id": "t_wichtig", "type": "tag", "text": "So. Jetzt der *wichtige Teil*.", "x": 540, "y": 940, "color": "rose", "in": "So Jetzt", "out": "Papa macht bei"}
+  ]},
+  {"at": "Papa macht bei", "chord": "G", "elements": [
+   {"id": "heft_gross", "type": "prop", "kind": "notebook", "x": 540, "y": 690, "w": 720, "h": 380, "enter": "fade", "in": "Papa macht bei", "out": "end"},
+   {"id": "t_punkt", "type": "tag", "text": "bei jeder Hilfe: *ein Punkt* am Rand", "x": 540, "y": 940, "color": "plum", "in": "Papa macht bei", "out": "Ganz weg"},
+   {"id": "r_mo", "type": "tag", "text": "Montag", "x": 330, "y": 580, "color": "plum", "in": "Montag", "out": "end"},
+   {"id": "d_mo1", "type": "node", "x": 560, "y": 580, "w": 40, "h": 40, "label": "", "color": "kids", "in": "Montag+0.4", "out": "end"},
+   {"id": "d_mo2", "type": "node", "x": 620, "y": 580, "w": 40, "h": 40, "label": "", "color": "kids", "in": "Montag+0.55", "out": "end"},
+   {"id": "d_mo3", "type": "node", "x": 680, "y": 580, "w": 40, "h": 40, "label": "", "color": "kids", "in": "Montag+0.7", "out": "end"},
+   {"id": "d_mo4", "type": "node", "x": 740, "y": 580, "w": 40, "h": 40, "label": "", "color": "kids", "in": "Montag+0.85", "out": "end"},
+   {"id": "r_mi", "type": "tag", "text": "Mittwoch", "x": 330, "y": 690, "color": "plum", "in": "Mittwoch", "out": "end"},
+   {"id": "d_mi1", "type": "node", "x": 560, "y": 690, "w": 40, "h": 40, "label": "", "color": "kids", "in": "Mittwoch+0.3", "out": "end"},
+   {"id": "d_mi2", "type": "node", "x": 620, "y": 690, "w": 40, "h": 40, "label": "", "color": "kids", "in": "Mittwoch+0.45", "out": "end"},
+   {"id": "d_mi3", "type": "node", "x": 680, "y": 690, "w": 40, "h": 40, "label": "", "color": "kids", "in": "Mittwoch+0.6", "out": "end"},
+   {"id": "r_fr", "type": "tag", "text": "Freitag", "x": 330, "y": 800, "color": "plum", "in": "Freitag", "out": "end"},
+   {"id": "d_fr1", "type": "node", "x": 560, "y": 800, "w": 40, "h": 40, "label": "", "color": "kids", "in": "Freitag+0.3", "out": "end", "states": [{"at": "Sie sagt", "state": "glow"}]},
+   {"id": "d_fr2", "type": "node", "x": 620, "y": 800, "w": 40, "h": 40, "label": "", "color": "kids", "in": "Freitag+0.45", "out": "end", "states": [{"at": "Sie sagt", "state": "glow"}]},
+   {"id": "t_weg", "type": "tag", "text": "Ganz weg? *Noch nicht.*", "x": 540, "y": 940, "color": "plum", "in": "Ganz weg", "out": "sagt Hanna nicht mehr"},
+   {"id": "t_nie2", "type": "tag", "text": "„nie“ sagt Hanna *nicht mehr*.", "x": 540, "y": 940, "color": "plum", "in": "sagt Hanna nicht mehr", "out": "Sie sagt"},
+   {"id": "b_noch", "type": "bubble", "from": "hanna0", "text": "Noch *zwei Punkte*.", "x": 520, "y": 1010, "maxW": 300, "size": 44, "in": "Sie sagt", "out": "end"},
+   {"id": "stern1", "type": "icon", "kind": "star", "x": 780, "y": 800, "size": 48, "in": "Sie sagt", "out": "end"}
+  ]}
+ ],
+ "hits": [
+  {"at": "Ganz oben klebt", "x": 540, "y": 520},
+  {"at": "Kein einziger", "x": 652, "y": 690},
+  {"at": "Da sind sie wieder", "x": 877, "y": 690},
+  {"at": "end:überall", "x": 540, "y": 940},
+  {"at": "Jede Seite", "x": 427, "y": 690},
+  {"at": "Und die ist erst", "x": 540, "y": 940},
+  {"at": "Freitag", "x": 560, "y": 800},
+  {"at": "Sie sagt", "x": 520, "y": 1010}
+ ]
+}

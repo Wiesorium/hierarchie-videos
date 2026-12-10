@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-10",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-10-morgen-schon-wieder-nicht-gemacht",
+   "slug": "schon-wieder-nicht-gemacht",
+   "titel": "Schon wieder nicht gemacht?",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 13",
+   "thema": "Max hat Heftdienst und fragt laut „Schon wieder nicht gemacht?“; Hanna sagt schnell „Vergessen.“, obwohl sie eine Stunde dran saß. Unter „nicht gemacht“ liegen zwei Schubladen: „vergessen“ (da lacht keiner, da fragt keiner nach) und „nicht gekonnt“ (da könnte jemand lachen) – vor der Klasse nimmt sie die leichte: kein Trotz, Schutz. Aber in „vergessen“ passt keine Hilfe. In der Pause sagt Hanna leise die echte Schublade, und derselbe Max wird zur Hilfe („Soll ich’s dir zeigen?“).",
+   "reihe": "Angst vor dem Hausübungs-Streit (allein nicht schaffen, Hilfe brauchen)",
+   "angst": "Angst vor dem Hausübungs-Streit (allein nicht schaffen, Hilfe brauchen)",
+   "zeile": 13,
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Schon wieder nicht gemacht?“",
+   "kind": "Hanna, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Dann schreib mir „Vergessen“ als Nachricht.",
+   "hooks": {
+    "a": "„Schon wieder nicht gemacht?“"
+   },
+   "dauer": {
+    "a": 77.9
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/3IjeRwgYVhkO3DLwD5LB",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Lauf von Hand am 10.12. vormittags (9 Uhr Wiener Zeit): Videos 5–7 von 7 (Rang 6), die Reihe ist damit fertig. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-10 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-20 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/Bf1bWRuWOU.mp4",
+    "antwort": [
+     {
+      "postId": "cmxhaddhy014hpi07dllb5p86",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxhaddif014ipi07hgb443m9",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxhaddix014jpi07h3c8hvhf",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxhaddjn014kpi07wcvt9z8k",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-10",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-10-morgen-sie-glaubt-ich-war-faul",
    "slug": "sie-glaubt-ich-war-faul",
    "titel": "Sie glaubt, ich war faul.",
