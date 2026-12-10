@@ -69,11 +69,15 @@ damit jedes Video eine eigene Einsicht und eigene Rehooks bekommt. Ordner je Vid
 **So wird ein Video gebaut (Martins Methode):**
 
 - **Start mitten in der Situation mit dem Satz des Kindes.** Der erste gesprochene Satz (Audio-Hook) ist das Zitat aus der
-  Zelle, wörtlich; ist es länger als etwa sieben Wörter, den Kern zuerst sagen und den Rest im Lock-In nachholen. Ab Bild 1
-  Nahaufnahme auf das Kind mit klarer Gefühlslage und Sprechblase, schon in Bewegung. Die Text-Karte (höchstens sechs
-  Wörter, zwei Zeilen) ergänzt die Stimme und wiederholt sie nicht (z. B. Ort/Zeit oder die offene Frage).
+  Zelle, wörtlich und **höchstens sechs Wörter**; ist es länger, ist der Hook sein stärkstes zusammenhängendes Stück – am
+  besten das mit einer sichtbaren Handlung, einem Ort oder Ding, gern eine Weigerung – und der Rest kommt im Lock-In.
+  Ab Bild 1 Nahaufnahme auf das Kind mit klarer Gefühlslage und Sprechblase, schon in Bewegung. Die Text-Karte (höchstens
+  sechs Wörter, zwei Zeilen) ergänzt die Stimme und wiederholt sie nicht: sie nennt, was auf dem Spiel steht oder gleich
+  passiert, nicht nur Ort und Zeit. Regeln und Zahlen: STYLE.md, „Einstieg: die ersten 20 Sekunden“ (10.12.2026).
 - **Gleich danach der erste Rehook:** wer das sagt, wie alt, wo und wann – „Lena ist neun. Montag, halb acht, im Flur.“ Das
-  Alter kommt immer in den ersten Sätzen.
+  Alter kommt immer in den ersten Sätzen. **Spätestens im dritten Satz (etwa Sekunde 8) eine Wendung**, die hängen lässt
+  („Warum, weiß er selbst nicht.“). **Die Kerneinsicht kommt bis etwa Sekunde 20**: im ersten Satz von Block 1, nach höchstens
+  etwa 55 gesprochenen Wörtern.
 - **Der Winkel bestimmt die Szene und die Bezugsperson:**
 
   | Winkel | Szene und Bezugsperson |
@@ -104,8 +108,9 @@ damit jedes Video eine eigene Einsicht und eigene Rehooks bekommt. Ordner je Vid
 
 `script.md` je Video wie bisher (Kopf mit Datum/Lauf, Reihe „<Angst>“, „Video <nr> von <gesamt>: <Winkel>“, Zitat aus der
 Tabelle, Figur, Einsicht in Knoten, Rehooks mit Nummern; dann Erste 3 Sekunden, Hook-Tabelle, Skript mit Bildideen).
-Vor dem Weitermachen gegenlesen: startet es mit dem Zitat? Alter früh? Bezugsperson des Winkels sichtbar? Knoten klar?
-Rehooks zwischen allen Blöcken?
+Vor dem Weitermachen gegenlesen: startet es mit dem Zitat? Hook höchstens sechs Wörter und konkret? Text-Karte nennt, was auf
+dem Spiel steht? Alter früh? Wendung spätestens im dritten Satz? Kerneinsicht nach höchstens etwa 55 Wörtern? Bezugsperson des
+Winkels sichtbar? Knoten klar? Rehooks zwischen allen Blöcken?
 
 ## 3. Storyboard bauen (je Video)
 

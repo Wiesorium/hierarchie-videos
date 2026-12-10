@@ -26,12 +26,38 @@ Unten liegen Erlebnisse, Dinge und Personen, oben Ideen und Begriffe. Verbindung
   oder bekannte Figuren, grelle Farben, schnelle Schnitte, Musik, die die Stimme überdeckt.
 - Stimme: Martins ElevenLabs-Stimme „Wiesorium“, Voice-ID xJgIGF3FqMGNm9nOnrvZ, Modell eleven_v4, genau ein Take.
 
+## Einstieg: die ersten 20 Sekunden (Martins Vorgabe vom 10.12.2026, aus den TikTok-Zahlen)
+
+Auswertung von 42 TikTok-Videos (11.11.–9.12.2026, Windsor.ai): In der ersten Sekunde sind 27 % der Zuschauer weg, nach
+3 Sekunden die Hälfte, nach 10 Sekunden drei Viertel. Im Schnitt werden 14 von 80 Sekunden angesehen, bis zum Ende schauen
+knapp 2 %. Was in den ersten 10 Sekunden passiert, entscheidet fast allein, wie lange ein Video angesehen wird. Darum gilt:
+
+1. **Audio-Hook höchstens sechs Wörter.** Bei den Kinderzitaten hielten Hooks mit fünf bis sechs Wörtern nach 3 Sekunden
+   im Schnitt 57 % der Zuschauer, Hooks mit sieben bis acht Wörtern nur 44 %. Ist das Zitat aus der Tabelle länger, ist der
+   Hook sein stärkstes zusammenhängendes Stück (wörtlich, höchstens sechs Wörter); der Rest kommt im Lock-In.
+2. **Konkret vor abstrakt.** Als Hook das Stück nehmen, das eine sichtbare Handlung, einen Ort oder ein Ding nennt, am
+   besten eine Weigerung oder etwas, das gleich passiert („Über den Kasten spring ich nicht!“, „Ich fahr nicht auf
+   Landschulwoche.“, „Ich will da heute nicht hin.“). Gedanken über sich selbst („Ich hätt’s wissen müssen“, „… check’s
+   trotzdem nicht“) und Vergleiche („Max kapiert alles schneller“) hielten schwächer; bei solchen Zitaten trägt die
+   Text-Karte das Konkrete.
+3. **Die Text-Karte nennt, was auf dem Spiel steht oder gleich passiert**, nicht nur Ort und Zeit. Gut: „Fünf Tage. /
+   Ohne Mama.“, „Morgen Turnen. / Noch nie drüber.“, „7 · 8 = 54 / vor allen.“ Schwächer: „Dienstag, Hausübung. / Seit
+   zwanzig Minuten.“, „Dienstagabend. / Nur eine Aufgabe.“
+4. **Spätestens bei Sekunde 8 eine Wendung.** Nach Name und Alter kommt spätestens im dritten Satz des Lock-Ins eine offene
+   Frage oder ein Widerspruch, z. B. „Warum, weiß er selbst nicht.“ oder „Dabei hat Nora jeden Tag geübt.“ Zwischen
+   Sekunde 3 und 10 geht im Schnitt die Hälfte der verbliebenen Zuschauer; die stärksten Videos halten dort zwei Drittel.
+5. **Die Kerneinsicht bis Sekunde 20.** Wo die Angst wirklich wohnt (die eine Schublade), steht im ersten Satz von Block 1,
+   nach höchstens etwa 55 gesprochenen Wörtern. Nach 20 Sekunden ist im Schnitt nur noch jeder Sechste dabei.
+
+Die Stichprobe ist klein (bei den Kinderzitaten elf Videos). Die Regeln sind Arbeitshypothesen: wenn neue Zahlen da sind,
+im Dashboard (Bereich „Video-Analyse“, https://claude.ai/artifact/AJZ8L3be6FZCA99bHuZRwi) nachsehen, ob sie halten.
+
 ## Skript nach Martins Script-Guide
 
 | Teil | Länge | Aufgabe |
 | --- | --- | --- |
-| Hook | 1 Satz | in der Schulangst-Reihe das Kinderzitat aus der Tabelle, wörtlich; Text-Karte ergänzt es (max. 6 Wörter) |
-| Lock-In | 2–4 Sätze | Name und Alter (erster Rehook), die Szene mit der Bezugsperson des Winkels, ein Kontrast, der hängen lässt |
+| Hook | 1 Satz | in der Schulangst-Reihe das Kinderzitat aus der Tabelle, wörtlich, höchstens sechs Wörter (sonst sein stärkstes Stück, Rest im Lock-In); Text-Karte nennt, was auf dem Spiel steht (max. 6 Wörter) |
+| Lock-In | 2–4 Sätze | Name und Alter (erster Rehook), die Szene mit der Bezugsperson des Winkels, spätestens im dritten Satz ein Kontrast, der hängen lässt |
 | Block 1 | 3–5 Sätze | die überraschende Einsicht, gegen die übliche Meinung, mit Knoten erklärt |
 | Rehook 1 | 1 Satz | eine Tür zum nächsten Teil |
 | Block 2 | 3–5 Sätze | was in der Szene passiert |
