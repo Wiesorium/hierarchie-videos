@@ -459,10 +459,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Bei Max daheim gibt's nie Streit, der macht das allein.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-10-morgen-bei-max-daheim-gibts-nie-streit",
+     "titel": "Bei Max daheim gibt's nie Streit.",
+     "online": "2026-12-14 16:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-10"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",

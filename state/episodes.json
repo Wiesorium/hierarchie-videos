@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-10",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-10-morgen-bei-max-daheim-gibts-nie-streit",
+   "slug": "bei-max-daheim-gibts-nie-streit",
+   "titel": "Bei Max daheim gibt's nie Streit.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 13",
+   "thema": "Hanna vergleicht ihr Sieben-Uhr (Papa erklärt zum dritten Mal Geteilt mit Rest, Tränen) mit Max’ Ein-Uhr (gleich nach dem Mittagessen, satt, ausgeruht). Sieben-Uhr-Regel: Um sieben wiegt jede Rechnung doppelt. Max ist nicht klüger, er rechnet mit frischem Kopf; der Streit wohnt nicht in Hanna oder Papa, sondern um sieben am Abend. Kleiner Schritt: nur die Uhrzeit ändern – gleich nach dem Essen gehen Lesen und Rechnen allein, beim Rest hilft Mama fünf Minuten, um sieben Pferdebuch mit Papa.",
+   "reihe": "Angst vor dem Hausübungs-Streit (allein nicht schaffen, Hilfe brauchen)",
+   "angst": "Angst vor dem Hausübungs-Streit (allein nicht schaffen, Hilfe brauchen)",
+   "zeile": 13,
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Bei Max daheim gibt's nie Streit, der macht das allein.",
+   "kind": "Hanna, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: Morgen haben alle die Hausübung, nur Hanna nicht. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Bei Max daheim gibt's nie Streit.“"
+   },
+   "dauer": {
+    "a": 90.0
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/i50DHdgeI83FLudvsBfy",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf am 10.12. (4:44 Wiener Zeit): Videos 1–4 von 7 (Rang 6). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-10 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-14 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/IMgSythZPB.mp4",
+    "antwort": [
+     {
+      "postId": "cmxh1ew450pfdme07j4321mqc",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxh1ew4m0pfeme074r478dvh",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxh1ew500pffme074c6764f3",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxh1ew5o0pfgme07jsw781bn",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-10",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-10-morgen-ich-sag-lieber-wir-haben-nix-auf",
    "slug": "ich-sag-lieber-wir-haben-nix-auf",
    "titel": "Ich sag lieber, wir haben nix auf.",

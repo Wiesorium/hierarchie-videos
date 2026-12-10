@@ -1,0 +1,197 @@
+{
+ "slug": "bei-max-daheim-gibts-nie-streit",
+ "title": "Bei Max daheim gibt's nie Streit.",
+ "cta": "teaser",
+ "hero": "hanna0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 330, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Bei Max daheim gibt's nie Streit.“", "card": ["Sieben Uhr abends.", "*Schon wieder Tränen.*"]}
+ },
+ "script": {
+  "lockin": "„Der macht das allein.“ Hanna ist neun. Sieben Uhr abends, Küchentisch. Papa Thomas erklärt Geteilt mit Rest. Zum dritten Mal. Hanna weint, Papa seufzt. Und Max? Hat seine Hausübung längst fertig. Allein.",
+  "block1": "Am nächsten Tag fragt Hanna ihn: „Wann machst du die?“ „Gleich nach dem Mittagessen.“ Schau dir das als Schrank an. Ganz oben bei beiden: Hausübung. Bei Max darunter: um eins, satt, ausgeruht. Bei Hanna: um sieben, nach dem Spielen, nach dem Essen. Hanna ist müde. Papa ist müde. Sogar der Bleistift ist stumpf.",
+  "rehook1": "Ich nenne das die Sieben-Uhr-Regel. Um sieben wiegt jede Rechnung doppelt.",
+  "block2": "Max ist nicht klüger als Hanna. Er rechnet nur mit frischem Kopf. Hanna vergleicht ihr Sieben-Uhr mit seinem Ein-Uhr. Der Streit wohnt nicht in Hanna. Und nicht in Papa. Er wohnt um sieben am Abend.",
+  "rehook2": "Schau, was passiert, wenn ich nur eine Sache ändere.",
+  "block3": "Am Mittwoch macht Hanna die Hausübung gleich nach dem Essen. Lesen geht allein. Malrechnungen gehen allein. Beim Rest hilft Mama, fünf Minuten. Um sieben liegt das Heft schon im Rucksack. Papa und Hanna lesen ein Kapitel im Pferdebuch. Gleiche Hausübung. Andere Uhrzeit.",
+  "closing": "Um wie viel Uhr wohnt bei euch der Hausübungs-Streit?",
+  "cta": "Im nächsten Teil: Morgen haben alle die Hausübung, nur Hanna nicht. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": ["Um wie viel Uhr wohnt bei euch", "der Hausübungs-Streit?"],
+ "endcard": {"title": "Im nächsten Teil", "pill": "hierarchologie", "lines": ["Alle haben die Hausübung,", "nur Hanna nicht"], "button": "Folgen"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "fenster0", "type": "prop", "kind": "window", "x": 120, "y": 1010, "w": 150, "h": 150, "night": true, "keep": true, "out": "Am nächsten Tag"},
+    {"id": "mond0", "type": "icon", "kind": "moon", "x": 150, "y": 985, "size": 46, "keep": true, "out": "Am nächsten Tag"},
+    {"id": "tisch0", "type": "prop", "kind": "desk", "x": 330, "w": 320, "h": 110, "z": 3.5, "keep": true, "out": "Am nächsten Tag"},
+    {"id": "heft0", "type": "prop", "kind": "notebook", "x": 330, "y": 1352, "w": 140, "h": 50, "text": ["Mathe"], "size": 20, "z": 3.6, "keep": true, "out": "Am nächsten Tag"},
+    {"id": "hanna0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "black", "skin": "medium", "shirt": "#7CC6C0", "pants": "#4F5E8C",
+     "x": 330, "look": "right", "mood": "sad", "keep": true, "out": "end", "hop": "Gleiche Hausübung",
+     "moods": [
+      {"at": "Am nächsten Tag", "mood": "neutral"},
+      {"at": "Wann machst du", "mood": "open"},
+      {"at": "Gleich nach dem Mittagessen", "mood": "wow"},
+      {"at": "Hanna ist müde", "mood": "sad"},
+      {"at": "Max ist nicht", "mood": "neutral"},
+      {"at": "Er wohnt um", "mood": "wow"},
+      {"at": "Am Mittwoch macht", "mood": "smile"},
+      {"at": "Lesen geht", "mood": "happy"},
+      {"at": "Beim Rest hilft", "mood": "neutral"},
+      {"at": "liegt das Heft schon", "mood": "happy"},
+      {"at": "Papa und Hanna lesen", "mood": "laugh"},
+      {"at": "Gleiche Hausübung", "mood": "grin"}
+     ],
+     "gestures": [{"at": "Hanna vergleicht", "kind": "think", "dur": 1.6}, {"at": "Lesen geht", "kind": "cheer", "dur": 1.2}],
+     "talk": [["@-1.9", "@-0.2"], ["Der macht das", "end:allein"], ["Wann machst du", "end:Wann machst du die"]]},
+    {"id": "papa0", "type": "figure", "role": "papa", "hair": "short", "hairColor": "brown", "glasses": true, "skin": "light", "shirt": "#D9A55B", "pants": "#5B5F7A",
+     "x": 810, "look": "left", "mood": "neutral", "keep": true, "out": "Am nächsten Tag",
+     "moods": [{"at": "Papa seufzt", "mood": "worried"}],
+     "gestures": [{"at": "Papa Thomas erklärt", "kind": "point", "dur": 1.4}, {"at": "Papa seufzt", "kind": "shrug", "dur": 1.4}]},
+    {"id": "wolke0", "type": "icon", "kind": "rain", "x": 210, "y": 1060, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Am nächsten Tag"},
+    {"id": "herz0", "type": "icon", "kind": "heart", "x": 318, "y": 1310, "size": 46, "beat": true, "bpm": 120, "z": 3.8, "in": "always", "out": "Papa Thomas erklärt"},
+    {"id": "b_hook", "type": "bubble", "from": "hanna0", "text": "Bei Max daheim gibt's *nie* Streit.", "x": 520, "y": 1000, "maxW": 330, "size": 38, "in": "always", "out": "Der macht das"},
+    {"id": "b_h2", "type": "bubble", "from": "hanna0", "text": "… der macht das *allein*.", "x": 520, "y": 1000, "maxW": 320, "size": 40, "in": "Der macht das", "out": "Hanna ist neun"},
+    {"id": "t_hanna", "type": "tag", "text": "Hanna, neun, *3. Klasse Volksschule*", "x": 540, "y": 520, "color": "plum", "in": "Hanna ist neun", "out": "Uhr abends"},
+    {"id": "t_zeit", "type": "tag", "text": "*sieben Uhr* abends, Küchentisch", "x": 540, "y": 520, "color": "plum", "in": "Uhr abends", "out": "Papa Thomas erklärt"},
+    {"id": "c_rechnung", "type": "card", "x": 560, "y": 760, "lines": ["17 : 5 = *?*"], "size": 64, "in": "Papa Thomas erklärt", "out": "Am nächsten Tag"},
+    {"id": "t_dritt", "type": "tag", "text": "Geteilt mit Rest, *zum dritten Mal*", "x": 540, "y": 520, "color": "plum", "in": "Papa Thomas erklärt", "out": "Hanna weint"},
+    {"id": "t_traenen", "type": "tag", "text": "Tränen. *Seufzer.*", "x": 540, "y": 520, "color": "plum", "in": "Hanna weint", "out": "Und Max"},
+    {"id": "t_max", "type": "tag", "text": "Und Max? *Längst fertig.*", "x": 540, "y": 520, "color": "rose", "in": "Und Max", "out": "Am nächsten Tag"}
+   ]
+  },
+  {
+   "at": "Am nächsten Tag",
+   "chord": "D",
+   "elements": [
+    {"id": "baum", "type": "prop", "kind": "tree", "x": 990, "w": 280, "h": 500, "in": "Am nächsten Tag", "out": "Am Mittwoch macht"},
+    {"id": "max0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "brown", "skin": "light", "shirt": "#A9C8E8", "pants": "#4E5A70",
+     "x": 740, "look": "left", "mood": "smile", "enter": "fade", "in": "Am nächsten Tag", "keep": true, "out": "Am Mittwoch macht",
+     "moods": [{"at": "Max ist nicht", "mood": "grin"}],
+     "gestures": [{"at": "Gleich nach dem Mittagessen", "kind": "shrug", "dur": 1.2}],
+     "talk": [["Gleich nach dem Mittagessen", "end:Mittagessen"]]},
+    {"id": "t_tag", "type": "tag", "text": "am nächsten Tag, *in der Pause*", "x": 540, "y": 520, "color": "plum", "in": "Am nächsten Tag", "out": "Schau dir das als"},
+    {"id": "b_h3", "type": "bubble", "from": "hanna0", "text": "Wann machst *du* die?", "x": 500, "y": 1000, "maxW": 300, "size": 40, "in": "Wann machst du", "out": "Gleich nach dem Mittagessen"},
+    {"id": "b_max1", "type": "bubble", "from": "max0", "text": "Gleich nach dem *Mittagessen*.", "x": 680, "y": 990, "maxW": 320, "size": 38, "in": "Gleich nach dem Mittagessen", "out": "Schau dir das als"}
+   ]
+  },
+  {
+   "at": "Schau dir das als",
+   "chord": "G",
+   "elements": [
+    {"id": "schrank_h", "type": "cabinet", "x": 300, "y": 470, "w": 420, "rowH": 96, "legs": 0, "ground": 756,
+     "rows": [["h_hu"], ["h_zeit", "h_kopf"]],
+     "in": "Schau dir das als", "keep": true, "out": "Der Streit wohnt",
+     "drawers": {
+      "h_hu": {"label": "Hausübung", "color": "kids", "size": 34, "in": "Ganz oben bei beiden"},
+      "h_zeit": {"label": "um sieben", "color": "kids", "size": 30, "in": "Bei Hanna um", "states": [{"at": "Bei Hanna um", "state": "red"}, {"at": "Hanna vergleicht", "state": "glow+red"}]},
+      "h_kopf": {"label": "müde", "color": "kids", "size": 30, "in": "Hanna ist müde", "states": [{"at": "Hanna ist müde", "state": "heavy"}]}
+     }},
+    {"id": "schrank_m", "type": "cabinet", "x": 790, "y": 470, "w": 420, "rowH": 96, "legs": 0, "ground": 756,
+     "rows": [["m_hu"], ["m_zeit", "m_kopf"]],
+     "in": "Schau dir das als", "keep": true, "out": "Der Streit wohnt",
+     "drawers": {
+      "m_hu": {"label": "Hausübung", "color": "idea", "size": 34, "in": "Ganz oben bei beiden"},
+      "m_zeit": {"label": "um eins", "color": "fresh", "size": 30, "in": "Bei Max darunter", "states": [{"at": "Hanna vergleicht", "state": "glow"}]},
+      "m_kopf": {"label": "ausgeruht", "sub": "satt", "color": "fresh", "size": 26, "in": "satt ausgeruht"}
+     }},
+    {"id": "t_nh", "type": "tag", "text": "Hanna", "x": 300, "y": 810, "color": "plum", "in": "Ganz oben bei beiden", "out": "Der Streit wohnt"},
+    {"id": "t_nm", "type": "tag", "text": "Max", "x": 790, "y": 810, "color": "plum", "in": "Ganz oben bei beiden", "out": "Der Streit wohnt"},
+    {"id": "t_beide", "type": "tag", "text": "ganz oben bei beiden: *Hausübung*", "x": 540, "y": 940, "color": "plum", "in": "Ganz oben bei beiden", "out": "Bei Max darunter"},
+    {"id": "t_bmax", "type": "tag", "text": "bei Max: *um eins, ausgeruht*", "x": 540, "y": 940, "color": "plum", "in": "Bei Max darunter", "out": "Bei Hanna um"},
+    {"id": "t_bhanna", "type": "tag", "text": "bei Hanna: *um sieben, müde*", "x": 540, "y": 940, "color": "plum", "in": "Bei Hanna um", "out": "Papa ist müde"},
+    {"id": "t_papa", "type": "tag", "text": "Papa: *auch müde*", "x": 540, "y": 940, "color": "plum", "in": "Papa ist müde", "out": "Sogar der Bleistift"},
+    {"id": "t_stift", "type": "tag", "text": "Sogar der Bleistift ist *stumpf*.", "x": 540, "y": 940, "color": "plum", "in": "Sogar der Bleistift", "out": "Ich nenne das"},
+    {"id": "stift", "type": "icon", "kind": "pencil", "x": 545, "y": 800, "size": 64, "in": "Sogar der Bleistift", "out": "Ich nenne das"}
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {"id": "st_regel", "type": "stamp", "text": "Sieben-Uhr-Regel", "x": 540, "y": 940, "rot": -0.06, "size": 58, "in": "Ich nenne das", "out": "wiegt jede"},
+    {"id": "t_doppelt", "type": "tag", "text": "Um sieben wiegt jede Rechnung *doppelt*.", "x": 540, "y": 940, "color": "rose", "in": "wiegt jede", "out": "Max ist nicht"}
+   ]
+  },
+  {
+   "at": "Max ist nicht",
+   "chord": "Bm",
+   "elements": [
+    {"id": "t_klueger", "type": "tag", "text": "Max ist *nicht klüger*.", "x": 540, "y": 940, "color": "plum", "in": "Max ist nicht", "out": "Er rechnet nur"},
+    {"id": "t_frisch", "type": "tag", "text": "nur ein *frischer Kopf*", "x": 540, "y": 940, "color": "plum", "in": "Er rechnet nur", "out": "Hanna vergleicht"},
+    {"id": "l_vgl", "type": "link", "from": "h_zeit", "to": "m_zeit", "style": "red", "in": "Hanna vergleicht", "out": "Der Streit wohnt"},
+    {"id": "t_vgl", "type": "tag", "text": "Sieben-Uhr *gegen* Ein-Uhr", "x": 540, "y": 940, "color": "plum", "in": "Hanna vergleicht", "out": "Der Streit wohnt"},
+    {"id": "baum_streit", "type": "tree", "x": 540, "y": 520, "w": 860, "rowGap": 230, "in": "Der Streit wohnt", "out": "Am Mittwoch macht",
+     "levels": [
+      [{"id": "streit", "label": "Streit", "color": "kids", "in": "Der Streit wohnt", "states": [{"at": "Der Streit wohnt", "state": "heavy+red"}, {"at": "Er wohnt um", "state": "normal"}]}],
+      [{"id": "s_hanna", "label": "Hanna", "color": "people", "in": "nicht in Hanna", "states": [{"at": "nicht in Hanna+0.4", "state": "cross"}]},
+       {"id": "s_papa", "label": "Papa", "color": "people", "in": "nicht in Papa", "states": [{"at": "nicht in Papa+0.4", "state": "cross"}]},
+       {"id": "s_sieben", "label": "um sieben", "color": "idea", "in": "Er wohnt um", "states": [{"at": "Er wohnt um", "state": "glow"}]}]
+     ],
+     "links": [
+      {"from": "streit", "to": "s_hanna", "style": "dashed", "in": "nicht in Hanna"},
+      {"from": "streit", "to": "s_papa", "style": "dashed", "in": "nicht in Papa"},
+      {"from": "streit", "to": "s_sieben", "style": "gold", "in": "Er wohnt um"}
+     ]},
+    {"id": "t_wohnt", "type": "tag", "text": "*nicht* in Hanna · *nicht* in Papa", "x": 540, "y": 940, "color": "plum", "in": "nicht in Hanna", "out": "Er wohnt um"},
+    {"id": "t_abend", "type": "tag", "text": "Er wohnt *um sieben am Abend*.", "x": 540, "y": 940, "color": "rose", "in": "Er wohnt um", "out": "Schau was passiert"}
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {"id": "t_sache", "type": "tag", "text": "Schau, was passiert, wenn ich *eine Sache* ändere.", "x": 540, "y": 940, "color": "rose", "in": "Schau was passiert", "out": "Am Mittwoch macht"}
+   ]
+  },
+  {
+   "at": "Am Mittwoch macht",
+   "chord": "G",
+   "elements": [
+    {"id": "fenster1", "type": "prop", "kind": "window", "x": 120, "y": 1010, "w": 150, "h": 150, "enter": "fade", "in": "Am Mittwoch macht", "out": "liegt das Heft schon"},
+    {"id": "sonne1", "type": "icon", "kind": "sun", "x": 150, "y": 985, "size": 50, "in": "Am Mittwoch macht", "out": "liegt das Heft schon"},
+    {"id": "fenster2", "type": "prop", "kind": "window", "x": 120, "y": 1010, "w": 150, "h": 150, "night": true, "enter": "fade", "in": "liegt das Heft schon", "out": "end"},
+    {"id": "mond2", "type": "icon", "kind": "moon", "x": 150, "y": 985, "size": 46, "in": "liegt das Heft schon", "out": "end"},
+    {"id": "tisch1", "type": "prop", "kind": "desk", "x": 330, "w": 320, "h": 110, "z": 3.5, "enter": "fade", "in": "Am Mittwoch macht", "out": "end"},
+    {"id": "rucksack1", "type": "prop", "kind": "backpack", "x": 565, "w": 120, "h": 150, "color": "#F2A7B8", "z": 3.7, "enter": "fade", "in": "Am Mittwoch macht", "out": "end"},
+    {"id": "heft1", "type": "prop", "kind": "notebook", "x": 330, "y": 1352, "w": 140, "h": 50, "text": ["Mathe"], "size": 20, "z": 3.6, "in": "Am Mittwoch macht", "out": "end",
+     "moves": [{"at": "liegt das Heft schon", "x": 565, "y": 1322, "dur": 0.9}]},
+    {"id": "schrank_h2", "type": "cabinet", "x": 540, "y": 470, "w": 600, "rowH": 96, "legs": 0, "ground": 756,
+     "rows": [["h2_hu"], ["h2_lesen", "h2_mal", "h2_rest"]],
+     "in": "Am Mittwoch macht", "out": "end",
+     "drawers": {
+      "h2_hu": {"label": "Hausübung", "sub": "gleich nach dem Essen", "color": "fresh", "size": 34, "in": "Am Mittwoch macht", "states": [{"at": "Gleiche Hausübung", "state": "gold"}]},
+      "h2_lesen": {"label": "Lesen", "sub": "allein", "color": "fresh", "size": 26, "in": "Lesen geht", "states": [{"at": "Lesen geht allein", "state": "check"}]},
+      "h2_mal": {"label": "Mal-", "sub": "rechnungen", "color": "baby", "size": 24, "in": "Malrechnungen gehen", "states": [{"at": "gehen allein", "state": "check"}]},
+      "h2_rest": {"label": "Rest", "sub": "mit Mama", "color": "kids", "size": 26, "in": "Beim Rest hilft", "states": [{"at": "Beim Rest hilft", "state": "glow"}, {"at": "liegt das Heft schon", "state": "check"}]}
+     }},
+    {"id": "mama0", "type": "figure", "role": "mama", "hair": "bun", "hairColor": "blond", "skin": "light", "shirt": "#C9B6E4", "pants": "#6B5B7B",
+     "x": 820, "look": "left", "mood": "smile", "enter": "fade", "in": "Beim Rest hilft", "out": "liegt das Heft schon",
+     "gestures": [{"at": "fünf Minuten", "kind": "point", "dur": 1.2}]},
+    {"id": "papa1", "type": "figure", "role": "papa", "hair": "short", "hairColor": "brown", "glasses": true, "skin": "light", "shirt": "#D9A55B", "pants": "#5B5F7A",
+     "x": 820, "look": "left", "mood": "happy", "enter": "fade", "in": "Papa und Hanna lesen", "out": "end",
+     "moods": [{"at": "Gleiche Hausübung", "mood": "laugh"}]},
+    {"id": "buch", "type": "prop", "kind": "book", "x": 600, "y": 1150, "w": 170, "h": 120, "color": "sage", "text": ["Pferde"], "size": 30, "in": "Papa und Hanna lesen", "out": "end"},
+    {"id": "t_mittwoch", "type": "tag", "text": "Mittwoch, *gleich nach dem Essen*", "x": 540, "y": 940, "color": "plum", "in": "Am Mittwoch macht", "out": "Lesen geht"},
+    {"id": "t_lesen", "type": "tag", "text": "Lesen: *allein*", "x": 540, "y": 940, "color": "plum", "in": "Lesen geht", "out": "Malrechnungen gehen"},
+    {"id": "t_mal", "type": "tag", "text": "Malrechnungen: *allein*", "x": 540, "y": 940, "color": "plum", "in": "Malrechnungen gehen", "out": "Beim Rest hilft"},
+    {"id": "t_rest", "type": "tag", "text": "beim Rest: Mama, *fünf Minuten*", "x": 540, "y": 940, "color": "plum", "in": "Beim Rest hilft", "out": "liegt das Heft schon"},
+    {"id": "t_rucksack", "type": "tag", "text": "um sieben: Heft *im Rucksack*", "x": 540, "y": 940, "color": "plum", "in": "liegt das Heft schon", "out": "Papa und Hanna lesen"},
+    {"id": "t_buch", "type": "tag", "text": "ein Kapitel *Pferdebuch*", "x": 540, "y": 940, "color": "plum", "in": "Papa und Hanna lesen", "out": "Gleiche Hausübung"},
+    {"id": "t_gleich", "type": "tag", "text": "Gleiche Hausübung. *Andere Uhrzeit.*", "x": 540, "y": 940, "color": "rose", "in": "Gleiche Hausübung", "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "Und Max", "x": 540, "y": 520},
+  {"at": "Bei Max darunter", "x": 790, "y": 660},
+  {"at": "Sogar der Bleistift", "x": 545, "y": 800},
+  {"at": "wiegt jede", "x": 540, "y": 940},
+  {"at": "Er rechnet nur", "x": 540, "y": 940},
+  {"at": "Er wohnt um", "x": 820, "y": 750},
+  {"at": "liegt das Heft schon", "x": 565, "y": 1300},
+  {"at": "Gleiche Hausübung", "x": 540, "y": 940}
+ ]
+}
