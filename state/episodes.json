@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-11",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-11-morgen-ich-hab-ein-sieb-statt-einem-gehirn",
+   "slug": "ich-hab-ein-sieb-statt-einem-gehirn",
+   "titel": "Ich hab ein Sieb statt einem Gehirn.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 10",
+   "thema": "Freitagmittag nach dem Bio-Test, eine Frage blieb leer. Papa gießt Nudeln ab, widerspricht nicht und hält Simon das Sieb hin: Ein Sieb ist nicht kaputt, es behält die Nudeln und lässt das Wasser durch – jedes Gehirn ist so ein Sieb. Hängen geblieben ist alles, was an etwas hängt, das Simon kennt (Opas Schuppen, Max’ Delfin, Opas Teich, Emil in der Pause); durchgerutscht nur ein Wort aus dem Heft (Kiemen). Haken-Regel. Kleiner Schritt: Opas Goldfische geben den Kiemen einen Haken; neues Etikett „Sieb mit Haken“.",
+   "reihe": "Angst, sich den Stoff nicht merken zu können",
+   "angst": "Angst, sich den Stoff nicht merken zu können",
+   "zeile": 10,
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ich hab ein Sieb statt einem Gehirn.",
+   "kind": "Simon, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind solche Haken findest, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Hab ein Sieb statt einem Gehirn.“"
+   },
+   "dauer": {
+    "a": 90.33
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/J3jOMft1BGGKiajVElrd",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf 11.12.2026 (4:44 Wiener Zeit): Videos 5–7 von 7 (Rang 7), die am Vorabend angefangene Angst fertig gemacht. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-11 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-31 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/ZpfPEChKYS.mp4",
+    "antwort": [
+     {
+      "postId": "cmxigsij8012wo307uztu83zy",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxigsijp012xo307o98rlwaw",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxigsik3012yo307fmk6d87o",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxigsiki012zo3074tx3g6tn",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-11",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-11-morgen-was-das-weisst-du-nicht-mehr",
    "slug": "was-das-weisst-du-nicht-mehr",
    "titel": "Was, das weißt du nicht mehr?",

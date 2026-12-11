@@ -584,10 +584,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Ich hab ein Sieb statt einem Gehirn.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-11-morgen-ich-hab-ein-sieb-statt-einem-gehirn",
+     "titel": "Ich hab ein Sieb statt einem Gehirn.",
+     "online": "2026-12-31 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-11"
     },
     {
      "winkel": "Versagensangst vor Eltern",
