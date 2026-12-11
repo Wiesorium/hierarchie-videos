@@ -397,6 +397,48 @@ const PROPS = {
       if (p.steam) steam(ctx, x, sy - ry, w, t);
     }
   },
+  // Kitchen sieve (Nudelsieb) standing on y like the bowl (rim at y - h): pale metal half-bowl full of little holes, a long
+  // handle to the right ("look": "left" puts it on the left). "noodles": true heaps noodles in it (what stays in the sieve);
+  // "drip": true lets water drops fall from the holes below y (hang it over a pot, drops fall "dripLen" px, default 1.3·h).
+  sieve(ctx, x, y, w = 240, h = 100, p = {}, t = 0) {
+    const c1 = p.color ? col(p.color) : '#C9D6E2', rimY = y - h, side = p.look === 'left' ? -1 : 1;
+    if (p.drip) {
+      ctx.save(); ctx.fillStyle = '#9CC7E8';
+      const len = p.dripLen ?? h * 1.3;
+      for (let i = 0; i < 7; i++) {
+        const fx = ((i * 0.37) % 1) * 1.2 - 0.6, ph = ((t * 0.85 + i / 7) % 1 + 1) % 1;
+        const bx = x + fx * w * 0.5, by = rimY + h * Math.sqrt(Math.max(0, 1 - fx * fx)) - 4;
+        const r = Math.max(4, w * 0.02);
+        ctx.globalAlpha = (1 - ph) * 0.9;
+        ctx.beginPath(); ctx.arc(bx, by + ph * len, r, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(bx - r * 0.8, by + ph * len - r * 0.3); ctx.lineTo(bx, by + ph * len - r * 2.2); ctx.lineTo(bx + r * 0.8, by + ph * len - r * 0.3); ctx.fill();
+      }
+      ctx.restore();
+    }
+    // handle behind the rim
+    fillShape(ctx, () => rrect(ctx, side > 0 ? x + w / 2 - 6 : x - w / 2 - w * 0.55 + 6, rimY - 9, w * 0.55, 20, 10), '#B3C2D0', { depth: 0.4 });
+    fillShape(ctx, () => { ctx.beginPath(); ctx.arc(x + side * (w / 2 + w * 0.5), rimY + 1, 7, 0, Math.PI * 2); }, C.paper, { sh: false });
+    if (p.noodles) {
+      const base = rimY + 4, hh = w * 0.2;
+      fillShape(ctx, () => { ctx.beginPath(); ctx.ellipse(x, base, w / 2 - 6, hh, 0, Math.PI, 0); ctx.closePath(); }, '#F6E3A6', { depth: 0.4 });
+      ctx.save(); ctx.strokeStyle = '#E3C163'; ctx.lineWidth = Math.max(3, w * 0.018); ctx.lineCap = 'round';
+      for (const [ox, oy, s] of [[-0.28, 0.25, 1], [-0.05, 0.5, -1], [0.2, 0.3, 1], [0.05, 0.12, -1], [-0.18, 0.08, 1], [0.32, 0.1, -1]]) {
+        ctx.beginPath();
+        for (let k = 0; k <= 10; k++) { const xx = x + ox * w + (k / 10 - 0.5) * w * 0.22, yy = base - oy * hh + Math.sin(k * 1.1) * hh * 0.12 * s; if (k === 0) ctx.moveTo(xx, yy); else ctx.lineTo(xx, yy); }
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+    fillShape(ctx, () => { ctx.beginPath(); ctx.ellipse(x, rimY, w / 2, h, 0, 0, Math.PI); ctx.closePath(); }, c1);
+    // the holes: rows of little dots inside the bowl
+    ctx.save(); ctx.beginPath(); ctx.ellipse(x, rimY, w / 2 - 10, h - 10, 0, 0, Math.PI); ctx.closePath(); ctx.clip();
+    ctx.fillStyle = 'rgba(74,53,82,0.3)'; const s = Math.max(12, w * 0.075), r = Math.max(2.5, w * 0.012);
+    for (let yy = rimY + s * 0.9, row = 0; yy < y; yy += s * 0.8, row++)
+      for (let xx = x - w / 2 + (row % 2 ? s / 2 : 0); xx < x + w / 2; xx += s) { ctx.beginPath(); ctx.arc(xx, yy, r, 0, Math.PI * 2); ctx.fill(); }
+    ctx.restore();
+    fillShape(ctx, () => rrect(ctx, x - w * 0.32, rimY + h * 0.2, w * 0.18, 10, 5), 'rgba(255,255,255,0.5)', { sh: false });
+    fillShape(ctx, () => rrect(ctx, x - w / 2 - 8, rimY - 10, w + 16, 22, 11), c1, { depth: 0.5 });
+  },
   // Salt shaker standing on y (a table top): pale glass with white salt, silver dome cap with holes. "pour": true turns it
   // upside down over the point x/y with a little shake and lets grains fall (y is then the cap tip; grains fall below).
   salt(ctx, x, y, w = 70, h = 120, p = {}, t = 0) { drawSalt(ctx, x, y, w, h, p.pour, t, p.color ? col(p.color) : null); },

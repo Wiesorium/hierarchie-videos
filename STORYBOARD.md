@@ -137,7 +137,7 @@ gewellte Schichten, `"slots"`: wie viele Schichten hineinpassen, damit mehrere F
 überblenden, `"crumbs": true` streut Fetawürfel obenauf, `"steam": true` lässt es dampfen) (y = Boden, Standard 1478; Topf/Tasse/Teller auf einem Tisch: y = Tischplatte) sowie `blackboard`, `notebook`, `phone`, `book`, `clock`, `window` (`"night": true` = Abendhimmel, `"pane"` = eigene Scheibenfarbe), `tv`, `laptop`, `stars`,
 `vault` (Turnkasten aus `segments` Holzteilen, Standard 5, oben schmaler, mit Griffloch, gepolsterter Deckel in `pad`; w = Breite
 unten, h = Höhe, z. B. `"w": 280, "h": 200` neben einem Kind; niedriger machen: zweiten Kasten mit weniger Teilen am selben Anker
-einblenden (`"enter": "none"`) und ein loses Teil `"segments": 1, "lid": false` mit `moves` abheben), `mat` (Turnmatte, Standard
+einblenden (`"enter": "none"`) und ein loses Teil `"segments": 1, "lid": false` mit `moves` abheben), `sieve` (Nudelsieb aus hellem Metall mit Löchern und Stiel nach rechts, `"look": "left"` nach links; steht auf y wie die Schüssel, Rand bei y − h; `"noodles": true` häuft Nudeln hinein = was hängen bleibt, `"drip": true` lässt Wassertropfen unten herausfallen (`"dripLen"` px, Standard 1,3·h), z. B. über einem `pot`), `mat` (Turnmatte, Standard
 hellblau, w × h, Oberkante y − h; ein Kind landet mit y = 1478 − h darauf), `springboard` (Sprungbrett, hinten flach, vorn hoch,
 Richtung `look`), `piano` (Klavier, aufrecht von vorn: Holzgehäuse in `color`, Notenblatt mit Linien (`text` schreibt
 darauf), Tastatur bei y − 0,48·h; Standard `"w": 380, "h": 330`; ein Kind sitzt davor auf einer `bench` mit `pose: "sit"`), `paper` (Kinderzeichnung: weißes Blatt, leicht schräg (`"rot"`), oben Buntstift-Himmel (`"sky"`: Farbe oder `false`), unten Wiese
