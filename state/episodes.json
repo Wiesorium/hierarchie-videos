@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-11",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-11-morgen-meine-eltern-erwarten-eine-gute-note",
+   "slug": "meine-eltern-erwarten-eine-gute-note",
+   "titel": "Meine Eltern erwarten eine gute Note.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 10",
+   "thema": "Abendessen vor dem Bio-Test: Papa fragt „Und, kannst du’s?“, und auf einmal ist alles weg, obwohl Simon es am Nachmittag noch wusste. Nicht der Kopf ist leer: Ganz oben liegt schwer die gute Note, unter dem Druck klemmen die Schubladen. Ida (sechs) fragt von unten, ohne Note („Warum ist die Fledermaus kein Vogel?“), und die Schubladen gehen eine nach der anderen auf. Überraschung: Papa hat gar nicht nach einer Note gefragt; „Eine gute Note wär schön. Aber dass du’s Ida erklären kannst, ist mehr.“ Die Note rutscht vom Schrank; ob’s morgen eine gute Note wird, weiß noch keiner.",
+   "reihe": "Angst, sich den Stoff nicht merken zu können",
+   "angst": "Angst, sich den Stoff nicht merken zu können",
+   "zeile": 10,
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Meine Eltern erwarten eine gute Note.",
+   "kind": "Simon, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "cta": "eltern",
+   "cta_text": "Probier's heute aus: Frag nicht „Kannst du's?“, sondern „Erklär's mir, als wär ich sechs.“ Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Meine Eltern erwarten eine gute Note.“"
+   },
+   "dauer": {
+    "a": 86.83
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/J3jOMft1BGGKiajVElrd",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf 11.12.2026 (4:44 Wiener Zeit): Videos 5–7 von 7 (Rang 7), die am Vorabend angefangene Angst fertig gemacht. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-11 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-02 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/SdJ4N7nKzO.mp4",
+    "antwort": [
+     {
+      "postId": "cmxigsqq0013ao30732xebjiq",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxigsqqh013bo307dot50tq9",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxigsqqv013co307jygzcl8x",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxigsqrb013do307qbfd5ls5",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-11",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-11-morgen-ich-hab-ein-sieb-statt-einem-gehirn",
    "slug": "ich-hab-ein-sieb-statt-einem-gehirn",
    "titel": "Ich hab ein Sieb statt einem Gehirn.",

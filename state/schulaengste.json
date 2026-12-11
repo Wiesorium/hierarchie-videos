@@ -528,7 +528,7 @@
   },
   {
    "angst": "Angst, sich den Stoff nicht merken zu können",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Simon, elf, 1. Klasse Gymnasium; Mama Verena (blonder Pferdeschwanz, salbeigrüner Pulli), Papa Christoph (kurze dunkle Haare, weinroter Pulli), kleine Schwester Ida (6); Opa Walter (graue Haare, Brille, ockerfarbene Weste) mit Garten: Teich mit Goldfischen und Kaulquappen, Eidechse auf der Mauer, Fledermaus im Schuppen, Amsel am Futterhaus; Biologielehrerin Frau Leitner (lange blonde Haare, smaragdgrüne Strickjacke); Banknachbar Emil (schwarze Stachelhaare, gelbes Shirt); Max aus der Klasse (kurze braune Haare, korallrotes Shirt; war im Sommer am Meer); Simon: rote kurze Haare, Brille, petrolblaues Shirt, braune Hose; Stoff der Reihe: Biologie, die fünf Wirbeltier-Klassen (Fische, Lurche, Kriechtiere, Vögel, Säugetiere), Test am Freitag; Orte: Simons Schreibtisch mit Abendfenster, Biologie-Klasse mit Tafel, Opas Garten mit Teich",
    "videos": [
     {
@@ -594,10 +594,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Meine Eltern erwarten eine gute Note.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-11-morgen-meine-eltern-erwarten-eine-gute-note",
+     "titel": "Meine Eltern erwarten eine gute Note.",
+     "online": "2027-01-02 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-11"
     }
    ],
    "zeile": 10,
