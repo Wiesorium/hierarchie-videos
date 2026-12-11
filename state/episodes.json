@@ -2,6 +2,65 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-11",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-11-morgen-was-das-weisst-du-nicht-mehr",
+   "slug": "was-das-weisst-du-nicht-mehr",
+   "titel": "Was, das weißt du nicht mehr?",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 10",
+   "thema": "Pause vor dem Bio-Test: Emil fragt Simon ab, Simon weiß es nicht mehr, obwohl er es ins Heft geschrieben hat; Emil hat nichts aufgeschrieben und weiß es, weil er es seiner Oma erzählt hat. Aufschreiben ist Reinlegen, gemerkt wird beim Rausholen. Reaktion der Mitschüler: Simon hört „Du merkst dir nichts“, Emil meint „Ich weiß es noch“. Kleiner Schritt: „Erklär’s mir. Und frag mich in der nächsten Pause nochmal.“ – wechselwarm an Opas Mauer gehängt und in der nächsten Pause selbst rausgeholt.",
+   "reihe": "Angst, sich den Stoff nicht merken zu können",
+   "angst": "Angst, sich den Stoff nicht merken zu können",
+   "zeile": 10,
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Was, das weißt du nicht mehr? Haben wir doch gestern gemacht!“",
+   "kind": "Simon, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Dann schreib mir „Merken“ als Nachricht.",
+   "hooks": {
+    "a": "„Was, das weißt du nicht mehr?“"
+   },
+   "dauer": {
+    "a": 87.37
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/J3jOMft1BGGKiajVElrd",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf 11.12.2026 (4:44 Wiener Zeit): Videos 5–7 von 7 (Rang 7), die am Vorabend angefangene Angst fertig gemacht. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-11 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-29 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/JP5hcpWi60.mp4",
+    "antwort": [
+     {
+      "postId": "cmxigs7x8011uo307ys3eqeqs",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxigs7xp011vo307ofhnwwnk",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxigs7y2011wo307hf9lrlhr",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxigs7yq011xo307tc5nc48i",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-10",
    "slot": "abend",
    "ordner": "episodes/2026-12-10-abend-die-lehrerin-merkt-dass-ich-nichts-kann",

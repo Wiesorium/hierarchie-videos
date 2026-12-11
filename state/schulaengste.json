@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-10 19:45",
+  "eingelesen": "2026-12-11 04:44",
   "statusspalte": "O"
  },
  "winkel": [
@@ -574,10 +574,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "„Was, das weißt du nicht mehr? Haben wir doch gestern gemacht!“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-11-morgen-was-das-weisst-du-nicht-mehr",
+     "titel": "Was, das weißt du nicht mehr?",
+     "online": "2026-12-29 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-11"
     },
     {
      "winkel": "Zukunftslabel",

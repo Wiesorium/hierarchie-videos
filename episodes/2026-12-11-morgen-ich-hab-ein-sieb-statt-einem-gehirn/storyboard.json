@@ -1,0 +1,1042 @@
+{
+ "slug": "ich-hab-ein-sieb-statt-einem-gehirn",
+ "title": "Ich hab ein Sieb statt einem Gehirn.",
+ "cta": "kurs-bio",
+ "hero": "simon0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 320,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Hab ein Sieb statt einem Gehirn.“",
+   "card": [
+    "Test vorbei.",
+    "*Eine Frage leer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Simon ist elf, der Bio-Test ist vorbei. Papa gießt gerade Nudeln ab. Er widerspricht nicht. Er hält Simon das Sieb hin.",
+  "block1": "Ein Sieb ist nicht kaputt. Es behält die Nudeln und lässt nur das Wasser durch. Jedes Gehirn ist so ein Sieb. Auch Papas. Schau dir das als Knoten an. Ganz oben klebt Simons Etikett: Sieb statt Gehirn. Darunter der Test. Hängen geblieben: Fledermaus, Wal, Frosch, Eidechse. Durchgerutscht ist nur eine Frage: Wie atmen Fische?",
+  "rehook1": "Warum gerade die vier? Ich nenne das die Haken-Regel.",
+  "block2": "Unter allem, was hängen blieb, hängt etwas, das Simon kennt. Die Fledermaus: Opas Schuppen. Der Wal: Max' Delfin. Der Frosch: Opas Teich. Die Eidechse: Emil in der Pause. Unter den Fischen hängt nichts. Nur ein Wort aus dem Heft. Was an etwas hängt, bleibt im Sieb.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Papa fragt: „Wo hast du schon mal einen Fisch atmen sehen?“ Simon überlegt. Bei Opa. Die Goldfische klappen hinten am Kopf so auf und zu. „Das sind die Kiemen“, sagt Papa. Jetzt hängt auch das an etwas. Und das Etikett ganz oben heißt jetzt: Sieb mit Haken.",
+  "closing": "Was ist bei deinem Kind schon hängen geblieben?",
+  "cta": "Wie du mit deinem Kind solche Haken findest, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Was ist bei deinem Kind",
+  "schon hängen geblieben?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 880,
+     "w": 160,
+     "h": 160,
+     "keep": true,
+     "out": "Schau dir das"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "table",
+     "x": 320,
+     "w": 360,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "test0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 300,
+     "y": 1342,
+     "w": 150,
+     "h": 46,
+     "text": [
+      "Test"
+     ],
+     "size": 22,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "theke",
+     "type": "prop",
+     "kind": "table",
+     "x": 720,
+     "w": 250,
+     "h": 170,
+     "color": "#E3D3BD",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "topf",
+     "type": "prop",
+     "kind": "pot",
+     "x": 705,
+     "y": 1308,
+     "w": 160,
+     "h": 100,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "sieb0",
+     "type": "prop",
+     "kind": "sieve",
+     "x": 690,
+     "y": 1170,
+     "w": 180,
+     "h": 72,
+     "noodles": true,
+     "drip": true,
+     "dripLen": 60,
+     "z": 3.7,
+     "in": "always",
+     "out": "Ein Sieb ist nicht",
+     "moves": [
+      {
+       "at": "Er hält Simon",
+       "x": 470,
+       "y": 1250,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "simon0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#3F8A8C",
+     "pants": "#7A6A58",
+     "x": 290,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "hop": "Sieb mit Haken",
+     "moods": [
+      {
+       "at": "Simon ist elf",
+       "mood": "sad"
+      },
+      {
+       "at": "Er widerspricht",
+       "mood": "open"
+      },
+      {
+       "at": "Er hält Simon",
+       "mood": "wow"
+      },
+      {
+       "at": "Jedes Gehirn",
+       "mood": "open"
+      },
+      {
+       "at": "Hängen geblieben",
+       "mood": "smile"
+      },
+      {
+       "at": "Durchgerutscht",
+       "mood": "worried"
+      },
+      {
+       "at": "Unter allem",
+       "mood": "open"
+      },
+      {
+       "at": "Unter den Fischen",
+       "mood": "worried"
+      },
+      {
+       "at": "Simon überlegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Bei Opa",
+       "mood": "happy"
+      },
+      {
+       "at": "Das sind die Kiemen",
+       "mood": "grin"
+      },
+      {
+       "at": "Sieb mit Haken",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Simon überlegt",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Die Goldfische",
+       "kind": "raise",
+       "dur": 1.2
+      },
+      {
+       "at": "Sieb mit Haken",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "@-2.1",
+       "@-0.2"
+      ],
+      [
+       "Bei Opa",
+       "end:auf und zu"
+      ]
+     ]
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#9E3B4E",
+     "pants": "#4F5B7A",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Er widerspricht",
+       "mood": "smile"
+      },
+      {
+       "at": "Auch Papas",
+       "mood": "laugh"
+      },
+      {
+       "at": "Papa fragt",
+       "mood": "open"
+      },
+      {
+       "at": "Das sind die Kiemen",
+       "mood": "happy"
+      },
+      {
+       "at": "Sieb mit Haken",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er hält Simon",
+       "kind": "point",
+       "dur": 1.0
+      },
+      {
+       "at": "Auch Papas",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "Papa fragt",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Das sind die Kiemen",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Papa fragt+0.4",
+       "end:atmen sehen"
+      ],
+      [
+       "Das sind die Kiemen",
+       "end:Kiemen"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 140,
+     "y": 1060,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Ein Sieb ist nicht"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 280,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Er widerspricht"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "simon0",
+     "text": "Ich hab ein *Sieb* statt einem Gehirn.",
+     "x": 420,
+     "y": 1000,
+     "maxW": 300,
+     "size": 34,
+     "in": "always",
+     "out": "Simon ist elf"
+    },
+    {
+     "id": "t_simon",
+     "type": "tag",
+     "text": "Simon, elf · *Bio-Test vorbei*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Simon ist elf",
+     "out": "Papa gießt"
+    },
+    {
+     "id": "t_papa",
+     "type": "tag",
+     "text": "Papa gießt *Nudeln* ab.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Papa gießt",
+     "out": "Er widerspricht"
+    },
+    {
+     "id": "t_wider",
+     "type": "tag",
+     "text": "Papa *widerspricht nicht*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Er widerspricht",
+     "out": "Er hält Simon"
+    },
+    {
+     "id": "t_hin",
+     "type": "tag",
+     "text": "Er hält Simon *das Sieb* hin.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Er hält Simon",
+     "out": "Ein Sieb ist nicht"
+    }
+   ]
+  },
+  {
+   "at": "Ein Sieb ist nicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "sieb_gross",
+     "type": "prop",
+     "kind": "sieve",
+     "x": 520,
+     "y": 860,
+     "w": 440,
+     "h": 170,
+     "noodles": true,
+     "drip": true,
+     "dripLen": 110,
+     "enter": "pop",
+     "in": "Ein Sieb ist nicht",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_kaputt",
+     "type": "tag",
+     "text": "Ein Sieb ist *nicht kaputt*.",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Ein Sieb ist nicht",
+     "out": "Es behält"
+    },
+    {
+     "id": "t_nudeln",
+     "type": "tag",
+     "text": "Nudeln *bleiben*, Wasser geht *durch*.",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Es behält",
+     "out": "Jedes Gehirn"
+    },
+    {
+     "id": "st_jedes",
+     "type": "stamp",
+     "text": "jedes Gehirn",
+     "x": 540,
+     "y": 500,
+     "rot": -0.06,
+     "size": 62,
+     "in": "Jedes Gehirn",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 520,
+     "w": 480,
+     "h": 84,
+     "label": "Sieb statt Gehirn",
+     "color": "kids",
+     "size": 40,
+     "in": "Ganz oben klebt",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Ganz oben klebt",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Und das Etikett",
+       "state": "shake"
+      },
+      {
+       "at": "Sieb mit Haken",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "n_hg",
+     "type": "node",
+     "x": 420,
+     "y": 650,
+     "w": 330,
+     "h": 72,
+     "label": "hängen geblieben",
+     "color": "fresh",
+     "size": 32,
+     "in": "Hängen geblieben",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_dr",
+     "type": "node",
+     "x": 900,
+     "y": 650,
+     "w": 250,
+     "h": 72,
+     "label": "durchgerutscht",
+     "color": "ice",
+     "size": 30,
+     "in": "Durchgerutscht",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_top_hg",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_hg",
+     "style": "line",
+     "in": "Hängen geblieben",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_top_dr",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_dr",
+     "style": "line",
+     "in": "Durchgerutscht",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_fl",
+     "type": "node",
+     "x": 130,
+     "y": 780,
+     "w": 180,
+     "h": 72,
+     "label": "Fledermaus",
+     "color": "kids",
+     "size": 28,
+     "in": "Fledermaus",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_wa",
+     "type": "node",
+     "x": 330,
+     "y": 780,
+     "w": 180,
+     "h": 72,
+     "label": "Wal",
+     "color": "baby",
+     "size": 30,
+     "in": "Wal",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_fr",
+     "type": "node",
+     "x": 530,
+     "y": 780,
+     "w": 180,
+     "h": 72,
+     "label": "Frosch",
+     "color": "fresh",
+     "size": 30,
+     "in": "Frosch",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_ei",
+     "type": "node",
+     "x": 730,
+     "y": 780,
+     "w": 180,
+     "h": 72,
+     "label": "Eidechse",
+     "color": "food",
+     "size": 30,
+     "in": "Eidechse",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_ki",
+     "type": "node",
+     "x": 940,
+     "y": 780,
+     "w": 190,
+     "h": 72,
+     "label": "Fische atmen?",
+     "color": "ice",
+     "size": 26,
+     "in": "Wie atmen Fische",
+     "keep": true,
+     "out": "Das sind die Kiemen",
+     "states": [
+      {
+       "at": "Wie atmen Fische",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "l_fl",
+     "type": "link",
+     "from": "n_hg",
+     "to": "n_fl",
+     "style": "line",
+     "in": "Fledermaus",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_wa",
+     "type": "link",
+     "from": "n_hg",
+     "to": "n_wa",
+     "style": "line",
+     "in": "Wal",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_fr",
+     "type": "link",
+     "from": "n_hg",
+     "to": "n_fr",
+     "style": "line",
+     "in": "Frosch",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_ei",
+     "type": "link",
+     "from": "n_hg",
+     "to": "n_ei",
+     "style": "line",
+     "in": "Eidechse",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_ki",
+     "type": "link",
+     "from": "n_dr",
+     "to": "n_ki",
+     "style": "line",
+     "in": "Wie atmen Fische",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  },
+  {
+   "at": "Warum gerade",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_warum",
+     "type": "tag",
+     "text": "Warum gerade *die vier*?",
+     "x": 540,
+     "y": 1040,
+     "color": "plum",
+     "in": "Warum gerade",
+     "out": "Ich nenne das"
+    },
+    {
+     "id": "st_regel",
+     "type": "stamp",
+     "text": "Haken-Regel",
+     "x": 540,
+     "y": 1040,
+     "rot": -0.05,
+     "size": 62,
+     "in": "Ich nenne das",
+     "out": "Unter allem"
+    }
+   ]
+  },
+  {
+   "at": "Unter allem",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_unter",
+     "type": "tag",
+     "text": "darunter: *etwas, das Simon kennt*",
+     "x": 540,
+     "y": 1040,
+     "color": "plum",
+     "in": "Unter allem",
+     "out": "Unter den Fischen"
+    },
+    {
+     "id": "n_h1",
+     "type": "node",
+     "x": 130,
+     "y": 910,
+     "w": 180,
+     "h": 68,
+     "label": "Opas Schuppen",
+     "color": "idea",
+     "size": 24,
+     "in": "Opas Schuppen",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Opas Schuppen",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "n_h2",
+     "type": "node",
+     "x": 330,
+     "y": 910,
+     "w": 180,
+     "h": 68,
+     "label": "Max’ Delfin",
+     "color": "idea",
+     "size": 24,
+     "in": "Delfin",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Delfin",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "n_h3",
+     "type": "node",
+     "x": 530,
+     "y": 910,
+     "w": 180,
+     "h": 68,
+     "label": "Opas Teich",
+     "color": "idea",
+     "size": 24,
+     "in": "Opas Teich",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Opas Teich",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "n_h4",
+     "type": "node",
+     "x": 730,
+     "y": 910,
+     "w": 180,
+     "h": 68,
+     "label": "Emil, Pause",
+     "color": "idea",
+     "size": 24,
+     "in": "Emil in der Pause",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Emil in der Pause",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "n_h5",
+     "type": "node",
+     "x": 940,
+     "y": 910,
+     "w": 190,
+     "h": 68,
+     "label": "",
+     "color": "paper",
+     "size": 24,
+     "in": "Unter den Fischen",
+     "keep": true,
+     "out": "Die Goldfische",
+     "states": [
+      {
+       "at": "Unter den Fischen",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "g1",
+     "type": "link",
+     "from": "n_fl",
+     "to": "n_h1",
+     "style": "gold",
+     "in": "Opas Schuppen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "g2",
+     "type": "link",
+     "from": "n_wa",
+     "to": "n_h2",
+     "style": "gold",
+     "in": "Delfin",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "g3",
+     "type": "link",
+     "from": "n_fr",
+     "to": "n_h3",
+     "style": "gold",
+     "in": "Opas Teich",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "g4",
+     "type": "link",
+     "from": "n_ei",
+     "to": "n_h4",
+     "style": "gold",
+     "in": "Emil in der Pause",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_nichts",
+     "type": "tag",
+     "text": "unter den Fischen: *nichts*",
+     "x": 540,
+     "y": 1040,
+     "color": "rose",
+     "in": "Unter den Fischen",
+     "out": "Nur ein Wort"
+    },
+    {
+     "id": "t_wort",
+     "type": "tag",
+     "text": "nur ein *Wort aus dem Heft*",
+     "x": 540,
+     "y": 1040,
+     "color": "plum",
+     "in": "Nur ein Wort",
+     "out": "Was an etwas"
+    },
+    {
+     "id": "t_regel",
+     "type": "tag",
+     "text": "Was an etwas hängt, *bleibt im Sieb*.",
+     "x": 540,
+     "y": 1040,
+     "color": "rose",
+     "in": "Was an etwas",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "Jetzt der *wichtige Teil*.",
+     "x": 540,
+     "y": 1040,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Papa fragt"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "b_papa",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Wo hast du schon mal einen *Fisch* *atmen* sehen?",
+     "x": 560,
+     "y": 1090,
+     "maxW": 290,
+     "size": 30,
+     "in": "Papa fragt",
+     "out": "Simon überlegt"
+    },
+    {
+     "id": "th_opa",
+     "type": "thought",
+     "from": "simon0",
+     "text": "Bei Opa: die *Goldfische*!",
+     "x": 380,
+     "y": 1070,
+     "maxW": 280,
+     "size": 34,
+     "in": "Bei Opa",
+     "out": "Das sind die Kiemen"
+    },
+    {
+     "id": "n_h5b",
+     "type": "node",
+     "x": 940,
+     "y": 910,
+     "w": 190,
+     "h": 68,
+     "label": "Opas Goldfische",
+     "color": "idea",
+     "size": 22,
+     "in": "Die Goldfische",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Die Goldfische",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "g5",
+     "type": "link",
+     "from": "n_ki",
+     "to": "n_h5b",
+     "style": "gold",
+     "in": "Die Goldfische",
+     "out": "Das sind die Kiemen"
+    },
+    {
+     "id": "b_kiemen",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Das sind die *Kiemen*.",
+     "x": 600,
+     "y": 1090,
+     "maxW": 280,
+     "size": 34,
+     "in": "Das sind die Kiemen",
+     "out": "Jetzt hängt auch"
+    },
+    {
+     "id": "n_kiemen",
+     "type": "node",
+     "x": 940,
+     "y": 780,
+     "w": 190,
+     "h": 72,
+     "label": "Kiemen",
+     "color": "ice",
+     "size": 30,
+     "enter": "pop",
+     "in": "Das sind die Kiemen",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Das sind die Kiemen",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "g6",
+     "type": "link",
+     "from": "n_kiemen",
+     "to": "n_h5b",
+     "style": "gold",
+     "in": "Das sind die Kiemen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_haken",
+     "type": "tag",
+     "text": "Jetzt hängt auch das *an etwas*.",
+     "x": 540,
+     "y": 1040,
+     "color": "plum",
+     "in": "Jetzt hängt auch",
+     "out": "Und das Etikett"
+    },
+    {
+     "id": "t_etikett",
+     "type": "tag",
+     "text": "Und das Etikett *ganz oben*?",
+     "x": 540,
+     "y": 1040,
+     "color": "plum",
+     "in": "Und das Etikett",
+     "out": "Sieb mit Haken"
+    },
+    {
+     "id": "st_neu",
+     "type": "stamp",
+     "text": "Sieb mit Haken",
+     "x": 540,
+     "y": 520,
+     "rot": -0.05,
+     "size": 60,
+     "in": "Sieb mit Haken",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Er widerspricht",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "nicht kaputt",
+   "x": 520,
+   "y": 760
+  },
+  {
+   "at": "Jedes Gehirn",
+   "x": 540,
+   "y": 500
+  },
+  {
+   "at": "Sieb statt Gehirn",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Wie atmen Fische",
+   "x": 940,
+   "y": 780
+  },
+  {
+   "at": "Ich nenne das",
+   "x": 540,
+   "y": 1040
+  },
+  {
+   "at": "Die Goldfische",
+   "x": 940,
+   "y": 910
+  },
+  {
+   "at": "Sieb mit Haken",
+   "x": 540,
+   "y": 520
+  }
+ ]
+}

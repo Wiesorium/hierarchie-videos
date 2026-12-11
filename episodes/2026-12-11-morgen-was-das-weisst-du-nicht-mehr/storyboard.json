@@ -1,0 +1,926 @@
+{
+ "slug": "was-das-weisst-du-nicht-mehr",
+ "title": "Was, das weißt du nicht mehr?",
+ "cta": "nachricht",
+ "hero": "simon0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 230,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Was, das weißt du nicht mehr?“",
+   "card": [
+    "Gleich Bio-Test.",
+    "*Alle hören mit.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Haben wir doch gestern gemacht!“ Simon ist elf. Er hat's gestern sogar ins Heft geschrieben. Emil nicht. Trotzdem weiß Emil es, hier in der Pause vor dem Test.",
+  "block1": "Ins Heft schreiben heißt: reinlegen. Gemerkt wird aber beim Rausholen. Schau dir das als Schrank an. Ganz oben: Kriechtiere. Darunter die Schublade mit Emils Frage: Warum liegt die Eidechse in der Sonne? Simon hat sie gestern gefüllt und zugeschoben. Seitdem nie wieder aufgezogen. Emil schon. Er hat's beim Mittagessen seiner Oma erzählt.",
+  "rehook1": "Diesen Schritt überspringen fast alle.",
+  "block2": "Lesen und abschreiben fühlt sich nach Lernen an. Rausholen fühlt sich schwer an. Darum trifft Emils Frage so. Zwei Kinder drehen sich um. Simon hört: Du merkst dir nichts. Emil meint nur: Ich weiß es noch.",
+  "rehook2": "Schau, was passiert, wenn Simon nur eine Sache ändert.",
+  "block3": "Er sagt: „Erklär's mir. Und frag mich in der nächsten Pause nochmal.“ Emil erklärt: „Sie ist wechselwarm. Die Sonne wärmt sie auf.“ Simon denkt an Opas Mauer. Da liegt die Eidechse nur, wenn Sonne ist. Nächste Pause fragt Emil wieder. Simon zieht die Schublade auf: wechselwarm. Ganz leicht geht sie noch nicht. Aber sie geht auf.",
+  "closing": "Was hat dein Kind heute schon einmal rausgeholt?",
+  "cta": "Steckt ihr gerade mitten drin? Dann schreib mir „Merken“ als Nachricht."
+ },
+ "question": [
+  "Was hat dein Kind heute",
+  "schon einmal rausgeholt?"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Merken“",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 600,
+     "y": 700,
+     "w": 520,
+     "h": 210,
+     "text": [
+      "Kriechtiere:",
+      "die Eidechse"
+     ],
+     "size": 54,
+     "out": "Ins Heft schreiben"
+    },
+    {
+     "id": "bank1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 345,
+     "w": 420,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft_s",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 250,
+     "y": 1374,
+     "w": 120,
+     "h": 40,
+     "text": [
+      "Bio"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft_e",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 440,
+     "y": 1374,
+     "w": 120,
+     "h": 40,
+     "text": [
+      "Bio"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bank2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 830,
+     "w": 320,
+     "h": 92,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "simon0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#3F8A8C",
+     "pants": "#7A6A58",
+     "x": 250,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "hop": "Aber sie geht auf",
+     "moods": [
+      {
+       "at": "Simon ist elf",
+       "mood": "worried"
+      },
+      {
+       "at": "Emil nicht",
+       "mood": "open"
+      },
+      {
+       "at": "Trotzdem weiß",
+       "mood": "sad"
+      },
+      {
+       "at": "Gemerkt wird",
+       "mood": "open"
+      },
+      {
+       "at": "Emil schon",
+       "mood": "wow"
+      },
+      {
+       "at": "Zwei Kinder",
+       "mood": "scared"
+      },
+      {
+       "at": "Simon hört",
+       "mood": "sad"
+      },
+      {
+       "at": "Emil meint",
+       "mood": "neutral"
+      },
+      {
+       "at": "Er sagt",
+       "mood": "open"
+      },
+      {
+       "at": "Simon denkt an",
+       "mood": "happy"
+      },
+      {
+       "at": "Nächste Pause",
+       "mood": "neutral"
+      },
+      {
+       "at": "Simon zieht",
+       "mood": "grin"
+      },
+      {
+       "at": "Aber sie geht auf",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Trotzdem weiß",
+       "kind": "shrug",
+       "dur": 1.0
+      },
+      {
+       "at": "Er sagt",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "Simon denkt an",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Simon zieht",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Er sagt+0.4",
+       "end:nochmal"
+      ],
+      [
+       "Simon zieht+0.9",
+       "end:wechselwarm#2"
+      ]
+     ]
+    },
+    {
+     "id": "emil0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F2D16B",
+     "pants": "#4F5B7A",
+     "x": 445,
+     "look": "left",
+     "mood": "open",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Simon ist elf",
+       "mood": "wow"
+      },
+      {
+       "at": "Trotzdem weiß",
+       "mood": "grin"
+      },
+      {
+       "at": "Emil schon",
+       "mood": "happy"
+      },
+      {
+       "at": "Emil meint",
+       "mood": "smile"
+      },
+      {
+       "at": "Emil erklärt",
+       "mood": "happy"
+      },
+      {
+       "at": "Nächste Pause",
+       "mood": "open"
+      },
+      {
+       "at": "Simon zieht",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Trotzdem weiß",
+       "kind": "point",
+       "dur": 1.0
+      },
+      {
+       "at": "Emil erklärt",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Simon zieht",
+       "kind": "clap",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "@-2.1",
+       "@-0.2"
+      ],
+      [
+       "start",
+       "end:gestern gemacht"
+      ],
+      [
+       "Emil meint+0.4",
+       "end:es noch"
+      ],
+      [
+       "Emil erklärt+0.4",
+       "end:wärmt sie auf"
+      ],
+      [
+       "Nächste Pause+0.2",
+       "end:fragt Emil wieder"
+      ]
+     ]
+    },
+    {
+     "id": "kind1",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#C9B6E4",
+     "pants": "#5E6A8F",
+     "x": 760,
+     "look": "right",
+     "mood": "smile",
+     "keep": true,
+     "out": "Zwei Kinder"
+    },
+    {
+     "id": "kind2",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9CC7E8",
+     "pants": "#5B5F7A",
+     "x": 900,
+     "look": "right",
+     "mood": "smile",
+     "keep": true,
+     "out": "Zwei Kinder"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 120,
+     "y": 1070,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Gemerkt wird"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 240,
+     "y": 1310,
+     "size": 44,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Gemerkt wird"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Was, das weißt du *nicht* *mehr*? Haben wir doch *gestern* gemacht!",
+     "x": 440,
+     "y": 990,
+     "maxW": 320,
+     "size": 33,
+     "in": "always",
+     "out": "Simon ist elf"
+    },
+    {
+     "id": "t_simon",
+     "type": "tag",
+     "text": "Simon, elf · *Pause vor dem Test*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Simon ist elf",
+     "out": "gestern sogar"
+    },
+    {
+     "id": "t_heft",
+     "type": "tag",
+     "text": "Simon: gestern *ins Heft geschrieben*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "gestern sogar",
+     "out": "Emil nicht"
+    },
+    {
+     "id": "c_heft",
+     "type": "icon",
+     "kind": "check",
+     "x": 250,
+     "y": 1318,
+     "size": 46,
+     "z": 3.9,
+     "in": "ins Heft geschrieben",
+     "out": "Ins Heft schreiben"
+    },
+    {
+     "id": "t_emilnicht",
+     "type": "tag",
+     "text": "Emil: *nichts* aufgeschrieben",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Emil nicht",
+     "out": "Trotzdem weiß"
+    },
+    {
+     "id": "t_trotzdem",
+     "type": "tag",
+     "text": "Trotzdem weiß es *Emil*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Trotzdem weiß",
+     "out": "Ins Heft schreiben"
+    }
+   ]
+  },
+  {
+   "at": "Ins Heft schreiben",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "st_rein",
+     "type": "stamp",
+     "text": "reinlegen",
+     "x": 380,
+     "y": 640,
+     "rot": -0.07,
+     "size": 64,
+     "in": "reinlegen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "st_raus",
+     "type": "stamp",
+     "text": "rausholen",
+     "x": 700,
+     "y": 790,
+     "rot": 0.05,
+     "size": 64,
+     "in": "beim Rausholen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_rein",
+     "type": "tag",
+     "text": "ins Heft schreiben: *reinlegen*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ins Heft schreiben",
+     "out": "Gemerkt wird"
+    },
+    {
+     "id": "t_raus",
+     "type": "tag",
+     "text": "gemerkt wird beim *Rausholen*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Gemerkt wird",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 100,
+     "legs": 0,
+     "ground": 880,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "eid"
+      ],
+      [
+       "heft",
+       "oma",
+       "selbst"
+      ]
+     ],
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end",
+     "drawers": {
+      "oben": {
+       "label": "Kriechtiere",
+       "color": "food",
+       "size": 48,
+       "in": "Ganz oben"
+      },
+      "eid": {
+       "label": "Eidechse: warum in der Sonne?",
+       "color": "fresh",
+       "size": 38,
+       "in": "Darunter die Schublade",
+       "states": [
+        {
+         "at": "zugeschoben",
+         "state": "heavy"
+        },
+        {
+         "at": "nie wieder aufgezogen",
+         "state": "shake"
+        },
+        {
+         "at": "nie wieder aufgezogen+0.8",
+         "state": "heavy"
+        },
+        {
+         "at": "Simon hört",
+         "state": "shake"
+        },
+        {
+         "at": "Simon hört+0.8",
+         "state": "heavy"
+        },
+        {
+         "at": "Simon zieht",
+         "state": "open+gold"
+        }
+       ]
+      },
+      "heft": {
+       "label": "ins Heft geschrieben",
+       "sub": "Simon: reingelegt",
+       "color": "ice",
+       "size": 30,
+       "in": "Simon hat sie gestern"
+      },
+      "oma": {
+       "label": "der Oma erzählt",
+       "sub": "Emil: rausgeholt",
+       "color": "idea",
+       "size": 30,
+       "in": "seiner Oma",
+       "states": [
+        {
+         "at": "seiner Oma",
+         "state": "glow"
+        },
+        {
+         "at": "Diesen Schritt",
+         "state": "gold"
+        }
+       ]
+      },
+      "selbst": {
+       "label": "selbst rausgeholt",
+       "sub": "Simon, nächste Pause",
+       "color": "fresh",
+       "size": 30,
+       "in": "Simon zieht+0.4",
+       "states": [
+        {
+         "at": "Simon zieht+0.4",
+         "state": "gold"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter die Schublade"
+    },
+    {
+     "id": "t_frage",
+     "type": "tag",
+     "text": "Emils Frage: *warum in der Sonne?*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Darunter die Schublade",
+     "out": "Simon hat sie gestern"
+    },
+    {
+     "id": "t_zu",
+     "type": "tag",
+     "text": "gefüllt und *zugeschoben*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Simon hat sie gestern",
+     "out": "nie wieder aufgezogen"
+    },
+    {
+     "id": "t_nie",
+     "type": "tag",
+     "text": "seitdem *nie wieder* aufgezogen",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "nie wieder aufgezogen",
+     "out": "Emil schon"
+    },
+    {
+     "id": "t_emil",
+     "type": "tag",
+     "text": "Emil: *einmal rausgeholt*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Emil schon",
+     "out": "Diesen Schritt"
+    }
+   ]
+  },
+  {
+   "at": "Diesen Schritt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_schritt",
+     "type": "tag",
+     "text": "Diesen Schritt *überspringen fast alle*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Diesen Schritt",
+     "out": "Lesen und abschreiben"
+    },
+    {
+     "id": "l_raus",
+     "type": "link",
+     "from": "oma",
+     "to": "eid",
+     "style": "gold",
+     "in": "Diesen Schritt",
+     "out": "Lesen und abschreiben"
+    }
+   ]
+  },
+  {
+   "at": "Lesen und abschreiben",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_lesen",
+     "type": "tag",
+     "text": "lesen, abschreiben: *fühlt sich nach Lernen an*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Lesen und abschreiben",
+     "out": "Rausholen fühlt"
+    },
+    {
+     "id": "t_schwer",
+     "type": "tag",
+     "text": "rausholen: *fühlt sich schwer an*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Rausholen fühlt",
+     "out": "Darum trifft"
+    },
+    {
+     "id": "t_trifft",
+     "type": "tag",
+     "text": "Darum *trifft* Emils Frage so.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Darum trifft",
+     "out": "Zwei Kinder"
+    },
+    {
+     "id": "kind1b",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#C9B6E4",
+     "pants": "#5E6A8F",
+     "x": 760,
+     "look": "left",
+     "mood": "wow",
+     "enter": "none",
+     "in": "Zwei Kinder",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Er sagt",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "kind2b",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9CC7E8",
+     "pants": "#5B5F7A",
+     "x": 900,
+     "look": "left",
+     "mood": "open",
+     "enter": "none",
+     "in": "Zwei Kinder",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Er sagt",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "t_um",
+     "type": "tag",
+     "text": "Zwei Kinder *drehen sich um*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Zwei Kinder",
+     "out": "Simon hört"
+    },
+    {
+     "id": "th_nichts",
+     "type": "thought",
+     "from": "simon0",
+     "text": "Du merkst dir *nichts*.",
+     "x": 300,
+     "y": 1040,
+     "maxW": 280,
+     "size": 36,
+     "in": "Simon hört",
+     "out": "Schau was passiert"
+    },
+    {
+     "id": "b_noch",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Ich weiß es *noch*.",
+     "x": 650,
+     "y": 1070,
+     "maxW": 260,
+     "size": 36,
+     "in": "Emil meint",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_eine",
+     "type": "tag",
+     "text": "Simon ändert *eine Sache*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Er sagt"
+    }
+   ]
+  },
+  {
+   "at": "Er sagt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "b_erklaer",
+     "type": "bubble",
+     "from": "simon0",
+     "text": "Erklär’s mir. Und frag mich in der nächsten Pause *nochmal*.",
+     "x": 360,
+     "y": 1010,
+     "maxW": 330,
+     "size": 32,
+     "in": "Er sagt",
+     "out": "Emil erklärt"
+    },
+    {
+     "id": "b_warm",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Sie ist *wechselwarm*. Die Sonne wärmt sie auf.",
+     "x": 640,
+     "y": 1010,
+     "maxW": 320,
+     "size": 32,
+     "in": "Emil erklärt",
+     "out": "Simon denkt an"
+    },
+    {
+     "id": "th_mauer",
+     "type": "thought",
+     "from": "simon0",
+     "text": "Opas Mauer: die Eidechse in der *Sonne*",
+     "x": 380,
+     "y": 1010,
+     "maxW": 300,
+     "size": 32,
+     "in": "Simon denkt an",
+     "out": "Nächste Pause"
+    },
+    {
+     "id": "sonne",
+     "type": "icon",
+     "kind": "sun",
+     "x": 600,
+     "y": 960,
+     "size": 80,
+     "in": "Simon denkt an+0.4",
+     "out": "Nächste Pause"
+    },
+    {
+     "id": "b_wieder",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Warum liegt die Eidechse in der Sonne?",
+     "x": 660,
+     "y": 1010,
+     "maxW": 300,
+     "size": 30,
+     "in": "Nächste Pause",
+     "out": "Simon zieht"
+    },
+    {
+     "id": "t_pause",
+     "type": "tag",
+     "text": "nächste Pause: *Emil fragt wieder*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Nächste Pause",
+     "out": "Simon zieht"
+    },
+    {
+     "id": "t_warm",
+     "type": "tag",
+     "text": "Simon holt’s raus: *wechselwarm*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Simon zieht",
+     "out": "Ganz leicht"
+    },
+    {
+     "id": "t_leicht",
+     "type": "tag",
+     "text": "noch nicht ganz leicht – aber sie *geht auf*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ganz leicht",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Emil nicht",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "beim Rausholen",
+   "x": 700,
+   "y": 790
+  },
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 570
+  },
+  {
+   "at": "zugeschoben",
+   "x": 540,
+   "y": 686
+  },
+  {
+   "at": "seiner Oma",
+   "x": 540,
+   "y": 802
+  },
+  {
+   "at": "Zwei Kinder",
+   "x": 830,
+   "y": 1150
+  },
+  {
+   "at": "wechselwarm",
+   "x": 640,
+   "y": 1010
+  },
+  {
+   "at": "Simon zieht",
+   "x": 540,
+   "y": 686
+  }
+ ]
+}

@@ -1,0 +1,920 @@
+{
+ "slug": "meine-eltern-erwarten-eine-gute-note",
+ "title": "Meine Eltern erwarten eine gute Note.",
+ "cta": "eltern",
+ "hero": "simon0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 290,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Meine Eltern erwarten eine gute Note.“",
+   "card": [
+    "Morgen Bio-Test.",
+    "*Jetzt ist alles weg.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Simon ist elf. Beim Abendessen fragt Papa: „Und, kannst du's?“ Auf einmal ist alles weg. Dabei hat er's am Nachmittag noch gewusst.",
+  "block1": "Nicht Simons Kopf ist leer. Von oben drückt etwas auf die Schubladen. Schau dir das als Schrank an. Unten liegt alles, was er gelernt hat: Fische, Lurche, Kriechtiere, Vögel, Säugetiere. Aber ganz oben liegt jetzt: gute Note. Schwer. Und unter Druck klemmen die Schubladen.",
+  "rehook1": "Und dann ist Folgendes passiert:",
+  "block2": "Ida ist sechs. Sie fragt: „Warum ist die Fledermaus kein Vogel?“ Und Simon erklärt. Fell. Milch für die Babys. Dann fragt Ida nach dem Frosch. Nach dem Wal. Ida will keine Note. Sie will's nur wissen. Und von unten gehen die Schubladen auf. Eine nach der anderen.",
+  "rehook2": "Und das hat mich selbst überrascht.",
+  "block3": "Von einer Note hat Papa gar nichts gesagt. Die hat Simon selbst oben draufgelegt. Nach dem Essen sagt Papa: „Eine gute Note wär schön. Aber dass du's Ida erklären kannst, ist mehr.“ Die Note rutscht vom Schrank. Ob's morgen eine gute Note wird, weiß noch keiner. Aber die Schubladen gehen wieder auf.",
+  "closing": "Wem kann dein Kind heute etwas erklären?",
+  "cta": "Probier's heute aus: Frag nicht „Kannst du's?“, sondern „Erklär's mir, als wär ich sechs.“ Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Wem kann dein Kind",
+  "heute etwas erklären?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute aus",
+  "pill": "eine Frage für heute",
+  "lines": [
+   "„Erklär’s mir,",
+   "als wär ich sechs.“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mond0",
+     "type": "icon",
+     "kind": "moon",
+     "x": 140,
+     "y": 935,
+     "size": 46,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "table",
+     "x": 570,
+     "w": 800,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller1",
+     "type": "prop",
+     "kind": "plate",
+     "x": 250,
+     "y": 1348,
+     "w": 110,
+     "h": 22,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller2",
+     "type": "prop",
+     "kind": "plate",
+     "x": 430,
+     "y": 1348,
+     "w": 90,
+     "h": 20,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller3",
+     "type": "prop",
+     "kind": "plate",
+     "x": 700,
+     "y": 1348,
+     "w": 110,
+     "h": 22,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller4",
+     "type": "prop",
+     "kind": "plate",
+     "x": 880,
+     "y": 1348,
+     "w": 110,
+     "h": 22,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "simon0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#3F8A8C",
+     "pants": "#7A6A58",
+     "x": 250,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "hop": "Eine nach der anderen",
+     "moods": [
+      {
+       "at": "Simon ist elf",
+       "mood": "neutral"
+      },
+      {
+       "at": "Auf einmal",
+       "mood": "scared"
+      },
+      {
+       "at": "Dabei hat",
+       "mood": "sad"
+      },
+      {
+       "at": "Nicht Simons Kopf",
+       "mood": "open"
+      },
+      {
+       "at": "unter Druck",
+       "mood": "worried"
+      },
+      {
+       "at": "Sie fragt",
+       "mood": "open"
+      },
+      {
+       "at": "Fell",
+       "mood": "happy"
+      },
+      {
+       "at": "Eine nach der anderen",
+       "mood": "grin"
+      },
+      {
+       "at": "Von einer Note",
+       "mood": "wow"
+      },
+      {
+       "at": "Nach dem Essen",
+       "mood": "smile"
+      },
+      {
+       "at": "Die Note rutscht",
+       "mood": "happy"
+      },
+      {
+       "at": "weiß noch keiner",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Dabei hat",
+       "kind": "shrug",
+       "dur": 1.0
+      },
+      {
+       "at": "Und Simon erklärt",
+       "kind": "raise",
+       "dur": 1.2
+      },
+      {
+       "at": "Eine nach der anderen",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Und Simon erklärt+0.5",
+       "end:Babys"
+      ]
+     ]
+    },
+    {
+     "id": "ida0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F6C1D0",
+     "pants": "#6D7FA8",
+     "scale": 0.85,
+     "x": 430,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Sie fragt",
+       "mood": "open"
+      },
+      {
+       "at": "Fell",
+       "mood": "wow"
+      },
+      {
+       "at": "Dann fragt Ida",
+       "mood": "happy"
+      },
+      {
+       "at": "Eine nach der anderen",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Sie fragt",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "Eine nach der anderen",
+       "kind": "clap",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Sie fragt+0.3",
+       "end:kein Vogel"
+      ],
+      [
+       "Dann fragt Ida",
+       "end:Wal"
+      ]
+     ]
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#9E3B4E",
+     "pants": "#4F5B7A",
+     "x": 700,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Auf einmal",
+       "mood": "open"
+      },
+      {
+       "at": "Von einer Note",
+       "mood": "smile"
+      },
+      {
+       "at": "Nach dem Essen",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Von einer Note",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "Die Note rutscht",
+       "kind": "hug",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Beim Abendessen+0.6",
+       "end:Und kannst"
+      ],
+      [
+       "end:sagt Papa",
+       "end:ist mehr"
+      ]
+     ]
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#A9C3A0",
+     "pants": "#5B5F7A",
+     "x": 890,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Auf einmal",
+       "mood": "worried"
+      },
+      {
+       "at": "Sie fragt",
+       "mood": "smile"
+      },
+      {
+       "at": "Eine nach der anderen",
+       "mood": "happy"
+      },
+      {
+       "at": "Die Note rutscht",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 130,
+     "y": 1090,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Nicht Simons Kopf"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 240,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 132,
+     "z": 3.8,
+     "in": "always",
+     "out": "Nicht Simons Kopf"
+    },
+    {
+     "id": "th_hook",
+     "type": "thought",
+     "from": "simon0",
+     "text": "Meine Eltern erwarten eine *gute* *Note*.",
+     "x": 400,
+     "y": 1000,
+     "maxW": 300,
+     "size": 34,
+     "in": "always",
+     "out": "Simon ist elf"
+    },
+    {
+     "id": "t_simon",
+     "type": "tag",
+     "text": "Simon, elf · *Abend vor dem Test*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Simon ist elf",
+     "out": "Beim Abendessen"
+    },
+    {
+     "id": "b_papa1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Und, *kannst* *du’s*?",
+     "x": 480,
+     "y": 1010,
+     "maxW": 240,
+     "size": 38,
+     "in": "Beim Abendessen",
+     "out": "Dabei hat"
+    },
+    {
+     "id": "t_frage",
+     "type": "tag",
+     "text": "Papa fragt beim *Abendessen*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Beim Abendessen",
+     "out": "Auf einmal"
+    },
+    {
+     "id": "t_weg",
+     "type": "tag",
+     "text": "Auf einmal: *alles weg*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Auf einmal",
+     "out": "Dabei hat"
+    },
+    {
+     "id": "t_nachm",
+     "type": "tag",
+     "text": "am Nachmittag *noch gewusst*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Dabei hat",
+     "out": "Nicht Simons Kopf"
+    }
+   ]
+  },
+  {
+   "at": "Nicht Simons Kopf",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_leer",
+     "type": "tag",
+     "text": "Simons Kopf ist *nicht leer*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Nicht Simons Kopf",
+     "out": "Von oben drückt"
+    },
+    {
+     "id": "t_druck",
+     "type": "tag",
+     "text": "Von oben *drückt* etwas.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Von oben drückt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 100,
+     "legs": 0,
+     "ground": 764,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "fi",
+       "lu",
+       "kr",
+       "vo",
+       "sa"
+      ]
+     ],
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end",
+     "drawers": {
+      "oben": {
+       "label": "Wirbeltiere",
+       "color": "idea",
+       "size": 46,
+       "in": "Schau dir das",
+       "states": [
+        {
+         "at": "Die Note rutscht+0.9",
+         "state": "gold"
+        }
+       ]
+      },
+      "fi": {
+       "label": "Fische",
+       "color": "ice",
+       "size": 30,
+       "in": "Fische",
+       "states": [
+        {
+         "at": "klemmen",
+         "state": "shake"
+        },
+        {
+         "at": "klemmen+0.8",
+         "state": "dim"
+        },
+        {
+         "at": "Nach dem Wal",
+         "state": "open+gold"
+        }
+       ]
+      },
+      "lu": {
+       "label": "Lurche",
+       "color": "fresh",
+       "size": 30,
+       "in": "Lurche",
+       "states": [
+        {
+         "at": "klemmen",
+         "state": "shake"
+        },
+        {
+         "at": "klemmen+0.8",
+         "state": "dim"
+        },
+        {
+         "at": "nach dem Frosch",
+         "state": "open+gold"
+        }
+       ]
+      },
+      "kr": {
+       "label": "Kriechtiere",
+       "color": "food",
+       "size": 28,
+       "in": "Kriechtiere",
+       "states": [
+        {
+         "at": "klemmen",
+         "state": "shake"
+        },
+        {
+         "at": "klemmen+0.8",
+         "state": "dim"
+        },
+        {
+         "at": "Eine nach der anderen+0.6",
+         "state": "open+gold"
+        }
+       ]
+      },
+      "vo": {
+       "label": "Vögel",
+       "color": "baby",
+       "size": 30,
+       "in": "Vögel",
+       "states": [
+        {
+         "at": "klemmen",
+         "state": "shake"
+        },
+        {
+         "at": "klemmen+0.8",
+         "state": "dim"
+        },
+        {
+         "at": "Eine nach der anderen",
+         "state": "open+gold"
+        }
+       ]
+      },
+      "sa": {
+       "label": "Säugetiere",
+       "color": "kids",
+       "size": 30,
+       "in": "Säugetiere",
+       "states": [
+        {
+         "at": "klemmen",
+         "state": "shake"
+        },
+        {
+         "at": "klemmen+0.8",
+         "state": "dim"
+        },
+        {
+         "at": "Fell",
+         "state": "open+gold"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "n_note",
+     "type": "node",
+     "x": 540,
+     "y": 570,
+     "w": 888,
+     "h": 100,
+     "label": "gute Note",
+     "color": "kids",
+     "size": 52,
+     "z": 2.5,
+     "enter": "hop",
+     "in": "ganz oben liegt jetzt",
+     "keep": true,
+     "out": "weiß noch keiner",
+     "states": [
+      {
+       "at": "ganz oben liegt jetzt",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Schwer",
+       "state": "shake"
+      },
+      {
+       "at": "Schwer+0.8",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Die Note rutscht+1.0",
+       "state": "dim"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Die Note rutscht",
+       "x": 1500,
+       "y": 700,
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Unten liegt"
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "darunter: *alles, was er gelernt hat*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Unten liegt",
+     "out": "Aber ganz oben"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "ganz oben: *gute Note*. Schwer.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Aber ganz oben",
+     "out": "unter Druck"
+    },
+    {
+     "id": "t_klemmen",
+     "type": "tag",
+     "text": "unter Druck *klemmen* die Schubladen",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "unter Druck",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_dann",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes* passiert:",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "Ida ist"
+    }
+   ]
+  },
+  {
+   "at": "Ida ist",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_ida",
+     "type": "tag",
+     "text": "Ida, *sechs*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ida ist",
+     "out": "Sie fragt"
+    },
+    {
+     "id": "b_ida",
+     "type": "bubble",
+     "from": "ida0",
+     "text": "Warum ist die Fledermaus *kein* *Vogel*?",
+     "x": 500,
+     "y": 1070,
+     "maxW": 270,
+     "size": 32,
+     "in": "Sie fragt",
+     "out": "Fell"
+    },
+    {
+     "id": "t_erklaert",
+     "type": "tag",
+     "text": "Simon *erklärt*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Und Simon erklärt",
+     "out": "Dann fragt Ida"
+    },
+    {
+     "id": "b_fell",
+     "type": "bubble",
+     "from": "simon0",
+     "text": "*Fell.* Milch für die Babys.",
+     "x": 230,
+     "y": 1060,
+     "maxW": 250,
+     "size": 34,
+     "in": "Fell",
+     "out": "Dann fragt Ida"
+    },
+    {
+     "id": "b_frosch",
+     "type": "bubble",
+     "from": "ida0",
+     "text": "Und der *Frosch*? Und der *Wal*?",
+     "x": 500,
+     "y": 1070,
+     "maxW": 270,
+     "size": 34,
+     "in": "Dann fragt Ida",
+     "out": "Ida will keine"
+    },
+    {
+     "id": "t_keine",
+     "type": "tag",
+     "text": "Ida will *keine Note*. Nur wissen.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Ida will keine",
+     "out": "Und von unten"
+    },
+    {
+     "id": "t_vonunten",
+     "type": "tag",
+     "text": "von unten: *die Schubladen gehen auf*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und von unten",
+     "out": "Und das hat mich"
+    }
+   ]
+  },
+  {
+   "at": "Und das hat mich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_ueber",
+     "type": "tag",
+     "text": "Und das hat mich *selbst überrascht*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und das hat mich",
+     "out": "Von einer Note"
+    }
+   ]
+  },
+  {
+   "at": "Von einer Note",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_keinwort",
+     "type": "tag",
+     "text": "Papa: *kein Wort* von einer Note",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Von einer Note",
+     "out": "Die hat Simon"
+    },
+    {
+     "id": "t_selbst",
+     "type": "tag",
+     "text": "Die hat Simon *selbst* oben draufgelegt.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Die hat Simon",
+     "out": "Nach dem Essen"
+    },
+    {
+     "id": "b_papa2",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Eine gute Note wär schön. Aber dass du’s Ida *erklären* kannst, ist *mehr*.",
+     "x": 430,
+     "y": 990,
+     "maxW": 360,
+     "size": 30,
+     "in": "Nach dem Essen",
+     "out": "weiß noch keiner"
+    },
+    {
+     "id": "t_morgen",
+     "type": "tag",
+     "text": "morgen? *weiß noch keiner*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "weiß noch keiner",
+     "out": "Aber die Schubladen"
+    },
+    {
+     "id": "t_auf",
+     "type": "tag",
+     "text": "Die Schubladen *gehen wieder auf*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Aber die Schubladen",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Auf einmal",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "gute Note",
+   "x": 540,
+   "y": 570
+  },
+  {
+   "at": "klemmen",
+   "x": 540,
+   "y": 686
+  },
+  {
+   "at": "Fell",
+   "x": 902,
+   "y": 686
+  },
+  {
+   "at": "nach dem Frosch",
+   "x": 359,
+   "y": 686
+  },
+  {
+   "at": "Eine nach der anderen",
+   "x": 721,
+   "y": 686
+  },
+  {
+   "at": "Die Note rutscht",
+   "x": 540,
+   "y": 570
+  },
+  {
+   "at": "Aber die Schubladen",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}
