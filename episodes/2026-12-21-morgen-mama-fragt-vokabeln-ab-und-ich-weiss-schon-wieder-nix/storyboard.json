@@ -1,0 +1,874 @@
+{
+ "slug": "mama-fragt-vokabeln-ab-und-ich-weiss-schon-wieder-nix",
+ "title": "Mama fragt Vokabeln ab, und ich weiß schon wieder nix.",
+ "cta": "folgen",
+ "hero": "paula0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Mama fragt Vokabeln ab.“",
+   "card": [
+    "Morgen Vokabeltest.",
+    "*Wort drei: Stille.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Paula ist zwölf und sitzt am Küchentisch. „Und ich weiß schon wieder nix.“ Dabei hat sie den ganzen Nachmittag gelernt. Warum trotzdem nichts kommt, weiß sie selbst nicht.",
+  "block1": "„Nix“ stimmt nicht. Paula kann die Wörter, nur in eine Richtung. Schau dir das als Schrank an. Ganz oben: Vokabeln. Darunter zwei Schubladen. Links: Englisch nach Deutsch. Spoon, Löffel. Das ist erkennen. Rechts: Deutsch nach Englisch. Löffel, spoon. Das ist selbst sagen. Am Nachmittag hat Paula nur links gelernt. Mama fragt rechts.",
+  "rehook1": "Aber genau da liegt das Problem.",
+  "block2": "Mama Sonja fragt: „Was heißt Löffel?“ Paula sucht. Gelernt hat sie nur den Weg von spoon zu Löffel. Nicht zurück. Die rechte Schublade ist leer. Und leer fühlt sich an wie: nix. Mama dreht das Heft um. „Dann üben wir jetzt rechts.“",
+  "rehook2": "Schau, was passiert, wenn Paula nur eine Sache ändert.",
+  "block3": "Sie deckt die englische Seite ab. Liest das deutsche Wort. Und sagt das englische laut, bevor sie nachschaut. Fünf Wörter, dann Pause. Beim Frühstück fragt Mama noch mal. Neun von zwölf kommen. Nur Kühlschrank will noch nicht. Fridge. Der Zettel klebt jetzt am Kühlschrank.",
+  "closing": "In welche Richtung lernt dein Kind seine Vokabeln?",
+  "cta": "Folg mir, wenn du „Ich weiß schon wieder nix“ von zu Hause kennst."
+ },
+ "question": [
+  "In welche Richtung lernt dein",
+  "Kind seine Vokabeln?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn du „Ich weiß schon",
+   "wieder nix“ kennst"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1000,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mond0",
+     "type": "icon",
+     "kind": "moon",
+     "x": 140,
+     "y": 975,
+     "size": 46,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "kuehl0",
+     "type": "prop",
+     "kind": "fridge",
+     "x": 970,
+     "w": 140,
+     "h": 430,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 330,
+     "y": 1352,
+     "w": 150,
+     "h": 50,
+     "text": [
+      "Englisch"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "paula0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "bun",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D98BA8",
+     "pants": "#5B6F9A",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "hop": "Der Zettel klebt",
+     "moods": [
+      {
+       "at": "Paula ist zwölf",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei hat sie",
+       "mood": "worried"
+      },
+      {
+       "at": "Nix stimmt nicht",
+       "mood": "neutral"
+      },
+      {
+       "at": "Paula kann die",
+       "mood": "open"
+      },
+      {
+       "at": "Mama fragt rechts",
+       "mood": "worried"
+      },
+      {
+       "at": "Paula sucht",
+       "mood": "scared"
+      },
+      {
+       "at": "Und leer fühlt",
+       "mood": "sad"
+      },
+      {
+       "at": "Dann üben wir",
+       "mood": "open"
+      },
+      {
+       "at": "Sie deckt die",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und sagt das",
+       "mood": "smile"
+      },
+      {
+       "at": "Beim Frühstück",
+       "mood": "smile"
+      },
+      {
+       "at": "kommen",
+       "mood": "happy"
+      },
+      {
+       "at": "Nur Kühlschrank",
+       "mood": "worried"
+      },
+      {
+       "at": "Der Zettel klebt",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Paula ist zwölf",
+       "kind": "shrug",
+       "dur": 1.0
+      },
+      {
+       "at": "Paula sucht",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Und sagt das",
+       "kind": "raise",
+       "dur": 1.2
+      },
+      {
+       "at": "Der Zettel klebt",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-1.7",
+       "@-0.15"
+      ],
+      [
+       "Und ich weiß",
+       "end:wieder nix"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E8A08A",
+     "pants": "#5E5A66",
+     "x": 780,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Mama Sonja fragt",
+       "mood": "open"
+      },
+      {
+       "at": "Und leer fühlt",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama dreht das",
+       "mood": "smile"
+      },
+      {
+       "at": "Beim Frühstück",
+       "mood": "smile"
+      },
+      {
+       "at": "Der Zettel klebt",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Was heißt Löffel",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Dann üben wir",
+       "kind": "raise",
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Was heißt Löffel",
+       "end:Löffel#2"
+      ],
+      [
+       "Dann üben wir",
+       "end:jetzt rechts"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "buch0",
+     "type": "prop",
+     "kind": "book",
+     "x": 700,
+     "y": 1190,
+     "w": 120,
+     "h": 86,
+     "color": "sage",
+     "text": [
+      "Unit 5"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Nix stimmt nicht"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 124,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei hat sie"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "paula0",
+     "text": "Mama fragt Vokabeln ab, und ich weiß *schon* *wieder* *nix*.",
+     "x": 450,
+     "y": 985,
+     "maxW": 320,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei hat sie"
+    },
+    {
+     "id": "t_paula",
+     "type": "tag",
+     "text": "Paula, zwölf, *2. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Paula ist zwölf",
+     "out": "Dabei hat sie"
+    },
+    {
+     "id": "t_nachm",
+     "type": "tag",
+     "text": "den *ganzen Nachmittag* gelernt",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Dabei hat sie",
+     "out": "Warum trotzdem"
+    },
+    {
+     "id": "t_warum",
+     "type": "tag",
+     "text": "Warum kommt *nichts*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Warum trotzdem",
+     "out": "Nix stimmt nicht"
+    },
+    {
+     "id": "i_frage0",
+     "type": "icon",
+     "kind": "question",
+     "x": 450,
+     "y": 1010,
+     "size": 80,
+     "in": "Warum trotzdem",
+     "out": "Nix stimmt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Nix stimmt nicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_nix",
+     "type": "tag",
+     "text": "„Nix“ *stimmt nicht*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nix stimmt nicht",
+     "out": "Paula kann die"
+    },
+    {
+     "id": "t_richtung",
+     "type": "tag",
+     "text": "Sie kann die Wörter – *nur in eine Richtung*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Paula kann die",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "links",
+       "rechts"
+      ],
+      [
+       "l1",
+       "l2",
+       "r1",
+       "r2"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Vokabeln",
+       "color": "idea",
+       "size": 46,
+       "in": "Ganz oben",
+       "states": [
+        {
+         "at": "Und leer fühlt",
+         "state": "heavy"
+        },
+        {
+         "at": "Beim Frühstück",
+         "state": "gold"
+        }
+       ]
+      },
+      "links": {
+       "label": "Englisch → Deutsch",
+       "sub": "erkennen",
+       "color": "baby",
+       "size": 32,
+       "in": "Links",
+       "states": [
+        {
+         "at": "Am Nachmittag hat",
+         "state": "check"
+        }
+       ]
+      },
+      "rechts": {
+       "label": "Deutsch → Englisch",
+       "sub": "selbst sagen",
+       "color": "kids",
+       "size": 32,
+       "in": "Rechts",
+       "emptyLabel": "selbst sagen",
+       "states": [
+        {
+         "at": "Mama fragt rechts",
+         "state": "glow"
+        },
+        {
+         "at": "Die rechte Schublade",
+         "state": "empty"
+        },
+        {
+         "at": "Sie deckt die",
+         "state": "normal"
+        },
+        {
+         "at": "Beim Frühstück",
+         "state": "gold"
+        }
+       ]
+      },
+      "l1": {
+       "label": "spoon → Löffel",
+       "color": "baby",
+       "size": 28,
+       "in": "Spoon Löffel",
+       "states": [
+        {
+         "at": "Am Nachmittag hat",
+         "state": "gold"
+        }
+       ]
+      },
+      "l2": {
+       "label": "cup → Tasse",
+       "color": "baby",
+       "size": 28,
+       "in": "Das ist erkennen",
+       "states": [
+        {
+         "at": "Am Nachmittag hat",
+         "state": "gold"
+        }
+       ]
+      },
+      "r1": {
+       "label": "Löffel → spoon",
+       "color": "kids",
+       "size": 28,
+       "states": [
+        {
+         "at": "Schau dir das",
+         "state": "empty"
+        },
+        {
+         "at": "Und sagt das",
+         "state": "gold"
+        }
+       ]
+      },
+      "r2": {
+       "label": "Tasse → cup",
+       "color": "kids",
+       "size": 28,
+       "states": [
+        {
+         "at": "Schau dir das",
+         "state": "empty"
+        },
+        {
+         "at": "Beim Frühstück",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Links"
+    },
+    {
+     "id": "t_links",
+     "type": "tag",
+     "text": "links: *erkennen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das ist erkennen",
+     "out": "Rechts"
+    },
+    {
+     "id": "t_rechts",
+     "type": "tag",
+     "text": "rechts: *selbst sagen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das ist selbst",
+     "out": "Am Nachmittag hat"
+    },
+    {
+     "id": "t_nurlinks",
+     "type": "tag",
+     "text": "am Nachmittag: *nur links*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Nachmittag hat",
+     "out": "Mama fragt rechts"
+    },
+    {
+     "id": "t_mamar",
+     "type": "tag",
+     "text": "Mama fragt *rechts*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Mama fragt rechts",
+     "out": "Aber genau da"
+    }
+   ]
+  },
+  {
+   "at": "Aber genau da",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st_problem",
+     "type": "stamp",
+     "text": "das Problem",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Aber genau da",
+     "out": "Mama Sonja fragt"
+    }
+   ]
+  },
+  {
+   "at": "Mama Sonja fragt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "b_m1",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Was heißt *Löffel*?",
+     "x": 760,
+     "y": 930,
+     "maxW": 300,
+     "size": 40,
+     "in": "Was heißt Löffel",
+     "out": "Gelernt hat sie"
+    },
+    {
+     "id": "i_loeffel",
+     "type": "icon",
+     "kind": "spoon",
+     "x": 560,
+     "y": 1130,
+     "size": 90,
+     "rot": 0.3,
+     "in": "Was heißt Löffel",
+     "out": "Die rechte Schublade"
+    },
+    {
+     "id": "t_weg",
+     "type": "tag",
+     "text": "gelernt: nur *spoon → Löffel*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Gelernt hat sie",
+     "out": "Nicht zurück"
+    },
+    {
+     "id": "t_zurueck",
+     "type": "tag",
+     "text": "*nicht* zurück",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nicht zurück",
+     "out": "Die rechte Schublade"
+    },
+    {
+     "id": "t_leer",
+     "type": "tag",
+     "text": "rechts: *leer*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Die rechte Schublade",
+     "out": "Und leer fühlt"
+    },
+    {
+     "id": "t_nix2",
+     "type": "tag",
+     "text": "leer fühlt sich an wie: *nix*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und leer fühlt",
+     "out": "Mama dreht das"
+    }
+   ]
+  },
+  {
+   "at": "Mama dreht das",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_um",
+     "type": "tag",
+     "text": "Mama dreht das *Heft um*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama dreht das",
+     "out": "Dann üben wir"
+    },
+    {
+     "id": "b_m2",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Dann üben wir jetzt *rechts*.",
+     "x": 760,
+     "y": 930,
+     "maxW": 300,
+     "size": 40,
+     "in": "Dann üben wir",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_eine",
+     "type": "tag",
+     "text": "Paula ändert *eine Sache*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Sie deckt die"
+    }
+   ]
+  },
+  {
+   "at": "Sie deckt die",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_ab",
+     "type": "tag",
+     "text": "die englische Seite *abdecken*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie deckt die",
+     "out": "Liest das deutsche"
+    },
+    {
+     "id": "t_dt",
+     "type": "tag",
+     "text": "deutsch lesen · *englisch laut sagen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Liest das deutsche",
+     "out": "Und sagt das"
+    },
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "paula0",
+     "text": "Löffel … *spoon!*",
+     "x": 470,
+     "y": 1010,
+     "maxW": 260,
+     "size": 40,
+     "in": "Und sagt das",
+     "out": "end:nachschaut"
+    },
+    {
+     "id": "t_fuenf",
+     "type": "tag",
+     "text": "fünf Wörter, dann *Pause*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "end:nachschaut",
+     "out": "Beim Frühstück"
+    },
+    {
+     "id": "t_frueh",
+     "type": "tag",
+     "text": "Frühstück: Mama fragt *noch mal*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Beim Frühstück",
+     "out": "kommen-0.6"
+    },
+    {
+     "id": "t_neun",
+     "type": "tag",
+     "text": "*neun* von zwölf",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "kommen-0.6",
+     "out": "Nur Kühlschrank"
+    },
+    {
+     "id": "t_kuehl",
+     "type": "tag",
+     "text": "Kühlschrank: *noch nicht*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nur Kühlschrank",
+     "out": "Der Zettel klebt"
+    },
+    {
+     "id": "zettel",
+     "type": "card",
+     "x": 970,
+     "y": 1150,
+     "lines": [
+      "*fridge*"
+     ],
+     "size": 38,
+     "in": "Der Zettel klebt",
+     "out": "end"
+    },
+    {
+     "id": "t_zettel",
+     "type": "tag",
+     "text": "Der Zettel klebt *am Kühlschrank*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Der Zettel klebt",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 880,
+     "y": 1060,
+     "size": 46,
+     "in": "Der Zettel klebt+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hat sie",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Nix stimmt nicht",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Mama fragt rechts",
+   "x": 771,
+   "y": 680
+  },
+  {
+   "at": "Was heißt Löffel",
+   "x": 760,
+   "y": 930
+  },
+  {
+   "at": "Die rechte Schublade",
+   "x": 771,
+   "y": 680
+  },
+  {
+   "at": "Und sagt das",
+   "x": 470,
+   "y": 1010
+  },
+  {
+   "at": "Der Zettel klebt",
+   "x": 970,
+   "y": 1150
+  }
+ ]
+}

@@ -2,6 +2,65 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-21",
+   "slot": "morgen",
+   "ordner": "episodes/2026-12-21-morgen-mama-fragt-vokabeln-ab-und-ich-weiss-schon-wieder-nix",
+   "slug": "mama-fragt-vokabeln-ab-und-ich-weiss-schon-wieder-nix",
+   "titel": "Mama fragt Vokabeln ab, und ich weiß schon wieder nix.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 189",
+   "thema": "Küchentisch am Dienstagabend: Mama fragt Vokabeln ab, und Paula weiß „schon wieder nix“, obwohl sie den ganzen Nachmittag gelernt hat. „Nix“ stimmt nicht: Sie kann die Wörter in eine Richtung. Schrank: Vokabeln → Englisch→Deutsch (erkennen) und Deutsch→Englisch (selbst sagen). Gelernt hat sie links, Mama fragt rechts; die rechte Schublade ist leer. Kleiner Schritt: englische Seite abdecken, das englische Wort laut sagen, bevor sie nachschaut. Beim Frühstück neun von zwölf, „fridge“ klebt noch am Kühlschrank.",
+   "reihe": "Angst, von den Eltern abgefragt zu werden",
+   "angst": "Angst, von den Eltern abgefragt zu werden",
+   "zeile": 189,
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Mama fragt Vokabeln ab, und ich weiß schon wieder nix.",
+   "kind": "Paula, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn du „Ich weiß schon wieder nix“ von zu Hause kennst.",
+   "hooks": {
+    "a": "„Mama fragt Vokabeln ab.“"
+   },
+   "dauer": {
+    "a": 89.8
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/yMtKLhk9VFlq2QjhWyyz",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf 21.12.2026 (von Hand gestartet um 0:21 Wiener Zeit): Videos 1–4 von 7 (Rang 8), neue Angst angefangen. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-21 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-23 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/fjaJCNqZPK.mp4",
+    "antwort": [
+     {
+      "postId": "cmxwhpocg03f8qp07dy9mkqfh",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxwhpoct03f9qp07fk868cv6",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxwhpod103faqp079knwdxdx",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxwhpodg03fbqp07jfl1epe9",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-11",
    "slot": "morgen",
    "ordner": "episodes/2026-12-11-morgen-meine-eltern-erwarten-eine-gute-note",

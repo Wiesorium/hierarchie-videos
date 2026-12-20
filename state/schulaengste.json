@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-11 04:44",
+  "eingelesen": "2026-12-21 00:21",
   "statusspalte": "O"
  },
  "winkel": [
@@ -613,16 +613,18 @@
   },
   {
    "angst": "Angst, von den Eltern abgefragt zu werden",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Paula, zwölf, 2. Klasse Mittelschule; Mama Sonja (fragt meistens ab; lange braune Haare, korallroter Pulli), Papa Andreas (kurze dunkle Haare, Brille, taubenblauer Pulli), Bruder Jonas (8, kurze blonde Haare, gelbes Shirt); Englischlehrerin Frau Brunner (lange dunkle Haare, Brille, fliederfarbene Strickjacke); beste Freundin Selma (schwarzer Pferdeschwanz, mintgrünes Shirt); Max aus der Klasse (kurze braune Haare, oranges Shirt); Paula: blonder Dutt, himbeerrosa Shirt, jeansblaue Hose. Stoff: Englisch-Vokabeln Unit 5 'In the kitchen' (spoon, cup, bowl, fridge, knife, plate), Vokabeltest am Mittwoch. Orte: Küchentisch am Abend (Fenster mit Mond, Kühlschrank), Schulbus, Englisch-Klasse mit Tafel.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Mama fragt Vokabeln ab, und ich weiß schon wieder nix.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-21-morgen-mama-fragt-vokabeln-ab-und-ich-weiss-schon-wieder-nix",
+     "titel": "Mama fragt Vokabeln ab, und ich weiß schon wieder nix.",
+     "online": "2026-12-23 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-21"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",
