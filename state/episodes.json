@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-21",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-21-morgen-ich-muss-jetzt-vokabeln-ueben",
+   "slug": "ich-muss-jetzt-vokabeln-ueben",
+   "titel": "Wenn Freunde anrufen, muss ich sagen: Ich muss jetzt Vokabeln üben.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 189",
+   "thema": "Selma ruft an, alle gehen eislaufen, und Paula muss sagen: „Ich muss jetzt Vokabeln üben.“ Schlimm ist nicht das Üben, sondern was Selma denkt. Ein Satz, zwei Schubladen: Paula hört „Ich kann’s nicht allein – wie ein Baby“, Selma hört „Morgen Test, hab ich auch nicht gelernt“. Selma: „Ich kann noch kein einziges.“ Paula: „Fragst du mich ab? Zehn Minuten.“ Die Schublade „wie ein Baby“ wird leiser, sobald jemand mitübt; danach beide auf dem Eis, Selma: „Morgen wieder?“",
+   "reihe": "Angst, von den Eltern abgefragt zu werden",
+   "angst": "Angst, von den Eltern abgefragt zu werden",
+   "zeile": 189,
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Wenn Freunde anrufen, muss ich sagen: „Ich muss jetzt Vokabeln üben.“",
+   "kind": "Paula, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind auch lieber heimlich übt.",
+   "hooks": {
+    "a": "„Ich muss jetzt Vokabeln üben.“"
+   },
+   "dauer": {
+    "a": 84.83
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/yMtKLhk9VFlq2QjhWyyz",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf 21.12.2026 (von Hand gestartet um 0:21 Wiener Zeit): Videos 1–4 von 7 (Rang 8), neue Angst angefangen. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-21 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-27 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/WCKDLcK2H6.mp4",
+    "antwort": [
+     {
+      "postId": "cmxwhqq4503g3qp07enpej823",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxwhqq4h03g4qp07r0zhxafm",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxwhqq4q03g5qp07mne77yq6",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxwhqq5b03g6qp07z4pc7rnk",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-21",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-21-morgen-max-lernt-allein-den-muss-keiner-abfragen",
    "slug": "max-lernt-allein-den-muss-keiner-abfragen",
    "titel": "Max lernt allein, den muss keiner abfragen.",

@@ -1,0 +1,851 @@
+{
+ "slug": "ich-muss-jetzt-vokabeln-ueben",
+ "title": "Wenn Freunde anrufen, muss ich sagen: Ich muss jetzt Vokabeln üben.",
+ "cta": "teilen",
+ "hero": "paula0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich muss jetzt Vokabeln üben.“",
+   "card": [
+    "Alle gehen eislaufen.",
+    "*Paula bleibt daheim.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Paula ist zwölf. Selma ruft an: „Alle gehen eislaufen, kommst du?“ Und Paula sagt den Satz, den sie am meisten hasst. Dabei ist das Üben gar nicht das Schlimme. Schlimm ist, was Selma jetzt wohl denkt.",
+  "block1": "Und Selma denkt etwas ganz anderes als Paula. Schau dir das als Schrank an. Ganz oben derselbe Satz: Ich muss Vokabeln üben. Darunter Paulas Schublade: Ich kann es nicht allein. Mama muss mich abfragen. Wie ein Baby. Daneben Selmas Schublade: Morgen ist Test. Hab ich auch noch nicht gelernt. Ein Satz, zwei Schubladen.",
+  "rehook1": "Paula glaubt das nicht. Bis Selma etwas sagt.",
+  "block2": "„Echt? Ich kann noch kein einziges.“ Kurz ist es still am Telefon. Dann fragt Paula, ganz leise: „Fragst du mich ab? Zehn Minuten, dann komm ich.“ Selma: „Nur wenn du mich auch fragst.“ Spoon, knife, fridge. Selma weiß „Schüssel“ nicht. Paula schon.",
+  "rehook2": "Ganz kurz noch das, dann kommt das Beste.",
+  "block3": "Die Angst wohnt nicht im Üben. Sie wohnt in der Schublade „wie ein Baby“. Und die wird leiser, sobald jemand mitübt. Zehn Minuten später stehen beide auf dem Eis. Und am Heimweg fragt Selma: „Morgen wieder?“",
+  "closing": "Mit wem könnte dein Kind zehn Minuten üben?",
+  "cta": "Schick das jemandem, dessen Kind auch lieber heimlich übt."
+ },
+ "question": [
+  "Mit wem könnte dein Kind",
+  "zehn Minuten üben?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an jemanden, dessen Kind",
+   "auch lieber heimlich übt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1000,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "keep": true,
+     "out": "später stehen"
+    },
+    {
+     "id": "sonne0",
+     "type": "icon",
+     "kind": "sun",
+     "x": 140,
+     "y": 975,
+     "size": 50,
+     "keep": true,
+     "out": "später stehen"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "später stehen"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 330,
+     "y": 1352,
+     "w": 150,
+     "h": 50,
+     "text": [
+      "Englisch"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "keep": true,
+     "out": "später stehen"
+    },
+    {
+     "id": "paula0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "bun",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D98BA8",
+     "pants": "#5B6F9A",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "hop": "Paula schon",
+     "scarf": {
+      "color": "#8FA6C9",
+      "stripe": "#FFF6D6",
+      "in": "später stehen"
+     },
+     "moves": [
+      {
+       "at": "später stehen",
+       "x": 430,
+       "y": 1440,
+       "dur": 1.0
+      }
+     ],
+     "moods": [
+      {
+       "at": "Paula ist zwölf",
+       "mood": "sad"
+      },
+      {
+       "at": "Selma ruft an",
+       "mood": "open"
+      },
+      {
+       "at": "Und Paula sagt",
+       "mood": "sad"
+      },
+      {
+       "at": "Schlimm ist",
+       "mood": "worried"
+      },
+      {
+       "at": "Und Selma denkt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Wie ein Baby",
+       "mood": "sad"
+      },
+      {
+       "at": "Echt Ich kann",
+       "mood": "wow"
+      },
+      {
+       "at": "Dann fragt Paula",
+       "mood": "open"
+      },
+      {
+       "at": "Nur wenn du",
+       "mood": "smile"
+      },
+      {
+       "at": "Paula schon",
+       "mood": "laugh"
+      },
+      {
+       "at": "Die Angst wohnt",
+       "mood": "neutral"
+      },
+      {
+       "at": "später stehen",
+       "mood": "happy"
+      },
+      {
+       "at": "Morgen wieder",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Fragst du mich",
+       "kind": "raise",
+       "dur": 1.2
+      },
+      {
+       "at": "Paula schon",
+       "kind": "cheer",
+       "dur": 1.3
+      },
+      {
+       "at": "später stehen",
+       "kind": "wave",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-1.9",
+       "@-0.15"
+      ],
+      [
+       "Fragst du mich",
+       "end:dann komm ich"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "handy_p",
+     "type": "prop",
+     "kind": "phone",
+     "x": 392,
+     "y": 1215,
+     "w": 46,
+     "h": 80,
+     "screen": "#CFE7F5",
+     "z": 3.9,
+     "out": "später stehen"
+    },
+    {
+     "id": "selma0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#9ED8C0",
+     "pants": "#4F5E8C",
+     "x": 800,
+     "look": "left",
+     "mood": "happy",
+     "scarf": {
+      "color": "#E58E8E",
+      "stripe": "#FFF6D6"
+     },
+     "moves": [
+      {
+       "at": "später stehen",
+       "x": 650,
+       "y": 1440,
+       "dur": 1.0
+      }
+     ],
+     "moods": [
+      {
+       "at": "Und Paula sagt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Echt Ich kann",
+       "mood": "worried"
+      },
+      {
+       "at": "Nur wenn du",
+       "mood": "grin"
+      },
+      {
+       "at": "Selma weiß",
+       "mood": "worried"
+      },
+      {
+       "at": "Paula schon",
+       "mood": "laugh"
+      },
+      {
+       "at": "später stehen",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Selma weiß",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "Morgen wieder",
+       "kind": "wave",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Alle gehen eislaufen",
+       "end:kommst du"
+      ],
+      [
+       "Echt Ich kann",
+       "end:kein einziges"
+      ],
+      [
+       "Nur wenn du",
+       "end:auch fragst"
+      ],
+      [
+       "Morgen wieder",
+       "end:Morgen wieder"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "handy_s",
+     "type": "prop",
+     "kind": "phone",
+     "x": 742,
+     "y": 1215,
+     "w": 46,
+     "h": 80,
+     "screen": "#CFE7F5",
+     "z": 3.9,
+     "out": "später stehen"
+    },
+    {
+     "id": "baum_s",
+     "type": "prop",
+     "kind": "tree",
+     "x": 960,
+     "w": 150,
+     "h": 330,
+     "out": "später stehen"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Und Selma denkt"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 124,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei ist das"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "paula0",
+     "text": "Ich muss jetzt *Vokabeln* *üben*.",
+     "x": 420,
+     "y": 990,
+     "maxW": 300,
+     "size": 36,
+     "in": "always",
+     "out": "Dabei ist das"
+    },
+    {
+     "id": "t_paula",
+     "type": "tag",
+     "text": "Paula, zwölf, *2. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Paula ist zwölf",
+     "out": "Selma ruft an"
+    },
+    {
+     "id": "t_selma",
+     "type": "tag",
+     "text": "Selma ruft an: *eislaufen?*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Selma ruft an",
+     "out": "Und Paula sagt"
+    },
+    {
+     "id": "b_s0",
+     "type": "bubble",
+     "from": "selma0",
+     "text": "Alle gehen *eislaufen*. Kommst du?",
+     "x": 790,
+     "y": 900,
+     "maxW": 300,
+     "size": 36,
+     "in": "Alle gehen eislaufen",
+     "out": "Dabei ist das"
+    },
+    {
+     "id": "t_satz",
+     "type": "tag",
+     "text": "der Satz, den sie *am meisten hasst*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Und Paula sagt",
+     "out": "Dabei ist das"
+    },
+    {
+     "id": "t_ueben",
+     "type": "tag",
+     "text": "Das Üben ist *nicht das Schlimme*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei ist das",
+     "out": "Schlimm ist"
+    },
+    {
+     "id": "t_denkt",
+     "type": "tag",
+     "text": "Was denkt *Selma* jetzt?",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Schlimm ist",
+     "out": "Und Selma denkt"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 800,
+     "y": 960,
+     "size": 76,
+     "in": "Schlimm ist",
+     "out": "Und Selma denkt"
+    }
+   ]
+  },
+  {
+   "at": "Und Selma denkt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_anders",
+     "type": "tag",
+     "text": "Selma denkt *etwas ganz anderes*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und Selma denkt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "p",
+       "s"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "„Ich muss Vokabeln üben.“",
+       "color": "idea",
+       "size": 42,
+       "in": "Ganz oben"
+      },
+      "p": {
+       "label": "Ich kann’s nicht allein.",
+       "sub": "Paula: wie ein Baby",
+       "color": "kids",
+       "size": 32,
+       "in": "Darunter Paulas",
+       "states": [
+        {
+         "at": "Wie ein Baby",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Sie wohnt in",
+         "state": "glow"
+        },
+        {
+         "at": "Und die wird",
+         "state": "dim"
+        }
+       ]
+      },
+      "s": {
+       "label": "Morgen ist Test.",
+       "sub": "Selma: hab ich auch nicht",
+       "color": "fresh",
+       "size": 32,
+       "in": "Daneben Selmas",
+       "states": [
+        {
+         "at": "Echt Ich kann",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben"
+    },
+    {
+     "id": "t_selbe",
+     "type": "tag",
+     "text": "ganz oben: *derselbe Satz*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben",
+     "out": "Darunter Paulas"
+    },
+    {
+     "id": "t_paulas",
+     "type": "tag",
+     "text": "Paulas Schublade: *ich kann’s nicht*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter Paulas",
+     "out": "Wie ein Baby"
+    },
+    {
+     "id": "t_baby",
+     "type": "tag",
+     "text": "*wie ein Baby*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Wie ein Baby",
+     "out": "Daneben Selmas"
+    },
+    {
+     "id": "t_selmas",
+     "type": "tag",
+     "text": "Selmas Schublade: *morgen Test*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Daneben Selmas",
+     "out": "end:noch nicht gelernt"
+    },
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "ein Satz, *zwei Schubladen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "end:noch nicht gelernt",
+     "out": "Paula glaubt das"
+    }
+   ]
+  },
+  {
+   "at": "Paula glaubt das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_glaubt",
+     "type": "tag",
+     "text": "Paula glaubt das *nicht*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Paula glaubt das",
+     "out": "Bis Selma"
+    },
+    {
+     "id": "st_bis",
+     "type": "stamp",
+     "text": "Bis Selma etwas sagt.",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 52,
+     "in": "Bis Selma",
+     "out": "Echt Ich kann"
+    }
+   ]
+  },
+  {
+   "at": "Echt Ich kann",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b_s1",
+     "type": "bubble",
+     "from": "selma0",
+     "text": "Echt? Ich kann noch *kein* *einziges*.",
+     "x": 790,
+     "y": 900,
+     "maxW": 300,
+     "size": 36,
+     "in": "Echt Ich kann",
+     "out": "Kurz ist es"
+    },
+    {
+     "id": "t_still",
+     "type": "tag",
+     "text": "kurz: *still*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Kurz ist es",
+     "out": "Fragst du mich"
+    },
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "paula0",
+     "text": "Fragst du mich ab? *Zehn* *Minuten.*",
+     "x": 420,
+     "y": 990,
+     "maxW": 300,
+     "size": 36,
+     "in": "Fragst du mich",
+     "out": "Nur wenn du"
+    },
+    {
+     "id": "b_s2",
+     "type": "bubble",
+     "from": "selma0",
+     "text": "Nur wenn du *mich* auch fragst.",
+     "x": 790,
+     "y": 900,
+     "maxW": 300,
+     "size": 36,
+     "in": "Nur wenn du",
+     "out": "Spoon knife"
+    },
+    {
+     "id": "t_woerter",
+     "type": "tag",
+     "text": "spoon · knife · *fridge*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Spoon knife",
+     "out": "Selma weiß"
+    },
+    {
+     "id": "i_spoon",
+     "type": "icon",
+     "kind": "spoon",
+     "x": 560,
+     "y": 1120,
+     "size": 84,
+     "rot": 0.3,
+     "in": "Spoon knife",
+     "out": "Ganz kurz noch"
+    },
+    {
+     "id": "t_bowl",
+     "type": "tag",
+     "text": "„Schüssel“? Selma: *?* · Paula: *bowl*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Selma weiß",
+     "out": "Ganz kurz noch"
+    },
+    {
+     "id": "stern0",
+     "type": "icon",
+     "kind": "star",
+     "x": 220,
+     "y": 1080,
+     "size": 46,
+     "in": "Paula schon",
+     "out": "Ganz kurz noch"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_kurz",
+     "type": "tag",
+     "text": "Ganz kurz noch das – *dann kommt das Beste*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ganz kurz noch",
+     "out": "Die Angst wohnt"
+    }
+   ]
+  },
+  {
+   "at": "Die Angst wohnt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_wohnt",
+     "type": "tag",
+     "text": "Die Angst wohnt *nicht im Üben*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Angst wohnt",
+     "out": "Sie wohnt in"
+    },
+    {
+     "id": "t_baby2",
+     "type": "tag",
+     "text": "Sie wohnt in: *wie ein Baby*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sie wohnt in",
+     "out": "Und die wird"
+    },
+    {
+     "id": "t_leiser",
+     "type": "tag",
+     "text": "leiser, sobald *jemand mitübt*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und die wird",
+     "out": "später stehen"
+    },
+    {
+     "id": "eis",
+     "type": "prop",
+     "kind": "mat",
+     "x": 540,
+     "w": 920,
+     "h": 46,
+     "color": "#CFE6F5",
+     "z": 2.5,
+     "in": "später stehen-0.4",
+     "out": "end"
+    },
+    {
+     "id": "t_eis",
+     "type": "tag",
+     "text": "zehn Minuten später: *auf dem Eis*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "später stehen",
+     "out": "Und am Heimweg"
+    },
+    {
+     "id": "b_s3",
+     "type": "bubble",
+     "from": "selma0",
+     "text": "*Morgen* *wieder?*",
+     "x": 760,
+     "y": 960,
+     "maxW": 240,
+     "size": 44,
+     "in": "Morgen wieder",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 540,
+     "y": 1000,
+     "size": 48,
+     "in": "Morgen wieder+0.3",
+     "out": "end"
+    },
+    {
+     "id": "herz1",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1010,
+     "size": 50,
+     "in": "Morgen wieder+0.2",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Selma ruft an",
+   "x": 790,
+   "y": 900
+  },
+  {
+   "at": "Und Selma denkt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Wie ein Baby",
+   "x": 309,
+   "y": 652
+  },
+  {
+   "at": "Bis Selma",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Echt Ich kann",
+   "x": 790,
+   "y": 900
+  },
+  {
+   "at": "Paula schon",
+   "x": 220,
+   "y": 1080
+  },
+  {
+   "at": "Sie wohnt in",
+   "x": 309,
+   "y": 652
+  },
+  {
+   "at": "Morgen wieder",
+   "x": 760,
+   "y": 960
+  }
+ ]
+}
