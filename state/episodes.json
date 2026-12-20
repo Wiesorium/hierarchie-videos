@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-21",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-21-morgen-die-eltern-sollen-daheim-abfragen",
+   "slug": "die-eltern-sollen-daheim-abfragen",
+   "titel": "Die Lehrerin hat gesagt, die Eltern sollen daheim abfragen.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 189",
+   "thema": "Englischtest mit sieben Fehlern, dann sagt Frau Brunner: „Die Eltern sollen daheim abfragen.“ Paula ist sicher, das war für sie. Knoten: Abfragen → prüfen (wie viele richtig?) und üben (welche falsch?); Paula hat den Satz bei prüfen abgelegt, Frau Brunner meint üben. Nach der Stunde: „Haben Sie mich gemeint?“ – „Alle. Am liebsten seh ich die falschen Wörter.“ Fehlerzettel: Mama fragt nur noch die ab, sieben, vier, zwei; Frau Brunner: „Genau so.“",
+   "reihe": "Angst, von den Eltern abgefragt zu werden",
+   "angst": "Angst, von den Eltern abgefragt zu werden",
+   "zeile": 189,
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Die Lehrerin hat gesagt, die Eltern sollen daheim abfragen.",
+   "kind": "Paula, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir „prüfen“ oder „üben“ in die Kommentare.",
+   "hooks": {
+    "a": "„Die Eltern sollen daheim abfragen.“"
+   },
+   "dauer": {
+    "a": 79.77
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/yMtKLhk9VFlq2QjhWyyz",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf 21.12.2026 (von Hand gestartet um 0:21 Wiener Zeit): Videos 1–4 von 7 (Rang 8), neue Angst angefangen. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-21 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-29 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/haKdXRtJf9.mp4",
+    "antwort": [
+     {
+      "postId": "cmxwhs6ny0i9fo407j5xh0e0b",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxwhs6oq0i9go407k1t7w9pz",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxwhs6p60i9ho407upi94nv7",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxwhs6pv0i9io407ekjx6vbe",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-21",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-21-morgen-ich-muss-jetzt-vokabeln-ueben",
    "slug": "ich-muss-jetzt-vokabeln-ueben",
    "titel": "Wenn Freunde anrufen, muss ich sagen: Ich muss jetzt Vokabeln üben.",

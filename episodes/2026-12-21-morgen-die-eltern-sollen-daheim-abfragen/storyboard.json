@@ -1,0 +1,828 @@
+{
+ "slug": "die-eltern-sollen-daheim-abfragen",
+ "title": "Die Lehrerin hat gesagt, die Eltern sollen daheim abfragen.",
+ "cta": "kommentieren",
+ "hero": "paula0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die Eltern sollen daheim abfragen.“",
+   "card": [
+    "Sieben Fehler.",
+    "*Und dann dieser Satz.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Paula ist zwölf. Heute in Englisch hat Frau Brunner die Tests ausgeteilt, und Paula ist sicher: Der Satz war für sie. Dabei hat Frau Brunner etwas ganz anderes gemeint. Paula hört nur: Die kann es nicht allein.",
+  "block1": "Abfragen heißt für Frau Brunner nicht prüfen. Schau dir das als Knoten an. Ganz oben: Abfragen. Darunter zwei Knoten. Prüfen: Da zählt, wie viele richtig sind. Üben: Da zählt, welche falsch sind. Paula hat den Satz bei Prüfen abgelegt. Frau Brunner meint Üben.",
+  "rehook1": "Und dann ist Folgendes passiert:",
+  "block2": "Nach der Stunde geht Paula zu Frau Brunner. Ganz leise: „Haben Sie mich gemeint?“ Frau Brunner lacht. „Alle. Und weißt du, was ich am liebsten seh? Die falschen Wörter. Die schreibt ihr auf einen Zettel und bringt ihn mit.“",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "Am Abend fragt Mama ab. Die Fehler kommen auf einen Zettel: der Fehlerzettel. Sieben Wörter. Mama fragt nur noch die. Am nächsten Tag sind es vier. Dann zwei. Am Freitag schaut Frau Brunner auf den Zettel und nickt. „Genau so.“",
+  "closing": "Wird bei euch daheim eher geprüft oder geübt?",
+  "cta": "Schreib mir „prüfen“ oder „üben“ in die Kommentare."
+ },
+ "question": [
+  "Wird bei euch daheim eher",
+  "geprüft oder geübt?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "„prüfen“ oder „üben“?",
+   "Ab in die Kommentare"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 780,
+     "y": 700,
+     "w": 440,
+     "h": 250,
+     "text": [
+      "Unit 5",
+      "In the kitchen"
+     ],
+     "size": 44,
+     "out": "Abfragen heißt"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "out": "Am Abend fragt"
+    },
+    {
+     "id": "test0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 330,
+     "y": 1352,
+     "w": 150,
+     "h": 50,
+     "text": [
+      "Test: 7 Fehler"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "out": "Am Abend fragt"
+    },
+    {
+     "id": "paula0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "bun",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D98BA8",
+     "pants": "#5B6F9A",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "hop": "Genau so",
+     "moves": [
+      {
+       "at": "geht Paula zu",
+       "x": 560,
+       "dur": 1.2
+      },
+      {
+       "at": "Am Abend fragt",
+       "x": 300,
+       "dur": 0.9
+      },
+      {
+       "at": "Am Freitag schaut",
+       "x": 480,
+       "dur": 1.0
+      }
+     ],
+     "moods": [
+      {
+       "at": "Paula ist zwölf",
+       "mood": "sad"
+      },
+      {
+       "at": "Der Satz war",
+       "mood": "scared"
+      },
+      {
+       "at": "Dabei hat Frau",
+       "mood": "worried"
+      },
+      {
+       "at": "Abfragen heißt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Paula hat den",
+       "mood": "worried"
+      },
+      {
+       "at": "Frau Brunner meint",
+       "mood": "open"
+      },
+      {
+       "at": "Ganz leise",
+       "mood": "worried"
+      },
+      {
+       "at": "Frau Brunner lacht",
+       "mood": "wow"
+      },
+      {
+       "at": "Die falschen Wörter",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Abend fragt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dann zwei",
+       "mood": "happy"
+      },
+      {
+       "at": "Genau so",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Paula ist zwölf",
+       "kind": "shrug",
+       "dur": 1.0
+      },
+      {
+       "at": "Haben Sie mich",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "Genau so",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-2.1",
+       "@-0.15"
+      ],
+      [
+       "Haben Sie mich",
+       "end:gemeint"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "brunner0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "long",
+     "hairColor": "dark",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#C9B6E4",
+     "pants": "#5B5F7A",
+     "x": 840,
+     "look": "left",
+     "mood": "smile",
+     "out": "Am Abend fragt",
+     "moods": [
+      {
+       "at": "Frau Brunner lacht",
+       "mood": "laugh"
+      },
+      {
+       "at": "Und weißt du",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Frau Brunner lacht",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "Die schreibt ihr",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Alle",
+       "end:bringt ihn mit"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Abfragen heißt"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 124,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei hat Frau"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "paula0",
+     "text": "Die Lehrerin hat gesagt, die Eltern sollen *daheim* *abfragen*.",
+     "x": 460,
+     "y": 985,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei hat Frau"
+    },
+    {
+     "id": "t_paula",
+     "type": "tag",
+     "text": "Paula, zwölf, *2. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Paula ist zwölf",
+     "out": "Heute in Englisch"
+    },
+    {
+     "id": "t_tests",
+     "type": "tag",
+     "text": "Englisch: *Tests zurück*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Heute in Englisch",
+     "out": "Der Satz war"
+    },
+    {
+     "id": "t_fuersie",
+     "type": "tag",
+     "text": "Der Satz war *für sie*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Der Satz war",
+     "out": "Dabei hat Frau"
+    },
+    {
+     "id": "t_anders",
+     "type": "tag",
+     "text": "Frau Brunner meint *etwas anderes*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Dabei hat Frau",
+     "out": "Paula hört nur"
+    },
+    {
+     "id": "t_hoert",
+     "type": "tag",
+     "text": "Paula hört: *Die kann’s nicht allein.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Paula hört nur",
+     "out": "Abfragen heißt"
+    }
+   ]
+  },
+  {
+   "at": "Abfragen heißt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "Abfragen heißt *nicht prüfen*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Abfragen heißt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 860,
+     "nodeH": 100,
+     "rowGap": 150,
+     "levels": [
+      [
+       {
+        "id": "a0",
+        "label": "Abfragen",
+        "color": "idea",
+        "size": 46,
+        "in": "Ganz oben"
+       }
+      ],
+      [
+       {
+        "id": "pr",
+        "label": "prüfen",
+        "sub": "Wie viele richtig?",
+        "color": "baby",
+        "size": 40,
+        "in": "Prüfen Da zählt",
+        "states": [
+         {
+          "at": "Paula hat den",
+          "state": "red"
+         }
+        ]
+       },
+       {
+        "id": "ue",
+        "label": "üben",
+        "sub": "Welche falsch?",
+        "color": "fresh",
+        "size": 40,
+        "in": "Üben Da zählt",
+        "states": [
+         {
+          "at": "Frau Brunner meint",
+          "state": "glow"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "a0",
+       "to": "pr",
+       "style": "gold",
+       "in": "Prüfen Da zählt"
+      },
+      {
+       "from": "a0",
+       "to": "ue",
+       "style": "gold",
+       "in": "Üben Da zählt"
+      }
+     ],
+     "in": "Schau dir das",
+     "out": "Und dann ist"
+    },
+    {
+     "id": "t_knoten",
+     "type": "tag",
+     "text": "Schau dir das als *Knoten* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter zwei"
+    },
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "darunter: *zwei Knoten*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter zwei",
+     "out": "Prüfen Da zählt"
+    },
+    {
+     "id": "t_pr",
+     "type": "tag",
+     "text": "prüfen: *wie viele richtig?*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Prüfen Da zählt",
+     "out": "Üben Da zählt"
+    },
+    {
+     "id": "t_ue",
+     "type": "tag",
+     "text": "üben: *welche falsch?*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Üben Da zählt",
+     "out": "Paula hat den"
+    },
+    {
+     "id": "t_abgelegt",
+     "type": "tag",
+     "text": "Paula: *bei prüfen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Paula hat den",
+     "out": "Frau Brunner meint"
+    },
+    {
+     "id": "t_meint",
+     "type": "tag",
+     "text": "Frau Brunner: *bei üben*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Frau Brunner meint",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_dann",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes* passiert:",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "Nach der Stunde"
+    }
+   ]
+  },
+  {
+   "at": "Nach der Stunde",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_nach",
+     "type": "tag",
+     "text": "nach der Stunde",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nach der Stunde",
+     "out": "Ganz leise"
+    },
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "paula0",
+     "text": "Haben Sie *mich* gemeint?",
+     "x": 520,
+     "y": 1000,
+     "maxW": 260,
+     "size": 38,
+     "in": "Haben Sie mich",
+     "out": "Frau Brunner lacht"
+    },
+    {
+     "id": "b_b1",
+     "type": "bubble",
+     "from": "brunner0",
+     "text": "*Alle.*",
+     "x": 820,
+     "y": 900,
+     "maxW": 200,
+     "size": 48,
+     "in": "Alle",
+     "out": "Und weißt du"
+    },
+    {
+     "id": "b_b2",
+     "type": "bubble",
+     "from": "brunner0",
+     "text": "Am liebsten seh ich *die* *falschen* *Wörter*.",
+     "x": 790,
+     "y": 890,
+     "maxW": 320,
+     "size": 36,
+     "in": "Und weißt du",
+     "out": "Die schreibt ihr"
+    },
+    {
+     "id": "b_b3",
+     "type": "bubble",
+     "from": "brunner0",
+     "text": "Auf einen *Zettel*. Bringt ihn mit!",
+     "x": 790,
+     "y": 890,
+     "maxW": 320,
+     "size": 36,
+     "in": "Die schreibt ihr",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "t_falsch",
+     "type": "tag",
+     "text": "am liebsten: *die falschen Wörter*",
+     "x": 540,
+     "y": 640,
+     "color": "plum",
+     "in": "Die falschen Wörter",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_konkret",
+     "type": "tag",
+     "text": "Ich zeig dir, wie das *konkret* aussieht.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "Am Abend fragt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend fragt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "fenster1",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1000,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend fragt",
+     "out": "Am Freitag schaut"
+    },
+    {
+     "id": "mond1",
+     "type": "icon",
+     "kind": "moon",
+     "x": 140,
+     "y": 975,
+     "size": 46,
+     "in": "Am Abend fragt",
+     "out": "Am Freitag schaut"
+    },
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Am Abend fragt",
+     "out": "Am Freitag schaut"
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E8A08A",
+     "pants": "#5E5A66",
+     "x": 780,
+     "look": "left",
+     "mood": "smile",
+     "enter": "slide",
+     "out": "Am Freitag schaut",
+     "moods": [
+      {
+       "at": "Mama fragt nur",
+       "mood": "open"
+      },
+      {
+       "at": "Dann zwei",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama fragt nur",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "in": "Am Abend fragt"
+    },
+    {
+     "id": "zettel",
+     "type": "card",
+     "x": 540,
+     "y": 640,
+     "lines": [
+      "*Fehlerzettel*",
+      "bowl · knife · fridge",
+      "cup · plate · pot · spoon"
+     ],
+     "size": 44,
+     "in": "Die Fehler kommen",
+     "out": "end"
+    },
+    {
+     "id": "t_abend",
+     "type": "tag",
+     "text": "am Abend: Mama *fragt ab*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend fragt",
+     "out": "Die Fehler kommen"
+    },
+    {
+     "id": "t_sieben",
+     "type": "tag",
+     "text": "sieben Wörter: *nur die*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "end:Fehlerzettel",
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "t_vier",
+     "type": "tag",
+     "text": "nächster Tag: *vier*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am nächsten Tag",
+     "out": "Dann zwei"
+    },
+    {
+     "id": "t_zwei2",
+     "type": "tag",
+     "text": "dann: *zwei*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Dann zwei",
+     "out": "Am Freitag schaut"
+    },
+    {
+     "id": "brunner1",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "long",
+     "hairColor": "dark",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#C9B6E4",
+     "pants": "#5B5F7A",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "enter": "slide",
+     "out": "end",
+     "moods": [
+      {
+       "at": "und nickt",
+       "mood": "happy"
+      },
+      {
+       "at": "Genau so",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "und nickt",
+       "kind": "raise",
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Genau so",
+       "end:Genau so"
+      ]
+     ],
+     "in": "Am Freitag schaut"
+    },
+    {
+     "id": "t_freitag",
+     "type": "tag",
+     "text": "Freitag: Frau Brunner *schaut drauf*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Freitag schaut",
+     "out": "Genau so"
+    },
+    {
+     "id": "b_b4",
+     "type": "bubble",
+     "from": "brunner1",
+     "text": "*Genau* *so.*",
+     "x": 780,
+     "y": 900,
+     "maxW": 240,
+     "size": 46,
+     "in": "Genau so",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 760,
+     "y": 560,
+     "size": 52,
+     "in": "Genau so+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Der Satz war",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Abfragen heißt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Paula hat den",
+   "x": 337,
+   "y": 670
+  },
+  {
+   "at": "Frau Brunner meint",
+   "x": 743,
+   "y": 670
+  },
+  {
+   "at": "Alle",
+   "x": 820,
+   "y": 900
+  },
+  {
+   "at": "Die falschen Wörter",
+   "x": 540,
+   "y": 640
+  },
+  {
+   "at": "Dann zwei",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Genau so",
+   "x": 780,
+   "y": 900
+  }
+ ]
+}
