@@ -4,6 +4,65 @@
   {
    "datum": "2026-12-21",
    "slot": "morgen",
+   "ordner": "episodes/2026-12-21-morgen-max-lernt-allein-den-muss-keiner-abfragen",
+   "slug": "max-lernt-allein-den-muss-keiner-abfragen",
+   "titel": "Max lernt allein, den muss keiner abfragen.",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 189",
+   "thema": "Schulbus: Max lernt Vokabeln in zehn Minuten allein, Paula braucht jeden Abend Mama. Aber Max fragt sich selbst ab, nur leise (Hand drauf → leise fragen → Antwort flüstern); bei Paula ist es dasselbe, nur die Frage kommt von Mama. Label: der Frager im Kopf. Paula dreht den Spieß um und fragt Mama ab (Kühlschrank? Fridge. Messer? Knife – mit K vorne). Der Frager kann umziehen: Mama → Paula → eigener Kopf; im Bus klappen drei Wörter allein, den Rest fragt noch Mama.",
+   "reihe": "Angst, von den Eltern abgefragt zu werden",
+   "angst": "Angst, von den Eltern abgefragt zu werden",
+   "zeile": 189,
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max lernt allein, den muss keiner abfragen.",
+   "kind": "Paula, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil ruft Selma an, mitten im Vokabel-Üben. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max lernt allein.“"
+   },
+   "dauer": {
+    "a": 84.1
+   },
+   "flow_url": "https://elevenlabs.io/app/flows/yMtKLhk9VFlq2QjhWyyz",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026), Morgenlauf 21.12.2026 (von Hand gestartet um 0:21 Wiener Zeit): Videos 1–4 von 7 (Rang 8), neue Angst angefangen. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "fertig_am": "2026-12-21 morgen",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-25 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/GG7G5gHONL.mp4",
+    "antwort": [
+     {
+      "postId": "cmxwhq8es03ftqp072gsmri33",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxwhq8f203fuqp0705gmm65s",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxwhq8f903fvqp07lkezaj57",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxwhq8fn03fwqp07kxse9wq8",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-21",
+   "slot": "morgen",
    "ordner": "episodes/2026-12-21-morgen-mama-fragt-vokabeln-ab-und-ich-weiss-schon-wieder-nix",
    "slug": "mama-fragt-vokabeln-ab-und-ich-weiss-schon-wieder-nix",
    "titel": "Mama fragt Vokabeln ab, und ich weiß schon wieder nix.",

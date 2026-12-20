@@ -629,10 +629,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max lernt allein, den muss keiner abfragen.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-21-morgen-max-lernt-allein-den-muss-keiner-abfragen",
+     "titel": "Max lernt allein, den muss keiner abfragen.",
+     "online": "2026-12-25 12:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-21"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",

@@ -1,0 +1,997 @@
+{
+ "slug": "max-lernt-allein-den-muss-keiner-abfragen",
+ "title": "Max lernt allein, den muss keiner abfragen.",
+ "cta": "teaser",
+ "hero": "paula0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1220
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max lernt allein.“",
+   "card": [
+    "Max: zehn Minuten.",
+    "*Paula: jeden Abend.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Paula ist zwölf. „Den muss keiner abfragen“, denkt sie, im Schulbus neben Max. Dabei ist Max gar nicht allein. Er hat nur jemanden dabei, den man nicht sieht.",
+  "block1": "Max fragt sich selbst ab, nur leise. Schau dir das als Knoten an. Bei Max steht oben: allein. Darunter drei Knoten. Hand auf die englische Seite. Leise fragen: Was heißt Schüssel? Antwort flüstern: bowl. Bei Paula steht oben: Mama fragt ab. Darunter genau dasselbe. Nur die Frage kommt von Mama.",
+  "rehook1": "Weißt du, wie ich das nenne? Den Frager im Kopf.",
+  "block2": "Am Abend dreht Paula den Spieß um: Sie fragt Mama ab. „Was heißt Kühlschrank?“ Mama überlegt. „Fridge?“ „Und Messer?“ Mama zuckt mit den Schultern. Paula weiß es sofort: knife. Mit K vorne.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Der Frager kann umziehen. Erst ist Mama der Frager. Dann Paula, beim Umdrehen. Und irgendwann sitzt er in ihrem Kopf, wie bei Max. Am nächsten Morgen im Bus probiert sie es: Hand drauf, leise fragen. Drei Wörter klappen schon allein. Den Rest fragt am Abend noch Mama ab.",
+  "closing": "Wer stellt bei euch daheim die Fragen?",
+  "cta": "Im nächsten Teil ruft Selma an, mitten im Vokabel-Üben. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Wer stellt bei euch",
+  "daheim die Fragen?"
+ ],
+ "endcard": {
+  "title": "Teil 3 kommt",
+  "pill": "hierarchologie",
+  "lines": [
+   "Selma ruft an –",
+   "mitten im Vokabel-Üben"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "busf1",
+     "type": "prop",
+     "kind": "window",
+     "x": 250,
+     "y": 1010,
+     "w": 230,
+     "h": 150,
+     "out": "Am Abend dreht"
+    },
+    {
+     "id": "busf2",
+     "type": "prop",
+     "kind": "window",
+     "x": 760,
+     "y": 1010,
+     "w": 230,
+     "h": 150,
+     "out": "Am Abend dreht"
+    },
+    {
+     "id": "bank0",
+     "type": "prop",
+     "kind": "bench",
+     "x": 470,
+     "w": 600,
+     "h": 100,
+     "color": "#8FA6C9",
+     "z": 3.5,
+     "out": "Am Abend dreht"
+    },
+    {
+     "id": "paula0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "bun",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D98BA8",
+     "pants": "#5B6F9A",
+     "x": 330,
+     "y": 1373,
+     "pose": "sit",
+     "look": "right",
+     "mood": "sad",
+     "hop": "klappen schon",
+     "moods": [
+      {
+       "at": "Den muss keiner",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei ist Max",
+       "mood": "wow"
+      },
+      {
+       "at": "Max fragt sich",
+       "mood": "open"
+      },
+      {
+       "at": "Bei Paula steht",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nur die Frage",
+       "mood": "open"
+      },
+      {
+       "at": "Am Abend dreht",
+       "mood": "grin"
+      },
+      {
+       "at": "Paula weiß es",
+       "mood": "laugh"
+      },
+      {
+       "at": "Der Frager kann",
+       "mood": "smile"
+      },
+      {
+       "at": "Am nächsten Morgen",
+       "mood": "neutral"
+      },
+      {
+       "at": "klappen schon",
+       "mood": "happy"
+      },
+      {
+       "at": "Den Rest fragt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Dabei ist Max",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "Was heißt Kühlschrank",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Paula weiß es",
+       "kind": "cheer",
+       "dur": 1.3
+      },
+      {
+       "at": "klappen schon",
+       "kind": "clap",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Was heißt Kühlschrank",
+       "end:Kühlschrank"
+      ],
+      [
+       "Und Messer",
+       "end:Messer"
+      ],
+      [
+       "knife",
+       "end:vorne"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F2B880",
+     "pants": "#6B6F7E",
+     "x": 610,
+     "y": 1373,
+     "pose": "sit",
+     "look": "right",
+     "mood": "neutral",
+     "out": "Am Abend dreht",
+     "moods": [
+      {
+       "at": "Leise fragen",
+       "mood": "open"
+      },
+      {
+       "at": "Antwort flüstern",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Leise fragen",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Was heißt Schüssel",
+       "end:Schüssel"
+      ],
+      [
+       "bowl",
+       "end:bowl"
+      ]
+     ]
+    },
+    {
+     "id": "buch_max",
+     "type": "prop",
+     "kind": "book",
+     "x": 680,
+     "y": 1262,
+     "w": 110,
+     "h": 80,
+     "color": "sage",
+     "text": [
+      "Unit 5"
+     ],
+     "size": 20,
+     "z": 3.7,
+     "out": "Am Abend dreht"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1040,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Dabei ist Max"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 318,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 124,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei ist Max"
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "paula0",
+     "text": "Max lernt allein, den muss *keiner* *abfragen*.",
+     "x": 440,
+     "y": 920,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei ist Max"
+    },
+    {
+     "id": "t_paula",
+     "type": "tag",
+     "text": "Paula, zwölf, *2. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Paula ist zwölf",
+     "out": "Den muss keiner"
+    },
+    {
+     "id": "t_bus",
+     "type": "tag",
+     "text": "im *Schulbus* neben Max",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Den muss keiner",
+     "out": "Dabei ist Max"
+    },
+    {
+     "id": "t_allein",
+     "type": "tag",
+     "text": "Max ist *gar nicht allein*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei ist Max",
+     "out": "Er hat nur"
+    },
+    {
+     "id": "t_jemand",
+     "type": "tag",
+     "text": "jemand, *den man nicht sieht*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Er hat nur",
+     "out": "Max fragt sich"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 640,
+     "y": 1000,
+     "size": 76,
+     "in": "den man nicht",
+     "out": "Max fragt sich"
+    }
+   ]
+  },
+  {
+   "at": "Max fragt sich",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_selbst",
+     "type": "tag",
+     "text": "Max fragt sich *selbst* ab.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Max fragt sich",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "baum_max",
+     "type": "tree",
+     "x": 290,
+     "y": 470,
+     "w": 440,
+     "nodeH": 82,
+     "rowGap": 106,
+     "levels": [
+      [
+       {
+        "id": "m0",
+        "label": "Max: allein",
+        "color": "idea",
+        "size": 38,
+        "in": "Bei Max steht"
+       }
+      ],
+      [
+       {
+        "id": "m1",
+        "label": "Hand drauf",
+        "size": 38,
+        "in": "Hand auf die"
+       }
+      ],
+      [
+       {
+        "id": "m2",
+        "label": "leise fragen",
+        "size": 38,
+        "color": "kids",
+        "in": "Leise fragen",
+        "states": [
+         {
+          "at": "Den Frager",
+          "state": "glow"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "m3",
+        "label": "Antwort flüstern",
+        "size": 38,
+        "in": "Antwort flüstern"
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "m0",
+       "to": "m1",
+       "style": "gold",
+       "in": "Hand auf die"
+      },
+      {
+       "from": "m1",
+       "to": "m2",
+       "style": "gold",
+       "in": "Leise fragen"
+      },
+      {
+       "from": "m2",
+       "to": "m3",
+       "style": "gold",
+       "in": "Antwort flüstern"
+      }
+     ],
+     "in": "Schau dir das",
+     "out": "Am Abend dreht"
+    },
+    {
+     "id": "baum_paula",
+     "type": "tree",
+     "x": 790,
+     "y": 470,
+     "w": 440,
+     "nodeH": 82,
+     "rowGap": 106,
+     "levels": [
+      [
+       {
+        "id": "p0",
+        "label": "Paula: Mama fragt ab",
+        "color": "idea",
+        "size": 34,
+        "in": "Bei Paula steht"
+       }
+      ],
+      [
+       {
+        "id": "p1",
+        "label": "Hand drauf",
+        "size": 38,
+        "in": "Darunter genau"
+       }
+      ],
+      [
+       {
+        "id": "p2",
+        "label": "Mama fragt",
+        "size": 38,
+        "color": "kids",
+        "in": "Darunter genau+0.3",
+        "states": [
+         {
+          "at": "Nur die Frage",
+          "state": "glow"
+         },
+         {
+          "at": "Am Abend dreht",
+          "state": "normal"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "p3",
+        "label": "Antwort sagen",
+        "size": 38,
+        "in": "Darunter genau+0.6"
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "p0",
+       "to": "p1",
+       "style": "gold",
+       "in": "Darunter genau"
+      },
+      {
+       "from": "p1",
+       "to": "p2",
+       "style": "gold",
+       "in": "Darunter genau+0.3"
+      },
+      {
+       "from": "p2",
+       "to": "p3",
+       "style": "gold",
+       "in": "Darunter genau+0.6"
+      }
+     ],
+     "in": "Bei Paula steht",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_knoten",
+     "type": "tag",
+     "text": "Schau dir das als *Knoten* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter drei"
+    },
+    {
+     "id": "t_drei",
+     "type": "tag",
+     "text": "darunter: *drei Knoten*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter drei",
+     "out": "Leise fragen"
+    },
+    {
+     "id": "b_max",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Schüssel? … *bowl.*",
+     "x": 790,
+     "y": 1000,
+     "maxW": 260,
+     "size": 36,
+     "in": "Leise fragen",
+     "out": "Bei Paula steht"
+    },
+    {
+     "id": "t_dasselbe",
+     "type": "tag",
+     "text": "bei Paula: *genau dasselbe*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter genau",
+     "out": "Nur die Frage"
+    },
+    {
+     "id": "t_frage",
+     "type": "tag",
+     "text": "Nur die *Frage* kommt von Mama.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nur die Frage",
+     "out": "Weißt du wie"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_nenne",
+     "type": "tag",
+     "text": "Weißt du, wie ich das nenne?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Weißt du wie",
+     "out": "Den Frager"
+    },
+    {
+     "id": "st_frager",
+     "type": "stamp",
+     "text": "der Frager im Kopf",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 54,
+     "in": "Den Frager",
+     "out": "Am Abend dreht"
+    },
+    {
+     "id": "i_bulb",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 610,
+     "y": 1050,
+     "size": 80,
+     "in": "Den Frager",
+     "out": "Am Abend dreht"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend dreht",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "fenster1",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1000,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend dreht",
+     "out": "end"
+    },
+    {
+     "id": "mond1",
+     "type": "icon",
+     "kind": "moon",
+     "x": 140,
+     "y": 975,
+     "size": 46,
+     "in": "Am Abend dreht",
+     "out": "end"
+    },
+    {
+     "id": "kuehl1",
+     "type": "prop",
+     "kind": "fridge",
+     "x": 970,
+     "w": 140,
+     "h": 430,
+     "in": "Am Abend dreht",
+     "out": "end"
+    },
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 370,
+     "w": 360,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Am Abend dreht",
+     "out": "end"
+    },
+    {
+     "id": "heft1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 360,
+     "y": 1352,
+     "w": 150,
+     "h": 50,
+     "text": [
+      "Englisch"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "in": "Am Abend dreht",
+     "out": "end"
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E8A08A",
+     "pants": "#5E5A66",
+     "x": 770,
+     "look": "left",
+     "mood": "smile",
+     "enter": "slide",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mama überlegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Fridge",
+       "mood": "open"
+      },
+      {
+       "at": "Mama zuckt",
+       "mood": "worried"
+      },
+      {
+       "at": "Paula weiß es",
+       "mood": "laugh"
+      },
+      {
+       "at": "Den Rest fragt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama überlegt",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Mama zuckt",
+       "kind": "shrug",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Fridge",
+       "end:Fridge"
+      ]
+     ],
+     "in": "Am Abend dreht"
+    },
+    {
+     "id": "t_abend",
+     "type": "tag",
+     "text": "am Abend: *Spieß umdrehen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend dreht",
+     "out": "Was heißt Kühlschrank"
+    },
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "paula0",
+     "text": "Was heißt *Kühlschrank*?",
+     "x": 470,
+     "y": 1030,
+     "maxW": 280,
+     "size": 38,
+     "in": "Was heißt Kühlschrank",
+     "out": "Und Messer"
+    },
+    {
+     "id": "b_m1",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "*Fridge?*",
+     "x": 760,
+     "y": 920,
+     "maxW": 220,
+     "size": 44,
+     "in": "Fridge",
+     "out": "Mama zuckt"
+    },
+    {
+     "id": "b_p2",
+     "type": "bubble",
+     "from": "paula0",
+     "text": "Und *Messer*?",
+     "x": 470,
+     "y": 1030,
+     "maxW": 260,
+     "size": 40,
+     "in": "Und Messer",
+     "out": "Mama zuckt"
+    },
+    {
+     "id": "t_zuckt",
+     "type": "tag",
+     "text": "Mama: *keine Ahnung*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama zuckt",
+     "out": "Paula weiß es"
+    },
+    {
+     "id": "b_p3",
+     "type": "bubble",
+     "from": "paula0",
+     "text": "*Knife.* Mit K vorne!",
+     "x": 470,
+     "y": 1030,
+     "maxW": 280,
+     "size": 38,
+     "in": "Paula weiß es",
+     "out": "So Jetzt der"
+    },
+    {
+     "id": "stern0",
+     "type": "icon",
+     "kind": "star",
+     "x": 230,
+     "y": 1080,
+     "size": 44,
+     "in": "Paula weiß es+0.3",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "So. Jetzt der *wichtige* Teil.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Der Frager kann"
+    }
+   ]
+  },
+  {
+   "at": "Der Frager kann",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_umziehen",
+     "type": "tag",
+     "text": "Der Frager kann *umziehen*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Der Frager kann",
+     "out": "Erst ist Mama"
+    },
+    {
+     "id": "n_mama",
+     "type": "node",
+     "x": 790,
+     "y": 732,
+     "w": 380,
+     "h": 82,
+     "label": "Mama fragt",
+     "size": 38,
+     "color": "kids",
+     "z": 2.5,
+     "enter": "none",
+     "states": [
+      {
+       "at": "Erst ist Mama",
+       "state": "glow"
+      }
+     ],
+     "in": "Erst ist Mama",
+     "out": "Dann Paula"
+    },
+    {
+     "id": "n_paula",
+     "type": "node",
+     "x": 790,
+     "y": 732,
+     "w": 380,
+     "h": 82,
+     "label": "Paula fragt Mama",
+     "size": 34,
+     "color": "fresh",
+     "z": 2.6,
+     "states": [
+      {
+       "at": "Dann Paula",
+       "state": "glow"
+      }
+     ],
+     "in": "Dann Paula",
+     "out": "Und irgendwann"
+    },
+    {
+     "id": "n_kopf",
+     "type": "node",
+     "x": 790,
+     "y": 732,
+     "w": 380,
+     "h": 82,
+     "label": "Paula fragt sich",
+     "size": 34,
+     "color": "idea",
+     "z": 2.7,
+     "states": [
+      {
+       "at": "Und irgendwann",
+       "state": "gold"
+      }
+     ],
+     "in": "Und irgendwann",
+     "out": "end"
+    },
+    {
+     "id": "t_erst",
+     "type": "tag",
+     "text": "erst: *Mama*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Erst ist Mama",
+     "out": "Dann Paula"
+    },
+    {
+     "id": "t_dann",
+     "type": "tag",
+     "text": "dann: *Paula*, beim Umdrehen",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Dann Paula",
+     "out": "Und irgendwann"
+    },
+    {
+     "id": "t_kopf",
+     "type": "tag",
+     "text": "irgendwann: *im eigenen Kopf*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und irgendwann",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "t_bus2",
+     "type": "tag",
+     "text": "morgens im Bus: *Hand drauf, leise fragen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am nächsten Morgen",
+     "out": "klappen schon-0.9"
+    },
+    {
+     "id": "t_dreiw",
+     "type": "tag",
+     "text": "*drei* Wörter: allein",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "klappen schon-0.9",
+     "out": "Den Rest fragt"
+    },
+    {
+     "id": "t_rest",
+     "type": "tag",
+     "text": "den Rest: *am Abend mit Mama*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Den Rest fragt",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 230,
+     "y": 1080,
+     "size": 46,
+     "in": "klappen schon",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei ist Max",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Max fragt sich",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Leise fragen",
+   "x": 290,
+   "y": 716
+  },
+  {
+   "at": "Den Frager",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Fridge",
+   "x": 760,
+   "y": 920
+  },
+  {
+   "at": "Paula weiß es",
+   "x": 470,
+   "y": 1000
+  },
+  {
+   "at": "Und irgendwann",
+   "x": 790,
+   "y": 716
+  },
+  {
+   "at": "klappen schon",
+   "x": 230,
+   "y": 1080
+  }
+ ]
+}
