@@ -1,0 +1,159 @@
+{
+ "slug": "ohne-mama-kann-ich-gar-nix-lernen",
+ "title": "Ohne Mama kann ich gar nix lernen.",
+ "cta": "kurs-bio",
+ "hero": "paula0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 330, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Ohne Mama kann ich gar nix.“", "card": ["Mama drei Tage weg.", "*Freitag: Test.*"]}
+ },
+ "script": {
+  "lockin": "„Lernen“, sagt Paula. Sie ist zwölf, und Mama ist ab morgen drei Tage auf Dienstreise. Dabei hat Paula schon ganz viel allein gelernt. Sie sieht es nur nicht, weil ein Etikett davorklebt.",
+  "block1": "Ein Etikett ist immer größer als das, was darunter liegt. Schau dir das als Schrank an. Ganz oben klebt: Ohne Mama kann ich gar nix lernen. Darunter liegen Paulas Erlebnisse. Gitarre, drei Griffe: allein. Mathe-Hausübung: allein. Kuchen nach Rezept: allein. Vokabeln abfragen: mit Mama. Eine Schublade von vier.",
+  "rehook1": "Dafür gibt’s einen Namen. Und wenn du ihn kennst, siehst du’s überall.",
+  "block2": "Ein Zukunftsetikett. Es klingt wie heute, meint aber: für immer. Am Abend schreibt Mama es mit Paula neu. Ganz klein, nur für die eine Schublade. Vokabeln abfragen: bis jetzt mit Mama. „Bis jetzt“, sagt Mama, „heißt: Das kann sich ändern.“",
+  "rehook2": "Merk dir dieses „bis jetzt“. Das wird gleich wichtig.",
+  "block3": "Am ersten Abend ohne Mama nimmt Paula sich selbst auf. Deutsches Wort, drei Sekunden Pause, englisches Wort. Dann hört sie sich ab. Am zweiten Abend kommen sechs von fünfzehn. Am dritten zehn. Am Freitag im Test: zwölf von fünfzehn. Ohne Mama. Unter dem Etikett liegt jetzt eine neue Schublade. Und aus „bis jetzt“ wird: auch allein.",
+  "closing": "Welches Etikett klebt bei deinem Kind ganz oben?",
+  "cta": "Wie du mit deinem Kind so ein Etikett kleiner schreibst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": ["Welches Etikett klebt bei", "deinem Kind ganz oben?"],
+ "endcard": {"title": "Minikurs für Eltern", "pill": "Link in der Bio", "lines": ["Von Schulängsten zurück", "zur Entdeckerfreude"], "button": "Zum Kurs"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "fenster0", "type": "prop", "kind": "window", "x": 110, "y": 1000, "w": 150, "h": 150, "night": true, "keep": true, "out": "end"},
+    {"id": "mond0", "type": "icon", "kind": "moon", "x": 140, "y": 975, "size": 46, "keep": true, "out": "end"},
+    {"id": "kuehl0", "type": "prop", "kind": "fridge", "x": 970, "w": 140, "h": 430, "keep": true, "out": "end"},
+    {"id": "tisch0", "type": "prop", "kind": "desk", "x": 330, "w": 320, "h": 110, "color": "#D9B48C", "z": 3.5, "keep": true, "out": "end"},
+    {"id": "heft0", "type": "prop", "kind": "notebook", "x": 330, "y": 1352, "w": 150, "h": 50, "text": ["Englisch"], "size": 20, "z": 3.6, "keep": true, "out": "end"},
+    {"id": "paula0", "type": "figure", "role": "girl", "hair": "bun", "hairColor": "blond", "skin": "light", "shirt": "#D98BA8", "pants": "#5B6F9A",
+     "x": 300, "look": "right", "mood": "sad", "hop": "auch allein",
+     "moods": [
+      {"at": "Sie ist zwölf", "mood": "sad"},
+      {"at": "Dabei hat Paula", "mood": "worried"},
+      {"at": "Ein Etikett ist", "mood": "neutral"},
+      {"at": "Gitarre", "mood": "open"},
+      {"at": "Eine Schublade von", "mood": "wow"},
+      {"at": "Am Abend schreibt", "mood": "smile"},
+      {"at": "Am ersten Abend", "mood": "neutral"},
+      {"at": "Dann hört sie", "mood": "open"},
+      {"at": "Am zweiten Abend", "mood": "smile"},
+      {"at": "Am dritten", "mood": "happy"},
+      {"at": "Am Freitag im", "mood": "laugh"},
+      {"at": "auch allein", "mood": "happy"}
+     ],
+     "gestures": [
+      {"at": "Sie ist zwölf", "kind": "shrug", "dur": 1.0},
+      {"at": "Eine Schublade von", "kind": "think", "dur": 1.4},
+      {"at": "Deutsches Wort", "kind": "raise", "dur": 1.2},
+      {"at": "Ohne Mama#2", "kind": "cheer", "dur": 1.4}
+     ],
+     "talk": [["@-2.0", "@-0.15"], ["Lernen", "end:Lernen"], ["Deutsches Wort", "end:englisches Wort"]],
+     "keep": true, "out": "end"},
+    {"id": "mama0", "type": "figure", "role": "mama", "hair": "long", "hairColor": "brown", "skin": "light", "shirt": "#E8A08A", "pants": "#5E5A66",
+     "x": 780, "look": "left", "mood": "worried",
+     "moods": [
+      {"at": "Mama ist ab", "mood": "neutral"},
+      {"at": "Eine Schublade von", "mood": "open"},
+      {"at": "Am Abend schreibt", "mood": "smile"},
+      {"at": "sagt Mama", "mood": "happy"}
+     ],
+     "gestures": [{"at": "Am Abend schreibt", "kind": "point", "dur": 1.2}, {"at": "sagt Mama", "kind": "raise", "dur": 1.0}],
+     "talk": [["heißt Das kann", "end:ändern"]],
+     "out": "Am ersten Abend"},
+    {"id": "tasche", "type": "prop", "kind": "backpack", "x": 890, "w": 110, "h": 130, "color": "#B9906A", "z": 3.4, "in": "Mama ist ab", "out": "Am ersten Abend"},
+    {"id": "wolke0", "type": "icon", "kind": "rain", "x": 200, "y": 1060, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Ein Etikett ist"},
+    {"id": "herz0", "type": "icon", "kind": "heart", "x": 300, "y": 1310, "size": 46, "beat": true, "bpm": 124, "z": 3.8, "in": "always", "out": "Dabei hat Paula"},
+    {"id": "b_hook", "type": "bubble", "from": "paula0", "text": "Ohne Mama kann ich *gar* *nix* lernen.", "x": 450, "y": 985, "maxW": 320, "size": 36, "in": "always", "out": "Dabei hat Paula"},
+    {"id": "t_paula", "type": "tag", "text": "Paula, zwölf, *2. Klasse Mittelschule*", "x": 540, "y": 520, "color": "plum", "in": "Sie ist zwölf", "out": "Mama ist ab"},
+    {"id": "t_reise", "type": "tag", "text": "Mama: *drei Tage* auf Dienstreise", "x": 540, "y": 520, "color": "plum", "in": "Mama ist ab", "out": "Dabei hat Paula"},
+    {"id": "t_allein", "type": "tag", "text": "schon *ganz viel allein* gelernt", "x": 540, "y": 520, "color": "rose", "in": "Dabei hat Paula", "out": "Sie sieht es"},
+    {"id": "t_etikett", "type": "tag", "text": "Davor klebt ein *Etikett*.", "x": 540, "y": 520, "color": "plum", "in": "Sie sieht es", "out": "Ein Etikett ist"}
+   ]
+  },
+  {
+   "at": "Ein Etikett ist",
+   "chord": "G",
+   "elements": [
+    {"id": "t_groesser", "type": "tag", "text": "Ein Etikett ist immer *größer* als das darunter.", "x": 540, "y": 940, "color": "rose", "in": "Ein Etikett ist", "out": "Schau dir das"},
+    {"id": "schrank", "type": "cabinet", "x": 540, "y": 470, "w": 920, "rowH": 96, "legs": 0, "ground": 868,
+     "rows": [["oben"], ["gitarre", "mathe", "kuchen", "vokabeln"], ["neu"]],
+     "drawers": {
+      "oben": {"label": "Ohne Mama kann ich gar nix lernen.", "color": "kids", "size": 40, "in": "Ganz oben klebt",
+               "states": [{"at": "Ganz oben klebt+0.6", "state": "heavy+red"}, {"at": "für immer", "state": "cross"}]},
+      "gitarre": {"label": "Gitarre", "sub": "allein", "color": "baby", "size": 34, "in": "Gitarre", "states": [{"at": "Griffe allein", "state": "check"}]},
+      "mathe": {"label": "Mathe", "sub": "allein", "color": "baby", "size": 34, "in": "Mathe-Hausübung", "states": [{"at": "end:Mathe-Hausübung+0.4", "state": "check"}]},
+      "kuchen": {"label": "Kuchen", "sub": "allein", "color": "baby", "size": 34, "in": "Kuchen", "states": [{"at": "Rezept allein", "state": "check"}]},
+      "vokabeln": {"label": "Vokabeln", "sub": "mit Mama", "color": "kids", "size": 34, "in": "Vokabeln abfragen",
+                   "states": [{"at": "Eine Schublade von", "state": "glow"}, {"at": "Dafür", "state": "normal"}, {"at": "Ganz klein", "state": "glow"}, {"at": "Merk dir", "state": "normal"}, {"at": "auch allein", "state": "gold"}]},
+      "neu": {"label": "eigene Aufnahme: zwölf von fünfzehn", "color": "fresh", "size": 36, "in": "neue Schublade", "states": [{"at": "neue Schublade+0.5", "state": "gold"}]}
+     },
+     "in": "Schau dir das", "keep": true, "out": "end"},
+    {"id": "t_schrank", "type": "tag", "text": "Schau dir das als *Schrank* an.", "x": 540, "y": 940, "color": "plum", "in": "Schau dir das", "out": "Darunter liegen"},
+    {"id": "t_erleb", "type": "tag", "text": "darunter: Paulas *Erlebnisse*", "x": 540, "y": 940, "color": "plum", "in": "Darunter liegen", "out": "Eine Schublade von"},
+    {"id": "t_vier", "type": "tag", "text": "eine Schublade *von vier*", "x": 540, "y": 940, "color": "rose", "in": "Eine Schublade von", "out": "Dafür"}
+   ]
+  },
+  {
+   "at": "Dafür",
+   "chord": "A",
+   "elements": [
+    {"id": "t_name", "type": "tag", "text": "Dafür gibt’s einen *Namen*.", "x": 540, "y": 940, "color": "plum", "in": "Dafür", "out": "Ein Zukunftsetikett"},
+    {"id": "i_bulb", "type": "icon", "kind": "bulb", "x": 540, "y": 1050, "size": 76, "in": "siehst du’s", "out": "Ein Zukunftsetikett"}
+   ]
+  },
+  {
+   "at": "Ein Zukunftsetikett",
+   "chord": "G",
+   "elements": [
+    {"id": "st_zukunft", "type": "stamp", "text": "Zukunftsetikett", "x": 540, "y": 940, "rot": -0.06, "size": 56, "in": "Ein Zukunftsetikett", "out": "Es klingt wie"},
+    {"id": "t_immer", "type": "tag", "text": "klingt wie heute – meint: *für immer*", "x": 540, "y": 940, "color": "plum", "in": "Es klingt wie", "out": "Am Abend schreibt"},
+    {"id": "t_neu", "type": "tag", "text": "Mama und Paula schreiben es *neu*.", "x": 540, "y": 940, "color": "plum", "in": "Am Abend schreibt", "out": "sagt Mama"},
+    {"id": "n_klein", "type": "node", "x": 560, "y": 568, "w": 620, "h": 84, "label": "Vokabeln abfragen: *bis jetzt* mit Mama", "size": 36, "color": "idea", "z": 2.5,
+     "states": [{"at": "bis jetzt", "state": "glow"}, {"at": "sagt Mama", "state": "normal"}, {"at": "Merk dir", "state": "glow"}, {"at": "Am ersten Abend", "state": "normal"}],
+     "in": "Ganz klein", "out": "auch allein"},
+    {"id": "b_m1", "type": "bubble", "from": "mama0", "text": "„Bis jetzt“ heißt: Das kann sich *ändern*.", "x": 740, "y": 930, "maxW": 320, "size": 36, "in": "sagt Mama", "out": "Merk dir"}
+   ]
+  },
+  {
+   "at": "Merk dir",
+   "chord": "A",
+   "elements": [
+    {"id": "t_merk", "type": "tag", "text": "Merk dir: *bis jetzt*.", "x": 540, "y": 940, "color": "rose", "in": "Merk dir", "out": "Am ersten Abend"}
+   ]
+  },
+  {
+   "at": "Am ersten Abend",
+   "chord": "D",
+   "elements": [
+    {"id": "t_auf", "type": "tag", "text": "Paula nimmt sich *selbst* auf.", "x": 540, "y": 940, "color": "plum", "in": "Am ersten Abend", "out": "Deutsches Wort"},
+    {"id": "handy_p", "type": "prop", "kind": "phone", "x": 392, "y": 1215, "w": 46, "h": 80, "screen": "#CFE7F5", "z": 3.9, "in": "nimmt Paula sich", "out": "end"},
+    {"id": "b_p1", "type": "bubble", "from": "paula0", "text": "Löffel … … *spoon.*", "x": 470, "y": 990, "maxW": 280, "size": 40, "in": "Deutsches Wort", "out": "Dann hört sie"},
+    {"id": "t_pause", "type": "tag", "text": "Deutsch · *Pause* · Englisch", "x": 640, "y": 1110, "color": "plum", "in": "drei Sekunden", "out": "Dann hört sie"},
+    {"id": "t_ab", "type": "tag", "text": "dann: sich *selbst abhören*", "x": 540, "y": 940, "color": "plum", "in": "Dann hört sie", "out": "Am zweiten Abend"},
+    {"id": "t_sechs", "type": "tag", "text": "zweiter Abend: *sechs*", "x": 540, "y": 940, "color": "plum", "in": "Am zweiten Abend", "out": "Am dritten"},
+    {"id": "t_zehn", "type": "tag", "text": "dritter Abend: *zehn*", "x": 540, "y": 940, "color": "plum", "in": "Am dritten", "out": "Am Freitag im"},
+    {"id": "t_zwoelf", "type": "tag", "text": "Freitag: *zwölf* von fünfzehn", "x": 540, "y": 940, "color": "rose", "in": "Am Freitag im", "out": "Ohne Mama#2"},
+    {"id": "t_ohne", "type": "tag", "text": "*Ohne Mama.*", "x": 540, "y": 940, "color": "rose", "in": "Ohne Mama#2", "out": "Unter dem Etikett"},
+    {"id": "t_schub", "type": "tag", "text": "eine *neue* Schublade", "x": 540, "y": 940, "color": "plum", "in": "Unter dem Etikett", "out": "Und aus"},
+    {"id": "n_allein", "type": "node", "x": 560, "y": 568, "w": 620, "h": 84, "label": "Vokabeln: mit Mama – *und auch allein*", "size": 36, "color": "fresh", "z": 2.6,
+     "states": [{"at": "auch allein+0.2", "state": "gold"}], "in": "auch allein", "out": "end"},
+    {"id": "t_auch", "type": "tag", "text": "aus *bis jetzt* wird: *auch allein*", "x": 540, "y": 940, "color": "rose", "in": "Und aus", "out": "end"},
+    {"id": "stern1", "type": "icon", "kind": "star", "x": 880, "y": 1060, "size": 50, "in": "auch allein+0.3", "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "Dabei hat Paula", "x": 540, "y": 520},
+  {"at": "Ein Etikett ist", "x": 540, "y": 940},
+  {"at": "Ganz oben klebt", "x": 540, "y": 568},
+  {"at": "Eine Schublade von", "x": 879, "y": 680},
+  {"at": "Ein Zukunftsetikett", "x": 540, "y": 940},
+  {"at": "Ganz klein", "x": 560, "y": 568},
+  {"at": "Am Freitag im", "x": 540, "y": 940},
+  {"at": "auch allein", "x": 560, "y": 568}
+ ]
+}

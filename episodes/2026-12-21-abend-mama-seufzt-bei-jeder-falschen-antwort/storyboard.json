@@ -1,0 +1,193 @@
+{
+ "slug": "mama-seufzt-bei-jeder-falschen-antwort",
+ "title": "Mama seufzt bei jeder falschen Antwort – und irgendwann wird sie laut.",
+ "cta": "eltern",
+ "hero": "paula0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 330, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Mama seufzt bei jeder falschen Antwort.“", "card": ["Wort sieben falsch.", "*Gleich wird’s laut.*"]}
+ },
+ "script": {
+  "lockin": "Und irgendwann wird sie laut. Paula ist zwölf, und beim Abfragen hört sie nur noch auf den Seufzer. Dabei hat sie die Wörter gestern noch gekonnt. Nach dem Seufzer sind sie einfach weg.",
+  "block1": "Die zweite falsche Antwort kommt nicht vom Nichtwissen, sondern vom Schreck. Schau dir das als Knoten an. Ganz oben: Ich enttäusche Mama. Darunter eine Kette. Ein Wort ist falsch. Mama seufzt. Paula erschrickt, der Kopf wird leer. Und das nächste Wort ist auch falsch. Die Angst wohnt in einem einzigen Knoten: im Schreck.",
+  "rehook1": "Warte, es wird noch schlimmer.",
+  "block2": "Wort acht: falsch. Seufzer. Wort neun: falsch. Dann wird Mama laut. „Das haben wir doch gestern geübt!“ Paula weint. Und Mama sitzt danach lange still in der Küche. Sie ist nicht böse. Sie ist müde, und sie will so sehr, dass Paula es schafft. Später sagt Paula leise: „Wenn du seufzt, wird mein Kopf leer.“ Mama schaut sie an. „Das wusste ich nicht.“",
+  "rehook2": "Ich nenne das die Zettel-Regel.",
+  "block3": "Bei einem falschen Wort seufzt Mama nicht mehr. Sie sagt nur: „Zettel.“ Und schreibt das Wort auf. Paula atmet einmal durch. Dann kommt das nächste. Am zweiten Abend rutscht Mama doch ein Seufzer raus. Sie lacht und sagt: „Zettel!“ Elf von fünfzehn. Und keiner ist laut geworden.",
+  "closing": "Was passiert bei euch nach einer falschen Antwort?",
+  "cta": "Probier’s heute beim Abfragen: Statt zu seufzen, sag nur ein Wort: „Zettel“. Folg mir für mehr solche kleinen Sätze."
+ },
+ "question": ["Was passiert bei euch nach", "einer falschen Antwort?"],
+ "endcard": {"title": "Probier’s heute aus", "pill": "ein Wort für heute", "lines": ["Statt zu seufzen:", "„Zettel.“"], "button": "Folgen"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "fenster0", "type": "prop", "kind": "window", "x": 110, "y": 1000, "w": 150, "h": 150, "night": true, "keep": true, "out": "end"},
+    {"id": "mond0", "type": "icon", "kind": "moon", "x": 140, "y": 975, "size": 46, "keep": true, "out": "end"},
+    {"id": "kuehl0", "type": "prop", "kind": "fridge", "x": 970, "w": 140, "h": 430, "keep": true, "out": "end"},
+    {"id": "tisch0", "type": "prop", "kind": "desk", "x": 330, "w": 320, "h": 110, "color": "#D9B48C", "z": 3.5, "keep": true, "out": "end"},
+    {"id": "heft0", "type": "prop", "kind": "notebook", "x": 300, "y": 1352, "w": 150, "h": 50, "text": ["Englisch"], "size": 20, "z": 3.6, "keep": true, "out": "end"},
+    {"id": "paula0", "type": "figure", "role": "girl", "hair": "bun", "hairColor": "blond", "skin": "light", "shirt": "#D98BA8", "pants": "#5B6F9A",
+     "x": 300, "look": "right", "mood": "scared", "hop": "Und keiner ist",
+     "moods": [
+      {"at": "Paula ist zwölf", "mood": "worried"},
+      {"at": "Dabei hat sie", "mood": "sad"},
+      {"at": "Die zweite falsche", "mood": "neutral"},
+      {"at": "Ein Wort ist", "mood": "worried"},
+      {"at": "Paula erschrickt", "mood": "scared"},
+      {"at": "Die Angst wohnt", "mood": "open"},
+      {"at": "Wort acht", "mood": "worried"},
+      {"at": "Dann wird Mama", "mood": "scared"},
+      {"at": "Paula weint", "mood": "sad"},
+      {"at": "Später sagt", "mood": "neutral"},
+      {"at": "Das wusste", "mood": "smile"},
+      {"at": "Paula atmet", "mood": "smile"},
+      {"at": "Am zweiten Abend", "mood": "worried"},
+      {"at": "Sie lacht", "mood": "laugh"},
+      {"at": "Und keiner ist", "mood": "happy"}
+     ],
+     "gestures": [
+      {"at": "Paula ist zwölf", "kind": "shrug", "dur": 1.0},
+      {"at": "Paula erschrickt", "kind": "think", "dur": 1.4},
+      {"at": "Paula atmet", "kind": "raise", "dur": 1.2},
+      {"at": "Und keiner ist", "kind": "cheer", "dur": 1.4}
+     ],
+     "talk": [["Wenn du seufzt", "end:Kopf leer"]],
+     "keep": true, "out": "end"},
+    {"id": "mama0", "type": "figure", "role": "mama", "hair": "long", "hairColor": "brown", "skin": "light", "shirt": "#E8A08A", "pants": "#5E5A66",
+     "x": 780, "look": "left", "mood": "worried",
+     "moods": [
+      {"at": "Paula ist zwölf", "mood": "neutral"},
+      {"at": "Mama seufzt", "mood": "worried"},
+      {"at": "Wort acht", "mood": "worried"},
+      {"at": "Dann wird Mama", "mood": "open"},
+      {"at": "Und Mama sitzt", "mood": "sad"},
+      {"at": "Mama schaut", "mood": "open"},
+      {"at": "Das wusste", "mood": "smile"},
+      {"at": "Sie sagt nur", "mood": "smile"},
+      {"at": "Am zweiten Abend", "mood": "worried"},
+      {"at": "Sie lacht", "mood": "laugh"},
+      {"at": "Und keiner ist", "mood": "happy"}
+     ],
+     "gestures": [
+      {"at": "Dann wird Mama", "kind": "raise", "dur": 1.4},
+      {"at": "Das wusste", "kind": "hug", "dur": 1.6},
+      {"at": "Sie sagt nur", "kind": "point", "dur": 1.0},
+      {"at": "Sie lacht", "kind": "clap", "dur": 1.2}
+     ],
+     "talk": [["Das haben wir", "end:geübt"], ["Das wusste", "end:wusste ich nicht"], ["Sie sagt nur", "end:Sie sagt nur+0.7"], ["und sagt", "end:und sagt+0.7"]],
+     "keep": true, "out": "end"},
+    {"id": "buch0", "type": "prop", "kind": "book", "x": 700, "y": 1190, "w": 120, "h": 86, "color": "sage", "text": ["Unit 5"], "size": 22, "z": 3.7, "keep": true, "out": "end"},
+    {"id": "wolke0", "type": "icon", "kind": "rain", "x": 200, "y": 1060, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Die zweite falsche"},
+    {"id": "herz0", "type": "icon", "kind": "heart", "x": 300, "y": 1310, "size": 46, "beat": true, "bpm": 132, "z": 3.8, "in": "always", "out": "Dabei hat sie"},
+    {"id": "b_hook", "type": "thought", "from": "paula0", "text": "Mama seufzt bei jeder falschen Antwort – und irgendwann wird sie *laut*.", "x": 450, "y": 960, "maxW": 330, "size": 32, "in": "always", "out": "Dabei hat sie"},
+    {"id": "b_seufz", "type": "bubble", "from": "mama0", "text": "*Haach …*", "x": 820, "y": 860, "maxW": 200, "size": 40, "in": "always", "out": "beim Abfragen"},
+    {"id": "t_laut", "type": "tag", "text": "irgendwann: *laut*", "x": 540, "y": 520, "color": "rose", "in": "start", "out": "Paula ist zwölf"},
+    {"id": "t_paula", "type": "tag", "text": "Paula, zwölf, *2. Klasse Mittelschule*", "x": 540, "y": 520, "color": "plum", "in": "Paula ist zwölf", "out": "beim Abfragen"},
+    {"id": "t_seufzer", "type": "tag", "text": "hört nur noch auf den *Seufzer*", "x": 540, "y": 520, "color": "plum", "in": "beim Abfragen", "out": "Dabei hat sie"},
+    {"id": "t_gestern", "type": "tag", "text": "gestern: *noch gekonnt*", "x": 540, "y": 520, "color": "rose", "in": "Dabei hat sie", "out": "Nach dem Seufzer"},
+    {"id": "t_weg", "type": "tag", "text": "nach dem Seufzer: *weg*", "x": 540, "y": 520, "color": "plum", "in": "Nach dem Seufzer", "out": "Die zweite falsche"},
+    {"id": "i_q", "type": "icon", "kind": "question", "x": 470, "y": 1000, "size": 76, "in": "Nach dem Seufzer", "out": "Die zweite falsche"}
+   ]
+  },
+  {
+   "at": "Die zweite falsche",
+   "chord": "Bm",
+   "elements": [
+    {"id": "t_schreck", "type": "tag", "text": "nicht vom Nichtwissen – vom *Schreck*", "x": 540, "y": 940, "color": "rose", "in": "Die zweite falsche", "out": "Schau dir das"},
+    {"id": "kette", "type": "tree", "x": 420, "y": 470, "w": 520, "nodeH": 82, "rowGap": 106,
+     "levels": [
+      [{"id": "k0", "label": "Ich enttäusche Mama.", "color": "kids", "size": 38, "in": "Ganz oben", "states": [{"at": "Ganz oben+0.6", "state": "heavy"}]}],
+      [{"id": "k1", "label": "ein Wort falsch", "size": 38, "in": "Ein Wort ist"}],
+      [{"id": "k2", "label": "Mama seufzt", "color": "people", "size": 38, "in": "Mama seufzt"}],
+      [{"id": "k3", "label": "Schreck: Kopf leer", "color": "kids", "size": 36, "in": "Paula erschrickt", "states": [{"at": "Die Angst wohnt", "state": "glow+red"}]}]
+     ],
+     "links": [
+      {"from": "k0", "to": "k1", "style": "gold", "in": "Darunter eine Kette"},
+      {"from": "k1", "to": "k2", "style": "gold", "in": "Mama seufzt"},
+      {"from": "k2", "to": "k3", "style": "gold", "in": "Paula erschrickt"},
+      {"from": "k3", "to": "k1", "style": "red", "fromSide": "right", "toSide": "right", "bend": 170, "label": "nächstes Wort", "in": "Und das nächste"}
+     ],
+     "in": "Schau dir das", "out": "Wort acht"},
+    {"id": "t_knoten", "type": "tag", "text": "Schau dir das als *Knoten* an.", "x": 540, "y": 940, "color": "plum", "in": "Schau dir das", "out": "Darunter eine Kette"},
+    {"id": "t_kette", "type": "tag", "text": "darunter: eine *Kette*", "x": 540, "y": 940, "color": "plum", "in": "Darunter eine Kette", "out": "Die Angst wohnt"},
+    {"id": "t_wohnt", "type": "tag", "text": "Die Angst wohnt im *Schreck*.", "x": 540, "y": 940, "color": "rose", "in": "Die Angst wohnt", "out": "Warte"}
+   ]
+  },
+  {
+   "at": "Warte",
+   "chord": "F#m",
+   "elements": [
+    {"id": "st_schlimmer", "type": "stamp", "text": "noch schlimmer", "x": 540, "y": 940, "rot": -0.06, "size": 58, "in": "Warte", "out": "Wort acht"}
+   ]
+  },
+  {
+   "at": "Wort acht",
+   "chord": "Bm",
+   "elements": [
+    {"id": "t_acht", "type": "tag", "text": "Wort acht: *falsch*", "x": 540, "y": 620, "color": "plum", "in": "Wort acht", "out": "Wort neun"},
+    {"id": "t_neun", "type": "tag", "text": "Wort neun: *falsch*", "x": 540, "y": 620, "color": "rose", "in": "Wort neun", "out": "Dann wird Mama"},
+    {"id": "b_m1", "type": "bubble", "from": "mama0", "text": "Das haben wir doch *gestern* geübt!", "x": 740, "y": 900, "maxW": 330, "size": 38, "in": "Dann wird Mama", "out": "Und Mama sitzt"},
+    {"id": "wolke1", "type": "icon", "kind": "rain", "x": 200, "y": 1060, "size": 74, "color": "#B7B3C8", "in": "Paula weint", "out": "Später sagt"},
+    {"id": "t_still", "type": "tag", "text": "Mama sitzt danach lange *still*.", "x": 540, "y": 620, "color": "plum", "in": "Und Mama sitzt", "out": "Sie ist nicht"},
+    {"id": "t_nichtboese", "type": "tag", "text": "Mama ist *nicht böse*.", "x": 540, "y": 620, "color": "rose", "in": "Sie ist nicht", "out": "Sie ist müde"},
+    {"id": "t_muede", "type": "tag", "text": "müde – und will so sehr, dass Paula es *schafft*", "x": 540, "y": 620, "color": "plum", "in": "Sie ist müde", "out": "Später sagt"}
+   ]
+  },
+  {
+   "at": "Später sagt",
+   "chord": "D",
+   "elements": [
+    {"id": "b_p1", "type": "bubble", "from": "paula0", "text": "Wenn du seufzt, wird mein *Kopf leer*.", "x": 450, "y": 990, "maxW": 300, "size": 38, "in": "Wenn du seufzt", "out": "Mama schaut"},
+    {"id": "b_m2", "type": "bubble", "from": "mama0", "text": "Das wusste ich *nicht*.", "x": 760, "y": 900, "maxW": 300, "size": 40, "in": "Das wusste", "out": "Ich nenne das"},
+    {"id": "i_herz1", "type": "icon", "kind": "heart", "x": 560, "y": 1080, "size": 64, "in": "Das wusste", "out": "Ich nenne das"}
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {"id": "st_regel", "type": "stamp", "text": "die Zettel-Regel", "x": 540, "y": 940, "rot": -0.06, "size": 58, "in": "Ich nenne das", "out": "Bei einem falschen"}
+   ]
+  },
+  {
+   "at": "Bei einem falschen",
+   "chord": "D",
+   "elements": [
+    {"id": "kette2", "type": "tree", "x": 420, "y": 470, "w": 520, "nodeH": 82, "rowGap": 106,
+     "levels": [
+      [{"id": "z0", "label": "ein Wort falsch", "size": 38, "in": "Bei einem falschen"}],
+      [{"id": "z1", "label": "Mama: „Zettel.“", "color": "idea", "size": 38, "in": "Sie sagt nur", "states": [{"at": "Sie sagt nur+0.5", "state": "gold"}]}],
+      [{"id": "z2", "label": "einmal durchatmen", "color": "fresh", "size": 36, "in": "Paula atmet"}],
+      [{"id": "z3", "label": "nächstes Wort", "color": "baby", "size": 38, "in": "Dann kommt das", "states": [{"at": "Dann kommt das+0.5", "state": "check"}]}]
+     ],
+     "links": [
+      {"from": "z0", "to": "z1", "style": "gold", "in": "Sie sagt nur"},
+      {"from": "z1", "to": "z2", "style": "gold", "in": "Paula atmet"},
+      {"from": "z2", "to": "z3", "style": "gold", "in": "Dann kommt das"}
+     ],
+     "in": "Bei einem falschen", "keep": true, "out": "end"},
+    {"id": "b_m3", "type": "bubble", "from": "mama0", "text": "*Zettel.*", "x": 790, "y": 900, "maxW": 220, "size": 44, "in": "Sie sagt nur", "out": "Paula atmet"},
+    {"id": "zettel", "type": "card", "x": 470, "y": 1300, "lines": ["*Zettel*", "bowl · knife"], "size": 24, "z": 3.7, "in": "schreibt das Wort", "out": "end"},
+    {"id": "t_atmen", "type": "tag", "text": "Paula atmet *einmal durch*.", "x": 540, "y": 940, "color": "plum", "in": "Paula atmet", "out": "Am zweiten Abend"},
+    {"id": "t_zweiter", "type": "tag", "text": "zweiter Abend: doch *ein Seufzer*", "x": 540, "y": 940, "color": "plum", "in": "Am zweiten Abend", "out": "Sie lacht"},
+    {"id": "b_m4", "type": "bubble", "from": "mama0", "text": "Haach … *Zettel!*", "x": 790, "y": 900, "maxW": 260, "size": 42, "in": "Sie lacht", "out": "Elf von"},
+    {"id": "t_elf", "type": "tag", "text": "*elf* von fünfzehn", "x": 540, "y": 940, "color": "rose", "in": "Elf von", "out": "Und keiner ist"},
+    {"id": "t_keiner", "type": "tag", "text": "Und keiner ist *laut* geworden.", "x": 540, "y": 940, "color": "rose", "in": "Und keiner ist", "out": "end"},
+    {"id": "stern1", "type": "icon", "kind": "star", "x": 880, "y": 1060, "size": 50, "in": "Und keiner ist+0.3", "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "Dabei hat sie", "x": 540, "y": 520},
+  {"at": "Die zweite falsche", "x": 540, "y": 940},
+  {"at": "Ganz oben", "x": 420, "y": 511},
+  {"at": "Die Angst wohnt", "x": 420, "y": 829},
+  {"at": "Dann wird Mama", "x": 740, "y": 900},
+  {"at": "Das wusste", "x": 760, "y": 900},
+  {"at": "Sie sagt nur", "x": 420, "y": 617},
+  {"at": "Und keiner ist", "x": 540, "y": 940}
+ ]
+}

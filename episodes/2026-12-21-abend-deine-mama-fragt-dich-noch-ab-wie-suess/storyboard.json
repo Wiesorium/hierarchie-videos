@@ -1,0 +1,172 @@
+{
+ "slug": "deine-mama-fragt-dich-noch-ab-wie-suess",
+ "title": "Deine Mama fragt dich noch ab? Wie süß.",
+ "cta": "nachricht",
+ "hero": "paula0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 330, "y": 1220}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Deine Mama fragt dich noch ab?“", "card": ["Mamas Sprachnachricht.", "*Auf laut. Im Bus.*"]}
+ },
+ "script": {
+  "lockin": "„Wie süß.“ Paula ist zwölf und wird knallrot. Jetzt lacht der ganze Bus, denkt sie, dabei hat nur Tamara was gesagt. Was die anderen gesagt haben, hat Paula gar nicht gehört.",
+  "block1": "„Alle“ ist ein Wort von ganz oben. Schau dir das als Knoten an. Oben steht: Alle lachen über mich. Darunter die Leute im Bus, einzeln. Tamara: „Wie süß.“ Selma: „Mich fragt meine Oma ab.“ Max hat Kopfhörer auf. Die anderen schauen aufs Handy. Die Angst wohnt nur in einem Knoten: Tamara.",
+  "rehook1": "Und jetzt wird’s spannend.",
+  "block2": "Paula dreht sich um und fragt: „Und wer fragt dich ab?“ Tamara zuckt mit den Schultern. „Keiner. Meine Mama arbeitet bis acht.“ Kurz ist es still. Dann, ganz leise: „Ich hab Unit fünf noch gar nicht angeschaut.“ Vielleicht war in „Wie süß“ auch ein bisschen: hätt ich auch gern.",
+  "rehook2": "Und jetzt vergleich das mal mit dem nächsten Morgen.",
+  "block3": "Im Bus setzt sich Tamara neben Paula. Paula hält ihr den Vokabelzettel hin. „Soll ich dich abfragen? Ist auch süß.“ Beide lachen. Ganz weg ist das Rot nicht. Aber oben im Knoten steht jetzt nicht mehr: alle. Sondern ein Name. Und der sitzt neben ihr.",
+  "closing": "Wenn dein Kind „alle“ sagt: Wer ist es wirklich?",
+  "cta": "Steckt ihr gerade mitten drin? Dann schreib mir „Alle“ als Nachricht."
+ },
+ "question": ["Wenn dein Kind „alle“ sagt:", "Wer ist es wirklich?"],
+ "endcard": {"title": "Schreib mir", "pill": "„Alle“", "lines": ["wenn ihr gerade", "mitten drin steckt"], "button": "Nachricht"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "busf1", "type": "prop", "kind": "window", "x": 250, "y": 1010, "w": 230, "h": 150, "keep": true, "out": "end"},
+    {"id": "busf2", "type": "prop", "kind": "window", "x": 760, "y": 1010, "w": 230, "h": 150, "keep": true, "out": "end"},
+    {"id": "bank0", "type": "prop", "kind": "bench", "x": 470, "w": 600, "h": 100, "color": "#8FA6C9", "z": 3.5, "keep": true, "out": "end"},
+    {"id": "paula0", "type": "figure", "role": "girl", "hair": "bun", "hairColor": "blond", "skin": "light", "shirt": "#D98BA8", "pants": "#5B6F9A",
+     "x": 330, "y": 1373, "pose": "sit", "look": "right", "mood": "sad", "hop": "Sondern ein Name",
+     "moods": [
+      {"at": "Paula ist zwölf", "mood": "worried"},
+      {"at": "dabei hat nur", "mood": "sad"},
+      {"at": "Alle ist ein", "mood": "neutral"},
+      {"at": "Die Angst wohnt", "mood": "open"},
+      {"at": "Paula dreht sich", "mood": "neutral"},
+      {"at": "Keiner", "mood": "worried"},
+      {"at": "Vielleicht war", "mood": "smile"},
+      {"at": "Im Bus setzt", "mood": "smile"},
+      {"at": "Beide lachen", "mood": "laugh"},
+      {"at": "Ganz weg ist", "mood": "smile"},
+      {"at": "Sondern ein Name", "mood": "happy"}
+     ],
+     "gestures": [
+      {"at": "Paula ist zwölf", "kind": "shrug", "dur": 1.0},
+      {"at": "Und wer fragt", "kind": "point", "dur": 1.2},
+      {"at": "Paula hält ihr", "kind": "raise", "dur": 1.2},
+      {"at": "Beide lachen", "kind": "clap", "dur": 1.2}
+     ],
+     "talk": [["Und wer fragt", "end:dich ab"], ["Soll ich dich", "end:auch süß"]],
+     "keep": true, "out": "end"},
+    {"id": "selma0", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "black", "skin": "tan", "shirt": "#9ED8C0", "pants": "#4F5E8C",
+     "x": 590, "y": 1373, "pose": "sit", "look": "right", "mood": "neutral",
+     "moods": [{"at": "Selma", "mood": "smile"}, {"at": "Keiner", "mood": "worried"}, {"at": "Vielleicht war", "mood": "smile"}],
+     "out": "Im Bus setzt"},
+    {"id": "tamara0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "red", "skin": "light", "shirt": "#E7C65A", "pants": "#6B6F7E",
+     "x": 870, "look": "left", "mood": "grin",
+     "moods": [
+      {"at": "Paula dreht sich", "mood": "neutral"},
+      {"at": "Tamara zuckt", "mood": "worried"},
+      {"at": "Dann ganz leise", "mood": "sad"},
+      {"at": "Vielleicht war", "mood": "smile"}
+     ],
+     "gestures": [{"at": "Tamara zuckt", "kind": "shrug", "dur": 1.4}],
+     "talk": [["@-2.1", "@-0.15"], ["Wie süß", "end:Wie süß"], ["Keiner", "end:bis acht"], ["Ich hab Unit", "end:angeschaut"]],
+     "out": "Im Bus setzt"},
+    {"id": "handy_p", "type": "prop", "kind": "phone", "x": 402, "y": 1262, "w": 46, "h": 80, "screen": "#CFE7F5", "z": 3.9, "out": "Paula hält ihr"},
+    {"id": "wolke0", "type": "icon", "kind": "rain", "x": 200, "y": 1040, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Alle ist ein"},
+    {"id": "herz0", "type": "icon", "kind": "heart", "x": 318, "y": 1300, "size": 44, "beat": true, "bpm": 128, "z": 3.8, "in": "always", "out": "Alle ist ein"},
+    {"id": "b_hook", "type": "bubble", "from": "tamara0", "text": "Deine Mama fragt dich noch ab? *Wie* *süß.*", "x": 450, "y": 975, "maxW": 320, "size": 34, "in": "always", "out": "Jetzt lacht der"},
+    {"id": "t_paula", "type": "tag", "text": "Paula, zwölf, *2. Klasse Mittelschule*", "x": 540, "y": 520, "color": "plum", "in": "Paula ist zwölf", "out": "Jetzt lacht der"},
+    {"id": "t_bus", "type": "tag", "text": "Jetzt lacht der *ganze Bus*.", "x": 540, "y": 520, "color": "plum", "in": "Jetzt lacht der", "out": "dabei hat nur"},
+    {"id": "t_nur", "type": "tag", "text": "Dabei: nur *Tamara*.", "x": 540, "y": 520, "color": "rose", "in": "dabei hat nur", "out": "Was die anderen"},
+    {"id": "t_andere", "type": "tag", "text": "Und *die anderen*?", "x": 540, "y": 520, "color": "plum", "in": "Was die anderen", "out": "Alle ist ein"},
+    {"id": "i_q", "type": "icon", "kind": "question", "x": 470, "y": 1000, "size": 76, "in": "Was die anderen", "out": "Alle ist ein"}
+   ]
+  },
+  {
+   "at": "Alle ist ein",
+   "chord": "G",
+   "elements": [
+    {"id": "t_oben", "type": "tag", "text": "„Alle“ ist ein Wort von *ganz oben*.", "x": 540, "y": 940, "color": "rose", "in": "Alle ist ein", "out": "Schau dir das"},
+    {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 960, "nodeH": 100, "rowGap": 180,
+     "levels": [
+      [{"id": "a0", "label": "Alle lachen über mich.", "color": "kids", "size": 42, "in": "Oben steht",
+        "states": [{"at": "Oben steht+0.4", "state": "heavy"}, {"at": "Die Angst wohnt", "state": "dim"}]}],
+      [{"id": "k_tamara", "label": "Tamara", "sub": "„Wie süß.“", "color": "kids", "size": 36, "in": "Tamara",
+        "states": [{"at": "Die Angst wohnt", "state": "glow+red"}]},
+       {"id": "k_selma", "label": "Selma", "sub": "Oma fragt sie ab", "color": "fresh", "size": 36, "in": "Selma",
+        "states": [{"at": "Die Angst wohnt", "state": "dim"}]},
+       {"id": "k_max", "label": "Max", "sub": "Kopfhörer auf", "color": "baby", "size": 36, "in": "Max hat",
+        "states": [{"at": "Die Angst wohnt", "state": "dim"}]},
+       {"id": "k_rest", "label": "die anderen", "sub": "aufs Handy", "color": "idea", "size": 34, "in": "Die anderen schauen",
+        "states": [{"at": "Die Angst wohnt", "state": "dim"}]}]
+     ],
+     "links": [
+      {"from": "a0", "to": "k_tamara", "style": "gold", "in": "Tamara"},
+      {"from": "a0", "to": "k_selma", "style": "gold", "in": "Selma"},
+      {"from": "a0", "to": "k_max", "style": "gold", "in": "Max hat"},
+      {"from": "a0", "to": "k_rest", "style": "gold", "in": "Die anderen schauen"}
+     ],
+     "in": "Schau dir das", "out": "Paula dreht sich"},
+    {"id": "t_knoten", "type": "tag", "text": "Schau dir das als *Knoten* an.", "x": 540, "y": 940, "color": "plum", "in": "Schau dir das", "out": "Darunter die Leute"},
+    {"id": "t_einzeln", "type": "tag", "text": "darunter: die Leute, *einzeln*", "x": 540, "y": 940, "color": "plum", "in": "Darunter die Leute", "out": "Die Angst wohnt"},
+    {"id": "t_wohnt", "type": "tag", "text": "Die Angst wohnt nur bei *Tamara*.", "x": 540, "y": 940, "color": "rose", "in": "Die Angst wohnt", "out": "Und jetzt wird’s"}
+   ]
+  },
+  {
+   "at": "Und jetzt wird’s",
+   "chord": "A",
+   "elements": [
+    {"id": "st_spannend", "type": "stamp", "text": "spannend", "x": 540, "y": 940, "rot": -0.06, "size": 58, "in": "Und jetzt wird’s", "out": "Paula dreht sich"}
+   ]
+  },
+  {
+   "at": "Paula dreht sich",
+   "chord": "Bm",
+   "elements": [
+    {"id": "b_p1", "type": "bubble", "from": "paula0", "text": "Und wer fragt *dich* ab?", "x": 450, "y": 1000, "maxW": 280, "size": 40, "in": "Und wer fragt", "out": "Tamara zuckt"},
+    {"id": "b_t1", "type": "bubble", "from": "tamara0", "text": "Keiner. Meine Mama arbeitet *bis acht*.", "x": 700, "y": 930, "maxW": 330, "size": 36, "in": "Keiner", "out": "Kurz ist es"},
+    {"id": "t_still", "type": "tag", "text": "Kurz ist es *still*.", "x": 540, "y": 620, "color": "plum", "in": "Kurz ist es", "out": "Vielleicht war"},
+    {"id": "b_t2", "type": "bubble", "from": "tamara0", "text": "Ich hab Unit 5 noch *gar nicht* angeschaut.", "x": 700, "y": 930, "maxW": 330, "size": 36, "in": "Dann ganz leise", "out": "Vielleicht war"}
+   ]
+  },
+  {
+   "at": "Vielleicht war",
+   "chord": "D",
+   "elements": [
+    {"id": "t_gern", "type": "tag", "text": "vielleicht: *hätt ich auch gern*", "x": 540, "y": 620, "color": "rose", "in": "Vielleicht war", "out": "Und jetzt vergleich"},
+    {"id": "i_herz1", "type": "icon", "kind": "heart", "x": 760, "y": 960, "size": 70, "in": "auch gern", "out": "Und jetzt vergleich"}
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {"id": "t_vergleich", "type": "tag", "text": "Und jetzt: der *nächste Morgen*.", "x": 540, "y": 620, "color": "rose", "in": "Und jetzt vergleich", "out": "Im Bus setzt"}
+   ]
+  },
+  {
+   "at": "Im Bus setzt",
+   "chord": "D",
+   "elements": [
+    {"id": "tamara1", "type": "figure", "role": "girl", "hair": "long", "hairColor": "red", "skin": "light", "shirt": "#E7C65A", "pants": "#6B6F7E",
+     "x": 600, "y": 1373, "pose": "sit", "look": "left", "mood": "smile", "enter": "pop",
+     "moods": [{"at": "Soll ich dich", "mood": "open"}, {"at": "Beide lachen", "mood": "laugh"}, {"at": "Ganz weg ist", "mood": "smile"}],
+     "in": "Im Bus setzt", "keep": true, "out": "end"},
+    {"id": "t_morgen", "type": "tag", "text": "nächster Morgen: *neben Paula*", "x": 540, "y": 620, "color": "plum", "in": "Im Bus setzt", "out": "Soll ich dich"},
+    {"id": "zettel", "type": "card", "x": 470, "y": 1255, "lines": ["spoon · cup · bowl", "fridge · knife · plate"], "size": 24, "z": 3.9, "in": "Paula hält ihr", "out": "end"},
+    {"id": "b_p2", "type": "bubble", "from": "paula0", "text": "Soll ich dich abfragen? *Ist auch süß.*", "x": 430, "y": 990, "maxW": 330, "size": 36, "in": "Soll ich dich", "out": "Ganz weg ist"},
+    {"id": "t_rot", "type": "tag", "text": "Ganz weg ist das Rot *nicht*.", "x": 540, "y": 940, "color": "plum", "in": "Ganz weg ist", "out": "Und der sitzt"},
+    {"id": "n_alle", "type": "node", "x": 540, "y": 640, "w": 560, "h": 100, "label": "Alle lachen über mich.", "size": 40, "color": "kids",
+     "states": [{"at": "mehr alle", "state": "cross"}], "in": "Aber oben im", "out": "Sondern ein Name"},
+    {"id": "n_name", "type": "node", "x": 540, "y": 640, "w": 400, "h": 100, "label": "Tamara", "size": 46, "color": "fresh", "z": 2.6,
+     "states": [{"at": "Sondern ein Name+0.2", "state": "gold"}], "in": "Sondern ein Name", "out": "end"},
+    {"id": "t_neben", "type": "tag", "text": "Und der sitzt *neben ihr*.", "x": 540, "y": 940, "color": "rose", "in": "Und der sitzt", "out": "end"},
+    {"id": "stern1", "type": "icon", "kind": "star", "x": 470, "y": 1080, "size": 46, "in": "Und der sitzt+0.3", "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "dabei hat nur", "x": 540, "y": 520},
+  {"at": "Alle ist ein", "x": 540, "y": 940},
+  {"at": "Oben steht", "x": 540, "y": 520},
+  {"at": "Die Angst wohnt", "x": 170, "y": 700},
+  {"at": "Und wer fragt", "x": 450, "y": 1000},
+  {"at": "auch gern", "x": 760, "y": 960},
+  {"at": "Beide lachen", "x": 470, "y": 1150},
+  {"at": "Sondern ein Name", "x": 540, "y": 640}
+ ]
+}

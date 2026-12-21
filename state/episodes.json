@@ -3,6 +3,108 @@
  "videos": [
   {
    "datum": "2026-12-21",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 189",
+   "reihe": "Angst, von den Eltern abgefragt zu werden",
+   "angst": "Angst, von den Eltern abgefragt zu werden",
+   "zeile": 189,
+   "kind": "Paula, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ElHPG4g969ZInjxwhADK",
+   "status": "wartet auf Stimme",
+   "ordner": "episodes/2026-12-21-abend-mama-seufzt-bei-jeder-falschen-antwort",
+   "slug": "mama-seufzt-bei-jeder-falschen-antwort",
+   "titel": "Mama seufzt bei jeder falschen Antwort – und irgendwann wird sie laut.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Mama seufzt bei jeder falschen Antwort – und irgendwann wird sie laut.",
+   "thema": "Beim Abfragen seufzt Mama bei jedem falschen Wort, irgendwann wird sie laut. Knoten: oben „Ich enttäusche Mama.“, darunter die Kette Wort falsch → Mama seufzt → Schreck: Kopf leer, roter Pfeil zurück (nächstes Wort falsch); die Angst wohnt im Schreck. Mama ist nicht böse, sondern müde. Paula: „Wenn du seufzt, wird mein Kopf leer.“ – „Das wusste ich nicht.“ Zettel-Regel: statt Seufzer nur „Zettel“ und aufschreiben; elf von fünfzehn, keiner ist laut geworden.",
+   "cta": "eltern",
+   "cta_text": "Probier’s heute beim Abfragen: Statt zu seufzen, sag nur ein Wort: „Zettel“. Folg mir für mehr solche kleinen Sätze.",
+   "hooks": {
+    "a": "„Mama seufzt bei jeder falschen Antwort.“"
+   },
+   "stimme": {
+    "flow_id": "ElHPG4g969ZInjxwhADK",
+    "hook_a": {
+     "session_id": "5NJAKl55SGdSEMFAMLiF",
+     "generation_id": "T6zoF6qR6vqGjdutdmTl",
+     "dauer": 3.28
+    },
+    "main": null
+   },
+   "hinweis": "Abendlauf 21.12.2026 (von Hand gestartet um 1:02 Wiener Zeit): Videos 5–7 von 7. Skript, Storyboard, tts.json und captions.json sind fertig. Die Hooks sind vertont (Flow ElHPG4g969ZInjxwhADK, stimme.hook_a: frische Download-Links mit creative_get_flow_run_status und der session_id holen, NICHT neu erzeugen). Der Hauptteil fehlt: ElevenLabs-Credits aufgebraucht (419 von 176.000 übrig, Reset am 1.1.2027 15:16 Wiener Zeit). Nächster Lauf: nur tts.json → main einmal erzeugen, Hook herunterladen, Wortzeiten, check, render, captions (add_caption.py), abhaken, posten."
+  },
+  {
+   "datum": "2026-12-21",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 189",
+   "reihe": "Angst, von den Eltern abgefragt zu werden",
+   "angst": "Angst, von den Eltern abgefragt zu werden",
+   "zeile": 189,
+   "kind": "Paula, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ElHPG4g969ZInjxwhADK",
+   "status": "wartet auf Stimme",
+   "ordner": "episodes/2026-12-21-abend-ohne-mama-kann-ich-gar-nix-lernen",
+   "slug": "ohne-mama-kann-ich-gar-nix-lernen",
+   "titel": "Ohne Mama kann ich gar nix lernen.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ohne Mama kann ich gar nix lernen.",
+   "thema": "Mama ist drei Tage auf Dienstreise, Freitag Vokabeltest. Hängeschrank: oben das Etikett „Ohne Mama kann ich gar nix lernen.“, darunter Gitarre/Mathe/Kuchen (allein) und Vokabeln (mit Mama): eine Schublade von vier. Zukunftsetikett, neu geschrieben: „Vokabeln abfragen: bis jetzt mit Mama“. Paula nimmt sich selbst auf (deutsch, Pause, englisch): sechs, zehn, am Freitag zwölf von fünfzehn; neue Schublade, aus „bis jetzt“ wird „auch allein“.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein Etikett kleiner schreibst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Ohne Mama kann ich gar nix.“"
+   },
+   "stimme": {
+    "flow_id": "ElHPG4g969ZInjxwhADK",
+    "hook_a": {
+     "session_id": "qSkpqDtU5JMSExkEI0j1",
+     "generation_id": "9XOKW1jShjuLIm1ilBVw",
+     "dauer": 2.24
+    },
+    "main": null
+   },
+   "hinweis": "Abendlauf 21.12.2026 (von Hand gestartet um 1:02 Wiener Zeit): Videos 5–7 von 7. Skript, Storyboard, tts.json und captions.json sind fertig. Die Hooks sind vertont (Flow ElHPG4g969ZInjxwhADK, stimme.hook_a: frische Download-Links mit creative_get_flow_run_status und der session_id holen, NICHT neu erzeugen). Der Hauptteil fehlt: ElevenLabs-Credits aufgebraucht (419 von 176.000 übrig, Reset am 1.1.2027 15:16 Wiener Zeit). Nächster Lauf: nur tts.json → main einmal erzeugen, Hook herunterladen, Wortzeiten, check, render, captions (add_caption.py), abhaken, posten."
+  },
+  {
+   "datum": "2026-12-21",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 189",
+   "reihe": "Angst, von den Eltern abgefragt zu werden",
+   "angst": "Angst, von den Eltern abgefragt zu werden",
+   "zeile": 189,
+   "kind": "Paula, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ElHPG4g969ZInjxwhADK",
+   "status": "wartet auf Stimme",
+   "ordner": "episodes/2026-12-21-abend-deine-mama-fragt-dich-noch-ab-wie-suess",
+   "slug": "deine-mama-fragt-dich-noch-ab-wie-suess",
+   "titel": "Deine Mama fragt dich noch ab? Wie süß.",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Deine Mama fragt dich noch ab? Wie süß.“",
+   "thema": "Mamas Sprachnachricht läuft laut durch den Schulbus, Tamara sagt: „Deine Mama fragt dich noch ab? Wie süß.“ Paula denkt: Jetzt lacht der ganze Bus. Knoten: oben „Alle lachen über mich.“, darunter die Leute einzeln (Tamara „Wie süß.“, Selma „Oma fragt sie ab“, Max Kopfhörer, die anderen am Handy); die Angst wohnt nur bei Tamara. Paula fragt zurück: „Und wer fragt dich ab?“ – „Keiner. Meine Mama arbeitet bis acht.“ Nächster Morgen: Tamara sitzt neben Paula, Paula fragt sie ab; oben steht ein Name statt „alle“.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Dann schreib mir „Alle“ als Nachricht.",
+   "hooks": {
+    "a": "„Deine Mama fragt dich noch ab?“"
+   },
+   "stimme": {
+    "flow_id": "ElHPG4g969ZInjxwhADK",
+    "hook_a": {
+     "session_id": "FAVmxLN0qJ2KiKFpczMh",
+     "generation_id": "7h6BNgMDDVux8QuwWNsK",
+     "dauer": 1.84
+    },
+    "main": null
+   },
+   "hinweis": "Abendlauf 21.12.2026 (von Hand gestartet um 1:02 Wiener Zeit): Videos 5–7 von 7. Skript, Storyboard, tts.json und captions.json sind fertig. Die Hooks sind vertont (Flow ElHPG4g969ZInjxwhADK, stimme.hook_a: frische Download-Links mit creative_get_flow_run_status und der session_id holen, NICHT neu erzeugen). Der Hauptteil fehlt: ElevenLabs-Credits aufgebraucht (419 von 176.000 übrig, Reset am 1.1.2027 15:16 Wiener Zeit). Nächster Lauf: nur tts.json → main einmal erzeugen, Hook herunterladen, Wortzeiten, check, render, captions (add_caption.py), abhaken, posten."
+  },
+  {
+   "datum": "2026-12-21",
    "slot": "morgen",
    "ordner": "episodes/2026-12-21-morgen-die-eltern-sollen-daheim-abfragen",
    "slug": "die-eltern-sollen-daheim-abfragen",
