@@ -1,0 +1,736 @@
+{
+ "slug": "sie-schaut-mir-ueber-die-schulter",
+ "title": "Sie geht durch die Reihen und schaut mir über die Schulter.",
+ "cta": "kommentieren",
+ "hero": "lukas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1220
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie geht durch die Reihen.“",
+   "card": [
+    "Aufgabe vier: leer.",
+    "*Sie kommt näher.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lukas ist dreizehn, Mathe-Schularbeit bei Frau Hofer. „Und schaut mir über die Schulter“, denkt er und legt den Arm übers Blatt. Dabei gibt es da nichts zu sehen: Aufgabe vier ist leer.",
+  "block1": "Frau Hofer sucht keinen Fehler. Sie sucht einen Weg. Schau dir das als Knoten an. Ganz oben: das Ergebnis. Darunter drei Schritte. Was ist das Ganze? Was ist gesucht? Und die Rechnung. Lukas glaubt, nur oben zählt. Darum schreibt er lieber nichts als etwas Falsches.",
+  "rehook1": "Aber genau da liegt das Problem.",
+  "block2": "Ein leeres Blatt zeigt Frau Hofer gar nichts. Sie bleibt stehen und tippt auf die Aufgabe. Sie sagt nur: „Schreib hin, was du schon weißt.“ Lukas schreibt: Das Ganze, achtzig Euro. Gesucht: der neue Preis. Und plötzlich sieht er den Weg.",
+  "rehook2": "Ganz kurz noch das, dann kommt das Beste.",
+  "block3": "Eine Woche später kommt die Schularbeit zurück. Bei der Textaufgabe hat Lukas sich verrechnet. Trotzdem: drei von vier Punkten. Für den Weg. Daneben steht: „Genau so anfangen.“ Seitdem schreibt Lukas zuerst hin, was er schon weiß.",
+  "closing": "Was schreibt dein Kind hin, wenn es nicht weiterweiß?",
+  "cta": "Nichts oder den halben Weg? Schreib mir in die Kommentare, was dein Kind hinschreibt."
+ },
+ "question": [
+  "Was schreibt dein Kind hin,",
+  "wenn es nicht weiterweiß?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Nichts oder",
+   "der halbe Weg?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 760,
+     "y": 700,
+     "w": 440,
+     "h": 250,
+     "text": [
+      "Schularbeit",
+      "Mathe"
+     ],
+     "size": 44,
+     "out": "Frau Hofer sucht"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "blatt0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 330,
+     "y": 1352,
+     "w": 150,
+     "h": 50,
+     "text": [
+      "Schularbeit"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lukas0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#6FA58C",
+     "pants": "#5B6F9A",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "hop": "Genau so anfangen",
+     "moods": [
+      {
+       "at": "Lukas ist dreizehn",
+       "mood": "worried"
+      },
+      {
+       "at": "Und schaut mir",
+       "mood": "scared"
+      },
+      {
+       "at": "Dabei gibt es",
+       "mood": "sad"
+      },
+      {
+       "at": "Frau Hofer sucht",
+       "mood": "neutral"
+      },
+      {
+       "at": "Lukas glaubt nur",
+       "mood": "worried"
+      },
+      {
+       "at": "Sie bleibt stehen",
+       "mood": "scared"
+      },
+      {
+       "at": "Schreib hin was",
+       "mood": "open"
+      },
+      {
+       "at": "Lukas schreibt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und plötzlich sieht",
+       "mood": "wow"
+      },
+      {
+       "at": "Eine Woche später",
+       "mood": "worried"
+      },
+      {
+       "at": "Trotzdem",
+       "mood": "happy"
+      },
+      {
+       "at": "Genau so anfangen",
+       "mood": "laugh"
+      },
+      {
+       "at": "Seitdem schreibt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "legt den Arm",
+       "kind": "hug",
+       "dur": 1.6
+      },
+      {
+       "at": "Lukas glaubt nur",
+       "kind": "shrug",
+       "dur": 1.0
+      },
+      {
+       "at": "Lukas schreibt",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Und plötzlich sieht",
+       "kind": "raise",
+       "dur": 1.2
+      },
+      {
+       "at": "Trotzdem",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "@-1.7",
+       "@-0.15"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "hofer0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#D98B7A",
+     "pants": "#5B5F7A",
+     "x": 900,
+     "look": "left",
+     "mood": "neutral",
+     "moves": [
+      {
+       "at": "Lukas ist dreizehn",
+       "x": 780,
+       "dur": 3.0
+      },
+      {
+       "at": "Sie bleibt stehen",
+       "x": 590,
+       "dur": 1.2
+      }
+     ],
+     "moods": [
+      {
+       "at": "Frau Hofer sucht",
+       "mood": "smile"
+      },
+      {
+       "at": "Sie bleibt stehen",
+       "mood": "open"
+      },
+      {
+       "at": "Und plötzlich sieht",
+       "mood": "smile"
+      },
+      {
+       "at": "Genau so anfangen",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "tippt auf die",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Genau so anfangen",
+       "kind": "raise",
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Schreib hin was",
+       "end:schon weißt"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Frau Hofer sucht"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei gibt es"
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "lukas0",
+     "text": "Sie geht durch die Reihen und schaut mir *über* *die* *Schulter*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei gibt es"
+    },
+    {
+     "id": "t_lukas",
+     "type": "tag",
+     "text": "Lukas, dreizehn, *Mathe-Schularbeit*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lukas ist dreizehn",
+     "out": "Und schaut mir"
+    },
+    {
+     "id": "t_arm",
+     "type": "tag",
+     "text": "Arm *übers Blatt*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "legt den Arm",
+     "out": "Dabei gibt es"
+    },
+    {
+     "id": "t_leer",
+     "type": "tag",
+     "text": "Aufgabe vier: *leer*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei gibt es",
+     "out": "Frau Hofer sucht"
+    }
+   ]
+  },
+  {
+   "at": "Frau Hofer sucht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_keinf",
+     "type": "tag",
+     "text": "Frau Hofer sucht *keinen Fehler*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Frau Hofer sucht",
+     "out": "Sie sucht einen"
+    },
+    {
+     "id": "t_weg",
+     "type": "tag",
+     "text": "Sie sucht *einen Weg*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sie sucht einen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "levels": [
+      [
+       {
+        "id": "e_top",
+        "label": "Ergebnis",
+        "color": "idea",
+        "size": 46,
+        "in": "Ganz oben",
+        "states": [
+         {
+          "at": "Lukas glaubt nur",
+          "state": "heavy"
+         },
+         {
+          "at": "Ein leeres Blatt",
+          "state": "normal"
+         },
+         {
+          "at": "sich verrechnet",
+          "state": "cross"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "s1",
+        "label": "Was ist das Ganze?",
+        "color": "baby",
+        "size": 30,
+        "in": "Was ist das Ganze",
+        "states": [
+         {
+          "at": "Darum schreibt er",
+          "state": "empty"
+         },
+         {
+          "at": "Lukas schreibt",
+          "state": "gold"
+         },
+         {
+          "at": "Trotzdem",
+          "state": "gold+check"
+         }
+        ]
+       },
+       {
+        "id": "s2",
+        "label": "Was ist gesucht?",
+        "color": "baby",
+        "size": 30,
+        "in": "Was ist gesucht",
+        "states": [
+         {
+          "at": "Darum schreibt er",
+          "state": "empty"
+         },
+         {
+          "at": "Gesucht der neue",
+          "state": "gold"
+         },
+         {
+          "at": "Trotzdem",
+          "state": "gold+check"
+         }
+        ]
+       },
+       {
+        "id": "s3",
+        "label": "Rechnung",
+        "color": "baby",
+        "size": 30,
+        "in": "Und die Rechnung",
+        "states": [
+         {
+          "at": "Darum schreibt er",
+          "state": "empty"
+         },
+         {
+          "at": "Und plötzlich sieht",
+          "state": "glow"
+         },
+         {
+          "at": "Trotzdem",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "e_top",
+       "to": "s1",
+       "style": "gold",
+       "in": "Was ist das Ganze"
+      },
+      {
+       "from": "e_top",
+       "to": "s2",
+       "style": "gold",
+       "in": "Was ist gesucht"
+      },
+      {
+       "from": "e_top",
+       "to": "s3",
+       "style": "gold",
+       "in": "Und die Rechnung"
+      }
+     ],
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_knoten",
+     "type": "tag",
+     "text": "Schau dir das als *Knoten* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter drei"
+    },
+    {
+     "id": "t_schritte",
+     "type": "tag",
+     "text": "darunter: *drei Schritte*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter drei",
+     "out": "Lukas glaubt nur"
+    },
+    {
+     "id": "t_nuroben",
+     "type": "tag",
+     "text": "Lukas glaubt: *nur oben zählt*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Lukas glaubt nur",
+     "out": "Darum schreibt er"
+    },
+    {
+     "id": "t_lieber",
+     "type": "tag",
+     "text": "lieber *nichts* als etwas Falsches",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darum schreibt er",
+     "out": "Aber genau da"
+    }
+   ]
+  },
+  {
+   "at": "Aber genau da",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st_problem",
+     "type": "stamp",
+     "text": "das Problem",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Aber genau da",
+     "out": "Ein leeres Blatt"
+    }
+   ]
+  },
+  {
+   "at": "Ein leeres Blatt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_zeigt",
+     "type": "tag",
+     "text": "leeres Blatt: *zeigt nichts*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ein leeres Blatt",
+     "out": "Sie bleibt stehen"
+    },
+    {
+     "id": "t_tippt",
+     "type": "tag",
+     "text": "Sie *tippt auf die Aufgabe*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie bleibt stehen",
+     "out": "Sie sagt nur"
+    },
+    {
+     "id": "b_h1",
+     "type": "bubble",
+     "from": "hofer0",
+     "text": "Schreib hin, was du *schon* *weißt*.",
+     "x": 720,
+     "y": 930,
+     "maxW": 300,
+     "size": 38,
+     "in": "Sie sagt nur",
+     "out": "Lukas schreibt"
+    },
+    {
+     "id": "notiz",
+     "type": "card",
+     "x": 540,
+     "y": 960,
+     "lines": [
+      "Ganzes: *80 Euro*",
+      "gesucht: *neuer Preis*"
+     ],
+     "size": 42,
+     "in": "Lukas schreibt",
+     "out": "Und plötzlich sieht"
+    },
+    {
+     "id": "t_sieht",
+     "type": "tag",
+     "text": "Plötzlich sieht er *den Weg*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und plötzlich sieht",
+     "out": "Ganz kurz noch"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_beste",
+     "type": "tag",
+     "text": "Ganz kurz noch das – dann *das Beste*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ganz kurz noch",
+     "out": "Eine Woche später"
+    }
+   ]
+  },
+  {
+   "at": "Eine Woche später",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_zurueck",
+     "type": "tag",
+     "text": "eine Woche später: *Schularbeit zurück*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Eine Woche später",
+     "out": "hat Lukas sich"
+    },
+    {
+     "id": "t_verr",
+     "type": "tag",
+     "text": "Textaufgabe: *verrechnet*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "hat Lukas sich",
+     "out": "Trotzdem"
+    },
+    {
+     "id": "t_punkte",
+     "type": "tag",
+     "text": "trotzdem: *drei von vier Punkten*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Trotzdem",
+     "out": "Daneben steht"
+    },
+    {
+     "id": "st_weg",
+     "type": "stamp",
+     "text": "für den Weg",
+     "x": 820,
+     "y": 1080,
+     "rot": -0.08,
+     "size": 48,
+     "in": "Für den Weg",
+     "out": "Daneben steht"
+    },
+    {
+     "id": "b_h2",
+     "type": "bubble",
+     "from": "hofer0",
+     "text": "*Genau* *so* anfangen.",
+     "x": 720,
+     "y": 930,
+     "maxW": 300,
+     "size": 42,
+     "in": "Daneben steht",
+     "out": "Seitdem schreibt"
+    },
+    {
+     "id": "t_seitdem",
+     "type": "tag",
+     "text": "zuerst hinschreiben, *was er schon weiß*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Seitdem schreibt",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "Genau so anfangen+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei gibt es",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Frau Hofer sucht",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 560
+  },
+  {
+   "at": "Lukas glaubt nur",
+   "x": 540,
+   "y": 560
+  },
+  {
+   "at": "Sie sagt nur",
+   "x": 720,
+   "y": 930
+  },
+  {
+   "at": "Und plötzlich sieht",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Trotzdem",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Daneben steht",
+   "x": 720,
+   "y": 930
+  }
+ ]
+}

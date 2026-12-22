@@ -734,10 +734,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie geht durch die Reihen und schaut mir über die Schulter.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-22-morgen-sie-schaut-mir-ueber-die-schulter",
+     "titel": "Sie geht durch die Reihen und schaut mir über die Schulter.",
+     "online": "2026-12-30 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-22"
     },
     {
      "winkel": "Reaktion Mitschüler",

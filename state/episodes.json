@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/ga6pLWA9ITesxA8LgJvM",
    "status": "fertig",
+   "ordner": "episodes/2026-12-22-morgen-sie-schaut-mir-ueber-die-schulter",
+   "slug": "sie-schaut-mir-ueber-die-schulter",
+   "titel": "Sie geht durch die Reihen und schaut mir über die Schulter.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie geht durch die Reihen und schaut mir über die Schulter.",
+   "thema": "In der Mathe-Schularbeit legt Lukas den Arm übers Blatt, wenn Frau Hofer durch die Reihen geht – Aufgabe vier ist leer. Baum: oben „Ergebnis“, darunter „Was ist das Ganze?“, „Was ist gesucht?“, „Rechnung“. Lukas glaubt, nur oben zählt, und schreibt lieber nichts. Frau Hofer sucht keinen Fehler, sondern einen Weg: „Schreib hin, was du schon weißt.“ Verrechnet, trotzdem drei von vier Punkten für den Weg, „Genau so anfangen.“",
+   "cta": "kommentieren",
+   "cta_text": "Nichts oder den halben Weg? Schreib mir in die Kommentare, was dein Kind hinschreibt.",
+   "hooks": {
+    "a": "„Sie geht durch die Reihen.“"
+   },
+   "stimme": {
+    "flow_id": "ga6pLWA9ITesxA8LgJvM",
+    "hook_a": {
+     "session_id": "RRLO17ghxMopQdzej522",
+     "generation_id": "jhwvGBg94MfUW3kUEKm6"
+    },
+    "main": {
+     "session_id": "EbgUrYUIJBaALo1GqEwe",
+     "generation_id": "cvoDi9qCijvUW5Z1NdJO"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 22.12.2026 (von Hand um 16:04 Wiener Zeit gestartet, erster Lauf des Tages), Videos 1–4 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 79.67
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-30 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/r02kMOezbn.mp4",
+    "antwort": [
+     {
+      "postId": "cmxyvjwoy024jp7071magzjv4",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxyvjwpl024kp7072k8brhcr",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxyvjwq3024lp707rgusmovk",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxyvjwqr024mp707et0tlbz3",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-22",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 179",
+   "reihe": "Angst vor dem Testtag (Test, Schularbeit)",
+   "angst": "Angst vor dem Testtag (Test, Schularbeit)",
+   "zeile": 179,
+   "kind": "Lukas, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ga6pLWA9ITesxA8LgJvM",
+   "status": "fertig",
    "ordner": "episodes/2026-12-22-morgen-vor-der-tuer-fragen-sich-alle-gegenseitig-ab",
    "slug": "vor-der-tuer-fragen-sich-alle-gegenseitig-ab",
    "titel": "Vor der Tür fragen sich alle gegenseitig ab – und ich weiß die Hälfte nicht.",
