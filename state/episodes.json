@@ -45,7 +45,7 @@
    "kind": "Paula, zwölf, 2. Klasse Mittelschule",
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/ElHPG4g969ZInjxwhADK",
-   "status": "wartet auf Stimme",
+   "status": "fertig",
    "ordner": "episodes/2026-12-21-abend-ohne-mama-kann-ich-gar-nix-lernen",
    "slug": "ohne-mama-kann-ich-gar-nix-lernen",
    "titel": "Ohne Mama kann ich gar nix lernen.",
@@ -65,9 +65,46 @@
      "generation_id": "9XOKW1jShjuLIm1ilBVw",
      "dauer": 2.24
     },
-    "main": null
+    "main": {
+     "session_id": "qhSWO1WgYLYqOGoberK4",
+     "generation_id": "mdl6aHuJ2vGRZ957K6Xb"
+    }
    },
-   "hinweis": "Abendlauf 21.12.2026 (von Hand gestartet um 1:02 Wiener Zeit): Videos 5–7 von 7. Skript, Storyboard, tts.json und captions.json sind fertig. Die Hooks sind vertont (Flow ElHPG4g969ZInjxwhADK, stimme.hook_a: frische Download-Links mit creative_get_flow_run_status und der session_id holen, NICHT neu erzeugen). Der Hauptteil fehlt: ElevenLabs-Credits aufgebraucht (419 von 176.000 übrig, Reset am 1.1.2027 15:16 Wiener Zeit). Nächster Lauf: nur tts.json → main einmal erzeugen, Hook herunterladen, Wortzeiten, check, render, captions (add_caption.py), abhaken, posten."
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Skript und Storyboard aus dem Abendlauf 21.12.2026 (Videos 5–7 von 7); Hauptteil am 22.12.2026 vertont, nachdem Martin ElevenLabs-Credits nachgeladen hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "dauer": {
+    "a": 98.83
+   },
+   "fertig_am": "2026-12-22 (Nachlauf, von Martin gestartet)",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-02 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/tMobm6icI4.mp4",
+    "antwort": [
+     {
+      "postId": "cmxytuc3602gtqp07qe7vbq7b",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxytuc3p02guqp07wur1rcxj",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxytuc4502gvqp07k0klntnn",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxytuc4w02gwqp0735ua5mh4",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
   },
   {
    "datum": "2026-12-21",
