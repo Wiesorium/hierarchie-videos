@@ -754,10 +754,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Wenn ich schlecht bin, schaff ich die nächste Klasse nicht.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-22-abend-schaff-ich-die-naechste-klasse-nicht",
+     "titel": "Wenn ich schlecht bin, schaff ich die nächste Klasse nicht.",
+     "online": "2027-01-03 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-22"
     },
     {
      "winkel": "Versagensangst vor Eltern",
