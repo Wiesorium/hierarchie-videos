@@ -1,0 +1,887 @@
+{
+ "slug": "morgens-bauchweh-vielleicht-bin-ich-ja-krank",
+ "title": "Morgens Bauchweh – vielleicht bin ich ja krank und muss nicht hin.",
+ "cta": "folgen",
+ "hero": "lukas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Vielleicht bin ich ja krank.“",
+   "card": [
+    "Kein Fieber. Trotzdem Bauchweh.",
+    "*Nur heute.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lukas ist dreizehn. „Und muss nicht hin“, denkt er, Donnerstag, sieben Uhr früh. Mama Claudia misst Fieber: keins. Warum der Bauch ausgerechnet heute wehtut, sagt er nicht.",
+  "block1": "Das Bauchweh ist echt. Aber es gehört nicht zum ganzen Tag, nur zu einer Schublade. Heute ist Mathe-Schularbeit. Schau dir das als Schrank an. Ganz oben: Schularbeit. Darunter fünf Aufgaben. Prozent ausrechnen kann Lukas. Rabatt abziehen auch. Nur Aufgabe vier ist eine Textaufgabe. Und genau dort wohnt das Bauchweh.",
+  "rehook1": "Schau, was passiert, wenn Mama nur eine Frage ändert.",
+  "block2": "Mama setzt sich aufs Bett. Statt „Was ist los?“ fragt sie: „Wo genau tut’s weh?“ Lukas zeigt auf den Bauch. „Und wo genau in der Schularbeit?“ Lukas überlegt lange. „Bei der Textaufgabe. Da weiß ich nie, wo ich anfangen soll.“",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Mama nickt. „Dann machst du die Textaufgabe als Letzte.“ Zuerst kommt alles, was er kann. Lukas schreibt sich einen Zettel: eins, zwei, drei, fünf, dann vier. Das Bauchweh wird kleiner. Ganz weg ist es nicht. Aber um halb acht steht Lukas an der Bushaltestelle. Der Zettel steckt im Federpennal.",
+  "closing": "Wo genau sitzt das Bauchweh bei deinem Kind?",
+  "cta": "Folg mir, wenn du das Bauchweh am Schularbeitstag kennst."
+ },
+ "question": [
+  "Wo genau sitzt das Bauchweh",
+  "bei deinem Kind?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn du das Bauchweh",
+   "am Schularbeitstag kennst"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 930,
+     "w": 150,
+     "h": 150,
+     "pane": "#F8DDB0",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "sonne0",
+     "type": "icon",
+     "kind": "sun",
+     "x": 150,
+     "y": 905,
+     "size": 44,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bett0",
+     "type": "prop",
+     "kind": "bed",
+     "x": 820,
+     "w": 420,
+     "h": 190,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lukas0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#9DB8E0",
+     "pants": "#9DB8E0",
+     "pyjama": true,
+     "x": 330,
+     "look": "right",
+     "mood": "sad",
+     "hop": "Der Zettel steckt",
+     "moods": [
+      {
+       "at": "Lukas ist dreizehn",
+       "mood": "sad"
+      },
+      {
+       "at": "Mama Claudia misst",
+       "mood": "worried"
+      },
+      {
+       "at": "Das Bauchweh ist",
+       "mood": "neutral"
+      },
+      {
+       "at": "Prozent ausrechnen kann",
+       "mood": "smile"
+      },
+      {
+       "at": "Nur Aufgabe",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama setzt sich",
+       "mood": "worried"
+      },
+      {
+       "at": "Bei der Textaufgabe",
+       "mood": "sad"
+      },
+      {
+       "at": "Dann machst du",
+       "mood": "open"
+      },
+      {
+       "at": "Zuerst kommt alles",
+       "mood": "smile"
+      },
+      {
+       "at": "Das Bauchweh wird",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber um halb",
+       "mood": "smile"
+      },
+      {
+       "at": "Der Zettel steckt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Lukas ist dreizehn",
+       "kind": "shrug",
+       "dur": 1.0
+      },
+      {
+       "at": "Lukas zeigt auf",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Lukas überlegt",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Lukas schreibt sich",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "@-1.7",
+       "@-0.15"
+      ],
+      [
+       "Bei der Textaufgabe",
+       "end:anfangen soll"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E8C77A",
+     "pants": "#5E5A66",
+     "x": 760,
+     "look": "left",
+     "mood": "worried",
+     "moods": [
+      {
+       "at": "Mama setzt sich",
+       "mood": "open"
+      },
+      {
+       "at": "Lukas überlegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mama nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber um halb",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama Claudia misst",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Wo genau",
+       "kind": "point",
+       "dur": 1.0
+      },
+      {
+       "at": "Mama nickt",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "Aber um halb",
+       "kind": "wave",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Wo genau",
+       "Lukas zeigt auf-0.2"
+      ],
+      [
+       "Und wo genau",
+       "Lukas überlegt-0.2"
+      ],
+      [
+       "Dann machst du",
+       "end:als Letzte"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Das Bauchweh ist"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 330,
+     "y": 1340,
+     "size": 46,
+     "beat": true,
+     "bpm": 124,
+     "z": 3.8,
+     "in": "always",
+     "out": "Mama Claudia misst"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "lukas0",
+     "text": "Morgens Bauchweh – vielleicht bin ich ja *krank* und muss *nicht* *hin*.",
+     "x": 470,
+     "y": 985,
+     "maxW": 320,
+     "size": 34,
+     "in": "always",
+     "out": "Mama Claudia misst"
+    },
+    {
+     "id": "t_lukas",
+     "type": "tag",
+     "text": "Lukas, dreizehn, *3. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lukas ist dreizehn",
+     "out": "Und muss nicht"
+    },
+    {
+     "id": "t_zeit",
+     "type": "tag",
+     "text": "Donnerstag, *sieben Uhr früh*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Und muss nicht",
+     "out": "Mama Claudia misst"
+    },
+    {
+     "id": "t_fieber",
+     "type": "tag",
+     "text": "Fieber: *keins*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Mama Claudia misst",
+     "out": "Warum der Bauch"
+    },
+    {
+     "id": "t_warum",
+     "type": "tag",
+     "text": "Warum *ausgerechnet heute*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Warum der Bauch",
+     "out": "Das Bauchweh ist"
+    },
+    {
+     "id": "i_frage0",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1010,
+     "size": 80,
+     "in": "Warum der Bauch",
+     "out": "Das Bauchweh ist"
+    }
+   ]
+  },
+  {
+   "at": "Das Bauchweh ist",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_echt",
+     "type": "tag",
+     "text": "Das Bauchweh ist *echt*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das Bauchweh ist",
+     "out": "Aber es gehört"
+    },
+    {
+     "id": "t_schubl",
+     "type": "tag",
+     "text": "nicht der ganze Tag: *eine Schublade*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Aber es gehört",
+     "out": "Heute ist"
+    },
+    {
+     "id": "t_heute",
+     "type": "tag",
+     "text": "heute: *Mathe-Schularbeit*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Heute ist",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "a1",
+       "a2",
+       "a3",
+       "a4",
+       "a5"
+      ],
+      [
+       "k1",
+       "k2",
+       "k3"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Schularbeit",
+       "color": "idea",
+       "size": 46,
+       "in": "Ganz oben",
+       "states": [
+        {
+         "at": "Und genau dort",
+         "state": "heavy"
+        },
+        {
+         "at": "Das Bauchweh wird",
+         "state": "normal"
+        },
+        {
+         "at": "Aber um halb",
+         "state": "gold"
+        }
+       ]
+      },
+      "a1": {
+       "label": "1",
+       "sub": "Prozent",
+       "color": "baby",
+       "size": 40,
+       "in": "Darunter fünf",
+       "states": [
+        {
+         "at": "Prozent ausrechnen kann",
+         "state": "check"
+        },
+        {
+         "at": "Lukas schreibt sich",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "a2": {
+       "label": "2",
+       "sub": "Prozent",
+       "color": "baby",
+       "size": 40,
+       "in": "Darunter fünf+0.15",
+       "states": [
+        {
+         "at": "Prozent ausrechnen kann",
+         "state": "check"
+        },
+        {
+         "at": "Lukas schreibt sich",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "a3": {
+       "label": "3",
+       "sub": "Rabatt",
+       "color": "baby",
+       "size": 40,
+       "in": "Darunter fünf+0.3",
+       "states": [
+        {
+         "at": "Rabatt abziehen",
+         "state": "check"
+        },
+        {
+         "at": "Lukas schreibt sich",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "a4": {
+       "label": "4",
+       "sub": "Text",
+       "color": "kids",
+       "size": 40,
+       "in": "Darunter fünf+0.45",
+       "states": [
+        {
+         "at": "Nur Aufgabe",
+         "state": "glow"
+        },
+        {
+         "at": "Und genau dort",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Bei der Textaufgabe",
+         "state": "glow"
+        },
+        {
+         "at": "Dann machst du",
+         "state": "normal"
+        }
+       ]
+      },
+      "a5": {
+       "label": "5",
+       "sub": "Rabatt",
+       "color": "baby",
+       "size": 40,
+       "in": "Darunter fünf+0.6",
+       "states": [
+        {
+         "at": "Rabatt abziehen",
+         "state": "check"
+        },
+        {
+         "at": "Lukas schreibt sich",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "k1": {
+       "label": "Prozent ausrechnen",
+       "color": "baby",
+       "size": 30,
+       "in": "Prozent ausrechnen kann",
+       "states": [
+        {
+         "at": "Rabatt abziehen",
+         "state": "gold"
+        }
+       ]
+      },
+      "k2": {
+       "label": "Rabatt abziehen",
+       "color": "baby",
+       "size": 30,
+       "in": "Rabatt abziehen",
+       "states": [
+        {
+         "at": "Nur Aufgabe",
+         "state": "gold"
+        }
+       ]
+      },
+      "k3": {
+       "label": "Wo fang ich an?",
+       "emptyLabel": "Wo fang ich an?",
+       "color": "kids",
+       "size": 30,
+       "in": "Nur Aufgabe",
+       "states": [
+        {
+         "at": "Nur Aufgabe",
+         "state": "empty"
+        },
+        {
+         "at": "Da weiß ich",
+         "state": "empty+red"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter fünf"
+    },
+    {
+     "id": "t_fuenf",
+     "type": "tag",
+     "text": "darunter: *fünf Aufgaben*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter fünf",
+     "out": "Prozent ausrechnen kann"
+    },
+    {
+     "id": "t_kann",
+     "type": "tag",
+     "text": "Prozent, Rabatt: *kann er*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Prozent ausrechnen kann",
+     "out": "Nur Aufgabe"
+    },
+    {
+     "id": "t_text",
+     "type": "tag",
+     "text": "Aufgabe vier: *Textaufgabe*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nur Aufgabe",
+     "out": "Und genau dort"
+    },
+    {
+     "id": "t_wohnt",
+     "type": "tag",
+     "text": "Dort wohnt das *Bauchweh*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und genau dort",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_eine",
+     "type": "tag",
+     "text": "Mama ändert *eine Frage*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Mama setzt sich"
+    }
+   ]
+  },
+  {
+   "at": "Mama setzt sich",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_statt",
+     "type": "tag",
+     "text": "statt: *Was ist los?*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama setzt sich",
+     "out": "Wo genau"
+    },
+    {
+     "id": "b_m1",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Wo genau *tut’s* *weh*?",
+     "x": 760,
+     "y": 930,
+     "maxW": 300,
+     "size": 40,
+     "in": "Wo genau",
+     "out": "Lukas zeigt auf"
+    },
+    {
+     "id": "t_bauch",
+     "type": "tag",
+     "text": "Lukas zeigt: *Bauch*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Lukas zeigt auf",
+     "out": "Und wo genau"
+    },
+    {
+     "id": "b_m2",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Und wo genau in der *Schularbeit*?",
+     "x": 760,
+     "y": 930,
+     "maxW": 320,
+     "size": 36,
+     "in": "Und wo genau",
+     "out": "Lukas überlegt"
+    },
+    {
+     "id": "t_lange",
+     "type": "tag",
+     "text": "Lukas *überlegt lange*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Lukas überlegt",
+     "out": "Bei der Textaufgabe"
+    },
+    {
+     "id": "b_l1",
+     "type": "bubble",
+     "from": "lukas0",
+     "text": "Bei der *Textaufgabe*.",
+     "x": 470,
+     "y": 1000,
+     "maxW": 300,
+     "size": 40,
+     "in": "Bei der Textaufgabe",
+     "out": "Da weiß ich"
+    },
+    {
+     "id": "b_l2",
+     "type": "bubble",
+     "from": "lukas0",
+     "text": "Da weiß ich nie, *wo* *ich* *anfangen* soll.",
+     "x": 470,
+     "y": 990,
+     "maxW": 320,
+     "size": 34,
+     "in": "Da weiß ich",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "So. Jetzt der *wichtige* Teil.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Mama nickt"
+    }
+   ]
+  },
+  {
+   "at": "Mama nickt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b_m3",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Dann machst du die *Textaufgabe* *als* *Letzte*.",
+     "x": 760,
+     "y": 930,
+     "maxW": 320,
+     "size": 34,
+     "in": "Dann machst du",
+     "out": "Zuerst kommt alles"
+    },
+    {
+     "id": "t_zuerst",
+     "type": "tag",
+     "text": "zuerst: *alles, was er kann*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Zuerst kommt alles",
+     "out": "Lukas schreibt sich"
+    },
+    {
+     "id": "zettel",
+     "type": "card",
+     "x": 540,
+     "y": 960,
+     "lines": [
+      "1 · 2 · 3 · 5",
+      "*dann 4*"
+     ],
+     "size": 46,
+     "in": "Lukas schreibt sich",
+     "out": "Das Bauchweh wird"
+    },
+    {
+     "id": "t_kleiner",
+     "type": "tag",
+     "text": "Bauchweh: *kleiner*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das Bauchweh wird",
+     "out": "Ganz weg"
+    },
+    {
+     "id": "t_nichtweg",
+     "type": "tag",
+     "text": "ganz weg: *noch nicht*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz weg",
+     "out": "Aber um halb"
+    },
+    {
+     "id": "rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 560,
+     "in": "Aber um halb",
+     "out": "end"
+    },
+    {
+     "id": "t_bus",
+     "type": "tag",
+     "text": "halb acht: *an der Bushaltestelle*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber um halb",
+     "out": "Der Zettel steckt"
+    },
+    {
+     "id": "zettel2",
+     "type": "card",
+     "x": 180,
+     "y": 1110,
+     "lines": [
+      "1·2·3·5",
+      "*dann 4*"
+     ],
+     "size": 30,
+     "in": "Der Zettel steckt",
+     "out": "end"
+    },
+    {
+     "id": "t_federp",
+     "type": "tag",
+     "text": "Der Zettel steckt *im Federpennal*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Der Zettel steckt",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 270,
+     "y": 1040,
+     "size": 44,
+     "in": "Der Zettel steckt+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Mama Claudia misst",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Das Bauchweh ist",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Nur Aufgabe",
+   "x": 724,
+   "y": 680
+  },
+  {
+   "at": "Wo genau",
+   "x": 760,
+   "y": 930
+  },
+  {
+   "at": "Bei der Textaufgabe",
+   "x": 470,
+   "y": 1000
+  },
+  {
+   "at": "Dann machst du",
+   "x": 760,
+   "y": 930
+  },
+  {
+   "at": "Der Zettel steckt",
+   "x": 180,
+   "y": 1110
+  }
+ ]
+}

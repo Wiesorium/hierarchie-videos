@@ -2,6 +2,75 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-22",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 179",
+   "reihe": "Angst vor dem Testtag (Test, Schularbeit)",
+   "angst": "Angst vor dem Testtag (Test, Schularbeit)",
+   "zeile": 179,
+   "kind": "Lukas, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ga6pLWA9ITesxA8LgJvM",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-22-morgen-morgens-bauchweh-vielleicht-bin-ich-ja-krank",
+   "slug": "morgens-bauchweh-vielleicht-bin-ich-ja-krank",
+   "titel": "Morgens Bauchweh – vielleicht bin ich ja krank und muss nicht hin.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Morgens Bauchweh – vielleicht bin ich ja krank und muss nicht hin.",
+   "thema": "Lukas hat am Morgen der Mathe-Schularbeit Bauchweh, Fieber hat er keins. Schrank: oben „Schularbeit“, darunter fünf Aufgaben (Prozent, Rabatt, Aufgabe vier Textaufgabe), unten „Prozent ausrechnen“, „Rabatt abziehen“ (kann er) und „Wo fang ich an?“ (leer). Das Bauchweh gehört nicht zum ganzen Tag, nur zur Textaufgabe. Mama fragt zweimal „Wo genau?“; kleiner Schritt: die Textaufgabe als Letzte, Zettel 1·2·3·5, dann 4. Bauchweh kleiner, nicht weg; um halb acht an der Bushaltestelle.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn du das Bauchweh am Schularbeitstag kennst.",
+   "hooks": {
+    "a": "„Vielleicht bin ich ja krank.“"
+   },
+   "stimme": {
+    "flow_id": "ga6pLWA9ITesxA8LgJvM",
+    "hook_a": {
+     "session_id": "Bqob0gsktUg52shAqMzr",
+     "generation_id": "yA1CfLtvNrCPDqLpvY86"
+    },
+    "main": {
+     "session_id": "CBatZmwMB4LwAspomVeb",
+     "generation_id": "9jNg27YyIROT0YivoBwz"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 22.12.2026 (von Hand um 16:04 Wiener Zeit gestartet, erster Lauf des Tages), Videos 1–4 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 85.03
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-24 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/eyaHjvIMXN.mp4",
+    "antwort": [
+     {
+      "postId": "cmxyvjbw003lzqp074yhjfqvo",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxyvjbwi03m0qp07ce5hv072",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxyvjbx503m1qp07hj0bl6dh",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxyvjbxu03m2qp074jcfki7c",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-21",
    "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 189",
