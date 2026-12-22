@@ -698,7 +698,7 @@
   },
   {
    "angst": "Angst vor dem Testtag (Test, Schularbeit)",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Lukas, dreizehn, 3. Klasse Mittelschule; Mama Claudia (brauner Dutt, senfgelber Pulli), Papa Bernhard (kurze graue Haare, Brille, taubenblauer Pulli), kleine Schwester Marie (7); Mathelehrerin Frau Hofer (roter Pferdeschwanz, Brille, rostrote Strickjacke); Banknachbar Deniz (schwarze kurze Haare, hellblaues Shirt); Lina aus der Klasse (dunkler Pferdeschwanz, fliederfarbenes Shirt); Max aus der Klasse (dunkle kurze Haare, gelbes Shirt, macht vor Tests Witze); Lukas: braune Stachelhaare, tannengrünes Shirt, jeansblaue Hose, spielt Basketball im Verein (trifft von zehn Würfen sieben). Stoff: Mathe-Schularbeit Prozentrechnung am Donnerstag, dritte Stunde; Stolperstelle: Textaufgaben (Aufgabe vier: Basketballschuhe um achtzig Euro, fünfundzwanzig Prozent billiger). Orte: Lukas' Zimmer am Morgen (Bett, Fenster), Gang vor der Klassentür 3B, Klassenzimmer mit Tafel, Küche mit Frühstückstisch. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -764,10 +764,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Sie fragen schon beim Frühstück: „Na, bist du gut vorbereitet?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-22-abend-na-bist-du-gut-vorbereitet",
+     "titel": "Sie fragen schon beim Frühstück: „Na, bist du gut vorbereitet?“",
+     "online": "2027-01-05 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-22"
     }
    ],
    "zeile": 179,
