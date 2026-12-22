@@ -744,10 +744,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "Vorher: „Hast du gelernt? Ich kann eh alles.“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-22-abend-ich-kann-eh-alles",
+     "titel": "Hast du gelernt? Ich kann eh alles.",
+     "online": "2027-01-01 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-22"
     },
     {
      "winkel": "Zukunftslabel",

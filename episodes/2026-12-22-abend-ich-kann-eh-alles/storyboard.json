@@ -5,25 +5,25 @@
  "hero": "lukas0",
  "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 280, "y": 1200}},
  "hooks": {
-  "a": {"label": "Kinderzitat", "audio": "„Ich kann eh alles.“", "card": ["Gleich Schularbeit.", "*Sie: alles. Er: nichts?*"]}
+  "a": {"label": "Kinderzitat", "audio": "„Ich kann eh alles.“", "card": ["Gleich Schularbeit.", "*Er wird ganz klein.*"]}
  },
  "script": {
-  "lockin": "Lukas ist dreizehn, vor der Klassentür, gleich Mathe-Schularbeit. Lina fragt: „Hast du gelernt?“ Lukas hat drei Nachmittage geübt und sagt trotzdem nur: „Geht so.“",
-  "block1": "Neben „alles“ sieht jedes Wissen aus wie nichts. Denn „alles“ ist nur ein Schild ganz oben. Schau dir das als Schrank an. Bei Lina steht oben: alles. Was darunter liegt, sagt sie nicht. Bei Lukas steht oben: geht so. Darunter drei volle Schubladen. Prozent ausrechnen. Rabatt abziehen. Und Textaufgaben, halb.",
-  "rehook1": "Genau hier machen es die meisten falsch.",
-  "block2": "Lukas vergleicht seine Schubladen mit Linas Schild. Gegen ein Schild verliert jede Schublade. Also macht er seine eigene kleiner. „Geht so.“ Und mit jedem „Geht so“ glaubt er es selbst ein bisschen mehr.",
-  "rehook2": "Ich nenne das die Schubladen-Regel.",
-  "block3": "Wer gefragt wird, antwortet aus den Schubladen, nicht vom Schild. Deniz kommt dazu: „Und, hast du gelernt?“ Diesmal sagt Lukas: „Prozent kann ich. Rabatt kann ich. Textaufgaben halb.“ Deniz grinst: „Halb ist mehr als nichts.“ Lukas steht plötzlich ein Stück gerader. Gelernt hat er nicht mehr als vorher. Er sagt es nur so, wie es ist.",
-  "closing": "Was antwortet dein Kind auf „Hast du gelernt?“",
+  "lockin": "Lukas ist dreizehn, vor der Klassentür, gleich Mathe-Schularbeit. Lina fragt: „Hast du gelernt?“ Lukas hat drei Nachmittage geübt und sagt trotzdem nur: „Geht so.“ Vielleicht kennst du das: Dein Kind kann viel und klingt nach nichts. Das liegt an einem einzigen Wort.",
+  "block1": "Neben „alles“ sieht jedes Wissen aus wie nichts. Schau dir das als Schrank an. Bei Lina steht oben: alles. Was darunter liegt, sagt sie nicht. Bei Lukas steht oben: geht so. Darunter drei volle Schubladen. Prozent ausrechnen. Rabatt abziehen. Textaufgaben, halb.",
+  "rehook1": "Dafür gibt's einen Namen. Wenn du ihn kennst, hörst du's überall.",
+  "block2": "Schild gegen Schublade. Ein Schild sagt, wie groß etwas klingt. Eine Schublade sagt, was wirklich drin ist. Gegen ein Schild verliert jede Schublade. Also macht Lukas seine kleiner. Und mit jedem „Geht so“ glaubt er es selbst ein bisschen mehr.",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "Die Schubladen-Antwort. Frag dein Kind nicht: „Hast du gelernt?“ Frag: „Was kannst du schon sicher?“ Und lass es Schubladen aufzählen. Lukas probiert es bei Deniz: „Prozent kann ich. Rabatt kann ich. Textaufgaben halb.“ Klingt unspektakulär. Aber Lukas steht plötzlich ein Stück gerader.",
+  "closing": "Welche Schubladen zählt dein Kind auf?",
   "cta": "Steckt ihr gerade mitten in der Schularbeitszeit? Dann schreib mir „Gelernt“ als Nachricht."
  },
- "question": ["Was antwortet dein Kind", "auf „Hast du gelernt?“"],
+ "question": ["Welche Schubladen", "zählt dein Kind auf?"],
  "endcard": {"title": "Schreib mir", "pill": "„Gelernt“", "lines": ["wenn ihr gerade", "mitten drin steckt"], "button": "Nachricht"},
  "scenes": [
   {"at": "start", "chord": "Em", "elements": [
-   {"id": "fenster0", "type": "prop", "kind": "window", "x": 120, "y": 930, "w": 150, "h": 150, "keep": true, "out": "end"},
+   {"id": "fenster0", "type": "prop", "kind": "window", "x": 120, "y": 960, "w": 150, "h": 150, "keep": true, "out": "end"},
    {"id": "tuer0", "type": "prop", "kind": "door", "x": 950, "w": 180, "h": 380, "color": "#8FA6C9", "text": "3B", "size": 36, "keep": true, "out": "end"},
-   {"id": "lukas0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "brown", "skin": "light", "shirt": "#6FA58C", "pants": "#5B6F9A", "x": 280, "look": "right", "mood": "worried", "hop": "Lukas steht plötzlich",
+   {"id": "lukas0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "brown", "skin": "light", "shirt": "#6FA58C", "pants": "#5B6F9A", "x": 280, "look": "right", "mood": "worried", "hop": "Aber Lukas steht",
     "moods": [
      {"at": "Lukas ist dreizehn", "mood": "worried"},
      {"at": "Lukas hat drei", "mood": "neutral"},
@@ -31,50 +31,50 @@
      {"at": "Neben alles", "mood": "neutral"},
      {"at": "Bei Lukas steht", "mood": "worried"},
      {"at": "Gegen ein Schild", "mood": "sad"},
-     {"at": "Ich nenne das", "mood": "neutral"},
-     {"at": "Diesmal sagt Lukas", "mood": "open"},
-     {"at": "Halb ist mehr", "mood": "happy"},
-     {"at": "Lukas steht plötzlich", "mood": "grin"},
-     {"at": "Er sagt es nur", "mood": "smile"}
+     {"at": "Ich zeig dir", "mood": "neutral"},
+     {"at": "bei Deniz", "mood": "open"},
+     {"at": "Klingt unspektakulär", "mood": "smile"},
+     {"at": "Aber Lukas steht", "mood": "grin"}
     ],
     "gestures": [
      {"at": "und sagt trotzdem", "kind": "shrug", "dur": 1.4},
-     {"at": "Also macht er", "kind": "shrug", "dur": 1.2},
+     {"at": "Also macht Lukas", "kind": "shrug", "dur": 1.2},
      {"at": "Prozent kann ich", "kind": "raise", "dur": 1.4},
-     {"at": "Lukas steht plötzlich", "kind": "cheer", "dur": 1.2}
+     {"at": "Aber Lukas steht", "kind": "cheer", "dur": 1.2}
     ],
-    "talk": [["Geht so", "end:Geht so"], ["Prozent kann ich", "Deniz grinst-0.15"]],
+    "talk": [["Geht so", "end:Geht so"], ["Prozent kann ich", "Klingt unspektakulär-0.15"]],
     "keep": true, "out": "end"},
    {"id": "lina0", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "dark", "skin": "medium", "shirt": "#C9B6E4", "pants": "#5B6F9A", "x": 560, "look": "left", "mood": "grin",
     "moods": [
      {"at": "Neben alles", "mood": "smile"},
      {"at": "Was darunter liegt", "mood": "neutral"},
-     {"at": "Wer gefragt wird", "mood": "smile"}
+     {"at": "bei Deniz", "mood": "smile"}
     ],
     "gestures": [{"at": "Lina fragt", "kind": "shrug", "dur": 1.0}],
     "talk": [["@-1.6", "@-0.15"], ["Hast du gelernt", "end:Hast du gelernt"]],
     "keep": true, "out": "end"},
    {"id": "deniz0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "black", "skin": "tan", "shirt": "#9DB8E0", "pants": "#5E5A66", "x": 1200, "look": "left", "mood": "open",
-    "moves": [{"at": "Deniz kommt dazu", "x": 800, "dur": 1.2}],
-    "moods": [{"at": "Halb ist mehr", "mood": "grin"}],
-    "gestures": [{"at": "Halb ist mehr", "kind": "point", "dur": 1.2}],
-    "talk": [["Und hast du", "Diesmal sagt Lukas-0.2"], ["Halb ist mehr", "Lukas steht plötzlich-0.2"]],
+    "moves": [{"at": "Lukas probiert es", "x": 800, "dur": 1.0}],
+    "moods": [{"at": "Klingt unspektakulär", "mood": "smile"}, {"at": "Aber Lukas steht", "mood": "grin"}],
+    "gestures": [{"at": "Aber Lukas steht", "kind": "clap", "dur": 1.2}],
     "in": "always", "keep": true, "out": "end"},
    {"id": "wolke0", "type": "icon", "kind": "rain", "x": 170, "y": 1060, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Neben alles"},
-   {"id": "herz0", "type": "icon", "kind": "heart", "x": 280, "y": 1340, "size": 44, "beat": true, "bpm": 124, "z": 3.8, "in": "always", "out": "Neben alles"},
+   {"id": "herz0", "type": "icon", "kind": "heart", "x": 280, "y": 1340, "size": 44, "beat": true, "bpm": 124, "z": 3.8, "in": "always", "out": "Vielleicht kennst du"},
    {"id": "b_hook", "type": "bubble", "from": "lina0", "text": "Hast du gelernt? Ich kann *eh* *alles*.", "x": 470, "y": 960, "maxW": 320, "size": 38, "in": "always", "out": "Lukas hat drei"},
    {"id": "t_lukas", "type": "tag", "text": "Lukas, dreizehn, *gleich Schularbeit*", "x": 540, "y": 520, "color": "plum", "in": "Lukas ist dreizehn", "out": "Lukas hat drei"},
    {"id": "t_geuebt", "type": "tag", "text": "drei Nachmittage *geübt*", "x": 540, "y": 520, "color": "plum", "in": "Lukas hat drei", "out": "und sagt trotzdem"},
-   {"id": "t_trotzdem", "type": "tag", "text": "und sagt trotzdem: *„Geht so.“*", "x": 540, "y": 520, "color": "rose", "in": "und sagt trotzdem", "out": "Neben alles"},
-   {"id": "b_l0", "type": "bubble", "from": "lukas0", "text": "Geht *so*.", "x": 400, "y": 1010, "maxW": 260, "size": 42, "in": "Geht so", "out": "Neben alles"}
+   {"id": "t_trotzdem", "type": "tag", "text": "und sagt trotzdem: *„Geht so.“*", "x": 540, "y": 520, "color": "rose", "in": "und sagt trotzdem", "out": "Vielleicht kennst du"},
+   {"id": "b_l0", "type": "bubble", "from": "lukas0", "text": "Geht *so*.", "x": 400, "y": 1010, "maxW": 260, "size": 42, "in": "Geht so", "out": "Das liegt an"},
+   {"id": "t_kennst", "type": "tag", "text": "kann viel – *klingt nach nichts*", "x": 540, "y": 520, "color": "plum", "in": "Vielleicht kennst du", "out": "Das liegt an"},
+   {"id": "t_wort", "type": "tag", "text": "Das liegt an *einem einzigen Wort*.", "x": 540, "y": 520, "color": "rose", "in": "Das liegt an", "out": "Neben alles"},
+   {"id": "i_frage0", "type": "icon", "kind": "question", "x": 400, "y": 1010, "size": 74, "in": "Das liegt an", "out": "Neben alles"}
   ]},
   {"at": "Neben alles", "chord": "G", "elements": [
-   {"id": "t_neben", "type": "tag", "text": "Neben „alles“ wirkt jedes Wissen *wie nichts*.", "x": 540, "y": 940, "color": "rose", "in": "Neben alles", "out": "Denn alles ist"},
-   {"id": "t_schild", "type": "tag", "text": "„alles“ ist nur *ein Schild* ganz oben", "x": 540, "y": 940, "color": "plum", "in": "Denn alles ist", "out": "Schau dir das"},
+   {"id": "t_neben", "type": "tag", "text": "Neben „alles“ wirkt jedes Wissen *wie nichts*.", "x": 540, "y": 940, "color": "rose", "in": "Neben alles", "out": "Schau dir das"},
    {"id": "s_lina", "type": "cabinet", "x": 285, "y": 470, "w": 450, "rowH": 72, "legs": 0, "ground": 884,
     "rows": [["lo"], ["l1"], ["l2"], ["l3"]],
     "drawers": {
-     "lo": {"label": "Lina: alles", "color": "idea", "size": 40, "in": "Bei Lina steht"},
+     "lo": {"label": "Lina: alles", "color": "idea", "size": 40, "in": "Bei Lina steht", "states": [{"at": "Ein Schild sagt", "state": "glow"}, {"at": "Eine Schublade sagt", "state": "normal"}]},
      "l1": {"label": "?", "emptyLabel": "?", "color": "paper", "in": "Was darunter liegt", "states": [{"at": "Was darunter liegt", "state": "empty"}]},
      "l2": {"label": "?", "emptyLabel": "?", "color": "paper", "in": "Was darunter liegt+0.2", "states": [{"at": "Was darunter liegt", "state": "empty"}]},
      "l3": {"label": "?", "emptyLabel": "?", "color": "paper", "in": "Was darunter liegt+0.4", "states": [{"at": "Was darunter liegt", "state": "empty"}]}
@@ -83,41 +83,44 @@
    {"id": "s_lukas", "type": "cabinet", "x": 795, "y": 470, "w": 450, "rowH": 72, "legs": 0, "ground": 884,
     "rows": [["ko"], ["kp"], ["kr"], ["kt"]],
     "drawers": {
-     "ko": {"label": "Lukas: geht so", "color": "kids", "size": 40, "in": "Bei Lukas steht", "states": [{"at": "Also macht er", "state": "heavy"}, {"at": "Und mit jedem", "state": "heavy+red"}, {"at": "Diesmal sagt Lukas", "state": "normal"}, {"at": "Lukas steht plötzlich", "state": "gold"}]},
-     "kp": {"label": "Prozent ausrechnen", "color": "baby", "size": 30, "in": "Prozent ausrechnen", "states": [{"at": "Rabatt abziehen", "state": "gold"}, {"at": "Also macht er", "state": "dim"}, {"at": "Prozent kann ich", "state": "gold+check"}]},
-     "kr": {"label": "Rabatt abziehen", "color": "baby", "size": 30, "in": "Rabatt abziehen", "states": [{"at": "Und Textaufgaben", "state": "gold"}, {"at": "Also macht er", "state": "dim"}, {"at": "Rabatt kann ich", "state": "gold+check"}]},
-     "kt": {"label": "Textaufgaben: halb", "color": "fresh", "size": 30, "in": "Und Textaufgaben", "states": [{"at": "Also macht er", "state": "dim"}, {"at": "Textaufgaben halb#2", "state": "glow"}, {"at": "Halb ist mehr", "state": "gold+check"}]}
+     "ko": {"label": "Lukas: geht so", "color": "kids", "size": 40, "in": "Bei Lukas steht", "states": [{"at": "Also macht Lukas", "state": "heavy"}, {"at": "Und mit jedem", "state": "heavy+red"}, {"at": "Die Schubladen-Antwort", "state": "normal"}, {"at": "Aber Lukas steht", "state": "gold"}]},
+     "kp": {"label": "Prozent ausrechnen", "color": "baby", "size": 30, "in": "Prozent ausrechnen", "states": [{"at": "Rabatt abziehen", "state": "gold"}, {"at": "Eine Schublade sagt", "state": "glow"}, {"at": "Also macht Lukas", "state": "dim"}, {"at": "Prozent kann ich", "state": "gold+check"}]},
+     "kr": {"label": "Rabatt abziehen", "color": "baby", "size": 30, "in": "Rabatt abziehen", "states": [{"at": "Textaufgaben", "state": "gold"}, {"at": "Eine Schublade sagt", "state": "glow"}, {"at": "Also macht Lukas", "state": "dim"}, {"at": "Rabatt kann ich", "state": "gold+check"}]},
+     "kt": {"label": "Textaufgaben: halb", "color": "fresh", "size": 30, "in": "Textaufgaben", "states": [{"at": "Eine Schublade sagt", "state": "glow"}, {"at": "Also macht Lukas", "state": "dim"}, {"at": "Textaufgaben halb#2", "state": "gold+check"}]}
     },
     "in": "Schau dir das", "keep": true, "out": "end"},
    {"id": "t_schrank", "type": "tag", "text": "Schau dir das als *Schrank* an.", "x": 540, "y": 940, "color": "plum", "in": "Schau dir das", "out": "Was darunter liegt"},
    {"id": "t_linanicht", "type": "tag", "text": "was darunter liegt: *sagt sie nicht*", "x": 540, "y": 940, "color": "plum", "in": "Was darunter liegt", "out": "Bei Lukas steht"},
-   {"id": "t_voll", "type": "tag", "text": "darunter: *drei volle Schubladen*", "x": 540, "y": 940, "color": "rose", "in": "Darunter drei volle", "out": "Genau hier machen"}
+   {"id": "t_voll", "type": "tag", "text": "darunter: *drei volle Schubladen*", "x": 540, "y": 940, "color": "rose", "in": "Darunter drei volle", "out": "einen Namen"}
   ]},
-  {"at": "Genau hier machen", "chord": "Bm", "elements": [
-   {"id": "st_falsch", "type": "stamp", "text": "die meisten falsch", "x": 540, "y": 940, "rot": -0.06, "size": 56, "in": "Genau hier machen", "out": "Lukas vergleicht"}
+  {"at": "einen Namen", "chord": "Bm", "elements": [
+   {"id": "st_name", "type": "stamp", "text": "einen Namen", "x": 540, "y": 940, "rot": -0.06, "size": 58, "in": "einen Namen", "out": "Wenn du ihn"},
+   {"id": "t_ueberall", "type": "tag", "text": "Wenn du ihn kennst, *hörst du’s überall*.", "x": 540, "y": 940, "color": "rose", "in": "Wenn du ihn", "out": "Schild gegen Schublade"}
   ]},
-  {"at": "Lukas vergleicht", "chord": "Bm", "elements": [
-   {"id": "pf_vgl", "type": "link", "from": "kp", "to": "lo", "style": "red", "bend": 0.25, "in": "Lukas vergleicht", "out": "Wer gefragt wird"},
-   {"id": "t_vgl", "type": "tag", "text": "seine Schubladen gegen *Linas Schild*", "x": 540, "y": 940, "color": "plum", "in": "Lukas vergleicht", "out": "Gegen ein Schild"},
-   {"id": "t_verliert", "type": "tag", "text": "Gegen ein Schild *verliert jede Schublade*.", "x": 540, "y": 940, "color": "rose", "in": "Gegen ein Schild", "out": "Also macht er"},
-   {"id": "i_kreuz", "type": "icon", "kind": "cross", "x": 540, "y": 560, "size": 70, "in": "Gegen ein Schild", "out": "Wer gefragt wird"},
-   {"id": "t_kleiner", "type": "tag", "text": "Also macht er sich *kleiner*.", "x": 540, "y": 940, "color": "plum", "in": "Also macht er", "out": "Und mit jedem"},
-   {"id": "b_l1", "type": "bubble", "from": "lukas0", "text": "Geht *so*.", "x": 400, "y": 1010, "maxW": 260, "size": 42, "in": "Geht so", "out": "Und mit jedem"},
-   {"id": "t_glaubt", "type": "tag", "text": "mit jedem „Geht so“: *glaubt er’s mehr*", "x": 540, "y": 940, "color": "rose", "in": "Und mit jedem", "out": "Ich nenne das"}
+  {"at": "Schild gegen Schublade", "chord": "Bm", "elements": [
+   {"id": "k_name", "type": "card", "x": 540, "y": 960, "lines": ["Schild *gegen* Schublade"], "size": 52, "in": "Schild gegen Schublade", "out": "Ein Schild sagt"},
+   {"id": "t_klingt", "type": "tag", "text": "Schild: wie groß es *klingt*", "x": 540, "y": 940, "color": "plum", "in": "Ein Schild sagt", "out": "Eine Schublade sagt"},
+   {"id": "t_drin", "type": "tag", "text": "Schublade: was *wirklich drin* ist", "x": 540, "y": 940, "color": "plum", "in": "Eine Schublade sagt", "out": "Gegen ein Schild"},
+   {"id": "pf_vgl", "type": "link", "from": "kp", "to": "lo", "style": "red", "bend": 0.25, "in": "Gegen ein Schild", "out": "Ich zeig dir"},
+   {"id": "i_kreuz", "type": "icon", "kind": "cross", "x": 540, "y": 560, "size": 70, "in": "Gegen ein Schild+0.4", "out": "Ich zeig dir"},
+   {"id": "t_verliert", "type": "tag", "text": "Gegen ein Schild *verliert jede Schublade*.", "x": 540, "y": 940, "color": "rose", "in": "Gegen ein Schild", "out": "Also macht Lukas"},
+   {"id": "t_kleiner", "type": "tag", "text": "Also macht Lukas *seine kleiner*.", "x": 540, "y": 940, "color": "plum", "in": "Also macht Lukas", "out": "Und mit jedem"},
+   {"id": "b_l1", "type": "bubble", "from": "lukas0", "text": "Geht *so*.", "x": 400, "y": 1010, "maxW": 260, "size": 42, "in": "Also macht Lukas+0.6", "out": "Ich zeig dir"},
+   {"id": "t_glaubt", "type": "tag", "text": "mit jedem „Geht so“: *glaubt er’s mehr*", "x": 540, "y": 940, "color": "rose", "in": "Und mit jedem", "out": "Ich zeig dir"}
   ]},
-  {"at": "Ich nenne das", "chord": "A", "elements": [
-   {"id": "t_regel", "type": "tag", "text": "Ich nenne das die *Schubladen-Regel*.", "x": 540, "y": 940, "color": "rose", "in": "Ich nenne das", "out": "Wer gefragt wird"}
+  {"at": "Ich zeig dir", "chord": "A", "elements": [
+   {"id": "t_konkret", "type": "tag", "text": "Ich zeig dir, wie das *konkret* aussieht.", "x": 540, "y": 940, "color": "rose", "in": "Ich zeig dir", "out": "Die Schubladen-Antwort"}
   ]},
-  {"at": "Wer gefragt wird", "chord": "D", "elements": [
-   {"id": "k_regel", "type": "card", "x": 540, "y": 960, "lines": ["Schubladen-Regel:", "*aus den Schubladen antworten*"], "size": 40, "in": "Wer gefragt wird", "out": "Deniz kommt dazu"},
-   {"id": "b_d1", "type": "bubble", "from": "deniz0", "text": "Und, hast du *gelernt*?", "x": 700, "y": 960, "maxW": 300, "size": 40, "in": "Und hast du", "out": "Diesmal sagt Lukas"},
-   {"id": "t_diesmal", "type": "tag", "text": "Diesmal: *aus den Schubladen*", "x": 540, "y": 940, "color": "plum", "in": "Diesmal sagt Lukas", "out": "Prozent kann ich"},
-   {"id": "b_l2", "type": "bubble", "from": "lukas0", "text": "Prozent kann ich. Rabatt kann ich. Textaufgaben *halb*.", "x": 430, "y": 980, "maxW": 330, "size": 34, "in": "Prozent kann ich", "out": "Deniz grinst"},
-   {"id": "b_d2", "type": "bubble", "from": "deniz0", "text": "Halb ist mehr als *nichts*.", "x": 700, "y": 960, "maxW": 300, "size": 40, "in": "Halb ist mehr", "out": "Lukas steht plötzlich"},
-   {"id": "t_gerader", "type": "tag", "text": "Lukas steht *ein Stück gerader*.", "x": 540, "y": 940, "color": "rose", "in": "Lukas steht plötzlich", "out": "Gelernt hat er"},
-   {"id": "t_nichtmehr", "type": "tag", "text": "nicht mehr gelernt als vorher", "x": 540, "y": 940, "color": "plum", "in": "Gelernt hat er", "out": "Er sagt es nur"},
-   {"id": "t_wieesist", "type": "tag", "text": "nur gesagt, *wie es ist*", "x": 540, "y": 940, "color": "rose", "in": "Er sagt es nur", "out": "end"},
-   {"id": "stern1", "type": "icon", "kind": "star", "x": 280, "y": 1040, "size": 46, "in": "Lukas steht plötzlich+0.3", "out": "end"}
+  {"at": "Die Schubladen-Antwort", "chord": "D", "elements": [
+   {"id": "k_antwort", "type": "card", "x": 540, "y": 960, "lines": ["Die *Schubladen-Antwort*"], "size": 52, "in": "Die Schubladen-Antwort", "out": "Frag dein Kind"},
+   {"id": "t_statt", "type": "tag", "text": "statt: *„Hast du gelernt?“*", "x": 540, "y": 940, "color": "plum", "in": "Frag dein Kind", "out": "Was kannst du"},
+   {"id": "k_frage", "type": "card", "x": 540, "y": 960, "lines": ["Was kannst du", "*schon sicher?*"], "size": 50, "in": "Was kannst du", "out": "Und lass es"},
+   {"id": "t_aufzaehlen", "type": "tag", "text": "und *Schubladen aufzählen* lassen", "x": 540, "y": 940, "color": "rose", "in": "Und lass es", "out": "Lukas probiert es"},
+   {"id": "t_deniz", "type": "tag", "text": "Lukas probiert es *bei Deniz*.", "x": 540, "y": 940, "color": "plum", "in": "Lukas probiert es", "out": "Prozent kann ich"},
+   {"id": "b_l2", "type": "bubble", "from": "lukas0", "text": "Prozent kann ich. Rabatt kann ich. Textaufgaben *halb*.", "x": 430, "y": 980, "maxW": 330, "size": 34, "in": "Prozent kann ich", "out": "Klingt unspektakulär"},
+   {"id": "t_unspekt", "type": "tag", "text": "Klingt *unspektakulär*.", "x": 540, "y": 940, "color": "plum", "in": "Klingt unspektakulär", "out": "Aber Lukas steht"},
+   {"id": "t_gerader", "type": "tag", "text": "Lukas steht *ein Stück gerader*.", "x": 540, "y": 940, "color": "rose", "in": "Aber Lukas steht", "out": "end"},
+   {"id": "stern1", "type": "icon", "kind": "star", "x": 280, "y": 1040, "size": 46, "in": "Aber Lukas steht+0.3", "out": "end"}
   ]}
  ],
  "hits": [
@@ -126,8 +129,8 @@
   {"at": "Bei Lina steht", "x": 285, "y": 530},
   {"at": "Bei Lukas steht", "x": 795, "y": 530},
   {"at": "Gegen ein Schild", "x": 540, "y": 560},
-  {"at": "Ich nenne das", "x": 540, "y": 940},
+  {"at": "Die Schubladen-Antwort", "x": 540, "y": 960},
   {"at": "Prozent kann ich", "x": 795, "y": 620},
-  {"at": "Lukas steht plötzlich", "x": 280, "y": 1040}
+  {"at": "Aber Lukas steht", "x": 280, "y": 1040}
  ]
 }

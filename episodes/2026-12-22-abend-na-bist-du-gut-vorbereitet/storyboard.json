@@ -26,25 +26,25 @@
   }
  },
  "script": {
-  "lockin": "Lukas ist dreizehn. „Sie fragen schon beim Frühstück“, denkt er und schiebt das Brot weg. Dabei wollen Mama und Papa ihm nur Mut machen.",
-  "block1": "Lukas hört nicht „vorbereitet“. Er hört: „Wirst du uns enttäuschen?“ Schau dir das als Knoten an. Ganz oben: Schularbeit heute. Darunter drei Knoten. Die Vorbereitung: drei Nachmittage, fertig. Das Ergebnis: weiß noch keiner. Und: Was sagen Mama und Papa am Abend? Genau dort wohnt die Angst.",
+  "lockin": "Lukas ist dreizehn. „Sie fragen schon beim Frühstück“, denkt er und schiebt das Brot weg. Dabei wollen Mama und Papa ihm nur Mut machen. Vielleicht hast du den Satz auch schon gesagt. Er ist lieb gemeint.",
+  "block1": "Aber Lukas hört nicht „vorbereitet“. Er hört: „Wirst du uns enttäuschen?“ Schau dir das als Knoten an. Ganz oben: Schularbeit heute. Darunter drei Knoten. Die Vorbereitung: drei Nachmittage, fertig. Das Ergebnis: weiß noch keiner. Und: Was sagen Mama und Papa am Abend? Genau dort wohnt die Angst. Und genau dort kannst du helfen.",
   "rehook1": "Es gibt zwei Arten von Sätzen vor einem Test.",
-  "block2": "Die einen fragen nach dem, was noch keiner weiß. Das drückt. Die anderen sagen, was schon feststeht. Das trägt. „Bist du gut vorbereitet?“ ist die erste Art. Darum sagt Lukas „Ja“ und isst nichts mehr.",
-  "rehook2": "Und jetzt wird's spannend.",
-  "block3": "Papa sieht das Brot. Er sagt: „Wir haben gesehen, wie du geübt hast. Und am Abend gibt's Palatschinken. Egal, wie's ausgeht.“ Der dritte Knoten wird golden. Lukas beißt ins Brot. Nervös ist er trotzdem. Aber heute geht es nur noch um Mathe.",
-  "closing": "Was darf dein Kind vor einem Test schon sicher wissen?",
-  "cta": "Probier's vor dem nächsten Test aus: Statt einer Frage sag einen Satz, der schon feststeht. Folg mir für mehr solche Sätze."
+  "block2": "Fragesätze fragen, was noch keiner weiß. Die drücken. Feststeh-Sätze sagen, was schon sicher ist. Die tragen. Ein Feststeh-Satz ist wie ein Geländer. Gehen muss Lukas selbst. Aber er weiß, wo er sich festhalten kann.",
+  "rehook2": "Und das dauert zehn Sekunden.",
+  "block3": "Papa sieht das Brot. Er sagt: „Wir haben gesehen, wie du geübt hast. Am Abend gibt's Palatschinken. Egal, wie's ausgeht.“ Der dritte Knoten wird golden. Lukas beißt ins Brot. Nervös ist er trotzdem. Aber heute geht es nur noch um Mathe.",
+  "closing": "Welcher Satz steht bei euch vor dem nächsten Test schon fest?",
+  "cta": "Probier's vor dem nächsten Test: statt einer Frage ein Feststeh-Satz. Folg mir für mehr solche Sätze."
  },
  "question": [
-  "Was darf dein Kind vor einem Test",
-  "schon sicher wissen?"
+  "Welcher Satz steht bei euch vor",
+  "dem nächsten Test schon fest?"
  ],
  "endcard": {
   "title": "Probier’s vor dem Test",
   "pill": "ein Satz für Eltern",
   "lines": [
    "Statt einer Frage:",
-   "was schon feststeht"
+   "ein Feststeh-Satz"
   ],
   "button": "Folgen"
  },
@@ -58,7 +58,7 @@
      "type": "prop",
      "kind": "window",
      "x": 120,
-     "y": 930,
+     "y": 960,
      "w": 150,
      "h": 150,
      "pane": "#F8DDB0",
@@ -70,7 +70,7 @@
      "type": "icon",
      "kind": "sun",
      "x": 150,
-     "y": 905,
+     "y": 935,
      "size": 44,
      "keep": true,
      "out": "end"
@@ -193,19 +193,23 @@
        "mood": "scared"
       },
       {
-       "at": "Es gibt zwei",
+       "at": "Und genau dort kannst",
        "mood": "neutral"
       },
       {
-       "at": "Darum sagt Lukas",
-       "mood": "sad"
+       "at": "Die drücken",
+       "mood": "worried"
+      },
+      {
+       "at": "Die tragen",
+       "mood": "neutral"
       },
       {
        "at": "Papa sieht das",
        "mood": "neutral"
       },
       {
-       "at": "Und am Abend",
+       "at": "Am Abend gibts",
        "mood": "open"
       },
       {
@@ -232,21 +236,10 @@
        "dur": 1.0
       },
       {
-       "at": "Darum sagt Lukas",
-       "kind": "shrug",
-       "dur": 1.2
-      },
-      {
        "at": "Aber heute geht",
        "kind": "cheer",
        "dur": 1.2
       }
-     ],
-     "talk": [
-      [
-       "Ja",
-       "end:Ja"
-      ]
      ],
      "keep": true,
      "out": "end"
@@ -309,7 +302,7 @@
        "mood": "open"
       },
       {
-       "at": "Und am Abend",
+       "at": "Am Abend gibts",
        "mood": "happy"
       },
       {
@@ -324,7 +317,7 @@
        "dur": 1.0
       },
       {
-       "at": "Und am Abend",
+       "at": "Am Abend gibts",
        "kind": "raise",
        "dur": 1.2
       }
@@ -351,7 +344,7 @@
      "size": 74,
      "color": "#B7B3C8",
      "in": "always",
-     "out": "Lukas hört nicht"
+     "out": "Aber Lukas hört"
     },
     {
      "id": "herz0",
@@ -406,7 +399,7 @@
      "y": 520,
      "color": "plum",
      "in": "Dabei wollen",
-     "out": "Lukas hört nicht"
+     "out": "Vielleicht hast du"
     },
     {
      "id": "i_herz1",
@@ -416,12 +409,32 @@
      "y": 1000,
      "size": 40,
      "in": "Dabei wollen+0.3",
-     "out": "Lukas hört nicht"
+     "out": "Aber Lukas hört"
+    },
+    {
+     "id": "t_du",
+     "type": "tag",
+     "text": "Vielleicht hast du ihn *auch schon gesagt*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Vielleicht hast du",
+     "out": "Er ist lieb"
+    },
+    {
+     "id": "t_lieb",
+     "type": "tag",
+     "text": "Er ist *lieb gemeint*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Er ist lieb",
+     "out": "Aber Lukas hört"
     }
    ]
   },
   {
-   "at": "Lukas hört nicht",
+   "at": "Aber Lukas hört",
    "chord": "Bm",
    "elements": [
     {
@@ -431,7 +444,7 @@
      "x": 540,
      "y": 940,
      "color": "plum",
-     "in": "Lukas hört nicht",
+     "in": "Aber Lukas hört",
      "out": "Er hört Wirst"
     },
     {
@@ -476,7 +489,7 @@
           "state": "check"
          },
          {
-          "at": "Das trägt",
+          "at": "Die tragen",
           "state": "gold+check"
          }
         ]
@@ -508,15 +521,15 @@
           "state": "heavy+red"
          },
          {
-          "at": "Das drückt",
-          "state": "shake"
+          "at": "Und genau dort kannst",
+          "state": "glow"
          },
          {
-          "at": "Darum sagt Lukas",
+          "at": "Die drücken",
           "state": "heavy+red"
          },
          {
-          "at": "Der dritte Knoten",
+          "at": "Egal",
           "state": "gold"
          },
          {
@@ -579,6 +592,16 @@
      "y": 940,
      "color": "rose",
      "in": "Genau dort wohnt",
+     "out": "Und genau dort kannst"
+    },
+    {
+     "id": "t_helfen",
+     "type": "tag",
+     "text": "Und genau dort *kannst du helfen*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und genau dort kannst",
      "out": "Es gibt zwei"
     }
    ]
@@ -596,88 +619,86 @@
      "rot": -0.06,
      "size": 52,
      "in": "Es gibt zwei",
-     "out": "Die einen fragen"
+     "out": "Fragesätze fragen"
     }
    ]
   },
   {
-   "at": "Die einen fragen",
+   "at": "Fragesätze fragen",
    "chord": "Em",
    "elements": [
     {
      "id": "k_frage",
      "type": "card",
      "x": 330,
-     "y": 920,
+     "y": 890,
      "lines": [
-      "fragt, was noch",
-      "keiner weiß:",
-      "*drückt*"
+      "Fragesätze:",
+      "fragen, was keiner weiß",
+      "*drücken*"
      ],
-     "size": 36,
-     "in": "Die einen fragen",
-     "out": "Bist du gut"
+     "size": 38,
+     "in": "Fragesätze fragen",
+     "out": "wie ein Geländer"
     },
     {
      "id": "k_satz",
      "type": "card",
-     "x": 790,
-     "y": 920,
+     "x": 780,
+     "y": 890,
      "lines": [
-      "sagt, was schon",
-      "feststeht:",
-      "~trägt~"
+      "Feststeh-Sätze:",
+      "sagen, was sicher ist",
+      "~tragen~"
      ],
-     "size": 36,
-     "in": "Die anderen sagen",
-     "out": "Bist du gut"
+     "size": 38,
+     "in": "sagen was schon",
+     "out": "wie ein Geländer"
     },
     {
-     "id": "t_erste",
+     "id": "t_gelaender",
      "type": "tag",
-     "text": "*„Bist du gut vorbereitet?“* – die erste Art",
-     "x": 540,
-     "y": 940,
-     "color": "plum",
-     "in": "Bist du gut",
-     "out": "Darum sagt Lukas"
-    },
-    {
-     "id": "b_ja",
-     "type": "bubble",
-     "from": "lukas0",
-     "text": "*Ja*.",
-     "x": 420,
-     "y": 1020,
-     "maxW": 200,
-     "size": 44,
-     "in": "Darum sagt Lukas",
-     "out": "Und jetzt"
-    },
-    {
-     "id": "t_isst",
-     "type": "tag",
-     "text": "und *isst nichts mehr*",
+     "text": "Ein Feststeh-Satz ist wie *ein Geländer*.",
      "x": 540,
      "y": 940,
      "color": "rose",
-     "in": "und isst nichts",
-     "out": "Und jetzt"
+     "in": "wie ein Geländer",
+     "out": "Gehen muss Lukas"
+    },
+    {
+     "id": "t_gehen",
+     "type": "tag",
+     "text": "Gehen muss er *selbst*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Gehen muss Lukas",
+     "out": "Aber er weiß"
+    },
+    {
+     "id": "t_halt",
+     "type": "tag",
+     "text": "Aber er weiß, *wo er sich festhält*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber er weiß",
+     "out": "Und das dauert"
     }
    ]
   },
   {
-   "at": "Und jetzt",
+   "at": "Und das dauert",
    "chord": "A",
    "elements": [
     {
-     "id": "t_spannend",
+     "id": "t_sekunden",
      "type": "tag",
-     "text": "Und jetzt wird’s *spannend*.",
+     "text": "Das dauert *zehn Sekunden*.",
      "x": 540,
      "y": 940,
      "color": "rose",
-     "in": "Und jetzt",
+     "in": "Und das dauert",
      "out": "Papa sieht das"
     }
    ]
@@ -706,18 +727,18 @@
      "maxW": 320,
      "size": 36,
      "in": "Wir haben gesehen",
-     "out": "Und am Abend"
+     "out": "Am Abend gibts"
     },
     {
      "id": "b_p2",
      "type": "bubble",
      "from": "papa0",
-     "text": "Und am Abend gibt’s *Palatschinken*. Egal, wie’s ausgeht.",
+     "text": "Am Abend gibt’s *Palatschinken*. Egal, wie’s ausgeht.",
      "x": 700,
      "y": 950,
      "maxW": 340,
      "size": 34,
-     "in": "Und am Abend",
+     "in": "Am Abend gibts",
      "out": "Der dritte Knoten"
     },
     {
@@ -795,14 +816,14 @@
    "y": 730
   },
   {
-   "at": "Das drückt",
-   "x": 290,
-   "y": 920
+   "at": "Die drücken",
+   "x": 320,
+   "y": 910
   },
   {
-   "at": "Das trägt",
-   "x": 790,
-   "y": 920
+   "at": "Die tragen",
+   "x": 780,
+   "y": 910
   },
   {
    "at": "Palatschinken",
