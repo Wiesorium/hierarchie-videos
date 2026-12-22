@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/ga6pLWA9ITesxA8LgJvM",
    "status": "fertig",
+   "ordner": "episodes/2026-12-22-morgen-max-ist-vor-dem-test-ganz-entspannt",
+   "slug": "max-ist-vor-dem-test-ganz-entspannt",
+   "titel": "Max ist vor dem Test ganz entspannt und scherzt noch.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max ist vor dem Test ganz entspannt und scherzt noch.",
+   "thema": "Im Gang vor der Mathe-Schularbeit macht Max Witze, Lukas knickt sein Heft; Max’ Bein wippt. Zwei Bäume: oben, was man sieht (Witze / Heft geknickt), unten, was man spürt (Aufregung / bei Max „?“). Lukas vergleicht sein Innen mit Max’ Außen. Max flüstert: „Wenn ich nervös bin, red ich nur Blödsinn.“ – unten bei beiden Aufregung, goldener Faden. Der schiefe Vergleich; kleiner Schritt: unten mit unten vergleichen („Ich hab Bauchweh.“ – „Dann sind wir schon zwei.“).",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: Vor der Tür fragen sich alle gegenseitig ab. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Vor dem Test ganz entspannt.“"
+   },
+   "stimme": {
+    "flow_id": "ga6pLWA9ITesxA8LgJvM",
+    "hook_a": {
+     "session_id": "ppeJbrsdr5vQOqPtqaUC",
+     "generation_id": "3Y5cUNNvrG8e7fIspUY7"
+    },
+    "main": {
+     "session_id": "vaiHFVWq5cXBFEfK1hlz",
+     "generation_id": "mLPH8gGy4oTW9VjO76XE"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 22.12.2026 (von Hand um 16:04 Wiener Zeit gestartet, erster Lauf des Tages), Videos 1–4 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 81.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-26 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/rhXhpn4wu1.mp4",
+    "antwort": [
+     {
+      "postId": "cmxyvjlnw03fyp3081akabg7s",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxyvjlo503fzp3081yhdbs2p",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxyvjlod03g0p308q38g0t30",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxyvjlos03g1p308lbfmf9zc",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-22",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 179",
+   "reihe": "Angst vor dem Testtag (Test, Schularbeit)",
+   "angst": "Angst vor dem Testtag (Test, Schularbeit)",
+   "zeile": 179,
+   "kind": "Lukas, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ga6pLWA9ITesxA8LgJvM",
+   "status": "fertig",
    "ordner": "episodes/2026-12-22-morgen-morgens-bauchweh-vielleicht-bin-ich-ja-krank",
    "slug": "morgens-bauchweh-vielleicht-bin-ich-ja-krank",
    "titel": "Morgens Bauchweh – vielleicht bin ich ja krank und muss nicht hin.",

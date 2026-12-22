@@ -714,10 +714,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max ist vor dem Test ganz entspannt und scherzt noch.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-22-morgen-max-ist-vor-dem-test-ganz-entspannt",
+     "titel": "Max ist vor dem Test ganz entspannt und scherzt noch.",
+     "online": "2026-12-26 09:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-22"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",

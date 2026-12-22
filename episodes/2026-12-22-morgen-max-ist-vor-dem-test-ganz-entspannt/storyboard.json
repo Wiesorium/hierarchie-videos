@@ -1,0 +1,770 @@
+{
+ "slug": "max-ist-vor-dem-test-ganz-entspannt",
+ "title": "Max ist vor dem Test ganz entspannt und scherzt noch.",
+ "cta": "teaser",
+ "hero": "lukas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Vor dem Test ganz entspannt.“",
+   "card": [
+    "Max: Witze.",
+    "*Lukas: Bauchweh.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lukas ist dreizehn und meint Max, im Gang vor der Mathe-Schularbeit. Max „scherzt noch“, Lukas hält sein Heft so fest, dass es knickt. Was Lukas nicht sieht: Max’ Bein wippt die ganze Zeit.",
+  "block1": "Lukas vergleicht sein Innen mit Max’ Außen. Schau dir das als Knoten an. Oben steht, was man sieht. Bei Max: Witze. Bei Lukas: ein geknicktes Heft. Unten steht, was man spürt. Bei Lukas: Aufregung. Bei Max sieht Lukas unten gar nichts. Also glaubt er: Da ist auch nichts.",
+  "rehook1": "Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "Es läutet. Beim Hineingehen flüstert Max: „Mir ist voll schlecht. Wenn ich nervös bin, red ich nur Blödsinn.“ Unten bei Max: auch Aufregung. Genau wie bei Lukas. Nur oben zeigt sie sich anders. Max redet. Lukas hält fest.",
+  "rehook2": "Das ist, was ich den schiefen Vergleich nenne.",
+  "block3": "Innen gegen Außen, da verliert man fast immer. Ab jetzt vergleicht Lukas unten mit unten. Er flüstert zurück: „Ich hab Bauchweh.“ Max grinst. „Dann sind wir schon zwei.“ Das Bauchweh bleibt. Aber Lukas ist nicht mehr allein damit.",
+  "closing": "Mit wessen Außen vergleicht dein Kind sein Innen?",
+  "cta": "Im nächsten Teil: Vor der Tür fragen sich alle gegenseitig ab. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Mit wessen Außen vergleicht",
+  "dein Kind sein Innen?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Vor der Tür fragen",
+   "sich alle ab"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 930,
+     "w": 150,
+     "h": 150,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tuer0",
+     "type": "prop",
+     "kind": "door",
+     "x": 930,
+     "w": 200,
+     "h": 380,
+     "color": "#8FA6C9",
+     "text": "3B",
+     "size": 36,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lukas0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#6FA58C",
+     "pants": "#5B6F9A",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "hop": "Dann sind wir",
+     "moods": [
+      {
+       "at": "Lukas ist dreizehn",
+       "mood": "worried"
+      },
+      {
+       "at": "Lukas hält sein",
+       "mood": "scared"
+      },
+      {
+       "at": "Was Lukas nicht",
+       "mood": "worried"
+      },
+      {
+       "at": "Lukas vergleicht sein",
+       "mood": "neutral"
+      },
+      {
+       "at": "Also glaubt er",
+       "mood": "sad"
+      },
+      {
+       "at": "Es läutet",
+       "mood": "worried"
+      },
+      {
+       "at": "Unten bei Max",
+       "mood": "wow"
+      },
+      {
+       "at": "Innen gegen Außen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Er flüstert zurück",
+       "mood": "open"
+      },
+      {
+       "at": "Dann sind wir",
+       "mood": "laugh"
+      },
+      {
+       "at": "Das Bauchweh bleibt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Lukas hält sein",
+       "kind": "hug",
+       "dur": 1.6
+      },
+      {
+       "at": "Also glaubt er",
+       "kind": "shrug",
+       "dur": 1.0
+      },
+      {
+       "at": "Unten bei Max",
+       "kind": "think",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-1.7",
+       "@-0.15"
+      ],
+      [
+       "Ich hab Bauchweh",
+       "end:hab Bauchweh"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 360,
+     "y": 1305,
+     "w": 110,
+     "h": 60,
+     "text": [
+      "Mathe"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#F2CF6B",
+     "pants": "#6B6F7E",
+     "x": 640,
+     "look": "left",
+     "mood": "laugh",
+     "moods": [
+      {
+       "at": "Was Lukas nicht",
+       "mood": "grin"
+      },
+      {
+       "at": "Es läutet",
+       "mood": "worried"
+      },
+      {
+       "at": "Wenn ich nervös",
+       "mood": "sad"
+      },
+      {
+       "at": "Max grinst",
+       "mood": "grin"
+      },
+      {
+       "at": "Das Bauchweh bleibt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Max scherzt noch",
+       "kind": "cheer",
+       "dur": 1.2
+      },
+      {
+       "at": "Mir ist voll",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "Max grinst",
+       "kind": "raise",
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "@-1.6",
+       "@-0.2"
+      ],
+      [
+       "Mir ist voll",
+       "end:nur Blödsinn"
+      ],
+      [
+       "Dann sind wir",
+       "end:schon zwei"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 180,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Lukas vergleicht sein"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1340,
+     "size": 44,
+     "beat": true,
+     "bpm": 126,
+     "z": 3.8,
+     "in": "always",
+     "out": "Was Lukas nicht"
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "lukas0",
+     "text": "Max ist vor dem Test ganz *entspannt* und *scherzt* noch.",
+     "x": 440,
+     "y": 930,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Lukas hält sein"
+    },
+    {
+     "id": "t_lukas",
+     "type": "tag",
+     "text": "Lukas, dreizehn, *3. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lukas ist dreizehn",
+     "out": "im Gang vor"
+    },
+    {
+     "id": "t_gang",
+     "type": "tag",
+     "text": "im Gang: *gleich Schularbeit*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "im Gang vor",
+     "out": "Lukas hält sein"
+    },
+    {
+     "id": "t_heft",
+     "type": "tag",
+     "text": "Lukas: *Heft knickt*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lukas hält sein",
+     "out": "Was Lukas nicht"
+    },
+    {
+     "id": "t_bein",
+     "type": "tag",
+     "text": "Max’ Bein *wippt*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was Lukas nicht",
+     "out": "Lukas vergleicht sein"
+    },
+    {
+     "id": "i_bein",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 720,
+     "y": 1400,
+     "size": 54,
+     "in": "Bein wippt",
+     "out": "Lukas vergleicht sein"
+    }
+   ]
+  },
+  {
+   "at": "Lukas vergleicht sein",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_innen",
+     "type": "tag",
+     "text": "sein *Innen* mit Max’ *Außen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Lukas vergleicht sein",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "baum_max",
+     "type": "tree",
+     "x": 290,
+     "y": 470,
+     "w": 440,
+     "levels": [
+      [
+       {
+        "id": "m_oben",
+        "label": "Max: Witze",
+        "color": "idea",
+        "size": 38,
+        "in": "Bei Max Witze"
+       }
+      ],
+      [
+       {
+        "id": "m_unten",
+        "label": "Aufregung",
+        "emptyLabel": "?",
+        "color": "kids",
+        "size": 38,
+        "in": "Unten steht was",
+        "states": [
+         {
+          "at": "Unten steht was",
+          "state": "empty"
+         },
+         {
+          "at": "Unten bei Max",
+          "state": "glow"
+         },
+         {
+          "at": "Genau wie bei",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "m_oben",
+       "to": "m_unten",
+       "style": "gold",
+       "in": "Unten steht was"
+      }
+     ],
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "baum_lukas",
+     "type": "tree",
+     "x": 790,
+     "y": 470,
+     "w": 440,
+     "levels": [
+      [
+       {
+        "id": "l_oben",
+        "label": "Lukas: Heft geknickt",
+        "color": "idea",
+        "size": 34,
+        "in": "Bei Lukas ein"
+       }
+      ],
+      [
+       {
+        "id": "l_unten",
+        "label": "Aufregung",
+        "color": "kids",
+        "size": 38,
+        "in": "Bei Lukas Aufregung",
+        "states": [
+         {
+          "at": "Genau wie bei",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "l_oben",
+       "to": "l_unten",
+       "style": "gold",
+       "in": "Bei Lukas Aufregung"
+      }
+     ],
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_knoten",
+     "type": "tag",
+     "text": "Schau dir das als *Knoten* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Oben steht was"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "oben: *was man sieht*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Oben steht was",
+     "out": "Unten steht was"
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "unten: *was man spürt*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Unten steht was",
+     "out": "Bei Max sieht"
+    },
+    {
+     "id": "t_nichts",
+     "type": "tag",
+     "text": "bei Max unten: *nichts zu sehen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Max sieht",
+     "out": "Also glaubt er"
+    },
+    {
+     "id": "t_glaubt",
+     "type": "tag",
+     "text": "Also glaubt er: *Da ist nichts.*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Also glaubt er",
+     "out": "Klingt logisch"
+    }
+   ]
+  },
+  {
+   "at": "Klingt logisch",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st_nicht",
+     "type": "stamp",
+     "text": "Ist es aber nicht.",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 56,
+     "in": "Ist es aber",
+     "out": "Es läutet"
+    }
+   ]
+  },
+  {
+   "at": "Es läutet",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_laeutet",
+     "type": "tag",
+     "text": "Es *läutet*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Es läutet",
+     "out": "Mir ist voll"
+    },
+    {
+     "id": "b_max1",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Mir ist *voll* *schlecht*.",
+     "x": 760,
+     "y": 930,
+     "maxW": 300,
+     "size": 40,
+     "in": "Mir ist voll",
+     "out": "Wenn ich nervös"
+    },
+    {
+     "id": "b_max2",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Wenn ich nervös bin, red ich *nur* *Blödsinn*.",
+     "x": 760,
+     "y": 930,
+     "maxW": 320,
+     "size": 34,
+     "in": "Wenn ich nervös",
+     "out": "Unten bei Max"
+    },
+    {
+     "id": "t_auch",
+     "type": "tag",
+     "text": "unten bei Max: *auch Aufregung*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Unten bei Max",
+     "out": "Genau wie bei"
+    },
+    {
+     "id": "l_gleich",
+     "type": "link",
+     "from": "m_unten",
+     "to": "l_unten",
+     "style": "gold",
+     "in": "Genau wie bei",
+     "out": "end"
+    },
+    {
+     "id": "t_gleich",
+     "type": "tag",
+     "text": "genau wie *bei Lukas*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Genau wie bei",
+     "out": "Nur oben zeigt"
+    },
+    {
+     "id": "t_anders",
+     "type": "tag",
+     "text": "nur oben: *anders*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nur oben zeigt",
+     "out": "Max redet"
+    },
+    {
+     "id": "t_redet",
+     "type": "tag",
+     "text": "Max *redet*. Lukas *hält fest*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Max redet",
+     "out": "Das ist was"
+    }
+   ]
+  },
+  {
+   "at": "Das ist was",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_schief",
+     "type": "stamp",
+     "text": "der schiefe Vergleich",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 54,
+     "in": "den schiefen Vergleich",
+     "out": "Innen gegen Außen"
+    },
+    {
+     "id": "i_bulb",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 860,
+     "y": 1020,
+     "size": 76,
+     "in": "den schiefen Vergleich",
+     "out": "Innen gegen Außen"
+    }
+   ]
+  },
+  {
+   "at": "Innen gegen Außen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_verliert",
+     "type": "tag",
+     "text": "Innen gegen Außen: *verliert man*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Innen gegen Außen",
+     "out": "Ab jetzt vergleicht"
+    },
+    {
+     "id": "t_untenunten",
+     "type": "tag",
+     "text": "ab jetzt: *unten mit unten*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ab jetzt vergleicht",
+     "out": "Ich hab Bauchweh"
+    },
+    {
+     "id": "b_l1",
+     "type": "bubble",
+     "from": "lukas0",
+     "text": "Ich hab *Bauchweh*.",
+     "x": 450,
+     "y": 1000,
+     "maxW": 280,
+     "size": 40,
+     "in": "Ich hab Bauchweh",
+     "out": "Dann sind wir"
+    },
+    {
+     "id": "b_max3",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Dann sind wir *schon* *zwei*.",
+     "x": 760,
+     "y": 930,
+     "maxW": 300,
+     "size": 40,
+     "in": "Dann sind wir",
+     "out": "Das Bauchweh bleibt"
+    },
+    {
+     "id": "t_bleibt",
+     "type": "tag",
+     "text": "Bauchweh: *bleibt*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das Bauchweh bleibt",
+     "out": "Aber Lukas ist"
+    },
+    {
+     "id": "t_allein",
+     "type": "tag",
+     "text": "Aber *nicht mehr allein*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber Lukas ist",
+     "out": "end"
+    },
+    {
+     "id": "herz1",
+     "type": "icon",
+     "kind": "heart",
+     "x": 470,
+     "y": 1100,
+     "size": 54,
+     "in": "Aber Lukas ist",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 470,
+     "y": 1020,
+     "size": 40,
+     "in": "Aber Lukas ist+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Bein wippt",
+   "x": 720,
+   "y": 1400
+  },
+  {
+   "at": "Lukas vergleicht sein",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Bei Max Witze",
+   "x": 290,
+   "y": 560
+  },
+  {
+   "at": "Bei Lukas Aufregung",
+   "x": 790,
+   "y": 760
+  },
+  {
+   "at": "Ist es aber",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Unten bei Max",
+   "x": 290,
+   "y": 760
+  },
+  {
+   "at": "den schiefen Vergleich",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Dann sind wir",
+   "x": 760,
+   "y": 930
+  }
+ ]
+}
