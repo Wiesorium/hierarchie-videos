@@ -613,7 +613,7 @@
   },
   {
    "angst": "Angst, von den Eltern abgefragt zu werden",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Paula, zwölf, 2. Klasse Mittelschule; Mama Sonja (fragt meistens ab; lange braune Haare, korallroter Pulli), Papa Andreas (kurze dunkle Haare, Brille, taubenblauer Pulli), Bruder Jonas (8, kurze blonde Haare, gelbes Shirt); Englischlehrerin Frau Brunner (lange dunkle Haare, Brille, fliederfarbene Strickjacke); beste Freundin Selma (schwarzer Pferdeschwanz, mintgrünes Shirt); Max aus der Klasse (kurze braune Haare, oranges Shirt); Paula: blonder Dutt, himbeerrosa Shirt, jeansblaue Hose. Stoff: Englisch-Vokabeln Unit 5 'In the kitchen' (spoon, cup, bowl, fridge, knife, plate), Vokabeltest am Mittwoch. Orte: Küchentisch am Abend (Fenster mit Mond, Kühlschrank), Schulbus, Englisch-Klasse mit Tafel.",
    "videos": [
     {
@@ -679,10 +679,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Mama seufzt bei jeder falschen Antwort – und irgendwann wird sie laut.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-21-abend-mama-seufzt-bei-jeder-falschen-antwort",
+     "titel": "Mama seufzt bei jeder falschen Antwort – und irgendwann wird sie laut.",
+     "online": "2027-01-04 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-22"
     }
    ],
    "zeile": 189,

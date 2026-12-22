@@ -11,7 +11,7 @@
    "kind": "Paula, zwölf, 2. Klasse Mittelschule",
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/ElHPG4g969ZInjxwhADK",
-   "status": "wartet auf Stimme",
+   "status": "fertig",
    "ordner": "episodes/2026-12-21-abend-mama-seufzt-bei-jeder-falschen-antwort",
    "slug": "mama-seufzt-bei-jeder-falschen-antwort",
    "titel": "Mama seufzt bei jeder falschen Antwort – und irgendwann wird sie laut.",
@@ -31,9 +31,46 @@
      "generation_id": "T6zoF6qR6vqGjdutdmTl",
      "dauer": 3.28
     },
-    "main": null
+    "main": {
+     "session_id": "icMAZrmvbBn6aITkaHSv",
+     "generation_id": "fby6uQip7waNiXOpI3GT"
+    }
    },
-   "hinweis": "Abendlauf 21.12.2026 (von Hand gestartet um 1:02 Wiener Zeit): Videos 5–7 von 7. Skript, Storyboard, tts.json und captions.json sind fertig. Die Hooks sind vertont (Flow ElHPG4g969ZInjxwhADK, stimme.hook_a: frische Download-Links mit creative_get_flow_run_status und der session_id holen, NICHT neu erzeugen). Der Hauptteil fehlt: ElevenLabs-Credits aufgebraucht (419 von 176.000 übrig, Reset am 1.1.2027 15:16 Wiener Zeit). Nächster Lauf: nur tts.json → main einmal erzeugen, Hook herunterladen, Wortzeiten, check, render, captions (add_caption.py), abhaken, posten."
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Skript und Storyboard aus dem Abendlauf 21.12.2026 (Videos 5–7 von 7); Hauptteil am 22.12.2026 vertont, nachdem Martin ElevenLabs-Credits nachgeladen hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text.",
+   "dauer": {
+    "a": 96.73
+   },
+   "fertig_am": "2026-12-22 (Nachlauf, von Martin gestartet)",
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-04 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/XAzzE6cmNU.mp4",
+    "antwort": [
+     {
+      "postId": "cmxytw2o202i4qp07oirq0u0z",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxytw2ok02i5qp072qm8sidp",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxytw2ox02i6qp072cll2p4l",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxytw2pk02i7qp07w77c3919",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
   },
   {
    "datum": "2026-12-21",
