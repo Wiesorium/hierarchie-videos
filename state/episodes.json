@@ -3,6 +3,102 @@
  "videos": [
   {
    "datum": "2026-12-22",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 179",
+   "reihe": "Angst vor dem Testtag (Test, Schularbeit)",
+   "angst": "Angst vor dem Testtag (Test, Schularbeit)",
+   "zeile": 179,
+   "kind": "Lukas, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/GRsMK4SWRFoBlAP4EndH",
+   "status": "wartet auf Stimme",
+   "ordner": "episodes/2026-12-22-abend-na-bist-du-gut-vorbereitet",
+   "slug": "na-bist-du-gut-vorbereitet",
+   "titel": "Sie fragen schon beim Frühstück: „Na, bist du gut vorbereitet?“",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Sie fragen schon beim Frühstück: „Na, bist du gut vorbereitet?“",
+   "thema": "Donnerstag früh beim Frühstück fragen Mama und Papa: „Na, bist du gut vorbereitet?“ Lukas schiebt das Brot weg; er hört: „Wirst du uns enttäuschen?“ Baum: oben „Schularbeit heute“, darunter „Vorbereitung: drei Nachmittage“ (fertig), „Ergebnis: weiß noch keiner“ und „Mama und Papa am Abend?“ – dort wohnt die Angst. Zwei Arten von Sätzen vor einem Test: fragen, was noch keiner weiß (drückt), oder sagen, was feststeht (trägt). Papa: „Wir haben gesehen, wie du geübt hast. Und am Abend gibt's Palatschinken. Egal, wie's ausgeht.“",
+   "cta": "eltern",
+   "cta_text": "Probier's vor dem nächsten Test aus: Statt einer Frage sag einen Satz, der schon feststeht. Folg mir für mehr solche Sätze.",
+   "hooks": {
+    "a": "„Na, bist du gut vorbereitet?“"
+   },
+   "stimme": {
+    "flow_id": "GRsMK4SWRFoBlAP4EndH",
+    "main_node": "fMQNtuG2P6Pa3yFaCfER",
+    "hook_a_node": "9hrlYGWlu8oiTmYTYZKo",
+    "main": null,
+    "hook_a": null
+   },
+   "hinweis": "Abendlauf 22.12.2026 (19:44 Wiener Zeit): Videos 5–7 von 7. Skript, Storyboard, tts.json und captions.json sind fertig (Layout mit Platzhalter-Stimme geprüft). Die Stimme fehlt: ElevenLabs lehnte jede Sprachausgabe ab (beide Connectoren, Fehler „Query rejected by admin query settings“, 19:57–20:15 Wiener Zeit, nichts erzeugt, nichts verbraucht; noch rund 50.700 Credits). Im Flow GRsMK4SWRFoBlAP4EndH liegen die sechs Sprach-Knoten fertig eingestellt (Text, Voice, eleven_v4), Status not_run: nächster Lauf kann sie mit creative_run_flow_nodes (generations_count 1) einmal starten statt neue anzulegen. Dann: Download, Wortzeiten, check, render, add_caption.py, abhaken, posten."
+  },
+  {
+   "datum": "2026-12-22",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 179",
+   "reihe": "Angst vor dem Testtag (Test, Schularbeit)",
+   "angst": "Angst vor dem Testtag (Test, Schularbeit)",
+   "zeile": 179,
+   "kind": "Lukas, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/GRsMK4SWRFoBlAP4EndH",
+   "status": "wartet auf Stimme",
+   "ordner": "episodes/2026-12-22-abend-schaff-ich-die-naechste-klasse-nicht",
+   "slug": "schaff-ich-die-naechste-klasse-nicht",
+   "titel": "Wenn ich schlecht bin, schaff ich die nächste Klasse nicht.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Wenn ich schlecht bin, schaff ich die nächste Klasse nicht.",
+   "thema": "Mittwochabend, morgen Mathe-Schularbeit: „Wenn ich schlecht bin, schaff ich die nächste Klasse nicht“, sagt Lukas zu Papa Bernhard – dabei hatte er in Mathe noch nie einen Fünfer. Schrank: oben das Etikett „Nächste Klasse: schaff ich nicht“, darunter das Schuljahr (Schularbeiten, Tests, Mitarbeit, Hausübungen), ganz unten „eine Schularbeit, morgen“ – nur dort wohnt die Angst. Basketball: Saison → Spiele → Würfe, ein Fehlwurf bleibt unten. Zettel an der Zimmertür: „Donnerstag: ein Spiel. Nicht die Saison.“",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein Etikett zurück in die Schublade bringst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Schaff ich die nächste Klasse nicht.“"
+   },
+   "stimme": {
+    "flow_id": "GRsMK4SWRFoBlAP4EndH",
+    "main_node": "CpO60msRDUVWwQ4Bannc",
+    "hook_a_node": "rXSFGLFUBblu0FMYQRfp",
+    "main": null,
+    "hook_a": null
+   },
+   "hinweis": "Abendlauf 22.12.2026 (19:44 Wiener Zeit): Videos 5–7 von 7. Skript, Storyboard, tts.json und captions.json sind fertig (Layout mit Platzhalter-Stimme geprüft). Die Stimme fehlt: ElevenLabs lehnte jede Sprachausgabe ab (beide Connectoren, Fehler „Query rejected by admin query settings“, 19:57–20:15 Wiener Zeit, nichts erzeugt, nichts verbraucht; noch rund 50.700 Credits). Im Flow GRsMK4SWRFoBlAP4EndH liegen die sechs Sprach-Knoten fertig eingestellt (Text, Voice, eleven_v4), Status not_run: nächster Lauf kann sie mit creative_run_flow_nodes (generations_count 1) einmal starten statt neue anzulegen. Dann: Download, Wortzeiten, check, render, add_caption.py, abhaken, posten."
+  },
+  {
+   "datum": "2026-12-22",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 179",
+   "reihe": "Angst vor dem Testtag (Test, Schularbeit)",
+   "angst": "Angst vor dem Testtag (Test, Schularbeit)",
+   "zeile": 179,
+   "kind": "Lukas, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/GRsMK4SWRFoBlAP4EndH",
+   "status": "wartet auf Stimme",
+   "ordner": "episodes/2026-12-22-abend-ich-kann-eh-alles",
+   "slug": "ich-kann-eh-alles",
+   "titel": "Hast du gelernt? Ich kann eh alles.",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Vorher: „Hast du gelernt? Ich kann eh alles.“",
+   "thema": "Vor der Klassentür fragt Lina: „Hast du gelernt? Ich kann eh alles.“ Lukas hat drei Nachmittage geübt und sagt trotzdem nur „Geht so.“ Zwei Schränke: bei Lina oben „alles“, darunter sagt sie nichts; bei Lukas oben „geht so“, darunter drei volle Schubladen (Prozent ausrechnen, Rabatt abziehen, Textaufgaben halb). Neben „alles“ sieht jedes Wissen aus wie nichts. Schubladen-Regel: aus den Schubladen antworten, nicht vom Schild. Zu Deniz: „Prozent kann ich. Rabatt kann ich. Textaufgaben halb.“ – „Halb ist mehr als nichts.“",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten in der Schularbeitszeit? Dann schreib mir „Gelernt“ als Nachricht.",
+   "hooks": {
+    "a": "„Ich kann eh alles.“"
+   },
+   "stimme": {
+    "flow_id": "GRsMK4SWRFoBlAP4EndH",
+    "main_node": "DIhJVPZsfuZfldv5CkQY",
+    "hook_a_node": "kTMYhsMuuwBJrVLl1J5T",
+    "main": null,
+    "hook_a": null
+   },
+   "hinweis": "Abendlauf 22.12.2026 (19:44 Wiener Zeit): Videos 5–7 von 7. Skript, Storyboard, tts.json und captions.json sind fertig (Layout mit Platzhalter-Stimme geprüft). Die Stimme fehlt: ElevenLabs lehnte jede Sprachausgabe ab (beide Connectoren, Fehler „Query rejected by admin query settings“, 19:57–20:15 Wiener Zeit, nichts erzeugt, nichts verbraucht; noch rund 50.700 Credits). Im Flow GRsMK4SWRFoBlAP4EndH liegen die sechs Sprach-Knoten fertig eingestellt (Text, Voice, eleven_v4), Status not_run: nächster Lauf kann sie mit creative_run_flow_nodes (generations_count 1) einmal starten statt neue anzulegen. Dann: Download, Wortzeiten, check, render, add_caption.py, abhaken, posten."
+  },
+  {
+   "datum": "2026-12-22",
    "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 179",
    "reihe": "Angst vor dem Testtag (Test, Schularbeit)",

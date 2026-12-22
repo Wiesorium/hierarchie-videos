@@ -1,0 +1,866 @@
+{
+ "slug": "schaff-ich-die-naechste-klasse-nicht",
+ "title": "Wenn ich schlecht bin, schaff ich die nächste Klasse nicht.",
+ "cta": "kurs-bio",
+ "hero": "lukas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Schaff ich die nächste Klasse nicht.“",
+   "card": [
+    "Eine Schularbeit.",
+    "*Das ganze Jahr?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lukas ist dreizehn, Mittwochabend, morgen Mathe-Schularbeit. „Wenn ich schlecht bin“, sagt er zu Papa Bernhard. Dabei hatte Lukas in Mathe noch nie einen Fünfer.",
+  "block1": "Das Etikett springt von einem Donnerstag aufs ganze Jahr. Schau dir das als Schrank an. Ganz oben klebt das Etikett: Nächste Klasse, schaff ich nicht. Darunter das Schuljahr. Schularbeiten, Tests, Mitarbeit, Hausübungen. Und ganz unten: eine Schularbeit, morgen. Nur dort wohnt die Angst. Aber Lukas klebt sie ganz nach oben.",
+  "rehook1": "Und jetzt vergleich das mal mit Basketball.",
+  "block2": "Papa fragt: „Wenn du einen Wurf verwirfst, ist dann die Saison verloren?“ Lukas lacht. „Nein. Ein Wurf ist ein Wurf.“ Beim Basketball sortiert Lukas genau richtig. Oben die Saison, darunter die Spiele, ganz unten die Würfe. Ein Fehlwurf bleibt unten.",
+  "rehook2": "Meine Methode dafür hat einen Namen: zurück in die Schublade.",
+  "block3": "Papa holt einen Zettel. Oben streicht Lukas das Etikett durch. Unten schreibt er: „Donnerstag: ein Spiel. Nicht die Saison.“ Den Zettel klebt er an seine Zimmertür. Die Angst vor morgen bleibt. Aber sie ist wieder so groß wie ein Donnerstag.",
+  "closing": "Wo weiß dein Kind schon, dass ein Fehler nur ein Fehler ist?",
+  "cta": "Wie du mit deinem Kind so ein Etikett zurück in die Schublade bringst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Wo weiß dein Kind schon, dass",
+  "ein Fehler nur ein Fehler ist?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 930,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mond0",
+     "type": "icon",
+     "kind": "moon",
+     "x": 150,
+     "y": 905,
+     "size": 40,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bett0",
+     "type": "prop",
+     "kind": "bed",
+     "x": 640,
+     "w": 360,
+     "h": 170,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tuer0",
+     "type": "prop",
+     "kind": "door",
+     "x": 975,
+     "w": 150,
+     "h": 360,
+     "color": "#C9B08F",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ball0",
+     "type": "prop",
+     "kind": "ball",
+     "x": 500,
+     "y": 1478,
+     "w": 70,
+     "color": "#E39A5C",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lukas0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#6FA58C",
+     "pants": "#5B6F9A",
+     "x": 320,
+     "look": "right",
+     "mood": "sad",
+     "hop": "Aber sie ist wieder",
+     "moods": [
+      {
+       "at": "Lukas ist dreizehn",
+       "mood": "sad"
+      },
+      {
+       "at": "Wenn ich schlecht",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei hatte Lukas",
+       "mood": "neutral"
+      },
+      {
+       "at": "Das Etikett springt",
+       "mood": "worried"
+      },
+      {
+       "at": "Aber Lukas klebt",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa fragt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Lukas lacht",
+       "mood": "laugh"
+      },
+      {
+       "at": "Beim Basketball sortiert",
+       "mood": "smile"
+      },
+      {
+       "at": "Papa holt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Oben streicht Lukas",
+       "mood": "open"
+      },
+      {
+       "at": "Den Zettel klebt",
+       "mood": "smile"
+      },
+      {
+       "at": "Die Angst vor",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber sie ist wieder",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Nein Ein Wurf",
+       "kind": "raise",
+       "dur": 1.4
+      },
+      {
+       "at": "Oben streicht Lukas",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Den Zettel klebt",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-2.0",
+       "@-0.15"
+      ],
+      [
+       "Wenn ich schlecht",
+       "end:schlecht bin"
+      ],
+      [
+       "Nein Ein Wurf",
+       "end:ist ein Wurf"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#8C9DB5",
+     "pants": "#5E5A66",
+     "x": 980,
+     "look": "left",
+     "mood": "neutral",
+     "moves": [
+      {
+       "at": "Lukas ist dreizehn",
+       "x": 760,
+       "dur": 2.0
+      }
+     ],
+     "moods": [
+      {
+       "at": "sagt er zu",
+       "mood": "smile"
+      },
+      {
+       "at": "Papa fragt",
+       "mood": "smile"
+      },
+      {
+       "at": "Lukas lacht",
+       "mood": "laugh"
+      },
+      {
+       "at": "Papa holt",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber sie ist wieder",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Papa fragt",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Papa holt",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Wenn du einen",
+       "Lukas lacht-0.2"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Das Etikett springt"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 320,
+     "y": 1340,
+     "size": 44,
+     "beat": true,
+     "bpm": 124,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei hatte Lukas"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "lukas0",
+     "text": "Wenn ich schlecht bin, schaff ich die *nächste* *Klasse* nicht.",
+     "x": 470,
+     "y": 985,
+     "maxW": 320,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei hatte Lukas"
+    },
+    {
+     "id": "t_lukas",
+     "type": "tag",
+     "text": "Lukas, dreizehn, *morgen Schularbeit*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lukas ist dreizehn",
+     "out": "sagt er zu"
+    },
+    {
+     "id": "t_papa",
+     "type": "tag",
+     "text": "Mittwochabend, zu *Papa Bernhard*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "sagt er zu",
+     "out": "Dabei hatte Lukas"
+    },
+    {
+     "id": "t_fuenfer",
+     "type": "tag",
+     "text": "in Mathe: *noch nie ein Fünfer*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hatte Lukas",
+     "out": "Das Etikett springt"
+    }
+   ]
+  },
+  {
+   "at": "Das Etikett springt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_springt",
+     "type": "tag",
+     "text": "Das Etikett springt *aufs ganze Jahr*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das Etikett springt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "sa",
+       "te",
+       "mi",
+       "hu"
+      ],
+      [
+       "morgen"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Nächste Klasse: schaff ich nicht",
+       "color": "kids",
+       "size": 40,
+       "in": "Ganz oben klebt",
+       "states": [
+        {
+         "at": "Ganz oben klebt",
+         "state": "heavy+red"
+        }
+       ]
+      },
+      "sa": {
+       "label": "Schularbeiten",
+       "color": "baby",
+       "size": 30,
+       "in": "Schularbeiten"
+      },
+      "te": {
+       "label": "Tests",
+       "color": "baby",
+       "size": 30,
+       "in": "Tests"
+      },
+      "mi": {
+       "label": "Mitarbeit",
+       "color": "baby",
+       "size": 30,
+       "in": "Mitarbeit"
+      },
+      "hu": {
+       "label": "Hausübungen",
+       "color": "baby",
+       "size": 30,
+       "in": "Hausübungen"
+      },
+      "morgen": {
+       "label": "eine Schularbeit, morgen",
+       "color": "idea",
+       "size": 36,
+       "in": "Und ganz unten",
+       "states": [
+        {
+         "at": "Nur dort wohnt",
+         "state": "glow"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "pf_hoch",
+     "type": "link",
+     "from": "morgen",
+     "to": "oben",
+     "style": "red",
+     "bend": 0.45,
+     "in": "Aber Lukas klebt",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben klebt"
+    },
+    {
+     "id": "t_etikett",
+     "type": "tag",
+     "text": "ganz oben: *das Etikett*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben klebt",
+     "out": "Darunter das Schuljahr"
+    },
+    {
+     "id": "t_jahr",
+     "type": "tag",
+     "text": "darunter: *das Schuljahr*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter das Schuljahr",
+     "out": "Und ganz unten"
+    },
+    {
+     "id": "t_morgen",
+     "type": "tag",
+     "text": "ganz unten: *eine Schularbeit*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und ganz unten",
+     "out": "Nur dort wohnt"
+    },
+    {
+     "id": "t_wohnt",
+     "type": "tag",
+     "text": "Nur dort *wohnt die Angst*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nur dort wohnt",
+     "out": "Aber Lukas klebt"
+    },
+    {
+     "id": "t_klebt",
+     "type": "tag",
+     "text": "Lukas klebt sie *ganz nach oben*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber Lukas klebt",
+     "out": "Und jetzt vergleich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_basket",
+     "type": "tag",
+     "text": "Und jetzt: *Basketball*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und jetzt vergleich",
+     "out": "Papa fragt"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Wenn du einen Wurf verwirfst, ist dann die *Saison* verloren?",
+     "x": 700,
+     "y": 960,
+     "maxW": 340,
+     "size": 32,
+     "in": "Papa fragt",
+     "out": "Lukas lacht"
+    },
+    {
+     "id": "b_l1",
+     "type": "bubble",
+     "from": "lukas0",
+     "text": "Nein. Ein Wurf ist ein *Wurf*.",
+     "x": 440,
+     "y": 1000,
+     "maxW": 300,
+     "size": 38,
+     "in": "Nein Ein Wurf",
+     "out": "Beim Basketball sortiert"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowGap": 150,
+     "nodeH": 96,
+     "levels": [
+      [
+       {
+        "id": "saison",
+        "label": "Saison",
+        "color": "idea",
+        "size": 42,
+        "in": "die Saison verloren",
+        "states": [
+         {
+          "at": "Ein Fehlwurf bleibt+0.6",
+          "state": "gold"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "spiele",
+        "label": "Spiele",
+        "color": "baby",
+        "size": 38,
+        "in": "darunter die Spiele"
+       }
+      ],
+      [
+       {
+        "id": "wuerfe",
+        "label": "Würfe",
+        "color": "fresh",
+        "size": 38,
+        "in": "einen Wurf verwirfst",
+        "states": [
+         {
+          "at": "Ein Fehlwurf bleibt",
+          "state": "cross"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "saison",
+       "to": "spiele",
+       "style": "gold",
+       "in": "darunter die Spiele"
+      },
+      {
+       "from": "spiele",
+       "to": "wuerfe",
+       "style": "gold",
+       "in": "darunter die Spiele+0.3"
+      }
+     ],
+     "in": "Papa fragt",
+     "out": "Meine Methode dafür"
+    },
+    {
+     "id": "t_sortiert",
+     "type": "tag",
+     "text": "Beim Basketball sortiert er *richtig*.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Beim Basketball sortiert",
+     "out": "Ein Fehlwurf bleibt"
+    },
+    {
+     "id": "t_unten",
+     "type": "tag",
+     "text": "Ein Fehlwurf *bleibt unten*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Ein Fehlwurf bleibt",
+     "out": "Meine Methode dafür"
+    }
+   ]
+  },
+  {
+   "at": "Meine Methode dafür",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_methode",
+     "type": "tag",
+     "text": "Methode: *zurück in die Schublade*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Meine Methode dafür",
+     "out": "Papa holt"
+    },
+    {
+     "id": "schrank2",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "wobble": 0,
+     "rows": [
+      [
+       "oben2"
+      ],
+      [
+       "sa2",
+       "te2",
+       "mi2",
+       "hu2"
+      ],
+      [
+       "morgen2"
+      ]
+     ],
+     "drawers": {
+      "oben2": {
+       "label": "Nächste Klasse: schaff ich nicht",
+       "color": "kids",
+       "size": 40,
+       "states": [
+        {
+         "at": "Meine Methode dafür",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Oben streicht Lukas",
+         "state": "cross"
+        },
+        {
+         "at": "Den Zettel klebt",
+         "state": "dim+cross"
+        }
+       ]
+      },
+      "sa2": {
+       "label": "Schularbeiten",
+       "color": "baby",
+       "size": 30
+      },
+      "te2": {
+       "label": "Tests",
+       "color": "baby",
+       "size": 30
+      },
+      "mi2": {
+       "label": "Mitarbeit",
+       "color": "baby",
+       "size": 30
+      },
+      "hu2": {
+       "label": "Hausübungen",
+       "color": "baby",
+       "size": 30
+      },
+      "morgen2": {
+       "label": "eine Schularbeit, morgen",
+       "color": "idea",
+       "size": 36,
+       "states": [
+        {
+         "at": "Meine Methode dafür",
+         "state": "glow"
+        },
+        {
+         "at": "Unten schreibt er",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Meine Methode dafür",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_zettel",
+     "type": "tag",
+     "text": "Papa holt *einen Zettel*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa holt",
+     "out": "Oben streicht Lukas"
+    },
+    {
+     "id": "t_streicht",
+     "type": "tag",
+     "text": "oben: *Etikett durchgestrichen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Oben streicht Lukas",
+     "out": "Unten schreibt er"
+    },
+    {
+     "id": "k_zettel",
+     "type": "card",
+     "x": 540,
+     "y": 970,
+     "lines": [
+      "Donnerstag: *ein Spiel*.",
+      "Nicht die Saison."
+     ],
+     "size": 44,
+     "in": "Unten schreibt er",
+     "out": "Den Zettel klebt"
+    },
+    {
+     "id": "k_tuer",
+     "type": "card",
+     "x": 975,
+     "y": 1230,
+     "lines": [
+      "ein Spiel.",
+      "*nicht die Saison*"
+     ],
+     "size": 22,
+     "in": "Den Zettel klebt",
+     "out": "end"
+    },
+    {
+     "id": "t_tuer",
+     "type": "tag",
+     "text": "Der Zettel klebt *an der Zimmertür*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Den Zettel klebt",
+     "out": "Die Angst vor"
+    },
+    {
+     "id": "t_bleibt",
+     "type": "tag",
+     "text": "Die Angst vor morgen: *bleibt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Angst vor",
+     "out": "Aber sie ist wieder"
+    },
+    {
+     "id": "t_donnerstag",
+     "type": "tag",
+     "text": "so groß wie *ein Donnerstag*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber sie ist wieder",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 320,
+     "y": 1040,
+     "size": 46,
+     "in": "Aber sie ist wieder+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hatte Lukas",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Das Etikett springt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben klebt",
+   "x": 540,
+   "y": 530
+  },
+  {
+   "at": "Nur dort wohnt",
+   "x": 540,
+   "y": 800
+  },
+  {
+   "at": "Lukas lacht",
+   "x": 320,
+   "y": 1040
+  },
+  {
+   "at": "Ein Fehlwurf bleibt",
+   "x": 540,
+   "y": 820
+  },
+  {
+   "at": "Oben streicht Lukas",
+   "x": 540,
+   "y": 530
+  },
+  {
+   "at": "Aber sie ist wieder",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

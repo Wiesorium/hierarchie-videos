@@ -1,0 +1,818 @@
+{
+ "slug": "na-bist-du-gut-vorbereitet",
+ "title": "Sie fragen schon beim Frühstück: „Na, bist du gut vorbereitet?“",
+ "cta": "eltern",
+ "hero": "lukas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1220
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Na, bist du gut vorbereitet?“",
+   "card": [
+    "Heute Schularbeit.",
+    "*Das Brot bleibt liegen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lukas ist dreizehn. „Sie fragen schon beim Frühstück“, denkt er und schiebt das Brot weg. Dabei wollen Mama und Papa ihm nur Mut machen.",
+  "block1": "Lukas hört nicht „vorbereitet“. Er hört: „Wirst du uns enttäuschen?“ Schau dir das als Knoten an. Ganz oben: Schularbeit heute. Darunter drei Knoten. Die Vorbereitung: drei Nachmittage, fertig. Das Ergebnis: weiß noch keiner. Und: Was sagen Mama und Papa am Abend? Genau dort wohnt die Angst.",
+  "rehook1": "Es gibt zwei Arten von Sätzen vor einem Test.",
+  "block2": "Die einen fragen nach dem, was noch keiner weiß. Das drückt. Die anderen sagen, was schon feststeht. Das trägt. „Bist du gut vorbereitet?“ ist die erste Art. Darum sagt Lukas „Ja“ und isst nichts mehr.",
+  "rehook2": "Und jetzt wird's spannend.",
+  "block3": "Papa sieht das Brot. Er sagt: „Wir haben gesehen, wie du geübt hast. Und am Abend gibt's Palatschinken. Egal, wie's ausgeht.“ Der dritte Knoten wird golden. Lukas beißt ins Brot. Nervös ist er trotzdem. Aber heute geht es nur noch um Mathe.",
+  "closing": "Was darf dein Kind vor einem Test schon sicher wissen?",
+  "cta": "Probier's vor dem nächsten Test aus: Statt einer Frage sag einen Satz, der schon feststeht. Folg mir für mehr solche Sätze."
+ },
+ "question": [
+  "Was darf dein Kind vor einem Test",
+  "schon sicher wissen?"
+ ],
+ "endcard": {
+  "title": "Probier’s vor dem Test",
+  "pill": "ein Satz für Eltern",
+  "lines": [
+   "Statt einer Frage:",
+   "was schon feststeht"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 930,
+     "w": 150,
+     "h": 150,
+     "pane": "#F8DDB0",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "sonne0",
+     "type": "icon",
+     "kind": "sun",
+     "x": 150,
+     "y": 905,
+     "size": 44,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "table",
+     "x": 580,
+     "w": 700,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller0",
+     "type": "prop",
+     "kind": "plate",
+     "x": 400,
+     "y": 1358,
+     "w": 140,
+     "z": 3.6,
+     "moves": [
+      {
+       "at": "schiebt das Brot",
+       "x": 480,
+       "dur": 0.8
+      },
+      {
+       "at": "Lukas beißt",
+       "x": 400,
+       "dur": 0.6
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "brot0",
+     "type": "prop",
+     "kind": "block",
+     "x": 400,
+     "y": 1350,
+     "w": 84,
+     "h": 30,
+     "color": "#E3B77D",
+     "z": 3.7,
+     "moves": [
+      {
+       "at": "schiebt das Brot",
+       "x": 480,
+       "dur": 0.8
+      },
+      {
+       "at": "Lukas beißt",
+       "x": 400,
+       "dur": 0.6
+      }
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tasse1",
+     "type": "prop",
+     "kind": "cup",
+     "x": 680,
+     "y": 1358,
+     "w": 56,
+     "h": 64,
+     "steam": true,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tasse2",
+     "type": "prop",
+     "kind": "cup",
+     "x": 820,
+     "y": 1358,
+     "w": 56,
+     "h": 64,
+     "steam": true,
+     "color": "#9DB8E0",
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lukas0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#6FA58C",
+     "pants": "#5B6F9A",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "hop": "Aber heute geht",
+     "moods": [
+      {
+       "at": "Lukas ist dreizehn",
+       "mood": "worried"
+      },
+      {
+       "at": "Sie fragen schon",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei wollen",
+       "mood": "worried"
+      },
+      {
+       "at": "Genau dort wohnt",
+       "mood": "scared"
+      },
+      {
+       "at": "Es gibt zwei",
+       "mood": "neutral"
+      },
+      {
+       "at": "Darum sagt Lukas",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa sieht das",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und am Abend",
+       "mood": "open"
+      },
+      {
+       "at": "Der dritte Knoten",
+       "mood": "happy"
+      },
+      {
+       "at": "Lukas beißt",
+       "mood": "smile"
+      },
+      {
+       "at": "Nervös ist er",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber heute geht",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "schiebt das Brot",
+       "kind": "point",
+       "dur": 1.0
+      },
+      {
+       "at": "Darum sagt Lukas",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "Aber heute geht",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Ja",
+       "end:Ja"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E8C77A",
+     "pants": "#5E5A66",
+     "x": 600,
+     "look": "left",
+     "mood": "smile",
+     "moods": [
+      {
+       "at": "Genau dort wohnt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Papa sieht das",
+       "mood": "smile"
+      },
+      {
+       "at": "Der dritte Knoten",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "@-1.6",
+       "@-0.15"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#8C9DB5",
+     "pants": "#5E5A66",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "moods": [
+      {
+       "at": "Genau dort wohnt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Papa sieht das",
+       "mood": "open"
+      },
+      {
+       "at": "Und am Abend",
+       "mood": "happy"
+      },
+      {
+       "at": "Aber heute geht",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Papa sieht das",
+       "kind": "point",
+       "dur": 1.0
+      },
+      {
+       "at": "Und am Abend",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "@-1.6",
+       "@-0.15"
+      ],
+      [
+       "Wir haben gesehen",
+       "Der dritte Knoten-0.2"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Lukas hört nicht"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 330,
+     "y": 1340,
+     "size": 44,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei wollen"
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "lukas0",
+     "text": "Sie fragen schon beim Frühstück: „Na, bist du *gut* *vorbereitet*?“",
+     "x": 470,
+     "y": 975,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei wollen"
+    },
+    {
+     "id": "t_lukas",
+     "type": "tag",
+     "text": "Lukas, dreizehn, *Donnerstag früh*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lukas ist dreizehn",
+     "out": "schiebt das Brot"
+    },
+    {
+     "id": "t_brot",
+     "type": "tag",
+     "text": "schiebt *das Brot* weg",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "schiebt das Brot",
+     "out": "Dabei wollen"
+    },
+    {
+     "id": "t_mut",
+     "type": "tag",
+     "text": "Sie wollen ihm nur *Mut machen*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Dabei wollen",
+     "out": "Lukas hört nicht"
+    },
+    {
+     "id": "i_herz1",
+     "type": "icon",
+     "kind": "heart",
+     "x": 730,
+     "y": 1000,
+     "size": 40,
+     "in": "Dabei wollen+0.3",
+     "out": "Lukas hört nicht"
+    }
+   ]
+  },
+  {
+   "at": "Lukas hört nicht",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_hoert",
+     "type": "tag",
+     "text": "Er hört nicht *„vorbereitet“*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Lukas hört nicht",
+     "out": "Er hört Wirst"
+    },
+    {
+     "id": "t_enttaeuschen",
+     "type": "tag",
+     "text": "Er hört: *Wirst du uns enttäuschen?*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Er hört Wirst",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowGap": 200,
+     "nodeH": 110,
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Schularbeit heute",
+        "color": "idea",
+        "size": 44,
+        "in": "Ganz oben"
+       }
+      ],
+      [
+       {
+        "id": "vor",
+        "label": "Vorbereitung",
+        "sub": "drei Nachmittage",
+        "color": "baby",
+        "size": 32,
+        "in": "Die Vorbereitung",
+        "states": [
+         {
+          "at": "fertig",
+          "state": "check"
+         },
+         {
+          "at": "Das trägt",
+          "state": "gold+check"
+         }
+        ]
+       },
+       {
+        "id": "erg",
+        "label": "Ergebnis",
+        "sub": "weiß noch keiner",
+        "color": "baby",
+        "size": 32,
+        "in": "Das Ergebnis",
+        "states": [
+         {
+          "at": "weiß noch keiner",
+          "state": "question"
+         }
+        ]
+       },
+       {
+        "id": "abend",
+        "label": "Mama und Papa",
+        "sub": "am Abend?",
+        "color": "kids",
+        "size": 32,
+        "in": "Was sagen Mama",
+        "states": [
+         {
+          "at": "Genau dort wohnt",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Das drückt",
+          "state": "shake"
+         },
+         {
+          "at": "Darum sagt Lukas",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Der dritte Knoten",
+          "state": "gold"
+         },
+         {
+          "at": "Lukas beißt",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "vor",
+       "style": "gold",
+       "in": "Die Vorbereitung"
+      },
+      {
+       "from": "top",
+       "to": "erg",
+       "style": "gold",
+       "in": "Das Ergebnis"
+      },
+      {
+       "from": "top",
+       "to": "abend",
+       "style": "gold",
+       "in": "Was sagen Mama"
+      }
+     ],
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_knoten",
+     "type": "tag",
+     "text": "Schau dir das als *Knoten* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter drei"
+    },
+    {
+     "id": "t_drei",
+     "type": "tag",
+     "text": "darunter: *drei Knoten*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter drei",
+     "out": "Die Vorbereitung"
+    },
+    {
+     "id": "t_wohnt",
+     "type": "tag",
+     "text": "Genau dort *wohnt die Angst*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Genau dort wohnt",
+     "out": "Es gibt zwei"
+    }
+   ]
+  },
+  {
+   "at": "Es gibt zwei",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st_zwei",
+     "type": "stamp",
+     "text": "zwei Arten von Sätzen",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 52,
+     "in": "Es gibt zwei",
+     "out": "Die einen fragen"
+    }
+   ]
+  },
+  {
+   "at": "Die einen fragen",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "k_frage",
+     "type": "card",
+     "x": 330,
+     "y": 920,
+     "lines": [
+      "fragt, was noch",
+      "keiner weiß:",
+      "*drückt*"
+     ],
+     "size": 36,
+     "in": "Die einen fragen",
+     "out": "Bist du gut"
+    },
+    {
+     "id": "k_satz",
+     "type": "card",
+     "x": 790,
+     "y": 920,
+     "lines": [
+      "sagt, was schon",
+      "feststeht:",
+      "~trägt~"
+     ],
+     "size": 36,
+     "in": "Die anderen sagen",
+     "out": "Bist du gut"
+    },
+    {
+     "id": "t_erste",
+     "type": "tag",
+     "text": "*„Bist du gut vorbereitet?“* – die erste Art",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bist du gut",
+     "out": "Darum sagt Lukas"
+    },
+    {
+     "id": "b_ja",
+     "type": "bubble",
+     "from": "lukas0",
+     "text": "*Ja*.",
+     "x": 420,
+     "y": 1020,
+     "maxW": 200,
+     "size": 44,
+     "in": "Darum sagt Lukas",
+     "out": "Und jetzt"
+    },
+    {
+     "id": "t_isst",
+     "type": "tag",
+     "text": "und *isst nichts mehr*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "und isst nichts",
+     "out": "Und jetzt"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_spannend",
+     "type": "tag",
+     "text": "Und jetzt wird’s *spannend*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und jetzt",
+     "out": "Papa sieht das"
+    }
+   ]
+  },
+  {
+   "at": "Papa sieht das",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_sieht",
+     "type": "tag",
+     "text": "Papa sieht *das Brot*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa sieht das",
+     "out": "Wir haben gesehen"
+    },
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Wir haben gesehen, wie du *geübt* hast.",
+     "x": 720,
+     "y": 950,
+     "maxW": 320,
+     "size": 36,
+     "in": "Wir haben gesehen",
+     "out": "Und am Abend"
+    },
+    {
+     "id": "b_p2",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Und am Abend gibt’s *Palatschinken*. Egal, wie’s ausgeht.",
+     "x": 700,
+     "y": 950,
+     "maxW": 340,
+     "size": 34,
+     "in": "Und am Abend",
+     "out": "Der dritte Knoten"
+    },
+    {
+     "id": "t_golden",
+     "type": "tag",
+     "text": "Der dritte Knoten wird *golden*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Der dritte Knoten",
+     "out": "Lukas beißt"
+    },
+    {
+     "id": "t_beisst",
+     "type": "tag",
+     "text": "Lukas *beißt ins Brot*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Lukas beißt",
+     "out": "Nervös ist er"
+    },
+    {
+     "id": "t_nervoes",
+     "type": "tag",
+     "text": "nervös: *trotzdem*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nervös ist er",
+     "out": "Aber heute geht"
+    },
+    {
+     "id": "t_mathe",
+     "type": "tag",
+     "text": "heute: *nur noch Mathe*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber heute geht",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1040,
+     "size": 46,
+     "in": "Aber heute geht+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei wollen",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Er hört Wirst",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Genau dort wohnt",
+   "x": 790,
+   "y": 730
+  },
+  {
+   "at": "Das drückt",
+   "x": 290,
+   "y": 920
+  },
+  {
+   "at": "Das trägt",
+   "x": 790,
+   "y": 920
+  },
+  {
+   "at": "Palatschinken",
+   "x": 700,
+   "y": 950
+  },
+  {
+   "at": "Aber heute geht",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}
