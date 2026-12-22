@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/ga6pLWA9ITesxA8LgJvM",
    "status": "fertig",
+   "ordner": "episodes/2026-12-22-morgen-vor-der-tuer-fragen-sich-alle-gegenseitig-ab",
+   "slug": "vor-der-tuer-fragen-sich-alle-gegenseitig-ab",
+   "titel": "Vor der Tür fragen sich alle gegenseitig ab – und ich weiß die Hälfte nicht.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Vor der Tür fragen sich alle gegenseitig ab – und ich weiß die Hälfte nicht.",
+   "thema": "Vor der Klassentür fragen sich alle ab; Deniz: „Was ist der Grundwert?“ Lukas weiß es nicht, rechnet Prozent aber seit Wochen richtig. Schrank: oben „Prozentrechnung“, darunter Grundwert, Prozentwert, Prozentsatz, unten „Basketball“ (zehn Würfe, sieben Treffer, siebzig Prozent). Ihm fehlen nur die Namen: sechs zu sechs, alle Lücken sind Namen. Kleiner Schritt: Namen an den Basketball kleben; Deniz fragt noch einmal, Lukas weiß es sofort.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind vor Tests nur noch die Lücken zählt.",
+   "hooks": {
+    "a": "„Ich weiß die Hälfte nicht.“"
+   },
+   "stimme": {
+    "flow_id": "ga6pLWA9ITesxA8LgJvM",
+    "hook_a": {
+     "session_id": "4lN8okt3KpI1FMCMoAIb",
+     "generation_id": "0b8I4AR0i8Ri21e9u4Ks"
+    },
+    "main": {
+     "session_id": "3tqtoSgHpC8Vhj8LYGgo",
+     "generation_id": "XYYZS3KbbGlXtpaBN3HW"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 22.12.2026 (von Hand um 16:04 Wiener Zeit gestartet, erster Lauf des Tages), Videos 1–4 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 83.87
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-28 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/Bc93nhU2LW.mp4",
+    "antwort": [
+     {
+      "postId": "cmxyvjt1i024cp7074pzx7yfu",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxyvjt2b024dp707au4iud7h",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxyvjt35024ep707p4fd5csz",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxyvjt3x024fp707398o7cuz",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-22",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 179",
+   "reihe": "Angst vor dem Testtag (Test, Schularbeit)",
+   "angst": "Angst vor dem Testtag (Test, Schularbeit)",
+   "zeile": 179,
+   "kind": "Lukas, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ga6pLWA9ITesxA8LgJvM",
+   "status": "fertig",
    "ordner": "episodes/2026-12-22-morgen-max-ist-vor-dem-test-ganz-entspannt",
    "slug": "max-ist-vor-dem-test-ganz-entspannt",
    "titel": "Max ist vor dem Test ganz entspannt und scherzt noch.",

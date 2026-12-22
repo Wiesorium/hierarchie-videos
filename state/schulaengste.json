@@ -724,10 +724,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Vor der Tür fragen sich alle gegenseitig ab – und ich weiß die Hälfte nicht.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-22-morgen-vor-der-tuer-fragen-sich-alle-gegenseitig-ab",
+     "titel": "Vor der Tür fragen sich alle gegenseitig ab – und ich weiß die Hälfte nicht.",
+     "online": "2026-12-28 09:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-22"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
