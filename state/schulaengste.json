@@ -924,10 +924,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Mündlich bin ich eine Katastrophe.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-muendlich-bin-ich-eine-katastrophe",
+     "titel": "Mündlich bin ich eine Katastrophe.",
+     "online": "2027-01-14 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Versagensangst vor Eltern",

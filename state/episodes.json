@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-muendlich-bin-ich-eine-katastrophe",
+   "slug": "muendlich-bin-ich-eine-katastrophe",
+   "titel": "Mündlich bin ich eine Katastrophe.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Mündlich bin ich eine Katastrophe.",
+   "thema": "Das Etikett klebt oben, darunter liegen einzelne Erlebnisse. Schrank: oben „Mündlich bin ich eine Katastrophe.“, darunter, was heute war: Igel (richtig), Fledermaus (richtig), Siebenschläfer (hängen geblieben) – ein Hänger trägt das ganze Etikett. Mit Mama tiefer: Omas Garten (Igel erklärt), Referat über Pferde in der Volksschule (gut), „vorne, ohne Zettel, ohne Vorwarnung“ (schwer). Kleiner Schritt: ein ehrliches neues Etikett – „Vorne ohne Vorwarnung: noch schwer.“ Das stimmt und lässt Platz für das nächste Mal.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein Etikett umsortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Mündlich bin ich eine Katastrophe.“"
+   },
+   "stimme": {
+    "flow_id": "WJ4Bqu408410bTUxmjhP",
+    "hook_a": {
+     "session_id": "evJncdA9tTQ7vCJ9tUC5",
+     "generation_id": "zKvnYrgVMwdt3D2faKIA"
+    },
+    "main": {
+     "session_id": "cP0kowjyuQtBqnFmqMxK",
+     "generation_id": "cA5ad6i72P7FSV2DrG7v"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), Videos 1–7 von 7 in einem Lauf, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 85.63
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-14 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/QSxt0nWBQn.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0nx86f0ejyoh07gd7jy30t",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0nx8720ejzoh07aen6f578",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0nx87j0ek0oh07y9tp6wz8",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0nx88j0ek1oh07dmffgj0s",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 182",
+   "reihe": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "angst": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "zeile": 182,
+   "kind": "Greta, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-alle-atmen-auf",
    "slug": "alle-atmen-auf",
    "titel": "Alle atmen auf – Hauptsache, sie sind nicht dran.",
