@@ -2,6 +2,75 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-23",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 6",
+   "reihe": "Angst, aufgerufen zu werden",
+   "angst": "Angst, aufgerufen zu werden",
+   "zeile": 6,
+   "kind": "Moritz, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/XL5grP96deDIjOFdlDjy",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-23-morgen-bitte-nicht-ich-ich-mach-mich-unsichtbar",
+   "slug": "bitte-nicht-ich-ich-mach-mich-unsichtbar",
+   "titel": "Bitte nicht ich. Ich schau nach unten und mach mich unsichtbar.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Bitte nicht ich. Ich schau nach unten und mach mich unsichtbar.",
+   "thema": "In Geografie weiß Moritz die Antwort (Pazifik) und macht sich trotzdem unsichtbar. Schrank: oben „aufgerufen werden“, darunter „Frage hören“, „Antwort wissen“ (kann er) und „erstes Wort in die Stille“ – dort sitzt die Angst. Zu Hause redet er vor Lilli einfach los („Hier ist der Hafen.“). Kleiner Schritt von Mama Petra: der Startsatz „Ich glaube …“. Am nächsten Tag: „Ich glaube … der Großglockner.“ Die Stimme wackelt, aber das erste Wort ist draußen.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind sich in der Schule auch manchmal unsichtbar macht.",
+   "hooks": {
+    "a": "„Bitte nicht ich.“"
+   },
+   "stimme": {
+    "flow_id": "XL5grP96deDIjOFdlDjy",
+    "hook_a": {
+     "session_id": "8lWsBRy6RD6gc7VZPFC1",
+     "generation_id": "tkDmPbP5N64bPosjV0ry"
+    },
+    "main": {
+     "session_id": "ZdCtLFxPRR0uSxWH4P0g",
+     "generation_id": "0BivQ0i4TnB4q5SsFgHv"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 23.12.2026 (automatisch, 4:44 Wiener Zeit), Videos 1–4 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 97.87
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-26 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/hR9hXAAvR4.mp4",
+    "antwort": [
+     {
+      "postId": "cmxzlxw860h0xod071kkre6kp",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxzlxw8i0h0yod07n71eus16",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxzlxw8t0h0zod070d28my63",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxzlxw9i0h10od07o63f1agm",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-22",
    "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 179",

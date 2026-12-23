@@ -1,0 +1,897 @@
+{
+ "slug": "bitte-nicht-ich-ich-mach-mich-unsichtbar",
+ "title": "Bitte nicht ich. Ich schau nach unten und mach mich unsichtbar.",
+ "cta": "folgen",
+ "hero": "moritz0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Bitte nicht ich.“",
+   "card": [
+    "Gleich fällt",
+    "*ein Name.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Moritz ist elf. „Ich schau nach unten und mach mich unsichtbar“, denkt er in Geografie. Dabei weiß er die Antwort. Frau Fischer fragt nach dem größten Ozean, und Moritz denkt sofort: Pazifik. Warum er sich trotzdem versteckt, weiß er selbst nicht.",
+  "block1": "Die Angst wohnt nicht in der Antwort. Sie wohnt im ersten Wort, wenn alle still sind. Schau dir das als Schrank an. Ganz oben: aufgerufen werden. Darunter drei Schubladen. Die Frage hören kann Moritz. Die Antwort wissen auch. Aber das erste Wort in die Stille sagen: Dort sitzt die Angst.",
+  "rehook1": "Und jetzt wird’s spannend.",
+  "block2": "Am Abend zeichnet Moritz für seine Schwester Lilli eine Schatzinsel. Lilli ist fünf und schaut ihn die ganze Zeit an. Moritz redet einfach los: „Hier ist der Hafen.“ Zu Hause fängt er mit einem kleinen Wort an. In der Klasse glaubt er, das erste Wort muss gleich die ganze Antwort sein.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Mama Petra hat eine Idee: ein Startsatz. „Ich glaube …“ Zwei Wörter, die die Stille aufmachen. Die Antwort darf danach kommen. Am nächsten Tag fragt Frau Fischer nach dem höchsten Berg Österreichs und ruft Moritz auf. Er schaut hoch und sagt: „Ich glaube … der Großglockner.“ Die Stimme wackelt ein bisschen. Aber das erste Wort ist draußen.",
+  "closing": "Woran merkst du, dass dein Kind sich gerade unsichtbar macht?",
+  "cta": "Folg mir, wenn dein Kind sich in der Schule auch manchmal unsichtbar macht."
+ },
+ "question": [
+  "Woran merkst du, dass sich dein Kind",
+  "gerade unsichtbar macht?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn dein Kind sich",
+   "auch unsichtbar macht"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Geografie",
+      "Ozeane"
+     ],
+     "size": 44
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1352,
+     "w": 140,
+     "h": 48,
+     "text": [
+      "Geografie"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "moritz0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#8FA6D9",
+     "pants": "#8A8D96",
+     "x": 300,
+     "look": "right",
+     "mood": "scared",
+     "hop": "ist draußen",
+     "moods": [
+      {
+       "at": "Moritz ist elf",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei weiß er",
+       "mood": "neutral"
+      },
+      {
+       "at": "denkt sofort",
+       "mood": "open"
+      },
+      {
+       "at": "Warum er sich",
+       "mood": "worried"
+      },
+      {
+       "at": "Die Angst wohnt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Die Frage hören",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber das erste",
+       "mood": "worried"
+      },
+      {
+       "at": "Am Abend zeichnet",
+       "mood": "smile"
+      },
+      {
+       "at": "Hier ist der",
+       "mood": "happy"
+      },
+      {
+       "at": "In der Klasse glaubt",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama Petra hat",
+       "mood": "open"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "mood": "worried"
+      },
+      {
+       "at": "Er schaut hoch",
+       "mood": "open"
+      },
+      {
+       "at": "Die Stimme wackelt",
+       "mood": "smile"
+      },
+      {
+       "at": "ist draußen",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "denkt sofort",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Hier ist der",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Er schaut hoch",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "@-1.7",
+       "@-0.15"
+      ],
+      [
+       "Hier ist der",
+       "end:der Hafen"
+      ],
+      [
+       "und sagt Ich",
+       "end:der Großglockner"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "fischer0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4F8A8B",
+     "pants": "#5B5F7A",
+     "x": 920,
+     "look": "left",
+     "mood": "smile",
+     "moves": [
+      {
+       "at": "Frau Fischer fragt",
+       "x": 800,
+       "dur": 1.4
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Frau Fischer fragt",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Frau Fischer fragt",
+       "end:größten Ozean"
+      ]
+     ],
+     "keep": true,
+     "out": "Am Abend zeichnet"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei weiß er"
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "moritz0",
+     "text": "Bitte nicht ich. Ich schau nach unten und mach mich *unsichtbar*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei weiß er"
+    },
+    {
+     "id": "t_moritz",
+     "type": "tag",
+     "text": "Moritz, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Moritz ist elf",
+     "out": "denkt er in"
+    },
+    {
+     "id": "t_geo",
+     "type": "tag",
+     "text": "Geografie bei *Frau Fischer*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "denkt er in",
+     "out": "Dabei weiß er"
+    },
+    {
+     "id": "t_weiss",
+     "type": "tag",
+     "text": "Er weiß *die Antwort*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei weiß er",
+     "out": "Frau Fischer fragt"
+    },
+    {
+     "id": "b_f1",
+     "type": "bubble",
+     "from": "fischer0",
+     "text": "Der *größte* *Ozean*?",
+     "x": 760,
+     "y": 930,
+     "maxW": 300,
+     "size": 40,
+     "in": "Frau Fischer fragt",
+     "out": "denkt sofort"
+    },
+    {
+     "id": "th_paz",
+     "type": "thought",
+     "from": "moritz0",
+     "text": "*Pazifik*!",
+     "x": 440,
+     "y": 990,
+     "maxW": 240,
+     "size": 44,
+     "in": "denkt sofort",
+     "out": "Warum er sich"
+    },
+    {
+     "id": "t_warum",
+     "type": "tag",
+     "text": "Warum *versteckt* er sich?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Warum er sich",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "i_frage0",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1010,
+     "size": 80,
+     "in": "Warum er sich",
+     "out": "Die Angst wohnt"
+    }
+   ]
+  },
+  {
+   "at": "Die Angst wohnt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "nicht in der *Antwort*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Angst wohnt",
+     "out": "Sie wohnt im"
+    },
+    {
+     "id": "t_wort",
+     "type": "tag",
+     "text": "im *ersten Wort*, wenn alle still sind",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sie wohnt im",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "frage",
+       "antwort",
+       "wort"
+      ],
+      [
+       "pazifik",
+       "hafen",
+       "glaube"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "aufgerufen werden",
+       "color": "idea",
+       "size": 44,
+       "in": "Ganz oben",
+       "states": [
+        {
+         "at": "Dort sitzt die",
+         "state": "heavy"
+        },
+        {
+         "at": "Die Antwort darf",
+         "state": "normal"
+        },
+        {
+         "at": "ist draußen",
+         "state": "gold"
+        }
+       ]
+      },
+      "frage": {
+       "label": "Frage hören",
+       "color": "baby",
+       "size": 32,
+       "in": "Darunter drei",
+       "states": [
+        {
+         "at": "Die Frage hören",
+         "state": "check"
+        }
+       ]
+      },
+      "antwort": {
+       "label": "Antwort wissen",
+       "color": "baby",
+       "size": 32,
+       "in": "Darunter drei+0.15",
+       "states": [
+        {
+         "at": "Die Antwort wissen",
+         "state": "check"
+        }
+       ]
+      },
+      "wort": {
+       "label": "erstes Wort",
+       "sub": "in die Stille",
+       "color": "kids",
+       "size": 32,
+       "in": "Darunter drei+0.3",
+       "states": [
+        {
+         "at": "Aber das erste",
+         "state": "glow"
+        },
+        {
+         "at": "Dort sitzt die",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Hier ist der",
+         "state": "glow"
+        },
+        {
+         "at": "Die Antwort darf",
+         "state": "normal"
+        },
+        {
+         "at": "ist draußen",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "pazifik": {
+       "label": "Pazifik",
+       "color": "baby",
+       "size": 30,
+       "in": "Die Antwort wissen",
+       "states": [
+        {
+         "at": "Die Antwort wissen",
+         "state": "gold"
+        }
+       ]
+      },
+      "hafen": {
+       "label": "„Hier ist der Hafen.“",
+       "color": "idea",
+       "size": 28,
+       "in": "Hier ist der",
+       "states": [
+        {
+         "at": "Zu Hause fängt",
+         "state": "gold"
+        }
+       ]
+      },
+      "glaube": {
+       "label": "„Ich glaube …“",
+       "color": "kids",
+       "size": 30,
+       "in": "Ich glaube",
+       "states": [
+        {
+         "at": "Zwei Wörter die",
+         "state": "glow"
+        },
+        {
+         "at": "ist draußen",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter drei"
+    },
+    {
+     "id": "t_drei",
+     "type": "tag",
+     "text": "darunter: *drei Schubladen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter drei",
+     "out": "Die Frage hören"
+    },
+    {
+     "id": "t_kann",
+     "type": "tag",
+     "text": "hören, wissen: *kann er*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Frage hören",
+     "out": "Aber das erste"
+    },
+    {
+     "id": "t_stille",
+     "type": "tag",
+     "text": "das erste Wort *in die Stille*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber das erste",
+     "out": "Und jetzt"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_spannend",
+     "type": "stamp",
+     "text": "spannend",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Und jetzt",
+     "out": "Am Abend zeichnet"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend zeichnet",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "fenster1",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend zeichnet",
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "insel",
+     "type": "prop",
+     "kind": "paper",
+     "x": 420,
+     "y": 1318,
+     "w": 150,
+     "h": 100,
+     "rot": -0.06,
+     "sky": "#BFD9EA",
+     "grass": "#B8D89A",
+     "z": 3.7,
+     "in": "Am Abend zeichnet",
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "lilli0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F2CF6B",
+     "pants": "#C9B6E4",
+     "scale": 0.85,
+     "x": 610,
+     "look": "left",
+     "mood": "happy",
+     "keep": true,
+     "in": "Am Abend zeichnet",
+     "out": "Am nächsten Tag",
+     "moods": [
+      {
+       "at": "Hier ist der",
+       "mood": "laugh"
+      }
+     ]
+    },
+    {
+     "id": "t_abend",
+     "type": "tag",
+     "text": "am Abend: *Schatzinsel für Lilli*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend zeichnet",
+     "out": "Lilli ist fünf"
+    },
+    {
+     "id": "t_lilli",
+     "type": "tag",
+     "text": "Lilli, fünf: *schaut die ganze Zeit*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Lilli ist fünf",
+     "out": "Moritz redet einfach"
+    },
+    {
+     "id": "b_mo1",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "Hier ist der *Hafen*.",
+     "x": 450,
+     "y": 1000,
+     "maxW": 280,
+     "size": 40,
+     "in": "Moritz redet einfach",
+     "out": "Zu Hause fängt"
+    },
+    {
+     "id": "t_klein",
+     "type": "tag",
+     "text": "zu Hause: *ein kleines Wort*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Zu Hause fängt",
+     "out": "In der Klasse glaubt"
+    },
+    {
+     "id": "t_ganz",
+     "type": "tag",
+     "text": "in der Klasse: *gleich die ganze Antwort*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "In der Klasse glaubt",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_wichtig",
+     "type": "tag",
+     "text": "So. Jetzt der *wichtige* Teil.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Mama Petra hat"
+    }
+   ]
+  },
+  {
+   "at": "Mama Petra hat",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#A8C3A0",
+     "pants": "#5E5A66",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "in": "Mama Petra hat",
+     "out": "Am nächsten Tag",
+     "gestures": [
+      {
+       "at": "Ich glaube",
+       "kind": "raise",
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Ich glaube",
+       "end:Stille aufmachen"
+      ]
+     ]
+    },
+    {
+     "id": "t_idee",
+     "type": "tag",
+     "text": "Mamas Idee: *ein Startsatz*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama Petra hat",
+     "out": "Ich glaube"
+    },
+    {
+     "id": "b_m1",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Ich *glaube* …",
+     "x": 760,
+     "y": 930,
+     "maxW": 280,
+     "size": 44,
+     "in": "Ich glaube",
+     "out": "Die Antwort darf"
+    },
+    {
+     "id": "t_danach",
+     "type": "tag",
+     "text": "Die Antwort darf *danach* kommen.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Antwort darf",
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "fischer1",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4F8A8B",
+     "pants": "#5B5F7A",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am nächsten Tag",
+     "out": "end",
+     "moods": [
+      {
+       "at": "ist draußen",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "ruft Moritz auf",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "b_f2",
+     "type": "bubble",
+     "from": "fischer1",
+     "text": "Der höchste Berg *Österreichs*?",
+     "x": 760,
+     "y": 930,
+     "maxW": 300,
+     "size": 36,
+     "in": "fragt Frau Fischer",
+     "out": "Er schaut hoch"
+    },
+    {
+     "id": "b_mo2",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "Ich glaube … der *Großglockner*.",
+     "x": 450,
+     "y": 1000,
+     "maxW": 300,
+     "size": 34,
+     "in": "Er schaut hoch",
+     "out": "Die Stimme wackelt"
+    },
+    {
+     "id": "t_wackelt",
+     "type": "tag",
+     "text": "Stimme: *wackelt ein bisschen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Stimme wackelt",
+     "out": "ist draußen"
+    },
+    {
+     "id": "t_draussen",
+     "type": "tag",
+     "text": "Das erste Wort *ist draußen*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "ist draußen",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "ist draußen+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei weiß er",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Die Angst wohnt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Dort sitzt die",
+   "x": 847,
+   "y": 680
+  },
+  {
+   "at": "Hier ist der",
+   "x": 450,
+   "y": 1000
+  },
+  {
+   "at": "Ich glaube",
+   "x": 760,
+   "y": 930
+  },
+  {
+   "at": "Er schaut hoch",
+   "x": 450,
+   "y": 1000
+  },
+  {
+   "at": "ist draußen",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

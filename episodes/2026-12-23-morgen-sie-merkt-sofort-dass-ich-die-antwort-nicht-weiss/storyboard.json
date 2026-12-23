@@ -1,0 +1,806 @@
+{
+ "slug": "sie-merkt-sofort-dass-ich-die-antwort-nicht-weiss",
+ "title": "Sie merkt sofort, dass ich die Antwort nicht weiß.",
+ "cta": "kommentieren",
+ "hero": "moritz0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie merkt sofort …“",
+   "card": [
+    "Nächste Frage:",
+    "*Moritz ist dran.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Moritz ist elf. „Dass ich die Antwort nicht weiß“, denkt er, als Frau Fischer zu ihm schaut. Und diesmal stimmt es. Die Frage ist: Wie viele Menschen leben auf der Erde?",
+  "block1": "Frau Fischer merkt es wirklich. Aber was sie merkt, ist viel kleiner, als Moritz glaubt. Schau dir das als Schrank an. Moritz denkt, oben steht jetzt: „Moritz weiß nichts.“ Bei Frau Fischer liegt darunter viel mehr. Zeichnet die schönsten Karten. Hat immer die Hausübung. Hilft Samir beim Atlas. Und ganz klein: diese eine Frage, heute.",
+  "rehook1": "Und dann ist Folgendes passiert.",
+  "block2": "Moritz sagt leise: „Weiß ich nicht.“ Frau Fischer nickt. „Dann schätz mal.“ „Eine Million?“ „Größer.“ „Eine Milliarde?“ „Noch größer. Acht Milliarden.“ Moritz staunt. Er hat sich verschätzt. Aber er war mittendrin.",
+  "rehook2": "Das ist, was ich die Noch-Schublade nenne.",
+  "block3": "„Weiß ich nicht“ klingt wie eine Tür, die zufällt. „Weiß ich noch nicht, darf ich schätzen?“ lässt sie einen Spalt offen. Moritz schreibt sich den Satz vorn ins Geografieheft. Ganz weg ist die Angst nicht. Aber jetzt hat er einen Satz, wenn der Kopf leer ist.",
+  "closing": "Was sagt dein Kind, wenn es die Antwort nicht weiß?",
+  "cta": "„Weiß ich nicht“ oder „noch nicht“? Schreib mir in die Kommentare, was dein Kind sagt."
+ },
+ "question": [
+  "Was sagt dein Kind, wenn es",
+  "die Antwort nicht weiß?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "„Weiß ich nicht“",
+   "oder „noch nicht“?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Geografie",
+      "die Erde"
+     ],
+     "size": 44
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1352,
+     "w": 140,
+     "h": 48,
+     "text": [
+      "Geografie"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "moritz0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#8FA6D9",
+     "pants": "#8A8D96",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "hop": "einen Satz wenn",
+     "moods": [
+      {
+       "at": "Und diesmal stimmt",
+       "mood": "scared"
+      },
+      {
+       "at": "Frau Fischer merkt",
+       "mood": "worried"
+      },
+      {
+       "at": "Bei Frau Fischer",
+       "mood": "open"
+      },
+      {
+       "at": "Moritz sagt leise",
+       "mood": "sad"
+      },
+      {
+       "at": "Dann schätz",
+       "mood": "open"
+      },
+      {
+       "at": "Moritz staunt",
+       "mood": "wow"
+      },
+      {
+       "at": "Aber er war",
+       "mood": "smile"
+      },
+      {
+       "at": "Ganz weg ist",
+       "mood": "neutral"
+      },
+      {
+       "at": "einen Satz wenn",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Dann schätz",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Moritz schreibt sich",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "@-1.6",
+       "@-0.15"
+      ],
+      [
+       "Moritz sagt leise",
+       "end:Weiß ich nicht"
+      ],
+      [
+       "Million",
+       "end:Million"
+      ],
+      [
+       "Milliarde",
+       "end:Milliarde"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "fischer0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4F8A8B",
+     "pants": "#5B5F7A",
+     "x": 920,
+     "look": "left",
+     "mood": "neutral",
+     "moves": [
+      {
+       "at": "als Frau Fischer",
+       "x": 780,
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Frau Fischer merkt",
+       "mood": "smile"
+      },
+      {
+       "at": "Frau Fischer nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "Moritz staunt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Die Frage ist",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Noch größer",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Die Frage ist",
+       "end:der Erde"
+      ],
+      [
+       "Dann schätz",
+       "end:schätz mal"
+      ],
+      [
+       "Größer",
+       "end:Größer"
+      ],
+      [
+       "Noch größer",
+       "end:Milliarden"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Und dann ist"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Frau Fischer merkt"
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "moritz0",
+     "text": "Sie merkt sofort, dass ich die Antwort *nicht* *weiß*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Und diesmal stimmt"
+    },
+    {
+     "id": "t_moritz",
+     "type": "tag",
+     "text": "Moritz, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Moritz ist elf",
+     "out": "als Frau Fischer"
+    },
+    {
+     "id": "t_schaut",
+     "type": "tag",
+     "text": "Frau Fischer *schaut zu ihm*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "als Frau Fischer",
+     "out": "Und diesmal stimmt"
+    },
+    {
+     "id": "t_diesmal",
+     "type": "tag",
+     "text": "diesmal: *stimmt es*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Und diesmal stimmt",
+     "out": "Die Frage ist"
+    },
+    {
+     "id": "b_f1",
+     "type": "bubble",
+     "from": "fischer0",
+     "text": "Wie viele Menschen leben *auf* *der* *Erde*?",
+     "x": 740,
+     "y": 905,
+     "maxW": 330,
+     "size": 34,
+     "in": "Die Frage ist",
+     "out": "Frau Fischer merkt"
+    },
+    {
+     "id": "i_frage0",
+     "type": "icon",
+     "kind": "question",
+     "x": 450,
+     "y": 1010,
+     "size": 80,
+     "in": "Die Frage ist",
+     "out": "Frau Fischer merkt"
+    }
+   ]
+  },
+  {
+   "at": "Frau Fischer merkt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_merkt",
+     "type": "tag",
+     "text": "Sie merkt es *wirklich*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Frau Fischer merkt",
+     "out": "Aber was sie"
+    },
+    {
+     "id": "t_kleiner",
+     "type": "tag",
+     "text": "Was sie merkt, ist *viel kleiner*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber was sie",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Moritz denkt oben"
+    },
+    {
+     "id": "th_nichts",
+     "type": "thought",
+     "from": "moritz0",
+     "text": "Moritz weiß *nichts*.",
+     "x": 440,
+     "y": 1040,
+     "maxW": 280,
+     "size": 40,
+     "in": "Moritz denkt oben",
+     "out": "Bei Frau Fischer"
+    },
+    {
+     "id": "t_mehr",
+     "type": "tag",
+     "text": "bei Frau Fischer: *viel mehr*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Frau Fischer",
+     "out": "Und ganz klein"
+    },
+    {
+     "id": "t_heute",
+     "type": "tag",
+     "text": "ganz klein: *diese eine Frage, heute*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und ganz klein",
+     "out": "Und dann ist"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "karten",
+       "haus",
+       "atlas"
+      ],
+      [
+       "frage",
+       "noch"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Moritz",
+       "color": "idea",
+       "size": 46,
+       "in": "Schau dir das",
+       "states": [
+        {
+         "at": "Moritz denkt oben",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Bei Frau Fischer",
+         "state": "normal"
+        },
+        {
+         "at": "einen Satz wenn",
+         "state": "gold"
+        }
+       ]
+      },
+      "karten": {
+       "label": "Karten",
+       "sub": "die schönsten",
+       "color": "baby",
+       "size": 36,
+       "in": "Zeichnet die schönsten",
+       "states": [
+        {
+         "at": "Zeichnet die schönsten",
+         "state": "gold"
+        }
+       ]
+      },
+      "haus": {
+       "label": "Hausübung",
+       "sub": "immer",
+       "color": "baby",
+       "size": 36,
+       "in": "Hat immer die",
+       "states": [
+        {
+         "at": "Hat immer die",
+         "state": "gold"
+        }
+       ]
+      },
+      "atlas": {
+       "label": "Atlas",
+       "sub": "hilft Samir",
+       "color": "baby",
+       "size": 36,
+       "in": "Hilft Samir beim",
+       "states": [
+        {
+         "at": "Hilft Samir beim",
+         "state": "gold"
+        }
+       ]
+      },
+      "frage": {
+       "label": "eine Frage",
+       "sub": "heute",
+       "color": "kids",
+       "size": 34,
+       "in": "Und ganz klein",
+       "states": [
+        {
+         "at": "Und ganz klein",
+         "state": "glow"
+        },
+        {
+         "at": "Und dann ist",
+         "state": "normal"
+        },
+        {
+         "at": "Dann schätz",
+         "state": "open"
+        },
+        {
+         "at": "Aber er war",
+         "state": "check"
+        }
+       ]
+      },
+      "noch": {
+       "label": "noch nicht",
+       "sub": "darf ich schätzen?",
+       "color": "idea",
+       "size": 34,
+       "in": "Das ist was ich",
+       "states": [
+        {
+         "at": "Das ist was ich",
+         "state": "glow"
+        },
+        {
+         "at": "lässt sie einen",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_folgendes",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes* passiert:",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "Moritz sagt leise"
+    }
+   ]
+  },
+  {
+   "at": "Moritz sagt leise",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "b_mo1",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "Weiß ich *nicht*.",
+     "x": 440,
+     "y": 1000,
+     "maxW": 260,
+     "size": 42,
+     "in": "Moritz sagt leise",
+     "out": "Frau Fischer nickt"
+    },
+    {
+     "id": "t_nickt",
+     "type": "tag",
+     "text": "Frau Fischer *nickt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Frau Fischer nickt",
+     "out": "Dann schätz"
+    },
+    {
+     "id": "b_f2",
+     "type": "bubble",
+     "from": "fischer0",
+     "text": "Dann *schätz* mal.",
+     "x": 740,
+     "y": 905,
+     "maxW": 280,
+     "size": 42,
+     "in": "Dann schätz",
+     "out": "Million"
+    },
+    {
+     "id": "b_mo2",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "Eine *Million*?",
+     "x": 440,
+     "y": 1000,
+     "maxW": 260,
+     "size": 42,
+     "in": "Million",
+     "out": "Größer"
+    },
+    {
+     "id": "b_f3",
+     "type": "bubble",
+     "from": "fischer0",
+     "text": "*Größer*.",
+     "x": 740,
+     "y": 905,
+     "maxW": 240,
+     "size": 46,
+     "in": "Größer",
+     "out": "Milliarde"
+    },
+    {
+     "id": "b_mo3",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "Eine *Milliarde*?",
+     "x": 440,
+     "y": 1000,
+     "maxW": 260,
+     "size": 42,
+     "in": "Milliarde",
+     "out": "Noch größer"
+    },
+    {
+     "id": "b_f4",
+     "type": "bubble",
+     "from": "fischer0",
+     "text": "Noch größer: *acht* *Milliarden*.",
+     "x": 740,
+     "y": 905,
+     "maxW": 300,
+     "size": 38,
+     "in": "Noch größer",
+     "out": "Moritz staunt"
+    },
+    {
+     "id": "zahl",
+     "type": "card",
+     "x": 540,
+     "y": 960,
+     "lines": [
+      "8 000 000 000",
+      "*Menschen*"
+     ],
+     "size": 50,
+     "in": "Moritz staunt",
+     "out": "Er hat sich"
+    },
+    {
+     "id": "t_mitten",
+     "type": "tag",
+     "text": "verschätzt – *aber mittendrin*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Er hat sich",
+     "out": "Das ist was ich"
+    }
+   ]
+  },
+  {
+   "at": "Das ist was ich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_noch",
+     "type": "stamp",
+     "text": "Noch-Schublade",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 56,
+     "in": "Das ist was ich",
+     "out": "Weiß ich nicht klingt"
+    }
+   ]
+  },
+  {
+   "at": "Weiß ich nicht klingt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_tuer",
+     "type": "tag",
+     "text": "„Weiß ich nicht“: *Tür zu*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Weiß ich nicht klingt",
+     "out": "Weiß ich noch"
+    },
+    {
+     "id": "satz",
+     "type": "card",
+     "x": 540,
+     "y": 960,
+     "lines": [
+      "Weiß ich *noch* nicht.",
+      "Darf ich *schätzen*?"
+     ],
+     "size": 44,
+     "in": "Weiß ich noch",
+     "out": "Moritz schreibt sich"
+    },
+    {
+     "id": "t_heft",
+     "type": "tag",
+     "text": "vorn *ins Geografieheft*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Moritz schreibt sich",
+     "out": "Ganz weg ist"
+    },
+    {
+     "id": "zettel",
+     "type": "card",
+     "x": 560,
+     "y": 1190,
+     "lines": [
+      "Weiß ich *noch* nicht.",
+      "Darf ich schätzen?"
+     ],
+     "size": 22,
+     "in": "Moritz schreibt sich",
+     "out": "end"
+    },
+    {
+     "id": "t_weg",
+     "type": "tag",
+     "text": "Angst: *noch nicht ganz weg*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz weg ist",
+     "out": "Aber jetzt hat"
+    },
+    {
+     "id": "t_satz",
+     "type": "tag",
+     "text": "jetzt: *ein Satz für den leeren Kopf*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber jetzt hat",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "einen Satz wenn+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Und diesmal stimmt",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Frau Fischer merkt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Moritz denkt oben",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Und ganz klein",
+   "x": 310,
+   "y": 792
+  },
+  {
+   "at": "Dann schätz",
+   "x": 740,
+   "y": 930
+  },
+  {
+   "at": "Noch größer",
+   "x": 740,
+   "y": 930
+  },
+  {
+   "at": "Das ist was ich",
+   "x": 770,
+   "y": 792
+  },
+  {
+   "at": "Aber jetzt hat",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

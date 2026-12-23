@@ -1,0 +1,788 @@
+{
+ "slug": "wenn-ich-falsch-antworte-hoert-es-die-ganze-klasse",
+ "title": "Wenn ich falsch antworte, hört es die ganze Klasse.",
+ "cta": "teilen",
+ "hero": "moritz0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Wenn ich falsch antworte …“",
+   "card": [
+    "24 Kinder.",
+    "*Ein falsches Wort.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Moritz ist elf. „Hört es die ganze Klasse“, denkt er, und seine Hand bleibt unten. Dabei hat letzte Woche Sophie falsch geantwortet, und Moritz weiß nicht mehr, was sie gesagt hat.",
+  "block1": "„Die ganze Klasse“ ist ein Wort für ganz oben. Darunter sitzen dreiundzwanzig einzelne Kinder. Schau dir das als Knoten an. Samir zeichnet einen Drachen. Sophie schaut aus dem Fenster. Max wartet schon auf die nächste Frage. Jeder ist gerade in seinem eigenen Kopf.",
+  "rehook1": "Mal ehrlich: Weißt du noch, wer bei dir damals falsch geantwortet hat?",
+  "block2": "Moritz probiert es aus. In der Pause fragt er Samir: „Weißt du noch, was Sophie letzte Woche gesagt hat?“ Samir zuckt mit den Schultern. „Keine Ahnung. Wieso?“ Moritz fragt noch zwei andere. Keiner weiß es.",
+  "rehook2": "Bleib bis zum letzten Punkt, der verändert am meisten.",
+  "block3": "Moritz nimmt sich etwas Kleines vor. Wenn er drankommt, schaut er nicht in die ganze Klasse. Er schaut zu Samir. Am Freitag ist es so weit. „Der kleinste Kontinent?“ Moritz sagt: „Europa?“ Falsch, es ist Australien. Samir nickt ihm kurz zu und zeichnet weiter. Das war’s.",
+  "closing": "An wen denkt dein Kind, wenn es „die ganze Klasse“ sagt?",
+  "cta": "Schick das jemandem, dessen Kind lieber schweigt, als falsch zu antworten."
+ },
+ "question": [
+  "An wen denkt dein Kind, wenn es",
+  "„die ganze Klasse“ sagt?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an jemanden, dessen Kind",
+   "lieber schweigt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Geografie",
+      "Kontinente"
+     ],
+     "size": 44
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 390,
+     "w": 470,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 380,
+     "y": 1352,
+     "w": 140,
+     "h": 48,
+     "text": [
+      "Geografie"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "moritz0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#8FA6D9",
+     "pants": "#8A8D96",
+     "x": 270,
+     "look": "right",
+     "mood": "worried",
+     "hop": "zeichnet weiter",
+     "moods": [
+      {
+       "at": "Dabei hat letzte",
+       "mood": "neutral"
+      },
+      {
+       "at": "und Moritz weiß",
+       "mood": "open"
+      },
+      {
+       "at": "Die ganze Klasse ist",
+       "mood": "neutral"
+      },
+      {
+       "at": "Jeder ist gerade",
+       "mood": "smile"
+      },
+      {
+       "at": "Moritz probiert es",
+       "mood": "open"
+      },
+      {
+       "at": "Keiner weiß es",
+       "mood": "wow"
+      },
+      {
+       "at": "Am Freitag ist",
+       "mood": "worried"
+      },
+      {
+       "at": "Falsch es ist",
+       "mood": "sad"
+      },
+      {
+       "at": "Samir nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "zeichnet weiter",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Moritz probiert es",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Er schaut zu Samir",
+       "kind": "wave",
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "@-1.7",
+       "@-0.15"
+      ],
+      [
+       "fragt er Samir",
+       "Samir zuckt-0.2"
+      ],
+      [
+       "Moritz sagt Europa",
+       "end:Europa"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "samir0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F0A868",
+     "pants": "#5E5A66",
+     "x": 510,
+     "look": "right",
+     "mood": "smile",
+     "moods": [
+      {
+       "at": "Samir zuckt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Samir nickt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Samir zuckt",
+       "kind": "shrug",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Keine Ahnung",
+       "end:Wieso"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "sophie0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#A8D8C0",
+     "pants": "#5B6F9A",
+     "x": 830,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Moritz probiert es",
+     "moods": [
+      {
+       "at": "Sophie schaut aus",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 160,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Jeder ist gerade"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 270,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei hat letzte"
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "moritz0",
+     "text": "Wenn ich falsch antworte, hört es *die* *ganze* *Klasse*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei hat letzte"
+    },
+    {
+     "id": "t_moritz",
+     "type": "tag",
+     "text": "Moritz, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Moritz ist elf",
+     "out": "seine Hand bleibt"
+    },
+    {
+     "id": "t_hand",
+     "type": "tag",
+     "text": "Hand: *bleibt unten*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "seine Hand bleibt",
+     "out": "Dabei hat letzte"
+    },
+    {
+     "id": "t_sophie",
+     "type": "tag",
+     "text": "letzte Woche: *Sophie, falsch*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Dabei hat letzte",
+     "out": "und Moritz weiß"
+    },
+    {
+     "id": "t_vergessen",
+     "type": "tag",
+     "text": "Was hat sie gesagt? *Weiß er nicht mehr.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "und Moritz weiß",
+     "out": "Die ganze Klasse ist"
+    },
+    {
+     "id": "i_frage0",
+     "type": "icon",
+     "kind": "question",
+     "x": 830,
+     "y": 1030,
+     "size": 76,
+     "in": "und Moritz weiß",
+     "out": "Die ganze Klasse ist"
+    }
+   ]
+  },
+  {
+   "at": "Die ganze Klasse ist",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowGap": 150,
+     "nodeH": 96,
+     "levels": [
+      [
+       {
+        "id": "k_oben",
+        "label": "die ganze Klasse",
+        "color": "idea",
+        "size": 42,
+        "in": "Die ganze Klasse ist+0.5",
+        "states": [
+         {
+          "at": "Die ganze Klasse ist",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Jeder ist gerade",
+          "state": "normal"
+         },
+         {
+          "at": "zeichnet weiter",
+          "state": "gold"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "k_samir",
+        "label": "Samir",
+        "sub": "zeichnet",
+        "color": "baby",
+        "size": 34,
+        "in": "Samir zeichnet",
+        "states": [
+         {
+          "at": "Er schaut zu Samir",
+          "state": "glow"
+         },
+         {
+          "at": "Samir nickt",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "k_sophie",
+        "label": "Sophie",
+        "sub": "schaut raus",
+        "color": "baby",
+        "size": 34,
+        "in": "Sophie schaut aus"
+       },
+       {
+        "id": "k_max",
+        "label": "Max",
+        "sub": "wartet",
+        "color": "baby",
+        "size": 34,
+        "in": "Max wartet schon"
+       },
+       {
+        "id": "k_andere",
+        "label": "20 andere",
+        "sub": "eigene Köpfe",
+        "color": "baby",
+        "size": 32,
+        "in": "Jeder ist gerade"
+       }
+      ],
+      [
+       {
+        "id": "k_antw",
+        "label": "Sophies Antwort",
+        "emptyLabel": "weiß keiner mehr",
+        "color": "kids",
+        "size": 30,
+        "in": "Keiner weiß es",
+        "states": [
+         {
+          "at": "Keiner weiß es",
+          "state": "empty"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "k_oben",
+       "to": "k_samir",
+       "style": "gold",
+       "in": "Samir zeichnet"
+      },
+      {
+       "from": "k_oben",
+       "to": "k_sophie",
+       "style": "gold",
+       "in": "Sophie schaut aus"
+      },
+      {
+       "from": "k_oben",
+       "to": "k_max",
+       "style": "gold",
+       "in": "Max wartet schon"
+      },
+      {
+       "from": "k_oben",
+       "to": "k_andere",
+       "style": "gold",
+       "in": "Jeder ist gerade"
+      }
+     ],
+     "in": "Die ganze Klasse ist+0.5",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "„die ganze Klasse“: *ein Wort für oben*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Die ganze Klasse ist",
+     "out": "Darunter sitzen"
+    },
+    {
+     "id": "t_23",
+     "type": "tag",
+     "text": "darunter: *dreiundzwanzig Kinder*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter sitzen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_knoten",
+     "type": "tag",
+     "text": "Schau dir das als *Knoten* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Samir zeichnet"
+    },
+    {
+     "id": "t_kopf",
+     "type": "tag",
+     "text": "jeder *in seinem eigenen Kopf*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Jeder ist gerade",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_ehrlich",
+     "type": "tag",
+     "text": "Mal ehrlich: *Weißt du’s noch?*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "Moritz probiert es"
+    },
+    {
+     "id": "i_frage1",
+     "type": "icon",
+     "kind": "question",
+     "x": 820,
+     "y": 1060,
+     "size": 80,
+     "in": "Mal ehrlich",
+     "out": "Moritz probiert es"
+    }
+   ]
+  },
+  {
+   "at": "Moritz probiert es",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_probiert",
+     "type": "tag",
+     "text": "Moritz *probiert es aus*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Moritz probiert es",
+     "out": "fragt er Samir"
+    },
+    {
+     "id": "b_mo1",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "Weißt du noch, was *Sophie* gesagt hat?",
+     "x": 420,
+     "y": 990,
+     "maxW": 320,
+     "size": 34,
+     "in": "fragt er Samir",
+     "out": "Samir zuckt"
+    },
+    {
+     "id": "t_zuckt",
+     "type": "tag",
+     "text": "Samir *zuckt mit den Schultern*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Samir zuckt",
+     "out": "Keine Ahnung"
+    },
+    {
+     "id": "b_s1",
+     "type": "bubble",
+     "from": "samir0",
+     "text": "Keine *Ahnung*. Wieso?",
+     "x": 680,
+     "y": 960,
+     "maxW": 300,
+     "size": 38,
+     "in": "Keine Ahnung",
+     "out": "Moritz fragt noch"
+    },
+    {
+     "id": "t_zwei",
+     "type": "tag",
+     "text": "noch *zwei andere* gefragt",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Moritz fragt noch",
+     "out": "Keiner weiß es"
+    },
+    {
+     "id": "t_keiner",
+     "type": "tag",
+     "text": "*Keiner* weiß es.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Keiner weiß es",
+     "out": "Bleib bis zum"
+    }
+   ]
+  },
+  {
+   "at": "Bleib bis zum",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_bleib",
+     "type": "tag",
+     "text": "Bleib bis zum *letzten Punkt*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Bleib bis zum",
+     "out": "Moritz nimmt sich"
+    }
+   ]
+  },
+  {
+   "at": "Moritz nimmt sich",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_klein",
+     "type": "tag",
+     "text": "etwas *Kleines*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Moritz nimmt sich",
+     "out": "Wenn er drankommt"
+    },
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "nicht in *die ganze Klasse*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Wenn er drankommt",
+     "out": "Er schaut zu Samir"
+    },
+    {
+     "id": "faden",
+     "type": "link",
+     "from": {
+      "x": 330,
+      "y": 1080
+     },
+     "to": {
+      "x": 470,
+      "y": 1080
+     },
+     "style": "gold",
+     "in": "Er schaut zu Samir",
+     "out": "end"
+    },
+    {
+     "id": "t_samir",
+     "type": "tag",
+     "text": "Er schaut *zu Samir*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Er schaut zu Samir",
+     "out": "Am Freitag ist"
+    },
+    {
+     "id": "fischer0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4F8A8B",
+     "pants": "#5B5F7A",
+     "x": 880,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Freitag ist",
+     "out": "end",
+     "talk": [
+      [
+       "Der kleinste Kontinent",
+       "end:kleinste Kontinent"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Der kleinste Kontinent",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "b_f1",
+     "type": "bubble",
+     "from": "fischer0",
+     "text": "Der *kleinste* Kontinent?",
+     "x": 770,
+     "y": 920,
+     "maxW": 300,
+     "size": 38,
+     "in": "Der kleinste Kontinent",
+     "out": "Moritz sagt Europa"
+    },
+    {
+     "id": "b_mo2",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "*Europa*?",
+     "x": 420,
+     "y": 1000,
+     "maxW": 240,
+     "size": 46,
+     "in": "Moritz sagt Europa",
+     "out": "Falsch es ist"
+    },
+    {
+     "id": "t_falsch",
+     "type": "tag",
+     "text": "falsch: *Australien*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Falsch es ist",
+     "out": "Samir nickt"
+    },
+    {
+     "id": "t_nickt",
+     "type": "tag",
+     "text": "Samir nickt *und zeichnet weiter*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Samir nickt",
+     "out": "end"
+    },
+    {
+     "id": "st_das",
+     "type": "stamp",
+     "text": "Das war’s.",
+     "x": 760,
+     "y": 1080,
+     "rot": -0.07,
+     "size": 52,
+     "in": "zeichnet weiter+0.5",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hat letzte",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Die ganze Klasse ist",
+   "x": 540,
+   "y": 518
+  },
+  {
+   "at": "Samir zeichnet",
+   "x": 185,
+   "y": 668
+  },
+  {
+   "at": "Jeder ist gerade",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Keiner weiß es",
+   "x": 540,
+   "y": 818
+  },
+  {
+   "at": "Er schaut zu Samir",
+   "x": 400,
+   "y": 1080
+  },
+  {
+   "at": "Moritz sagt Europa",
+   "x": 420,
+   "y": 1000
+  },
+  {
+   "at": "zeichnet weiter",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

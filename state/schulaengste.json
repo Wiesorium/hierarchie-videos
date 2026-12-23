@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-22 19:45",
+  "eingelesen": "2026-12-23 04:44",
   "statusspalte": "O"
  },
  "winkel": [
@@ -783,16 +783,18 @@
   },
   {
    "angst": "Angst, aufgerufen zu werden",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Moritz, elf, 1. Klasse Mittelschule; Mama Petra (kurze blonde Haare, salbeigrüner Pulli), Papa Georg (kurze dunkle Haare, Brille, weinroter Pulli), kleine Schwester Lilli (5, blonder Pferdeschwanz, gelbes Shirt); Klassenlehrerin und Geografielehrerin Frau Fischer (kurze graue Haare, Brille, petrolblaue Strickjacke); Banknachbar Samir (schwarze kurze Haare, oranges Shirt, zeichnet in jeder Stunde einen Drachen); Sophie aus der Klasse (dunkler Pferdeschwanz, mintgrünes Shirt); Max aus der Klasse (blonde Stachelhaare, rotes Shirt, zeigt immer als Erster auf); Moritz: braune kurze Haare, kornblumenblaues Shirt, graue Hose, zeichnet Landkarten von erfundenen Inseln. Stoff der Reihe: Geografie (Ozeane, Kontinente, Flüsse, Berge). Orte: Klassenzimmer mit Tafel „Geografie“ (Moritz in der zweiten Reihe neben Samir), Küchentisch am Abend mit Mondfenster, Pausenhof mit Baum. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Bitte nicht ich. Ich schau nach unten und mach mich unsichtbar.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-morgen-bitte-nicht-ich-ich-mach-mich-unsichtbar",
+     "titel": "Bitte nicht ich. Ich schau nach unten und mach mich unsichtbar.",
+     "online": "2026-12-26 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

@@ -1,0 +1,824 @@
+{
+ "slug": "max-zeigt-auf-und-weiss-es-sofort",
+ "title": "Max zeigt auf und weiß es sofort – ich bräuchte ewig.",
+ "cta": "teaser",
+ "hero": "moritz0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max zeigt auf.“",
+   "card": [
+    "Moritz denkt noch.",
+    "*Schon vorbei.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Moritz ist elf. „Und weiß es sofort – ich bräuchte ewig“, denkt er. Dabei zeichnet Moritz seit Jahren Landkarten. Frau Fischer hat nach dem längsten Fluss Europas gefragt. Max’ Hand war oben, bevor der Satz fertig war.",
+  "block1": "Moritz vergleicht sein Unten mit Max’ Oben. Schau dir das als Knoten an. Bei Max sieht er nur den obersten Knoten: die Hand. Bei sich selbst sieht er alles darunter. Die Frage hören. Die Karte im Kopf aufklappen. Nach Osten wandern, bis zum längsten blauen Strich. Das fühlt sich an wie ewig.",
+  "rehook1": "Und jetzt vergleich das mal damit.",
+  "block2": "Unter Max’ Hand liegen auch Knoten. Max hat die Seite gestern im Atlas angeschaut. Und Max sagt oft einfach das Erste, was ihm einfällt. Manchmal stimmt es, manchmal nicht. Das ist auch ein Weg, nur ein anderer. Von außen sieht man nur die Hand.",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "In der Pause stellt Samir die Frage noch einmal und zählt mit. Eins, zwei, drei, vier. „Die Wolga!“ Vier Sekunden. Nicht ewig. Beim nächsten Mal gönnt sich Moritz seine vier Sekunden. Dann zeigt er auf, auch wenn Max schneller war.",
+  "closing": "Wie lange dauert „ewig“ bei deinem Kind wirklich?",
+  "cta": "Im nächsten Teil: was Moritz glaubt, dass die ganze Klasse hört. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Wie lange dauert „ewig“",
+  "bei deinem Kind wirklich?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Was hört",
+   "die ganze Klasse?"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Geografie",
+      "Flüsse"
+     ],
+     "size": 44
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 300,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 290,
+     "y": 1352,
+     "w": 140,
+     "h": 48,
+     "text": [
+      "Geografie"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "moritz0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#8FA6D9",
+     "pants": "#8A8D96",
+     "x": 280,
+     "look": "right",
+     "mood": "worried",
+     "hop": "Dann zeigt er",
+     "moods": [
+      {
+       "at": "Dabei zeichnet Moritz",
+       "mood": "neutral"
+      },
+      {
+       "at": "Hand war oben",
+       "mood": "sad"
+      },
+      {
+       "at": "Moritz vergleicht sein",
+       "mood": "worried"
+      },
+      {
+       "at": "Unter Max",
+       "mood": "neutral"
+      },
+      {
+       "at": "Das ist auch",
+       "mood": "open"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "neutral"
+      },
+      {
+       "at": "Die Wolga",
+       "mood": "happy"
+      },
+      {
+       "at": "Nicht ewig",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Die Karte im",
+       "kind": "think",
+       "dur": 2.0
+      },
+      {
+       "at": "Dann zeigt er",
+       "kind": "raise",
+       "dur": 2.0
+      }
+     ],
+     "talk": [
+      [
+       "@-1.6",
+       "@-0.15"
+      ],
+      [
+       "Die Wolga",
+       "end:Die Wolga"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#E58E8E",
+     "pants": "#5B6F9A",
+     "x": 610,
+     "look": "right",
+     "mood": "happy",
+     "gestures": [
+      {
+       "at": "@-1.7",
+       "kind": "raise",
+       "dur": 2.4
+      },
+      {
+       "at": "Hand war oben",
+       "kind": "raise",
+       "dur": 2.0
+      }
+     ],
+     "moods": [
+      {
+       "at": "Und Max sagt",
+       "mood": "grin"
+      }
+     ],
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "fischer0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4F8A8B",
+     "pants": "#5B5F7A",
+     "x": 920,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "In der Pause",
+     "talk": [
+      [
+       "Frau Fischer hat",
+       "end:Fluss Europas"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 170,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 280,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei zeichnet Moritz"
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "moritz0",
+     "text": "Max zeigt auf und weiß es sofort – ich bräuchte *ewig*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei zeichnet Moritz"
+    },
+    {
+     "id": "t_moritz",
+     "type": "tag",
+     "text": "Moritz, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Moritz ist elf",
+     "out": "Dabei zeichnet Moritz"
+    },
+    {
+     "id": "t_karten",
+     "type": "tag",
+     "text": "zeichnet seit Jahren *Landkarten*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei zeichnet Moritz",
+     "out": "Frau Fischer hat"
+    },
+    {
+     "id": "b_f1",
+     "type": "bubble",
+     "from": "fischer0",
+     "text": "Der längste *Fluss* *Europas*?",
+     "x": 790,
+     "y": 920,
+     "maxW": 300,
+     "size": 36,
+     "in": "Frau Fischer hat",
+     "out": "Hand war oben"
+    },
+    {
+     "id": "t_hand",
+     "type": "tag",
+     "text": "Max: Hand oben – *sofort*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Hand war oben",
+     "out": "Moritz vergleicht sein"
+    },
+    {
+     "id": "i_ausruf",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 690,
+     "y": 1060,
+     "size": 56,
+     "in": "Hand war oben",
+     "out": "Moritz vergleicht sein"
+    }
+   ]
+  },
+  {
+   "at": "Moritz vergleicht sein",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_vergl",
+     "type": "tag",
+     "text": "sein Unten – *Max’ Oben*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Moritz vergleicht sein",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_knoten",
+     "type": "tag",
+     "text": "Schau dir das als *Knoten* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Bei Max sieht"
+    },
+    {
+     "id": "t_maxnur",
+     "type": "tag",
+     "text": "bei Max: *nur die Hand*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Max sieht",
+     "out": "Bei sich selbst"
+    },
+    {
+     "id": "t_alles",
+     "type": "tag",
+     "text": "bei sich: *alles darunter*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei sich selbst",
+     "out": "Die Frage hören"
+    },
+    {
+     "id": "t_ewig",
+     "type": "tag",
+     "text": "fühlt sich an wie *ewig*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das fühlt sich",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "baum_max",
+     "type": "tree",
+     "x": 290,
+     "y": 470,
+     "w": 420,
+     "rowGap": 112,
+     "nodeH": 86,
+     "levels": [
+      [
+       {
+        "id": "m_oben",
+        "label": "Max: Hand oben",
+        "color": "idea",
+        "size": 34,
+        "in": "Bei Max sieht",
+        "states": [
+         {
+          "at": "Bei Max sieht",
+          "state": "glow"
+         },
+         {
+          "at": "Bei sich selbst",
+          "state": "normal"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "m1",
+        "label": "gestern im Atlas",
+        "color": "baby",
+        "size": 30,
+        "in": "Max hat die Seite"
+       }
+      ],
+      [
+       {
+        "id": "m2",
+        "label": "sagt das Erste",
+        "color": "baby",
+        "size": 30,
+        "in": "Und Max sagt",
+        "states": [
+         {
+          "at": "Das ist auch",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "m_oben",
+       "to": "m1",
+       "style": "gold",
+       "in": "Max hat die Seite"
+      },
+      {
+       "from": "m1",
+       "to": "m2",
+       "style": "gold",
+       "in": "Und Max sagt"
+      }
+     ],
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "baum_mo",
+     "type": "tree",
+     "x": 790,
+     "y": 470,
+     "w": 420,
+     "rowGap": 112,
+     "nodeH": 86,
+     "levels": [
+      [
+       {
+        "id": "l_oben",
+        "label": "Moritz: ewig",
+        "color": "kids",
+        "size": 34,
+        "in": "Bei sich selbst",
+        "states": [
+         {
+          "at": "Das fühlt sich",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Nicht ewig",
+          "state": "gold"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "l1",
+        "label": "Frage hören",
+        "color": "baby",
+        "size": 30,
+        "in": "Die Frage hören",
+        "states": [
+         {
+          "at": "Eins zwei",
+          "state": "check"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "l2",
+        "label": "Karte aufklappen",
+        "color": "baby",
+        "size": 30,
+        "in": "Die Karte im",
+        "states": [
+         {
+          "at": "Eins zwei+0.6",
+          "state": "check"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "l3",
+        "label": "nach Osten",
+        "color": "baby",
+        "size": 30,
+        "in": "Nach Osten wandern",
+        "states": [
+         {
+          "at": "Eins zwei+1.2",
+          "state": "check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "l_oben",
+       "to": "l1",
+       "style": "gold",
+       "in": "Die Frage hören"
+      },
+      {
+       "from": "l1",
+       "to": "l2",
+       "style": "gold",
+       "in": "Die Karte im"
+      },
+      {
+       "from": "l2",
+       "to": "l3",
+       "style": "gold",
+       "in": "Nach Osten wandern"
+      }
+     ],
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_vergl",
+     "type": "stamp",
+     "text": "vergleich mal",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Und jetzt vergleich",
+     "out": "Unter Max"
+    }
+   ]
+  },
+  {
+   "at": "Unter Max",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_unter",
+     "type": "tag",
+     "text": "unter Max’ Hand: *auch Knoten*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Unter Max",
+     "out": "Max hat die Seite"
+    },
+    {
+     "id": "t_atlas",
+     "type": "tag",
+     "text": "gestern: *Atlas, genau diese Seite*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Max hat die Seite",
+     "out": "Und Max sagt"
+    },
+    {
+     "id": "t_erste",
+     "type": "tag",
+     "text": "sagt *das Erste*, was kommt",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und Max sagt",
+     "out": "Manchmal stimmt es"
+    },
+    {
+     "id": "t_manch",
+     "type": "tag",
+     "text": "manchmal richtig, *manchmal nicht*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Manchmal stimmt es",
+     "out": "Das ist auch"
+    },
+    {
+     "id": "t_weg",
+     "type": "tag",
+     "text": "auch ein Weg – *nur ein anderer*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das ist auch",
+     "out": "Von außen sieht"
+    },
+    {
+     "id": "t_aussen",
+     "type": "tag",
+     "text": "von außen: *nur die Hand*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Von außen sieht",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_konkret",
+     "type": "tag",
+     "text": "Ich zeig dir, wie das *konkret* aussieht.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "baum_hof",
+     "type": "prop",
+     "kind": "tree",
+     "x": 960,
+     "w": 150,
+     "h": 330,
+     "in": "In der Pause",
+     "out": "end"
+    },
+    {
+     "id": "samir0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F0A868",
+     "pants": "#5E5A66",
+     "x": 600,
+     "look": "left",
+     "mood": "smile",
+     "in": "In der Pause",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Die Wolga",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Eins zwei-0.22",
+       "kind": "clap",
+       "dur": 2.4,
+       "rate": 1.6
+      },
+      {
+       "at": "Nicht ewig",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "stellt Samir die",
+       "end:zählt mit"
+      ]
+     ]
+    },
+    {
+     "id": "b_s1",
+     "type": "bubble",
+     "from": "samir0",
+     "text": "Der längste *Fluss* *Europas*?",
+     "x": 700,
+     "y": 950,
+     "maxW": 300,
+     "size": 36,
+     "in": "stellt Samir die",
+     "out": "Eins zwei"
+    },
+    {
+     "id": "zaehler",
+     "type": "card",
+     "x": 540,
+     "y": 960,
+     "lines": [
+      "1 · 2 · 3 · 4"
+     ],
+     "size": 56,
+     "in": "Eins zwei",
+     "out": "Die Wolga"
+    },
+    {
+     "id": "b_mo1",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "Die *Wolga*!",
+     "x": 430,
+     "y": 1000,
+     "maxW": 260,
+     "size": 46,
+     "in": "Die Wolga",
+     "out": "Vier Sekunden"
+    },
+    {
+     "id": "t_vier",
+     "type": "tag",
+     "text": "*Vier Sekunden.* Nicht ewig.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Vier Sekunden",
+     "out": "Beim nächsten Mal"
+    },
+    {
+     "id": "uhr",
+     "type": "icon",
+     "kind": "clock",
+     "x": 800,
+     "y": 1080,
+     "size": 80,
+     "in": "Vier Sekunden",
+     "out": "Beim nächsten Mal"
+    },
+    {
+     "id": "t_naechst",
+     "type": "tag",
+     "text": "nächstes Mal: *seine vier Sekunden*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Beim nächsten Mal",
+     "out": "Dann zeigt er"
+    },
+    {
+     "id": "t_auf",
+     "type": "tag",
+     "text": "dann: *Hand hoch*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Dann zeigt er",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 280,
+     "y": 1020,
+     "size": 46,
+     "in": "Dann zeigt er+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Hand war oben",
+   "x": 610,
+   "y": 1060
+  },
+  {
+   "at": "Moritz vergleicht sein",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Bei Max sieht",
+   "x": 290,
+   "y": 513
+  },
+  {
+   "at": "Das fühlt sich",
+   "x": 790,
+   "y": 513
+  },
+  {
+   "at": "Unter Max",
+   "x": 290,
+   "y": 625
+  },
+  {
+   "at": "Von außen sieht",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Die Wolga",
+   "x": 430,
+   "y": 1000
+  },
+  {
+   "at": "Dann zeigt er",
+   "x": 280,
+   "y": 1060
+  }
+ ]
+}
