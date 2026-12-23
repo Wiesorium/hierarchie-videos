@@ -1,0 +1,122 @@
+{
+ "slug": "wieder-ein-minus-fuer-die-mitarbeit",
+ "title": "Sie kriegen’s eh mit, wenn ich wieder ein Minus für die Mitarbeit hab.",
+ "cta": "eltern",
+ "hero": "moritz0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 300, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Wieder ein Minus für die Mitarbeit.“", "card": ["Gleich piept", "*Papas Handy.*"]}
+ },
+ "script": {
+  "lockin": "Moritz ist elf. „Sie kriegen’s eh mit“, denkt er, denn die Schul-App meldet jedes Minus. Dabei hat Papa noch nie wegen der Schule geschimpft. Trotzdem wartet Moritz beim Abendessen auf das Piepen.",
+  "block1": "Das Minus misst nicht, was Moritz weiß. Es misst, wie oft er sich traut. Schau dir das als Knoten an. Oben: Mitarbeit. Darunter: Hausübung, immer da. Zuhören, immer. Und aufzeigen. Nur dort hängt das Minus. Und unter dem Aufzeigen sitzt etwas, das in keiner App steht: die Angst, aufgerufen zu werden.",
+  "rehook1": "Schau, was passiert, wenn Papa nur eine Sache ändert.",
+  "block2": "Das Handy piept. Papa liest. Moritz wartet auf den Seufzer. Aber Papa fragt nicht: „Schon wieder?“ Er fragt: „Wie fühlt sich das an, wenn du aufzeigen sollst?“ Moritz sagt leise: „Wie wenn alle warten.“ Zum ersten Mal reden sie nicht über das Minus. Sondern über den Knoten darunter.",
+  "rehook2": "Ganz kurz noch das, dann kommt das Beste.",
+  "block3": "Papa hat früher auch lieber gezeichnet als aufgezeigt. Dann schreibt er Frau Fischer zurück: „Moritz weiß oft mehr, als er sagt. Er übt das Aufzeigen, einmal pro Stunde.“ Ob das Minus bald ein Plus wird, weiß keiner. Aber jetzt hängt es am richtigen Knoten.",
+  "closing": "Was fragst du zuerst, wenn ein Minus kommt?",
+  "cta": "Probier’s beim nächsten Minus: Frag nicht „Schon wieder?“, sondern „Wie fühlt sich das an?“ Folg mir für mehr solche Fragen."
+ },
+ "question": ["Was fragst du zuerst,", "wenn ein Minus kommt?"],
+ "endcard": {"title": "Probier’s aus", "pill": "eine Frage für Eltern", "lines": ["Statt „Schon wieder?“:", "„Wie fühlt sich das an?“"], "button": "Folgen"},
+ "scenes": [
+  {"at": "start", "chord": "Em", "elements": [
+   {"id": "fenster0", "type": "prop", "kind": "window", "x": 130, "y": 900, "w": 150, "h": 150, "night": true, "keep": true, "out": "end"},
+   {"id": "tisch0", "type": "prop", "kind": "table", "x": 550, "w": 660, "h": 150, "color": "#D9B48C", "z": 3.5, "keep": true, "out": "end"},
+   {"id": "teller1", "type": "prop", "kind": "plate", "x": 400, "y": 1328, "w": 120, "food": true, "z": 3.6, "keep": true, "out": "end"},
+   {"id": "teller2", "type": "prop", "kind": "plate", "x": 720, "y": 1328, "w": 120, "food": true, "z": 3.6, "keep": true, "out": "end"},
+   {"id": "handy0", "type": "prop", "kind": "phone", "x": 560, "y": 1292, "w": 62, "h": 104, "screen": "#CFE8F5", "z": 3.6, "in": "always", "out": "Das Handy piept"},
+   {"id": "moritz0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "brown", "skin": "light", "shirt": "#8FA6D9", "pants": "#8A8D96",
+    "x": 290, "look": "right", "mood": "worried", "hop": "am richtigen Knoten",
+    "moods": [
+     {"at": "Dabei hat Papa", "mood": "neutral"},
+     {"at": "Trotzdem wartet", "mood": "worried"},
+     {"at": "Das Minus misst", "mood": "open"},
+     {"at": "Das Handy piept", "mood": "scared"},
+     {"at": "Er fragt Wie", "mood": "open"},
+     {"at": "Moritz sagt leise", "mood": "neutral"},
+     {"at": "Zum ersten Mal", "mood": "smile"},
+     {"at": "Papa hat früher", "mood": "laugh"},
+     {"at": "Ob das Minus", "mood": "smile"},
+     {"at": "am richtigen Knoten", "mood": "happy"}
+    ],
+    "gestures": [{"at": "Er übt das", "kind": "raise", "dur": 1.2}],
+    "talk": [["Moritz sagt leise", "end:alle warten"]],
+    "keep": true, "out": "end"},
+   {"id": "papa0", "type": "figure", "role": "papa", "hair": "short", "hairColor": "dark", "glasses": true, "skin": "light", "shirt": "#9E4A5A", "pants": "#5E5A66",
+    "x": 840, "look": "left", "mood": "smile",
+    "moods": [{"at": "Das Handy piept", "mood": "neutral"}, {"at": "Er fragt Wie", "mood": "smile"}, {"at": "Papa hat früher", "mood": "laugh"}, {"at": "Dann schreibt er", "mood": "smile"}, {"at": "am richtigen Knoten", "mood": "happy"}],
+    "gestures": [{"at": "Papa liest", "kind": "think", "dur": 1.4}, {"at": "Dann schreibt er", "kind": "point", "dur": 1.2}],
+    "talk": [["Er fragt Wie", "end:aufzeigen sollst"]],
+    "keep": true, "out": "end"},
+   {"id": "wolke0", "type": "icon", "kind": "rain", "x": 170, "y": 1060, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Er fragt Wie"},
+   {"id": "herz0", "type": "icon", "kind": "heart", "x": 290, "y": 1310, "size": 46, "beat": true, "bpm": 128, "z": 3.8, "in": "always", "out": "Das Minus misst"},
+   {"id": "b_hook", "type": "thought", "from": "moritz0", "text": "Sie kriegen’s eh mit, wenn ich wieder ein *Minus* für die Mitarbeit hab.", "x": 460, "y": 960, "maxW": 360, "size": 30, "in": "always", "out": "Dabei hat Papa"},
+   {"id": "t_moritz", "type": "tag", "text": "Moritz, elf, *1. Klasse Mittelschule*", "x": 540, "y": 520, "color": "plum", "in": "Moritz ist elf", "out": "denkt er denn"},
+   {"id": "t_app", "type": "tag", "text": "die Schul-App *meldet jedes Minus*", "x": 540, "y": 520, "color": "plum", "in": "denkt er denn", "out": "Dabei hat Papa"},
+   {"id": "t_nie", "type": "tag", "text": "Papa hat *noch nie geschimpft*.", "x": 540, "y": 520, "color": "rose", "in": "Dabei hat Papa", "out": "Trotzdem wartet"},
+   {"id": "t_warten", "type": "tag", "text": "trotzdem: *warten aufs Piepen*", "x": 540, "y": 520, "color": "plum", "in": "Trotzdem wartet", "out": "Das Minus misst"}
+  ]},
+  {"at": "Das Minus misst", "chord": "G", "elements": [
+   {"id": "t_misst", "type": "tag", "text": "misst nicht, *was Moritz weiß*", "x": 540, "y": 940, "color": "plum", "in": "Das Minus misst", "out": "Es misst wie"},
+   {"id": "t_traut", "type": "tag", "text": "misst, *wie oft er sich traut*", "x": 540, "y": 940, "color": "rose", "in": "Es misst wie", "out": "Schau dir das"},
+   {"id": "t_knoten", "type": "tag", "text": "Schau dir das als *Knoten* an.", "x": 540, "y": 940, "color": "plum", "in": "Schau dir das", "out": "Nur dort hängt"},
+   {"id": "t_dort", "type": "tag", "text": "nur dort: *das Minus*", "x": 540, "y": 940, "color": "rose", "in": "Nur dort hängt", "out": "Und unter dem"},
+   {"id": "t_keine", "type": "tag", "text": "in keiner App: *die Angst, aufgerufen zu werden*", "x": 540, "y": 940, "color": "rose", "in": "Und unter dem", "out": "Schau was passiert"},
+   {"id": "st_minus", "type": "stamp", "text": "Minus", "x": 690, "y": 620, "rot": -0.12, "size": 40, "in": "Nur dort hängt", "out": "Zum ersten Mal"},
+   {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 920, "rowGap": 150, "nodeH": 96,
+    "levels": [
+     [{"id": "n_mit", "label": "Mitarbeit", "color": "idea", "size": 44, "in": "Oben Mitarbeit"}],
+     [{"id": "n_haus", "label": "Hausübung", "sub": "immer da", "color": "baby", "size": 34, "in": "Darunter Hausübung", "states": [{"at": "Darunter Hausübung", "state": "gold"}]},
+      {"id": "n_auf", "label": "Aufzeigen", "color": "kids", "size": 38, "in": "Und aufzeigen",
+       "states": [{"at": "Nur dort hängt", "state": "heavy+red"}, {"at": "Zum ersten Mal", "state": "normal"}, {"at": "Er übt das", "state": "glow"}, {"at": "am richtigen Knoten", "state": "gold+check"}]},
+      {"id": "n_zu", "label": "Zuhören", "sub": "immer", "color": "baby", "size": 34, "in": "Zuhören immer", "states": [{"at": "Zuhören immer", "state": "gold"}]}],
+     [{"id": "n_angst", "label": "Angst,", "sub": "aufgerufen zu werden", "color": "idea", "size": 34, "in": "die Angst aufgerufen",
+       "states": [{"at": "die Angst aufgerufen", "state": "glow"}, {"at": "Schau was passiert", "state": "normal"}, {"at": "über den Knoten darunter", "state": "glow"}, {"at": "Ganz kurz noch", "state": "normal"}, {"at": "am richtigen Knoten", "state": "gold"}]}]
+    ],
+    "links": [
+     {"from": "n_mit", "to": "n_haus", "style": "gold", "in": "Darunter Hausübung"},
+     {"from": "n_mit", "to": "n_zu", "style": "gold", "in": "Zuhören immer"},
+     {"from": "n_mit", "to": "n_auf", "style": "line", "in": "Und aufzeigen"},
+     {"from": "n_auf", "to": "n_angst", "style": "dashed", "in": "die Angst aufgerufen"}
+    ],
+    "in": "Oben Mitarbeit", "keep": true, "out": "end"}
+  ]},
+  {"at": "Schau was passiert", "chord": "A", "elements": [
+   {"id": "t_aendert", "type": "tag", "text": "wenn Papa *nur eine Sache* ändert", "x": 540, "y": 940, "color": "rose", "in": "Schau was passiert", "out": "Das Handy piept"}
+  ]},
+  {"at": "Das Handy piept", "chord": "Bm", "elements": [
+   {"id": "handy1", "type": "prop", "kind": "phone", "x": 560, "y": 1292, "w": 62, "h": 104, "screen": "#F6D6DE", "text": ["–"], "size": 44, "z": 3.6, "enter": "none", "in": "Das Handy piept", "out": "end"},
+   {"id": "i_piep", "type": "icon", "kind": "exclaim", "x": 560, "y": 1190, "size": 52, "in": "Das Handy piept", "out": "Moritz wartet"},
+   {"id": "c_app", "type": "card", "x": 540, "y": 960, "lines": ["Schul-App: Moritz", "Mitarbeit: *Minus*"], "size": 40, "in": "Das Handy piept", "out": "Moritz wartet"},
+   {"id": "t_seufzer", "type": "tag", "text": "Moritz wartet *auf den Seufzer*", "x": 540, "y": 940, "color": "plum", "in": "Moritz wartet", "out": "Aber Papa fragt"},
+   {"id": "t_nicht", "type": "tag", "text": "nicht: *„Schon wieder?“*", "x": 540, "y": 940, "color": "plum", "in": "Aber Papa fragt", "out": "Er fragt Wie"}
+  ]},
+  {"at": "Er fragt Wie", "chord": "D", "elements": [
+   {"id": "b_p1", "type": "bubble", "from": "papa0", "text": "Wie fühlt sich das an, wenn du *aufzeigen* sollst?", "x": 720, "y": 930, "maxW": 340, "size": 34, "in": "Er fragt Wie", "out": "Moritz sagt leise"},
+   {"id": "b_mo1", "type": "bubble", "from": "moritz0", "text": "Wie wenn *alle warten*.", "x": 420, "y": 1000, "maxW": 280, "size": 40, "in": "Moritz sagt leise", "out": "Zum ersten Mal"},
+   {"id": "t_erst", "type": "tag", "text": "zum ersten Mal: *nicht über das Minus*", "x": 540, "y": 940, "color": "plum", "in": "Zum ersten Mal", "out": "Sondern über"},
+   {"id": "t_drunter", "type": "tag", "text": "sondern über *den Knoten darunter*", "x": 540, "y": 940, "color": "rose", "in": "Sondern über", "out": "Ganz kurz noch"}
+  ]},
+  {"at": "Ganz kurz noch", "chord": "A", "elements": [
+   {"id": "t_kurz", "type": "tag", "text": "Ganz kurz noch das, *dann kommt das Beste*.", "x": 540, "y": 940, "color": "rose", "in": "Ganz kurz noch", "out": "Papa hat früher"}
+  ]},
+  {"at": "Papa hat früher", "chord": "D", "elements": [
+   {"id": "t_frueher", "type": "tag", "text": "Papa früher: *lieber gezeichnet als aufgezeigt*", "x": 540, "y": 940, "color": "plum", "in": "Papa hat früher", "out": "Dann schreibt er"},
+   {"id": "c_msg", "type": "card", "x": 540, "y": 980, "lines": ["*An Frau Fischer:*", "Moritz weiß oft mehr, als er sagt.", "Er übt das Aufzeigen, ~einmal pro Stunde~."], "size": 32, "in": "Dann schreibt er", "out": "Ob das Minus"},
+   {"id": "t_plus", "type": "tag", "text": "ob das Minus ein Plus wird? *Weiß keiner.*", "x": 540, "y": 940, "color": "plum", "in": "Ob das Minus", "out": "Aber jetzt hängt"},
+   {"id": "t_knoten2", "type": "tag", "text": "jetzt: *am richtigen Knoten*", "x": 540, "y": 940, "color": "rose", "in": "Aber jetzt hängt", "out": "end"},
+   {"id": "stern1", "type": "icon", "kind": "star", "x": 290, "y": 1040, "size": 46, "in": "am richtigen Knoten+0.3", "out": "end"}
+  ]}
+ ],
+ "hits": [
+  {"at": "Dabei hat Papa", "x": 540, "y": 520},
+  {"at": "Das Minus misst", "x": 540, "y": 940},
+  {"at": "Es misst wie", "x": 540, "y": 940},
+  {"at": "Nur dort hängt", "x": 540, "y": 668},
+  {"at": "die Angst aufgerufen", "x": 540, "y": 818},
+  {"at": "Das Handy piept", "x": 560, "y": 1240},
+  {"at": "Wie wenn alle", "x": 420, "y": 1000},
+  {"at": "am richtigen Knoten", "x": 540, "y": 940}
+ ]
+}

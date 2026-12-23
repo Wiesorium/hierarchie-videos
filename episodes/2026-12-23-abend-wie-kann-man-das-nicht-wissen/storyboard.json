@@ -1,0 +1,847 @@
+{
+ "slug": "wie-kann-man-das-nicht-wissen",
+ "title": "Kichern, Augenrollen, jemand flüstert: „Wie kann man das nicht wissen?“",
+ "cta": "nachricht",
+ "hero": "moritz0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Kichern, Augenrollen, jemand flüstert …“",
+   "card": [
+    "„Der Rhein?“",
+    "*Falsch. Vor allen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Wie kann man das nicht wissen?“ Moritz ist elf und hat gerade „der Rhein“ gesagt. Dabei war er ganz nah dran. Gefragt war: Welcher Fluss fließt durch Wien?",
+  "block1": "Eine falsche Antwort ist fast nie nichts. Meistens ist sie der Nachbar der richtigen. Schau dir das als Schrank an. Oben: Geografie. Darunter: Berge, Meere, Flüsse. In der Schublade Flüsse liegen Donau und Rhein direkt nebeneinander. Moritz hat das richtige Fach aufgemacht. Nur in der Eile hat er den Nachbarn erwischt.",
+  "rehook1": "Genau hier machen es die meisten falsch.",
+  "block2": "Sie hören nur: falsch. Die Kinder, die kichern, und Moritz selbst. In der Pause steht er allein beim Baum. Samir kommt dazu. „Warum hast du Rhein gesagt?“ Moritz überlegt. „Weil beide große Flüsse sind. Ich hab den falschen erwischt.“ Samir grinst. „Wie bei Socken. Richtige Lade, falscher Socken.“",
+  "rehook2": "Dafür gibt’s einen Namen, und wenn du ihn kennst, siehst du ihn überall.",
+  "block3": "Der Nachbar-Fehler. Er zeigt: Du warst im richtigen Fach. Fürs nächste Mal übt Moritz einen Satz: „Falscher Nachbar. Die Donau!“ Laut, mit einem kleinen Grinsen. Ob dann keiner mehr kichert? Vielleicht nicht. Aber Moritz weiß jetzt, wo seine Antwort herkommt.",
+  "closing": "Hört dein Kind nach einem Fehler nur „falsch“ – oder auch „fast“?",
+  "cta": "Steckt ihr gerade mitten drin? Dann schreib mir „Kichern“ als Nachricht."
+ },
+ "question": [
+  "Hört dein Kind nach einem Fehler",
+  "nur „falsch“ – oder auch „fast“?"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Kichern“",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Geografie",
+      "Österreich"
+     ],
+     "size": 44
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1352,
+     "w": 140,
+     "h": 48,
+     "text": [
+      "Geografie"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "moritz0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#8FA6D9",
+     "pants": "#8A8D96",
+     "x": 300,
+     "look": "right",
+     "mood": "scared",
+     "hop": "wo seine Antwort",
+     "moods": [
+      {
+       "at": "Dabei war er",
+       "mood": "worried"
+      },
+      {
+       "at": "Eine falsche Antwort",
+       "mood": "open"
+      },
+      {
+       "at": "das richtige Fach",
+       "mood": "smile"
+      },
+      {
+       "at": "Sie hören nur",
+       "mood": "sad"
+      },
+      {
+       "at": "Moritz überlegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Weil beide",
+       "mood": "open"
+      },
+      {
+       "at": "Samir grinst",
+       "mood": "laugh"
+      },
+      {
+       "at": "Falscher Nachbar",
+       "mood": "grin"
+      },
+      {
+       "at": "Ob dann keiner",
+       "mood": "neutral"
+      },
+      {
+       "at": "wo seine Antwort",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Moritz überlegt",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Falscher Nachbar",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Weil beide",
+       "end:falschen erwischt"
+      ],
+      [
+       "Falscher Nachbar",
+       "end:Die Donau"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "fischer0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4F8A8B",
+     "pants": "#5B5F7A",
+     "x": 880,
+     "look": "left",
+     "mood": "neutral",
+     "moods": [
+      {
+       "at": "Eine falsche Antwort",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Gefragt war",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Welcher Fluss",
+       "end:durch Wien"
+      ]
+     ],
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 180,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "das richtige Fach"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Eine falsche Antwort"
+    },
+    {
+     "id": "k1",
+     "type": "bubble",
+     "text": "hihi",
+     "x": 560,
+     "y": 800,
+     "maxW": 200,
+     "size": 36,
+     "in": "always",
+     "out": "Dabei war er"
+    },
+    {
+     "id": "k2",
+     "type": "bubble",
+     "text": "*hihi*",
+     "x": 640,
+     "y": 930,
+     "maxW": 200,
+     "size": 30,
+     "in": "@-1.6",
+     "out": "Dabei war er"
+    },
+    {
+     "id": "k3",
+     "type": "tag",
+     "text": "*Augen* rollen",
+     "x": 500,
+     "y": 670,
+     "color": "plum",
+     "in": "@-1.0",
+     "out": "Moritz ist elf"
+    },
+    {
+     "id": "b_wh",
+     "type": "bubble",
+     "text": "Wie kann man das *nicht* *wissen*?",
+     "x": 560,
+     "y": 990,
+     "maxW": 320,
+     "size": 34,
+     "in": "start",
+     "out": "Dabei war er"
+    },
+    {
+     "id": "t_moritz",
+     "type": "tag",
+     "text": "Moritz, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Moritz ist elf",
+     "out": "hat gerade"
+    },
+    {
+     "id": "t_rhein",
+     "type": "tag",
+     "text": "hat gerade *„der Rhein“* gesagt",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "hat gerade",
+     "out": "Dabei war er"
+    },
+    {
+     "id": "t_nah",
+     "type": "tag",
+     "text": "Dabei war er *ganz nah dran*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei war er",
+     "out": "Gefragt war"
+    },
+    {
+     "id": "b_f1",
+     "type": "bubble",
+     "from": "fischer0",
+     "text": "Welcher Fluss fließt *durch* *Wien*?",
+     "x": 740,
+     "y": 905,
+     "maxW": 320,
+     "size": 36,
+     "in": "Gefragt war",
+     "out": "Eine falsche Antwort"
+    },
+    {
+     "id": "i_frage0",
+     "type": "icon",
+     "kind": "question",
+     "x": 450,
+     "y": 1010,
+     "size": 80,
+     "in": "Gefragt war",
+     "out": "Eine falsche Antwort"
+    }
+   ]
+  },
+  {
+   "at": "Eine falsche Antwort",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_nie",
+     "type": "tag",
+     "text": "falsche Antwort: *fast nie nichts*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Eine falsche Antwort",
+     "out": "Meistens ist sie"
+    },
+    {
+     "id": "t_nachbar",
+     "type": "tag",
+     "text": "meistens: *der Nachbar der richtigen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Meistens ist sie",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "In der Schublade"
+    },
+    {
+     "id": "t_neben",
+     "type": "tag",
+     "text": "Donau und Rhein: *direkt nebeneinander*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der Schublade",
+     "out": "Moritz hat das"
+    },
+    {
+     "id": "t_fach",
+     "type": "tag",
+     "text": "das *richtige Fach*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Moritz hat das",
+     "out": "Nur in der Eile"
+    },
+    {
+     "id": "t_eile",
+     "type": "tag",
+     "text": "in der Eile: *den Nachbarn*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nur in der Eile",
+     "out": "Genau hier machen"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "berge",
+       "meere",
+       "fluesse"
+      ],
+      [
+       "donau",
+       "rhein"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Geografie",
+       "color": "idea",
+       "size": 46,
+       "in": "Schau dir das",
+       "states": [
+        {
+         "at": "wo seine Antwort",
+         "state": "gold"
+        }
+       ]
+      },
+      "berge": {
+       "label": "Berge",
+       "color": "baby",
+       "size": 38,
+       "in": "Darunter Berge"
+      },
+      "meere": {
+       "label": "Meere",
+       "color": "baby",
+       "size": 38,
+       "in": "Meere"
+      },
+      "fluesse": {
+       "label": "Flüsse",
+       "color": "baby",
+       "size": 38,
+       "in": "Flüsse",
+       "states": [
+        {
+         "at": "In der Schublade",
+         "state": "glow"
+        },
+        {
+         "at": "das richtige Fach",
+         "state": "gold+check"
+        },
+        {
+         "at": "Richtige Lade",
+         "state": "glow"
+        },
+        {
+         "at": "falscher Socken",
+         "state": "gold"
+        }
+       ]
+      },
+      "donau": {
+       "label": "Donau",
+       "sub": "durch Wien",
+       "color": "fresh",
+       "size": 36,
+       "in": "Donau und Rhein",
+       "states": [
+        {
+         "at": "den Nachbarn erwischt",
+         "state": "glow"
+        },
+        {
+         "at": "Genau hier machen",
+         "state": "normal"
+        },
+        {
+         "at": "Die Donau",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "rhein": {
+       "label": "Rhein",
+       "sub": "daneben",
+       "color": "fresh",
+       "size": 36,
+       "in": "Rhein direkt",
+       "states": [
+        {
+         "at": "den Nachbarn erwischt",
+         "state": "shake"
+        },
+        {
+         "at": "den Nachbarn erwischt+0.8",
+         "state": "red"
+        },
+        {
+         "at": "falscher Socken",
+         "state": "shake"
+        },
+        {
+         "at": "Er zeigt Du",
+         "state": "normal"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  },
+  {
+   "at": "Genau hier machen",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_meisten",
+     "type": "tag",
+     "text": "Genau hier machen es *die meisten falsch*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Genau hier machen",
+     "out": "Sie hören nur"
+    }
+   ]
+  },
+  {
+   "at": "Sie hören nur",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st_falsch",
+     "type": "stamp",
+     "text": "falsch",
+     "x": 540,
+     "y": 950,
+     "rot": -0.08,
+     "size": 64,
+     "in": "Sie hören nur",
+     "out": "Die Kinder die"
+    },
+    {
+     "id": "t_kichern",
+     "type": "tag",
+     "text": "die Kinder, die kichern – *und Moritz selbst*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Kinder die",
+     "out": "In der Pause"
+    },
+    {
+     "id": "wolke1",
+     "type": "icon",
+     "kind": "rain",
+     "x": 180,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "Sie hören nur",
+     "out": "Samir grinst"
+    },
+    {
+     "id": "k4",
+     "type": "bubble",
+     "text": "*hihi*",
+     "x": 660,
+     "y": 1060,
+     "maxW": 200,
+     "size": 30,
+     "in": "Die Kinder die",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "baum_hof",
+     "type": "prop",
+     "kind": "tree",
+     "x": 130,
+     "w": 140,
+     "h": 330,
+     "in": "In der Pause",
+     "out": "end"
+    },
+    {
+     "id": "t_pause",
+     "type": "tag",
+     "text": "in der Pause: *allein beim Baum*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der Pause",
+     "out": "Samir kommt"
+    },
+    {
+     "id": "samir0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F0A868",
+     "pants": "#5E5A66",
+     "x": 940,
+     "look": "left",
+     "mood": "smile",
+     "in": "Samir kommt",
+     "out": "end",
+     "moves": [
+      {
+       "at": "Samir kommt",
+       "x": 600,
+       "dur": 1.2
+      }
+     ],
+     "moods": [
+      {
+       "at": "Samir grinst",
+       "mood": "grin"
+      },
+      {
+       "at": "Falscher Nachbar",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Wie bei Socken",
+       "kind": "shrug",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Warum hast du",
+       "end:Rhein gesagt"
+      ],
+      [
+       "Wie bei Socken",
+       "end:falscher Socken"
+      ]
+     ]
+    },
+    {
+     "id": "b_s1",
+     "type": "bubble",
+     "from": "samir0",
+     "text": "Warum hast du *Rhein* gesagt?",
+     "x": 720,
+     "y": 950,
+     "maxW": 300,
+     "size": 36,
+     "in": "Warum hast du",
+     "out": "Moritz überlegt"
+    },
+    {
+     "id": "b_mo1",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "Beide *große Flüsse*. Den *falschen* erwischt.",
+     "x": 400,
+     "y": 1000,
+     "maxW": 300,
+     "size": 34,
+     "in": "Weil beide",
+     "out": "Samir grinst"
+    },
+    {
+     "id": "b_s2",
+     "type": "bubble",
+     "from": "samir0",
+     "text": "Richtige *Lade*, falscher *Socken*.",
+     "x": 720,
+     "y": 950,
+     "maxW": 300,
+     "size": 36,
+     "in": "Wie bei Socken",
+     "out": "Dafür gibts"
+    }
+   ]
+  },
+  {
+   "at": "Dafür gibts",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t_name",
+     "type": "tag",
+     "text": "Dafür gibt’s *einen Namen*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Dafür gibts",
+     "out": "end:überall"
+    },
+    {
+     "id": "st_name",
+     "type": "stamp",
+     "text": "Nachbar-Fehler",
+     "x": 540,
+     "y": 950,
+     "rot": -0.06,
+     "size": 56,
+     "in": "end:überall",
+     "out": "Er zeigt Du"
+    },
+    {
+     "id": "t_fach2",
+     "type": "tag",
+     "text": "zeigt: *Du warst im richtigen Fach.*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Er zeigt Du",
+     "out": "Fürs nächste"
+    }
+   ]
+  },
+  {
+   "at": "Fürs nächste",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_satz",
+     "type": "tag",
+     "text": "fürs nächste Mal: *ein Satz*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Fürs nächste",
+     "out": "Falscher Nachbar"
+    },
+    {
+     "id": "b_mo2",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "Falscher *Nachbar*. Die *Donau*!",
+     "x": 420,
+     "y": 1000,
+     "maxW": 320,
+     "size": 40,
+     "in": "Falscher Nachbar",
+     "out": "Ob dann keiner"
+    },
+    {
+     "id": "t_laut",
+     "type": "tag",
+     "text": "laut, *mit einem kleinen Grinsen*",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Laut mit einem",
+     "out": "Ob dann keiner"
+    },
+    {
+     "id": "t_kichert",
+     "type": "tag",
+     "text": "keiner kichert mehr? *Vielleicht nicht.*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ob dann keiner",
+     "out": "Aber Moritz weiß"
+    },
+    {
+     "id": "t_weiss",
+     "type": "tag",
+     "text": "Moritz weiß, *wo seine Antwort herkommt*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber Moritz weiß",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "wo seine Antwort+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei war er",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Eine falsche Antwort",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Meistens ist sie",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "das richtige Fach",
+   "x": 843,
+   "y": 680
+  },
+  {
+   "at": "den Nachbarn erwischt",
+   "x": 770,
+   "y": 792
+  },
+  {
+   "at": "Sie hören nur",
+   "x": 540,
+   "y": 950
+  },
+  {
+   "at": "falscher Socken",
+   "x": 720,
+   "y": 950
+  },
+  {
+   "at": "end:überall",
+   "x": 540,
+   "y": 950
+  }
+ ]
+}

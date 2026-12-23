@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-23 04:44",
+  "eingelesen": "2026-12-23 19:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -829,10 +829,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "Kichern, Augenrollen, jemand flüstert: „Wie kann man das nicht wissen?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-wie-kann-man-das-nicht-wissen",
+     "titel": "Kichern, Augenrollen, jemand flüstert: „Wie kann man das nicht wissen?“",
+     "online": "2027-01-03 12:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Zukunftslabel",

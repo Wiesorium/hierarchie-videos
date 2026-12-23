@@ -3,6 +3,75 @@
  "videos": [
   {
    "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 6",
+   "reihe": "Angst, aufgerufen zu werden",
+   "angst": "Angst, aufgerufen zu werden",
+   "zeile": 6,
+   "kind": "Moritz, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/RnzsmdZK7LO7W5FZ7VVh",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-wie-kann-man-das-nicht-wissen",
+   "slug": "wie-kann-man-das-nicht-wissen",
+   "titel": "Kichern, Augenrollen, jemand flüstert: „Wie kann man das nicht wissen?“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Kichern, Augenrollen, jemand flüstert: „Wie kann man das nicht wissen?“",
+   "thema": "Moritz sagt „der Rhein“ statt „die Donau“ (Fluss durch Wien); Kichern, Augenrollen, Flüstern. Eine falsche Antwort ist fast nie nichts, meistens der Nachbar der richtigen: Schrank oben „Geografie“, darunter „Berge“, „Meere“, „Flüsse“, unten „Donau / durch Wien“ und „Rhein / daneben“. Samir in der Pause: „Richtige Lade, falscher Socken.“ Der Nachbar-Fehler; Satz fürs nächste Mal: „Falscher Nachbar. Die Donau!“",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Dann schreib mir „Kichern“ als Nachricht.",
+   "hooks": {
+    "a": "„Kichern, Augenrollen, jemand flüstert …“"
+   },
+   "stimme": {
+    "flow_id": "RnzsmdZK7LO7W5FZ7VVh",
+    "hook_a": {
+     "session_id": "NhYEUEBQVRVG4AZQw1ue",
+     "generation_id": "08ou1ucKs3Mua25U33p3"
+    },
+    "main": {
+     "session_id": "asA8AChRhKc236duQZ3p",
+     "generation_id": "fD6glfP4vtBQGl3JGL4c"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf 23.12.2026 (automatisch, 19:44 Wiener Zeit), Videos 5–7 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 93.07
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-03 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/KEhxYNVmy4.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0ib2os09kbnm077uy5o0dy",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0ib2pb09kcnm07yethu3v4",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0ib2px09kdnm074ez1ccwe",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0ib2qq09kenm076thdxo8l",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
    "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 6",
    "reihe": "Angst, aufgerufen zu werden",

@@ -1,0 +1,798 @@
+{
+ "slug": "ich-bin-halt-der-der-nie-was-weiss",
+ "title": "Ich bin halt der, der nie was weiß.",
+ "cta": "kurs-bio",
+ "hero": "moritz0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Der, der nie was weiß.“",
+   "card": [
+    "Das kann ich gut:",
+    "*nichts?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Moritz ist elf und schreibt seinen Steckbrief für die Klassenwand. Bei „Das kann ich gut“ sagt er zu Lilli: „Ich bin halt der, der nie was weiß.“ Dabei liegt neben ihm ein Heft voller Inselkarten.",
+  "block1": "„Nie“ ist ein Wort für ganz oben. Es zählt nur die Schubladen, die wehtun. Schau dir das als Schrank an. Oben klebt das Etikett. Darunter liegen drei Schubladen. Rhein statt Donau. Europa statt Australien. „Weiß ich nicht.“ Drei Momente. Daraus macht Moritz ein Etikett für die Zukunft.",
+  "rehook1": "Warte, es wird noch schlimmer.",
+  "block2": "„Nie“ gilt auch für morgen. Wer das glaubt, zeigt gar nicht mehr auf. Dann kommen keine neuen Schubladen dazu. Da zieht Lilli das Inselheft her. Lilli ist fünf. „Du hast mir den Pazifik gezeigt. Und wo der Hafen ist. Und du kannst Inseln malen.“ Drei Schubladen, die „nie“ nicht mitzählt.",
+  "rehook2": "Ich nenne das die Diesmal-Regel.",
+  "block3": "„Nie“ wohnt ganz oben. „Diesmal“ wohnt unten, bei den Erlebnissen. „Diesmal hab ich Rhein statt Donau gesagt.“ Das stimmt und klebt nicht für immer. Moritz schreibt in die leere Zeile: „Landkarten von Inseln, die es nicht gibt.“ Das Etikett ist noch da. Aber es hängt nicht mehr ganz oben.",
+  "closing": "Welches „nie“ hat sich dein Kind schon aufgeklebt?",
+  "cta": "Wie du mit deinem Kind so ein „nie“ wieder nach unten holst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Welches „nie“ hat sich",
+  "dein Kind schon aufgeklebt?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1010,
+     "w": 130,
+     "h": 130,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "table",
+     "x": 470,
+     "w": 600,
+     "h": 150,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "insel",
+     "type": "prop",
+     "kind": "paper",
+     "x": 630,
+     "y": 1322,
+     "w": 150,
+     "h": 100,
+     "rot": -0.06,
+     "sky": "#BFD9EA",
+     "grass": "#B8D89A",
+     "z": 3.7,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "moritz0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#8FA6D9",
+     "pants": "#8A8D96",
+     "x": 290,
+     "look": "right",
+     "mood": "sad",
+     "hop": "nicht mehr ganz oben",
+     "moods": [
+      {
+       "at": "Dabei liegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nie ist ein",
+       "mood": "worried"
+      },
+      {
+       "at": "Warte es wird",
+       "mood": "sad"
+      },
+      {
+       "at": "Da zieht Lilli",
+       "mood": "open"
+      },
+      {
+       "at": "Und wo der Hafen",
+       "mood": "smile"
+      },
+      {
+       "at": "Und du kannst",
+       "mood": "happy"
+      },
+      {
+       "at": "Nie wohnt ganz",
+       "mood": "neutral"
+      },
+      {
+       "at": "Moritz schreibt in",
+       "mood": "smile"
+      },
+      {
+       "at": "nicht mehr ganz oben",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Moritz schreibt in",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "@-1.4",
+       "@-0.15"
+      ],
+      [
+       "Ich bin halt",
+       "end:nie was weiß"
+      ],
+      [
+       "Diesmal hab ich",
+       "end:Donau gesagt"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lilli0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F2CF6B",
+     "pants": "#C9B6E4",
+     "scale": 0.85,
+     "x": 720,
+     "look": "left",
+     "mood": "worried",
+     "moods": [
+      {
+       "at": "Da zieht Lilli",
+       "mood": "happy"
+      },
+      {
+       "at": "Und du kannst",
+       "mood": "laugh"
+      },
+      {
+       "at": "Nie wohnt ganz",
+       "mood": "smile"
+      },
+      {
+       "at": "nicht mehr ganz oben",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Du hast mir",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "Und du kannst",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Du hast mir",
+       "end:Inseln malen"
+      ]
+     ],
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "brief0",
+     "type": "card",
+     "x": 470,
+     "y": 1250,
+     "lines": [
+      "*Steckbrief*",
+      "Das kann ich gut: …"
+     ],
+     "size": 24,
+     "in": "always",
+     "out": "Moritz schreibt in"
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 215,
+     "y": 1085,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Da zieht Lilli"
+    },
+    {
+     "id": "b_hook",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "Ich bin halt der, der *nie* was weiß.",
+     "x": 450,
+     "y": 990,
+     "maxW": 330,
+     "size": 36,
+     "in": "always",
+     "out": "Dabei liegt"
+    },
+    {
+     "id": "t_moritz",
+     "type": "tag",
+     "text": "Moritz, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Moritz ist elf",
+     "out": "seinen Steckbrief"
+    },
+    {
+     "id": "t_wand",
+     "type": "tag",
+     "text": "Steckbrief *für die Klassenwand*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "seinen Steckbrief",
+     "out": "Dabei liegt"
+    },
+    {
+     "id": "t_dabei",
+     "type": "tag",
+     "text": "Dabei: *ein Heft voller Inselkarten*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei liegt",
+     "out": "Nie ist ein"
+    },
+    {
+     "id": "stern0",
+     "type": "icon",
+     "kind": "star",
+     "x": 680,
+     "y": 1220,
+     "size": 40,
+     "in": "voller Inselkarten",
+     "out": "Nie ist ein"
+    }
+   ]
+  },
+  {
+   "at": "Nie ist ein",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t_oben",
+     "type": "tag",
+     "text": "„nie“: *ein Wort für ganz oben*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nie ist ein",
+     "out": "Es zählt nur"
+    },
+    {
+     "id": "t_weh",
+     "type": "tag",
+     "text": "zählt nur, *was wehtut*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Es zählt nur",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t_schrank",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Oben klebt"
+    },
+    {
+     "id": "t_drei",
+     "type": "tag",
+     "text": "drei Momente: *ein Etikett für die Zukunft*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Drei Momente",
+     "out": "Warte es wird"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "rhein",
+       "europa",
+       "weiss"
+      ],
+      [
+       "pazifik",
+       "hafen",
+       "inseln"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "der, der *nie* was weiß",
+       "color": "kids",
+       "size": 42,
+       "in": "Oben klebt",
+       "states": [
+        {
+         "at": "Oben klebt",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Das Etikett ist noch",
+         "state": "normal"
+        },
+        {
+         "at": "nicht mehr ganz oben",
+         "state": "dim"
+        }
+       ]
+      },
+      "rhein": {
+       "label": "Rhein",
+       "sub": "statt Donau",
+       "color": "baby",
+       "size": 34,
+       "in": "Rhein statt Donau",
+       "states": [
+        {
+         "at": "Rhein statt Donau",
+         "state": "red"
+        },
+        {
+         "at": "Diesmal hab ich",
+         "state": "glow"
+        },
+        {
+         "at": "klebt nicht für immer",
+         "state": "normal"
+        }
+       ]
+      },
+      "europa": {
+       "label": "Europa",
+       "sub": "statt Australien",
+       "color": "baby",
+       "size": 34,
+       "in": "Europa statt",
+       "states": [
+        {
+         "at": "Europa statt",
+         "state": "red"
+        },
+        {
+         "at": "klebt nicht für immer",
+         "state": "normal"
+        }
+       ]
+      },
+      "weiss": {
+       "label": "„Weiß ich nicht.“",
+       "color": "baby",
+       "size": 32,
+       "in": "Weiß ich nicht",
+       "states": [
+        {
+         "at": "Weiß ich nicht",
+         "state": "red"
+        },
+        {
+         "at": "klebt nicht für immer",
+         "state": "normal"
+        }
+       ]
+      },
+      "pazifik": {
+       "label": "Pazifik",
+       "sub": "Lilli gezeigt",
+       "emptyLabel": "?",
+       "color": "fresh",
+       "size": 34,
+       "in": "keine neuen Schubladen",
+       "states": [
+        {
+         "at": "keine neuen Schubladen",
+         "state": "empty"
+        },
+        {
+         "at": "den Pazifik gezeigt",
+         "state": "gold"
+        },
+        {
+         "at": "Drei Schubladen die",
+         "state": "glow"
+        },
+        {
+         "at": "Ich nenne das",
+         "state": "gold"
+        }
+       ]
+      },
+      "hafen": {
+       "label": "Hafen",
+       "sub": "weiß er",
+       "emptyLabel": "?",
+       "color": "fresh",
+       "size": 34,
+       "in": "keine neuen Schubladen",
+       "states": [
+        {
+         "at": "keine neuen Schubladen",
+         "state": "empty"
+        },
+        {
+         "at": "wo der Hafen",
+         "state": "gold"
+        },
+        {
+         "at": "Drei Schubladen die",
+         "state": "glow"
+        },
+        {
+         "at": "Ich nenne das",
+         "state": "gold"
+        }
+       ]
+      },
+      "inseln": {
+       "label": "Inseln",
+       "sub": "malen",
+       "emptyLabel": "?",
+       "color": "fresh",
+       "size": 34,
+       "in": "keine neuen Schubladen",
+       "states": [
+        {
+         "at": "keine neuen Schubladen",
+         "state": "empty"
+        },
+        {
+         "at": "Inseln malen",
+         "state": "gold"
+        },
+        {
+         "at": "Drei Schubladen die",
+         "state": "glow"
+        },
+        {
+         "at": "Ich nenne das",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  },
+  {
+   "at": "Warte es wird",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t_warte",
+     "type": "tag",
+     "text": "Warte, es wird *noch schlimmer*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Warte es wird",
+     "out": "Nie gilt auch"
+    },
+    {
+     "id": "t_morgen",
+     "type": "tag",
+     "text": "„nie“ gilt *auch für morgen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nie gilt auch",
+     "out": "Wer das glaubt"
+    },
+    {
+     "id": "t_auf",
+     "type": "tag",
+     "text": "zeigt *gar nicht mehr auf*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Wer das glaubt",
+     "out": "Dann kommen keine"
+    },
+    {
+     "id": "t_keine",
+     "type": "tag",
+     "text": "keine *neuen Schubladen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Dann kommen keine",
+     "out": "Da zieht Lilli"
+    }
+   ]
+  },
+  {
+   "at": "Da zieht Lilli",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_lilli",
+     "type": "tag",
+     "text": "Lilli, fünf, *zieht das Inselheft her*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Da zieht Lilli",
+     "out": "Du hast mir"
+    },
+    {
+     "id": "b_l1",
+     "type": "bubble",
+     "from": "lilli0",
+     "text": "Du hast mir den *Pazifik* gezeigt!",
+     "x": 730,
+     "y": 990,
+     "maxW": 300,
+     "size": 36,
+     "in": "Du hast mir",
+     "out": "Und wo der Hafen"
+    },
+    {
+     "id": "b_l2",
+     "type": "bubble",
+     "from": "lilli0",
+     "text": "Und wo der *Hafen* ist!",
+     "x": 730,
+     "y": 990,
+     "maxW": 300,
+     "size": 38,
+     "in": "Und wo der Hafen",
+     "out": "Und du kannst"
+    },
+    {
+     "id": "b_l3",
+     "type": "bubble",
+     "from": "lilli0",
+     "text": "Und du kannst *Inseln* malen!",
+     "x": 730,
+     "y": 990,
+     "maxW": 300,
+     "size": 38,
+     "in": "Und du kannst",
+     "out": "Drei Schubladen die"
+    },
+    {
+     "id": "t_zaehlt",
+     "type": "tag",
+     "text": "drei Schubladen, *die „nie“ nicht mitzählt*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Drei Schubladen die",
+     "out": "Ich nenne das"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st_regel",
+     "type": "stamp",
+     "text": "Diesmal-Regel",
+     "x": 540,
+     "y": 950,
+     "rot": -0.06,
+     "size": 56,
+     "in": "Ich nenne das",
+     "out": "Nie wohnt ganz"
+    }
+   ]
+  },
+  {
+   "at": "Nie wohnt ganz",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t_wohnt",
+     "type": "tag",
+     "text": "„nie“ wohnt *ganz oben*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nie wohnt ganz",
+     "out": "Diesmal wohnt"
+    },
+    {
+     "id": "t_diesmal",
+     "type": "tag",
+     "text": "„diesmal“ wohnt *unten, bei den Erlebnissen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Diesmal wohnt",
+     "out": "Diesmal hab ich"
+    },
+    {
+     "id": "b_mo2",
+     "type": "bubble",
+     "from": "moritz0",
+     "text": "*Diesmal* hab ich Rhein statt Donau gesagt.",
+     "x": 440,
+     "y": 990,
+     "maxW": 330,
+     "size": 34,
+     "in": "Diesmal hab ich",
+     "out": "Moritz schreibt in"
+    },
+    {
+     "id": "t_klebt",
+     "type": "tag",
+     "text": "stimmt – und *klebt nicht für immer*",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Das stimmt und",
+     "out": "Moritz schreibt in"
+    },
+    {
+     "id": "t_zeile",
+     "type": "tag",
+     "text": "in die leere Zeile: *Landkarten von Inseln*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Moritz schreibt in",
+     "out": "Das Etikett ist noch"
+    },
+    {
+     "id": "brief1",
+     "type": "card",
+     "x": 470,
+     "y": 1250,
+     "lines": [
+      "Das kann ich gut:",
+      "~Landkarten von Inseln~"
+     ],
+     "size": 24,
+     "enter": "none",
+     "in": "Moritz schreibt in",
+     "out": "end"
+    },
+    {
+     "id": "t_noch",
+     "type": "tag",
+     "text": "Das Etikett ist *noch da*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das Etikett ist noch",
+     "out": "Aber es hängt"
+    },
+    {
+     "id": "t_nicht",
+     "type": "tag",
+     "text": "aber *nicht mehr ganz oben*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber es hängt",
+     "out": "end"
+    },
+    {
+     "id": "stern1",
+     "type": "icon",
+     "kind": "star",
+     "x": 290,
+     "y": 1040,
+     "size": 46,
+     "in": "nicht mehr ganz oben+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei liegt",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Nie ist ein",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Oben klebt",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Drei Momente",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "keine neuen Schubladen",
+   "x": 540,
+   "y": 792
+  },
+  {
+   "at": "Und du kannst",
+   "x": 843,
+   "y": 792
+  },
+  {
+   "at": "Ich nenne das",
+   "x": 540,
+   "y": 950
+  },
+  {
+   "at": "nicht mehr ganz oben",
+   "x": 540,
+   "y": 568
+  }
+ ]
+}
