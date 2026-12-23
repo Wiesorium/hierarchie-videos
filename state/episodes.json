@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/XL5grP96deDIjOFdlDjy",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-morgen-max-zeigt-auf-und-weiss-es-sofort",
+   "slug": "max-zeigt-auf-und-weiss-es-sofort",
+   "titel": "Max zeigt auf und weiß es sofort – ich bräuchte ewig.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max zeigt auf und weiß es sofort – ich bräuchte ewig.",
+   "thema": "Max’ Hand ist oben, bevor Frau Fischer die Frage nach dem längsten Fluss Europas fertig hat. Moritz vergleicht sein Unten mit Max’ Oben: zwei Knotenbäume, bei Max nur „Hand oben“, bei Moritz „Frage hören“ → „Karte aufklappen“ → „nach Osten“. Unter Max’ Hand liegt auch etwas („gestern im Atlas“, „sagt das Erste“). Samir zählt in der Pause mit: vier Sekunden bis „Die Wolga!“. Nicht ewig; Moritz gönnt sich seine vier Sekunden.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: was Moritz glaubt, dass die ganze Klasse hört. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max zeigt auf.“"
+   },
+   "stimme": {
+    "flow_id": "XL5grP96deDIjOFdlDjy",
+    "hook_a": {
+     "session_id": "X8cuoAKw0LJybJAnnC6c",
+     "generation_id": "WaKn6oD21wCkk7ocCcEF"
+    },
+    "main": {
+     "session_id": "YJne8td89EChV86uFfFK",
+     "generation_id": "q1kEAsRoctybK9nNyX1J"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 23.12.2026 (automatisch, 4:44 Wiener Zeit), Videos 1–4 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.4
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-28 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/gd7xhjHYnR.mp4",
+    "antwort": [
+     {
+      "postId": "cmxzlyjts0gteqy07745akz39",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxzlyju90gtfqy07l4um2aig",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxzlyjup0gtgqy07zzfx5d5i",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxzlyjv60gthqy07g6l9texn",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 6",
+   "reihe": "Angst, aufgerufen zu werden",
+   "angst": "Angst, aufgerufen zu werden",
+   "zeile": 6,
+   "kind": "Moritz, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/XL5grP96deDIjOFdlDjy",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-morgen-bitte-nicht-ich-ich-mach-mich-unsichtbar",
    "slug": "bitte-nicht-ich-ich-mach-mich-unsichtbar",
    "titel": "Bitte nicht ich. Ich schau nach unten und mach mich unsichtbar.",

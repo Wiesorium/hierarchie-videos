@@ -799,10 +799,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max zeigt auf und weiß es sofort – ich bräuchte ewig.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-morgen-max-zeigt-auf-und-weiss-es-sofort",
+     "titel": "Max zeigt auf und weiß es sofort – ich bräuchte ewig.",
+     "online": "2026-12-28 12:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
