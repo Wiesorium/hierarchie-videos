@@ -4,6 +4,75 @@
   {
    "datum": "2026-12-23",
    "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 14",
+   "reihe": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "angst": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "zeile": 14,
+   "kind": "Oskar, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/1s01lo7T6Rdo92lX6ocH",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-der-zettel-bleibt-im-rucksack",
+   "slug": "der-zettel-bleibt-im-rucksack",
+   "titel": "Ich will gar nicht nach Hause. Der Zettel bleibt im Rucksack.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich will gar nicht nach Hause. Der Zettel bleibt im Rucksack.",
+   "thema": "Die Angst wohnt nicht im Zettel, sondern im Moment, in dem Mama ihn liest. Im Rucksack liegt ein Mathetest mit einem Fünfer und „Bitte unterschreiben“. Schrank: oben „der Fünfer“, darunter „der Zettel“ (davor keine Angst), „die Unterschrift“ und „Mamas Gesicht beim Lesen“ – dort sitzt die Angst. Je länger der Zettel liegt, desto größer wird das Gesicht im Kopf (im Bett: streng, wütend, sehr wütend), der Zettel bleibt derselbe. Kleiner Schritt: Zettel rausholen, bevor das Gesicht noch größer wird, und den Satz sagen: „Ich hab Angst vor deinem Gesicht.“ Ehrlich: Mama seufzt, dann: „Gut, dass du ihn mir gibst. Am Abend schauen wir ihn gemeinsam an.“ Sie unterschreibt.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn bei euch auch manchmal ein Zettel im Rucksack wartet.",
+   "hooks": {
+    "a": "„Der Zettel bleibt im Rucksack.“"
+   },
+   "stimme": {
+    "flow_id": "1s01lo7T6Rdo92lX6ocH",
+    "hook_a": {
+     "session_id": "JAxISDN5BhDFOmcVu6eW",
+     "generation_id": "QyFZbv2sNT5f4CBR5cIy"
+    },
+    "main": {
+     "session_id": "0aKWvKNYTCtHi2tmTJyI",
+     "generation_id": "tiGR8KNZDGs9NgLcnFRn"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), vierte Reihe des Laufs, Video 1 von 7, weil Martin im Lauf um weitere Videos gebeten hat; Videos 2–7 folgen in den nächsten Läufen. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 89.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-09 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/CPmtkyWMfJ.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0p5dl40f9joh07cr8zqn7k",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0p5dli0f9koh07vtdus7c2",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0p5dlw0f9loh074i7m6kqv",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0p5dmg0f9moh07lfc87hdw",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 3",
    "reihe": "Angst nach einer schlechten Erfahrung",
    "angst": "Angst nach einer schlechten Erfahrung",

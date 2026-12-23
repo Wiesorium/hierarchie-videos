@@ -1123,16 +1123,18 @@
   },
   {
    "angst": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Oskar, elf, 1. Klasse Mittelschule; Mama Andrea (lange braune Haare, taubenblauer Pulli); Oskar: kurze schwarze Haare, oranges Shirt, graue Hose, Rucksack. Stoff: Mathetest mit einem Fünfer und „Bitte unterschreiben“. Orte: Bushaltestelle mit Baum, Küche am Abend mit Mondfenster, Bett, Frühstückstisch am Morgen. Graue Angstwolke wie in den anderen Reihen. Noch offen für die nächsten Videos: Papa, Geschwister, Lehrer/in, Max – im nächsten Lauf festlegen und hier ergänzen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich will gar nicht nach Hause. Der Zettel bleibt im Rucksack.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-der-zettel-bleibt-im-rucksack",
+     "titel": "Ich will gar nicht nach Hause. Der Zettel bleibt im Rucksack.",
+     "online": "2027-01-09 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",
