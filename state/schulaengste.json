@@ -894,10 +894,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Ich steh vorne, und alle hören jedes „Ähm“.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-alle-hoeren-jedes-aehm",
+     "titel": "Ich steh vorne, und alle hören jedes „Ähm“.",
+     "online": "2027-01-08 09:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

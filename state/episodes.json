@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-alle-hoeren-jedes-aehm",
+   "slug": "alle-hoeren-jedes-aehm",
+   "titel": "Ich steh vorne, und alle hören jedes „Ähm“.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Ich steh vorne, und alle hören jedes „Ähm“.",
+   "thema": "Die Ähms zählt nur Greta selbst. Schrank: oben „vorne reden“, darunter „Was Greta hört“ (jedes Ähm, ganz laut – dort wohnt die Angst) und „Was die Klasse hört“ (Igel, langsames Herz, Laubhaufen). Probe zu Hause: Mama zählt siebenmal Ähm, Niklas hat keins gemerkt, er fragt nur nach den Schnecken. Label (Nr. 36): das Ähm-Echo – wer vorne steht, hört sich doppelt so laut. Ehrlich: Am nächsten Tag kommen trotzdem Ähms, aber Emilia merkt sich nur das langsame Herz.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind vorne auch jedes Ähm zählt.",
+   "hooks": {
+    "a": "„Alle hören jedes Ähm.“"
+   },
+   "stimme": {
+    "flow_id": "WJ4Bqu408410bTUxmjhP",
+    "hook_a": {
+     "session_id": "L4MVuAsV7QO1obkiXMiR",
+     "generation_id": "YVGXsg0IEFrzBWCQGxB0"
+    },
+    "main": {
+     "session_id": "4v8gIvZJnaBAYNI1gphK",
+     "generation_id": "t3TPD0tXlXv0D668U7kP"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), Videos 1–7 von 7 in einem Lauf, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 82.57
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-08 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/ywHX91rbxB.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0nwz7a03a8qk07j8yjb04b",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0nwz7j03a9qk072z2fadj0",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0nwz7q03aaqk07euoi77du",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0nwz7z03abqk07tazc2wlr",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 182",
+   "reihe": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "angst": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "zeile": 182,
+   "kind": "Greta, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-max-meldet-sich-sogar-freiwillig",
    "slug": "max-meldet-sich-sogar-freiwillig",
    "titel": "Max meldet sich sogar freiwillig zur Wiederholung.",
