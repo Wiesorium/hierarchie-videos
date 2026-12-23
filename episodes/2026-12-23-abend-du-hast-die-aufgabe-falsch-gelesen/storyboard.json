@@ -1,0 +1,776 @@
+{
+ "slug": "du-hast-die-aufgabe-falsch-gelesen",
+ "title": "„Du hast die Aufgabe falsch gelesen? Echt?“",
+ "cta": "nachricht",
+ "hero": "valentin0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.7,
+   "hold": 1.3,
+   "dur": 1.0,
+   "fx": 345,
+   "fy": 1150,
+   "x": 540,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Du hast die Aufgabe falsch gelesen?“",
+   "card": [
+    "Test zurück.",
+    "*Luca schaut rüber.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Valentin ist zehn. „Du hast die Aufgabe falsch gelesen? Echt?“, fragt Luca bei der Rückgabe. Dabei hat Valentin richtig gerechnet. Trotzdem klingt das Echt für ihn wie: Wie kann man so dumm sein?",
+  "block1": "Luca meint die Schublade Lesen, Valentin hört den ganzen Schrank. Schau dir das als Schrank an. Ganz oben: der Mathetest. Darunter zwei Schubladen: lesen und rechnen. Gerechnet hat Valentin richtig: drei mal zwölf ist sechsunddreißig. Gelesen hat er falsch: das kleine Wort noch. Aber das Echt landet bei ihm ganz oben.",
+  "rehook1": "Schau, was passiert, wenn ich nur eine Sache ändere.",
+  "block2": "Valentin sagt die Schublade laut: „Gerechnet hab ich richtig. Nur das noch hab ich überlesen.“ Luca nickt. „Ah. Mir passiert das immer bei insgesamt.“ Jetzt reden zwei Kinder über ein Wort. Nicht über einen dummen Valentin.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Wer die genaue Schublade nennt, macht den Satz kleiner. Das Echt hat jetzt nur noch Platz in einer Schublade: ein Wort übersehen. Und das kann man üben. Valentin schreibt sich noch auf einen Zettel und legt ihn ins Federpennal.",
+  "closing": "Was antwortet dein Kind, wenn jemand Echt fragt?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Angabe“ als Nachricht."
+ },
+ "question": [
+  "Was antwortet dein Kind,",
+  "wenn jemand „Echt?“ fragt?"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Angabe“",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Mathe",
+      "Sachaufgaben"
+     ],
+     "size": 40
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 345,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#5B9BD5",
+     "pants": "#7A7F8C",
+     "id": "valentin0",
+     "type": "figure",
+     "x": 250,
+     "look": "right",
+     "mood": "sad",
+     "hop": "ins Federpennal",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat Valentin",
+       "mood": "neutral"
+      },
+      {
+       "at": "Trotzdem klingt das",
+       "mood": "sad"
+      },
+      {
+       "at": "Luca meint die",
+       "mood": "neutral"
+      },
+      {
+       "at": "Gerechnet hat Valentin",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber das Echt",
+       "mood": "worried"
+      },
+      {
+       "at": "Valentin sagt die",
+       "mood": "open"
+      },
+      {
+       "at": "Ah Mir passiert",
+       "mood": "happy"
+      },
+      {
+       "at": "Wer die genaue",
+       "mood": "smile"
+      },
+      {
+       "at": "Valentin schreibt sich",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Valentin schreibt sich",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Gerechnet hab ich",
+       "end:hab ich überlesen"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#8E7CC3",
+     "pants": "#5E6A8A",
+     "id": "luca0",
+     "type": "figure",
+     "x": 440,
+     "look": "left",
+     "mood": "wow",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat Valentin",
+       "mood": "neutral"
+      },
+      {
+       "at": "Luca nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "Ah Mir passiert",
+       "mood": "laugh"
+      },
+      {
+       "at": "Jetzt reden zwei",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "@-2.0",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Ah Mir passiert",
+       "kind": "shrug",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "@-2.1",
+       "@-0.15"
+      ],
+      [
+       "Du hast die",
+       "end:Echt"
+      ],
+      [
+       "Ah Mir passiert",
+       "end:bei insgesamt"
+      ]
+     ]
+    },
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "light",
+     "shirt": "#C97B84",
+     "pants": "#5B5F7A",
+     "id": "pichler0",
+     "type": "figure",
+     "x": 930,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Valentin sagt die"
+    },
+    {
+     "id": "p3",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 260,
+     "y": 1335,
+     "w": 150,
+     "h": 56,
+     "text": [
+      "36"
+     ],
+     "size": 30,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "cross",
+     "x": 330,
+     "y": 1300,
+     "size": 36,
+     "in": "always",
+     "out": "Luca meint die"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "rain",
+     "x": 110,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Luca meint die",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i6",
+     "type": "icon",
+     "kind": "heart",
+     "x": 250,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Dabei hat Valentin",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "luca0",
+     "text": "Du hast die Aufgabe *falsch* gelesen? *Echt?*",
+     "x": 470,
+     "y": 960,
+     "maxW": 320,
+     "size": 36,
+     "in": "always",
+     "out": "Dabei hat Valentin"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Valentin, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Valentin ist zehn",
+     "out": "fragt Luca bei"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "bei der *Rückgabe*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "fragt Luca bei",
+     "out": "Dabei hat Valentin"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "gerechnet: *richtig*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat Valentin",
+     "out": "Trotzdem klingt das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "„Echt?“ klingt wie: *„So dumm?“*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Trotzdem klingt das",
+     "out": "Luca meint die"
+    }
+   ]
+  },
+  {
+   "at": "Luca meint die",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "test"
+      ],
+      [
+       "lesen",
+       "rechnen"
+      ],
+      [
+       "noch",
+       "r36"
+      ]
+     ],
+     "drawers": {
+      "test": {
+       "label": "der Mathetest",
+       "color": "idea",
+       "size": 40,
+       "in": "Ganz oben der",
+       "states": [
+        {
+         "at": "Aber das Echt",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Wer die genaue",
+         "state": "normal"
+        },
+        {
+         "at": "ins Federpennal",
+         "state": "gold"
+        }
+       ]
+      },
+      "lesen": {
+       "label": "lesen",
+       "color": "kids",
+       "size": 34,
+       "in": "Darunter zwei Schubladen",
+       "states": [
+        {
+         "at": "Luca meint die",
+         "state": "normal"
+        },
+        {
+         "at": "Gelesen hat er",
+         "state": "glow"
+        },
+        {
+         "at": "Das Echt hat",
+         "state": "glow+red"
+        }
+       ]
+      },
+      "rechnen": {
+       "label": "rechnen",
+       "color": "baby",
+       "size": 34,
+       "in": "Darunter zwei Schubladen+0.2",
+       "states": [
+        {
+         "at": "Gerechnet hat Valentin",
+         "state": "check"
+        }
+       ]
+      },
+      "noch": {
+       "label": "das Wort „noch“",
+       "color": "kids",
+       "size": 30,
+       "in": "Gelesen hat er",
+       "states": [
+        {
+         "at": "Gelesen hat er",
+         "state": "question"
+        },
+        {
+         "at": "Und das kann",
+         "state": "glow"
+        },
+        {
+         "at": "ins Federpennal",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "r36": {
+       "label": "3 mal 12 = 36",
+       "color": "baby",
+       "size": 30,
+       "in": "Gerechnet hat Valentin",
+       "states": [
+        {
+         "at": "Gerechnet hat Valentin",
+         "state": "check"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "st12",
+     "type": "stamp",
+     "text": "Echt?",
+     "x": 540,
+     "y": 568,
+     "rot": -0.06,
+     "size": 46,
+     "in": "Aber das Echt",
+     "out": "Wer die genaue"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Luca meint: *die Schublade Lesen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Luca meint die",
+     "out": "Valentin hört den"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Valentin hört: *den ganzen Schrank*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Valentin hört den",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben der"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "oben: *der Mathetest*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben der",
+     "out": "Darunter zwei Schubladen"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "darunter: *lesen* und *rechnen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter zwei Schubladen",
+     "out": "Gerechnet hat Valentin"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "rechnen: *richtig*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Gerechnet hat Valentin",
+     "out": "Gelesen hat er"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "lesen: *ein Wort übersehen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Gelesen hat er",
+     "out": "Aber das Echt"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "„Echt?“ landet *ganz oben*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber das Echt",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "Schau, was passiert, wenn ich *nur eine Sache* ändere.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Valentin sagt die"
+    }
+   ]
+  },
+  {
+   "at": "Valentin sagt die",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "valentin0",
+     "text": "Gerechnet hab ich *richtig*. Nur das *noch* hab ich überlesen.",
+     "x": 430,
+     "y": 975,
+     "maxW": 330,
+     "size": 34,
+     "in": "Gerechnet hab ich",
+     "out": "Luca nickt"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Valentin sagt *die Schublade* laut:",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Valentin sagt die",
+     "out": "Gerechnet hab ich"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "Luca *nickt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Luca nickt",
+     "out": "Ah Mir passiert"
+    },
+    {
+     "id": "b25",
+     "type": "bubble",
+     "from": "luca0",
+     "text": "Ah. Mir passiert das immer bei *insgesamt*.",
+     "x": 580,
+     "y": 960,
+     "maxW": 320,
+     "size": 36,
+     "in": "Ah Mir passiert",
+     "out": "Jetzt reden zwei"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "zwei Kinder, *ein Wort*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Jetzt reden zwei",
+     "out": "Nicht über einen"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "nicht: *ein dummer Valentin*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nicht über einen",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "So. Jetzt der *wichtige* Teil.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Wer die genaue"
+    }
+   ]
+  },
+  {
+   "at": "Wer die genaue",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "genaue Schublade: *kleinerer Satz*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Wer die genaue",
+     "out": "Das Echt hat"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "„Echt?“ passt jetzt in *eine* Schublade",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das Echt hat",
+     "out": "Und das kann"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "Und das kann man *üben*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und das kann",
+     "out": "Valentin schreibt sich"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "ein Zettel: *„noch“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Valentin schreibt sich",
+     "out": "end"
+    },
+    {
+     "id": "st33",
+     "type": "stamp",
+     "text": "Echt?",
+     "x": 310,
+     "y": 792,
+     "rot": -0.06,
+     "size": 34,
+     "in": "Das Echt hat",
+     "out": "Und das kann"
+    },
+    {
+     "id": "p34",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 640,
+     "y": 1300,
+     "w": 150,
+     "h": 70,
+     "text": [
+      "noch"
+     ],
+     "size": 34,
+     "z": 3.7,
+     "in": "Valentin schreibt sich",
+     "out": "end"
+    },
+    {
+     "id": "i35",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 740,
+     "y": 1260,
+     "size": 50,
+     "in": "Valentin schreibt sich",
+     "out": "end"
+    },
+    {
+     "id": "i36",
+     "type": "icon",
+     "kind": "star",
+     "x": 250,
+     "y": 1040,
+     "size": 46,
+     "in": "ins Federpennal+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hat Valentin",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Luca meint die",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Gerechnet hat Valentin",
+   "x": 770,
+   "y": 680
+  },
+  {
+   "at": "Aber das Echt",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Gerechnet hab ich",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Ah Mir passiert",
+   "x": 580,
+   "y": 960
+  },
+  {
+   "at": "Das Echt hat",
+   "x": 310,
+   "y": 792
+  },
+  {
+   "at": "ins Federpennal",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

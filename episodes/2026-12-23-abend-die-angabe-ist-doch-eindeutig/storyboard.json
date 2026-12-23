@@ -1,0 +1,805 @@
+{
+ "slug": "die-angabe-ist-doch-eindeutig",
+ "title": "„Die Angabe ist doch eindeutig.“ – sagt sie, wenn ich nachfrag.",
+ "cta": "kommentieren",
+ "hero": "valentin0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.6,
+   "hold": 1.3,
+   "dur": 1.0,
+   "fx": 560,
+   "fy": 1150,
+   "x": 540,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die Angabe ist doch eindeutig.“",
+   "card": [
+    "Er fragt nach.",
+    "*Und dann?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Valentin ist zehn. Er fragt nach, und Frau Pichler sagt: „Die Angabe ist doch eindeutig.“ Sie meint es freundlich, für sie ist es wirklich klar. Trotzdem fragt Valentin danach lieber gar nicht mehr.",
+  "block1": "Für Frau Pichler ist die Angabe eindeutig, weil sie von oben draufschaut. Schau dir das als Schrank an. Ganz oben: die Aufgabe, so wie Frau Pichler sie sieht. Sie hat sie selbst geschrieben und kennt das Ziel. Valentin steht ganz unten, zwischen den Zahlen. Und seine Frage war: „Ich versteh das nicht.“ Das ist eine Frage an den ganzen Schrank.",
+  "rehook1": "Aber genau da liegt das Problem.",
+  "block2": "Am Abend erzählt Valentin es Papa Robert. Papa fragt: „Welches Wort genau verstehst du nicht?“ Valentin zeigt auf pro. „Heißt vier Euro pro Kind, jedes Kind zahlt vier Euro? Oder alle zusammen?“ Das ist keine Frage an den ganzen Schrank. Das ist eine Frage an eine Schublade.",
+  "rehook2": "Es gibt zwei Arten von Fragen.",
+  "block3": "Die große: Ich versteh das nicht. Und die kleine: Heißt pro, jedes Kind? Auf die große kann Frau Pichler nur sagen: Ist doch klar. Auf die kleine kann sie antworten. Am Dienstag fragt Valentin klein. Frau Pichler nickt: „Genau, jedes Kind.“ Und Valentin rechnet los.",
+  "closing": "Wie fragt dein Kind nach, wenn es eine Angabe nicht versteht?",
+  "cta": "Schreib mir in die Kommentare, welche Frage dein Kind dann stellt."
+ },
+ "question": [
+  "Wie fragt dein Kind nach, wenn es",
+  "eine Angabe nicht versteht?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Welche Frage stellt",
+   "dein Kind dann?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Mathe",
+      "Sachaufgaben"
+     ],
+     "size": 40
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1352,
+     "w": 140,
+     "h": 48,
+     "text": [
+      "Mathe"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#5B9BD5",
+     "pants": "#7A7F8C",
+     "id": "valentin0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "hop": "rechnet los",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Sie meint es",
+       "mood": "neutral"
+      },
+      {
+       "at": "Trotzdem fragt Valentin",
+       "mood": "sad"
+      },
+      {
+       "at": "Für Frau Pichler",
+       "mood": "neutral"
+      },
+      {
+       "at": "Valentin steht ganz",
+       "mood": "worried"
+      },
+      {
+       "at": "Am Abend erzählt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Valentin zeigt auf",
+       "mood": "open"
+      },
+      {
+       "at": "Das ist eine Frage an eine",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Dienstag fragt",
+       "mood": "open"
+      },
+      {
+       "at": "Frau Pichler nickt",
+       "mood": "happy"
+      },
+      {
+       "at": "rechnet los",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "@-2.3",
+       "kind": "raise",
+       "dur": 1.4
+      },
+      {
+       "at": "Valentin zeigt auf",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Am Dienstag fragt",
+       "kind": "raise",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Heißt vier Euro",
+       "end:alle zusammen"
+      ],
+      [
+       "Am Dienstag fragt+0.4",
+       "Frau Pichler nickt"
+      ]
+     ]
+    },
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "light",
+     "shirt": "#C97B84",
+     "pants": "#5B5F7A",
+     "id": "pichler0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Am Abend erzählt",
+     "talk": [
+      [
+       "@-2.0",
+       "@-0.15"
+      ],
+      [
+       "Frau Pichler sagt",
+       "end:doch eindeutig"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "@-2.0",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Für Frau Pichler",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Sie meint es",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "pichler0",
+     "text": "Die Angabe ist doch *eindeutig*.",
+     "x": 680,
+     "y": 890,
+     "maxW": 300,
+     "size": 38,
+     "in": "always",
+     "out": "Sie meint es"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Valentin, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Valentin ist zehn",
+     "out": "Er fragt nach"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Valentin *fragt nach*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Er fragt nach",
+     "out": "Sie meint es"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "freundlich gemeint: *für sie ist es klar*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sie meint es",
+     "out": "Trotzdem fragt Valentin"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Danach fragt er *nicht mehr*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Trotzdem fragt Valentin",
+     "out": "Für Frau Pichler"
+    }
+   ]
+  },
+  {
+   "at": "Für Frau Pichler",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "ziel"
+      ],
+      [
+       "kinder",
+       "preis",
+       "schon"
+      ]
+     ],
+     "drawers": {
+      "ziel": {
+       "label": "Ziel: Wie viel fehlt noch?",
+       "color": "idea",
+       "size": 36,
+       "in": "Ganz oben die",
+       "states": [
+        {
+         "at": "Ganz oben die",
+         "state": "glow"
+        },
+        {
+         "at": "Sie hat sie",
+         "state": "gold"
+        },
+        {
+         "at": "Das ist eine Frage an den",
+         "state": "question"
+        },
+        {
+         "at": "Am Abend erzählt",
+         "state": "normal"
+        },
+        {
+         "at": "rechnet los",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "kinder": {
+       "label": "24 Kinder",
+       "color": "baby",
+       "size": 30,
+       "in": "Valentin steht ganz",
+       "states": [
+        {
+         "at": "Das ist eine Frage an den",
+         "state": "question"
+        },
+        {
+         "at": "Am Abend erzählt",
+         "state": "normal"
+        },
+        {
+         "at": "rechnet los",
+         "state": "check"
+        }
+       ]
+      },
+      "preis": {
+       "label": "4 Euro pro Kind",
+       "color": "baby",
+       "size": 28,
+       "in": "Valentin steht ganz+0.2",
+       "states": [
+        {
+         "at": "Das ist eine Frage an den",
+         "state": "question"
+        },
+        {
+         "at": "Valentin zeigt auf",
+         "state": "glow"
+        },
+        {
+         "at": "Das ist eine Frage an eine",
+         "state": "glow+red"
+        },
+        {
+         "at": "Genau jedes Kind",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "schon": {
+       "label": "60 Euro gesammelt",
+       "color": "baby",
+       "size": 26,
+       "in": "Valentin steht ganz+0.4",
+       "states": [
+        {
+         "at": "Das ist eine Frage an den",
+         "state": "question"
+        },
+        {
+         "at": "Am Abend erzählt",
+         "state": "normal"
+        },
+        {
+         "at": "rechnet los",
+         "state": "check"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Frau Pichler schaut *von oben*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Für Frau Pichler",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben die"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "oben: *das Ziel*, wie sie es sieht",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben die",
+     "out": "Sie hat sie"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "selbst geschrieben: *Ziel bekannt*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie hat sie",
+     "out": "Valentin steht ganz"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Valentin: *unten, bei den Zahlen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Valentin steht ganz",
+     "out": "Und seine Frage"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "„Ich versteh das *nicht*.“",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und seine Frage",
+     "out": "Das ist eine Frage an den"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "eine Frage an den *ganzen Schrank*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das ist eine Frage an den",
+     "out": "Aber genau da"
+    }
+   ]
+  },
+  {
+   "at": "Aber genau da",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Aber genau da liegt *das Problem*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber genau da",
+     "out": "Am Abend erzählt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend erzählt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p19",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend erzählt",
+     "out": "Am Dienstag fragt"
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#34495E",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Abend erzählt",
+     "out": "Am Dienstag fragt",
+     "talk": [
+      [
+       "Papa fragt Welches",
+       "end:du nicht"
+      ]
+     ],
+     "moods": [
+      {
+       "at": "Das ist eine Frage an eine",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "card20",
+     "type": "card",
+     "x": 620,
+     "y": 1130,
+     "lines": [
+      "Tiergarten: 24 Kinder,",
+      "4 Euro *pro* Kind.",
+      "60 Euro sind schon da.",
+      "*Wie viel fehlt noch?*"
+     ],
+     "size": 30,
+     "in": "Am Abend erzählt",
+     "out": "Es gibt zwei"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "abends, *bei Papa*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend erzählt",
+     "out": "Papa fragt Welches"
+    },
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Welches *Wort* genau verstehst du nicht?",
+     "x": 770,
+     "y": 890,
+     "maxW": 300,
+     "size": 36,
+     "in": "Papa fragt Welches",
+     "out": "Valentin zeigt auf"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Valentin zeigt auf *pro*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Valentin zeigt auf",
+     "out": "Heißt vier Euro"
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "valentin0",
+     "text": "Heißt *pro* Kind: *jedes* Kind zahlt vier Euro? Oder *alle* *zusammen*?",
+     "x": 450,
+     "y": 960,
+     "maxW": 340,
+     "size": 32,
+     "in": "Heißt vier Euro",
+     "out": "Das ist keine"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "keine Frage an den *ganzen Schrank*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das ist keine",
+     "out": "Das ist eine Frage an eine"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "eine Frage an *eine Schublade*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das ist eine Frage an eine",
+     "out": "Es gibt zwei"
+    }
+   ]
+  },
+  {
+   "at": "Es gibt zwei",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Es gibt *zwei Arten* von Fragen.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Es gibt zwei",
+     "out": "Die große Ich"
+    }
+   ]
+  },
+  {
+   "at": "Die große Ich",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "groß: *„Ich versteh das nicht.“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die große Ich",
+     "out": "Und die kleine"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "klein: *„Heißt pro: jedes Kind?“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und die kleine",
+     "out": "Auf die große"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "auf die große: *„Ist doch klar.“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Auf die große",
+     "out": "Auf die kleine"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "auf die kleine: *eine Antwort*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Auf die kleine",
+     "out": "Am Dienstag fragt"
+    },
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "light",
+     "shirt": "#C97B84",
+     "pants": "#5B5F7A",
+     "id": "pichler1",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Dienstag fragt",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Pichler nickt",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Genau jedes Kind",
+       "end:jedes Kind#2"
+      ]
+     ]
+    },
+    {
+     "id": "b32",
+     "type": "bubble",
+     "from": "valentin0",
+     "text": "Heißt *pro*: jedes Kind?",
+     "x": 450,
+     "y": 990,
+     "maxW": 280,
+     "size": 40,
+     "in": "Am Dienstag fragt+0.4",
+     "out": "Frau Pichler nickt"
+    },
+    {
+     "id": "b33",
+     "type": "bubble",
+     "from": "pichler1",
+     "text": "*Genau*, jedes Kind.",
+     "x": 770,
+     "y": 890,
+     "maxW": 280,
+     "size": 40,
+     "in": "Frau Pichler nickt",
+     "out": "Und Valentin rechnet"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "Und Valentin *rechnet los*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und Valentin rechnet",
+     "out": "end"
+    },
+    {
+     "id": "i35",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "rechnet los+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Sie meint es",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Für Frau Pichler",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben die",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Das ist eine Frage an den",
+   "x": 540,
+   "y": 680
+  },
+  {
+   "at": "Valentin zeigt auf",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Das ist eine Frage an eine",
+   "x": 540,
+   "y": 680
+  },
+  {
+   "at": "Frau Pichler nickt",
+   "x": 770,
+   "y": 890
+  },
+  {
+   "at": "rechnet los",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

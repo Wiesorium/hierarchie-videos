@@ -1,0 +1,821 @@
+{
+ "slug": "ich-versteh-nicht-mal-die-fragen",
+ "title": "Ich versteh nicht mal die Fragen.",
+ "cta": "kurs-bio",
+ "hero": "valentin0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich versteh nicht mal die Fragen.“",
+   "card": [
+    "Zehn Jahre alt.",
+    "*Schon ein Urteil?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Valentin ist zehn. „Ich versteh nicht mal die Fragen“, sagt er und schiebt das Mathebuch weg. Dabei versteht er jeden Tag Fragen, beim Fußball, beim Kochen, beim Bauen. Nur die Fragen im Mathebuch klingen wie eine fremde Sprache.",
+  "block1": "Mathefragen verstehen ist kein Talent, sondern drei kleine Schritte. Schau dir das als Schrank an. Ganz oben das Etikett: Ich versteh nicht mal die Fragen. Darunter die drei Schritte. Die Frage finden: kann er. Ein Bild dazu malen: kann er auch. Die kleinen Wörter kennen, wie pro, je und noch: Da fehlt noch was.",
+  "rehook1": "Merk dir das, das wird gleich wichtig.",
+  "block2": "Am Wochenende macht Valentin mit Mama Daniela Palatschinken. Im Rezept steht: ein Ei pro Person. Sie sind zu viert. Valentin sagt sofort: „Also vier Eier.“ In der Küche versteht er pro ohne Probleme. Nur im Mathebuch hat er es noch nie gesucht.",
+  "rehook2": "Punkt drei ist der, den du wirklich umsetzt.",
+  "block3": "Valentin legt ein kleines Heft an: seine Mathe-Wörter. Pro, je, noch, insgesamt. Neben jedes Wort malt er ein Bild aus der Küche oder vom Fußball. Sein neues Etikett: „Ich lerne gerade die kleinen Wörter.“ Das stimmt. Und es ist nicht für immer.",
+  "closing": "Welchen Satz sagt dein Kind über sich, der wie ein Urteil klingt?",
+  "cta": "Wie du so ein Etikett mit deinem Kind in kleine Schritte zerlegst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Welchen Satz sagt dein Kind über sich,",
+  "der wie ein Urteil klingt?"
+ ],
+ "endcard": {
+  "title": "Zurück zur Entdeckerfreude",
+  "pill": "Minikurs für Eltern",
+  "lines": [
+   "Etiketten in kleine",
+   "Schritte zerlegen"
+  ],
+  "button": "Link in meiner Bio"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "in": "always",
+     "out": "Mathefragen verstehen"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#5B9BD5",
+     "pants": "#7A7F8C",
+     "id": "valentin0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "hop": "nicht für immer",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei versteht er",
+       "mood": "open"
+      },
+      {
+       "at": "Nur die Fragen",
+       "mood": "worried"
+      },
+      {
+       "at": "Mathefragen verstehen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Die Frage finden",
+       "mood": "smile"
+      },
+      {
+       "at": "Die kleinen Wörter",
+       "mood": "worried"
+      },
+      {
+       "at": "Am Wochenende macht",
+       "mood": "happy"
+      },
+      {
+       "at": "Valentin sagt sofort",
+       "mood": "grin"
+      },
+      {
+       "at": "Nur im Mathebuch",
+       "mood": "open"
+      },
+      {
+       "at": "Valentin legt ein",
+       "mood": "smile"
+      },
+      {
+       "at": "Das stimmt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "schiebt das Mathebuch",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "Valentin sagt sofort",
+       "kind": "raise",
+       "dur": 1.2
+      },
+      {
+       "at": "Neben jedes Wort",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "@-2.1",
+       "@-0.15"
+      ],
+      [
+       "Ich versteh nicht",
+       "end:die Fragen"
+      ],
+      [
+       "Also vier Eier",
+       "end:vier Eier"
+      ]
+     ]
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F2CF6B",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Nur die Fragen",
+       "mood": "worried"
+      },
+      {
+       "at": "Am Wochenende macht",
+       "mood": "happy"
+      },
+      {
+       "at": "Das stimmt",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Mathefragen verstehen",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "p4",
+     "type": "prop",
+     "kind": "book",
+     "x": 330,
+     "y": 1325,
+     "w": 170,
+     "h": 70,
+     "color": "#5B9BD5",
+     "text": [
+      "Mathe"
+     ],
+     "size": 24,
+     "z": 3.7,
+     "keep": true,
+     "out": "Am Wochenende macht",
+     "moves": [
+      {
+       "at": "schiebt das Mathebuch",
+       "x": 450,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "valentin0",
+     "text": "Ich versteh nicht mal die *Fragen*.",
+     "x": 460,
+     "y": 975,
+     "maxW": 320,
+     "size": 38,
+     "in": "always",
+     "out": "Dabei versteht er"
+    },
+    {
+     "id": "p6",
+     "type": "prop",
+     "kind": "ball",
+     "x": 560,
+     "y": 1440,
+     "w": 70,
+     "h": 70,
+     "in": "beim Fußball",
+     "out": "Mathefragen verstehen"
+    },
+    {
+     "id": "i7",
+     "type": "icon",
+     "kind": "spoon",
+     "x": 640,
+     "y": 1080,
+     "size": 80,
+     "in": "beim Kochen",
+     "out": "Mathefragen verstehen",
+     "rot": 0.3
+    },
+    {
+     "id": "i8",
+     "type": "icon",
+     "kind": "blocks",
+     "x": 730,
+     "y": 1100,
+     "size": 90,
+     "in": "beim Bauen",
+     "out": "Mathefragen verstehen"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Valentin, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Valentin ist zehn",
+     "out": "sagt er und"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "und schiebt *das Mathebuch* weg",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "sagt er und",
+     "out": "Dabei versteht er"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Fragen versteht er *jeden Tag*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei versteht er",
+     "out": "Nur die Fragen"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "nur im Mathebuch: *eine fremde Sprache*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Nur die Fragen",
+     "out": "Mathefragen verstehen"
+    }
+   ]
+  },
+  {
+   "at": "Mathefragen verstehen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "etikett"
+      ],
+      [
+       "finden",
+       "malen",
+       "woerter"
+      ],
+      [
+       "pro",
+       "je",
+       "noch",
+       "insg"
+      ]
+     ],
+     "drawers": {
+      "etikett": {
+       "label": "Ich versteh nicht mal die Fragen.",
+       "color": "kids",
+       "size": 32,
+       "in": "Ganz oben das",
+       "states": [
+        {
+         "at": "Ganz oben das",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Sein neues Etikett",
+         "state": "cross"
+        },
+        {
+         "at": "Das stimmt",
+         "state": "dim"
+        }
+       ]
+      },
+      "finden": {
+       "label": "Frage finden",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter die drei",
+       "states": [
+        {
+         "at": "Die Frage finden",
+         "state": "check"
+        }
+       ]
+      },
+      "malen": {
+       "label": "Bild malen",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter die drei+0.2",
+       "states": [
+        {
+         "at": "Ein Bild dazu",
+         "state": "check"
+        }
+       ]
+      },
+      "woerter": {
+       "label": "kleine Wörter",
+       "color": "kids",
+       "size": 30,
+       "in": "Darunter die drei+0.4",
+       "states": [
+        {
+         "at": "Die kleinen Wörter",
+         "state": "glow+red"
+        },
+        {
+         "at": "Punkt drei ist",
+         "state": "glow"
+        },
+        {
+         "at": "nicht für immer",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "pro": {
+       "label": "pro",
+       "color": "idea",
+       "size": 30,
+       "in": "Pro je noch insgesamt",
+       "states": [
+        {
+         "at": "Neben jedes Wort",
+         "state": "gold"
+        }
+       ]
+      },
+      "je": {
+       "label": "je",
+       "color": "idea",
+       "size": 30,
+       "in": "Pro je noch insgesamt+0.3",
+       "states": [
+        {
+         "at": "Neben jedes Wort",
+         "state": "gold"
+        }
+       ]
+      },
+      "noch": {
+       "label": "noch",
+       "color": "idea",
+       "size": 30,
+       "in": "Pro je noch insgesamt+0.6",
+       "states": [
+        {
+         "at": "Neben jedes Wort",
+         "state": "gold"
+        }
+       ]
+      },
+      "insg": {
+       "label": "insgesamt",
+       "color": "idea",
+       "size": 26,
+       "in": "Pro je noch insgesamt+0.9",
+       "states": [
+        {
+         "at": "Neben jedes Wort",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "kein *Talent*: *drei kleine Schritte*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Mathefragen verstehen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben das"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "oben: *das Etikett*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben das",
+     "out": "Darunter die drei"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "darunter: *drei Schritte*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter die drei",
+     "out": "Die Frage finden"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Frage finden: *kann er*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Frage finden",
+     "out": "Ein Bild dazu"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Bild malen: *kann er auch*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ein Bild dazu",
+     "out": "Die kleinen Wörter"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "kleine Wörter: *da fehlt noch was*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Die kleinen Wörter",
+     "out": "Merk dir das"
+    }
+   ]
+  },
+  {
+   "at": "Merk dir das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Merk dir das, das wird *gleich wichtig*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Merk dir das",
+     "out": "Am Wochenende macht"
+    }
+   ]
+  },
+  {
+   "at": "Am Wochenende macht",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p21",
+     "type": "prop",
+     "kind": "bowl",
+     "x": 560,
+     "y": 1368,
+     "w": 180,
+     "h": 80,
+     "leaves": false,
+     "soup": "#F3E3B5",
+     "z": 3.6,
+     "in": "Am Wochenende macht",
+     "out": "Punkt drei ist"
+    },
+    {
+     "id": "card22",
+     "type": "card",
+     "x": 620,
+     "y": 1100,
+     "lines": [
+      "Palatschinken für 4:",
+      "1 Ei *pro* Person"
+     ],
+     "size": 30,
+     "in": "Im Rezept steht",
+     "out": "Punkt drei ist"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Wochenende: *Palatschinken mit Mama*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Wochenende macht",
+     "out": "Im Rezept steht"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "Rezept: *ein Ei pro Person*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Im Rezept steht",
+     "out": "Sie sind zu"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "Sie sind *zu viert*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie sind zu",
+     "out": "Valentin sagt sofort"
+    },
+    {
+     "id": "b26",
+     "type": "bubble",
+     "from": "valentin0",
+     "text": "Also *vier* *Eier*.",
+     "x": 450,
+     "y": 990,
+     "maxW": 260,
+     "size": 42,
+     "in": "Valentin sagt sofort",
+     "out": "In der Küche"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "in der Küche: *pro, kein Problem*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der Küche",
+     "out": "Nur im Mathebuch"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "im Mathebuch: *nie gesucht*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nur im Mathebuch",
+     "out": "Punkt drei ist"
+    }
+   ]
+  },
+  {
+   "at": "Punkt drei ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "Punkt drei ist der, den du *wirklich umsetzt*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Punkt drei ist",
+     "out": "Valentin legt ein"
+    }
+   ]
+  },
+  {
+   "at": "Valentin legt ein",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p30",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 560,
+     "y": 1318,
+     "w": 260,
+     "h": 96,
+     "text": [
+      "Mathe-Wörter"
+     ],
+     "size": 30,
+     "z": 3.6,
+     "in": "Valentin legt ein",
+     "out": "end"
+    },
+    {
+     "id": "p31",
+     "type": "prop",
+     "kind": "ball",
+     "x": 760,
+     "y": 1440,
+     "w": 60,
+     "h": 60,
+     "in": "Neben jedes Wort",
+     "out": "end"
+    },
+    {
+     "id": "i32",
+     "type": "icon",
+     "kind": "spoon",
+     "x": 700,
+     "y": 1230,
+     "size": 60,
+     "in": "Neben jedes Wort+0.3",
+     "out": "end",
+     "rot": 0.3
+    },
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "ein Heft: *seine Mathe-Wörter*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Valentin legt ein",
+     "out": "Pro je noch insgesamt"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "pro · je · noch · insgesamt",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Pro je noch insgesamt",
+     "out": "Neben jedes Wort"
+    },
+    {
+     "id": "t35",
+     "type": "tag",
+     "text": "zu jedem Wort: *ein Bild*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Neben jedes Wort",
+     "out": "Sein neues Etikett"
+    },
+    {
+     "id": "t36",
+     "type": "tag",
+     "text": "neu: *„Ich lerne gerade die kleinen Wörter.“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sein neues Etikett",
+     "out": "Das stimmt"
+    },
+    {
+     "id": "t37",
+     "type": "tag",
+     "text": "Das *stimmt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das stimmt",
+     "out": "Und es ist"
+    },
+    {
+     "id": "t38",
+     "type": "tag",
+     "text": "Und es ist *nicht für immer*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und es ist",
+     "out": "end"
+    },
+    {
+     "id": "i39",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "nicht für immer+0.2",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei versteht er",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Mathefragen verstehen",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben das",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Die kleinen Wörter",
+   "x": 847,
+   "y": 680
+  },
+  {
+   "at": "Valentin sagt sofort",
+   "x": 450,
+   "y": 990
+  },
+  {
+   "at": "Pro je noch insgesamt",
+   "x": 540,
+   "y": 792
+  },
+  {
+   "at": "Sein neues Etikett",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "nicht für immer",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

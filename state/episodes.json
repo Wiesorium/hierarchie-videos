@@ -4,6 +4,75 @@
   {
    "datum": "2026-12-23",
    "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 185",
+   "reihe": "Angst, die Angabe falsch zu verstehen",
+   "angst": "Angst, die Angabe falsch zu verstehen",
+   "zeile": 185,
+   "kind": "Valentin, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-ich-les-die-angabe-dreimal",
+   "slug": "ich-les-die-angabe-dreimal",
+   "titel": "Was wollen die eigentlich von mir? Ich les die Angabe dreimal.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Was wollen die eigentlich von mir? Ich les die Angabe dreimal.",
+   "thema": "Die Frage steht ganz unten, und Valentin liest sie zuletzt. Schrank: oben gehört die Frage hin („Wie viel Geld fehlt noch?“), darunter die Teile (24 Kinder, 4 Euro pro Kind, 60 Euro gesammelt). Valentin fängt unten bei den Zahlen an und weiß nicht, wofür er sie braucht – dort sitzt die Angst. Goldener Faden: Beim Raumschiff aus Bausteinen schaut er zuerst auf das Bild vorne, dann erst auf Schritt eins. Kleiner Schritt (Mama): Bei der Angabe zuerst die Frage suchen und einrahmen, dann die Zahlen. Rechnung: 24 · 4 = 96, 96 − 60 = 36 Euro.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind Angaben auch dreimal liest.",
+   "hooks": {
+    "a": "„Ich les die Angabe dreimal.“"
+   },
+   "stimme": {
+    "flow_id": "tGLasEDbt3dTwTfVHoI0",
+    "hook_a": {
+     "session_id": "ROLg2mTDs9qhM35HBgpD",
+     "generation_id": "WL41bMo0zHBy0TyiQDkJ"
+    },
+    "main": {
+     "session_id": "u9C6X50QjcyUrgQU9Dhx",
+     "generation_id": "3d2I1Pop7c9PA0a8rgX1"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), zweite Reihe des Laufs, Videos 1–7 von 7, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 93.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-06 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/BtitQJpRDU.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0ogfqh0duqnm078cvhufv8",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0ogfr40durnm07e5gsh5s1",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0ogfrp0dusnm07w2pm3zj7",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0ogfsh0dutnm07mm01k80f",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 182",
    "reihe": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
    "angst": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",

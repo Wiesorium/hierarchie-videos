@@ -1,0 +1,886 @@
+{
+ "slug": "ich-les-die-angabe-dreimal",
+ "title": "Was wollen die eigentlich von mir? Ich les die Angabe dreimal.",
+ "cta": "folgen",
+ "hero": "valentin0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich les die Angabe dreimal.“",
+   "card": [
+    "Zehn Minuten Sachaufgabe.",
+    "*Noch keine Zahl.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Valentin ist zehn. „Was wollen die eigentlich von mir?“, denkt er im Mathetest. Dabei kann er rechnen, sogar gut. Er liest die Angabe zum dritten Mal, von oben nach unten. Warum er trotzdem nicht anfangen kann, weiß er selbst nicht.",
+  "block1": "Die Frage steht ganz unten, und Valentin liest sie zuletzt. Schau dir das als Schrank an. Ganz oben gehört die Frage hin: Wie viel Geld fehlt noch? Darunter die Teile: vierundzwanzig Kinder, vier Euro pro Kind, sechzig Euro schon gesammelt. Valentin fängt unten an, bei den Zahlen. Er weiß noch nicht, wofür er sie braucht. Dort sitzt die Angst.",
+  "rehook1": "Genau hier machen es die meisten falsch.",
+  "block2": "Am Samstag baut Valentin mit seiner Schwester Marlene ein Raumschiff aus Bausteinen. Bevor er den ersten Stein nimmt, schaut er auf das Bild vorne: So soll es am Ende aussehen. Erst dann blättert er zu Schritt eins. Beim Bauen fängt er beim Ziel an.",
+  "rehook2": "Bleib bis zum letzten Punkt, der verändert am meisten.",
+  "block3": "Mama Daniela sagt: „Mach’s bei der Angabe wie beim Raumschiff.“ Zuerst die Frage suchen und einrahmen. Dann erst die Zahlen. Am Montag probiert Valentin es aus: zuerst der letzte Satz, eingerahmt. Dann rechnet er. Vierundzwanzig mal vier, minus sechzig. Sechsunddreißig Euro fehlen noch. Und diesmal weiß er von Anfang an, wofür.",
+  "closing": "Wo fängt dein Kind an, wenn es eine Angabe liest?",
+  "cta": "Folg mir, wenn dein Kind Angaben auch dreimal liest."
+ },
+ "question": [
+  "Wo fängt dein Kind an,",
+  "wenn es eine Angabe liest?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn dein Kind Angaben",
+   "auch dreimal liest"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Mathe",
+      "Sachaufgaben"
+     ],
+     "size": 40
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "Am Samstag baut"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1352,
+     "w": 140,
+     "h": 48,
+     "text": [
+      "Mathe"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "Am Samstag baut"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#5B9BD5",
+     "pants": "#7A7F8C",
+     "id": "valentin0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "scared",
+     "hop": "Und diesmal weiß",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Valentin ist zehn",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei kann er",
+       "mood": "neutral"
+      },
+      {
+       "at": "Er liest die",
+       "mood": "worried"
+      },
+      {
+       "at": "Warum er trotzdem",
+       "mood": "sad"
+      },
+      {
+       "at": "Die Frage steht",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dort sitzt die",
+       "mood": "worried"
+      },
+      {
+       "at": "Am Samstag baut",
+       "mood": "happy"
+      },
+      {
+       "at": "Bevor er den",
+       "mood": "open"
+      },
+      {
+       "at": "Beim Bauen fängt",
+       "mood": "happy"
+      },
+      {
+       "at": "Mama Daniela sagt",
+       "mood": "open"
+      },
+      {
+       "at": "Am Montag probiert",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dann rechnet er",
+       "mood": "smile"
+      },
+      {
+       "at": "Und diesmal weiß",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "schaut er auf",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "zuerst der letzte",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Dann rechnet er",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Die Frage steht",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Dabei kann er",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "valentin0",
+     "text": "Was wollen die eigentlich *von* *mir*?",
+     "x": 450,
+     "y": 975,
+     "maxW": 320,
+     "size": 36,
+     "in": "always",
+     "out": "Dabei kann er"
+    },
+    {
+     "id": "card7",
+     "type": "card",
+     "x": 740,
+     "y": 1110,
+     "lines": [
+      "Tiergarten: 24 Kinder,",
+      "4 Euro *pro* Kind.",
+      "60 Euro sind schon da.",
+      "*Wie viel fehlt noch?*"
+     ],
+     "size": 34,
+     "in": "Er liest die",
+     "out": "Die Frage steht"
+    },
+    {
+     "id": "i8",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1010,
+     "size": 80,
+     "in": "Warum er trotzdem",
+     "out": "Die Frage steht"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Valentin, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Valentin ist zehn",
+     "out": "denkt er im"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "im *Mathetest*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "denkt er im",
+     "out": "Dabei kann er"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "rechnen kann er, *sogar gut*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei kann er",
+     "out": "Er liest die"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "die Angabe: *zum dritten Mal*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Er liest die",
+     "out": "Warum er trotzdem"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Warum kann er *nicht anfangen*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Warum er trotzdem",
+     "out": "Die Frage steht"
+    }
+   ]
+  },
+  {
+   "at": "Die Frage steht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "frage"
+      ],
+      [
+       "kinder",
+       "preis",
+       "schon"
+      ]
+     ],
+     "drawers": {
+      "frage": {
+       "label": "Wie viel Geld fehlt noch?",
+       "color": "idea",
+       "size": 38,
+       "in": "Ganz oben gehört",
+       "states": [
+        {
+         "at": "Ganz oben gehört",
+         "state": "glow"
+        },
+        {
+         "at": "Valentin fängt unten",
+         "state": "dim"
+        },
+        {
+         "at": "Zuerst die Frage",
+         "state": "glow"
+        },
+        {
+         "at": "zuerst der letzte",
+         "state": "gold"
+        },
+        {
+         "at": "Und diesmal weiß",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "kinder": {
+       "label": "24 Kinder",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter die Teile",
+       "states": [
+        {
+         "at": "Valentin fängt unten",
+         "state": "glow"
+        },
+        {
+         "at": "Dort sitzt die",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Zuerst die Frage",
+         "state": "normal"
+        },
+        {
+         "at": "Dann rechnet er",
+         "state": "check"
+        }
+       ]
+      },
+      "preis": {
+       "label": "4 Euro pro Kind",
+       "color": "baby",
+       "size": 28,
+       "in": "vier Euro pro",
+       "states": [
+        {
+         "at": "Valentin fängt unten",
+         "state": "glow"
+        },
+        {
+         "at": "Dort sitzt die",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Zuerst die Frage",
+         "state": "normal"
+        },
+        {
+         "at": "Dann rechnet er",
+         "state": "check"
+        }
+       ]
+      },
+      "schon": {
+       "label": "60 Euro gesammelt",
+       "color": "baby",
+       "size": 26,
+       "in": "sechzig Euro schon",
+       "states": [
+        {
+         "at": "Valentin fängt unten",
+         "state": "glow"
+        },
+        {
+         "at": "Dort sitzt die",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Zuerst die Frage",
+         "state": "normal"
+        },
+        {
+         "at": "Dann rechnet er+1",
+         "state": "check"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Die Frage steht *ganz unten*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Die Frage steht",
+     "out": "und Valentin liest"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Valentin liest sie *zuletzt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "und Valentin liest",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben gehört"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "oben: *die Frage*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben gehört",
+     "out": "Darunter die Teile"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "darunter: *die Zahlen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter die Teile",
+     "out": "Valentin fängt unten"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Valentin fängt *unten* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Valentin fängt unten",
+     "out": "Er weiß noch"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "wofür? *weiß er noch nicht*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Er weiß noch",
+     "out": "Dort sitzt die"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "Dort sitzt *die Angst*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Dort sitzt die",
+     "out": "Genau hier machen"
+    }
+   ]
+  },
+  {
+   "at": "Genau hier machen",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Genau hier machen es *die meisten* falsch.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Genau hier machen",
+     "out": "Am Samstag baut"
+    }
+   ]
+  },
+  {
+   "at": "Am Samstag baut",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "teen",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#B48EC9",
+     "pants": "#4F5D7A",
+     "id": "marlene0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Samstag baut",
+     "out": "Bleib bis zum",
+     "moods": [
+      {
+       "at": "Beim Bauen fängt",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "i23",
+     "type": "icon",
+     "kind": "blocks",
+     "x": 560,
+     "y": 1420,
+     "size": 120,
+     "in": "Am Samstag baut",
+     "out": "Bleib bis zum"
+    },
+    {
+     "id": "p24",
+     "type": "prop",
+     "kind": "book",
+     "x": 600,
+     "y": 1070,
+     "w": 230,
+     "h": 160,
+     "color": "#5B9BD5",
+     "in": "Bevor er den",
+     "out": "Bleib bis zum"
+    },
+    {
+     "id": "i25",
+     "type": "icon",
+     "kind": "plane",
+     "x": 600,
+     "y": 1070,
+     "size": 90,
+     "in": "Bevor er den+0.2",
+     "out": "Bleib bis zum"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "Samstag: *Raumschiff aus Bausteinen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Samstag baut",
+     "out": "Bevor er den"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "zuerst: *das Bild vorne*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bevor er den",
+     "out": "So soll es"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "So soll es *am Ende* aussehen.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "So soll es",
+     "out": "Erst dann blättert"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "dann erst: *Schritt eins*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Erst dann blättert",
+     "out": "Beim Bauen fängt"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Beim Bauen: *zuerst das Ziel*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Beim Bauen fängt",
+     "out": "Bleib bis zum"
+    }
+   ]
+  },
+  {
+   "at": "Bleib bis zum",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "Bleib bis zum letzten Punkt, der verändert *am meisten*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Bleib bis zum",
+     "out": "Mama Daniela sagt"
+    }
+   ]
+  },
+  {
+   "at": "Mama Daniela sagt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p32",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Mama Daniela sagt",
+     "out": "Am Montag probiert"
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F2CF6B",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Mama Daniela sagt",
+     "out": "Am Montag probiert",
+     "gestures": [
+      {
+       "at": "Mach’s bei der",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Mach’s bei der",
+       "end:beim Raumschiff"
+      ]
+     ]
+    },
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "Mamas Idee:",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama Daniela sagt",
+     "out": "Mach’s bei der"
+    },
+    {
+     "id": "b34",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Mach’s bei der Angabe wie beim *Raumschiff*.",
+     "x": 770,
+     "y": 900,
+     "maxW": 300,
+     "size": 36,
+     "in": "Mach’s bei der",
+     "out": "Zuerst die Frage"
+    },
+    {
+     "id": "t35",
+     "type": "tag",
+     "text": "1. die *Frage* suchen und einrahmen",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Zuerst die Frage",
+     "out": "Dann erst die"
+    },
+    {
+     "id": "t36",
+     "type": "tag",
+     "text": "2. *dann* die Zahlen",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Dann erst die",
+     "out": "Am Montag probiert"
+    },
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "in": "Am Montag probiert"
+    },
+    {
+     "id": "heft1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1352,
+     "w": 140,
+     "h": 48,
+     "text": [
+      "Mathe"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "end",
+     "in": "Am Montag probiert"
+    },
+    {
+     "id": "card39",
+     "type": "card",
+     "x": 740,
+     "y": 1110,
+     "lines": [
+      "Tiergarten: 24 Kinder,",
+      "4 Euro *pro* Kind.",
+      "60 Euro sind schon da.",
+      "*Wie viel fehlt noch?*"
+     ],
+     "size": 34,
+     "in": "Am Montag probiert",
+     "out": "end"
+    },
+    {
+     "id": "i40",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 920,
+     "y": 1210,
+     "size": 56,
+     "in": "zuerst der letzte",
+     "out": "Dann rechnet er"
+    },
+    {
+     "id": "t41",
+     "type": "tag",
+     "text": "Montag: *zuerst der letzte Satz*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Montag probiert",
+     "out": "Dann rechnet er"
+    },
+    {
+     "id": "t42",
+     "type": "tag",
+     "text": "24 mal 4 = 96",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Dann rechnet er",
+     "out": "minus sechzig"
+    },
+    {
+     "id": "t43",
+     "type": "tag",
+     "text": "96 minus 60 = *36 Euro*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "minus sechzig",
+     "out": "Und diesmal weiß"
+    },
+    {
+     "id": "t44",
+     "type": "tag",
+     "text": "Diesmal weiß er: *wofür*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und diesmal weiß",
+     "out": "end"
+    },
+    {
+     "id": "i45",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "Und diesmal weiß+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei kann er",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Die Frage steht",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben gehört",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Dort sitzt die",
+   "x": 540,
+   "y": 680
+  },
+  {
+   "at": "schaut er auf",
+   "x": 600,
+   "y": 1070
+  },
+  {
+   "at": "Beim Bauen fängt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "zuerst der letzte",
+   "x": 760,
+   "y": 1120
+  },
+  {
+   "at": "Und diesmal weiß",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

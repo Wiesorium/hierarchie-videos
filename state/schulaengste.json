@@ -953,16 +953,18 @@
   },
   {
    "angst": "Angst, die Angabe falsch zu verstehen",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Valentin, zehn, 4. Klasse Volksschule; Mama Daniela (lange rote Haare, sonnengelber Pulli), Papa Robert (kurze dunkle Haare, Brille, dunkelblauer Pulli), große Schwester Marlene (14, dunkler Pferdeschwanz, lila Shirt); Klassenlehrerin Frau Pichler (kurze schwarze Haare, altrosa Bluse); Banknachbar Luca (schwarze kurze Haare, violettes Shirt, kreist Signalwörter ein); Max aus der Klasse (blonde kurze Haare, rotes Shirt, malt sich Aufgaben auf); Valentin: kurze rote Haare, ozeanblaues Shirt, graue Hose, baut gern Raumschiffe aus Bausteinen, spielt Fußball. Stoff der Reihe: Mathe-Sachaufgaben (Tiergarten-Eintritt: vierundzwanzig Kinder, vier Euro pro Kind, sechzig Euro gesammelt; Kekse fürs Schulfest: drei Bleche mit je zwölf, acht zerbrechen). Orte: Klassenzimmer mit Tafel „Mathe / Sachaufgaben“, Wohnzimmer mit Bausteinen, Küche am Abend mit Mondfenster, Pausenhof mit Baum. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Was wollen die eigentlich von mir? Ich les die Angabe dreimal.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-ich-les-die-angabe-dreimal",
+     "titel": "Was wollen die eigentlich von mir? Ich les die Angabe dreimal.",
+     "online": "2027-01-06 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

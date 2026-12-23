@@ -1,0 +1,897 @@
+{
+ "slug": "max-versteht-sofort-was-gemeint-ist",
+ "title": "Max versteht sofort, was gemeint ist.",
+ "cta": "teaser",
+ "hero": "valentin0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max versteht sofort, was gemeint ist.“",
+   "card": [
+    "Max rechnet schon.",
+    "*Valentin liest noch.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Valentin ist zehn. „Max versteht sofort, was gemeint ist“, sagt er leise zu Luca. Max rechnet schon, Valentin liest noch. Dabei rechnet Valentin schneller als Max. Was Max beim Lesen anders macht, sieht man von außen nicht.",
+  "block1": "Valentin vergleicht sein Lesen mit Max’ Ergebnis: sein Unten mit Max’ Oben. Schau dir das als zwei Schränke an. Bei Max oben: versteht sofort. Bei Valentin oben: dreimal lesen. Aber unter Max’ sofort liegen Schubladen, die keiner sieht.",
+  "rehook1": "Und jetzt vergleich das mal damit.",
+  "block2": "In der Pause fragt Valentin: „Wie machst du das?“ Max zuckt mit den Schultern. „Ich mal mir das auf. Die Kinder als Strichmännchen, jedes mit vier Euro. Und das Wort pro kenn ich vom Fußball: zehn Euro pro Spieler.“ Zwei Schubladen unter seinem sofort: ein Bild malen. Und ein Wort, das er schon kennt.",
+  "rehook2": "Ganz kurz noch das, dann kommt das Beste.",
+  "block3": "Am Abend probiert Valentin es mit Papa Robert. Er malt die Kinder als kleine Kreise und schreibt vier Euro daneben. Plötzlich sieht er, was gemeint ist. Sofort versteht er es noch nicht. Aber er weiß jetzt: Max ist nicht schlauer. Max malt zuerst.",
+  "closing": "Was malt dein Kind, bevor es rechnet?",
+  "cta": "Im nächsten Teil merkt Valentin nach dem Test: Alle haben was anderes gemacht. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Was malt dein Kind,",
+  "bevor es rechnet?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Nach dem Test: Alle haben",
+   "was anderes gemacht"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Mathe",
+      "Sachaufgaben"
+     ],
+     "size": 40
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 345,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "tisch_max",
+     "type": "prop",
+     "kind": "desk",
+     "x": 760,
+     "w": 240,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#5B9BD5",
+     "pants": "#7A7F8C",
+     "id": "valentin0",
+     "type": "figure",
+     "x": 250,
+     "look": "right",
+     "mood": "worried",
+     "hop": "Max malt zuerst",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei rechnet Valentin",
+       "mood": "neutral"
+      },
+      {
+       "at": "Was Max beim",
+       "mood": "worried"
+      },
+      {
+       "at": "Valentin vergleicht",
+       "mood": "neutral"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "open"
+      },
+      {
+       "at": "Ich mal mir",
+       "mood": "wow"
+      },
+      {
+       "at": "Zwei Schubladen unter",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Abend probiert",
+       "mood": "neutral"
+      },
+      {
+       "at": "Plötzlich sieht er",
+       "mood": "happy"
+      },
+      {
+       "at": "Sofort versteht er",
+       "mood": "neutral"
+      },
+      {
+       "at": "Max malt zuerst",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "In der Pause",
+       "x": 320,
+       "dur": 0.8
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er malt die",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "@-2.4",
+       "@-0.15"
+      ],
+      [
+       "Max versteht sofort",
+       "end:was gemeint ist"
+      ],
+      [
+       "Wie machst du",
+       "end:du das"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#8E7CC3",
+     "pants": "#5E6A8A",
+     "id": "luca0",
+     "type": "figure",
+     "x": 440,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D9534F",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 760,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Ganz kurz noch",
+     "moves": [
+      {
+       "at": "In der Pause",
+       "x": 640,
+       "dur": 0.8
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Max zuckt mit",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "Ich mal mir",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Ich mal mir",
+       "end:pro Spieler"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 120,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Valentin vergleicht",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 250,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Dabei rechnet Valentin",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "valentin0",
+     "text": "Max versteht *sofort*, was gemeint ist.",
+     "x": 440,
+     "y": 975,
+     "maxW": 320,
+     "size": 36,
+     "in": "always",
+     "out": "Max rechnet schon"
+    },
+    {
+     "id": "i7",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 860,
+     "y": 1250,
+     "size": 56,
+     "in": "Max rechnet schon",
+     "out": "Valentin vergleicht"
+    },
+    {
+     "id": "i8",
+     "type": "icon",
+     "kind": "question",
+     "x": 400,
+     "y": 1040,
+     "size": 70,
+     "in": "Was Max beim",
+     "out": "Valentin vergleicht"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Valentin, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Valentin ist zehn",
+     "out": "sagt er leise"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "leise, *zu Luca*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "sagt er leise",
+     "out": "Max rechnet schon"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Max rechnet. *Valentin liest.*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Max rechnet schon",
+     "out": "Dabei rechnet Valentin"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Valentin rechnet *schneller*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei rechnet Valentin",
+     "out": "Was Max beim"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Was macht Max *anders*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was Max beim",
+     "out": "Valentin vergleicht"
+    }
+   ]
+  },
+  {
+   "at": "Valentin vergleicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank_v",
+     "type": "cabinet",
+     "x": 280,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "v_oben"
+      ],
+      [
+       "v_bild",
+       "v_wort"
+      ]
+     ],
+     "drawers": {
+      "v_oben": {
+       "label": "dreimal lesen",
+       "color": "kids",
+       "size": 36,
+       "in": "Bei Valentin oben",
+       "states": [
+        {
+         "at": "Bei Valentin oben",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Max malt zuerst",
+         "state": "normal"
+        }
+       ]
+      },
+      "v_bild": {
+       "label": "Bild malen",
+       "color": "idea",
+       "size": 28,
+       "in": "Bei Valentin oben+0.3",
+       "states": [
+        {
+         "at": "Bei Valentin oben+0.3",
+         "state": "empty"
+        },
+        {
+         "at": "Er malt die",
+         "state": "glow"
+        },
+        {
+         "at": "Max malt zuerst",
+         "state": "gold+check"
+        }
+       ],
+       "emptyLabel": "?"
+      },
+      "v_wort": {
+       "label": "Wort kennen",
+       "color": "idea",
+       "size": 28,
+       "in": "Bei Valentin oben+0.45",
+       "states": [
+        {
+         "at": "Bei Valentin oben+0.45",
+         "state": "empty"
+        }
+       ],
+       "emptyLabel": "?"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "schrank_m",
+     "type": "cabinet",
+     "x": 800,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "m_oben"
+      ],
+      [
+       "m_bild",
+       "m_wort"
+      ]
+     ],
+     "drawers": {
+      "m_oben": {
+       "label": "versteht sofort",
+       "color": "baby",
+       "size": 36,
+       "in": "Bei Max oben",
+       "states": [
+        {
+         "at": "Bei Max oben",
+         "state": "glow"
+        },
+        {
+         "at": "Bei Valentin oben",
+         "state": "normal"
+        }
+       ]
+      },
+      "m_bild": {
+       "label": "Bild malen",
+       "color": "baby",
+       "size": 28,
+       "in": "Bei Max oben+0.3",
+       "states": [
+        {
+         "at": "Bei Max oben+0.3",
+         "state": "empty"
+        },
+        {
+         "at": "ein Bild malen",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "?"
+      },
+      "m_wort": {
+       "label": "pro",
+       "color": "baby",
+       "size": 30,
+       "in": "Bei Max oben+0.45",
+       "states": [
+        {
+         "at": "Bei Max oben+0.45",
+         "state": "empty"
+        },
+        {
+         "at": "Und ein Wort",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "?",
+       "sub": "vom Fußball"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tv_name",
+     "type": "tag",
+     "text": "Valentin",
+     "x": 280,
+     "y": 800,
+     "color": "plum",
+     "in": "Bei Valentin oben",
+     "out": "end"
+    },
+    {
+     "id": "tm_name",
+     "type": "tag",
+     "text": "Max",
+     "x": 800,
+     "y": 800,
+     "color": "plum",
+     "in": "Bei Max oben",
+     "out": "end"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "sein *Unten* mit Max’ *Oben*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Valentin vergleicht",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Schau dir das als *zwei Schränke* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Bei Max oben"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Max oben: *versteht sofort*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Max oben",
+     "out": "Bei Valentin oben"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Valentin oben: *dreimal lesen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Valentin oben",
+     "out": "sofort liegen Schubladen"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "darunter: Schubladen, *die keiner sieht*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "sofort liegen Schubladen",
+     "out": "Und jetzt vergleich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Und jetzt vergleich das *mal damit*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und jetzt vergleich",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p20",
+     "type": "prop",
+     "kind": "tree",
+     "x": 960,
+     "w": 240,
+     "h": 460,
+     "in": "In der Pause",
+     "out": "Ganz kurz noch"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "in der Pause",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der Pause",
+     "out": "Wie machst du"
+    },
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "valentin0",
+     "text": "Wie machst du *das*?",
+     "x": 440,
+     "y": 990,
+     "maxW": 280,
+     "size": 40,
+     "in": "Wie machst du",
+     "out": "Max zuckt mit"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Max zuckt mit den Schultern.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Max zuckt mit",
+     "out": "Ich mal mir"
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Ich mal mir das *auf*.",
+     "x": 720,
+     "y": 930,
+     "maxW": 300,
+     "size": 40,
+     "in": "Ich mal mir",
+     "out": "Die Kinder als"
+    },
+    {
+     "id": "b25",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Die Kinder als *Strichmännchen*, jedes mit vier Euro.",
+     "x": 720,
+     "y": 930,
+     "maxW": 330,
+     "size": 34,
+     "in": "Die Kinder als",
+     "out": "Und das Wort"
+    },
+    {
+     "id": "b26",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Das Wort *pro* kenn ich vom *Fußball*.",
+     "x": 720,
+     "y": 930,
+     "maxW": 320,
+     "size": 36,
+     "in": "Und das Wort",
+     "out": "Zwei Schubladen unter"
+    },
+    {
+     "id": "p27",
+     "type": "prop",
+     "kind": "ball",
+     "x": 820,
+     "y": 1440,
+     "w": 70,
+     "h": 70,
+     "in": "vom Fußball",
+     "out": "Ganz kurz noch"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "unter seinem sofort: *ein Bild*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Zwei Schubladen unter",
+     "out": "Und ein Wort"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "und: *ein Wort, das er kennt*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und ein Wort",
+     "out": "Ganz kurz noch"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Ganz kurz noch das, dann kommt *das Beste*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ganz kurz noch",
+     "out": "Am Abend probiert"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend probiert",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p31",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend probiert",
+     "out": "end"
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#34495E",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 880,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Abend probiert",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Plötzlich sieht er",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "tisch_home",
+     "type": "prop",
+     "kind": "desk",
+     "x": 600,
+     "w": 420,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Am Abend probiert",
+     "out": "end"
+    },
+    {
+     "id": "p33",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 600,
+     "y": 1318,
+     "w": 300,
+     "h": 96,
+     "text": [
+      "o o o o o o …",
+      "je 4 Euro"
+     ],
+     "size": 28,
+     "z": 3.6,
+     "in": "Er malt die",
+     "out": "end"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "abends, *mit Papa*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend probiert",
+     "out": "Er malt die"
+    },
+    {
+     "id": "t35",
+     "type": "tag",
+     "text": "Kinder als *Kreise*, je *4 Euro*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Er malt die",
+     "out": "Plötzlich sieht er"
+    },
+    {
+     "id": "t36",
+     "type": "tag",
+     "text": "Plötzlich *sieht* er es.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Plötzlich sieht er",
+     "out": "Sofort versteht er"
+    },
+    {
+     "id": "t37",
+     "type": "tag",
+     "text": "sofort? *noch nicht*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sofort versteht er",
+     "out": "Aber er weiß"
+    },
+    {
+     "id": "t38",
+     "type": "tag",
+     "text": "Max ist *nicht schlauer*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Aber er weiß",
+     "out": "Max malt zuerst"
+    },
+    {
+     "id": "t39",
+     "type": "tag",
+     "text": "Max *malt zuerst*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Max malt zuerst",
+     "out": "end"
+    },
+    {
+     "id": "i40",
+     "type": "icon",
+     "kind": "star",
+     "x": 320,
+     "y": 1040,
+     "size": 46,
+     "in": "Max malt zuerst+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei rechnet Valentin",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Schau dir das",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Bei Max oben",
+   "x": 800,
+   "y": 568
+  },
+  {
+   "at": "Zwei Schubladen unter",
+   "x": 690,
+   "y": 680
+  },
+  {
+   "at": "Die Kinder als",
+   "x": 720,
+   "y": 930
+  },
+  {
+   "at": "vom Fußball",
+   "x": 820,
+   "y": 1440
+  },
+  {
+   "at": "Plötzlich sieht er",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Max malt zuerst",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}
