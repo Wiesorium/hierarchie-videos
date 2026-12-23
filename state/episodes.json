@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-alle-atmen-auf",
+   "slug": "alle-atmen-auf",
+   "titel": "Alle atmen auf – Hauptsache, sie sind nicht dran.",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Alle atmen auf – Hauptsache, sie sind nicht dran.",
+   "thema": "Das Aufatmen ist kein Urteil über Greta, sondern dieselbe Angst in jedem Kopf. Schrank: oben „Stundenwiederholung“, darunter eine Schublade für jedes Kind (Greta, Emilia, Max, Lea, Tim), in fast jeder derselbe Satz „Bitte nicht ich“. Nach der Stunde: Emilia hat gezittert, Max meldet sich freiwillig, damit das Warten aufhört. Kleiner Schritt: Greta und Emilia machen einen Deal – wer drankommt, kriegt vom anderen einen Daumen hoch. Ehrlich: Emilia lächelt nur kurz, dann fängt sie an.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Wiederholung“ als Nachricht.",
+   "hooks": {
+    "a": "„Alle atmen auf.“"
+   },
+   "stimme": {
+    "flow_id": "WJ4Bqu408410bTUxmjhP",
+    "hook_a": {
+     "session_id": "BPPEQJGJbFDbVTyjc7Ey",
+     "generation_id": "J4vlUUEHVBDB5OnBo4KC"
+    },
+    "main": {
+     "session_id": "MxKen8Lj8bzrRgZ5Fv1G",
+     "generation_id": "f4ocNSbrv0mM064PsV8e"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), Videos 1–7 von 7 in einem Lauf, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 80.63
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-12 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/vkEAX1ArmR.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0nx4ze0ejuoh079yja9lti",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0nx4zt0ejvoh07rf1agc6o",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0nx5060ejwoh07bn81hp49",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0nx50v0ejxoh07qzdabdb0",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 182",
+   "reihe": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "angst": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "zeile": 182,
+   "kind": "Greta, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-bei-jedem-fehler-eine-notiz",
    "slug": "bei-jedem-fehler-eine-notiz",
    "titel": "Sie macht sich bei jedem Fehler eine Notiz in ihr Buch.",

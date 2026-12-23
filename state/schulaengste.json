@@ -914,10 +914,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "Alle atmen auf – Hauptsache, sie sind nicht dran.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-alle-atmen-auf",
+     "titel": "Alle atmen auf – Hauptsache, sie sind nicht dran.",
+     "online": "2027-01-12 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Zukunftslabel",
