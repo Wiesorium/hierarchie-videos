@@ -1064,10 +1064,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Die anderen wissen noch genau, was war.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-die-anderen-wissen-noch-genau",
+     "titel": "Die anderen wissen noch genau, was war.",
+     "online": "2027-01-11 09:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

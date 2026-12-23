@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/wgONPgm798HcHxgDiKLF",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-die-anderen-wissen-noch-genau",
+   "slug": "die-anderen-wissen-noch-genau",
+   "titel": "Die anderen wissen noch genau, was war.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Die anderen wissen noch genau, was war.",
+   "thema": "Für Mila liegt der Dienstag ganz oben, für die anderen ganz unten. Zwei Schränke: bei Mila oben „der Dienstag – peinlich“; bei Pia oben Ferien, Kätzchen, Fußballspiel, der Dienstag irgendwo unten. Pia erinnert sich nicht ans Weinen, sondern ans Helfen (ihr Taschentuch mit den Sternen). Einsicht: Jeder speichert denselben Tag in einer anderen Schublade. Kleiner Schritt: Mila bekommt eine zweite Schublade für den Dienstag – „Pia hat mir geholfen“ – und die darf nach oben.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind einen peinlichen Tag nicht loslassen kann.",
+   "hooks": {
+    "a": "„Die anderen wissen noch genau.“"
+   },
+   "stimme": {
+    "flow_id": "wgONPgm798HcHxgDiKLF",
+    "hook_a": {
+     "session_id": "nQhggDJsAMlMBXVGQeeh",
+     "generation_id": "NqI5weydqJbPCvwuNg77"
+    },
+    "main": {
+     "session_id": "YL5JAkG6lLxXnCgjvIbQ",
+     "generation_id": "BWo21G19nhA2YpFPHzsX"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), dritte Reihe des Laufs, Videos 1–7 von 7, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.4
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-11 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/zYph1d05In.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0ozdow0f6doh07n7padpf0",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0ozdpc0f6eoh07z79h60zc",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0ozdps0f6hoh07yrlmcewk",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0ozdqd0f6ioh07zuvg122k",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 3",
+   "reihe": "Angst nach einer schlechten Erfahrung",
+   "angst": "Angst nach einer schlechten Erfahrung",
+   "zeile": 3,
+   "kind": "Mila, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/wgONPgm798HcHxgDiKLF",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-so-was-nie-passiert-nur-mir",
    "slug": "so-was-nie-passiert-nur-mir",
    "titel": "Den anderen ist so was nie passiert – nur mir.",
