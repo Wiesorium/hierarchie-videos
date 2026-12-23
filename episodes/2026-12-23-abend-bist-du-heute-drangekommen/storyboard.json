@@ -1,0 +1,777 @@
+{
+ "slug": "bist-du-heute-drangekommen",
+ "title": "Daheim fragen sie: „Bist du heute drangekommen?“",
+ "cta": "eltern",
+ "hero": "greta0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.6,
+   "hold": 1.3,
+   "dur": 1.0,
+   "fx": 545,
+   "fy": 1150,
+   "x": 540,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Bist du heute drangekommen?“",
+   "card": [
+    "Jeden Abend beim Essen.",
+    "*Dieselbe Frage.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Greta ist zwölf. Beim Abendessen fragt Papa: „Bist du heute drangekommen?“ Er meint es lieb, und trotzdem wird Gretas Bauch hart. Denn mit dieser Frage sitzt die Wiederholung jetzt auch noch am Küchentisch.",
+  "block1": "Die Frage kennt nur zwei Schubladen: dran oder nicht dran. Schau dir das als Schrank an. Ganz oben: Schule. Darunter Papas Frage, mit nur zwei Antworten. Ja heißt: Und, wie war’s? Nein heißt: Puh, Glück gehabt. Was Greta gelernt hat, kommt da gar nicht vor.",
+  "rehook1": "Merk dir das, das wird gleich wichtig.",
+  "block2": "Am Freitag erzählt Niklas beim Essen vom Turnen. Greta hört zu und sagt nichts. Papa Jürgen merkt: Über Biologie redet Greta nie. Über Tiere aber schon, stundenlang, wenn man sie lässt.",
+  "rehook2": "Und jetzt vergleich das mal damit.",
+  "block3": "Am Montag fragt Papa etwas anderes: „Was weißt du jetzt über Tiere im Winter, was ich nicht weiß?“ Greta grinst. „Wusstest du, dass der Siebenschläfer sieben Monate schläft?“ Und dann erzählt sie zehn Minuten lang. Dass sie drangekommen ist, sagt sie ganz nebenbei. Und dass es gut ging.",
+  "closing": "Welche Frage stellt ihr eurem Kind nach der Schule?",
+  "cta": "Frag heute nicht „Bist du drangekommen?“, sondern „Was weißt du jetzt, was ich nicht weiß?“ Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Welche Frage stellt ihr",
+  "eurem Kind nach der Schule?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "„Was weißt du jetzt,",
+   "was ich nicht weiß?“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "Die Frage kennt"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller1",
+     "type": "prop",
+     "kind": "plate",
+     "x": 420,
+     "y": 1348,
+     "w": 110,
+     "h": 26,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B96A",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller2",
+     "type": "prop",
+     "kind": "plate",
+     "x": 670,
+     "y": 1348,
+     "w": 110,
+     "h": 26,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B96A",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9FD6C2",
+     "pants": "#3E4C7A",
+     "id": "greta0",
+     "type": "figure",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "hop": "es gut ging",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Er meint es",
+       "mood": "sad"
+      },
+      {
+       "at": "Die Frage kennt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Was Greta gelernt",
+       "mood": "worried"
+      },
+      {
+       "at": "Am Freitag erzählt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Über Tiere aber",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Montag fragt",
+       "mood": "open"
+      },
+      {
+       "at": "Greta grinst",
+       "mood": "grin"
+      },
+      {
+       "at": "Wusstest du dass",
+       "mood": "happy"
+      },
+      {
+       "at": "Und dann erzählt",
+       "mood": "laugh"
+      },
+      {
+       "at": "es gut ging",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Wusstest du dass",
+       "kind": "raise",
+       "dur": 1.4
+      },
+      {
+       "at": "Und dann erzählt",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Wusstest du dass",
+       "end:Monate schläft"
+      ],
+      [
+       "Und dann erzählt+0.4",
+       "end:zehn Minuten lang"
+      ]
+     ]
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D9A441",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 760,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Er meint es",
+       "mood": "smile"
+      },
+      {
+       "at": "Papa Jürgen merkt",
+       "mood": "open"
+      },
+      {
+       "at": "Wusstest du dass",
+       "mood": "wow"
+      },
+      {
+       "at": "es gut ging",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "@-1.9",
+       "@-0.15"
+      ],
+      [
+       "Beim Abendessen fragt",
+       "end:heute drangekommen"
+      ],
+      [
+       "Was weißt du",
+       "end:nicht weiß"
+      ]
+     ]
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "rain",
+     "x": 210,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Die Frage kennt",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i6",
+     "type": "icon",
+     "kind": "heart",
+     "x": 330,
+     "y": 1300,
+     "size": 46,
+     "in": "always",
+     "out": "Denn mit dieser",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Bist du heute *drangekommen*?",
+     "x": 720,
+     "y": 900,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "Er meint es"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Greta, zwölf, *2. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Greta ist zwölf",
+     "out": "Beim Abendessen fragt"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "beim Abendessen, *jeden Tag*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Beim Abendessen fragt",
+     "out": "Er meint es"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "lieb gemeint. *Trotzdem: Bauch hart.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Er meint es",
+     "out": "Denn mit dieser"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "die Wiederholung *am Küchentisch*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Denn mit dieser",
+     "out": "Die Frage kennt"
+    }
+   ]
+  },
+  {
+   "at": "Die Frage kennt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "frage"
+      ],
+      [
+       "ja",
+       "nein",
+       "gelernt"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Schule",
+       "color": "idea",
+       "size": 46,
+       "in": "Ganz oben Schule",
+       "states": [
+        {
+         "at": "es gut ging",
+         "state": "gold"
+        }
+       ]
+      },
+      "frage": {
+       "label": "„Bist du drangekommen?“",
+       "color": "kids",
+       "size": 34,
+       "in": "Darunter Papas Frage",
+       "states": [
+        {
+         "at": "Darunter Papas Frage",
+         "state": "heavy"
+        },
+        {
+         "at": "Am Montag fragt",
+         "state": "dim"
+        }
+       ]
+      },
+      "ja": {
+       "label": "ja",
+       "color": "baby",
+       "size": 30,
+       "in": "Ja heißt",
+       "states": [
+        {
+         "at": "Am Montag fragt",
+         "state": "dim"
+        }
+       ],
+       "sub": "„Und, wie war’s?“"
+      },
+      "nein": {
+       "label": "nein",
+       "color": "baby",
+       "size": 30,
+       "in": "Nein heißt",
+       "states": [
+        {
+         "at": "Am Montag fragt",
+         "state": "dim"
+        }
+       ],
+       "sub": "„Puh, Glück gehabt.“"
+      },
+      "gelernt": {
+       "label": "was sie weiß",
+       "color": "idea",
+       "size": 28,
+       "in": "Was Greta gelernt",
+       "states": [
+        {
+         "at": "Was Greta gelernt",
+         "state": "empty"
+        },
+        {
+         "at": "Wusstest du dass",
+         "state": "glow"
+        },
+        {
+         "at": "es gut ging",
+         "state": "gold+check"
+        }
+       ],
+       "emptyLabel": "?",
+       "sub": "Siebenschläfer"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "nur *zwei* Schubladen",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Frage kennt",
+     "out": "dran oder nicht"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "*dran* oder *nicht dran*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "dran oder nicht",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben Schule"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "oben: *Schule*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben Schule",
+     "out": "Darunter Papas Frage"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Papas Frage: *nur zwei Antworten*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter Papas Frage",
+     "out": "Ja heißt"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "ja: *„Und, wie war’s?“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ja heißt",
+     "out": "Nein heißt"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "nein: *„Puh, Glück gehabt.“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nein heißt",
+     "out": "Was Greta gelernt"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Was sie gelernt hat: *kommt nicht vor*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Was Greta gelernt",
+     "out": "Merk dir das"
+    }
+   ]
+  },
+  {
+   "at": "Merk dir das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Merk dir das, das wird *gleich wichtig*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Merk dir das",
+     "out": "Am Freitag erzählt"
+    }
+   ]
+  },
+  {
+   "at": "Am Freitag erzählt",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#5B6E8C",
+     "scale": 0.85,
+     "id": "niklas0",
+     "type": "figure",
+     "x": 960,
+     "look": "left",
+     "mood": "laugh",
+     "in": "Am Freitag erzählt",
+     "out": "Und jetzt vergleich",
+     "gestures": [
+      {
+       "at": "vom Turnen",
+       "kind": "cheer",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Am Freitag erzählt+0.3",
+       "Greta hört zu"
+      ]
+     ]
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "Freitag: Niklas erzählt *vom Turnen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Freitag erzählt",
+     "out": "Greta hört zu"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Greta: *sagt nichts*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Greta hört zu",
+     "out": "Papa Jürgen merkt"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "über Biologie: *nie*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Papa Jürgen merkt",
+     "out": "Über Tiere aber"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "über Tiere: *stundenlang*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Über Tiere aber",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "i25",
+     "type": "icon",
+     "kind": "hedgehog",
+     "x": 170,
+     "y": 1420,
+     "size": 80,
+     "in": "Über Tiere aber",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "i26",
+     "type": "icon",
+     "kind": "bird",
+     "x": 190,
+     "y": 1100,
+     "size": 70,
+     "in": "Über Tiere aber+0.3",
+     "out": "Und jetzt vergleich",
+     "color": "#B48A66",
+     "fly": true
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Und jetzt vergleich das *mal damit*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und jetzt vergleich",
+     "out": "Am Montag fragt"
+    }
+   ]
+  },
+  {
+   "at": "Am Montag fragt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "Montag: *eine andere Frage*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Montag fragt",
+     "out": "Was weißt du"
+    },
+    {
+     "id": "b29",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Was weißt du jetzt über *Tiere* im Winter, was ich *nicht* weiß?",
+     "x": 730,
+     "y": 890,
+     "maxW": 340,
+     "size": 34,
+     "in": "Was weißt du",
+     "out": "Greta grinst"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Greta *grinst*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Greta grinst",
+     "out": "Wusstest du dass"
+    },
+    {
+     "id": "b31",
+     "type": "bubble",
+     "from": "greta0",
+     "text": "Wusstest du, dass der *Siebenschläfer* sieben Monate *schläft*?",
+     "x": 470,
+     "y": 980,
+     "maxW": 330,
+     "size": 34,
+     "in": "Wusstest du dass",
+     "out": "Und dann erzählt"
+    },
+    {
+     "id": "i32",
+     "type": "icon",
+     "kind": "zzz",
+     "x": 200,
+     "y": 1060,
+     "size": 60,
+     "in": "Wusstest du dass+0.6",
+     "out": "Und dann erzählt"
+    },
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "Und dann erzählt sie *zehn Minuten*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und dann erzählt",
+     "out": "Dass sie drangekommen"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "drangekommen? *ganz nebenbei*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Dass sie drangekommen",
+     "out": "Und dass es"
+    },
+    {
+     "id": "t35",
+     "type": "tag",
+     "text": "Und es *ging gut*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und dass es",
+     "out": "end"
+    },
+    {
+     "id": "i36",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1040,
+     "size": 46,
+     "in": "es gut ging+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Er meint es",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Die Frage kennt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben Schule",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Was Greta gelernt",
+   "x": 847,
+   "y": 792
+  },
+  {
+   "at": "über Biologie",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Was weißt du",
+   "x": 730,
+   "y": 890
+  },
+  {
+   "at": "Wusstest du dass",
+   "x": 470,
+   "y": 980
+  },
+  {
+   "at": "es gut ging",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

@@ -1,0 +1,832 @@
+{
+ "slug": "bei-jedem-fehler-eine-notiz",
+ "title": "Sie macht sich bei jedem Fehler eine Notiz in ihr Buch.",
+ "cta": "kommentieren",
+ "hero": "greta0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Bei jedem Fehler eine Notiz.“",
+   "card": [
+    "Ihr schwarzes Buch:",
+    "*Was steht drin?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Greta ist zwölf. „Sie macht sich bei jedem Fehler eine Notiz in ihr Buch“, erzählt sie Papa. Dabei hat Greta noch nie hineingeschaut. Frau Brandl schreibt bei jeder Wiederholung in ihr schwarzes Buch. Greta ist sicher: Da steht jeder ihrer Fehler drin.",
+  "block1": "Die Angst wohnt im zugeklappten Buch. Was man nicht sieht, füllt der Kopf mit dem Schlimmsten. Schau dir das als Schrank an. Ganz oben: das schwarze Buch. Darunter eine Schublade, die Greta sich ausmalt: Gretas Fehler. Alle anderen Schubladen kennt sie nicht. Sie sind noch zu.",
+  "rehook1": "Das ergibt gleich Sinn, wenn du den Rest siehst.",
+  "block2": "Papa Jürgen fragt: „Was glaubst du, wofür sie das braucht?“ Greta zuckt mit den Schultern. Papa sagt: „Frag sie doch.“ Nach der Stunde nimmt Greta allen Mut zusammen: „Was schreiben Sie da eigentlich auf?“ Frau Brandl lächelt und klappt das Buch auf.",
+  "rehook2": "Und das hat mich selbst überrascht.",
+  "block3": "Da steht: „Fledermaus: Herzschlag noch einmal erklären.“ Und: „Greta: Igel und Laubhaufen, sehr anschaulich.“ Die meisten Notizen sind für Frau Brandl selbst: was sie in der nächsten Stunde noch einmal erklärt. Ein paar zählen für die Mitarbeit, ja. Aber das Buch ist keine Fehlerliste. Es ist ein Merkzettel.",
+  "closing": "Was glaubt dein Kind, was im Buch der Lehrerin steht?",
+  "cta": "Schreib mir in die Kommentare, was dein Kind in so einem Buch vermutet."
+ },
+ "question": [
+  "Was glaubt dein Kind, was im Buch",
+  "der Lehrerin steht?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Was vermutet dein Kind",
+   "im Buch der Lehrerin?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "Nach der Stunde"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9FD6C2",
+     "pants": "#3E4C7A",
+     "id": "greta0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "hop": "ein Merkzettel",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat Greta",
+       "mood": "neutral"
+      },
+      {
+       "at": "Frau Brandl schreibt",
+       "mood": "worried"
+      },
+      {
+       "at": "Greta ist sicher",
+       "mood": "sad"
+      },
+      {
+       "at": "Die Angst wohnt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Darunter eine Schublade",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa Jürgen fragt",
+       "mood": "open"
+      },
+      {
+       "at": "Nach der Stunde",
+       "mood": "worried"
+      },
+      {
+       "at": "Frau Brandl lächelt",
+       "mood": "open"
+      },
+      {
+       "at": "Da steht Fledermaus",
+       "mood": "wow"
+      },
+      {
+       "at": "Greta Igel und",
+       "mood": "happy"
+      },
+      {
+       "at": "Ein paar zählen",
+       "mood": "smile"
+      },
+      {
+       "at": "ein Merkzettel",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Greta zuckt mit",
+       "kind": "shrug",
+       "dur": 1.3
+      },
+      {
+       "at": "Was schreiben Sie",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "@-1.9",
+       "@-0.15"
+      ],
+      [
+       "Sie macht sich",
+       "end:in ihr Buch"
+      ],
+      [
+       "Was schreiben Sie",
+       "end:eigentlich auf"
+      ]
+     ]
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D9A441",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Nach der Stunde",
+     "moods": [
+      {
+       "at": "Greta ist sicher",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa Jürgen fragt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Frag sie doch",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Was glaubst du",
+       "end:das braucht"
+      ],
+      [
+       "Frag sie doch",
+       "end:sie doch"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Die Angst wohnt",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Dabei hat Greta",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "greta0",
+     "text": "Sie macht sich bei jedem *Fehler* eine *Notiz* in ihr Buch.",
+     "x": 460,
+     "y": 975,
+     "maxW": 340,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei hat Greta"
+    },
+    {
+     "id": "p6",
+     "type": "prop",
+     "kind": "book",
+     "x": 620,
+     "y": 1010,
+     "w": 200,
+     "h": 140,
+     "color": "#3A3440",
+     "text": [
+      "?"
+     ],
+     "size": 60,
+     "in": "Frau Brandl schreibt",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "i7",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 720,
+     "y": 960,
+     "size": 60,
+     "in": "Frau Brandl schreibt+0.4",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "i8",
+     "type": "icon",
+     "kind": "cross",
+     "x": 560,
+     "y": 1120,
+     "size": 44,
+     "in": "Da steht jeder",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "i9",
+     "type": "icon",
+     "kind": "cross",
+     "x": 640,
+     "y": 1130,
+     "size": 44,
+     "in": "Da steht jeder+0.3",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "i10",
+     "type": "icon",
+     "kind": "cross",
+     "x": 720,
+     "y": 1110,
+     "size": 44,
+     "in": "Da steht jeder+0.6",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Greta, zwölf, *2. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Greta ist zwölf",
+     "out": "erzählt sie Papa"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "abends, *zu Papa*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "erzählt sie Papa",
+     "out": "Dabei hat Greta"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "noch nie *hineingeschaut*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat Greta",
+     "out": "Frau Brandl schreibt"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Frau Brandl: *das schwarze Buch*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Frau Brandl schreibt",
+     "out": "Greta ist sicher"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "„Da stehen *alle meine Fehler*.“",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Greta ist sicher",
+     "out": "Die Angst wohnt"
+    }
+   ]
+  },
+  {
+   "at": "Die Angst wohnt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "fehler",
+       "zu1",
+       "zu2"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "das schwarze Buch",
+       "color": "people",
+       "size": 42,
+       "in": "Ganz oben",
+       "states": [
+        {
+         "at": "Die Angst wohnt",
+         "state": "heavy"
+        },
+        {
+         "at": "Frau Brandl lächelt",
+         "state": "normal"
+        },
+        {
+         "at": "ein Merkzettel",
+         "state": "gold"
+        }
+       ]
+      },
+      "fehler": {
+       "label": "Gretas Fehler",
+       "color": "kids",
+       "size": 30,
+       "in": "Darunter eine Schublade",
+       "states": [
+        {
+         "at": "Darunter eine Schublade",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Ein paar zählen",
+         "state": "normal"
+        },
+        {
+         "at": "keine Fehlerliste",
+         "state": "dim"
+        }
+       ],
+       "sub": "ausgemalt"
+      },
+      "zu1": {
+       "label": "Merkzettel",
+       "color": "idea",
+       "size": 28,
+       "in": "Alle anderen Schubladen",
+       "states": [
+        {
+         "at": "Alle anderen Schubladen",
+         "state": "empty"
+        },
+        {
+         "at": "Da steht Fledermaus",
+         "state": "glow"
+        },
+        {
+         "at": "ein Merkzettel",
+         "state": "gold+check"
+        }
+       ],
+       "emptyLabel": "?",
+       "sub": "nochmal erklären"
+      },
+      "zu2": {
+       "label": "Greta: Igel",
+       "color": "baby",
+       "size": 28,
+       "in": "Alle anderen Schubladen+0.2",
+       "states": [
+        {
+         "at": "Alle anderen Schubladen+0.2",
+         "state": "empty"
+        },
+        {
+         "at": "Greta Igel und",
+         "state": "glow"
+        },
+        {
+         "at": "ein Merkzettel",
+         "state": "gold+check"
+        }
+       ],
+       "emptyLabel": "?",
+       "sub": "sehr anschaulich"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "im *zugeklappten* Buch",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Die Angst wohnt",
+     "out": "Was man nicht"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Was man nicht sieht, *malt der Kopf*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Was man nicht",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "oben: *das schwarze Buch*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben",
+     "out": "Darunter eine Schublade"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "ausgemalt: *Gretas Fehler*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Darunter eine Schublade",
+     "out": "Alle anderen Schubladen"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "alle anderen: *unbekannt*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Alle anderen Schubladen",
+     "out": "Sie sind noch"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Sie sind *noch zu*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie sind noch",
+     "out": "Das ergibt gleich"
+    }
+   ]
+  },
+  {
+   "at": "Das ergibt gleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Das ergibt gleich *Sinn*, wenn du den Rest siehst.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das ergibt gleich",
+     "out": "Papa Jürgen fragt"
+    }
+   ]
+  },
+  {
+   "at": "Papa Jürgen fragt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Was glaubst du, wofür sie das *braucht*?",
+     "x": 770,
+     "y": 900,
+     "maxW": 320,
+     "size": 36,
+     "in": "Papa Jürgen fragt",
+     "out": "Greta zuckt mit"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "Greta zuckt mit den Schultern.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Greta zuckt mit",
+     "out": "Papa sagt Frag"
+    },
+    {
+     "id": "b26",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "*Frag* sie doch.",
+     "x": 770,
+     "y": 900,
+     "maxW": 280,
+     "size": 42,
+     "in": "Papa sagt Frag",
+     "out": "Nach der Stunde"
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "brown",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4E7A5A",
+     "pants": "#5B5F7A",
+     "id": "brandl1",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Nach der Stunde",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Brandl lächelt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "klappt das Buch",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "p27",
+     "type": "prop",
+     "kind": "book",
+     "x": 850,
+     "y": 1215,
+     "w": 120,
+     "h": 86,
+     "color": "#3A3440",
+     "z": 3.7,
+     "in": "Nach der Stunde",
+     "out": "Da steht Fledermaus"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "nach der Stunde: *allen Mut zusammen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nach der Stunde",
+     "out": "Was schreiben Sie"
+    },
+    {
+     "id": "b29",
+     "type": "bubble",
+     "from": "greta0",
+     "text": "Was schreiben Sie da *eigentlich* auf?",
+     "x": 450,
+     "y": 990,
+     "maxW": 300,
+     "size": 36,
+     "in": "Was schreiben Sie",
+     "out": "Frau Brandl lächelt"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Sie lächelt und *klappt das Buch auf*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Frau Brandl lächelt",
+     "out": "Und das hat"
+    }
+   ]
+  },
+  {
+   "at": "Und das hat",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st31",
+     "type": "stamp",
+     "text": "überrascht",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Und das hat",
+     "out": "Da steht Fledermaus"
+    }
+   ]
+  },
+  {
+   "at": "Da steht Fledermaus",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p32",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 540,
+     "y": 905,
+     "w": 600,
+     "h": 150,
+     "text": [
+      "Fledermaus: Herzschlag",
+      "noch einmal erklären"
+     ],
+     "size": 36,
+     "in": "Da steht Fledermaus",
+     "out": "Die meisten Notizen"
+    },
+    {
+     "id": "p33",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 540,
+     "y": 1065,
+     "w": 600,
+     "h": 150,
+     "text": [
+      "Greta: Igel und Laubhaufen,",
+      "sehr anschaulich"
+     ],
+     "size": 36,
+     "in": "Greta Igel und",
+     "out": "Die meisten Notizen"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "die meisten: *für sie selbst*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die meisten Notizen",
+     "out": "was sie in"
+    },
+    {
+     "id": "t35",
+     "type": "tag",
+     "text": "was sie *nochmal erklärt*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "was sie in",
+     "out": "Ein paar zählen"
+    },
+    {
+     "id": "t36",
+     "type": "tag",
+     "text": "ein paar: *für die Mitarbeit*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ein paar zählen",
+     "out": "Aber das Buch"
+    },
+    {
+     "id": "t37",
+     "type": "tag",
+     "text": "keine *Fehlerliste*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber das Buch",
+     "out": "Es ist ein"
+    },
+    {
+     "id": "t38",
+     "type": "tag",
+     "text": "ein *Merkzettel*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Es ist ein",
+     "out": "end"
+    },
+    {
+     "id": "i39",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "ein Merkzettel+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hat Greta",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Die Angst wohnt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Darunter eine Schublade",
+   "x": 233,
+   "y": 680
+  },
+  {
+   "at": "Frag sie doch",
+   "x": 770,
+   "y": 900
+  },
+  {
+   "at": "klappt das Buch",
+   "x": 850,
+   "y": 1215
+  },
+  {
+   "at": "Da steht Fledermaus",
+   "x": 540,
+   "y": 905
+  },
+  {
+   "at": "ein Merkzettel",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

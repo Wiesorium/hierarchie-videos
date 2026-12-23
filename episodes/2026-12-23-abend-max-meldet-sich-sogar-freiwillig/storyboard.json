@@ -1,0 +1,887 @@
+{
+ "slug": "max-meldet-sich-sogar-freiwillig",
+ "title": "Max meldet sich sogar freiwillig zur Wiederholung.",
+ "cta": "teaser",
+ "hero": "greta0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max meldet sich sogar freiwillig.“",
+   "card": [
+    "Fünf Minuten vorne.",
+    "*Freiwillig?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Greta ist zwölf. Max meldet sich sogar freiwillig zur Wiederholung, schon wieder. Greta kriegt dabei Bauchweh. Sie denkt: Max ist einfach mutig, ich nicht. Aber Max hat einen Trick, und der hat mit Mut nichts zu tun.",
+  "block1": "Greta vergleicht ihr Bauchweh mit Max’ erhobener Hand: ihr Innen mit seinem Außen. Schau dir das als zwei Schränke an. Bei Greta oben: Bauchweh. Bei Max oben: freiwillig melden. Gretas Bauchweh sieht keiner, Max’ Hand sehen alle. Aber unter seiner Hand liegen Schubladen, die man auch nicht sieht.",
+  "rehook1": "Und jetzt wird’s spannend.",
+  "block2": "In der Pause fragt Greta: „Hast du gar keine Angst?“ Max zuckt mit den Schultern. „Doch. Aber ich war schon so oft vorne. Und ich fang immer mit der Fledermaus an. Die kann ich im Schlaf.“ Zwei Schubladen unter seiner Hand: oft geübt. Und das Lieblingsteil zuerst.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Greta hat auch ein Lieblingsteil: den Igel. Den kennt sie aus Omas Garten. Am Abend übt sie mit Mama Birgit nur den ersten Satz: „Ich fang mit dem Igel an.“ Freiwillig meldet sie sich noch nicht. Aber sie weiß jetzt, womit sie anfängt, wenn ihr Name fällt.",
+  "closing": "Mit welchem Teil fängt dein Kind am liebsten an?",
+  "cta": "Im nächsten Teil steht Greta vorne, und alle hören jedes Ähm. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Mit welchem Teil fängt",
+  "dein Kind am liebsten an?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Greta vorne:",
+   "alle hören jedes „Ähm“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Biologie",
+      "Tiere im Winter"
+     ],
+     "size": 40
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1352,
+     "w": 140,
+     "h": 48,
+     "text": [
+      "Biologie"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9FD6C2",
+     "pants": "#3E4C7A",
+     "id": "greta0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "hop": "womit sie anfängt",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Greta kriegt dabei",
+       "mood": "sad"
+      },
+      {
+       "at": "Sie denkt Max",
+       "mood": "worried"
+      },
+      {
+       "at": "Aber Max hat",
+       "mood": "open"
+      },
+      {
+       "at": "Greta vergleicht",
+       "mood": "neutral"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "open"
+      },
+      {
+       "at": "Doch Aber ich",
+       "mood": "wow"
+      },
+      {
+       "at": "Die kann ich",
+       "mood": "laugh"
+      },
+      {
+       "at": "Greta hat auch",
+       "mood": "smile"
+      },
+      {
+       "at": "Ich fang mit dem",
+       "mood": "happy"
+      },
+      {
+       "at": "Freiwillig meldet sie",
+       "mood": "neutral"
+      },
+      {
+       "at": "womit sie anfängt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "In der Pause fragt",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "Ich fang mit dem",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Hast du gar",
+       "end:keine Angst"
+      ],
+      [
+       "Ich fang mit dem",
+       "end:Igel an"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#F2CF6B",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 640,
+     "look": "left",
+     "mood": "grin",
+     "keep": true,
+     "out": "Greta hat auch",
+     "gestures": [
+      {
+       "at": "@-1.6",
+       "kind": "raise",
+       "dur": 1.8
+      },
+      {
+       "at": "Max meldet sich",
+       "kind": "raise",
+       "dur": 2.4
+      },
+      {
+       "at": "Hand sehen alle",
+       "kind": "raise",
+       "dur": 1.8
+      },
+      {
+       "at": "Max zuckt mit",
+       "kind": "shrug",
+       "dur": 1.2
+      }
+     ],
+     "moods": [
+      {
+       "at": "Max zuckt mit",
+       "mood": "smile"
+      },
+      {
+       "at": "Die kann ich",
+       "mood": "laugh"
+      }
+     ],
+     "moves": [
+      {
+       "at": "In der Pause",
+       "x": 620,
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Doch Aber ich",
+       "end:im Schlaf"
+      ]
+     ]
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "brown",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4E7A5A",
+     "pants": "#5B5F7A",
+     "id": "brandl0",
+     "type": "figure",
+     "x": 920,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Greta vergleicht",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Sie denkt Max",
+     "beat": true,
+     "bpm": 118,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "greta0",
+     "text": "Max meldet sich *sogar* *freiwillig.*",
+     "x": 450,
+     "y": 975,
+     "maxW": 320,
+     "size": 36,
+     "in": "always",
+     "out": "Greta kriegt dabei"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Greta, zwölf, *2. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Greta ist zwölf",
+     "out": "Max meldet sich"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Max: *freiwillig* zur Wiederholung",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Max meldet sich",
+     "out": "Greta kriegt dabei"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Greta: *Bauchweh*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Greta kriegt dabei",
+     "out": "Sie denkt Max"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "„Max ist mutig, *ich nicht*.“",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sie denkt Max",
+     "out": "Aber Max hat"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Max hat *einen Trick*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Aber Max hat",
+     "out": "Greta vergleicht"
+    }
+   ]
+  },
+  {
+   "at": "Greta vergleicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank_g",
+     "type": "cabinet",
+     "x": 280,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "g_oben"
+      ],
+      [
+       "g_igel"
+      ]
+     ],
+     "drawers": {
+      "g_oben": {
+       "label": "Bauchweh",
+       "color": "kids",
+       "size": 38,
+       "in": "Bei Greta oben",
+       "states": [
+        {
+         "at": "Bei Greta oben",
+         "state": "heavy+red"
+        },
+        {
+         "at": "womit sie anfängt",
+         "state": "normal"
+        }
+       ]
+      },
+      "g_igel": {
+       "label": "Igel zuerst",
+       "color": "idea",
+       "size": 30,
+       "in": "Bei Greta oben+0.3",
+       "states": [
+        {
+         "at": "Bei Greta oben+0.3",
+         "state": "empty"
+        },
+        {
+         "at": "Greta hat auch",
+         "state": "glow"
+        },
+        {
+         "at": "womit sie anfängt",
+         "state": "gold+check"
+        }
+       ],
+       "emptyLabel": "?",
+       "icon": "hedgehog"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "schrank_m",
+     "type": "cabinet",
+     "x": 800,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "m_oben"
+      ],
+      [
+       "m_geuebt",
+       "m_lieb"
+      ]
+     ],
+     "drawers": {
+      "m_oben": {
+       "label": "freiwillig melden",
+       "color": "baby",
+       "size": 34,
+       "in": "Bei Max oben",
+       "states": [
+        {
+         "at": "Bei Max oben",
+         "state": "glow"
+        },
+        {
+         "at": "Gretas Bauchweh sieht",
+         "state": "normal"
+        }
+       ]
+      },
+      "m_geuebt": {
+       "label": "oft geübt",
+       "color": "baby",
+       "size": 28,
+       "in": "Bei Max oben+0.3",
+       "states": [
+        {
+         "at": "Bei Max oben+0.3",
+         "state": "empty"
+        },
+        {
+         "at": "oft geübt",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "?"
+      },
+      "m_lieb": {
+       "label": "Fledermaus",
+       "color": "baby",
+       "size": 28,
+       "in": "Bei Max oben+0.45",
+       "states": [
+        {
+         "at": "Bei Max oben+0.45",
+         "state": "empty"
+        },
+        {
+         "at": "Und das Lieblingsteil",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "?",
+       "sub": "zuerst"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tg_name",
+     "type": "tag",
+     "text": "Greta",
+     "x": 280,
+     "y": 800,
+     "color": "plum",
+     "in": "Bei Greta oben",
+     "out": "end"
+    },
+    {
+     "id": "tm_name",
+     "type": "tag",
+     "text": "Max",
+     "x": 800,
+     "y": 800,
+     "color": "plum",
+     "in": "Bei Max oben",
+     "out": "Greta hat auch"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "ihr *Innen* mit seinem *Außen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Greta vergleicht",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Schau dir das als *zwei Schränke* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Bei Greta oben"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Greta oben: *Bauchweh*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Greta oben",
+     "out": "Bei Max oben"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Max oben: *freiwillig melden*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Max oben",
+     "out": "Gretas Bauchweh sieht"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Bauchweh *sieht keiner*. Die Hand *alle*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Gretas Bauchweh sieht",
+     "out": "Aber unter seiner"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "darunter: Schubladen, *die man nicht sieht*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber unter seiner",
+     "out": "Und jetzt"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st18",
+     "type": "stamp",
+     "text": "spannend",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Und jetzt",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p19",
+     "type": "prop",
+     "kind": "tree",
+     "x": 930,
+     "w": 260,
+     "h": 480,
+     "in": "In der Pause",
+     "out": "So Jetzt der"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "in der Pause",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der Pause",
+     "out": "Hast du gar"
+    },
+    {
+     "id": "b21",
+     "type": "bubble",
+     "from": "greta0",
+     "text": "Hast du gar *keine* *Angst*?",
+     "x": 440,
+     "y": 990,
+     "maxW": 300,
+     "size": 38,
+     "in": "Hast du gar",
+     "out": "Max zuckt mit"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Max zuckt mit den Schultern.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Max zuckt mit",
+     "out": "Doch Aber ich"
+    },
+    {
+     "id": "b23",
+     "type": "bubble",
+     "from": "max0",
+     "text": "*Doch.* Aber ich war schon *so* *oft* *vorne*.",
+     "x": 720,
+     "y": 930,
+     "maxW": 320,
+     "size": 36,
+     "in": "Doch Aber ich",
+     "out": "Und ich fang"
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Ich fang immer mit der *Fledermaus* an.",
+     "x": 720,
+     "y": 930,
+     "maxW": 320,
+     "size": 36,
+     "in": "Und ich fang",
+     "out": "Die kann ich"
+    },
+    {
+     "id": "b25",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Die kann ich *im* *Schlaf*.",
+     "x": 720,
+     "y": 930,
+     "maxW": 300,
+     "size": 40,
+     "in": "Die kann ich",
+     "out": "Zwei Schubladen unter"
+    },
+    {
+     "id": "i26",
+     "type": "icon",
+     "kind": "bat",
+     "x": 1010,
+     "y": 1195,
+     "size": 80,
+     "in": "Und ich fang",
+     "out": "Zwei Schubladen unter",
+     "hang": true
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "unter seiner Hand: *oft geübt*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Zwei Schubladen unter",
+     "out": "Und das Lieblingsteil"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "und: *das Lieblingsteil zuerst*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und das Lieblingsteil",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "So. Jetzt der *wichtige* Teil.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Greta hat auch"
+    }
+   ]
+  },
+  {
+   "at": "Greta hat auch",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Gretas Lieblingsteil: *der Igel*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Greta hat auch",
+     "out": "Den kennt sie"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "aus *Omas Garten*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Den kennt sie",
+     "out": "Am Abend übt"
+    },
+    {
+     "id": "i32",
+     "type": "icon",
+     "kind": "hedgehog",
+     "x": 520,
+     "y": 1420,
+     "size": 90,
+     "in": "den Igel",
+     "out": "Am Abend übt"
+    },
+    {
+     "id": "p33",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend übt",
+     "out": "end"
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#9C6B8E",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Abend übt",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ich fang mit dem",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Freiwillig meldet sie",
+       "kind": "hug",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "mit Mama: *nur der erste Satz*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend übt",
+     "out": "Ich fang mit dem"
+    },
+    {
+     "id": "b35",
+     "type": "bubble",
+     "from": "greta0",
+     "text": "Ich fang mit dem *Igel* an.",
+     "x": 450,
+     "y": 990,
+     "maxW": 300,
+     "size": 40,
+     "in": "Ich fang mit dem",
+     "out": "Freiwillig meldet sie"
+    },
+    {
+     "id": "t36",
+     "type": "tag",
+     "text": "freiwillig: *noch nicht*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Freiwillig meldet sie",
+     "out": "Aber sie weiß"
+    },
+    {
+     "id": "t37",
+     "type": "tag",
+     "text": "Aber sie weiß, *womit sie anfängt*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber sie weiß",
+     "out": "end"
+    },
+    {
+     "id": "i38",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "womit sie anfängt+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Max meldet sich",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Schau dir das",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Bei Max oben",
+   "x": 800,
+   "y": 568
+  },
+  {
+   "at": "Zwei Schubladen unter",
+   "x": 690,
+   "y": 680
+  },
+  {
+   "at": "Die kann ich",
+   "x": 720,
+   "y": 930
+  },
+  {
+   "at": "Greta hat auch",
+   "x": 280,
+   "y": 680
+  },
+  {
+   "at": "Ich fang mit dem",
+   "x": 450,
+   "y": 990
+  },
+  {
+   "at": "womit sie anfängt",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

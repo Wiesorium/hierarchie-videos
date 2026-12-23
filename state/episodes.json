@@ -4,6 +4,75 @@
   {
    "datum": "2026-12-23",
    "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 182",
+   "reihe": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "angst": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "zeile": 182,
+   "kind": "Greta, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-wer-kommt-heute-dran-bitte-nicht-ich",
+   "slug": "wer-kommt-heute-dran-bitte-nicht-ich",
+   "titel": "Wer kommt heute dran? Bitte nicht ich.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Wer kommt heute dran? Bitte nicht ich.",
+   "thema": "Die Angst wohnt nicht im Stoff, sondern im Warten davor. Schrank: oben „Stundenwiederholung“, darunter „der Stoff“ (kann sie: Igel, Fledermaus, Siebenschläfer), „die Frage“ (noch unbekannt), „das Warten“ (dort sitzt die Angst, im Kopf nur „Bitte nicht ich“). Goldener Faden: Im Garten erklärt sie Niklas den Igel im Laubhaufen, ohne zu stocken. Kleiner Schritt (Papa): Das Warten bekommt eine Aufgabe – drei Wörter leise vorsagen. Ehrlich: Sie kommt gar nicht dran, aber der Kopf war nicht leer.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn du dieses Warten von deinem Kind kennst.",
+   "hooks": {
+    "a": "„Wer kommt heute dran?“"
+   },
+   "stimme": {
+    "flow_id": "WJ4Bqu408410bTUxmjhP",
+    "hook_a": {
+     "session_id": "7tn8N9iHmjRZJux4Wmgi",
+     "generation_id": "FaF2uNVu5pmgI9hUUCPT"
+    },
+    "main": {
+     "session_id": "CD73B35X4uHdh4hJVJGi",
+     "generation_id": "2HExtsI5A7dx1Sh1VPgF"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), Videos 1–7 von 7 in einem Lauf, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 92.83
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-04 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/hJSjX5NZNJ.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0nwo160ejloh07lzv6icnc",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0nwo1p0ejmoh076azanf2c",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0nwo230ejnoh07tsf9d4rn",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0nwo2v0ejooh07ns3qgury",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 6",
    "reihe": "Angst, aufgerufen zu werden",
    "angst": "Angst, aufgerufen zu werden",

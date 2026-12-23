@@ -1,0 +1,811 @@
+{
+ "slug": "muendlich-bin-ich-eine-katastrophe",
+ "title": "Mündlich bin ich eine Katastrophe.",
+ "cta": "kurs-bio",
+ "hero": "greta0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Mündlich bin ich eine Katastrophe.“",
+   "card": [
+    "Ein Satz mit zwölf.",
+    "*Für immer?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Greta ist zwölf. „Mündlich bin ich eine Katastrophe“, sagt sie nach der Wiederholung zu Mama. Dabei waren zwei von drei Antworten richtig. Nur beim Siebenschläfer ist sie hängen geblieben. Aus einem Hänger wird gerade ein Etikett.",
+  "block1": "Das Etikett klebt oben, darunter liegen einzelne Erlebnisse. Schau dir das als Schrank an. Ganz oben: Mündlich bin ich eine Katastrophe. Darunter, was heute wirklich war: Igel, richtig. Fledermaus, richtig. Siebenschläfer, hängen geblieben. Ein Hänger trägt das ganze Etikett.",
+  "rehook1": "Diesen Schritt überspringen fast alle.",
+  "block2": "Mama Birgit schaut mit Greta tiefer in den Schrank. „Wann hast du schon mal gut erzählt?“ Greta überlegt. „Bei Oma im Garten, über den Igel. Und beim Referat über Pferde in der Volksschule.“ Mama fragt: „Und wann ist es schwer?“ „Vorne. Ohne Zettel. Wenn ich nicht weiß, was kommt.“",
+  "rehook2": "Schau, was passiert, wenn ich nur eine Sache ändere.",
+  "block3": "Mündlich ist nicht eine Schublade, sondern viele. Schwer ist nur eine: vorne, ohne Vorwarnung. Greta schreibt ein neues Etikett: „Vorne ohne Vorwarnung: noch schwer.“ Das stimmt. Und es lässt Platz für das nächste Mal.",
+  "closing": "Welches Etikett hat sich dein Kind schon aufgeklebt?",
+  "cta": "Wie du mit deinem Kind so ein Etikett umsortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Welches Etikett hat sich",
+  "dein Kind schon aufgeklebt?"
+ ],
+ "endcard": {
+  "title": "Zurück zur Entdeckerfreude",
+  "pill": "Minikurs für Eltern",
+  "lines": [
+   "Etiketten umsortieren,",
+   "Schritt für Schritt"
+  ],
+  "button": "Link in meiner Bio"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "in": "always",
+     "out": "Das Etikett klebt"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9FD6C2",
+     "pants": "#3E4C7A",
+     "id": "greta0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "hop": "nächste Mal",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei waren",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nur beim Siebenschläfer",
+       "mood": "worried"
+      },
+      {
+       "at": "Aus einem Hänger",
+       "mood": "sad"
+      },
+      {
+       "at": "Das Etikett klebt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Igel richtig",
+       "mood": "smile"
+      },
+      {
+       "at": "Siebenschläfer hängen",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama Birgit schaut",
+       "mood": "neutral"
+      },
+      {
+       "at": "Bei Oma im",
+       "mood": "happy"
+      },
+      {
+       "at": "Mama fragt Und",
+       "mood": "neutral"
+      },
+      {
+       "at": "Vorne Ohne Zettel",
+       "mood": "worried"
+      },
+      {
+       "at": "Mündlich ist nicht",
+       "mood": "open"
+      },
+      {
+       "at": "Greta schreibt ein",
+       "mood": "smile"
+      },
+      {
+       "at": "nächste Mal",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Greta überlegt",
+       "kind": "think",
+       "dur": 1.8
+      },
+      {
+       "at": "Greta schreibt ein",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-2.6",
+       "@-0.15"
+      ],
+      [
+       "Mündlich bin ich",
+       "end:eine Katastrophe"
+      ],
+      [
+       "Bei Oma im",
+       "end:in der Volksschule"
+      ],
+      [
+       "Vorne Ohne Zettel",
+       "end:was kommt"
+      ]
+     ]
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#9C6B8E",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Aus einem Hänger",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama Birgit schaut",
+       "mood": "smile"
+      },
+      {
+       "at": "Bei Oma im",
+       "mood": "happy"
+      },
+      {
+       "at": "Das stimmt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Wann hast du",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Wann hast du",
+       "end:gut erzählt"
+      ],
+      [
+       "Mama fragt Und",
+       "end:es schwer"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Das Etikett klebt",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b4",
+     "type": "bubble",
+     "from": "greta0",
+     "text": "Mündlich bin ich eine *Katastrophe*.",
+     "x": 460,
+     "y": 975,
+     "maxW": 320,
+     "size": 38,
+     "in": "always",
+     "out": "Dabei waren"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "check",
+     "x": 470,
+     "y": 1040,
+     "size": 52,
+     "in": "Dabei waren",
+     "out": "Das Etikett klebt"
+    },
+    {
+     "id": "i6",
+     "type": "icon",
+     "kind": "check",
+     "x": 550,
+     "y": 1040,
+     "size": 52,
+     "in": "Dabei waren+0.3",
+     "out": "Das Etikett klebt"
+    },
+    {
+     "id": "i7",
+     "type": "icon",
+     "kind": "cross",
+     "x": 630,
+     "y": 1040,
+     "size": 52,
+     "in": "Nur beim Siebenschläfer",
+     "out": "Das Etikett klebt"
+    },
+    {
+     "id": "st8",
+     "type": "stamp",
+     "text": "Katastrophe",
+     "x": 300,
+     "y": 1290,
+     "rot": -0.1,
+     "size": 34,
+     "in": "wird gerade ein",
+     "out": "Greta schreibt ein",
+     "keep": true,
+     "z": 3.9
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Greta, zwölf, *2. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Greta ist zwölf",
+     "out": "sagt sie nach"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "nach der Wiederholung, *zu Mama*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "sagt sie nach",
+     "out": "Dabei waren"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "zwei von drei: *richtig*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei waren",
+     "out": "Nur beim Siebenschläfer"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "nur beim Siebenschläfer: *ein Hänger*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Nur beim Siebenschläfer",
+     "out": "Aus einem Hänger"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "aus einem Hänger: *ein Etikett*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Aus einem Hänger",
+     "out": "Das Etikett klebt"
+    }
+   ]
+  },
+  {
+   "at": "Das Etikett klebt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "igel",
+       "fleder",
+       "sieben"
+      ],
+      [
+       "garten",
+       "pferde",
+       "vorne"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Mündlich bin ich eine Katastrophe.",
+       "color": "kids",
+       "size": 32,
+       "in": "Ganz oben Mündlich",
+       "states": [
+        {
+         "at": "Ganz oben Mündlich",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Ein Hänger trägt",
+         "state": "shake"
+        },
+        {
+         "at": "Greta schreibt ein",
+         "state": "cross"
+        },
+        {
+         "at": "nächste Mal",
+         "state": "dim"
+        }
+       ]
+      },
+      "igel": {
+       "label": "Igel",
+       "color": "baby",
+       "size": 30,
+       "in": "Igel richtig",
+       "states": [
+        {
+         "at": "Igel richtig",
+         "state": "check"
+        },
+        {
+         "at": "Mündlich ist nicht",
+         "state": "gold+check"
+        }
+       ],
+       "icon": "hedgehog"
+      },
+      "fleder": {
+       "label": "Fledermaus",
+       "color": "baby",
+       "size": 28,
+       "in": "Fledermaus richtig",
+       "states": [
+        {
+         "at": "Fledermaus richtig",
+         "state": "check"
+        },
+        {
+         "at": "Mündlich ist nicht",
+         "state": "gold+check"
+        }
+       ],
+       "icon": "bat"
+      },
+      "sieben": {
+       "label": "Siebenschläfer",
+       "color": "kids",
+       "size": 26,
+       "in": "Siebenschläfer hängen",
+       "states": [
+        {
+         "at": "Siebenschläfer hängen",
+         "state": "question"
+        },
+        {
+         "at": "Ein Hänger trägt",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Mündlich ist nicht",
+         "state": "normal"
+        }
+       ]
+      },
+      "garten": {
+       "label": "Omas Garten",
+       "color": "idea",
+       "size": 26,
+       "in": "Bei Oma im",
+       "states": [
+        {
+         "at": "Bei Oma im",
+         "state": "gold"
+        }
+       ],
+       "sub": "Igel erklärt"
+      },
+      "pferde": {
+       "label": "Referat",
+       "color": "idea",
+       "size": 26,
+       "in": "Referat über Pferde",
+       "states": [
+        {
+         "at": "Referat über Pferde",
+         "state": "gold"
+        }
+       ],
+       "sub": "Pferde, Volksschule"
+      },
+      "vorne": {
+       "label": "vorne, ohne Zettel",
+       "color": "kids",
+       "size": 24,
+       "in": "Vorne Ohne Zettel",
+       "states": [
+        {
+         "at": "Vorne Ohne Zettel",
+         "state": "glow"
+        },
+        {
+         "at": "Schwer ist nur",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Das stimmt",
+         "state": "normal"
+        }
+       ],
+       "sub": "ohne Vorwarnung"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Etikett *oben*, Erlebnisse *darunter*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das Etikett klebt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben Mündlich"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "oben: *„Katastrophe“*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ganz oben Mündlich",
+     "out": "Darunter was heute"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "darunter: *was heute war*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter was heute",
+     "out": "Ein Hänger trägt"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "*Ein* Hänger trägt das *ganze* Etikett.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ein Hänger trägt",
+     "out": "Diesen Schritt"
+    }
+   ]
+  },
+  {
+   "at": "Diesen Schritt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Diesen Schritt überspringen *fast alle*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Diesen Schritt",
+     "out": "Mama Birgit schaut"
+    }
+   ]
+  },
+  {
+   "at": "Mama Birgit schaut",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Mama schaut mit Greta *tiefer*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama Birgit schaut",
+     "out": "Wann hast du"
+    },
+    {
+     "id": "b21",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Wann hast du schon mal *gut* *erzählt*?",
+     "x": 770,
+     "y": 900,
+     "maxW": 300,
+     "size": 36,
+     "in": "Wann hast du",
+     "out": "Greta überlegt"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Greta *überlegt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Greta überlegt",
+     "out": "Bei Oma im"
+    },
+    {
+     "id": "b23",
+     "type": "bubble",
+     "from": "greta0",
+     "text": "Bei Oma im Garten, über den *Igel*.",
+     "x": 460,
+     "y": 990,
+     "maxW": 300,
+     "size": 36,
+     "in": "Bei Oma im",
+     "out": "Und beim Referat"
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "greta0",
+     "text": "Und beim Referat über *Pferde*.",
+     "x": 460,
+     "y": 990,
+     "maxW": 300,
+     "size": 36,
+     "in": "Und beim Referat",
+     "out": "Mama fragt Und"
+    },
+    {
+     "id": "b25",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Und wann ist es *schwer*?",
+     "x": 770,
+     "y": 900,
+     "maxW": 280,
+     "size": 40,
+     "in": "Mama fragt Und",
+     "out": "Vorne Ohne Zettel"
+    },
+    {
+     "id": "b26",
+     "type": "bubble",
+     "from": "greta0",
+     "text": "Vorne. Ohne *Zettel*. Wenn ich nicht weiß, was *kommt*.",
+     "x": 460,
+     "y": 980,
+     "maxW": 320,
+     "size": 34,
+     "in": "Vorne Ohne Zettel",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Schau, was passiert, wenn ich *nur eine Sache* ändere.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Mündlich ist nicht"
+    }
+   ]
+  },
+  {
+   "at": "Mündlich ist nicht",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "nicht *eine* Schublade, sondern *viele*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mündlich ist nicht",
+     "out": "Schwer ist nur"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "schwer: *nur eine*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Schwer ist nur",
+     "out": "Greta schreibt ein"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "neu: *„Vorne ohne Vorwarnung: noch schwer.“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Greta schreibt ein",
+     "out": "Das stimmt"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "Das *stimmt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das stimmt",
+     "out": "Und es lässt"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "Platz *fürs nächste Mal*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und es lässt",
+     "out": "end"
+    },
+    {
+     "id": "p33",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 470,
+     "y": 1335,
+     "w": 170,
+     "h": 60,
+     "text": [
+      "noch schwer"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "Greta schreibt ein+0.8",
+     "out": "end"
+    },
+    {
+     "id": "i34",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 560,
+     "y": 1300,
+     "size": 50,
+     "in": "Greta schreibt ein+0.8",
+     "out": "Das stimmt"
+    },
+    {
+     "id": "i35",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "nächste Mal+0.2",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "wird gerade ein",
+   "x": 300,
+   "y": 1290
+  },
+  {
+   "at": "Das Etikett klebt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben Mündlich",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Siebenschläfer hängen",
+   "x": 847,
+   "y": 680
+  },
+  {
+   "at": "Bei Oma im",
+   "x": 233,
+   "y": 792
+  },
+  {
+   "at": "Vorne Ohne Zettel",
+   "x": 847,
+   "y": 792
+  },
+  {
+   "at": "Greta schreibt ein",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "nächste Mal",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

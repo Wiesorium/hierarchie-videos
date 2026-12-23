@@ -1,0 +1,953 @@
+{
+ "slug": "alle-hoeren-jedes-aehm",
+ "title": "Ich steh vorne, und alle hören jedes „Ähm“.",
+ "cta": "teilen",
+ "hero": "greta0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Alle hören jedes Ähm.“",
+   "card": [
+    "Gleich fünf Minuten",
+    "*vor der Klasse.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Greta ist zwölf. „Ich steh vorne, und alle hören jedes Ähm“, flüstert sie Emilia zu. Dabei weiß sie gar nicht, wer da eigentlich mitzählt. Gleich muss sie zur Wiederholung, über den Igel im Winter.",
+  "block1": "Die Ähms zählt nur eine: Greta selbst. Schau dir das als Schrank an. Ganz oben: vorne reden. Darunter zwei Schubladen. Was Greta hört: jedes Ähm, ganz laut. Was die Klasse hört: den Igel, sein langsames Herz, den Laubhaufen. Die Angst wohnt in Gretas Schublade, nicht in der der anderen.",
+  "rehook1": "Ich zeig dir, wie das konkret aussieht.",
+  "block2": "Am Abend erzählt Greta ihrem Bruder Niklas vom Igel. Mama Birgit zählt heimlich mit: siebenmal Ähm. Danach fragt sie Niklas: „Wie oft hat Greta Ähm gesagt?“ Niklas schaut verwirrt. „Keine Ahnung. Frisst der Igel echt Schnecken?“",
+  "rehook2": "Weißt du, wie ich das nenne?",
+  "block3": "Das Ähm-Echo. Wer vorne steht, hört sich selbst doppelt so laut. Am nächsten Tag steht Greta vorne. Ein Ähm, dann noch eins. Sie redet einfach weiter. Nachher sagt Emilia nur: „Das mit dem langsamen Herz wusste ich nicht.“ Von den Ähms hat sie nichts gemerkt.",
+  "closing": "Was glaubt dein Kind, was die anderen hören, wenn es vorne steht?",
+  "cta": "Schick das jemandem, dessen Kind vorne auch jedes Ähm zählt."
+ },
+ "question": [
+  "Was glaubt dein Kind, was die anderen",
+  "hören, wenn es vorne steht?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an jemanden, dessen Kind",
+   "jedes „Ähm“ zählt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Biologie",
+      "Tiere im Winter"
+     ],
+     "size": 40
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 350,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "Am Abend erzählt"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 280,
+     "y": 1352,
+     "w": 140,
+     "h": 48,
+     "text": [
+      "Biologie"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "Am Abend erzählt"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9FD6C2",
+     "pants": "#3E4C7A",
+     "id": "greta0",
+     "type": "figure",
+     "x": 270,
+     "look": "right",
+     "mood": "worried",
+     "hop": "nichts gemerkt",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei weiß sie",
+       "mood": "neutral"
+      },
+      {
+       "at": "Gleich muss sie",
+       "mood": "worried"
+      },
+      {
+       "at": "Die Ähms zählt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Was Greta hört",
+       "mood": "worried"
+      },
+      {
+       "at": "Was die Klasse",
+       "mood": "open"
+      },
+      {
+       "at": "Am Abend erzählt",
+       "mood": "smile"
+      },
+      {
+       "at": "Niklas schaut verwirrt",
+       "mood": "open"
+      },
+      {
+       "at": "Keine Ahnung",
+       "mood": "laugh"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "mood": "worried"
+      },
+      {
+       "at": "Sie redet einfach",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nachher sagt Emilia",
+       "mood": "wow"
+      },
+      {
+       "at": "nichts gemerkt",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Am nächsten Tag",
+       "x": 470,
+       "dur": 1.2
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Am Abend erzählt",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Sie redet einfach",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "@-1.5",
+       "@-0.15"
+      ],
+      [
+       "Ich steh vorne",
+       "end:jedes Ähm"
+      ],
+      [
+       "Am Abend erzählt+1.0",
+       "Danach fragt sie"
+      ],
+      [
+       "Am nächsten Tag+1.0",
+       "end:einfach weiter"
+      ]
+     ]
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F4B183",
+     "pants": "#6B6F8A",
+     "id": "emilia0",
+     "type": "figure",
+     "x": 430,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Am Abend erzählt",
+     "moods": [
+      {
+       "at": "Dabei weiß sie",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "brown",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4E7A5A",
+     "pants": "#5B5F7A",
+     "id": "brandl0",
+     "type": "figure",
+     "x": 930,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Am Abend erzählt"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 140,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Die Ähms zählt",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 270,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Dabei weiß sie",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "greta0",
+     "text": "Ich steh vorne, und alle hören jedes *„Ähm“*.",
+     "x": 470,
+     "y": 975,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei weiß sie"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Greta, zwölf, *2. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Greta ist zwölf",
+     "out": "flüstert sie Emilia"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "geflüstert, *zu Emilia*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "flüstert sie Emilia",
+     "out": "Dabei weiß sie"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Wer zählt *wirklich* mit?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei weiß sie",
+     "out": "Gleich muss sie"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "gleich: *Wiederholung über den Igel*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Gleich muss sie",
+     "out": "Die Ähms zählt"
+    },
+    {
+     "id": "i11",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1010,
+     "size": 80,
+     "in": "Dabei weiß sie",
+     "out": "Gleich muss sie"
+    }
+   ]
+  },
+  {
+   "at": "Die Ähms zählt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "g",
+       "k"
+      ],
+      [
+       "aehm",
+       "inhalt"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "vorne reden",
+       "color": "idea",
+       "size": 44,
+       "in": "Ganz oben",
+       "states": [
+        {
+         "at": "nichts gemerkt",
+         "state": "gold"
+        }
+       ]
+      },
+      "g": {
+       "label": "Was Greta hört",
+       "color": "kids",
+       "size": 30,
+       "in": "Darunter zwei",
+       "states": [
+        {
+         "at": "Was Greta hört",
+         "state": "glow"
+        },
+        {
+         "at": "Die Angst wohnt",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Sie redet einfach",
+         "state": "normal"
+        }
+       ]
+      },
+      "k": {
+       "label": "Was die Klasse hört",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter zwei+0.2",
+       "states": [
+        {
+         "at": "Was die Klasse",
+         "state": "glow"
+        },
+        {
+         "at": "Die Angst wohnt",
+         "state": "normal"
+        },
+        {
+         "at": "Das mit dem",
+         "state": "gold"
+        }
+       ]
+      },
+      "aehm": {
+       "label": "Ähm, Ähm, Ähm …",
+       "color": "kids",
+       "size": 30,
+       "in": "Was Greta hört+0.6",
+       "states": [
+        {
+         "at": "Was Greta hört+0.6",
+         "state": "shake"
+        },
+        {
+         "at": "Wer vorne steht",
+         "state": "glow"
+        },
+        {
+         "at": "nichts gemerkt",
+         "state": "dim"
+        }
+       ]
+      },
+      "inhalt": {
+       "label": "Igel · Herz · Laubhaufen",
+       "color": "baby",
+       "size": 26,
+       "in": "Was die Klasse+0.6",
+       "states": [
+        {
+         "at": "Das mit dem",
+         "state": "gold+check"
+        }
+       ],
+       "icon": "hedgehog"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Die Ähms zählt *nur Greta*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Die Ähms zählt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter zwei"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "darunter: *zwei Schubladen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter zwei",
+     "out": "Was Greta hört"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Greta hört: *jedes Ähm*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Was Greta hört",
+     "out": "Was die Klasse"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "die Klasse hört: *den Igel*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Was die Klasse",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Die Angst wohnt in *Gretas* Schublade.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Die Angst wohnt",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Ich zeig dir, wie das *konkret* aussieht.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "Am Abend erzählt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend erzählt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p26",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 800,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend erzählt",
+     "out": "Weißt du wie"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#5B6E8C",
+     "scale": 0.85,
+     "id": "niklas0",
+     "type": "figure",
+     "x": 590,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Abend erzählt",
+     "out": "Weißt du wie",
+     "moods": [
+      {
+       "at": "Niklas schaut verwirrt",
+       "mood": "worried"
+      },
+      {
+       "at": "Keine Ahnung",
+       "mood": "wow"
+      }
+     ],
+     "talk": [
+      [
+       "Keine Ahnung",
+       "end:echt Schnecken"
+      ]
+     ]
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#9C6B8E",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 880,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Abend erzählt",
+     "out": "Weißt du wie",
+     "talk": [
+      [
+       "Wie oft hat",
+       "end:Ähm gesagt"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Wie oft hat",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Abends: Greta erzählt *Niklas vom Igel*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend erzählt",
+     "out": "Mama Birgit zählt"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "Mama zählt heimlich: *siebenmal Ähm*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama Birgit zählt",
+     "out": "Danach fragt sie"
+    },
+    {
+     "id": "ae19",
+     "type": "tag",
+     "text": "Ähm",
+     "x": 120,
+     "y": 1100,
+     "color": "rose",
+     "size": 30,
+     "in": "Mama Birgit zählt+0.0",
+     "out": "Danach fragt sie"
+    },
+    {
+     "id": "ae20",
+     "type": "tag",
+     "text": "Ähm",
+     "x": 430,
+     "y": 1080,
+     "color": "rose",
+     "size": 30,
+     "in": "Mama Birgit zählt+0.35",
+     "out": "Danach fragt sie"
+    },
+    {
+     "id": "ae21",
+     "type": "tag",
+     "text": "Ähm",
+     "x": 140,
+     "y": 1190,
+     "color": "rose",
+     "size": 30,
+     "in": "Mama Birgit zählt+0.7",
+     "out": "Danach fragt sie"
+    },
+    {
+     "id": "ae22",
+     "type": "tag",
+     "text": "Ähm",
+     "x": 440,
+     "y": 1180,
+     "color": "rose",
+     "size": 30,
+     "in": "Mama Birgit zählt+1.05",
+     "out": "Danach fragt sie"
+    },
+    {
+     "id": "ae23",
+     "type": "tag",
+     "text": "Ähm",
+     "x": 110,
+     "y": 1010,
+     "color": "rose",
+     "size": 30,
+     "in": "Mama Birgit zählt+1.4",
+     "out": "Danach fragt sie"
+    },
+    {
+     "id": "ae24",
+     "type": "tag",
+     "text": "Ähm",
+     "x": 450,
+     "y": 990,
+     "color": "rose",
+     "size": 30,
+     "in": "Mama Birgit zählt+1.75",
+     "out": "Danach fragt sie"
+    },
+    {
+     "id": "ae25",
+     "type": "tag",
+     "text": "Ähm",
+     "x": 280,
+     "y": 960,
+     "color": "rose",
+     "size": 30,
+     "in": "Mama Birgit zählt+2.1",
+     "out": "Danach fragt sie"
+    },
+    {
+     "id": "b29",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Wie oft hat Greta *Ähm* gesagt?",
+     "x": 790,
+     "y": 900,
+     "maxW": 300,
+     "size": 38,
+     "in": "Danach fragt sie",
+     "out": "Niklas schaut verwirrt"
+    },
+    {
+     "id": "i30",
+     "type": "icon",
+     "kind": "question",
+     "x": 600,
+     "y": 1060,
+     "size": 70,
+     "in": "Niklas schaut verwirrt",
+     "out": "Keine Ahnung"
+    },
+    {
+     "id": "b31",
+     "type": "bubble",
+     "from": "niklas0",
+     "text": "Keine Ahnung. Frisst der Igel echt *Schnecken*?",
+     "x": 620,
+     "y": 1000,
+     "maxW": 330,
+     "size": 36,
+     "in": "Keine Ahnung",
+     "out": "Weißt du wie"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "Weißt du, wie ich das *nenne*?",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Weißt du wie",
+     "out": "end:ich das nenne+0.4"
+    },
+    {
+     "id": "st33",
+     "type": "stamp",
+     "text": "Ähm-Echo",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 62,
+     "in": "end:ich das nenne+0.4",
+     "out": "Am nächsten Tag",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "at": "Wer vorne steht",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "Wer vorne steht, hört sich *doppelt so laut*.",
+     "x": 540,
+     "y": 1060,
+     "color": "plum",
+     "in": "Wer vorne steht",
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 150,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "in": "Am nächsten Tag"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F4B183",
+     "pants": "#6B6F8A",
+     "id": "emilia1",
+     "type": "figure",
+     "x": 150,
+     "look": "right",
+     "mood": "smile",
+     "in": "Am nächsten Tag",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Nachher sagt Emilia",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Das mit dem",
+       "end:wusste ich nicht"
+      ]
+     ]
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "brown",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4E7A5A",
+     "pants": "#5B5F7A",
+     "id": "brandl1",
+     "type": "figure",
+     "x": 920,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am nächsten Tag",
+     "out": "end",
+     "moods": [
+      {
+       "at": "nichts gemerkt",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "t36",
+     "type": "tag",
+     "text": "nächster Tag: *Greta vorne*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am nächsten Tag",
+     "out": "Ein Ähm dann"
+    },
+    {
+     "id": "ae_a",
+     "type": "tag",
+     "text": "Ähm",
+     "x": 600,
+     "y": 1050,
+     "color": "rose",
+     "size": 30,
+     "in": "Ein Ähm dann",
+     "out": "Nachher sagt Emilia"
+    },
+    {
+     "id": "ae_b",
+     "type": "tag",
+     "text": "Ähm",
+     "x": 350,
+     "y": 1080,
+     "color": "rose",
+     "size": 30,
+     "in": "noch eins",
+     "out": "Nachher sagt Emilia"
+    },
+    {
+     "id": "t37",
+     "type": "tag",
+     "text": "Sie *redet einfach weiter*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie redet einfach",
+     "out": "Nachher sagt Emilia"
+    },
+    {
+     "id": "b38",
+     "type": "bubble",
+     "from": "emilia1",
+     "text": "Das mit dem langsamen *Herz* wusste ich nicht.",
+     "x": 330,
+     "y": 960,
+     "maxW": 320,
+     "size": 34,
+     "in": "Nachher sagt Emilia",
+     "out": "Von den Ähms"
+    },
+    {
+     "id": "t39",
+     "type": "tag",
+     "text": "Von den Ähms: *nichts gemerkt*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Von den Ähms",
+     "out": "end"
+    },
+    {
+     "id": "i40",
+     "type": "icon",
+     "kind": "star",
+     "x": 470,
+     "y": 1040,
+     "size": 46,
+     "in": "nichts gemerkt+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei weiß sie",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Die Ähms zählt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Was die Klasse",
+   "x": 770,
+   "y": 680
+  },
+  {
+   "at": "Mama Birgit zählt",
+   "x": 280,
+   "y": 1000
+  },
+  {
+   "at": "Keine Ahnung",
+   "x": 620,
+   "y": 1000
+  },
+  {
+   "at": "end:ich das nenne+0.4",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Von den Ähms",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

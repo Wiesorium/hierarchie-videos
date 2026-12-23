@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-23 19:45",
+  "eingelesen": "2026-12-23 22:22",
   "statusspalte": "O"
  },
  "winkel": [
@@ -868,16 +868,18 @@
   },
   {
    "angst": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Greta, zwölf, 2. Klasse Gymnasium; Mama Birgit (lange dunkle Haare, pflaumefarbener Pulli), Papa Jürgen (kurze blonde Haare, ockerfarbener Pulli), kleiner Bruder Niklas (8, braune Stachelhaare, grasgrünes Shirt); Oma Hilde (grauer Dutt, Brille, lavendelfarbene Strickjacke) mit Garten, Laubhaufen und Futterhaus; Biologielehrerin Frau Brandl (brauner Dutt, Brille, tannengrüne Strickjacke, kleines schwarzes Buch); Banknachbarin Emilia (schwarze lange Haare, apricotfarbenes Shirt); Max aus der Klasse (dunkle Stachelhaare, gelbes Shirt, meldet sich immer freiwillig); Greta: lange blonde Haare, mintgrünes Shirt, dunkelblaue Hose, kennt sich mit Tieren aus. Stoff der Reihe: Biologie – Tiere im Winter (Winterschlaf: Igel, Fledermaus, Siebenschläfer). Orte: Biologiesaal mit Tafel „Biologie / Tiere im Winter“ (Greta in der Bank neben Emilia), Küchentisch am Abend mit Mondfenster, Omas Garten mit Baum und Laubhaufen. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Wer kommt heute dran? Bitte nicht ich.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-wer-kommt-heute-dran-bitte-nicht-ich",
+     "titel": "Wer kommt heute dran? Bitte nicht ich.",
+     "online": "2027-01-04 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

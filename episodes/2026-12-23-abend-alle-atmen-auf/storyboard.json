@@ -1,0 +1,913 @@
+{
+ "slug": "alle-atmen-auf",
+ "title": "Alle atmen auf – Hauptsache, sie sind nicht dran.",
+ "cta": "nachricht",
+ "hero": "greta0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Alle atmen auf.“",
+   "card": [
+    "Ihr Name fällt.",
+    "*Die anderen nicht.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Greta ist zwölf. Ihr Name fällt, und die ganze Klasse atmet auf: Hauptsache, sie sind nicht dran. Für Greta klingt das wie: Gut, dass es dich erwischt. Doch das Aufatmen heißt etwas ganz anderes.",
+  "block1": "Das Aufatmen ist kein Urteil über Greta, sondern dieselbe Angst in jedem Kopf. Schau dir das als Schrank an. Ganz oben: Stundenwiederholung. Darunter eine Schublade für jedes Kind in der Klasse. Und in fast jeder liegt derselbe Satz: Bitte nicht ich.",
+  "rehook1": "Darüber redet kaum jemand.",
+  "block2": "Nach der Stunde sagt Emilia leise: „Ich hab die ganze Zeit gezittert, dass ich drankomme.“ Und Max gibt zu: „Ich meld mich freiwillig, damit das Warten aufhört.“ Greta staunt. Die anderen haben nicht über sie aufgeatmet. Sondern über sich.",
+  "rehook2": "Aber genau da liegt das Problem.",
+  "block3": "Jeder glaubt, er ist allein damit. Also machen Greta und Emilia einen Deal: Wer drankommt, kriegt vom anderen einen Daumen hoch. Am Donnerstag ist Emilia dran. Greta hebt den Daumen. Emilia lächelt kurz und fängt an.",
+  "closing": "Weiß dein Kind, dass die anderen genau dieselbe Angst haben?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Wiederholung“ als Nachricht."
+ },
+ "question": [
+  "Weiß dein Kind, dass die anderen",
+  "genau dieselbe Angst haben?"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Wiederholung“",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Biologie",
+      "Tiere im Winter"
+     ],
+     "size": 40
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "desk",
+     "x": 610,
+     "w": 380,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "Nach der Stunde"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9FD6C2",
+     "pants": "#3E4C7A",
+     "id": "greta0",
+     "type": "figure",
+     "x": 260,
+     "look": "right",
+     "mood": "scared",
+     "hop": "fängt an",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Für Greta klingt",
+       "mood": "sad"
+      },
+      {
+       "at": "Doch das Aufatmen",
+       "mood": "open"
+      },
+      {
+       "at": "Das Aufatmen ist",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und in fast",
+       "mood": "worried"
+      },
+      {
+       "at": "Nach der Stunde",
+       "mood": "neutral"
+      },
+      {
+       "at": "Greta staunt",
+       "mood": "wow"
+      },
+      {
+       "at": "Sondern über sich",
+       "mood": "smile"
+      },
+      {
+       "at": "Jeder glaubt er",
+       "mood": "neutral"
+      },
+      {
+       "at": "Also machen Greta",
+       "mood": "grin"
+      },
+      {
+       "at": "Greta hebt den",
+       "mood": "happy"
+      },
+      {
+       "at": "fängt an",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Nach der Stunde",
+       "x": 300,
+       "dur": 0.8
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Also machen Greta",
+       "kind": "raise",
+       "dur": 1.4
+      },
+      {
+       "at": "Greta hebt den",
+       "kind": "raise",
+       "dur": 2.2
+      }
+     ]
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F4B183",
+     "pants": "#6B6F8A",
+     "id": "emilia0",
+     "type": "figure",
+     "x": 520,
+     "look": "left",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "die ganze Klasse",
+       "mood": "smile"
+      },
+      {
+       "at": "Nach der Stunde",
+       "mood": "worried"
+      },
+      {
+       "at": "Und Max gibt",
+       "mood": "smile"
+      },
+      {
+       "at": "Also machen Greta",
+       "mood": "grin"
+      },
+      {
+       "at": "Am Donnerstag ist",
+       "mood": "worried"
+      },
+      {
+       "at": "Emilia lächelt kurz",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Nach der Stunde",
+       "x": 520,
+       "dur": 0.8
+      },
+      {
+       "at": "Am Donnerstag ist",
+       "x": 600,
+       "dur": 1.2
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Also machen Greta",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Ich hab die",
+       "end:dass ich drankomme"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#F2CF6B",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 700,
+     "look": "left",
+     "mood": "worried",
+     "keep": true,
+     "out": "Jeder glaubt er",
+     "moods": [
+      {
+       "at": "die ganze Klasse",
+       "mood": "grin"
+      },
+      {
+       "at": "Und Max gibt",
+       "mood": "smile"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Nach der Stunde",
+       "x": 740,
+       "dur": 0.8
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Und Max gibt",
+       "kind": "shrug",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Ich meld mich",
+       "end:Warten aufhört"
+      ]
+     ]
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "brown",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4E7A5A",
+     "pants": "#5B5F7A",
+     "id": "brandl0",
+     "type": "figure",
+     "x": 950,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Nach der Stunde",
+     "gestures": [
+      {
+       "at": "@-1.9",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "@-1.9",
+       "@-0.5"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 150,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Das Aufatmen ist",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 260,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Für Greta klingt",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "brandl0",
+     "text": "Greta, bitte nach *vorne*.",
+     "x": 850,
+     "y": 880,
+     "maxW": 260,
+     "size": 36,
+     "in": "always",
+     "out": "die ganze Klasse"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "emilia0",
+     "text": "*Puh.*",
+     "x": 470,
+     "y": 1040,
+     "maxW": 140,
+     "size": 40,
+     "in": "die ganze Klasse",
+     "out": "Für Greta klingt"
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "max0",
+     "text": "*Puh.*",
+     "x": 720,
+     "y": 1050,
+     "maxW": 140,
+     "size": 40,
+     "in": "die ganze Klasse+0.3",
+     "out": "Für Greta klingt"
+    },
+    {
+     "id": "i8",
+     "type": "icon",
+     "kind": "cloud",
+     "x": 560,
+     "y": 1110,
+     "size": 50,
+     "in": "always",
+     "out": "die ganze Klasse"
+    },
+    {
+     "id": "i9",
+     "type": "icon",
+     "kind": "cloud",
+     "x": 740,
+     "y": 1120,
+     "size": 50,
+     "in": "always",
+     "out": "die ganze Klasse"
+    },
+    {
+     "id": "b10",
+     "type": "thought",
+     "from": "greta0",
+     "text": "Gut, dass es *mich* erwischt.",
+     "x": 420,
+     "y": 990,
+     "maxW": 300,
+     "size": 36,
+     "in": "Für Greta klingt",
+     "out": "Doch das Aufatmen"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Greta, zwölf, *2. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Greta ist zwölf",
+     "out": "Ihr Name fällt"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Ihr Name fällt. *Alle atmen auf.*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Ihr Name fällt",
+     "out": "Für Greta klingt"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Für Greta klingt das *wie ein Urteil*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Für Greta klingt",
+     "out": "Doch das Aufatmen"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Das Aufatmen heißt *etwas anderes*.",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Doch das Aufatmen",
+     "out": "Das Aufatmen ist"
+    }
+   ]
+  },
+  {
+   "at": "Das Aufatmen ist",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Stundenwiederholung",
+       "color": "idea",
+       "size": 44,
+       "in": "Ganz oben",
+       "states": [
+        {
+         "at": "fängt an",
+         "state": "gold"
+        }
+       ]
+      },
+      "k1": {
+       "label": "Greta",
+       "color": "kids",
+       "size": 30,
+       "in": "Darunter eine Schublade+0.00",
+       "states": [
+        {
+         "at": "Und in fast",
+         "state": "glow"
+        },
+        {
+         "at": "Greta staunt",
+         "state": "glow"
+        },
+        {
+         "at": "Sondern über sich",
+         "state": "normal"
+        },
+        {
+         "at": "Greta hebt den",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "k2": {
+       "label": "Emilia",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter eine Schublade+0.15",
+       "states": [
+        {
+         "at": "Und in fast",
+         "state": "glow"
+        },
+        {
+         "at": "Ich hab die",
+         "state": "glow+red"
+        },
+        {
+         "at": "Sondern über sich",
+         "state": "normal"
+        },
+        {
+         "at": "fängt an",
+         "state": "gold+check"
+        }
+       ],
+       "sub": "„Bitte nicht ich.“"
+      },
+      "k3": {
+       "label": "Max",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter eine Schublade+0.30",
+       "states": [
+        {
+         "at": "Und in fast",
+         "state": "glow"
+        },
+        {
+         "at": "Und Max gibt",
+         "state": "glow+red"
+        },
+        {
+         "at": "Sondern über sich",
+         "state": "normal"
+        }
+       ],
+       "sub": "„Bitte nicht ich.“"
+      },
+      "k4": {
+       "label": "Lea",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter eine Schublade+0.45",
+       "states": [
+        {
+         "at": "Und in fast",
+         "state": "glow"
+        },
+        {
+         "at": "Sondern über sich",
+         "state": "normal"
+        }
+       ],
+       "sub": "„Bitte nicht ich.“"
+      },
+      "k5": {
+       "label": "Tim",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter eine Schublade+0.60",
+       "states": [
+        {
+         "at": "Und in fast",
+         "state": "glow"
+        },
+        {
+         "at": "Sondern über sich",
+         "state": "normal"
+        }
+       ],
+       "sub": "„Bitte nicht ich.“"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "kein *Urteil* über Greta",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das Aufatmen ist",
+     "out": "sondern dieselbe Angst"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "dieselbe Angst, *in jedem Kopf*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "sondern dieselbe Angst",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter eine Schublade"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "eine Schublade *für jedes Kind*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter eine Schublade",
+     "out": "Und in fast"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "in fast jeder: *„Bitte nicht ich.“*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und in fast",
+     "out": "Darüber redet"
+    }
+   ]
+  },
+  {
+   "at": "Darüber redet",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Darüber redet *kaum jemand*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Darüber redet",
+     "out": "Nach der Stunde"
+    }
+   ]
+  },
+  {
+   "at": "Nach der Stunde",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p21",
+     "type": "prop",
+     "kind": "tree",
+     "x": 960,
+     "w": 240,
+     "h": 460,
+     "in": "Nach der Stunde",
+     "out": "Aber genau da"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "nach der Stunde",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nach der Stunde",
+     "out": "Ich hab die"
+    },
+    {
+     "id": "b23",
+     "type": "bubble",
+     "from": "emilia0",
+     "text": "Ich hab die ganze Zeit *gezittert*, dass ich *drankomme*.",
+     "x": 560,
+     "y": 980,
+     "maxW": 340,
+     "size": 34,
+     "in": "Ich hab die",
+     "out": "Und Max gibt"
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Ich meld mich *freiwillig*, damit das *Warten* aufhört.",
+     "x": 760,
+     "y": 960,
+     "maxW": 330,
+     "size": 34,
+     "in": "Ich meld mich",
+     "out": "Greta staunt"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "Greta *staunt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Greta staunt",
+     "out": "Die anderen haben"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "nicht über *sie* aufgeatmet",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die anderen haben",
+     "out": "Sondern über sich"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "sondern *über sich*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sondern über sich",
+     "out": "Aber genau da"
+    }
+   ]
+  },
+  {
+   "at": "Aber genau da",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "Aber genau da liegt *das Problem*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber genau da",
+     "out": "Jeder glaubt er"
+    }
+   ]
+  },
+  {
+   "at": "Jeder glaubt er",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "Jeder glaubt: *Ich bin allein damit.*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Jeder glaubt er",
+     "out": "Also machen Greta"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "der Deal: *Daumen hoch*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Also machen Greta",
+     "out": "Am Donnerstag ist"
+    },
+    {
+     "id": "i31",
+     "type": "icon",
+     "kind": "heart",
+     "x": 410,
+     "y": 1060,
+     "size": 50,
+     "in": "Also machen Greta+0.6",
+     "out": "Am Donnerstag ist"
+    },
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "in": "Am Donnerstag ist"
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "brown",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#4E7A5A",
+     "pants": "#5B5F7A",
+     "id": "brandl1",
+     "type": "figure",
+     "x": 930,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Donnerstag ist",
+     "out": "end",
+     "gestures": [
+      {
+       "at": "Am Donnerstag ist",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "Donnerstag: *Emilia ist dran*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Donnerstag ist",
+     "out": "Greta hebt den"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "Greta: *Daumen hoch*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Greta hebt den",
+     "out": "Emilia lächelt kurz"
+    },
+    {
+     "id": "t35",
+     "type": "tag",
+     "text": "Emilia lächelt und *fängt an*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Emilia lächelt kurz",
+     "out": "end"
+    },
+    {
+     "id": "i36",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1030,
+     "size": 46,
+     "in": "Greta hebt den+0.4",
+     "out": "end"
+    },
+    {
+     "id": "i37",
+     "type": "icon",
+     "kind": "star",
+     "x": 600,
+     "y": 1060,
+     "size": 46,
+     "in": "fängt an+0.2",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "die ganze Klasse",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Das Aufatmen ist",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Und in fast",
+   "x": 540,
+   "y": 680
+  },
+  {
+   "at": "Ich hab die",
+   "x": 560,
+   "y": 980
+  },
+  {
+   "at": "Sondern über sich",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Greta hebt den",
+   "x": 300,
+   "y": 1030
+  },
+  {
+   "at": "fängt an",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}
