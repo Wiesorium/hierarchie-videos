@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-bist-du-heute-drangekommen",
+   "slug": "bist-du-heute-drangekommen",
+   "titel": "Daheim fragen sie: „Bist du heute drangekommen?“",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Daheim fragen sie: „Bist du heute drangekommen?“",
+   "thema": "Die Frage „Bist du heute drangekommen?“ kennt nur zwei Schubladen: dran oder nicht dran. Schrank: oben „Schule“, darunter Papas Frage, darunter „ja“ („Und, wie war’s?“), „nein“ („Puh, Glück gehabt.“) und ein leeres Fach: was Greta gelernt hat, kommt gar nicht vor. Goldener Faden: Über Tiere redet Greta stundenlang. Kleiner Schritt (Papa): eine andere Frage – „Was weißt du jetzt über Tiere im Winter, was ich nicht weiß?“ Greta erzählt zehn Minuten vom Siebenschläfer; dass sie drangekommen ist, sagt sie nebenbei.",
+   "cta": "eltern",
+   "cta_text": "Frag heute nicht „Bist du drangekommen?“, sondern „Was weißt du jetzt, was ich nicht weiß?“ Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Bist du heute drangekommen?“"
+   },
+   "stimme": {
+    "flow_id": "WJ4Bqu408410bTUxmjhP",
+    "hook_a": {
+     "session_id": "WzPtz4go3CgTcAHS2Ufg",
+     "generation_id": "wYK3KXw3OwU3JfOqmh6M"
+    },
+    "main": {
+     "session_id": "cJU5EpM3pJw9QujbDmw4",
+     "generation_id": "hkbw9UWytQDzzjm8VAtJ"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), Videos 1–7 von 7 in einem Lauf, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 79.7
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-16 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/Q9eJEUM1Yi.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0nxaxv03aiqk07v91i96td",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0nxay603ajqk07w2akdgaw",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0nxayf03akqk0720qwftfy",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0nxayx03alqk07ocax9dub",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 182",
+   "reihe": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "angst": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "zeile": 182,
+   "kind": "Greta, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-muendlich-bin-ich-eine-katastrophe",
    "slug": "muendlich-bin-ich-eine-katastrophe",
    "titel": "Mündlich bin ich eine Katastrophe.",

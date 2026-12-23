@@ -868,7 +868,7 @@
   },
   {
    "angst": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Greta, zwölf, 2. Klasse Gymnasium; Mama Birgit (lange dunkle Haare, pflaumefarbener Pulli), Papa Jürgen (kurze blonde Haare, ockerfarbener Pulli), kleiner Bruder Niklas (8, braune Stachelhaare, grasgrünes Shirt); Oma Hilde (grauer Dutt, Brille, lavendelfarbene Strickjacke) mit Garten, Laubhaufen und Futterhaus; Biologielehrerin Frau Brandl (brauner Dutt, Brille, tannengrüne Strickjacke, kleines schwarzes Buch); Banknachbarin Emilia (schwarze lange Haare, apricotfarbenes Shirt); Max aus der Klasse (dunkle Stachelhaare, gelbes Shirt, meldet sich immer freiwillig); Greta: lange blonde Haare, mintgrünes Shirt, dunkelblaue Hose, kennt sich mit Tieren aus. Stoff der Reihe: Biologie – Tiere im Winter (Winterschlaf: Igel, Fledermaus, Siebenschläfer). Orte: Biologiesaal mit Tafel „Biologie / Tiere im Winter“ (Greta in der Bank neben Emilia), Küchentisch am Abend mit Mondfenster, Omas Garten mit Baum und Laubhaufen. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -934,10 +934,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Daheim fragen sie: „Bist du heute drangekommen?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-bist-du-heute-drangekommen",
+     "titel": "Daheim fragen sie: „Bist du heute drangekommen?“",
+     "online": "2027-01-16 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-23"
     }
    ],
    "zeile": 182,
