@@ -979,10 +979,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Nachher merk ich: Alle haben was anderes gemacht als ich.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-alle-haben-was-anderes-gemacht",
+     "titel": "Nachher merk ich: Alle haben was anderes gemacht als ich.",
+     "online": "2027-01-10 12:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

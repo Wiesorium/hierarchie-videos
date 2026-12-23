@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-alle-haben-was-anderes-gemacht",
+   "slug": "alle-haben-was-anderes-gemacht",
+   "titel": "Nachher merk ich: Alle haben was anderes gemacht als ich.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Nachher merk ich: Alle haben was anderes gemacht als ich.",
+   "thema": "Er hat nicht alles falsch verstanden, nur ein einziges Wort übersehen. Schrank: oben die Angabe (drei Bleche mit je zwölf Keksen, acht zerbrechen), darunter „3 mal 12 = 36“ (richtig gerechnet), unten das kleine Wort „noch“ („Wie viele können sie noch verkaufen?“) – dort ist er vorbeigelesen. Label (Nr. 38): Signalwörter. Luca kreist sie ein (je, zerbrechen, noch); Frau Pichler hat es gezeigt, als Valentin krank war. Kleiner Schritt: zuerst die kleinen Wörter einkreisen, dann rechnen.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind nach dem Test auch eine andere Zahl hat.",
+   "hooks": {
+    "a": "„Alle haben was anderes gemacht.“"
+   },
+   "stimme": {
+    "flow_id": "tGLasEDbt3dTwTfVHoI0",
+    "hook_a": {
+     "session_id": "QsPKUnGfAICbeJAfIDCt",
+     "generation_id": "8gkbUb3USGopRvtra0SX"
+    },
+    "main": {
+     "session_id": "WJfP6NE0ufs55LMaoFwE",
+     "generation_id": "LVnEUrR1lqWRP1SV67S6"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), zweite Reihe des Laufs, Videos 1–7 von 7, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.63
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-10 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/88tWqMSKX9.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0ogmtw03ryqk07848rwrux",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0ogmy103rzqk07ir6wi7eg",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0ogn3q03s0qk07ceag7x9k",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0ogn5q03s1qk07w69raokr",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 185",
+   "reihe": "Angst, die Angabe falsch zu verstehen",
+   "angst": "Angst, die Angabe falsch zu verstehen",
+   "zeile": 185,
+   "kind": "Valentin, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-max-versteht-sofort-was-gemeint-ist",
    "slug": "max-versteht-sofort-was-gemeint-ist",
    "titel": "Max versteht sofort, was gemeint ist.",
