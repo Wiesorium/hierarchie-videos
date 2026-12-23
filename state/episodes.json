@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-bei-jedem-fehler-eine-notiz",
+   "slug": "bei-jedem-fehler-eine-notiz",
+   "titel": "Sie macht sich bei jedem Fehler eine Notiz in ihr Buch.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie macht sich bei jedem Fehler eine Notiz in ihr Buch.",
+   "thema": "Die Angst wohnt im zugeklappten Buch: Was man nicht sieht, füllt der Kopf mit dem Schlimmsten. Schrank: oben „das schwarze Buch“, darunter die ausgemalte Schublade „Gretas Fehler“ und zwei geschlossene Fächer (?). Kleiner Schritt (Papa): „Frag sie doch.“ Greta fragt nach der Stunde, Frau Brandl klappt das Buch auf: „Fledermaus: Herzschlag noch einmal erklären“ und „Greta: Igel und Laubhaufen, sehr anschaulich“. Ehrlich: Ein paar Notizen zählen für die Mitarbeit, aber das Buch ist keine Fehlerliste, sondern ein Merkzettel.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir in die Kommentare, was dein Kind in so einem Buch vermutet.",
+   "hooks": {
+    "a": "„Bei jedem Fehler eine Notiz.“"
+   },
+   "stimme": {
+    "flow_id": "WJ4Bqu408410bTUxmjhP",
+    "hook_a": {
+     "session_id": "frzpHnCla42f1thWNvQ8",
+     "generation_id": "s1dKyeZR3E7bbfPWyRhL"
+    },
+    "main": {
+     "session_id": "j9vDPqvsuYS8zu1H6LEc",
+     "generation_id": "5h5YZd4a3Qikg02jySs1"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), Videos 1–7 von 7 in einem Lauf, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 87.9
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-10 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/W8VBkSeXOo.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0nx2390dh1nm07vbzw2vtf",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0nx23u0dh2nm07hpz1p86v",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0nx24i0dh3nm07o7d8h91o",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0nx2560dh4nm07o5i3qclc",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 182",
+   "reihe": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "angst": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "zeile": 182,
+   "kind": "Greta, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-alle-hoeren-jedes-aehm",
    "slug": "alle-hoeren-jedes-aehm",
    "titel": "Ich steh vorne, und alle hören jedes „Ähm“.",

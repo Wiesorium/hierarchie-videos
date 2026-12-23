@@ -904,10 +904,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie macht sich bei jedem Fehler eine Notiz in ihr Buch.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-bei-jedem-fehler-eine-notiz",
+     "titel": "Sie macht sich bei jedem Fehler eine Notiz in ihr Buch.",
+     "online": "2027-01-10 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Reaktion Mitschüler",
