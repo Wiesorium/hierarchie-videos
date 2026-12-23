@@ -1038,7 +1038,7 @@
   },
   {
    "angst": "Angst nach einer schlechten Erfahrung",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Mila, neun, 3. Klasse Volksschule; Mama Kerstin (blonder Dutt, türkiser Pulli), Papa Alex (kurze braune Haare, olivgrüner Pulli), kleiner Bruder Theo (5); Stoffhase; Klassenlehrerin Frau Moser (kurze blonde Haare, Brille, himbeerrote Strickjacke); Banknachbarin Pia (brauner Pferdeschwanz, gelbes Shirt, Taschentuch mit Sternen); Max aus der Klasse (braune Stachelhaare, grünes Shirt, hat in der Zweiten beim Theaterstück geweint, war ein Baum); Tim und Ben (haben gekichert); Mila: lange schwarze Haare, korallrotes Shirt, jeansblaue Hose. Die schlechte Erfahrung der Reihe: An einem Dienstag im Herbst hat Mila an der Tafel geweint, weil sie eine Rechnung nicht wusste (schlecht geschlafen, nicht gefrühstückt, Test am Vortag zurück). Orte: Klassenzimmer mit Tafel „Mathe“, Schultor am Morgen, Kinderzimmer am Abend mit Mondfenster und Bett, Küche. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -1104,10 +1104,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Ich will nicht, dass sie sich wieder Sorgen machen – also tu ich so, als wär alles gut.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-so-als-waer-alles-gut",
+     "titel": "Ich will nicht, dass sie sich wieder Sorgen machen – also tu ich so, als wär alles gut.",
+     "online": "2027-01-19 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-23"
     }
    ],
    "zeile": 3,

@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/wgONPgm798HcHxgDiKLF",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-so-als-waer-alles-gut",
+   "slug": "so-als-waer-alles-gut",
+   "titel": "Ich will nicht, dass sie sich wieder Sorgen machen – also tu ich so, als wär alles gut.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Ich will nicht, dass sie sich wieder Sorgen machen – also tu ich so, als wär alles gut.",
+   "thema": "Mila steckt ihre Angst in eine Schublade, die Mama und Papa nicht sehen sollen. Schrank: oben „Alles gut.“, darunter zugehalten „Bauchweh vor der Schule“ und daneben der Grund: „Mama und Papa schützen“. Das ist lieb, aber allein ist so eine Schublade schwer. Mama erzählt beim Zudecken etwas von sich („Ich hab mal in der Arbeit geweint. Es ist vorbeigegangen.“), dann öffnet Mila die Schublade. Kleiner Schritt für Eltern: nicht erschrecken, sondern „Danke, dass du’s mir sagst. Ich halt das aus.“ Jetzt tragen zwei an der Schublade. Kein Urteil über die Eltern.",
+   "cta": "eltern",
+   "cta_text": "Sag heute einmal: „Du darfst mir auch Blödes erzählen. Ich halt das aus.“ Folg mir für mehr solche Sätze.",
+   "hooks": {
+    "a": "„So, als wär alles gut.“"
+   },
+   "stimme": {
+    "flow_id": "wgONPgm798HcHxgDiKLF",
+    "hook_a": {
+     "session_id": "ktNW2aNfR1W35gXEfqYl",
+     "generation_id": "5IKfQyAKzXoamJB0HMgI"
+    },
+    "main": {
+     "session_id": "Y7GWG30JxxROgYpKjGVf",
+     "generation_id": "1EtPWcKaZzRKwrEGJbdY"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), dritte Reihe des Laufs, Videos 1–7 von 7, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 85.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-19 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/yyodIjlIor.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0p3x410e7onm07vzbadnl4",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0p3x5b0e7pnm07jr153xc4",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0p3x6a0e7qnm07lzu9877t",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0p3x7k0e7rnm07pw97x2e3",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 3",
+   "reihe": "Angst nach einer schlechten Erfahrung",
+   "angst": "Angst nach einer schlechten Erfahrung",
+   "zeile": 3,
+   "kind": "Mila, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/wgONPgm798HcHxgDiKLF",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-das-hoert-nie-auf",
    "slug": "das-hoert-nie-auf",
    "titel": "Das hört nie auf.",
