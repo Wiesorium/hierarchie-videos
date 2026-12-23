@@ -1,0 +1,53 @@
+{
+ "slug": "die-lehrerin-hilft-mir-sowieso-nicht",
+ "title": "Die Lehrerin hilft mir sowieso nicht.",
+ "cta": "kommentieren",
+ "hero": "mila0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die Lehrerin hilft mir sowieso nicht.“",
+   "card": [
+    "Damals: kein Wort.",
+    "*Diesmal auch?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Mila ist neun. „Die Lehrerin hilft mir sowieso nicht“, sagt sie zu Mama. Am Dienstag, als sie an der Tafel geweint hat, hat Frau Moser einfach weitergemacht. Was Frau Moser in dem Moment gedacht hat, weiß Mila bis heute nicht.",
+  "block1": "Aus einem Moment ist ein Sowieso geworden. Schau dir das als Schrank an. Ganz oben: Frau Moser hilft sowieso nicht. Darunter liegt nur ein einziger Moment: der Dienstag. Und in dem fehlt ein Stück. Was Frau Moser gesehen hat. Und was sie gedacht hat.",
+  "rehook1": "Weißt du noch, was ich am Anfang gesagt hab? Jetzt kommt, warum.",
+  "block2": "Mama Kerstin schreibt Frau Moser, und die beiden reden. Frau Moser sagt: „Ich hab’s gesehen. Ich wollte nicht, dass alle zu Mila schauen. Darum hab ich einfach weitergemacht.“ Sie wollte helfen, nur leise. Mila hat das nicht gemerkt.",
+  "rehook2": "Bleib bis zum letzten Punkt, der verändert am meisten.",
+  "block3": "Frau Moser und Mila machen ein Zeichen aus: eine kleine grüne Karte auf dem Tisch. Die heißt: Ich brauch kurz eine Pause. Dann darf Mila ohne Fragen rausgehen und Wasser trinken. Gebraucht hat sie die Karte noch nie. Aber sie liegt im Federpennal. Und das Sowieso ist weg.",
+  "closing": "Welches Zeichen könnte dein Kind mit der Lehrerin ausmachen?",
+  "cta": "Schreib mir in die Kommentare, welches Zeichen bei euch funktioniert."
+ },
+ "question": [
+  "Welches Zeichen könnte dein Kind",
+  "mit der Lehrerin ausmachen?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Welches Zeichen",
+   "funktioniert bei euch?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [],
+ "hits": []
+}

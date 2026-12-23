@@ -1,0 +1,53 @@
+{
+ "slug": "das-hoert-nie-auf",
+ "title": "Das hört nie auf.",
+ "cta": "kurs-bio",
+ "hero": "mila0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Das hört nie auf.“",
+   "card": [
+    "Ein Dienstag im Herbst.",
+    "*Für immer?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Mila ist neun. „Das hört nie auf“, sagt sie am Abend zu Mama. Dabei hat sie seit dem Dienstag an der Tafel kein einziges Mal mehr geweint. Trotzdem klebt das Nie auf ihr wie ein Etikett.",
+  "block1": "Ein Nie braucht viele Tage, aber Milas Nie steht auf einem einzigen. Schau dir das als Schrank an. Ganz oben das Etikett: Das hört nie auf. Darunter die Schultage seit dem Herbst. Einer davon ist der Dienstag. Alle anderen hat Milas Kopf leer gelassen, als hätte es sie nicht gegeben.",
+  "rehook1": "Rechnen wir mal kurz nach.",
+  "block2": "Mama Kerstin holt den Kalender. Seit dem Herbst waren es vierzig Schultage. Mila malt auf jeden einen kleinen Haken, wenn er okay war. Am Ende sind es neununddreißig Haken. Und ein Dienstag.",
+  "rehook2": "Das ist, was ich die Ein-Tag-Brille nenne.",
+  "block3": "Durch diese Brille sieht man nur einen Tag und hält ihn für alle. Mila hängt den Kalender neben ihr Bett. Ihr neues Etikett: „Einmal ist es passiert. Neununddreißigmal nicht.“ Das stimmt. Und wenn es wieder passiert, ist es ein Tag. Kein Nie.",
+  "closing": "Durch welche Ein-Tag-Brille schaut dein Kind gerade?",
+  "cta": "Wie du mit deinem Kind so ein Nie auseinandersortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Durch welche Ein-Tag-Brille",
+  "schaut dein Kind gerade?"
+ ],
+ "endcard": {
+  "title": "Zurück zur Entdeckerfreude",
+  "pill": "Minikurs für Eltern",
+  "lines": [
+   "Ein Nie wieder",
+   "auseinandersortieren"
+  ],
+  "button": "Link in meiner Bio"
+ },
+ "scenes": [],
+ "hits": []
+}

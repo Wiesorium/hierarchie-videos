@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-du-hast-die-aufgabe-falsch-gelesen",
+   "slug": "du-hast-die-aufgabe-falsch-gelesen",
+   "titel": "„Du hast die Aufgabe falsch gelesen? Echt?“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Du hast die Aufgabe falsch gelesen? Echt?“",
+   "thema": "Luca meint die Schublade „lesen“, Valentin hört den ganzen Schrank. Schrank: oben „der Mathetest“, darunter „lesen“ (das Wort „noch“ übersehen) und „rechnen“ (3 mal 12 = 36, richtig). Das „Echt?“ landet bei ihm ganz oben. Kleiner Schritt: die genaue Schublade laut sagen – „Gerechnet hab ich richtig. Nur das noch hab ich überlesen.“ Luca: „Mir passiert das immer bei insgesamt.“ Wer die genaue Schublade nennt, macht den Satz kleiner. Valentin legt einen Zettel „noch“ ins Federpennal.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Angabe“ als Nachricht.",
+   "hooks": {
+    "a": "„Du hast die Aufgabe falsch gelesen?“"
+   },
+   "stimme": {
+    "flow_id": "tGLasEDbt3dTwTfVHoI0",
+    "hook_a": {
+     "session_id": "pxPa4hT7pvOOnOmG3HRt",
+     "generation_id": "SLnrzoGFP9tR8EmAzQGo"
+    },
+    "main": {
+     "session_id": "4jreSzX6mBUZDHrwnhu7",
+     "generation_id": "F1DYb6s4JxMiNax1ShS1"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), zweite Reihe des Laufs, Videos 1–7 von 7, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.93
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-14 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/tAcKori1FN.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0olel10dxsnm07bvajmvkw",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0oleo00dxtnm070rxl7k76",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0olep60dxunm07psp9ncyz",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0oleqb0dxvnm07ov671gp3",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 185",
+   "reihe": "Angst, die Angabe falsch zu verstehen",
+   "angst": "Angst, die Angabe falsch zu verstehen",
+   "zeile": 185,
+   "kind": "Valentin, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-die-angabe-ist-doch-eindeutig",
    "slug": "die-angabe-ist-doch-eindeutig",
    "titel": "„Die Angabe ist doch eindeutig.“ – sagt sie, wenn ich nachfrag.",

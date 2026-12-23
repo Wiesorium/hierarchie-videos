@@ -1,0 +1,53 @@
+{
+ "slug": "vielleicht-passiert-das-heute-wieder",
+ "title": "Vielleicht passiert das heute wieder.",
+ "cta": "folgen",
+ "hero": "mila0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Vielleicht passiert das heute wieder.“",
+   "card": [
+    "Gleich läutet’s.",
+    "*Und wenn wieder?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Mila ist neun. Jeden Morgen vor dem Schultor denkt sie: Vielleicht passiert das heute wieder. Dabei ist seit Wochen nichts passiert. Was das ist, erzählt sie niemandem.",
+  "block1": "Die Angst wohnt in einem einzigen Vormittag und hat sich über die ganze Schule gelegt. An einem Dienstag im Herbst hat Mila an der Tafel geweint. Sie wusste eine Rechnung nicht, und plötzlich kamen die Tränen. Schau dir das als Schrank an. Ganz oben: Schule. Darunter viele Tage, und in einem davon liegt dieser Dienstag. Aber Milas Kopf hat das Etikett vom Dienstag auf den ganzen Schrank geklebt.",
+  "rehook1": "Mal ehrlich, machst du das auch?",
+  "block2": "Am Abend schreibt Mila mit Papa Alex auf, was an dem Dienstag anders war. Sie hatte schlecht geschlafen. Sie hatte nicht gefrühstückt. Und am Tag davor war ein Test zurückgekommen. Drei Schubladen, die nur an diesem einen Tag zusammen offen waren.",
+  "rehook2": "Wie genau, zeig ich dir am Ende.",
+  "block3": "Jetzt macht Mila jeden Morgen mit Papa einen Schubladen-Check. Gut geschlafen? Gefrühstückt? Jause dabei? Meistens sind alle Schubladen zu. Dann heißt heute einfach: ein normaler Tag. Und wenn doch eine offen ist, weiß sie wenigstens, welche.",
+  "closing": "Welcher eine Tag liegt bei deinem Kind über der ganzen Schule?",
+  "cta": "Folg mir, wenn dein Kind auch so einen Tag mit sich herumträgt."
+ },
+ "question": [
+  "Welcher eine Tag liegt bei deinem",
+  "Kind über der ganzen Schule?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn dein Kind auch so",
+   "einen Tag herumträgt"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [],
+ "hits": []
+}

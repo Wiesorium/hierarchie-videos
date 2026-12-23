@@ -1,0 +1,53 @@
+{
+ "slug": "die-anderen-werden-mich-wieder-auslachen",
+ "title": "Die anderen werden mich wieder auslachen.",
+ "cta": "nachricht",
+ "hero": "mila0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die anderen werden mich wieder auslachen.“",
+   "card": [
+    "Montag. Wieder Tafel.",
+    "*Wieder Kichern?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Mila ist neun. „Die anderen werden mich wieder auslachen“, sagt sie, als sie wieder an die Tafel soll. Am Dienstag damals haben alle gelacht, so erinnert sie es. Aber stimmt das wirklich?",
+  "block1": "In Milas Erinnerung hat die ganze Klasse gelacht, in Wirklichkeit waren es zwei. Schau dir das als Schrank an. Ganz oben: Alle haben gelacht. Darunter, wenn man genau hinschaut: Tim und Ben haben gekichert. Pia hat ihr ein Taschentuch gegeben. Und zweiundzwanzig Kinder haben einfach weitergerechnet.",
+  "rehook1": "Diesen Schritt überspringen fast alle.",
+  "block2": "Mila sortiert mit Papa Alex die Klasse auf ein Blatt. Wer hat gelacht? Wer hat geholfen? Wer hat gar nichts gemerkt? In der ersten Spalte stehen zwei Namen. In der letzten fast alle. Zwei sind nicht alle.",
+  "rehook2": "Ich nenne das die Zwei-sind-nicht-alle-Regel.",
+  "block3": "Bevor Mila jetzt an die Tafel geht, sagt sie sich: Zwei sind nicht alle. Am Montag rechnet sie vor. Ben kichert kurz, Pia nickt ihr zu. Mila schaut zu Pia und rechnet weiter. Und wenn jemand immer wieder lacht, sagt sie es Frau Moser. Das ist kein Petzen, das ist Hilfe holen.",
+  "closing": "Wer hat bei deinem Kind wirklich gelacht, und wer hat geholfen?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Angst“ als Nachricht."
+ },
+ "question": [
+  "Wer hat bei deinem Kind wirklich",
+  "gelacht, und wer hat geholfen?"
+ ],
+ "endcard": {
+  "title": "Schreib mir „Angst“",
+  "pill": "für Eltern",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [],
+ "hits": []
+}

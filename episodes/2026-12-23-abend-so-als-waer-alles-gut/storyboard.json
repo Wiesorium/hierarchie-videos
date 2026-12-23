@@ -1,0 +1,53 @@
+{
+ "slug": "so-als-waer-alles-gut",
+ "title": "Ich will nicht, dass sie sich wieder Sorgen machen – also tu ich so, als wär alles gut.",
+ "cta": "eltern",
+ "hero": "mila0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„So, als wär alles gut.“",
+   "card": [
+    "Mila lächelt beim Essen.",
+    "*Innen nicht.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Mila ist neun. „Ich will nicht, dass sie sich wieder Sorgen machen“, flüstert sie ihrem Stoffhasen zu. Also lächelt sie beim Abendessen, auch wenn der Bauch zwickt. Seit dem Dienstag an der Tafel trägt sie das allein.",
+  "block1": "Mila steckt ihre Angst in eine Schublade, die Mama und Papa nicht sehen sollen. Schau dir das als Schrank an. Oben steht: Alles gut. Darunter eine Schublade, die Mila zuhält: Bauchweh vor der Schule. Sie hält sie zu, weil sie ihre Eltern schützen will. Das ist lieb. Aber allein ist so eine Schublade schwer.",
+  "rehook1": "Darüber redet kaum jemand.",
+  "block2": "Eines Abends erzählt Mama Kerstin beim Zudecken etwas von sich: „Ich hab mal in der Arbeit geweint. Vor allen. Und weißt du was? Es ist vorbeigegangen.“ Mila schaut sie lange an. Dann sagt sie leise: „Ich hab jeden Morgen Bauchweh.“",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Mama erschrickt nicht. Sie sagt nur: „Danke, dass du’s mir sagst. Ich halt das aus.“ Jetzt tragen zwei an der Schublade. Und Mila muss beim Abendessen nicht mehr lächeln, wenn ihr nicht danach ist.",
+  "closing": "Was müsste dein Kind hören, um dir das Schwere zu erzählen?",
+  "cta": "Sag heute einmal: „Du darfst mir auch Blödes erzählen. Ich halt das aus.“ Folg mir für mehr solche Sätze."
+ },
+ "question": [
+  "Was müsste dein Kind hören, um",
+  "dir das Schwere zu erzählen?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "„Du darfst mir auch Blödes",
+   "erzählen. Ich halt das aus.“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [],
+ "hits": []
+}

@@ -999,10 +999,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "„Du hast die Aufgabe falsch gelesen? Echt?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-du-hast-die-aufgabe-falsch-gelesen",
+     "titel": "„Du hast die Aufgabe falsch gelesen? Echt?“",
+     "online": "2027-01-14 12:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Zukunftslabel",

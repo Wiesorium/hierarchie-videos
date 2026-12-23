@@ -1,0 +1,53 @@
+{
+ "slug": "so-was-nie-passiert-nur-mir",
+ "title": "Den anderen ist so was nie passiert – nur mir.",
+ "cta": "teaser",
+ "hero": "mila0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„So was nie passiert – nur mir.“",
+   "card": [
+    "Max: immer cool.",
+    "*Mila: der Dienstag.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Mila ist neun. „Den anderen ist so was nie passiert, nur mir“, denkt sie, wenn sie Max sieht. Max lacht immer, Max ist immer cool. Dabei kennt Mila von Max nur den heutigen Tag.",
+  "block1": "Mila vergleicht ihren schlimmsten Tag mit Max’ normalem Heute. Schau dir das als zwei Schränke an. Bei Mila liegt der Dienstag an der Tafel ganz oben, der Tag, an dem sie geweint hat. Bei Max sieht sie nur die oberste Schublade: lacht, ist cool. Was darunter liegt, hat Max nie erzählt.",
+  "rehook1": "Und dann ist Folgendes passiert:",
+  "block2": "In der Werkstunde sitzt Mila neben Max. Leise erzählt sie ihm vom Dienstag. Max hört zu und sagt: „Ich hab in der Zweiten beim Theaterstück geweint. Vor allen Eltern. Ich war ein Baum.“ Mila muss lachen, und Max lacht mit.",
+  "rehook2": "Und jetzt wird’s spannend.",
+  "block3": "Max hat auch so einen Tag. Er liegt nur nicht mehr ganz oben, sondern weiter unten, bei den Geschichten, über die man lachen kann. Das ist der Unterschied: nicht, ob so was passiert. Sondern wo es heute im Schrank liegt. Milas Dienstag darf auch irgendwann nach unten rutschen.",
+  "closing": "Wem könnte dein Kind von seinem schlimmsten Tag erzählen?",
+  "cta": "Im nächsten Teil: Was wissen die anderen eigentlich noch vom Dienstag? Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Wem könnte dein Kind von seinem",
+  "schlimmsten Tag erzählen?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Was wissen die anderen",
+   "noch vom Dienstag?"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [],
+ "hits": []
+}
