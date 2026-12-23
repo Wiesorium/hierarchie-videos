@@ -8,10 +8,12 @@
   "gap": 0.12,
   "cardSize": 86,
   "close": {
-   "scale": 1.9,
+   "scale": 1.7,
    "hold": 1.3,
    "dur": 1.0,
-   "x": 300,
+   "fx": 400,
+   "fy": 1150,
+   "x": 540,
    "y": 1200
   }
  },
@@ -48,6 +50,642 @@
   ],
   "button": "Folgen"
  },
- "scenes": [],
- "hits": []
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "Eines Abends erzählt"
+    },
+    {
+     "id": "teller1",
+     "type": "prop",
+     "kind": "plate",
+     "x": 430,
+     "y": 1348,
+     "w": 110,
+     "h": 26,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B96A",
+     "in": "always",
+     "out": "Eines Abends erzählt"
+    },
+    {
+     "id": "teller2",
+     "type": "prop",
+     "kind": "plate",
+     "x": 660,
+     "y": 1348,
+     "w": 110,
+     "h": 26,
+     "z": 3.6,
+     "food": true,
+     "foodColor": "#E8B96A",
+     "in": "always",
+     "out": "Eines Abends erzählt"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F08A6B",
+     "pants": "#5B7DB1",
+     "id": "mila0",
+     "type": "figure",
+     "x": 330,
+     "look": "right",
+     "mood": "smile",
+     "hop": "nicht danach ist",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Also lächelt sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Seit dem Dienstag",
+       "mood": "sad"
+      },
+      {
+       "at": "Mila steckt ihre",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber allein ist",
+       "mood": "sad"
+      },
+      {
+       "at": "Eines Abends erzählt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Es ist vorbeigegangen",
+       "mood": "open"
+      },
+      {
+       "at": "Dann sagt sie",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama erschrickt nicht",
+       "mood": "open"
+      },
+      {
+       "at": "Jetzt tragen zwei",
+       "mood": "happy"
+      },
+      {
+       "at": "nicht danach ist",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Eines Abends erzählt",
+       "x": 300,
+       "dur": 0.8
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Jetzt tragen zwei",
+       "kind": "hug",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Ich will nicht",
+       "end:Sorgen machen"
+      ],
+      [
+       "Ich hab jeden",
+       "end:Morgen Bauchweh"
+      ]
+     ]
+    },
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#3FB5B0",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 760,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ich hab mal",
+       "mood": "smile"
+      },
+      {
+       "at": "Dann sagt sie",
+       "mood": "open"
+      },
+      {
+       "at": "Danke dass dus",
+       "mood": "smile"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Eines Abends erzählt",
+       "x": 860,
+       "dur": 0.9
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Jetzt tragen zwei",
+       "kind": "hug",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Ich hab mal",
+       "end:ist vorbeigegangen"
+      ],
+      [
+       "Danke dass dus",
+       "end:halt das aus"
+      ]
+     ]
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "rain",
+     "x": 210,
+     "y": 1040,
+     "size": 74,
+     "in": "always",
+     "out": "Mila steckt ihre",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i6",
+     "type": "icon",
+     "kind": "heart",
+     "x": 330,
+     "y": 1290,
+     "size": 46,
+     "in": "always",
+     "out": "Mila steckt ihre",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "mila0",
+     "text": "Ich will nicht, dass sie sich *wieder* Sorgen machen.",
+     "x": 470,
+     "y": 975,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Also lächelt sie"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Mila, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mila ist neun",
+     "out": "flüstert sie ihrem"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "geflüstert, *zum Stoffhasen*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "flüstert sie ihrem",
+     "out": "Also lächelt sie"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "außen: *Lächeln*. innen: *Bauchweh*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Also lächelt sie",
+     "out": "Seit dem Dienstag"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "seit dem Dienstag: *allein damit*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Seit dem Dienstag",
+     "out": "Mila steckt ihre"
+    }
+   ]
+  },
+  {
+   "at": "Mila steckt ihre",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "bauch",
+       "schutz"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Alles gut.",
+       "color": "baby",
+       "size": 44,
+       "in": "Oben steht Alles",
+       "states": [
+        {
+         "at": "Oben steht Alles",
+         "state": "glow"
+        },
+        {
+         "at": "Darunter eine Schublade",
+         "state": "normal"
+        },
+        {
+         "at": "nicht danach ist",
+         "state": "gold"
+        }
+       ]
+      },
+      "bauch": {
+       "label": "Bauchweh vor der Schule",
+       "color": "kids",
+       "size": 28,
+       "in": "Darunter eine Schublade",
+       "states": [
+        {
+         "at": "Darunter eine Schublade",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Aber allein ist",
+         "state": "shake"
+        },
+        {
+         "at": "Dann sagt sie",
+         "state": "open"
+        },
+        {
+         "at": "Jetzt tragen zwei",
+         "state": "gold"
+        }
+       ]
+      },
+      "schutz": {
+       "label": "Mama und Papa schützen",
+       "color": "idea",
+       "size": 26,
+       "in": "Sie hält sie",
+       "states": [
+        {
+         "at": "Sie hält sie",
+         "state": "glow"
+        },
+        {
+         "at": "Das ist lieb",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "eine Schublade, *die keiner sehen soll*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Mila steckt ihre",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Oben steht Alles"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "oben: *„Alles gut.“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Oben steht Alles",
+     "out": "Darunter eine Schublade"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "zugehalten: *Bauchweh vor der Schule*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter eine Schublade",
+     "out": "Sie hält sie"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Sie will *ihre Eltern schützen*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie hält sie",
+     "out": "Das ist lieb"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Das ist *lieb*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das ist lieb",
+     "out": "Aber allein ist"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Aber allein ist sie *schwer*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber allein ist",
+     "out": "Darüber redet"
+    }
+   ]
+  },
+  {
+   "at": "Darüber redet",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Darüber redet *kaum jemand*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Darüber redet",
+     "out": "Eines Abends erzählt"
+    }
+   ]
+  },
+  {
+   "at": "Eines Abends erzählt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p20",
+     "type": "prop",
+     "kind": "bed",
+     "x": 600,
+     "w": 380,
+     "h": 150,
+     "color": "#B8A6D9",
+     "in": "Eines Abends erzählt",
+     "out": "end"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "beim Zudecken: *Mama erzählt von sich*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Eines Abends erzählt",
+     "out": "Ich hab mal"
+    },
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Ich hab mal in der Arbeit *geweint*. Vor allen.",
+     "x": 770,
+     "y": 890,
+     "maxW": 300,
+     "size": 36,
+     "in": "Ich hab mal",
+     "out": "Und weißt du"
+    },
+    {
+     "id": "b23",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Und weißt du was? Es ist *vorbeigegangen*.",
+     "x": 770,
+     "y": 890,
+     "maxW": 300,
+     "size": 36,
+     "in": "Und weißt du",
+     "out": "Mila schaut sie"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "Mila schaut *lange*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mila schaut sie",
+     "out": "Ich hab jeden"
+    },
+    {
+     "id": "b25",
+     "type": "bubble",
+     "from": "mila0",
+     "text": "Ich hab jeden Morgen *Bauchweh*.",
+     "x": 440,
+     "y": 990,
+     "maxW": 280,
+     "size": 38,
+     "in": "Ich hab jeden",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "So. Jetzt der *wichtige* Teil.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Mama erschrickt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Mama erschrickt nicht",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Mama *erschrickt nicht*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama erschrickt nicht",
+     "out": "Danke dass dus"
+    },
+    {
+     "id": "b28",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Danke, dass du’s mir sagst. Ich *halt* *das* *aus*.",
+     "x": 770,
+     "y": 890,
+     "maxW": 300,
+     "size": 36,
+     "in": "Danke dass dus",
+     "out": "Jetzt tragen zwei"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "Jetzt tragen *zwei* an der Schublade.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Jetzt tragen zwei",
+     "out": "Und Mila muss"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "lächeln: *nur, wenn ihr danach ist*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und Mila muss",
+     "out": "end"
+    },
+    {
+     "id": "i31",
+     "type": "icon",
+     "kind": "heart",
+     "x": 580,
+     "y": 1080,
+     "size": 56,
+     "in": "Jetzt tragen zwei+0.3",
+     "out": "end",
+     "beat": true,
+     "bpm": 70
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Also lächelt sie",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Mila steckt ihre",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Oben steht Alles",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Darunter eine Schublade",
+   "x": 310,
+   "y": 680
+  },
+  {
+   "at": "Es ist vorbeigegangen",
+   "x": 770,
+   "y": 890
+  },
+  {
+   "at": "Ich hab jeden",
+   "x": 440,
+   "y": 990
+  },
+  {
+   "at": "Danke dass dus",
+   "x": 770,
+   "y": 890
+  },
+  {
+   "at": "Jetzt tragen zwei",
+   "x": 540,
+   "y": 940
+  }
+ ]
 }

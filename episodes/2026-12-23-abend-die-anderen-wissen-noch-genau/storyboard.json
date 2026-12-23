@@ -48,6 +48,722 @@
   ],
   "button": "Teilen"
  },
- "scenes": [],
- "hits": []
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "Für Mila liegt"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F08A6B",
+     "pants": "#5B7DB1",
+     "id": "mila0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "hop": "ganz nach oben",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Sie meint den",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei hat seitdem",
+       "mood": "neutral"
+      },
+      {
+       "at": "Für Mila liegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "open"
+      },
+      {
+       "at": "Ah wo du",
+       "mood": "wow"
+      },
+      {
+       "at": "Sie erinnert sich ans",
+       "mood": "smile"
+      },
+      {
+       "at": "Jetzt hat Mila",
+       "mood": "happy"
+      },
+      {
+       "at": "ganz nach oben",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Und die darf",
+       "kind": "hug",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "@-2.0",
+       "@-0.15"
+      ],
+      [
+       "Die anderen wissen",
+       "end:was war"
+      ],
+      [
+       "Pia weißt du",
+       "end:an der Tafel#2"
+      ]
+     ]
+    },
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#3FB5B0",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Für Mila liegt",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Sie meint den",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "mila0",
+     "text": "Die anderen wissen noch *genau*, was war.",
+     "x": 450,
+     "y": 975,
+     "maxW": 320,
+     "size": 36,
+     "in": "always",
+     "out": "Sie meint den"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Mila, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mila ist neun",
+     "out": "sagt sie zu"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "zu *Mama*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "sagt sie zu",
+     "out": "Sie meint den"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "gemeint: *der Dienstag an der Tafel*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sie meint den",
+     "out": "Dabei hat seitdem"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "seitdem: *kein Wort* darüber",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat seitdem",
+     "out": "Für Mila liegt"
+    }
+   ]
+  },
+  {
+   "at": "Für Mila liegt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank_m",
+     "type": "cabinet",
+     "x": 280,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "m1"
+      ],
+      [
+       "m2",
+       "m3"
+      ],
+      [
+       "m4"
+      ]
+     ],
+     "drawers": {
+      "m1": {
+       "label": "der Dienstag",
+       "color": "kids",
+       "size": 32,
+       "in": "In Milas Schrank",
+       "states": [
+        {
+         "at": "In Milas Schrank",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Bei Mila heißt",
+         "state": "glow"
+        }
+       ],
+       "sub": "peinlich"
+      },
+      "m2": {
+       "label": "Ferien",
+       "color": "baby",
+       "size": 28,
+       "in": "In Milas Schrank+0.3"
+      },
+      "m3": {
+       "label": "Fußball",
+       "color": "baby",
+       "size": 28,
+       "in": "In Milas Schrank+0.45"
+      },
+      "m4": {
+       "label": "Kätzchen",
+       "color": "baby",
+       "size": 28,
+       "in": "In Milas Schrank+0.6"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "Und die darf",
+     "wobble": 0
+    },
+    {
+     "id": "schrank_m2",
+     "type": "cabinet",
+     "x": 280,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "n1"
+      ],
+      [
+       "n2",
+       "n3"
+      ],
+      [
+       "n4"
+      ]
+     ],
+     "drawers": {
+      "n1": {
+       "label": "Pia hat mir geholfen",
+       "color": "idea",
+       "size": 28,
+       "states": [
+        {
+         "at": "Und die darf",
+         "state": "gold"
+        }
+       ]
+      },
+      "n2": {
+       "label": "Ferien",
+       "color": "baby",
+       "size": 28
+      },
+      "n3": {
+       "label": "Fußball",
+       "color": "baby",
+       "size": 28
+      },
+      "n4": {
+       "label": "der Dienstag",
+       "color": "baby",
+       "size": 26,
+       "sub": "peinlich"
+      }
+     },
+     "in": "Und die darf",
+     "keep": true,
+     "out": "end",
+     "wobble": 0,
+     "enter": "none"
+    },
+    {
+     "id": "schrank_p",
+     "type": "cabinet",
+     "x": 800,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "p1"
+      ],
+      [
+       "p2",
+       "p3"
+      ],
+      [
+       "p4"
+      ]
+     ],
+     "drawers": {
+      "p1": {
+       "label": "Ferien",
+       "color": "baby",
+       "size": 30,
+       "in": "Im Schrank von"
+      },
+      "p2": {
+       "label": "Kätzchen",
+       "color": "baby",
+       "size": 28,
+       "in": "das neue Kätzchen"
+      },
+      "p3": {
+       "label": "Fußballspiel",
+       "color": "baby",
+       "size": 26,
+       "in": "das Fußballspiel"
+      },
+      "p4": {
+       "label": "der Dienstag",
+       "color": "baby",
+       "size": 26,
+       "in": "Der Dienstag liegt",
+       "states": [
+        {
+         "at": "Der Dienstag liegt",
+         "state": "dim"
+        },
+        {
+         "at": "Ah wo du",
+         "state": "glow"
+        },
+        {
+         "at": "Bei Pia heißt",
+         "state": "gold"
+        }
+       ],
+       "sub": "Taschentuch"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Mila: Dienstag *oben*. Die anderen: *unten*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Für Mila liegt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *zwei Schränke* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "In Milas Schrank"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Mila oben: *der Dienstag*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In Milas Schrank",
+     "out": "Im Schrank von"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Pia oben: *Ferien, Kätzchen, Fußball*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Im Schrank von",
+     "out": "Der Dienstag liegt"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "der Dienstag bei Pia: *ganz unten*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Der Dienstag liegt",
+     "out": "Und das hat"
+    }
+   ]
+  },
+  {
+   "at": "Und das hat",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st15",
+     "type": "stamp",
+     "text": "überrascht",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Und das hat",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p16",
+     "type": "prop",
+     "kind": "tree",
+     "x": 980,
+     "w": 220,
+     "h": 440,
+     "in": "In der Pause",
+     "out": "Ganz kurz noch"
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F2CF6B",
+     "pants": "#6B6F8A",
+     "id": "pia0",
+     "type": "figure",
+     "x": 640,
+     "look": "left",
+     "mood": "smile",
+     "in": "In der Pause",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Pia überlegt lange",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ah wo du",
+       "mood": "smile"
+      },
+      {
+       "at": "Und die darf",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Pia überlegt lange",
+       "kind": "think",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Ah wo du",
+       "end:gegeben hab"
+      ]
+     ]
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "in der Pause",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der Pause",
+     "out": "Pia weißt du"
+    },
+    {
+     "id": "b18",
+     "type": "bubble",
+     "from": "mila0",
+     "text": "Pia, weißt du noch, der *Dienstag* an der Tafel?",
+     "x": 440,
+     "y": 975,
+     "maxW": 320,
+     "size": 34,
+     "in": "Pia weißt du",
+     "out": "Pia überlegt lange"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Pia *überlegt lange*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Pia überlegt lange",
+     "out": "Ah wo du"
+    },
+    {
+     "id": "b20",
+     "type": "bubble",
+     "from": "pia0",
+     "text": "Ah, wo du traurig warst? Ich weiß nur noch: mein *Taschentuch* mit den *Sternen*.",
+     "x": 660,
+     "y": 930,
+     "maxW": 340,
+     "size": 32,
+     "in": "Ah wo du",
+     "out": "Pia erinnert sich nicht"
+    },
+    {
+     "id": "i21",
+     "type": "icon",
+     "kind": "star",
+     "x": 860,
+     "y": 1080,
+     "size": 40,
+     "in": "mit den Sternen",
+     "out": "Pia erinnert sich nicht"
+    },
+    {
+     "id": "i22",
+     "type": "icon",
+     "kind": "star",
+     "x": 900,
+     "y": 1140,
+     "size": 30,
+     "in": "mit den Sternen+0.2",
+     "out": "Pia erinnert sich nicht"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "nicht ans *Weinen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Pia erinnert sich nicht",
+     "out": "Sie erinnert sich ans"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "ans *Helfen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sie erinnert sich ans",
+     "out": "Ganz kurz noch"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "Ganz kurz noch das, dann kommt *das Beste*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ganz kurz noch",
+     "out": "Jeder speichert denselben"
+    }
+   ]
+  },
+  {
+   "at": "Jeder speichert denselben",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "derselbe Tag, *andere Schublade*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Jeder speichert denselben",
+     "out": "Bei Mila heißt"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "bei Mila: *peinlich*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Mila heißt",
+     "out": "Bei Pia heißt"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "bei Pia: *Taschentuch*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Pia heißt",
+     "out": "Jetzt hat Mila"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "neu: *„Pia hat mir geholfen.“*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Jetzt hat Mila",
+     "out": "Und die darf"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Die darf *ganz nach oben*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und die darf",
+     "out": "end"
+    },
+    {
+     "id": "i31",
+     "type": "icon",
+     "kind": "heart",
+     "x": 470,
+     "y": 1060,
+     "size": 50,
+     "in": "Und die darf+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hat seitdem",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Für Mila liegt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "In Milas Schrank",
+   "x": 280,
+   "y": 568
+  },
+  {
+   "at": "Der Dienstag liegt",
+   "x": 800,
+   "y": 792
+  },
+  {
+   "at": "Ah wo du",
+   "x": 660,
+   "y": 930
+  },
+  {
+   "at": "Sie erinnert sich ans",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Jetzt hat Mila",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Und die darf",
+   "x": 280,
+   "y": 568
+  }
+ ]
 }

@@ -48,6 +48,718 @@
   ],
   "button": "Nachricht"
  },
- "scenes": [],
- "hits": []
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Mathe",
+      "Rechnen bis 1000"
+     ],
+     "size": 40
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F08A6B",
+     "pants": "#5B7DB1",
+     "id": "mila0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "scared",
+     "hop": "Hilfe holen",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Am Dienstag damals",
+       "mood": "sad"
+      },
+      {
+       "at": "Aber stimmt das",
+       "mood": "open"
+      },
+      {
+       "at": "In Milas Erinnerung",
+       "mood": "neutral"
+      },
+      {
+       "at": "Pia hat ihr",
+       "mood": "smile"
+      },
+      {
+       "at": "Mila sortiert mit",
+       "mood": "neutral"
+      },
+      {
+       "at": "Zwei sind nicht alle",
+       "mood": "smile"
+      },
+      {
+       "at": "Bevor Mila jetzt",
+       "mood": "worried"
+      },
+      {
+       "at": "Mila schaut zu",
+       "mood": "smile"
+      },
+      {
+       "at": "Das ist kein",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Am Montag rechnet",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Am Montag rechnet",
+       "Ben kichert kurz"
+      ]
+     ]
+    },
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "blond",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#C2416B",
+     "pants": "#5B5F7A",
+     "id": "moser0",
+     "type": "figure",
+     "x": 930,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Mila sortiert mit"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "In Milas Erinnerung",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Am Dienstag damals",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b4",
+     "type": "thought",
+     "from": "mila0",
+     "text": "Die anderen werden mich *wieder* auslachen.",
+     "x": 450,
+     "y": 975,
+     "maxW": 320,
+     "size": 36,
+     "in": "always",
+     "out": "Am Dienstag damals"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Mila, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mila ist neun",
+     "out": "sagt sie als"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "gleich: *wieder an die Tafel*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "sagt sie als",
+     "out": "Am Dienstag damals"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "damals: *„alle haben gelacht“*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Am Dienstag damals",
+     "out": "Aber stimmt das"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Stimmt das *wirklich*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Aber stimmt das",
+     "out": "In Milas Erinnerung"
+    }
+   ]
+  },
+  {
+   "at": "In Milas Erinnerung",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "lach",
+       "hilf",
+       "rechn"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Alle haben gelacht.",
+       "color": "kids",
+       "size": 40,
+       "in": "Ganz oben Alle",
+       "states": [
+        {
+         "at": "Ganz oben Alle",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Zwei sind nicht alle",
+         "state": "cross"
+        }
+       ]
+      },
+      "lach": {
+       "label": "Tim und Ben",
+       "color": "kids",
+       "size": 28,
+       "in": "Tim und Ben",
+       "states": [
+        {
+         "at": "In der ersten",
+         "state": "glow"
+        }
+       ],
+       "sub": "gekichert"
+      },
+      "hilf": {
+       "label": "Pia",
+       "color": "idea",
+       "size": 30,
+       "in": "Pia hat ihr",
+       "states": [
+        {
+         "at": "Pia hat ihr",
+         "state": "gold"
+        },
+        {
+         "at": "Mila schaut zu",
+         "state": "glow"
+        }
+       ],
+       "sub": "Taschentuch"
+      },
+      "rechn": {
+       "label": "22 Kinder",
+       "color": "baby",
+       "size": 28,
+       "in": "Kinder haben einfach",
+       "states": [
+        {
+         "at": "In der letzten",
+         "state": "glow"
+        },
+        {
+         "at": "Zwei sind nicht alle",
+         "state": "gold"
+        }
+       ],
+       "sub": "weitergerechnet"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Erinnerung: *alle*. Wirklichkeit: *zwei*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "In Milas Erinnerung",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben Alle"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "oben: *„Alle haben gelacht.“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben Alle",
+     "out": "Darunter wenn man"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "genau hingeschaut:",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter wenn man",
+     "out": "Tim und Ben"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Tim und Ben: *gekichert*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Tim und Ben",
+     "out": "Pia hat ihr"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Pia: *Taschentuch*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Pia hat ihr",
+     "out": "Kinder haben einfach"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "22 Kinder: *weitergerechnet*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Kinder haben einfach",
+     "out": "Diesen Schritt"
+    }
+   ]
+  },
+  {
+   "at": "Diesen Schritt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Diesen Schritt überspringen *fast alle*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Diesen Schritt",
+     "out": "Mila sortiert mit"
+    }
+   ]
+  },
+  {
+   "at": "Mila sortiert mit",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p17",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Mila sortiert mit",
+     "out": "Bevor Mila jetzt"
+    },
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "Bevor Mila jetzt",
+     "in": "Mila sortiert mit"
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#8A9A5B",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "in": "Mila sortiert mit",
+     "out": "Bevor Mila jetzt",
+     "talk": [
+      [
+       "Wer hat gelacht",
+       "end:nichts gemerkt"
+      ]
+     ]
+    },
+    {
+     "id": "card19",
+     "type": "card",
+     "x": 620,
+     "y": 1130,
+     "lines": [
+      "gelacht: Tim, Ben",
+      "geholfen: Pia",
+      "nichts gemerkt: *fast alle*"
+     ],
+     "size": 30,
+     "in": "Wer hat gelacht",
+     "out": "Bevor Mila jetzt"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "mit Papa: *die Klasse auf ein Blatt*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mila sortiert mit",
+     "out": "Wer hat gelacht"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "Wer hat *gelacht*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Wer hat gelacht",
+     "out": "Wer hat geholfen"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Wer hat *geholfen*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Wer hat geholfen",
+     "out": "Wer hat gar"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Wer hat *nichts gemerkt*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Wer hat gar",
+     "out": "In der ersten"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "erste Spalte: *zwei Namen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der ersten",
+     "out": "In der letzten"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "letzte Spalte: *fast alle*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der letzten",
+     "out": "Zwei sind nicht alle"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "Zwei sind *nicht alle*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Zwei sind nicht alle",
+     "out": "Ich nenne das"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st27",
+     "type": "stamp",
+     "text": "Zwei sind nicht alle",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 48,
+     "in": "Ich nenne das",
+     "out": "Bevor Mila jetzt",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "at": "Bevor Mila jetzt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "desk",
+     "x": 680,
+     "w": 360,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Bevor Mila jetzt",
+     "out": "end"
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F2CF6B",
+     "pants": "#6B6F8A",
+     "id": "pia0",
+     "type": "figure",
+     "x": 600,
+     "look": "left",
+     "mood": "smile",
+     "in": "Bevor Mila jetzt",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mila schaut zu",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Pia nickt ihr",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#E59866",
+     "pants": "#5E6A8A",
+     "id": "ben0",
+     "type": "figure",
+     "x": 760,
+     "look": "left",
+     "mood": "smile",
+     "in": "Bevor Mila jetzt",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ben kichert kurz",
+       "mood": "laugh"
+      },
+      {
+       "at": "Mila schaut zu",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "blond",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#C2416B",
+     "pants": "#5B5F7A",
+     "id": "moser1",
+     "type": "figure",
+     "x": 950,
+     "look": "left",
+     "mood": "smile",
+     "in": "Bevor Mila jetzt",
+     "out": "end"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "vor der Tafel: *„Zwei sind nicht alle.“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bevor Mila jetzt",
+     "out": "Am Montag rechnet"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Montag: *sie rechnet vor*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Montag rechnet",
+     "out": "Ben kichert kurz"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "Ben kichert. *Pia nickt.*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ben kichert kurz",
+     "out": "Mila schaut zu"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "Sie schaut zu Pia *und rechnet weiter*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Mila schaut zu",
+     "out": "Und wenn jemand"
+    },
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "immer wieder? Dann: *Frau Moser*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und wenn jemand",
+     "out": "Das ist kein"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "kein Petzen: *Hilfe holen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das ist kein",
+     "out": "end"
+    },
+    {
+     "id": "i35",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "Hilfe holen+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Aber stimmt das",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "In Milas Erinnerung",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben Alle",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Tim und Ben",
+   "x": 233,
+   "y": 680
+  },
+  {
+   "at": "Zwei sind nicht alle",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ich nenne das",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Mila schaut zu",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Hilfe holen",
+   "x": 540,
+   "y": 940
+  }
+ ]
 }

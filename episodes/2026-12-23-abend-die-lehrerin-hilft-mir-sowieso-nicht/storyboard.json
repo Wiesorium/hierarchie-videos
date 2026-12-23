@@ -48,6 +48,684 @@
   ],
   "button": "Kommentieren"
  },
- "scenes": [],
- "hits": []
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "Aus einem Moment"
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "Frau Moser und"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F08A6B",
+     "pants": "#5B7DB1",
+     "id": "mila0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "hop": "Sowieso ist weg",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Am Dienstag als",
+       "mood": "worried"
+      },
+      {
+       "at": "Was Frau Moser",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aus einem Moment",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und in dem",
+       "mood": "open"
+      },
+      {
+       "at": "Mama Kerstin schreibt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Sie wollte helfen",
+       "mood": "wow"
+      },
+      {
+       "at": "Frau Moser und",
+       "mood": "smile"
+      },
+      {
+       "at": "Sowieso ist weg",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "@-2.3",
+       "@-0.15"
+      ],
+      [
+       "Die Lehrerin hilft",
+       "end:sowieso nicht"
+      ]
+     ]
+    },
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#3FB5B0",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Frau Moser und",
+     "moods": [
+      {
+       "at": "Am Dienstag als",
+       "mood": "worried"
+      },
+      {
+       "at": "Sie wollte helfen",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Mama Kerstin schreibt",
+       "x": 960,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Aus einem Moment",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Am Dienstag als",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "mila0",
+     "text": "Die Lehrerin hilft mir *sowieso* nicht.",
+     "x": 450,
+     "y": 975,
+     "maxW": 320,
+     "size": 36,
+     "in": "always",
+     "out": "Am Dienstag als"
+    },
+    {
+     "id": "i6",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1010,
+     "size": 80,
+     "in": "Was Frau Moser",
+     "out": "Aus einem Moment"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Mila, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mila ist neun",
+     "out": "sagt sie zu"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "zu *Mama*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "sagt sie zu",
+     "out": "Am Dienstag als"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "am Dienstag: *Frau Moser macht weiter*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Am Dienstag als",
+     "out": "Was Frau Moser"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Was hat sie *gedacht*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was Frau Moser",
+     "out": "Aus einem Moment"
+    }
+   ]
+  },
+  {
+   "at": "Aus einem Moment",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "moment"
+      ],
+      [
+       "gesehen",
+       "gedacht"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Frau Moser hilft sowieso nicht.",
+       "color": "kids",
+       "size": 32,
+       "in": "Ganz oben Frau",
+       "states": [
+        {
+         "at": "Ganz oben Frau",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Sie wollte helfen",
+         "state": "normal"
+        },
+        {
+         "at": "Sowieso ist weg",
+         "state": "cross"
+        }
+       ]
+      },
+      "moment": {
+       "label": "ein Moment: der Dienstag",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter liegt nur",
+       "states": [
+        {
+         "at": "Sie wollte helfen",
+         "state": "gold"
+        }
+       ]
+      },
+      "gesehen": {
+       "label": "Ich hab’s gesehen.",
+       "color": "idea",
+       "size": 28,
+       "in": "Was Frau Moser gesehen",
+       "states": [
+        {
+         "at": "Was Frau Moser gesehen",
+         "state": "empty"
+        },
+        {
+         "at": "Ich habs gesehen",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "gesehen?"
+      },
+      "gedacht": {
+       "label": "Nicht alle sollen schauen.",
+       "color": "idea",
+       "size": 26,
+       "in": "Und was sie",
+       "states": [
+        {
+         "at": "Und was sie",
+         "state": "empty"
+        },
+        {
+         "at": "Ich wollte nicht",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "gedacht?"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "aus *einem* Moment: ein *Sowieso*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aus einem Moment",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben Frau"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "oben: *„hilft sowieso nicht“*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben Frau",
+     "out": "Darunter liegt nur"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "darunter: *nur ein Moment*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter liegt nur",
+     "out": "Und in dem"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "und da *fehlt ein Stück*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und in dem",
+     "out": "Weißt du noch"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Weißt du noch, *der Anfang*?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Weißt du noch",
+     "out": "Jetzt kommt warum"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Jetzt kommt, *warum*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Jetzt kommt warum",
+     "out": "Mama Kerstin schreibt"
+    }
+   ]
+  },
+  {
+   "at": "Mama Kerstin schreibt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p18",
+     "type": "prop",
+     "kind": "phone",
+     "x": 900,
+     "y": 1230,
+     "w": 60,
+     "h": 110,
+     "z": 3.7,
+     "in": "Mama Kerstin schreibt",
+     "out": "Frau Moser sagt"
+    },
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "blond",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#C2416B",
+     "pants": "#5B5F7A",
+     "id": "moser0",
+     "type": "figure",
+     "x": 650,
+     "look": "left",
+     "mood": "smile",
+     "in": "Frau Moser sagt",
+     "out": "Bleib bis zum",
+     "talk": [
+      [
+       "Ich habs gesehen",
+       "end:einfach weitergemacht"
+      ]
+     ]
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Mama schreibt *Frau Moser*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama Kerstin schreibt",
+     "out": "Frau Moser sagt"
+    },
+    {
+     "id": "b20",
+     "type": "bubble",
+     "from": "moser0",
+     "text": "Ich hab’s *gesehen*.",
+     "x": 600,
+     "y": 900,
+     "maxW": 280,
+     "size": 40,
+     "in": "Ich habs gesehen",
+     "out": "Ich wollte nicht"
+    },
+    {
+     "id": "b21",
+     "type": "bubble",
+     "from": "moser0",
+     "text": "Ich wollte nicht, dass *alle* zu Mila schauen.",
+     "x": 600,
+     "y": 900,
+     "maxW": 320,
+     "size": 34,
+     "in": "Ich wollte nicht",
+     "out": "Darum hab ich"
+    },
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "moser0",
+     "text": "Darum hab ich einfach *weitergemacht*.",
+     "x": 600,
+     "y": 900,
+     "maxW": 300,
+     "size": 36,
+     "in": "Darum hab ich",
+     "out": "Sie wollte helfen"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Sie wollte helfen, *nur leise*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sie wollte helfen",
+     "out": "Mila hat das"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "Mila hat’s *nicht gemerkt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mila hat das",
+     "out": "Bleib bis zum"
+    }
+   ]
+  },
+  {
+   "at": "Bleib bis zum",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "Bleib bis zum letzten Punkt, der verändert *am meisten*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Bleib bis zum",
+     "out": "Frau Moser und"
+    }
+   ]
+  },
+  {
+   "at": "Frau Moser und",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "in": "Frau Moser und"
+    },
+    {
+     "id": "p27",
+     "type": "prop",
+     "kind": "book",
+     "x": 400,
+     "y": 1338,
+     "w": 90,
+     "h": 56,
+     "color": "#7FBF7F",
+     "z": 3.7,
+     "in": "eine kleine grüne",
+     "out": "end"
+    },
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "blond",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#C2416B",
+     "pants": "#5B5F7A",
+     "id": "moser1",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Frau Moser und",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Sowieso ist weg",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "eine kleine grüne",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "ein Zeichen: *die grüne Karte*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Frau Moser und",
+     "out": "Die heißt Ich"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "„Ich brauch kurz *eine Pause*.“",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die heißt Ich",
+     "out": "Dann darf Mila"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "rausgehen, *Wasser trinken*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Dann darf Mila",
+     "out": "Gebraucht hat sie"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "gebraucht: *noch nie*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Gebraucht hat sie",
+     "out": "Aber sie liegt"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "Sie liegt *im Federpennal*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Aber sie liegt",
+     "out": "Und das Sowieso"
+    },
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "Das *Sowieso* ist weg.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und das Sowieso",
+     "out": "end"
+    },
+    {
+     "id": "i34",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "Sowieso ist weg+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Was Frau Moser",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Aus einem Moment",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben Frau",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Und in dem",
+   "x": 540,
+   "y": 792
+  },
+  {
+   "at": "Ich habs gesehen",
+   "x": 600,
+   "y": 900
+  },
+  {
+   "at": "Sie wollte helfen",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "eine kleine grüne",
+   "x": 400,
+   "y": 1338
+  },
+  {
+   "at": "Sowieso ist weg",
+   "x": 540,
+   "y": 940
+  }
+ ]
 }

@@ -48,6 +48,690 @@
   ],
   "button": "Folgen"
  },
- "scenes": [],
- "hits": []
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "tree",
+     "x": 980,
+     "w": 230,
+     "h": 440,
+     "in": "always",
+     "out": "In der Werkstunde"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F08A6B",
+     "pants": "#5B7DB1",
+     "id": "mila0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "hop": "nach unten rutschen",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Max lacht immer",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei kennt Mila",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mila vergleicht ihren",
+       "mood": "neutral"
+      },
+      {
+       "at": "In der Werkstunde",
+       "mood": "neutral"
+      },
+      {
+       "at": "Max hört zu",
+       "mood": "open"
+      },
+      {
+       "at": "Mila muss lachen",
+       "mood": "laugh"
+      },
+      {
+       "at": "Max hat auch",
+       "mood": "smile"
+      },
+      {
+       "at": "nach unten rutschen",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "In der Werkstunde",
+       "x": 330,
+       "dur": 0.8
+      }
+     ],
+     "talk": [
+      [
+       "Leise erzählt sie",
+       "end:vom Dienstag"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#6FBF73",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 760,
+     "look": "left",
+     "mood": "laugh",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei kennt Mila",
+       "mood": "grin"
+      },
+      {
+       "at": "Max hört zu",
+       "mood": "smile"
+      },
+      {
+       "at": "Vor allen Eltern",
+       "mood": "grin"
+      },
+      {
+       "at": "Mila muss lachen",
+       "mood": "laugh"
+      },
+      {
+       "at": "Max hat auch",
+       "mood": "smile"
+      }
+     ],
+     "moves": [
+      {
+       "at": "In der Werkstunde",
+       "x": 640,
+       "dur": 0.9
+      }
+     ],
+     "gestures": [
+      {
+       "at": "@-2.0",
+       "kind": "cheer",
+       "dur": 1.6
+      },
+      {
+       "at": "Max lacht immer",
+       "kind": "cheer",
+       "dur": 1.4
+      },
+      {
+       "at": "Ich war ein",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Ich hab in",
+       "end:ein Baum"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Mila vergleicht ihren",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Max lacht immer",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b4",
+     "type": "thought",
+     "from": "mila0",
+     "text": "Den anderen ist so was *nie* passiert, nur *mir*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 330,
+     "size": 34,
+     "in": "always",
+     "out": "Max lacht immer"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Mila, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mila ist neun",
+     "out": "denkt sie wenn"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "wenn sie *Max* sieht",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "denkt sie wenn",
+     "out": "Max lacht immer"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Max: *lacht immer, ist cool*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Max lacht immer",
+     "out": "Dabei kennt Mila"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Sie kennt nur *Max’ Heute*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei kennt Mila",
+     "out": "Mila vergleicht ihren"
+    }
+   ]
+  },
+  {
+   "at": "Mila vergleicht ihren",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank_m",
+     "type": "cabinet",
+     "x": 280,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "m_oben"
+      ],
+      [
+       "m_unten"
+      ]
+     ],
+     "drawers": {
+      "m_oben": {
+       "label": "der Dienstag",
+       "color": "kids",
+       "size": 34,
+       "in": "Bei Mila liegt",
+       "states": [
+        {
+         "at": "Bei Mila liegt",
+         "state": "heavy+red"
+        }
+       ],
+       "sub": "an der Tafel"
+      },
+      "m_unten": {
+       "label": "heute",
+       "color": "baby",
+       "size": 30,
+       "in": "Bei Mila liegt+0.3"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "Milas Dienstag darf",
+     "wobble": 0
+    },
+    {
+     "id": "schrank_m2",
+     "type": "cabinet",
+     "x": 280,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "n_oben"
+      ],
+      [
+       "n_unten"
+      ]
+     ],
+     "drawers": {
+      "n_oben": {
+       "label": "heute",
+       "color": "baby",
+       "size": 34,
+       "states": [
+        {
+         "at": "nach unten rutschen",
+         "state": "gold"
+        }
+       ]
+      },
+      "n_unten": {
+       "label": "der Dienstag",
+       "color": "idea",
+       "size": 30,
+       "states": [
+        {
+         "at": "nach unten rutschen",
+         "state": "gold"
+        }
+       ],
+       "sub": "darf nach unten"
+      }
+     },
+     "in": "Milas Dienstag darf",
+     "keep": true,
+     "out": "end",
+     "wobble": 0,
+     "enter": "none"
+    },
+    {
+     "id": "schrank_x",
+     "type": "cabinet",
+     "x": 800,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "x_oben"
+      ],
+      [
+       "x_unten"
+      ]
+     ],
+     "drawers": {
+      "x_oben": {
+       "label": "lacht, ist cool",
+       "color": "baby",
+       "size": 32,
+       "in": "Bei Max sieht",
+       "states": [
+        {
+         "at": "Bei Max sieht",
+         "state": "glow"
+        },
+        {
+         "at": "Was darunter liegt",
+         "state": "normal"
+        }
+       ]
+      },
+      "x_unten": {
+       "label": "Theaterstück",
+       "color": "idea",
+       "size": 30,
+       "in": "Was darunter liegt",
+       "states": [
+        {
+         "at": "Was darunter liegt",
+         "state": "empty"
+        },
+        {
+         "at": "Ich war ein",
+         "state": "glow"
+        },
+        {
+         "at": "Max hat auch",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "?",
+       "sub": "war ein Baum"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tm_name",
+     "type": "tag",
+     "text": "Mila",
+     "x": 280,
+     "y": 800,
+     "color": "plum",
+     "in": "Bei Mila liegt",
+     "out": "end"
+    },
+    {
+     "id": "tx_name",
+     "type": "tag",
+     "text": "Max",
+     "x": 800,
+     "y": 800,
+     "color": "plum",
+     "in": "Bei Max sieht",
+     "out": "end"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "ihr *schlimmster Tag* gegen Max’ *Heute*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Mila vergleicht ihren",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Schau dir das als *zwei Schränke* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Bei Mila liegt"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Mila oben: *der Dienstag*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Mila liegt",
+     "out": "Bei Max sieht"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Max oben: *lacht, ist cool*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Max sieht",
+     "out": "Was darunter liegt"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "darunter: *nie erzählt*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Was darunter liegt",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes* passiert:",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "In der Werkstunde"
+    }
+   ]
+  },
+  {
+   "at": "In der Werkstunde",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "werktisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 490,
+     "w": 480,
+     "h": 110,
+     "color": "#C9A27A",
+     "z": 3.5,
+     "in": "In der Werkstunde",
+     "out": "end"
+    },
+    {
+     "id": "i16",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 470,
+     "y": 1320,
+     "size": 50,
+     "in": "In der Werkstunde",
+     "out": "end",
+     "z": 3.7
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Werkstunde: *Mila neben Max*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der Werkstunde",
+     "out": "Leise erzählt sie"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "leise: *vom Dienstag*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Leise erzählt sie",
+     "out": "Max hört zu"
+    },
+    {
+     "id": "b19",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Ich hab in der Zweiten beim *Theaterstück* geweint.",
+     "x": 720,
+     "y": 930,
+     "maxW": 320,
+     "size": 34,
+     "in": "Max hört zu",
+     "out": "Vor allen Eltern"
+    },
+    {
+     "id": "b20",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Vor allen *Eltern*. Ich war ein *Baum*.",
+     "x": 720,
+     "y": 930,
+     "maxW": 300,
+     "size": 38,
+     "in": "Vor allen Eltern",
+     "out": "Mila muss lachen"
+    },
+    {
+     "id": "p21",
+     "type": "prop",
+     "kind": "tree",
+     "x": 920,
+     "w": 150,
+     "h": 300,
+     "in": "Ich war ein",
+     "out": "Und jetzt"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Mila lacht, *Max lacht mit*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mila muss lachen",
+     "out": "Und jetzt"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st23",
+     "type": "stamp",
+     "text": "spannend",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Und jetzt",
+     "out": "Max hat auch"
+    }
+   ]
+  },
+  {
+   "at": "Max hat auch",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "Max hat *auch so einen Tag*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Max hat auch",
+     "out": "Er liegt nur"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "nur: *weiter unten*, bei den Lach-Geschichten",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Er liegt nur",
+     "out": "Das ist der"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "nicht *ob* so was passiert",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Das ist der",
+     "out": "Sondern wo es"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "sondern *wo es heute liegt*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sondern wo es",
+     "out": "Milas Dienstag darf"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "Milas Dienstag darf *nach unten rutschen*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Milas Dienstag darf",
+     "out": "end"
+    },
+    {
+     "id": "i29",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1040,
+     "size": 46,
+     "in": "nach unten rutschen+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei kennt Mila",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Schau dir das",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Bei Mila liegt",
+   "x": 280,
+   "y": 568
+  },
+  {
+   "at": "Was darunter liegt",
+   "x": 800,
+   "y": 680
+  },
+  {
+   "at": "Ich war ein",
+   "x": 720,
+   "y": 930
+  },
+  {
+   "at": "Mila muss lachen",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Sondern wo es",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "nach unten rutschen",
+   "x": 280,
+   "y": 568
+  }
+ ]
 }

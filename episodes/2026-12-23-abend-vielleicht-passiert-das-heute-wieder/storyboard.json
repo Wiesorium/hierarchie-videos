@@ -48,6 +48,806 @@
   ],
   "button": "Folgen"
  },
- "scenes": [],
- "hits": []
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "door",
+     "x": 820,
+     "w": 240,
+     "h": 400,
+     "color": "#E58E8E",
+     "text": [
+      "Schule"
+     ],
+     "size": 34,
+     "in": "always",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "p2",
+     "type": "prop",
+     "kind": "tree",
+     "x": 1010,
+     "w": 200,
+     "h": 420,
+     "in": "always",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F08A6B",
+     "pants": "#5B7DB1",
+     "id": "mila0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "scared",
+     "hop": "weiß sie wenigstens",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mila ist neun",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei ist seit",
+       "mood": "neutral"
+      },
+      {
+       "at": "Was das ist",
+       "mood": "worried"
+      },
+      {
+       "at": "Die Angst wohnt",
+       "mood": "neutral"
+      },
+      {
+       "at": "An einem Dienstag",
+       "mood": "sad"
+      },
+      {
+       "at": "Schau dir das",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber Milas Kopf",
+       "mood": "worried"
+      },
+      {
+       "at": "Am Abend schreibt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Drei Schubladen die",
+       "mood": "open"
+      },
+      {
+       "at": "Jetzt macht Mila",
+       "mood": "smile"
+      },
+      {
+       "at": "Meistens sind alle",
+       "mood": "happy"
+      },
+      {
+       "at": "weiß sie wenigstens",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Am Abend schreibt",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "Gut geschlafen",
+       "kind": "point",
+       "dur": 1.0
+      },
+      {
+       "at": "Gefrühstückt Jause",
+       "kind": "point",
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Schau dir das",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Dabei ist seit",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "mila0",
+     "text": "Vielleicht passiert *das* heute wieder.",
+     "x": 450,
+     "y": 975,
+     "maxW": 320,
+     "size": 36,
+     "in": "always",
+     "out": "Dabei ist seit"
+    },
+    {
+     "id": "i6",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1010,
+     "size": 80,
+     "in": "Was das ist",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Mila, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mila ist neun",
+     "out": "Jeden Morgen vor"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "jeden Morgen, *vor dem Schultor*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Jeden Morgen vor",
+     "out": "Dabei ist seit"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "seit Wochen: *nichts passiert*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei ist seit",
+     "out": "Was das ist"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Was ist *das*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was das ist",
+     "out": "Die Angst wohnt"
+    }
+   ]
+  },
+  {
+   "at": "Die Angst wohnt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "p11",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Mathe",
+      "347 + 285 = ?"
+     ],
+     "size": 40,
+     "out": "Schau dir das"
+    },
+    {
+     "id": "i12",
+     "type": "icon",
+     "kind": "rain",
+     "x": 300,
+     "y": 1020,
+     "size": 56,
+     "in": "An einem Dienstag",
+     "out": "Schau dir das",
+     "color": "#9EC5E8"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "t1",
+       "t2",
+       "di",
+       "t4",
+       "t5"
+      ],
+      [
+       "schlaf",
+       "fruehst",
+       "test"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Schule",
+       "color": "idea",
+       "size": 44,
+       "in": "Ganz oben Schule",
+       "states": [
+        {
+         "at": "Aber Milas Kopf",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Dann heißt heute",
+         "state": "normal"
+        },
+        {
+         "at": "weiß sie wenigstens",
+         "state": "gold"
+        }
+       ]
+      },
+      "t1": {
+       "label": "ein Tag",
+       "color": "baby",
+       "size": 26,
+       "in": "Darunter viele Tage",
+       "states": [
+        {
+         "at": "Aber Milas Kopf",
+         "state": "red"
+        },
+        {
+         "at": "Dann heißt heute",
+         "state": "check"
+        }
+       ]
+      },
+      "t2": {
+       "label": "ein Tag",
+       "color": "baby",
+       "size": 26,
+       "in": "Darunter viele Tage+0.15",
+       "states": [
+        {
+         "at": "Aber Milas Kopf",
+         "state": "red"
+        },
+        {
+         "at": "Dann heißt heute+0.2",
+         "state": "check"
+        }
+       ]
+      },
+      "di": {
+       "label": "der Dienstag",
+       "color": "kids",
+       "size": 24,
+       "in": "in einem davon",
+       "states": [
+        {
+         "at": "in einem davon",
+         "state": "glow"
+        },
+        {
+         "at": "Aber Milas Kopf",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Am Abend schreibt",
+         "state": "open"
+        },
+        {
+         "at": "weiß sie wenigstens",
+         "state": "gold"
+        }
+       ]
+      },
+      "t4": {
+       "label": "ein Tag",
+       "color": "baby",
+       "size": 26,
+       "in": "Darunter viele Tage+0.3",
+       "states": [
+        {
+         "at": "Aber Milas Kopf",
+         "state": "red"
+        },
+        {
+         "at": "Dann heißt heute+0.4",
+         "state": "check"
+        }
+       ]
+      },
+      "t5": {
+       "label": "ein Tag",
+       "color": "baby",
+       "size": 26,
+       "in": "Darunter viele Tage+0.45",
+       "states": [
+        {
+         "at": "Aber Milas Kopf",
+         "state": "red"
+        },
+        {
+         "at": "Dann heißt heute+0.6",
+         "state": "check"
+        }
+       ]
+      },
+      "schlaf": {
+       "label": "schlecht geschlafen",
+       "color": "kids",
+       "size": 26,
+       "in": "Sie hatte schlecht",
+       "states": [
+        {
+         "at": "Gut geschlafen",
+         "state": "check"
+        },
+        {
+         "at": "Meistens sind alle",
+         "state": "gold"
+        }
+       ]
+      },
+      "fruehst": {
+       "label": "nicht gefrühstückt",
+       "color": "kids",
+       "size": 26,
+       "in": "Sie hatte nicht",
+       "states": [
+        {
+         "at": "Gefrühstückt Jause",
+         "state": "check"
+        },
+        {
+         "at": "Meistens sind alle",
+         "state": "gold"
+        }
+       ]
+      },
+      "test": {
+       "label": "Test zurück",
+       "color": "kids",
+       "size": 26,
+       "in": "Und am Tag",
+       "states": [
+        {
+         "at": "Meistens sind alle",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "in *einem einzigen* Vormittag",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Die Angst wohnt",
+     "out": "An einem Dienstag"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Dienstag im Herbst: *Tränen an der Tafel*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "An einem Dienstag",
+     "out": "Sie wusste eine"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "eine Rechnung: *nicht gewusst*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie wusste eine",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben Schule"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "oben: *Schule*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben Schule",
+     "out": "Darunter viele Tage"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "darunter: *viele Tage*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter viele Tage",
+     "out": "Aber Milas Kopf"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Das Etikett vom Dienstag *klebt überall*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber Milas Kopf",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Mal ehrlich, *machst du das auch*?",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "Am Abend schreibt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend schreibt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p21",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend schreibt",
+     "out": "Jetzt macht Mila"
+    },
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "in": "Am Abend schreibt"
+    },
+    {
+     "id": "p23",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 330,
+     "y": 1335,
+     "w": 170,
+     "h": 60,
+     "text": [
+      "Dienstag"
+     ],
+     "size": 24,
+     "z": 3.6,
+     "in": "Am Abend schreibt",
+     "out": "end"
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#8A9A5B",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 870,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Abend schreibt",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Meistens sind alle",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Gut geschlafen",
+       "end:Jause dabei"
+      ]
+     ]
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "abends, mit Papa: *Was war anders?*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend schreibt",
+     "out": "Sie hatte schlecht"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "1. *schlecht geschlafen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie hatte schlecht",
+     "out": "Sie hatte nicht"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "2. *nicht gefrühstückt*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie hatte nicht",
+     "out": "Und am Tag"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "3. *Test zurückbekommen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und am Tag",
+     "out": "Drei Schubladen die"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "drei Schubladen, *nur an dem Tag* offen",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Drei Schubladen die",
+     "out": "Wie genau zeig"
+    }
+   ]
+  },
+  {
+   "at": "Wie genau zeig",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "Wie genau, zeig ich dir *am Ende*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Wie genau zeig",
+     "out": "Jetzt macht Mila"
+    }
+   ]
+  },
+  {
+   "at": "Jetzt macht Mila",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "jeden Morgen: *der Schubladen-Check*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Jetzt macht Mila",
+     "out": "Gut geschlafen"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "Gut geschlafen?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Gut geschlafen",
+     "out": "Gefrühstückt Jause"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "Gefrühstückt?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Gefrühstückt Jause",
+     "out": "Jause dabei"
+    },
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "Jause dabei?",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Jause dabei",
+     "out": "Meistens sind alle"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "meistens: *alle Schubladen zu*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Meistens sind alle",
+     "out": "Dann heißt heute"
+    },
+    {
+     "id": "t35",
+     "type": "tag",
+     "text": "heute: *ein normaler Tag*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Dann heißt heute",
+     "out": "Und wenn doch"
+    },
+    {
+     "id": "t36",
+     "type": "tag",
+     "text": "sonst weiß sie: *welche*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und wenn doch",
+     "out": "end"
+    },
+    {
+     "id": "i37",
+     "type": "icon",
+     "kind": "check",
+     "x": 470,
+     "y": 1040,
+     "size": 44,
+     "in": "Gut geschlafen+0.4",
+     "out": "Dann heißt heute"
+    },
+    {
+     "id": "i38",
+     "type": "icon",
+     "kind": "check",
+     "x": 540,
+     "y": 1040,
+     "size": 44,
+     "in": "Gefrühstückt Jause+0.4",
+     "out": "Dann heißt heute"
+    },
+    {
+     "id": "i39",
+     "type": "icon",
+     "kind": "check",
+     "x": 610,
+     "y": 1040,
+     "size": 44,
+     "in": "Jause dabei+0.4",
+     "out": "Dann heißt heute"
+    },
+    {
+     "id": "i40",
+     "type": "icon",
+     "kind": "star",
+     "x": 300,
+     "y": 1040,
+     "size": 46,
+     "in": "weiß sie wenigstens+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei ist seit",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Die Angst wohnt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben Schule",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Aber Milas Kopf",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Drei Schubladen die",
+   "x": 540,
+   "y": 792
+  },
+  {
+   "at": "Meistens sind alle",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Dann heißt heute",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "weiß sie wenigstens",
+   "x": 540,
+   "y": 940
+  }
+ ]
 }
