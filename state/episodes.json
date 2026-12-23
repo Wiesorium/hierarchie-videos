@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-max-versteht-sofort-was-gemeint-ist",
+   "slug": "max-versteht-sofort-was-gemeint-ist",
+   "titel": "Max versteht sofort, was gemeint ist.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max versteht sofort, was gemeint ist.",
+   "thema": "Valentin vergleicht sein Unten (dreimal lesen) mit Max’ Oben (versteht sofort). Zwei Schränke: unter Max’ „sofort“ liegen Schubladen, die keiner sieht: „Bild malen“ (Kinder als Strichmännchen, jedes mit vier Euro) und „pro“ (kennt er vom Fußball: zehn Euro pro Spieler). Kleiner Schritt: Valentin malt mit Papa die Kinder als Kreise und schreibt vier Euro daneben. Ehrlich: Sofort versteht er es noch nicht, aber Max ist nicht schlauer – Max malt zuerst.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil merkt Valentin nach dem Test: Alle haben was anderes gemacht. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max versteht sofort, was gemeint ist.“"
+   },
+   "stimme": {
+    "flow_id": "tGLasEDbt3dTwTfVHoI0",
+    "hook_a": {
+     "session_id": "33RMQIAecofZGtoveMpT",
+     "generation_id": "0gfW7IqfluRnsIlP4FuK"
+    },
+    "main": {
+     "session_id": "BbQ93pL8zM4KZk7TBDmQ",
+     "generation_id": "BEvx3NChdWMhP9z7Tb9o"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), zweite Reihe des Laufs, Videos 1–7 von 7, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 85.53
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-08 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/8Fvv9u9fKL.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0ogj5k0duunm07tq8jdc7g",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0ogj680duvnm070kd2504q",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0ogj6t0duwnm07ph08x1c0",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0ogj7k0duxnm07bxhhtjbp",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 185",
+   "reihe": "Angst, die Angabe falsch zu verstehen",
+   "angst": "Angst, die Angabe falsch zu verstehen",
+   "zeile": 185,
+   "kind": "Valentin, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-ich-les-die-angabe-dreimal",
    "slug": "ich-les-die-angabe-dreimal",
    "titel": "Was wollen die eigentlich von mir? Ich les die Angabe dreimal.",
