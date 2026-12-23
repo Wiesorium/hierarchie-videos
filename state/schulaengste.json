@@ -989,10 +989,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "„Die Angabe ist doch eindeutig.“ – sagt sie, wenn ich nachfrag.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-die-angabe-ist-doch-eindeutig",
+     "titel": "„Die Angabe ist doch eindeutig.“ – sagt sie, wenn ich nachfrag.",
+     "online": "2027-01-12 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Reaktion Mitschüler",

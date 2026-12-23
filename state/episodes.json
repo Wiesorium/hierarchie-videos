@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-die-angabe-ist-doch-eindeutig",
+   "slug": "die-angabe-ist-doch-eindeutig",
+   "titel": "„Die Angabe ist doch eindeutig.“ – sagt sie, wenn ich nachfrag.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "„Die Angabe ist doch eindeutig.“ – sagt sie, wenn ich nachfrag.",
+   "thema": "Für Frau Pichler ist die Angabe eindeutig, weil sie von oben draufschaut: Sie hat die Aufgabe geschrieben und kennt das Ziel. Valentin steht unten zwischen den Zahlen, und seine Frage „Ich versteh das nicht“ ist eine Frage an den ganzen Schrank. Mit Papa wird daraus eine Frage an eine Schublade: „Heißt vier Euro pro Kind, jedes Kind zahlt vier Euro? Oder alle zusammen?“ Label (Nr. 40): Es gibt zwei Arten von Fragen – auf die große kann die Lehrerin nur „Ist doch klar“ sagen, auf die kleine kann sie antworten. Kein Urteil über die Lehrerin.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir in die Kommentare, welche Frage dein Kind dann stellt.",
+   "hooks": {
+    "a": "„Die Angabe ist doch eindeutig.“"
+   },
+   "stimme": {
+    "flow_id": "tGLasEDbt3dTwTfVHoI0",
+    "hook_a": {
+     "session_id": "IMtLnJWUaoErgbk1tJnD",
+     "generation_id": "Z8yaMvuV0rsOS4omVWmb"
+    },
+    "main": {
+     "session_id": "6Sgodg3foysM93BOd4nN",
+     "generation_id": "P58ylikNa1srObgsMhGI"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), zweite Reihe des Laufs, Videos 1–7 von 7, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 90.17
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-12 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/sxhWLgYdGH.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0ogr6o0dv0nm07ggrxiqzz",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0ogrcg0dv1nm07u6yf5o3y",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0ogrfb0dv3nm07frg26kq3",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0ogrig0dv4nm07zks52nlm",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 185",
+   "reihe": "Angst, die Angabe falsch zu verstehen",
+   "angst": "Angst, die Angabe falsch zu verstehen",
+   "zeile": 185,
+   "kind": "Valentin, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-alle-haben-was-anderes-gemacht",
    "slug": "alle-haben-was-anderes-gemacht",
    "titel": "Nachher merk ich: Alle haben was anderes gemacht als ich.",
