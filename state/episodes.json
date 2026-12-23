@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/XL5grP96deDIjOFdlDjy",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-morgen-wenn-ich-falsch-antworte-hoert-es-die-ganze-klasse",
+   "slug": "wenn-ich-falsch-antworte-hoert-es-die-ganze-klasse",
+   "titel": "Wenn ich falsch antworte, hört es die ganze Klasse.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Wenn ich falsch antworte, hört es die ganze Klasse.",
+   "thema": "Moritz lässt die Hand unten, weil es „die ganze Klasse“ hört – dabei weiß er selbst nicht mehr, was Sophie letzte Woche Falsches gesagt hat. Knoten: oben „die ganze Klasse“, darunter Samir (zeichnet), Sophie (schaut raus), Max (wartet), zwanzig andere. Keiner weiß Sophies Antwort mehr. Kleiner Schritt: beim Drankommen zu Samir schauen. „Europa?“ – falsch, Australien. Samir nickt und zeichnet weiter. Das war’s.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind lieber schweigt, als falsch zu antworten.",
+   "hooks": {
+    "a": "„Wenn ich falsch antworte …“"
+   },
+   "stimme": {
+    "flow_id": "XL5grP96deDIjOFdlDjy",
+    "hook_a": {
+     "session_id": "kJ907TIB0QT8Xd5uxTkO",
+     "generation_id": "BWUg9u3cd14hT7D87tly"
+    },
+    "main": {
+     "session_id": "0xe6JJubeYNRoCk7hdh6",
+     "generation_id": "QZDtT5TYd9HedItcnSFz"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 23.12.2026 (automatisch, 4:44 Wiener Zeit), Videos 1–4 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 80.13
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2026-12-30 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/0VXULEZ592.mp4",
+    "antwort": [
+     {
+      "postId": "cmxzm19sq0h2ood07t75y9cp3",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxzm19t30h2pod07pwxt9rel",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxzm19tc0h2qod07qporbqm2",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxzm19tt0h2rod07dn8ivbfy",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 6",
+   "reihe": "Angst, aufgerufen zu werden",
+   "angst": "Angst, aufgerufen zu werden",
+   "zeile": 6,
+   "kind": "Moritz, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/XL5grP96deDIjOFdlDjy",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-morgen-max-zeigt-auf-und-weiss-es-sofort",
    "slug": "max-zeigt-auf-und-weiss-es-sofort",
    "titel": "Max zeigt auf und weiß es sofort – ich bräuchte ewig.",

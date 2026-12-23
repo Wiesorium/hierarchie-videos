@@ -809,10 +809,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Wenn ich falsch antworte, hört es die ganze Klasse.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-morgen-wenn-ich-falsch-antworte-hoert-es-die-ganze-klasse",
+     "titel": "Wenn ich falsch antworte, hört es die ganze Klasse.",
+     "online": "2026-12-30 12:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
