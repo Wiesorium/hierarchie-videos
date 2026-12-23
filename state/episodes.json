@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/wgONPgm798HcHxgDiKLF",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-das-hoert-nie-auf",
+   "slug": "das-hoert-nie-auf",
+   "titel": "Das hört nie auf.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Das hört nie auf.",
+   "thema": "Ein Nie braucht viele Tage, aber Milas Nie steht auf einem einzigen. Schrank: oben das Etikett „Das hört nie auf.“, darunter die Schultage seit dem Herbst; einer ist der Dienstag, alle anderen hat der Kopf leer gelassen. Mit Mama am Kalender: vierzig Schultage, neununddreißig Haken und ein Dienstag. Label (Nr. 35): die Ein-Tag-Brille – man sieht einen Tag und hält ihn für alle. Neues, ehrliches Etikett: „Einmal ist es passiert. Neununddreißigmal nicht.“ Und wenn es wieder passiert, ist es ein Tag, kein Nie.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein Nie auseinandersortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Das hört nie auf.“"
+   },
+   "stimme": {
+    "flow_id": "wgONPgm798HcHxgDiKLF",
+    "hook_a": {
+     "session_id": "UdAMxHnFNhJjALMODPzw",
+     "generation_id": "vRyvqMzbH8gc6zE4dnYo"
+    },
+    "main": {
+     "session_id": "D5lgToMMSN7wQ3J2xE02",
+     "generation_id": "FebYdX8KfzwCKzTF91MZ"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), dritte Reihe des Laufs, Videos 1–7 von 7, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 82.17
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-17 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/msnkobpdW7.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0p3tiu0e7enm07jdhlhm9e",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0p3tje0e7fnm07v2m4065b",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0p3tjw0e7gnm07n2m34896",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0p3tkw0e7hnm076w0ryvlj",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 3",
+   "reihe": "Angst nach einer schlechten Erfahrung",
+   "angst": "Angst nach einer schlechten Erfahrung",
+   "zeile": 3,
+   "kind": "Mila, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/wgONPgm798HcHxgDiKLF",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-die-anderen-werden-mich-wieder-auslachen",
    "slug": "die-anderen-werden-mich-wieder-auslachen",
    "titel": "Die anderen werden mich wieder auslachen.",
