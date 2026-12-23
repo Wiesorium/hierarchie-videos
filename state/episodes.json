@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/RnzsmdZK7LO7W5FZ7VVh",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-wieder-ein-minus-fuer-die-mitarbeit",
+   "slug": "wieder-ein-minus-fuer-die-mitarbeit",
+   "titel": "Sie kriegen’s eh mit, wenn ich wieder ein Minus für die Mitarbeit hab.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Sie kriegen's eh mit, wenn ich wieder ein Minus für die Mitarbeit hab.",
+   "thema": "Die Schul-App meldet jedes Minus; Papa Georg hat noch nie geschimpft, trotzdem wartet Moritz beim Abendessen aufs Piepen. Das Minus misst nicht, was Moritz weiß, sondern wie oft er sich traut: Knoten oben „Mitarbeit“, darunter „Hausübung / immer da“, „Aufzeigen“ (Minus), „Zuhören / immer“, unter „Aufzeigen“ die „Angst, aufgerufen zu werden“. Papa fragt nicht „Schon wieder?“, sondern „Wie fühlt sich das an, wenn du aufzeigen sollst?“ – „Wie wenn alle warten.“ Papa schreibt Frau Fischer: „Er übt das Aufzeigen, einmal pro Stunde.“",
+   "cta": "eltern",
+   "cta_text": "Probier’s beim nächsten Minus: Frag nicht „Schon wieder?“, sondern „Wie fühlt sich das an?“ Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Wieder ein Minus für die Mitarbeit.“"
+   },
+   "stimme": {
+    "flow_id": "RnzsmdZK7LO7W5FZ7VVh",
+    "hook_a": {
+     "session_id": "EjbAp4CFyly1Eh6UAAhk",
+     "generation_id": "QX5GtUAk5r8xGiwLL36H"
+    },
+    "main": {
+     "session_id": "sbrZSwbtGDkF20Y3Ng7f",
+     "generation_id": "xOSGDxIKOutuvy9WG6ay"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf 23.12.2026 (automatisch, 19:44 Wiener Zeit), Videos 5–7 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 96.67
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-07 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/jwpTB0XS5J.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0iblaz09kunm07fwlmjbf2",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0iblbh09kvnm07lk101zdz",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0iblbx09kwnm07cbf5xsro",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0iblcn09kxnm07fgf8pohl",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 6",
+   "reihe": "Angst, aufgerufen zu werden",
+   "angst": "Angst, aufgerufen zu werden",
+   "zeile": 6,
+   "kind": "Moritz, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/RnzsmdZK7LO7W5FZ7VVh",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-ich-bin-halt-der-der-nie-was-weiss",
    "slug": "ich-bin-halt-der-der-nie-was-weiss",
    "titel": "Ich bin halt der, der nie was weiß.",

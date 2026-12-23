@@ -783,7 +783,7 @@
   },
   {
    "angst": "Angst, aufgerufen zu werden",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Moritz, elf, 1. Klasse Mittelschule; Mama Petra (kurze blonde Haare, salbeigrüner Pulli), Papa Georg (kurze dunkle Haare, Brille, weinroter Pulli), kleine Schwester Lilli (5, blonder Pferdeschwanz, gelbes Shirt); Klassenlehrerin und Geografielehrerin Frau Fischer (kurze graue Haare, Brille, petrolblaue Strickjacke); Banknachbar Samir (schwarze kurze Haare, oranges Shirt, zeichnet in jeder Stunde einen Drachen); Sophie aus der Klasse (dunkler Pferdeschwanz, mintgrünes Shirt); Max aus der Klasse (blonde Stachelhaare, rotes Shirt, zeigt immer als Erster auf); Moritz: braune kurze Haare, kornblumenblaues Shirt, graue Hose, zeichnet Landkarten von erfundenen Inseln. Stoff der Reihe: Geografie (Ozeane, Kontinente, Flüsse, Berge). Orte: Klassenzimmer mit Tafel „Geografie“ (Moritz in der zweiten Reihe neben Samir), Küchentisch am Abend mit Mondfenster, Pausenhof mit Baum. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -849,10 +849,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Sie kriegen's eh mit, wenn ich wieder ein Minus für die Mitarbeit hab.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-wieder-ein-minus-fuer-die-mitarbeit",
+     "titel": "Sie kriegen’s eh mit, wenn ich wieder ein Minus für die Mitarbeit hab.",
+     "online": "2027-01-07 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-23"
     }
    ],
    "zeile": 6,
