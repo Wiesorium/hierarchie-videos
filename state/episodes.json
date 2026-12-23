@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/RnzsmdZK7LO7W5FZ7VVh",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-ich-bin-halt-der-der-nie-was-weiss",
+   "slug": "ich-bin-halt-der-der-nie-was-weiss",
+   "titel": "Ich bin halt der, der nie was weiß.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ich bin halt der, der nie was weiß.",
+   "thema": "Steckbrief für die Klassenwand, Zeile „Das kann ich gut“ bleibt leer, daneben ein Heft voller Inselkarten. „Nie“ ist ein Wort für ganz oben und zählt nur die Schubladen, die wehtun: Schrank oben „der, der nie was weiß“, darunter „Rhein / statt Donau“, „Europa / statt Australien“, „Weiß ich nicht.“; „nie“ gilt auch für morgen (keine neuen Schubladen). Lilli füllt sie: „Pazifik“, „Hafen“, „Inseln malen“. Die Diesmal-Regel: „nie“ wohnt oben, „diesmal“ unten; in die leere Zeile: „Landkarten von Inseln, die es nicht gibt.“",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein „nie“ wieder nach unten holst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Der, der nie was weiß.“"
+   },
+   "stimme": {
+    "flow_id": "RnzsmdZK7LO7W5FZ7VVh",
+    "hook_a": {
+     "session_id": "pVGrFipcO9bE4oxHMBLY",
+     "generation_id": "WyouaL9h5ENt5KrXCe6u"
+    },
+    "main": {
+     "session_id": "WMHd43WASlFodOMHkUB3",
+     "generation_id": "KuMwELoF2Y96cCGLiB2E"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf 23.12.2026 (automatisch, 19:44 Wiener Zeit), Videos 5–7 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 94.03
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-05 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/0lCmmC6vHm.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0ibelc09knnm073rpdxc5c",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0ibelw09konm07bozipdjt",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0ibeme09kpnm0732zdox96",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0iben409kqnm07r7u5twzt",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 6",
+   "reihe": "Angst, aufgerufen zu werden",
+   "angst": "Angst, aufgerufen zu werden",
+   "zeile": 6,
+   "kind": "Moritz, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/RnzsmdZK7LO7W5FZ7VVh",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-wie-kann-man-das-nicht-wissen",
    "slug": "wie-kann-man-das-nicht-wissen",
    "titel": "Kichern, Augenrollen, jemand flüstert: „Wie kann man das nicht wissen?“",
