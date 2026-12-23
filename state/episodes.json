@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-ich-versteh-nicht-mal-die-fragen",
+   "slug": "ich-versteh-nicht-mal-die-fragen",
+   "titel": "Ich versteh nicht mal die Fragen.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ich versteh nicht mal die Fragen.",
+   "thema": "Mathefragen verstehen ist kein Talent, sondern drei kleine Schritte. Schrank: oben das Etikett „Ich versteh nicht mal die Fragen.“, darunter „Frage finden“ (kann er), „Bild malen“ (kann er auch), „kleine Wörter“ (pro, je, noch – da fehlt noch was). Goldener Faden: Beim Palatschinkenbacken versteht er „ein Ei pro Person“ sofort. Kleiner Schritt: ein Heft mit seinen Mathe-Wörtern (pro, je, noch, insgesamt), zu jedem ein Bild aus Küche oder Fußball. Neues, ehrliches Etikett: „Ich lerne gerade die kleinen Wörter.“",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du so ein Etikett mit deinem Kind in kleine Schritte zerlegst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Ich versteh nicht mal die Fragen.“"
+   },
+   "stimme": {
+    "flow_id": "tGLasEDbt3dTwTfVHoI0",
+    "hook_a": {
+     "session_id": "e6Ndi5xAxWGGkgPXNZER",
+     "generation_id": "yfnlKPt45OdtXVlmZS6L"
+    },
+    "main": {
+     "session_id": "tv3w3r8g5LAr8ImLaRgv",
+     "generation_id": "rMZnFMVJauSSm9ZpjvrD"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), zweite Reihe des Laufs, Videos 1–7 von 7, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 93.63
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-16 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/OlkX1sCbYh.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0olhva0dxwnm070za2i24x",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0olhwz0dxxnm07um0tgbjf",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0olhyb0dxynm07ikedrj39",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0olhzd0dxznm07yhzm0751",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 185",
+   "reihe": "Angst, die Angabe falsch zu verstehen",
+   "angst": "Angst, die Angabe falsch zu verstehen",
+   "zeile": 185,
+   "kind": "Valentin, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/tGLasEDbt3dTwTfVHoI0",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-du-hast-die-aufgabe-falsch-gelesen",
    "slug": "du-hast-die-aufgabe-falsch-gelesen",
    "titel": "„Du hast die Aufgabe falsch gelesen? Echt?“",

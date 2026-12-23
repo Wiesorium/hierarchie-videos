@@ -1009,10 +1009,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Ich versteh nicht mal die Fragen.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-ich-versteh-nicht-mal-die-fragen",
+     "titel": "Ich versteh nicht mal die Fragen.",
+     "online": "2027-01-16 12:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Versagensangst vor Eltern",
