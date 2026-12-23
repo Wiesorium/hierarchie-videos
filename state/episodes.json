@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-max-meldet-sich-sogar-freiwillig",
+   "slug": "max-meldet-sich-sogar-freiwillig",
+   "titel": "Max meldet sich sogar freiwillig zur Wiederholung.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max meldet sich sogar freiwillig zur Wiederholung.",
+   "thema": "Greta vergleicht ihr Innen (Bauchweh) mit Max’ Außen (erhobene Hand). Zwei Schränke: bei Greta oben „Bauchweh“, bei Max oben „freiwillig melden“; unter Max’ Hand zwei Schubladen, die man nicht sieht: „oft geübt“ und „Fledermaus zuerst“ (Lieblingsteil zuerst). Kleiner Schritt: Greta sucht ihr eigenes Lieblingsteil – den Igel aus Omas Garten – und übt mit Mama nur den ersten Satz. Ehrlich: freiwillig meldet sie sich noch nicht.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil steht Greta vorne, und alle hören jedes Ähm. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max meldet sich sogar freiwillig.“"
+   },
+   "stimme": {
+    "flow_id": "WJ4Bqu408410bTUxmjhP",
+    "hook_a": {
+     "session_id": "2DUYSapJUJrYs2jsxPoo",
+     "generation_id": "JhL1mUoVGGBQrzd6fU70"
+    },
+    "main": {
+     "session_id": "g3j5HxOPaLSopFL9mhXl",
+     "generation_id": "Yyhh7iQ5BbjCZZHW9eea"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), Videos 1–7 von 7 in einem Lauf, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.07
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-06 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/eJAvc2Hqpk.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0nwwem03a4qk07t7oswgs6",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0nwwex03a5qk07q2sr6vkr",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0nwwf403a6qk07wfoqtmzy",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0nwwff03a7qk07i3d76qnj",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 182",
+   "reihe": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "angst": "Angst vor der mündlichen Wiederholung (Stundenwiederholung)",
+   "zeile": 182,
+   "kind": "Greta, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/WJ4Bqu408410bTUxmjhP",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-wer-kommt-heute-dran-bitte-nicht-ich",
    "slug": "wer-kommt-heute-dran-bitte-nicht-ich",
    "titel": "Wer kommt heute dran? Bitte nicht ich.",
