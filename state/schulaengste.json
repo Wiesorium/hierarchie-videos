@@ -1074,10 +1074,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Die Lehrerin hilft mir sowieso nicht.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-die-lehrerin-hilft-mir-sowieso-nicht",
+     "titel": "Die Lehrerin hilft mir sowieso nicht.",
+     "online": "2027-01-13 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Reaktion Mitschüler",

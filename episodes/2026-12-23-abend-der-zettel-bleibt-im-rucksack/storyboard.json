@@ -48,6 +48,811 @@
   ],
   "button": "Folgen"
  },
- "scenes": [],
- "hits": []
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "sign",
+     "x": 830,
+     "w": 150,
+     "h": 320,
+     "text": [
+      "Bus"
+     ],
+     "size": 40,
+     "in": "always",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "p2",
+     "type": "prop",
+     "kind": "tree",
+     "x": 1010,
+     "w": 200,
+     "h": 420,
+     "in": "always",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 430,
+     "y": 1478,
+     "w": 110,
+     "h": 130,
+     "z": 3.4,
+     "keep": true,
+     "out": "Am Morgen holt"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#E07B39",
+     "pants": "#7A7F8C",
+     "id": "oskar0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "hop": "Und sie unterschreibt",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei kommt er",
+       "mood": "neutral"
+      },
+      {
+       "at": "Was in seinem",
+       "mood": "worried"
+      },
+      {
+       "at": "Die Angst wohnt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Er hat Angst",
+       "mood": "scared"
+      },
+      {
+       "at": "Am Abend liegt",
+       "mood": "sad"
+      },
+      {
+       "at": "Im Bett stellt",
+       "mood": "scared"
+      },
+      {
+       "at": "Am Morgen holt",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama schaut zuerst",
+       "mood": "worried"
+      },
+      {
+       "at": "Dann sagt sie",
+       "mood": "open"
+      },
+      {
+       "at": "Und sie unterschreibt",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Am Morgen holt",
+       "x": 330,
+       "dur": 0.8
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er legt ihn",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Ich hab Angst vor",
+       "end:deinem Gesicht"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Die Angst wohnt",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Dabei kommt er",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "oskar0",
+     "text": "Der *Zettel* bleibt im *Rucksack*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "always",
+     "out": "Ich will gar"
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "oskar0",
+     "text": "Ich will gar nicht *nach* *Hause*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "Ich will gar",
+     "out": "Dabei kommt er"
+    },
+    {
+     "id": "i8",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1050,
+     "size": 80,
+     "in": "Was in seinem",
+     "out": "Die Angst wohnt"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Oskar, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Oskar ist elf",
+     "out": "denkt er an"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "an der *Bushaltestelle*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "denkt er an",
+     "out": "Dabei kommt er"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "sonst: *gern daheim*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei kommt er",
+     "out": "Was in seinem"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Was ist *im Rucksack*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was in seinem",
+     "out": "Die Angst wohnt"
+    }
+   ]
+  },
+  {
+   "at": "Die Angst wohnt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "card13",
+     "type": "card",
+     "x": 700,
+     "y": 1100,
+     "lines": [
+      "Mathetest: *5*",
+      "Bitte unterschreiben:",
+      "______________"
+     ],
+     "size": 32,
+     "in": "Im Rucksack liegt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "zettel",
+       "unterschrift",
+       "gesicht"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "der Fünfer",
+       "color": "kids",
+       "size": 44,
+       "in": "Ganz oben der",
+       "states": [
+        {
+         "at": "Am Abend schauen",
+         "state": "normal"
+        },
+        {
+         "at": "Und sie unterschreibt",
+         "state": "gold"
+        }
+       ]
+      },
+      "zettel": {
+       "label": "der Zettel",
+       "color": "baby",
+       "size": 30,
+       "in": "der Zettel die",
+       "states": [
+        {
+         "at": "Vor dem Zettel",
+         "state": "check"
+        }
+       ]
+      },
+      "unterschrift": {
+       "label": "die Unterschrift",
+       "color": "baby",
+       "size": 28,
+       "in": "die Unterschrift und",
+       "states": [
+        {
+         "at": "Und sie unterschreibt",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "gesicht": {
+       "label": "Mamas Gesicht",
+       "color": "kids",
+       "size": 30,
+       "in": "Mamas Gesicht beim",
+       "states": [
+        {
+         "at": "Er hat Angst",
+         "state": "heavy+red"
+        },
+        {
+         "at": "jedes Mal ein",
+         "state": "shake"
+        },
+        {
+         "at": "Nur das Gesicht",
+         "state": "glow+red"
+        },
+        {
+         "at": "Mama schaut zuerst",
+         "state": "open"
+        },
+        {
+         "at": "Gut dass du",
+         "state": "gold"
+        }
+       ],
+       "sub": "beim Lesen"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "nicht im *Zettel*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Angst wohnt",
+     "out": "sondern im Moment"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "im Moment, *in dem Mama liest*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "sondern im Moment",
+     "out": "Im Rucksack liegt"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "im Rucksack: *ein Mathetest*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Im Rucksack liegt",
+     "out": "Ein Fünfer und"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "ein *Fünfer*: Bitte unterschreiben",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ein Fünfer und",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz oben der"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "oben: *der Fünfer*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ganz oben der",
+     "out": "Darunter drei Schubladen"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Zettel, Unterschrift, *Mamas Gesicht*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter drei Schubladen",
+     "out": "Vor dem Zettel"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "der Zettel: *keine Angst*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Vor dem Zettel",
+     "out": "Er hat Angst"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Angst: *vor dem Gesicht*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Er hat Angst",
+     "out": "Warte es wird"
+    }
+   ]
+  },
+  {
+   "at": "Warte es wird",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Warte, es wird *noch schlimmer*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Warte es wird",
+     "out": "Am Abend liegt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend liegt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "p24",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend liegt",
+     "out": "Am Morgen holt"
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "skin": "brown",
+     "shirt": "#6C8EBF",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Beim Essen redet",
+     "out": "Im Bett stellt"
+    },
+    {
+     "id": "p25",
+     "type": "prop",
+     "kind": "bed",
+     "x": 650,
+     "w": 380,
+     "h": 150,
+     "color": "#9FB7D9",
+     "in": "Im Bett stellt",
+     "out": "So Jetzt der"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "abends: *immer noch im Rucksack*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend liegt",
+     "out": "Beim Essen redet"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "beim Essen: *kaum ein Wort*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Beim Essen redet",
+     "out": "Im Bett stellt"
+    },
+    {
+     "id": "b28",
+     "type": "thought",
+     "from": "oskar0",
+     "text": "Mama schaut *streng*.",
+     "x": 450,
+     "y": 990,
+     "maxW": 260,
+     "size": 30,
+     "in": "Im Bett stellt",
+     "out": "Im Bett stellt+1.3"
+    },
+    {
+     "id": "b29",
+     "type": "thought",
+     "from": "oskar0",
+     "text": "Mama ist *wütend*.",
+     "x": 450,
+     "y": 985,
+     "maxW": 300,
+     "size": 38,
+     "in": "Im Bett stellt+1.3",
+     "out": "Im Bett stellt+2.6"
+    },
+    {
+     "id": "b30",
+     "type": "thought",
+     "from": "oskar0",
+     "text": "Mama ist *sehr* wütend!",
+     "x": 450,
+     "y": 975,
+     "maxW": 340,
+     "size": 46,
+     "in": "Im Bett stellt+2.6",
+     "out": "Der Zettel ist"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "der Zettel: *derselbe*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Der Zettel ist",
+     "out": "Nur das Gesicht"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "das Gesicht im Kopf: *gewachsen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nur das Gesicht",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "So. Jetzt der *wichtige* Teil.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Am Morgen holt"
+    }
+   ]
+  },
+  {
+   "at": "Am Morgen holt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p34",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 760,
+     "w": 150,
+     "h": 150,
+     "in": "Am Morgen holt",
+     "out": "end"
+    },
+    {
+     "id": "tisch_f",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Am Morgen holt",
+     "out": "end"
+    },
+    {
+     "id": "p36",
+     "type": "prop",
+     "kind": "cup",
+     "x": 680,
+     "y": 1348,
+     "w": 60,
+     "h": 60,
+     "z": 3.6,
+     "steam": true,
+     "in": "Am Morgen holt",
+     "out": "end"
+    },
+    {
+     "id": "p37",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 520,
+     "y": 1322,
+     "w": 180,
+     "h": 80,
+     "text": [
+      "5",
+      "Unterschrift?"
+     ],
+     "size": 24,
+     "z": 3.6,
+     "in": "Er legt ihn",
+     "out": "end"
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "skin": "brown",
+     "shirt": "#6C8EBF",
+     "pants": "#5E5A66",
+     "id": "mama1",
+     "type": "figure",
+     "x": 790,
+     "look": "left",
+     "mood": "neutral",
+     "in": "Am Morgen holt",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mama schaut zuerst",
+       "mood": "neutral"
+      },
+      {
+       "at": "Sie seufzt",
+       "mood": "sad"
+      },
+      {
+       "at": "Dann sagt sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Und sie unterschreibt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Und sie unterschreibt",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Gut dass du",
+       "end:gemeinsam an"
+      ]
+     ]
+    },
+    {
+     "id": "t38",
+     "type": "tag",
+     "text": "morgens: *raus damit*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Morgen holt",
+     "out": "und sagt nur"
+    },
+    {
+     "id": "b39",
+     "type": "bubble",
+     "from": "oskar0",
+     "text": "Ich hab Angst vor deinem *Gesicht*.",
+     "x": 450,
+     "y": 980,
+     "maxW": 300,
+     "size": 38,
+     "in": "und sagt nur",
+     "out": "Mama schaut zuerst"
+    },
+    {
+     "id": "t40",
+     "type": "tag",
+     "text": "erst der Fünfer, *dann Oskar*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Mama schaut zuerst",
+     "out": "Sie seufzt"
+    },
+    {
+     "id": "t41",
+     "type": "tag",
+     "text": "Sie *seufzt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Sie seufzt",
+     "out": "Dann sagt sie"
+    },
+    {
+     "id": "b42",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "Gut, dass du ihn mir gibst. Am Abend schauen wir ihn *gemeinsam* an.",
+     "x": 740,
+     "y": 880,
+     "maxW": 340,
+     "size": 32,
+     "in": "Dann sagt sie",
+     "out": "Und sie unterschreibt"
+    },
+    {
+     "id": "t43",
+     "type": "tag",
+     "text": "Und sie *unterschreibt*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und sie unterschreibt",
+     "out": "end"
+    },
+    {
+     "id": "i44",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 600,
+     "y": 1270,
+     "size": 50,
+     "in": "Und sie unterschreibt",
+     "out": "end"
+    },
+    {
+     "id": "i45",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1040,
+     "size": 46,
+     "in": "Und sie unterschreibt+0.4",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei kommt er",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Die Angst wohnt",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ganz oben der",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Er hat Angst",
+   "x": 847,
+   "y": 680
+  },
+  {
+   "at": "Nur das Gesicht",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ich hab Angst vor",
+   "x": 450,
+   "y": 980
+  },
+  {
+   "at": "Gut dass du",
+   "x": 740,
+   "y": 880
+  },
+  {
+   "at": "Und sie unterschreibt",
+   "x": 540,
+   "y": 940
+  }
+ ]
 }
