@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/XL5grP96deDIjOFdlDjy",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-morgen-sie-merkt-sofort-dass-ich-die-antwort-nicht-weiss",
+   "slug": "sie-merkt-sofort-dass-ich-die-antwort-nicht-weiss",
+   "titel": "Sie merkt sofort, dass ich die Antwort nicht weiß.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie merkt sofort, dass ich die Antwort nicht weiß.",
+   "thema": "Diesmal weiß Moritz es wirklich nicht (Wie viele Menschen leben auf der Erde?). Frau Fischer merkt es – aber was sie merkt, ist kleiner, als er glaubt: Schrank oben „Moritz“, darunter „Karten / die schönsten“, „Hausübung / immer“, „Atlas / hilft Samir“, ganz unten „eine Frage / heute“. „Dann schätz mal.“ – Million, Milliarde, acht Milliarden: verschätzt, aber mittendrin. Die Noch-Schublade: „Weiß ich noch nicht. Darf ich schätzen?“ vorn im Geografieheft.",
+   "cta": "kommentieren",
+   "cta_text": "„Weiß ich nicht“ oder „noch nicht“? Schreib mir in die Kommentare, was dein Kind sagt.",
+   "hooks": {
+    "a": "„Sie merkt sofort …“"
+   },
+   "stimme": {
+    "flow_id": "XL5grP96deDIjOFdlDjy",
+    "hook_a": {
+     "session_id": "7Spg26AAN8C8LubQhCcO",
+     "generation_id": "quQZEdVL0nJ1qecK21mq"
+    },
+    "main": {
+     "session_id": "skywTqtWZZAWRAoFVTmp",
+     "generation_id": "SAx93GnN4TJ3HjLOIKZi"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 23.12.2026 (automatisch, 4:44 Wiener Zeit), Videos 1–4 von 7. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 80.9
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-01 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/D9SvTVhORe.mp4",
+    "antwort": [
+     {
+      "postId": "cmxzm1ft80h2sod07q83mlhmt",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmxzm1ftm0h2tod074atdr27z",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmxzm1ftv0h2uod07slqaxl57",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmxzm1fu40h2vod07i5ky6dt3",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 6",
+   "reihe": "Angst, aufgerufen zu werden",
+   "angst": "Angst, aufgerufen zu werden",
+   "zeile": 6,
+   "kind": "Moritz, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/XL5grP96deDIjOFdlDjy",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-morgen-wenn-ich-falsch-antworte-hoert-es-die-ganze-klasse",
    "slug": "wenn-ich-falsch-antworte-hoert-es-die-ganze-klasse",
    "titel": "Wenn ich falsch antworte, hört es die ganze Klasse.",

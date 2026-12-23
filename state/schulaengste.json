@@ -819,10 +819,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie merkt sofort, dass ich die Antwort nicht weiß.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-morgen-sie-merkt-sofort-dass-ich-die-antwort-nicht-weiss",
+     "titel": "Sie merkt sofort, dass ich die Antwort nicht weiß.",
+     "online": "2027-01-01 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Reaktion Mitschüler",
