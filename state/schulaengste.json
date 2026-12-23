@@ -1084,10 +1084,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "Die anderen werden mich wieder auslachen.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-die-anderen-werden-mich-wieder-auslachen",
+     "titel": "Die anderen werden mich wieder auslachen.",
+     "online": "2027-01-15 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Zukunftslabel",
