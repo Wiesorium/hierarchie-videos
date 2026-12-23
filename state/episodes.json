@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/wgONPgm798HcHxgDiKLF",
    "status": "fertig",
+   "ordner": "episodes/2026-12-23-abend-so-was-nie-passiert-nur-mir",
+   "slug": "so-was-nie-passiert-nur-mir",
+   "titel": "Den anderen ist so was nie passiert – nur mir.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Den anderen ist so was nie passiert – nur mir.",
+   "thema": "Mila vergleicht ihren schlimmsten Tag mit Max’ normalem Heute. Zwei Schränke: bei Mila oben der Dienstag an der Tafel; bei Max sieht sie nur die oberste Schublade („lacht, ist cool“), darunter ein leeres Fach. In der Werkstunde erzählt Max: Er hat in der Zweiten beim Theaterstück geweint, vor allen Eltern – er war ein Baum. Einsicht: nicht ob so was passiert, sondern wo es heute im Schrank liegt. Bei Max liegt sein Tag schon unten bei den Geschichten, über die man lachen kann; Milas Dienstag darf auch nach unten rutschen.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: Was wissen die anderen eigentlich noch vom Dienstag? Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„So was nie passiert – nur mir.“"
+   },
+   "stimme": {
+    "flow_id": "wgONPgm798HcHxgDiKLF",
+    "hook_a": {
+     "session_id": "lexC0L9vJFhPAyiNk8fu",
+     "generation_id": "nAuoDZBP5RS24vuI8Zlh"
+    },
+    "main": {
+     "session_id": "8PN4i9njG5IpE6WqjXBM",
+     "generation_id": "qlZIMVXbMqjCzopjVdBT"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf vom 23.12.2026 abends (von Hand gestartet), dritte Reihe des Laufs, Videos 1–7 von 7, weil Martin im Lauf um weitere Videos gebeten hat. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 82.63
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-09 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/x5eCnYseLy.mp4",
+    "antwort": [
+     {
+      "postId": "cmy0ozalz0f68oh07p2fanaaj",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy0ozamh0f69oh07qyeu3ct7",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy0ozamz0f6aoh07ai54t0qx",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy0ozanp0f6boh074jwn15pe",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-23",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 3",
+   "reihe": "Angst nach einer schlechten Erfahrung",
+   "angst": "Angst nach einer schlechten Erfahrung",
+   "zeile": 3,
+   "kind": "Mila, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/wgONPgm798HcHxgDiKLF",
+   "status": "fertig",
    "ordner": "episodes/2026-12-23-abend-vielleicht-passiert-das-heute-wieder",
    "slug": "vielleicht-passiert-das-heute-wieder",
    "titel": "Vielleicht passiert das heute wieder.",

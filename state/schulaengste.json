@@ -1054,10 +1054,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Den anderen ist so was nie passiert – nur mir.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-23-abend-so-was-nie-passiert-nur-mir",
+     "titel": "Den anderen ist so was nie passiert – nur mir.",
+     "online": "2027-01-09 09:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-23"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
