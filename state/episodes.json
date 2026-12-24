@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-ich-brauch-die-finger",
+   "slug": "ich-brauch-die-finger",
+   "titel": "Max rechnet’s im Kopf, ich brauch die Finger.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max rechnet’s im Kopf, ich brauch die Finger.",
+   "thema": "Kopfrechnen ist kein anderes Talent, sondern Fingerrechnen, das schon nach oben gewandert ist. Schrank als Treppe: oben „im Kopf rechnen“ (Max), Mitte „die Finger im Kopf sehen – ohne sie zu bewegen“, unten „mit den Fingern zählen“ (Julian). Julian glaubt, für oben braucht man einen anderen Kopf. Max: „Ich seh die Finger. Ich muss sie nur nicht mehr bewegen.“ – dieselbe Treppe, nur früher; die mittlere Stufe hat Julian nie probiert. Kleiner Schritt: erst mit Fingern rechnen, dann Augen zu und dieselben Finger nur vorstellen. Ehrlich: Nach einer Woche bleiben die Finger still, zum Kopfrechnen fehlt noch ein Stück.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: warum an der Tafel jeder sieht, wie lang Julian braucht. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Ich brauch die Finger.“"
+   },
+   "stimme": {
+    "flow_id": "ggsBtVkr3QgrRHHJ1kMd",
+    "hook_a": {
+     "session_id": "SepYh3HJinw6aUijPftm",
+     "generation_id": "hUC0PeCCIX8nCjdcoDZs"
+    },
+    "main": {
+     "session_id": "KT7yNsrGnD1YkR1ZpPBc",
+     "generation_id": "3iyJV0lEcUyPVzZqiZp6"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), dritte Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 87.67
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-22 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/1USsLFIMOO.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1ek40f0415p706qoitj3fk",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1ek4150417p70607fqhond",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1ek41t0418p706e2geqilz",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1ek42b041ap706o4bwxovo",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 34",
+   "reihe": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "angst": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "zeile": 34,
+   "kind": "Julian, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-die-zahlen-verschwimmen",
    "slug": "die-zahlen-verschwimmen",
    "titel": "Die Zahlen verschwimmen – ich weiß nicht mal, wie ich anfangen soll.",
