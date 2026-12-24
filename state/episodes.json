@@ -4,6 +4,75 @@
   {
    "datum": "2026-12-24",
    "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 104",
+   "reihe": "Angst vor schlechteren Noten an der neuen Schule",
+   "angst": "Angst vor schlechteren Noten an der neuen Schule",
+   "zeile": 104,
+   "kind": "Matteo, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-frueher-war-ich-gut",
+   "slug": "frueher-war-ich-gut",
+   "titel": "Früher war ich gut, jetzt bin ich schlecht.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Früher war ich gut, jetzt bin ich schlecht.",
+   "thema": "Matteo ist nicht schlechter geworden, sein Schrank hat nur ein Stockwerk mehr. Schrank: unten „Volksschule“ mit „Einmaleins“, „schriftlich rechnen“, „lauter Einser“; darüber das neue Stockwerk „Gymnasium“ mit „Dezimalzahlen“, „Teilbarkeit“, „Textaufgaben“; ganz oben zum ersten Mal „Schularbeit: Dreier“. Zu Hause legt er die Schularbeit neben das alte Zeugnis; Rosa: „Bist du jetzt dumm geworden?“ Kleiner Schritt: Papa Georg legt das alte Zeugnis weg – „Vergleich sie mit der nächsten.“ Zettel: „1. Schularbeit: Dreier / 2. Schularbeit: …“. Der Dreier ist kein Absturz mehr, sondern ein Startpunkt im neuen Stockwerk.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind auch gerade auf eine neue Schule gewechselt hat.",
+   "hooks": {
+    "a": "„Jetzt bin ich schlecht.“"
+   },
+   "stimme": {
+    "flow_id": "iZKzSyF1vYmv8u18Xl7F",
+    "hook_a": {
+     "session_id": "j4g0wEjckNLgfR0IxEQi",
+     "generation_id": "7pq4XENbznBVa0aaisAF"
+    },
+    "main": {
+     "session_id": "bgNEwbe4jpvnf1K3ii88",
+     "generation_id": "cd8zrkZmIHGUjURkg3xe"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 zu Mittag auf Martins Wunsch („noch 20 weitere“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 82.63
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-23 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/1T4pzW4Z3l.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1jaqkh0qkbqk07mqhc7dpa",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1jaqks0qkcqk07tnh4efuo",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1jaql00qkdqk07vxqa6k5z",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1jaqlo0qkeqk07u76ugqq9",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 100",
    "reihe": "Angst vor dem Notendruck in der 4. Klasse",
    "angst": "Angst vor dem Notendruck in der 4. Klasse",
