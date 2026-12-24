@@ -1169,10 +1169,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "„Zeig her!“ – und dann großes Gelächter.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-zeig-her-und-dann-grosses-gelaechter",
+     "titel": "„Zeig her!“ – und dann großes Gelächter.",
+     "online": "2027-01-17 12:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zukunftslabel",

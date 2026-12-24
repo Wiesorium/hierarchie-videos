@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/vLYRRBlHIohs8kiNRD8h",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-zeig-her-und-dann-grosses-gelaechter",
+   "slug": "zeig-her-und-dann-grosses-gelaechter",
+   "titel": "„Zeig her!“ – und dann großes Gelächter.",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Zeig her!“ – und dann großes Gelächter.",
+   "thema": "Unter einem großen Gelächter liegen ganz verschiedene Lacher. Schrank: oben „großes Gelächter“, darunter „Leon will lustig sein“, „lachen mit, weil alle lachen“, „Die lachen über mich“ (Oskars Schublade, drückt) und ein leeres Fach. Am nächsten Tag versteckt Emil, der am lautesten gelacht hat, seinen eigenen Vierer unter der Bank: Er hat gelacht, weil es diesmal nicht ihn erwischt hat – das Zum-Glück-nicht-ich-Lachen (als Vermutung: darunter liegt oft Angst). Kleiner Schritt: Emils Lachen in die neue Schublade legen und ihm in der Pause leise sagen: „Zurückkriegen ist das Schlimmste, oder?“ Hinweis: Kommt das Lachen jeden Tag, ist es kein Spaß mehr – dann darf Oskar Frau Lechner holen.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Lachen“ als Nachricht.",
+   "hooks": {
+    "a": "„Zeig her!“ – und dann großes Gelächter."
+   },
+   "stimme": {
+    "flow_id": "vLYRRBlHIohs8kiNRD8h",
+    "hook_a": {
+     "session_id": "H4bHqqvb2BLvnQGt9CmP",
+     "generation_id": "HiaMpyrFwDCPW3gMzQhB"
+    },
+    "main": {
+     "session_id": "PGpk4LwfuO83TJ682hhl",
+     "generation_id": "GvdhercY0CacrQUpubYV"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf vom 24.12.2026 (geplant), Video 5 von 7; Videos 6–7 folgen im Abendlauf. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 80.8
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-17 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/GGb4TOzn7p.mp4",
+    "antwort": [
+     {
+      "postId": "cmy11lbs10cgdqk07ggz7srdf",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy11lbsg0cgeqk07jkuiqagm",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy11lbsp0cgfqk07k2f66xgk",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy11lbt40cggqk07yn6kkckr",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 14",
+   "reihe": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "angst": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "zeile": 14,
+   "kind": "Oskar, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/vLYRRBlHIohs8kiNRD8h",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-merkt-sie-dass-die-unterschrift-fehlt",
    "slug": "merkt-sie-dass-die-unterschrift-fehlt",
    "titel": "Morgen merkt sie, dass die Unterschrift fehlt.",
