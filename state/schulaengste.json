@@ -1754,10 +1754,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "„Leichtsinnsfehler kosten genauso Punkte.“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-leichtsinnsfehler-kosten-genauso-punkte",
+     "titel": "„Leichtsinnsfehler kosten genauso Punkte.“",
+     "online": "2027-02-10 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Reaktion Mitschüler",

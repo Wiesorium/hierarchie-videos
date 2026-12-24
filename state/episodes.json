@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-leichtsinnsfehler-kosten-genauso-punkte",
+   "slug": "leichtsinnsfehler-kosten-genauso-punkte",
+   "titel": "„Leichtsinnsfehler kosten genauso Punkte.“",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "„Leichtsinnsfehler kosten genauso Punkte.“",
+   "thema": "In Frau Wolfs Satz steckt die beste Nachricht des ganzen Tests. Schrank: oben „Davids verlorene Punkte“, darunter „nicht verstanden – 2 Punkte“ und „Leichtsinnsfehler – 6 Punkte“; die rechte ist die größere und die, die man am schnellsten wieder füllt. Für nicht Verstandenes braucht es Erklärungen, Übungen und Zeit, für Leichtsinnsfehler nur einen Trick beim Hinschreiben; sechs Punkte mehr wären ein Zweier gewesen, mit demselben Wissen. Kleiner Schritt: David fragt nach („Meinen Sie, die sind leicht zu holen?“) – Frau Wolf: „Genau das hab ich gemeint.“; David schreibt eine große Sechs auf den Test und darunter „Stift aufs Ergebnis tippen“.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir die Zahl in die Kommentare.",
+   "hooks": {
+    "a": "„Leichtsinnsfehler kosten genauso Punkte.“"
+   },
+   "stimme": {
+    "flow_id": "DdbrV80xnlk6KtYjXD6f",
+    "hook_a": {
+     "session_id": "mmF253dCH7xHvcxn4wcl",
+     "generation_id": "n71dFvjWULMcuFZOPQNA"
+    },
+    "main": {
+     "session_id": "XtWReQJ85DPlE4qhS4cR",
+     "generation_id": "5aYcOf6kDUUfWMvyql2p"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 82.57
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-10 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/knQ5HwD0dj.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1qaasf0vfdqk07e406j2i6",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1qaasr0vfeqk07pheg1ygq",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1qaat10vffqk07ajwidfrs",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1qaatn0vfgqk079z2o5i29",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 186",
+   "reihe": "Angst vor Leichtsinnsfehlern",
+   "angst": "Angst vor Leichtsinnsfehlern",
+   "zeile": 186,
+   "kind": "David, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-alle-meine-bloeden-fehler",
    "slug": "alle-meine-bloeden-fehler",
    "titel": "Bei der Rückgabe sehen alle meine blöden Fehler.",

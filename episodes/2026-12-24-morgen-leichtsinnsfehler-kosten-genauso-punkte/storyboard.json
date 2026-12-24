@@ -1,0 +1,550 @@
+{
+ "slug": "leichtsinnsfehler-kosten-genauso-punkte",
+ "title": "„Leichtsinnsfehler kosten genauso Punkte.“",
+ "cta": "kommentieren",
+ "hero": "david0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Leichtsinnsfehler kosten genauso Punkte.“",
+   "card": [
+    "Fast alles verstanden.",
+    "*Trotzdem ein Dreier.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "David ist elf und bekommt den Mathetest mit einem Dreier zurück. Frau Wolf sagt zur Klasse: „Leichtsinnsfehler kosten genauso Punkte.“ David hört nur: schlampig. Gemeint hat Frau Wolf etwas ganz anderes.",
+  "block1": "In Frau Wolfs Satz steckt die beste Nachricht des ganzen Tests, und David überhört sie. Schau dir das als Schrank an. Oben: Davids verlorene Punkte. Darunter links: nicht verstanden, zwei Punkte. Rechts: Leichtsinnsfehler, sechs Punkte. Die rechte Schublade ist die größere. Und sie ist die, die man am schnellsten wieder füllt.",
+  "rehook1": "Und warum das eine gute Nachricht ist, zeig ich dir jetzt.",
+  "block2": "Für nicht Verstandenes braucht David Erklärungen, Übungen und Zeit. Für Leichtsinnsfehler braucht er nur einen Trick beim Hinschreiben. Sechs Punkte mehr wären ein Zweier gewesen. Mit genau demselben Wissen.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Nach der Stunde fragt David: „Meinen Sie, die sind leicht zu holen?“ Frau Wolf nickt. „Genau das hab ich gemeint. Das sind die Punkte, die du am schnellsten zurückholst.“ David schreibt eine große Sechs auf seinen Test und darunter: Stift aufs Ergebnis tippen.",
+  "closing": "Wie viele Punkte hat dein Kind im letzten Test durch Leichtsinn verloren?",
+  "cta": "Schreib mir die Zahl in die Kommentare."
+ },
+ "question": [
+  "Wie viele Punkte hat dein Kind",
+  "durch Leichtsinn verloren?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Wie viele Punkte",
+   "durch Leichtsinn?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_d",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#D96B5F",
+     "pants": "#3F5F8A",
+     "id": "david0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Wolf sagt",
+       "mood": "sad"
+      },
+      {
+       "at": "David hört nur",
+       "mood": "worried"
+      },
+      {
+       "at": "Gemeint hat Frau",
+       "mood": "neutral"
+      },
+      {
+       "at": "Die rechte Schublade",
+       "mood": "wow"
+      },
+      {
+       "at": "Meinen Sie die",
+       "mood": "neutral"
+      },
+      {
+       "at": "Genau das hab",
+       "mood": "smile"
+      },
+      {
+       "at": "David schreibt eine",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Meinen Sie die",
+       "end:zu holen"
+      ]
+     ],
+     "hop": "David schreibt eine"
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 150,
+     "h": 48,
+     "text": [
+      "*3*"
+     ],
+     "size": 26,
+     "z": 3.6,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "skin": "light",
+     "shirt": "#3FB5B0",
+     "pants": "#5B5F7A",
+     "id": "wolf0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "In Frau Wolfs",
+     "talk": [
+      [
+       "Frau Wolf sagt",
+       "end:genauso Punkte"
+      ]
+     ]
+    },
+    {
+     "id": "b3",
+     "type": "bubble",
+     "from": "wolf0",
+     "text": "Leichtsinnsfehler kosten *genauso* *Punkte*.",
+     "x": 620,
+     "y": 880,
+     "maxW": 300,
+     "size": 32,
+     "in": "Frau Wolf sagt+0.5",
+     "out": "David hört nur"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "In Frau Wolfs",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "In Frau Wolfs",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "david0",
+     "text": "Genauso *Punkte* …",
+     "x": 430,
+     "y": 975,
+     "maxW": 260,
+     "size": 40,
+     "in": "always",
+     "out": "Frau Wolf sagt"
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "david0",
+     "text": "Also: *schlampig*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 240,
+     "size": 40,
+     "in": "David hört nur",
+     "out": "Gemeint hat Frau"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "David, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "David ist elf",
+     "out": "mit einem Dreier"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "zurück: *ein Dreier*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "mit einem Dreier",
+     "out": "Gemeint hat Frau"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "gemeint: *etwas ganz anderes*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Gemeint hat Frau",
+     "out": "In Frau Wolfs"
+    }
+   ]
+  },
+  {
+   "at": "In Frau Wolfs",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "nv",
+       "ls"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Davids verlorene Punkte",
+       "color": "idea",
+       "size": 36,
+       "in": "Oben Davids verlorene"
+      },
+      "nv": {
+       "label": "nicht verstanden",
+       "color": "baby",
+       "size": 32,
+       "in": "Darunter links nicht",
+       "sub": "2 Punkte"
+      },
+      "ls": {
+       "label": "Leichtsinnsfehler",
+       "color": "kids",
+       "size": 32,
+       "in": "Rechts Leichtsinnsfehler",
+       "states": [
+        {
+         "at": "Die rechte Schublade",
+         "state": "glow"
+        },
+        {
+         "at": "am schnellsten wieder",
+         "state": "gold"
+        }
+       ],
+       "sub": "6 Punkte"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "im Satz: *die beste Nachricht*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "In Frau Wolfs",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Die rechte Schublade"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "rechts: *die größere*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Die rechte Schublade",
+     "out": "am schnellsten wieder"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "und *am schnellsten gefüllt*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "am schnellsten wieder",
+     "out": "Und warum das"
+    }
+   ]
+  },
+  {
+   "at": "Und warum das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Und warum das *eine gute Nachricht* ist, zeig ich dir jetzt.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und warum das",
+     "out": "Für nicht Verstandenes"
+    }
+   ]
+  },
+  {
+   "at": "Für nicht Verstandenes",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "erk",
+     "type": "node",
+     "x": 310,
+     "y": 860,
+     "w": 420,
+     "h": 64,
+     "label": "Erklärungen, Übungen, Zeit",
+     "size": 28,
+     "color": "baby",
+     "in": "Für nicht Verstandenes",
+     "out": "So Jetzt der"
+    },
+    {
+     "id": "trick",
+     "type": "node",
+     "x": 800,
+     "y": 860,
+     "w": 220,
+     "h": 64,
+     "label": "ein Trick",
+     "size": 30,
+     "color": "idea",
+     "in": "Für Leichtsinnsfehler braucht",
+     "out": "So Jetzt der"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "+6 Punkte: *ein Zweier*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Punkte mehr wären",
+     "out": "genau demselben Wissen"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "*mit demselben Wissen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "genau demselben Wissen",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "So. *Jetzt der wichtige Teil.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Nach der Stunde"
+    }
+   ]
+  },
+  {
+   "at": "Nach der Stunde",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "skin": "light",
+     "shirt": "#3FB5B0",
+     "pants": "#5B5F7A",
+     "id": "wolf1",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Nach der Stunde",
+     "out": "end",
+     "talk": [
+      [
+       "Genau das hab",
+       "end:schnellsten zurückholst"
+      ]
+     ]
+    },
+    {
+     "id": "b19",
+     "type": "bubble",
+     "from": "david0",
+     "text": "Meinen Sie, die sind *leicht* *zu* *holen*?",
+     "x": 430,
+     "y": 1030,
+     "maxW": 260,
+     "size": 34,
+     "in": "Meinen Sie die",
+     "out": "Frau Wolf nickt"
+    },
+    {
+     "id": "b20",
+     "type": "bubble",
+     "from": "wolf1",
+     "text": "Genau das hab ich gemeint. Das sind die Punkte, die du *am* *schnellsten* zurückholst.",
+     "x": 590,
+     "y": 1050,
+     "maxW": 300,
+     "size": 28,
+     "in": "Genau das hab",
+     "out": "David schreibt eine"
+    },
+    {
+     "id": "card21",
+     "type": "card",
+     "x": 590,
+     "y": 1160,
+     "lines": [
+      "*+6*",
+      "Stift aufs Ergebnis tippen"
+     ],
+     "size": 30,
+     "in": "David schreibt eine",
+     "out": "end"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "auf dem Test: *eine große Sechs*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "David schreibt eine",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Frau Wolf sagt",
+   "x": 620,
+   "y": 880
+  },
+  {
+   "at": "In Frau Wolfs",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Die rechte Schublade",
+   "x": 770,
+   "y": 701
+  },
+  {
+   "at": "Und warum das",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Punkte mehr wären",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "So Jetzt der",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Genau das hab",
+   "x": 590,
+   "y": 1050
+  },
+  {
+   "at": "David schreibt eine",
+   "x": 590,
+   "y": 1160
+  }
+ ]
+}
