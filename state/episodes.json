@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/SyQviizkZK4aDaZECcvH",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-dass-ich-ins-gymnasium-komm",
+   "slug": "dass-ich-ins-gymnasium-komm",
+   "titel": "Meine Eltern wollen unbedingt, dass ich ins Gymnasium komm.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Meine Eltern wollen unbedingt, dass ich ins Gymnasium komm.",
+   "thema": "Unter dem Wunsch „Gymnasium“ liegen bei Linas Eltern ganz andere Schubladen, die Lina nie gesehen hat. Schrank: oben „Gymnasium“ (mit Stempel „unbedingt“, schwer), darunter zwei leere Fächer „?“. Lina fragt: „Warum wollt ihr das so unbedingt?“ Mama: „Weil wir glauben, dass es dir Türen aufmacht.“ Papa: „Und weil wir möchten, dass du gern lernst. Das ist uns noch wichtiger.“ – die Fächer gehen auf: „offene Türen – Mama“, „gern lernen – Papa“. Label (Nr. 36): der offene Wunsch – er zeigt, was darunter liegt. „Unbedingt Gymnasium“ macht Angst, „offene Türen und gern lernen“ macht Platz. Ehrlich: Lina will immer noch ins Gymnasium, aber wenn es knapp wird, hat sie niemanden enttäuscht.",
+   "cta": "eltern",
+   "cta_text": "Sag deinem Kind heute, was unter deinem Wunsch liegt. Folg mir für mehr solche Sätze.",
+   "hooks": {
+    "a": "„Dass ich ins Gymnasium komm.“"
+   },
+   "stimme": {
+    "flow_id": "SyQviizkZK4aDaZECcvH",
+    "hook_a": {
+     "session_id": "9XMQpbHWBGXMKqkCHbxa",
+     "generation_id": "cKiGQzMlNbEdNvjLMYW5"
+    },
+    "main": {
+     "session_id": "0geI5d2HJsp022EYOKPQ",
+     "generation_id": "xizrQEUksTnmYxlYr02E"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 zu Mittag auf Martins Wunsch („noch 20 weitere“), Videos 5–7 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.93
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-02 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/icGEviYuzd.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1j5li10097od06snaw1fe0",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1j5lih0098od06joaddshj",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1j5lix0099od06dk50sewr",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1j5ljq009aod0648bivq67",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 100",
+   "reihe": "Angst vor dem Notendruck in der 4. Klasse",
+   "angst": "Angst vor dem Notendruck in der 4. Klasse",
+   "zeile": 100,
+   "kind": "Lina, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/SyQviizkZK4aDaZECcvH",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-verbau-ich-mir-alles",
    "slug": "verbau-ich-mir-alles",
    "titel": "Wenn meine Noten nicht reichen, verbau ich mir alles.",

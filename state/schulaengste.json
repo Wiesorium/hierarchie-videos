@@ -1378,7 +1378,7 @@
   },
   {
    "angst": "Angst vor dem Notendruck in der 4. Klasse",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Lina, zehn, 4. Klasse Volksschule; Mama Barbara (brauner Dutt, petrolfarbener Pulli), Papa Daniel (kurze dunkle Haare, terrakottafarbener Pulli), großer Bruder Felix (dreizehn, Gymnasium; noch nicht im Bild). Lina: lange dunkle Haare, fliederfarbenes Shirt, blaue Hose. Klassenlehrerin Frau Steiner (roter Dutt, hellblaue Strickjacke). Max (blonde Haare, sandfarbenes Shirt, lauter Einser, hat Angst vor dem ersten Zweier), Sara (schwarzer Pferdeschwanz, rosa Shirt, rechnet laut ihren Schnitt). Stoff: Notendruck vor dem Gymnasium; Mathe-Tests (Einmaleins 1, schriftlich dividieren 2, Sachaufgaben 3, Geometrie 1, Schnitt 1,8), Aufsätze in Deutsch (Absätze). Orte: Küche am Abend, Schreibtisch, Klassenzimmer mit Bänken, Pausenhof mit Bank und Baum. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -1444,10 +1444,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Meine Eltern wollen unbedingt, dass ich ins Gymnasium komm.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-dass-ich-ins-gymnasium-komm",
+     "titel": "Meine Eltern wollen unbedingt, dass ich ins Gymnasium komm.",
+     "online": "2027-02-02 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-24"
     }
    ],
    "zeile": 100,
