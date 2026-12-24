@@ -1,0 +1,572 @@
+{
+ "slug": "sie-erwartet-jetzt-dass-ich-besser-werd",
+ "title": "Sie erwartet jetzt, dass ich besser werd.",
+ "cta": "kommentieren",
+ "hero": "karla0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Erwartet jetzt, dass ich besser werd.“",
+   "card": [
+    "Frau Novak weiß:",
+    "*Nachhilfe seit Oktober.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Karla ist zwölf, und Mama hat Frau Novak beim Sprechtag von der Nachhilfe erzählt. „Sie erwartet jetzt, dass ich besser werd“, denkt Karla seitdem. Dabei hat Frau Novak etwas ganz anderes gesagt.",
+  "block1": "Karla stellt sich unter „besser“ nur eine Schublade vor, dabei hat Frau Novak eine ganz andere gemeint. Schau dir das als Schrank an. Oben: besser werden. Darunter links: sofort eine bessere Note. Das glaubt Karla. In der Mitte: öfter fragen. Rechts: Schritt für Schritt. Welche Schublade Frau Novak meint, weiß Karla gar nicht.",
+  "rehook1": "Und was Frau Novak wirklich gesagt hat, zeig ich dir jetzt.",
+  "block2": "Karla fragt Mama: „Was hat sie genau gesagt?“ Mama erinnert sich: „Sie hat gesagt: Schön, dann traut sich Karla vielleicht öfter zu fragen.“ Kein Wort von Noten. Frau Novak hat die mittlere Schublade gemeint.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "In der nächsten Mathestunde zeigt Karla zum ersten Mal auf: „Ich versteh den zweiten Schritt nicht.“ Frau Novak erklärt ihn noch einmal und nickt ihr kurz zu. Die Note ist noch dieselbe. Aber das „besser“, das Frau Novak erwartet hat, ist schon passiert.",
+  "closing": "Welches „besser“ erwartet die Lehrerin deines Kindes wirklich?",
+  "cta": "Schreib mir in die Kommentare, was dein Kind glaubt, dass von ihm erwartet wird."
+ },
+ "question": [
+  "Welches „besser“ erwartet",
+  "die Lehrerin deines Kindes wirklich?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "was dein Kind glaubt,",
+   "dass erwartet wird"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "Karla fragt Mama"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9C6BB5",
+     "pants": "#3F4E6E",
+     "id": "karla0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Sie erwartet jetzt",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei hat Frau",
+       "mood": "neutral"
+      },
+      {
+       "at": "Das glaubt Karla",
+       "mood": "worried"
+      },
+      {
+       "at": "Sie hat gesagt",
+       "mood": "wow"
+      },
+      {
+       "at": "Frau Novak hat die",
+       "mood": "smile"
+      },
+      {
+       "at": "zeigt Karla zum",
+       "mood": "neutral"
+      },
+      {
+       "at": "schon passiert",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "zeigt Karla zum",
+       "kind": "raise",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Was hat sie",
+       "end:genau gesagt"
+      ],
+      [
+       "Ich versteh den",
+       "end:Schritt nicht"
+      ]
+     ],
+     "hop": "schon passiert"
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#5E8C7A",
+     "pants": "#5B5F7A",
+     "id": "novak0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "Karla stellt sich"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Karla stellt sich",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Karla stellt sich",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b4",
+     "type": "thought",
+     "from": "karla0",
+     "text": "Erwartet jetzt, dass ich *besser* werd.",
+     "x": 430,
+     "y": 975,
+     "maxW": 290,
+     "size": 34,
+     "in": "always",
+     "out": "Dabei hat Frau"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Karla, zwölf, *2. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Karla ist zwölf",
+     "out": "beim Sprechtag von"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Sprechtag: *Mama hat es erzählt*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "beim Sprechtag von",
+     "out": "Dabei hat Frau"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Frau Novak: *etwas ganz anderes gesagt*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat Frau",
+     "out": "Karla stellt sich"
+    }
+   ]
+  },
+  {
+   "at": "Karla stellt sich",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "note",
+       "fragen",
+       "schritt"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "besser werden",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben besser werden"
+      },
+      "note": {
+       "label": "sofort bessere Note",
+       "color": "kids",
+       "size": 26,
+       "in": "Darunter links sofort",
+       "states": [
+        {
+         "at": "Das glaubt Karla",
+         "state": "heavy"
+        },
+        {
+         "at": "Kein Wort von",
+         "state": "dim"
+        }
+       ],
+       "sub": "glaubt Karla"
+      },
+      "fragen": {
+       "label": "öfter fragen",
+       "color": "fresh",
+       "size": 30,
+       "in": "In der Mitte öfter",
+       "states": [
+        {
+         "at": "Frau Novak hat die",
+         "state": "gold"
+        },
+        {
+         "at": "zeigt Karla zum",
+         "state": "glow"
+        }
+       ]
+      },
+      "schritt": {
+       "label": "Schritt für Schritt",
+       "color": "fresh",
+       "size": 28,
+       "in": "Rechts Schritt für"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "„besser“: *nur eine Schublade*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Karla stellt sich",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Welche Schublade Frau"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "welche gemeint ist: *weiß Karla nicht*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Welche Schublade Frau",
+     "out": "Und was Frau"
+    }
+   ]
+  },
+  {
+   "at": "Und was Frau",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Und was Frau Novak *wirklich gesagt* hat …",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und was Frau",
+     "out": "Karla fragt Mama"
+    }
+   ]
+  },
+  {
+   "at": "Karla fragt Mama",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "p12",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "Karla fragt Mama",
+     "out": "In der nächsten"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Karla fragt Mama",
+     "out": "In der nächsten"
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D98C5F",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 830,
+     "look": "left",
+     "mood": "smile",
+     "in": "Karla fragt Mama",
+     "out": "In der nächsten",
+     "talk": [
+      [
+       "Sie hat gesagt",
+       "end:zu fragen"
+      ]
+     ]
+    },
+    {
+     "id": "b14",
+     "type": "bubble",
+     "from": "karla0",
+     "text": "Was hat sie *genau* gesagt?",
+     "x": 430,
+     "y": 1030,
+     "maxW": 240,
+     "size": 36,
+     "in": "Was hat sie",
+     "out": "Mama erinnert sich"
+    },
+    {
+     "id": "b15",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Schön, dann traut sich Karla vielleicht *öfter* *zu* *fragen*.",
+     "x": 590,
+     "y": 1050,
+     "maxW": 290,
+     "size": 32,
+     "in": "Sie hat gesagt",
+     "out": "Kein Wort von"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "*kein Wort* von Noten",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Kein Wort von",
+     "out": "Frau Novak hat die"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "gemeint: *die Mitte*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Frau Novak hat die",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "So. *Jetzt der wichtige Teil.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "In der nächsten"
+    }
+   ]
+  },
+  {
+   "at": "In der nächsten",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "tisch_k2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "in": "In der nächsten"
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#5E8C7A",
+     "pants": "#5B5F7A",
+     "id": "novak1",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "In der nächsten",
+     "out": "end",
+     "moods": [
+      {
+       "at": "nickt ihr kurz",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "b20",
+     "type": "bubble",
+     "from": "karla0",
+     "text": "Ich versteh den *zweiten* *Schritt* nicht.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 260,
+     "size": 34,
+     "in": "Ich versteh den",
+     "out": "Frau Novak erklärt"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "erklärt nochmal, *nickt ihr zu*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Frau Novak erklärt",
+     "out": "Die Note ist"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "die Note: *noch dieselbe*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Die Note ist",
+     "out": "schon passiert"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "das „besser“: *schon passiert*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "schon passiert",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Sie erwartet jetzt",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Karla stellt sich",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Das glaubt Karla",
+   "x": 233,
+   "y": 701
+  },
+  {
+   "at": "Und was Frau",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Frau Novak hat die",
+   "x": 540,
+   "y": 701
+  },
+  {
+   "at": "So Jetzt der",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "zeigt Karla zum",
+   "x": 430,
+   "y": 1030
+  },
+  {
+   "at": "schon passiert",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}

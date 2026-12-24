@@ -1839,10 +1839,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie erwartet jetzt, dass ich besser werd.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-sie-erwartet-jetzt-dass-ich-besser-werd",
+     "titel": "Sie erwartet jetzt, dass ich besser werd.",
+     "online": "2027-02-12 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Reaktion Mitschüler",

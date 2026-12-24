@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/959oyHGZiF46jCuAka6s",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-sie-erwartet-jetzt-dass-ich-besser-werd",
+   "slug": "sie-erwartet-jetzt-dass-ich-besser-werd",
+   "titel": "Sie erwartet jetzt, dass ich besser werd.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie erwartet jetzt, dass ich besser werd.",
+   "thema": "Karla stellt sich unter „besser“ nur eine Schublade vor, dabei hat Frau Novak eine ganz andere gemeint. Schrank: oben „besser werden“, darunter „sofort bessere Note – glaubt Karla“, „öfter fragen“, „Schritt für Schritt“. Mama erinnert sich: „Schön, dann traut sich Karla vielleicht öfter zu fragen.“ – kein Wort von Noten, gemeint war die Mitte. Kleiner Schritt: In der nächsten Mathestunde zeigt Karla zum ersten Mal auf („Ich versteh den zweiten Schritt nicht.“); Frau Novak erklärt nochmal und nickt ihr zu. Ehrlich: Die Note ist noch dieselbe – aber das „besser“, das Frau Novak erwartet hat, ist schon passiert.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir in die Kommentare, was dein Kind glaubt, dass von ihm erwartet wird.",
+   "hooks": {
+    "a": "„Erwartet jetzt, dass ich besser werd.“"
+   },
+   "stimme": {
+    "flow_id": "959oyHGZiF46jCuAka6s",
+    "hook_a": {
+     "session_id": "ex4ecCrc33gOvInUqRqw",
+     "generation_id": "OmbBvULQvCDPP6YNe6wG"
+    },
+    "main": {
+     "session_id": "eczMvUJyNYEXSuuHjFQZ",
+     "generation_id": "juLqPuOqrcB47kwH3NmG"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), Videos 1–4 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 86.03
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-12 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/BP1Uq6iHZN.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1qaxfv03vfp606ppyhjh11",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1qaxgf03vgp606h0a8is6i",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1qaxgz03vhp606duewofoo",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1qaxhv03vjp606l32bpih3",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 139",
+   "reihe": "Angst, trotz Nachhilfe nicht besser zu werden",
+   "angst": "Angst, trotz Nachhilfe nicht besser zu werden",
+   "zeile": 139,
+   "kind": "Karla, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/959oyHGZiF46jCuAka6s",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-keiner-erfaehrt-dass-ich-nachhilfe-krieg",
    "slug": "keiner-erfaehrt-dass-ich-nachhilfe-krieg",
    "titel": "Ich hoff, keiner erfährt, dass ich Nachhilfe krieg.",
