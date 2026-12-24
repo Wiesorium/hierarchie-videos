@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-wenn-die-anderen-meine-note-sehen",
+   "slug": "wenn-die-anderen-meine-note-sehen",
+   "titel": "Was, wenn die anderen meine Note sehen?",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Was, wenn die anderen meine Note sehen?",
+   "thema": "Theo glaubt, alle schauen auf seine Note, dabei schaut fast jeder nur auf die eigene. Schrank: oben „die Pause nach der Rückgabe“, darunter eine Schublade pro Kind: „Max – sein Einser“, „Lea – ihr Vierer“, „Jakob – wie er’s zu Hause sagt“; der rosa Knoten „Theos Note“ bekommt ein Fragezeichen: Er liegt in keiner Schublade. Beleg: Lea zeigt ihren Vierer einfach her („Letztes Mal war’s ein Fünfer“), keiner lacht, Jakob fragt nur, wie sie geübt hat. Kleiner Schritt: Theo zeigt sein Heft einen Spalt weit, nur Lea. „Dann üben wir zusammen.“ Ehrlich: Die anderen sehen seine Note bis heute nicht – aber wer sie sieht, schaut zwei Sekunden hin.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind sein Heft nach der Rückgabe auch lieber versteckt.",
+   "hooks": {
+    "a": "„Wenn die anderen meine Note sehen?“"
+   },
+   "stimme": {
+    "flow_id": "pFJmEDg3twxOrevUmAcv",
+    "hook_a": {
+     "session_id": "Tm6VIkEJ1QInijfehMjY",
+     "generation_id": "lxqvGAa78tYDfM2ZQPBj"
+    },
+    "main": {
+     "session_id": "bzkweNkUWs9kyHSHmhlq",
+     "generation_id": "zs6EW9SMjE3MboiqKMVA"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („noch 20 weitere“), mit dem restlichen Guthaben: Videos 1–4 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 79.67
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-05 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/MgB7S3sG8c.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1k0vtu00oiod06gqzdidax",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1k0vub00ojod06g62gx0vy",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1k0vup00okod06fy36vfwe",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1k0vv400olod06ym11e7fw",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 181",
+   "reihe": "Angst, die Note zurückzubekommen",
+   "angst": "Angst, die Note zurückzubekommen",
+   "zeile": 181,
+   "kind": "Theo, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-max-hat-schon-wieder-einen-einser",
    "slug": "max-hat-schon-wieder-einen-einser",
    "titel": "Max hat schon wieder einen Einser.",
