@@ -1,0 +1,622 @@
+{
+ "slug": "wie-soll-ich-das-zu-hause-erklaeren",
+ "title": "Wie soll ich das zu Hause erklären?",
+ "cta": "eltern",
+ "hero": "theo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Wie soll ich das zu Hause …“",
+   "card": [
+    "Fünfer im Rucksack.",
+    "*Mama fragt gleich.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Theo ist zwölf und hat einen Fünfer im Rucksack. „Wie soll ich das zu Hause erklären?“, denkt er auf dem ganzen Heimweg und sammelt Ausreden. Dabei hat Mama noch nie nach einer Ausrede gefragt.",
+  "block1": "Theo bereitet die falsche Schublade vor, das Warum, dabei wollen seine Eltern fast immer etwas anderes wissen. Schau dir das als Schrank an. Oben: zu Hause erklären. Darunter links: warum die Note so ist. Da stapelt Theo seine Ausreden. In der Mitte: wie es ihm damit geht. Rechts: was er jetzt vorhat. Mitte und rechts sind leer.",
+  "rehook1": "Das ergibt gleich Sinn, wenn du hörst, was Mama wirklich fragt.",
+  "block2": "Theo kommt heim und sagt als Erstes: „Die Angabe war unfair.“ Mama schaut ihn an und fragt nur: „Wie geht’s dir damit?“ Darauf hat Theo keine Antwort vorbereitet. Er zuckt mit den Schultern, und die Ausreden bleiben einfach im Raum stehen.",
+  "rehook2": "Und jetzt vergleich das mal mit dem nächsten Test.",
+  "block3": "Beim nächsten Test fängt Theo rechts an: „Ich hab einen Fünfer. Ich will die Verben üben.“ Dann die Mitte: „Und ich bin ziemlich frustriert.“ Mama sagt: „Danke, dass du’s gleich sagst. Was brauchst du von mir?“ Nach dem Warum fragt an diesem Abend keiner mehr.",
+  "closing": "Mit welcher Schublade fängt dein Kind an, wenn es eine Note erklärt?",
+  "cta": "Frag heute nicht zuerst „Warum?“, sondern „Was brauchst du jetzt?“ Folg mir für mehr solche Sätze."
+ },
+ "question": [
+  "Mit welcher Schublade fängt dein Kind an,",
+  "wenn es eine Note erklärt?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "Frag nicht „Warum?“, sondern",
+   "„Was brauchst du jetzt?“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "tree",
+     "x": 900,
+     "w": 220,
+     "h": 440,
+     "in": "always",
+     "out": "Theo kommt heim"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#E8A33D",
+     "pants": "#3F4E6E",
+     "id": "theo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "denkt er auf",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei hat Mama",
+       "mood": "neutral"
+      },
+      {
+       "at": "Da stapelt Theo",
+       "mood": "worried"
+      },
+      {
+       "at": "Wie gehts dir",
+       "mood": "wow"
+      },
+      {
+       "at": "Er zuckt mit",
+       "mood": "sad"
+      },
+      {
+       "at": "Beim nächsten Test",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mama sagt Danke",
+       "mood": "smile"
+      },
+      {
+       "at": "Nach dem Warum",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er zuckt mit",
+       "kind": "shrug",
+       "dur": 1.3
+      }
+     ],
+     "talk": [
+      [
+       "Die Angabe war",
+       "end:unfair"
+      ],
+      [
+       "Ich hab einen",
+       "end:Verben üben"
+      ],
+      [
+       "Und ich bin",
+       "end:frustriert"
+      ]
+     ],
+     "hop": "Nach dem Warum"
+    },
+    {
+     "id": "p2",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 400,
+     "y": 1300,
+     "w": 90,
+     "h": 110,
+     "color": "#5E8C7A",
+     "z": 4.2,
+     "in": "always",
+     "out": "Theo kommt heim"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Theo bereitet die",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Theo bereitet die",
+     "beat": true,
+     "bpm": 132,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "theo0",
+     "text": "Wie soll ich das *zu* *Hause* …",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "sammelt Ausreden"
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "theo0",
+     "text": "Die Angabe war *unfair* … alle hatten schlecht …",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 32,
+     "in": "sammelt Ausreden",
+     "out": "Dabei hat Mama"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Theo, zwölf, *2. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Theo ist zwölf",
+     "out": "einen Fünfer im"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "im Rucksack: *ein Fünfer*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "einen Fünfer im",
+     "out": "Dabei hat Mama"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "nach Ausreden gefragt: *noch nie*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat Mama",
+     "out": "Theo bereitet die"
+    }
+   ]
+  },
+  {
+   "at": "Theo bereitet die",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "warum",
+       "geht",
+       "vor"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "zu Hause erklären",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben zu Hause"
+      },
+      "warum": {
+       "label": "warum die Note so ist",
+       "color": "kids",
+       "size": 26,
+       "in": "Darunter links warum",
+       "states": [
+        {
+         "at": "Da stapelt Theo",
+         "state": "heavy"
+        },
+        {
+         "at": "Nach dem Warum",
+         "state": "dim"
+        }
+       ],
+       "sub": "Ausreden"
+      },
+      "geht": {
+       "label": "wie es ihm geht",
+       "color": "fresh",
+       "size": 28,
+       "in": "In der Mitte",
+       "states": [
+        {
+         "at": "Mitte und rechts",
+         "state": "empty"
+        },
+        {
+         "at": "Dann die Mitte",
+         "state": "normal"
+        },
+        {
+         "at": "Dann die Mitte+0.4",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "?"
+      },
+      "vor": {
+       "label": "was er jetzt vorhat",
+       "color": "fresh",
+       "size": 28,
+       "in": "Rechts was er",
+       "states": [
+        {
+         "at": "Mitte und rechts+0.3",
+         "state": "empty"
+        },
+        {
+         "at": "fängt Theo rechts",
+         "state": "normal"
+        },
+        {
+         "at": "fängt Theo rechts+0.4",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "?"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "vorbereitet: *nur das Warum*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Theo bereitet die",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Da stapelt Theo"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "links: *ein Stapel Ausreden*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Da stapelt Theo",
+     "out": "Mitte und rechts"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Mitte und rechts: *leer*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Mitte und rechts",
+     "out": "Das ergibt gleich"
+    }
+   ]
+  },
+  {
+   "at": "Das ergibt gleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Das ergibt *gleich Sinn* …",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Das ergibt gleich",
+     "out": "wenn du hörst"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "… wenn du hörst, *was Mama wirklich fragt*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "wenn du hörst",
+     "out": "Theo kommt heim"
+    }
+   ]
+  },
+  {
+   "at": "Theo kommt heim",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "p16",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "Theo kommt heim",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Theo kommt heim",
+     "out": "end"
+    },
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#D98CA8",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "in": "Theo kommt heim",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Wie gehts dir",
+       "mood": "smile"
+      },
+      {
+       "at": "Mama sagt Danke",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Wie gehts dir",
+       "end:damit"
+      ],
+      [
+       "Mama sagt Danke",
+       "end:von mir"
+      ]
+     ]
+    },
+    {
+     "id": "b18",
+     "type": "bubble",
+     "from": "theo0",
+     "text": "Die Angabe war *unfair*.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 260,
+     "size": 36,
+     "in": "Die Angabe war",
+     "out": "Mama schaut ihn"
+    },
+    {
+     "id": "b19",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Wie geht’s dir *damit*?",
+     "x": 580,
+     "y": 1050,
+     "maxW": 260,
+     "size": 36,
+     "in": "Wie gehts dir",
+     "out": "Darauf hat Theo"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "darauf: *keine Antwort vorbereitet*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Darauf hat Theo",
+     "out": "Und jetzt vergleich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "Und jetzt vergleich das mal *mit dem nächsten Test*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und jetzt vergleich",
+     "out": "Beim nächsten Test"
+    }
+   ]
+  },
+  {
+   "at": "Beim nächsten Test",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "theo0",
+     "text": "Ich hab einen Fünfer. Ich will die *Verben* üben.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 280,
+     "size": 32,
+     "in": "Ich hab einen",
+     "out": "Dann die Mitte"
+    },
+    {
+     "id": "b23",
+     "type": "bubble",
+     "from": "theo0",
+     "text": "Und ich bin ziemlich *frustriert*.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 260,
+     "size": 34,
+     "in": "Und ich bin",
+     "out": "Mama sagt Danke"
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Danke, dass du’s gleich sagst. Was *brauchst* *du* von mir?",
+     "x": 590,
+     "y": 1050,
+     "maxW": 300,
+     "size": 30,
+     "in": "Mama sagt Danke",
+     "out": "Nach dem Warum"
+    },
+    {
+     "id": "i25",
+     "type": "icon",
+     "kind": "heart",
+     "x": 560,
+     "y": 1120,
+     "size": 50,
+     "in": "Nach dem Warum",
+     "out": "end"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "nächster Test: *rechts anfangen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Beim nächsten Test",
+     "out": "Ich hab einen"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "nach dem Warum: *fragt keiner mehr*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Nach dem Warum",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "denkt er auf",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Theo bereitet die",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Mitte und rechts",
+   "x": 540,
+   "y": 701
+  },
+  {
+   "at": "Das ergibt gleich",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Wie gehts dir",
+   "x": 580,
+   "y": 1050
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "fängt Theo rechts",
+   "x": 847,
+   "y": 701
+  },
+  {
+   "at": "Nach dem Warum",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}

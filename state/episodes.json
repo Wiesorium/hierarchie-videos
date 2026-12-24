@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-wie-soll-ich-das-zu-hause-erklaeren",
+   "slug": "wie-soll-ich-das-zu-hause-erklaeren",
+   "titel": "Wie soll ich das zu Hause erklären?",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Wie soll ich das zu Hause erklären?",
+   "thema": "Theo bereitet die falsche Schublade vor: das Warum. Schrank: oben „zu Hause erklären“, darunter „warum die Note so ist – Ausreden“ (voll), „wie es ihm geht“ und „was er jetzt vorhat“ (leer). Zu Hause sagt er „Die Angabe war unfair.“ – Mama fragt nur „Wie geht’s dir damit?“, darauf hat Theo keine Antwort. Beim nächsten Test fängt er rechts an („Ich hab einen Fünfer. Ich will die Verben üben.“), dann die Mitte („Und ich bin ziemlich frustriert.“); Mama: „Danke, dass du’s gleich sagst. Was brauchst du von mir?“ Nach dem Warum fragt keiner mehr.",
+   "cta": "eltern",
+   "cta_text": "Frag heute nicht zuerst „Warum?“, sondern „Was brauchst du jetzt?“ Folg mir für mehr solche Sätze.",
+   "hooks": {
+    "a": "„Wie soll ich das zu Hause …“"
+   },
+   "stimme": {
+    "flow_id": "pFJmEDg3twxOrevUmAcv",
+    "hook_a": {
+     "session_id": "eQQMSOCsPgnssPFPu3A1",
+     "generation_id": "wqVqBb9iwakHT0jxklo8"
+    },
+    "main": {
+     "session_id": "heRVNgDeetOg3ABHna4B",
+     "generation_id": "DOOFlcp469p357yx8O4X"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („noch 20 weitere“), mit dem restlichen Guthaben: Videos 1–4 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 85.1
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-13 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/MC6mR6verT.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1pm9rv03gip6060ysjpz7h",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1pm9sf03gjp606uzyhsy72",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1pm9sy03gkp60622srh7og",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1pm9tp03glp606sf9cy9zs",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 181",
+   "reihe": "Angst, die Note zurückzubekommen",
+   "angst": "Angst, die Note zurückzubekommen",
+   "zeile": 181,
+   "kind": "Theo, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-ich-bin-ein-fuenfer-schueler",
    "slug": "ich-bin-ein-fuenfer-schueler",
    "titel": "Ich bin ein Fünfer-Schüler, das wird nie besser.",
