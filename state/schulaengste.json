@@ -1499,10 +1499,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Die Lehrer denken, ich gehör nicht hierher.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-ich-gehoer-nicht-hierher",
+     "titel": "Die Lehrer denken, ich gehör nicht hierher.",
+     "online": "2027-01-29 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Reaktion Mitschüler",

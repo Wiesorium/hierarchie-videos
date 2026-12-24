@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-ich-gehoer-nicht-hierher",
+   "slug": "ich-gehoer-nicht-hierher",
+   "titel": "Die Lehrer denken, ich gehör nicht hierher.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Die Lehrer denken, ich gehör nicht hierher.",
+   "thema": "Matteo baut aus drei roten Wörtern einen Turm bis ganz nach oben. Schrank als Turm: ganz unten, was wirklich am Rand steht: „Rechenweg fehlt“ (grün); darüber „Ich hab was falsch gemacht“, „Ich kann Mathe nicht“ und ganz oben „Ich gehör nicht hierher“ (rot, schwer). Rehook: „Merk dir die unterste Schublade.“ Nach der Stunde fragt Matteo nach; Herr Huber: „Dein Ergebnis war richtig. Ich will nur sehen, wie du denkst.“ Der Turm fällt zusammen, übrig bleibt „den Rechenweg aufschreiben“ – das kann man üben. Bei der nächsten Hausübung schreibt Matteo jeden Schritt hin, Herr Huber zeichnet einen Haken daneben.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir die letzte Randbemerkung deines Kindes in die Kommentare.",
+   "hooks": {
+    "a": "„Ich gehör nicht hierher.“"
+   },
+   "stimme": {
+    "flow_id": "iZKzSyF1vYmv8u18Xl7F",
+    "hook_a": {
+     "session_id": "dCBbMEsoFBIFodCbqgCU",
+     "generation_id": "3y1yFjedoeufHYrJc9z7"
+    },
+    "main": {
+     "session_id": "qJKYGj58HIt22762QlA7",
+     "generation_id": "Dw90iWfSifsMKz1Patt6"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 zu Mittag auf Martins Wunsch („noch 20 weitere“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 78.17
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-29 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/bizWchRvn9.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1jb0ok07xbp706tjjss79y",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1jb0p407xcp706klld83ns",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1jb0pm07xdp706gp0vzbk7",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1jb0qa07xep706j9gdjhe6",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 104",
+   "reihe": "Angst vor schlechteren Noten an der neuen Schule",
+   "angst": "Angst vor schlechteren Noten an der neuen Schule",
+   "zeile": 104,
+   "kind": "Matteo, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-hier-bin-ich-hinten",
    "slug": "hier-bin-ich-hinten",
    "titel": "In der alten Klasse war ich vorne dabei – hier bin ich hinten.",
