@@ -4,6 +4,75 @@
   {
    "datum": "2026-12-24",
    "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 139",
+   "reihe": "Angst, trotz Nachhilfe nicht besser zu werden",
+   "angst": "Angst, trotz Nachhilfe nicht besser zu werden",
+   "zeile": 139,
+   "kind": "Karla, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/959oyHGZiF46jCuAka6s",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-auch-beim-zweiten-mal-nicht",
+   "slug": "auch-beim-zweiten-mal-nicht",
+   "titel": "Ich versteh’s auch beim zweiten Mal nicht.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich versteh’s auch beim zweiten Mal nicht.",
+   "thema": "„Nicht verstanden“ klingt nach allem, bei Karla fehlt aber nur ein einziger Schritt. Schrank: oben „Gleichungen lösen“, darunter „Klammern auflösen – kann sie“, „beide Seiten gleich – kann sie auch“, „x auf eine Seite – hier hakt es“. Folge: Lena erklärt beim zweiten Mal wieder alles von vorne; Karla kennt die ersten Schritte, schaltet ab und ist beim schweren Schritt müde – wieder „nicht verstanden“. Kleiner Schritt: „Rechne vor, bis du nicht weiterweißt.“ – Karla rechnet zwei Schritte allein und bleibt beim x stehen; ab da nur noch dieser Schritt, fünfmal mit anderen Zahlen; am Ende zweimal ganz allein.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind auch Nachhilfe hat und trotzdem oft „nicht verstanden“ sagt.",
+   "hooks": {
+    "a": "„Auch beim zweiten Mal nicht.“"
+   },
+   "stimme": {
+    "flow_id": "959oyHGZiF46jCuAka6s",
+    "hook_a": {
+     "session_id": "jFAHuOy2631N5z8JSkZV",
+     "generation_id": "astakAYp040of3XMpuca"
+    },
+    "main": {
+     "session_id": "yNzES4WMAVN3xMxcuW5a",
+     "generation_id": "eQSrDHdlLZ7eVhSvstrk"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), Videos 1–4 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 78.6
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-06 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/DYozAixen9.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1qan2r029pnc07ox4tkheo",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1qan37029qnc072pmuqwdd",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1qan3m029rnc07dbgk5zae",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1qan43029snc0795en918g",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 186",
    "reihe": "Angst vor Leichtsinnsfehlern",
    "angst": "Angst vor Leichtsinnsfehlern",

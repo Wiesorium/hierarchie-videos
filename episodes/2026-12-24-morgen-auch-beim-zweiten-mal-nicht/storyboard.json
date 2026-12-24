@@ -1,0 +1,567 @@
+{
+ "slug": "auch-beim-zweiten-mal-nicht",
+ "title": "Ich versteh’s auch beim zweiten Mal nicht.",
+ "cta": "folgen",
+ "hero": "karla0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Auch beim zweiten Mal nicht.“",
+   "card": [
+    "Nachhilfe, zweite Stunde.",
+    "*Wieder nichts verstanden?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Karla ist zwölf und hat seit zwei Wochen Mathe-Nachhilfe bei Lena. „Ich versteh’s auch beim zweiten Mal nicht“, sagt sie, als Lena die Gleichungen noch einmal erklärt. Dabei hat Karla den ersten Schritt längst verstanden.",
+  "block1": "„Nicht verstanden“ klingt nach allem, bei Karla fehlt aber nur ein einziger Schritt. Schau dir das als Schrank an. Oben: Gleichungen lösen. Darunter: Klammern auflösen, das kann sie. Auf beiden Seiten dasselbe rechnen, das kann sie auch. Und dann das x auf eine Seite bringen. Nur da hakt es.",
+  "rehook1": "Warte – es wird noch schlimmer.",
+  "block2": "Lena erklärt beim zweiten Mal wieder alles von vorne, so gründlich sie kann. Karla kennt die ersten Schritte schon und schaltet ab. Als der schwierige Schritt kommt, ist sie müde. Und wieder heißt es: nicht verstanden.",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "In der dritten Stunde sagt Lena: „Rechne vor, bis du nicht weiterweißt.“ Karla rechnet zwei Schritte allein und bleibt beim x stehen. Ab da erklärt Lena nur noch diesen einen Schritt, fünfmal mit anderen Zahlen. Am Ende schafft Karla ihn zweimal ganz allein.",
+  "closing": "Bis zu welchem Schritt kommt dein Kind allein?",
+  "cta": "Folg mir, wenn dein Kind auch Nachhilfe hat und trotzdem oft „nicht verstanden“ sagt."
+ },
+ "question": [
+  "Bis zu welchem Schritt",
+  "kommt dein Kind allein?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn dein Kind trotz Nachhilfe",
+   "„nicht verstanden“ sagt"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9C6BB5",
+     "pants": "#3F4E6E",
+     "id": "karla0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ich verstehs auch",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei hat Karla",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nur da hakt",
+       "mood": "worried"
+      },
+      {
+       "at": "schaltet ab",
+       "mood": "sad"
+      },
+      {
+       "at": "In der dritten",
+       "mood": "neutral"
+      },
+      {
+       "at": "bleibt beim x",
+       "mood": "open"
+      },
+      {
+       "at": "Am Ende schafft",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Ich verstehs auch",
+       "end:Mal nicht"
+      ]
+     ],
+     "hop": "Am Ende schafft"
+    },
+    {
+     "role": "woman",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#6FA3A8",
+     "pants": "#4F5560",
+     "id": "lena0",
+     "type": "figure",
+     "x": 830,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "end",
+     "talk": [
+      [
+       "Lena erklärt beim",
+       "end:sie kann"
+      ],
+      [
+       "Rechne vor bis",
+       "end:nicht weiterweißt"
+      ]
+     ]
+    },
+    {
+     "id": "gl",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 520,
+     "y": 1348,
+     "w": 170,
+     "h": 46,
+     "text": [
+      "2(x + 3) = 14"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Nicht verstanden klingt",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Nicht verstanden klingt",
+     "beat": true,
+     "bpm": 126,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "karla0",
+     "text": "Auch beim *zweiten* *Mal* nicht.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Ich verstehs auch"
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "karla0",
+     "text": "Ich versteh’s auch beim *zweiten* *Mal* nicht.",
+     "x": 430,
+     "y": 975,
+     "maxW": 290,
+     "size": 34,
+     "in": "Ich verstehs auch",
+     "out": "Dabei hat Karla"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Karla, zwölf, *2. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Karla ist zwölf",
+     "out": "bei Lena"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "seit zwei Wochen: *Nachhilfe bei Lena*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "bei Lena",
+     "out": "Dabei hat Karla"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "den ersten Schritt: *längst verstanden*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat Karla",
+     "out": "Nicht verstanden klingt"
+    }
+   ]
+  },
+  {
+   "at": "Nicht verstanden klingt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "kl",
+       "bs",
+       "x"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Gleichungen lösen",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben Gleichungen lösen"
+      },
+      "kl": {
+       "label": "Klammern auflösen",
+       "color": "fresh",
+       "size": 28,
+       "in": "Darunter Klammern auflösen",
+       "states": [
+        {
+         "at": "das kann sie",
+         "state": "gold"
+        },
+        {
+         "at": "schaltet ab",
+         "state": "dim"
+        },
+        {
+         "at": "Karla rechnet",
+         "state": "gold"
+        }
+       ],
+       "sub": "kann sie"
+      },
+      "bs": {
+       "label": "beide Seiten gleich",
+       "color": "fresh",
+       "size": 28,
+       "in": "Auf beiden Seiten",
+       "states": [
+        {
+         "at": "das kann sie auch",
+         "state": "gold"
+        },
+        {
+         "at": "schaltet ab+0.2",
+         "state": "dim"
+        },
+        {
+         "at": "Karla rechnet+0.4",
+         "state": "gold"
+        }
+       ],
+       "sub": "kann sie auch"
+      },
+      "x": {
+       "label": "x auf eine Seite",
+       "color": "kids",
+       "size": 28,
+       "in": "Und dann das",
+       "states": [
+        {
+         "at": "Nur da hakt",
+         "state": "heavy"
+        },
+        {
+         "at": "bleibt beim x",
+         "state": "glow"
+        },
+        {
+         "at": "Am Ende schafft",
+         "state": "gold"
+        }
+       ],
+       "sub": "hier hakt es"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "„nicht verstanden“: *nur ein Schritt*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Nicht verstanden klingt",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Nur da hakt"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "nur da *hakt es*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Nur da hakt",
+     "out": "Warte es wird"
+    }
+   ]
+  },
+  {
+   "at": "Warte es wird",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Warte – *es wird noch schlimmer.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Warte es wird",
+     "out": "Lena erklärt beim"
+    }
+   ]
+  },
+  {
+   "at": "Lena erklärt beim",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "b15",
+     "type": "bubble",
+     "from": "lena0",
+     "text": "Also, zuerst die *Klammern* …",
+     "x": 590,
+     "y": 1050,
+     "maxW": 260,
+     "size": 34,
+     "in": "Lena erklärt beim",
+     "out": "Karla kennt die"
+    },
+    {
+     "id": "i16",
+     "type": "icon",
+     "kind": "zzz",
+     "x": 430,
+     "y": 1060,
+     "size": 56,
+     "in": "schaltet ab",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "die ersten Schritte: *kennt sie schon*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Karla kennt die",
+     "out": "ist sie müde"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "beim schweren Schritt: *müde*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "ist sie müde",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Ich zeig dir, wie das *konkret aussieht*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "In der dritten"
+    }
+   ]
+  },
+  {
+   "at": "In der dritten",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b20",
+     "type": "bubble",
+     "from": "lena0",
+     "text": "Rechne vor, bis du *nicht* *weiterweißt*.",
+     "x": 590,
+     "y": 1050,
+     "maxW": 280,
+     "size": 34,
+     "in": "Rechne vor bis",
+     "out": "Karla rechnet"
+    },
+    {
+     "id": "card21",
+     "type": "card",
+     "x": 590,
+     "y": 1170,
+     "lines": [
+      "nur dieser Schritt:",
+      "*fünfmal, andere Zahlen*"
+     ],
+     "size": 28,
+     "in": "Ab da erklärt",
+     "out": "end"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "zwei Schritte: *allein*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Karla rechnet",
+     "out": "Ab da erklärt"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "nur noch *dieser eine Schritt*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Ab da erklärt",
+     "out": "Am Ende schafft"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "*zweimal ganz allein*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Am Ende schafft",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ich verstehs auch",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Nicht verstanden klingt",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Nur da hakt",
+   "x": 847,
+   "y": 701
+  },
+  {
+   "at": "Warte es wird",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "ist sie müde",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Ich zeig dir",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "bleibt beim x",
+   "x": 847,
+   "y": 701
+  },
+  {
+   "at": "Am Ende schafft",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}
