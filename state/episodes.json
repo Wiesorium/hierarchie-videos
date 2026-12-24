@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-mathe-ist-doch-einfach",
+   "slug": "mathe-ist-doch-einfach",
+   "titel": "Zu Hause heißt es: „Mathe ist doch einfach!“",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Zu Hause heißt es: „Mathe ist doch einfach!“",
+   "thema": "„Einfach“ sagt, wie hoch Papa im Schrank steht, nicht wie schwer die Aufgabe für Julian ist. Zwei Schränke: Papa – „38 + 7 = 45“, eine Schublade ganz oben; Julian – „38 + 7“ mit drei Stufen („bis zur 40“, „7 = 2 + 5 zerlegen“, „40 + 5“). Label (Nr. 39): Von-oben-Sätze – von oben wahr, von unten hört das Kind: Wenn es einfach ist und ich es nicht kann, stimmt was mit mir nicht. Kleiner Schritt: Papa sagt „Für mich ist das inzwischen leicht. Zeig mir, wo du gerade stehst.“ – Julian zeigt zwei Stufen, die gehen, nur das Zerlegen fehlt. „Dann üben wir nur das.“",
+   "cta": "eltern",
+   "cta_text": "Sag statt „Das ist doch einfach!“ lieber: „Zeig mir, wo du gerade stehst.“ Folg mir für mehr solche Sätze.",
+   "hooks": {
+    "a": "„Mathe ist doch einfach!“"
+   },
+   "stimme": {
+    "flow_id": "ggsBtVkr3QgrRHHJ1kMd",
+    "hook_a": {
+     "session_id": "aQYJClwPGCGjDF4S3jGV",
+     "generation_id": "htNLhVlVfgLaQLbAD4hS"
+    },
+    "main": {
+     "session_id": "zuyNpTUv3m6FpOt0zuR5",
+     "generation_id": "SzOtSUfcVZ0KMrwVe5Lg"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), dritte Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 86.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-01 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/HaCkPU3OVj.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1ekmv40422p706ftiu95fl",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1ekmvn0423p706sqma8428",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1ekmw50424p7068yylp38z",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1ekmww0425p706wadfhoye",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 34",
+   "reihe": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "angst": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "zeile": 34,
+   "kind": "Julian, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-ich-bin-halt-kein-mathe-mensch",
    "slug": "ich-bin-halt-kein-mathe-mensch",
    "titel": "Ich bin halt kein Mathe-Mensch.",
