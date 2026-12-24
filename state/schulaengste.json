@@ -1519,10 +1519,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Ich hätte nie auf diese Schule gehen sollen.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-nie-auf-diese-schule-gehen-sollen",
+     "titel": "Ich hätte nie auf diese Schule gehen sollen.",
+     "online": "2027-02-02 12:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Versagensangst vor Eltern",

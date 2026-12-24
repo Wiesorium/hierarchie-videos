@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-nie-auf-diese-schule-gehen-sollen",
+   "slug": "nie-auf-diese-schule-gehen-sollen",
+   "titel": "Ich hätte nie auf diese Schule gehen sollen.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ich hätte nie auf diese Schule gehen sollen.",
+   "thema": "Matteo vergleicht seinen zweiten Monat im Gymnasium mit seinem vierten Jahr in der Volksschule. Schrank mit zwei Spalten: links „Volksschule – vier Jahre“ mit ganz unten „Bauchweh, Heimweh – keine Freunde“ und darüber „Freunde, Routine, Einser“; rechts „Gymnasium – zwei Monate“ mit nur der untersten Schublade „der Anfang – schwer“ und einem leeren Fach „?“. Beleg: Mamas Zeichnung aus der ersten Klasse – ein Bub mit Tränen vor einem großen Haus, „Matteo will nie wieder hingehen“. Kleiner Schritt: statt „War das ein Fehler?“ die Frage „Was kommt in die zweite Schublade?“ – mit Finn im Bus, Geografie, die Pausen im Hof. Ehrlich: Der Anfang bleibt schwer, aber er ist ein Anfang, kein Urteil.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so einen Anfang auseinandersortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Nie auf diese Schule gehen sollen.“"
+   },
+   "stimme": {
+    "flow_id": "iZKzSyF1vYmv8u18Xl7F",
+    "hook_a": {
+     "session_id": "DNFmQUPQsmvwJYZtYzc7",
+     "generation_id": "FATRXXmkcofCk5vU0hKw"
+    },
+    "main": {
+     "session_id": "Q6L2B6Pxvd3bzOdirl6o",
+     "generation_id": "in9UkOH4nbzeJHsGSBfY"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 zu Mittag auf Martins Wunsch („noch 20 weitere“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 89.53
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-02 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/XIT47WgE3O.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1jdpoe00dqsj07454zd3tf",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1jdpop00drsj07mnd0s26t",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1jdpox00dssj07rnj4zv34",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1jdppb00dtsj0761aqvznz",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 104",
+   "reihe": "Angst vor schlechteren Noten an der neuen Schule",
+   "angst": "Angst vor schlechteren Noten an der neuen Schule",
+   "zeile": 104,
+   "kind": "Matteo, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-wie-bist-du-ueberhaupt-ins-gymi-gekommen",
    "slug": "wie-bist-du-ueberhaupt-ins-gymi-gekommen",
    "titel": "„Wie bist du überhaupt ins Gymi gekommen?“",
