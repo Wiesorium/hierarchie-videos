@@ -1679,10 +1679,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "Die anderen denken, ich bin blöd.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-die-anderen-denken-ich-bin-bloed",
+     "titel": "Die anderen denken, ich bin blöd.",
+     "online": "2027-02-11 12:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zukunftslabel",

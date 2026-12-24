@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-die-anderen-denken-ich-bin-bloed",
+   "slug": "die-anderen-denken-ich-bin-bloed",
+   "titel": "Die anderen denken, ich bin blöd.",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Die anderen denken, ich bin blöd.",
+   "thema": "Von außen sehen zwei Schubladen gleich aus. Schrank: oben „ein leeres Blatt“, darunter „nicht gewusst“ und „nicht rangekommen – gewusst“; Marie gehört rechts, glaubt aber, alle sehen links. Label (Rehook Nr. 38): Blackout – kein Zeichen von Dummheit; er passiert, wenn die Aufregung so groß wird, dass man an Gelerntes nicht rankommt, auch Erwachsenen bei Prüfungen und Vorträgen. Solange Marie schweigt, bleibt für die anderen nur links. Kleiner Schritt: ein Satz zu Ella („Ich hatte einen Blackout. Gelernt hab ich.“) – Ella: „Kenn ich. Bei mir war’s letztes Jahr in Mathe.“ Ehrlich: Wer gekichert hat, weiß Marie immer noch nicht.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Blackout“ als Nachricht.",
+   "hooks": {
+    "a": "„Die anderen denken, ich bin blöd.“"
+   },
+   "stimme": {
+    "flow_id": "EnIhvsVJIa1fnzpJVCwY",
+    "hook_a": {
+     "session_id": "yxZTlOio3Agh1cZ0LzBU",
+     "generation_id": "KgAaPwWqsVnEPjU9K66g"
+    },
+    "main": {
+     "session_id": "x0doRVhEq2GWiU1AeuOJ",
+     "generation_id": "5i1YZeVlgl6jM1lu6Fl7"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.0
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-11 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/BLC9remoGn.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1q7jcz027ync0774pfdtjn",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1q7jdf027znc07ogyqo0yo",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1q7jdv0280nc07717zxhma",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1q7jeg0281nc07gdr5h3dg",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 180",
+   "reihe": "Angst vor dem Blackout",
+   "angst": "Angst vor dem Blackout",
+   "zeile": 180,
+   "kind": "Marie, dreizehn, 3. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-sie-glaubt-mir-nicht-dass-ich-gelernt-hab",
    "slug": "sie-glaubt-mir-nicht-dass-ich-gelernt-hab",
    "titel": "Sie glaubt mir nicht, dass ich gelernt hab.",

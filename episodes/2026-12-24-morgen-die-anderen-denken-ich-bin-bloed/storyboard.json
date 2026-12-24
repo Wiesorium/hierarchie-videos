@@ -1,0 +1,528 @@
+{
+ "slug": "die-anderen-denken-ich-bin-bloed",
+ "title": "Die anderen denken, ich bin blöd.",
+ "cta": "nachricht",
+ "hero": "marie0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die anderen denken, ich bin blöd.“",
+   "card": [
+    "Rückgabe: fast leer.",
+    "*Jemand kichert.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Marie ist dreizehn, und als Frau Berger die Bio-Tests zurückgibt, kichert hinter ihr jemand. „Die anderen denken, ich bin blöd“, denkt Marie und wird rot. Dabei weiß sie gar nicht, worüber gekichert wurde.",
+  "block1": "Von außen sehen zwei Schubladen gleich aus, und keiner sieht, in welche Maries Blatt gehört. Schau dir das als Schrank an. Oben: ein leeres Blatt. Darunter links: nicht gewusst. Rechts: gewusst, aber nicht rangekommen. Marie hatte einen Blackout, also rechts. Aber sie glaubt, alle sehen links.",
+  "rehook1": "Dafür gibt’s einen Namen, und den kennt fast jeder: Blackout.",
+  "block2": "Ein Blackout ist kein Zeichen von Dummheit. Er passiert, wenn die Aufregung so groß wird, dass man an Gelerntes nicht rankommt. Das passiert auch Erwachsenen, bei Prüfungen und bei Vorträgen. Aber solange Marie nichts sagt, bleibt für die anderen nur die linke Schublade.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "In der Pause sagt Marie zu Ella nur einen Satz: „Ich hatte einen Blackout. Gelernt hab ich.“ Ella nickt sofort: „Kenn ich. Bei mir war’s letztes Jahr in Mathe.“ Wer gekichert hat, weiß Marie immer noch nicht. Aber Ella weiß jetzt, in welche Schublade das Blatt gehört.",
+  "closing": "Kennt dein Kind ein Wort für das, was ihm im Test passiert?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Blackout“ als Nachricht."
+ },
+ "question": [
+  "Kennt dein Kind ein Wort für das,",
+  "was ihm im Test passiert?"
+ ],
+ "endcard": {
+  "title": "Schreib mir „Blackout“",
+  "pill": "für Eltern",
+  "lines": [
+   "wenn dein Kind gerade",
+   "so etwas erlebt"
+  ],
+  "button": "Nachricht schreiben"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#8A9A5B",
+     "pants": "#3F4E6E",
+     "id": "marie0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Die anderen denken",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei weiß sie",
+       "mood": "neutral"
+      },
+      {
+       "at": "alle sehen links",
+       "mood": "worried"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "neutral"
+      },
+      {
+       "at": "Kenn ich Bei",
+       "mood": "smile"
+      },
+      {
+       "at": "in welche Schublade",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Ich hatte einen",
+       "end:hab ich"
+      ]
+     ],
+     "hop": "in welche Schublade"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 760,
+     "look": "right",
+     "mood": "laugh",
+     "in": "always",
+     "out": "Von außen sehen"
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#E59AA0",
+     "pants": "#6B6F8A",
+     "id": "ella0",
+     "type": "figure",
+     "x": 960,
+     "look": "left",
+     "mood": "laugh",
+     "in": "always",
+     "out": "Von außen sehen"
+    },
+    {
+     "id": "p2",
+     "type": "prop",
+     "kind": "phone",
+     "x": 860,
+     "y": 1230,
+     "w": 70,
+     "h": 110,
+     "z": 5,
+     "in": "always",
+     "out": "Von außen sehen"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Von außen sehen",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Von außen sehen",
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "marie0",
+     "text": "Die anderen denken, ich bin *blöd*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 290,
+     "size": 36,
+     "in": "always",
+     "out": "Dabei weiß sie"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Marie, dreizehn, *3. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Marie ist dreizehn",
+     "out": "kichert hinter ihr"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "hinten: *jemand kichert*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "kichert hinter ihr",
+     "out": "Dabei weiß sie"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "worüber? *Weiß sie nicht.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei weiß sie",
+     "out": "Von außen sehen"
+    }
+   ]
+  },
+  {
+   "at": "Von außen sehen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "nicht",
+       "ran"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "ein leeres Blatt",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben ein leeres"
+      },
+      "nicht": {
+       "label": "nicht gewusst",
+       "color": "baby",
+       "size": 32,
+       "in": "Darunter links nicht",
+       "states": [
+        {
+         "at": "alle sehen links",
+         "state": "heavy+red"
+        },
+        {
+         "at": "in welche Schublade",
+         "state": "dim"
+        }
+       ]
+      },
+      "ran": {
+       "label": "nicht rangekommen",
+       "color": "fresh",
+       "size": 30,
+       "in": "Rechts gewusst aber",
+       "states": [
+        {
+         "at": "Marie hatte einen",
+         "state": "glow"
+        },
+        {
+         "at": "in welche Schublade",
+         "state": "gold"
+        }
+       ],
+       "sub": "gewusst"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "von außen: *gleich*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Von außen sehen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Marie hatte einen"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Marie: *rechts*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Marie hatte einen",
+     "out": "alle sehen links"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "sie glaubt: *alle sehen links*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "alle sehen links",
+     "out": "Dafür gibts einen"
+    }
+   ]
+  },
+  {
+   "at": "Dafür gibts einen",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st13",
+     "type": "stamp",
+     "text": "Blackout",
+     "x": 540,
+     "y": 870,
+     "rot": -0.06,
+     "size": 60,
+     "in": "den kennt fast",
+     "out": "Ein Blackout ist"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Dafür gibt’s *einen Namen* …",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Dafür gibts einen",
+     "out": "Ein Blackout ist"
+    }
+   ]
+  },
+  {
+   "at": "Ein Blackout ist",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Blackout: *kein Zeichen von Dummheit*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Ein Blackout ist",
+     "out": "Das passiert auch"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "*auch Erwachsenen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Das passiert auch",
+     "out": "Aber solange Marie"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "solange sie schweigt: *nur links*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Aber solange Marie",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "So. *Jetzt der wichtige Teil.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#E59AA0",
+     "pants": "#6B6F8A",
+     "id": "ella1",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "in": "In der Pause",
+     "out": "end",
+     "talk": [
+      [
+       "Kenn ich Bei",
+       "end:in Mathe"
+      ]
+     ]
+    },
+    {
+     "id": "b19",
+     "type": "bubble",
+     "from": "marie0",
+     "text": "Ich hatte einen *Blackout*. Gelernt hab ich.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 280,
+     "size": 32,
+     "in": "Ich hatte einen",
+     "out": "Ella nickt sofort"
+    },
+    {
+     "id": "b20",
+     "type": "bubble",
+     "from": "ella1",
+     "text": "Kenn ich. Bei mir war’s letztes Jahr in *Mathe*.",
+     "x": 610,
+     "y": 1030,
+     "maxW": 280,
+     "size": 32,
+     "in": "Kenn ich Bei",
+     "out": "Wer gekichert hat"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "wer gekichert hat: *weiß sie nicht*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Wer gekichert hat",
+     "out": "in welche Schublade"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Ella weiß: *rechts*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "in welche Schublade",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Die anderen denken",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Von außen sehen",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "alle sehen links",
+   "x": 310,
+   "y": 701
+  },
+  {
+   "at": "den kennt fast",
+   "x": 540,
+   "y": 870
+  },
+  {
+   "at": "Aber solange Marie",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "So Jetzt der",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Kenn ich Bei",
+   "x": 610,
+   "y": 1030
+  },
+  {
+   "at": "in welche Schublade",
+   "x": 770,
+   "y": 701
+  }
+ ]
+}
