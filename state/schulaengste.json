@@ -1378,16 +1378,18 @@
   },
   {
    "angst": "Angst vor dem Notendruck in der 4. Klasse",
-   "status": "offen",
+   "status": "in Arbeit",
    "kind": "Lina, zehn, 4. Klasse Volksschule; Mama Barbara (brauner Dutt, petrolfarbener Pulli), Papa Daniel (kurze dunkle Haare, terrakottafarbener Pulli), großer Bruder Felix (dreizehn, Gymnasium; noch nicht im Bild). Lina: lange dunkle Haare, fliederfarbenes Shirt, blaue Hose. Klassenlehrerin Frau Steiner (roter Dutt, hellblaue Strickjacke). Max (blonde Haare, sandfarbenes Shirt, lauter Einser, hat Angst vor dem ersten Zweier), Sara (schwarzer Pferdeschwanz, rosa Shirt, rechnet laut ihren Schnitt). Stoff: Notendruck vor dem Gymnasium; Mathe-Tests (Einmaleins 1, schriftlich dividieren 2, Sachaufgaben 3, Geometrie 1, Schnitt 1,8), Aufsätze in Deutsch (Absätze). Orte: Küche am Abend, Schreibtisch, Klassenzimmer mit Bänken, Pausenhof mit Bank und Baum. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich darf mir jetzt keinen einzigen Dreier mehr leisten.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-keinen-einzigen-dreier-mehr",
+     "titel": "Ich darf mir jetzt keinen einzigen Dreier mehr leisten.",
+     "online": "2027-01-21 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

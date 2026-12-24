@@ -4,6 +4,75 @@
   {
    "datum": "2026-12-24",
    "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 100",
+   "reihe": "Angst vor dem Notendruck in der 4. Klasse",
+   "angst": "Angst vor dem Notendruck in der 4. Klasse",
+   "zeile": 100,
+   "kind": "Lina, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/20xZpzoTLDxzgSSKSwiM",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-keinen-einzigen-dreier-mehr",
+   "slug": "keinen-einzigen-dreier-mehr",
+   "titel": "Ich darf mir jetzt keinen einzigen Dreier mehr leisten.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich darf mir jetzt keinen einzigen Dreier mehr leisten.",
+   "thema": "Lina behandelt jeden einzelnen Test, als wäre er das ganze Zeugnis. Schrank: oben „Mathenote im Zeugnis“, darunter viele Schubladen: Tests (Einser, Zweier, Einser, „nächster Test“), „Hausübungen“, „Mitarbeit“, „Wiederholungen“. Lina zieht den nächsten Test ganz nach oben (Knoten wandert über die Mathenote und drückt). Grund: Nach diesem Schuljahr entscheidet das Zeugnis mit, ob sie ins Gymnasium kann (in Mathe und Deutsch meistens Einser oder Zweier). Kleiner Schritt: mit Papa aufschreiben, was alles in die Note kommt – ein Dreier wäre eine Schublade von vielen; der Knoten wandert zurück. Lina lernt für den nächsten Test, nicht fürs ganze Jahr.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn bei euch auch jeder Test wie ein Zeugnis wirkt.",
+   "hooks": {
+    "a": "„Keinen einzigen Dreier mehr leisten.“"
+   },
+   "stimme": {
+    "flow_id": "20xZpzoTLDxzgSSKSwiM",
+    "hook_a": {
+     "session_id": "JP7zw5MncMnSBcgQ1R0t",
+     "generation_id": "ZjXH4IdBlPFD5Rc9QwBh"
+    },
+    "main": {
+     "session_id": "3LPU6ycg2EACP36FAv6k",
+     "generation_id": "mvncYx8ZbyQFNR4424Ht"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), vierte Reihe des Laufs, Videos 1–4 von 7; die Videos 5–7 folgen im nächsten Lauf. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 88.4
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-21 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/cYDVGm9mvK.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1eqfmc0mptqk07dyd0lwo5",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1eqfmo0mpuqk07e9ds57ar",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1eqfmw0mpvqk070sd4wmhu",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1eqfne0mpwqk07xn5c37cx",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 34",
    "reihe": "Mathe: Angst vor dem Vorrechnen an der Tafel",
    "angst": "Mathe: Angst vor dem Vorrechnen an der Tafel",
