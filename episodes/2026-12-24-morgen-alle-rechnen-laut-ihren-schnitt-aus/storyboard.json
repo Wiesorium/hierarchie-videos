@@ -1,0 +1,606 @@
+{
+ "slug": "alle-rechnen-laut-ihren-schnitt-aus",
+ "title": "Bei jeder Rückgabe rechnen alle laut ihren Schnitt aus.",
+ "cta": "teilen",
+ "hero": "lina0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Alle rechnen laut ihren Schnitt aus.“",
+   "card": [
+    "Testrückgabe.",
+    "*Alle rufen Zahlen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lina ist zehn, und bei jeder Rückgabe rechnen alle laut ihren Schnitt aus. „Eins Komma drei!“, ruft Sara. Lina hat eins Komma acht und sagt lieber gar nichts, obwohl sie diesmal einen Einser hat.",
+  "block1": "Ein Schnitt ist eine Zahl ganz oben, die alle Schubladen darunter zu einem Brei verrührt. Schau dir das als Schrank an. Oben: eins Komma acht. Darunter Linas Tests: Einmaleins, ein Einser. Schriftlich dividieren, ein Zweier. Sachaufgaben, ein Dreier. Und heute Geometrie, ein Einser. Im Brei sieht man nicht mehr, was Lina kann und was ihr fehlt.",
+  "rehook1": "Das ist, was ich den Notenbrei nenne.",
+  "block2": "Im Notenbrei wird aus einem Einser in Geometrie eine Enttäuschung, weil der Schnitt nur ein bisschen besser wird. Und aus dem Dreier bei den Sachaufgaben wird eine Zahl statt einer Schublade, die man üben kann. Wie gut Sara rechnet, weiß jeder. Was Sara gerade übt, weiß keiner.",
+  "rehook2": "Bleib bis zum Schluss, da kommt Linas Antwort an Sara.",
+  "block3": "Lina rechnet ihren Schnitt nicht mehr aus. Nach jeder Rückgabe schreibt sie nur zwei Sachen ins Heft: was gut ging und was sie übt. Geometrie: gut. Sachaufgaben: üben. Bei der nächsten Rückgabe fragt Sara: „Und dein Schnitt?“ Lina sagt: „Weiß ich nicht. Aber ich weiß, was ich übe.“",
+  "closing": "Welche Zahl verrührt bei deinem Kind gerade alle Schubladen?",
+  "cta": "Schick das jemandem, bei dessen Kind auch alle laut ihren Schnitt ausrechnen."
+ },
+ "question": [
+  "Welche Zahl verrührt bei deinem Kind",
+  "gerade alle Schubladen?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an Eltern, deren Kind",
+   "das auch kennt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_l",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch_s",
+     "type": "prop",
+     "kind": "desk",
+     "x": 780,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "test_l",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 150,
+     "h": 44,
+     "text": [
+      "Geometrie: *1*"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#C9A7E0",
+     "pants": "#4F6D8F",
+     "id": "lina0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ein Schnitt ist",
+       "mood": "neutral"
+      },
+      {
+       "at": "Im Brei sieht",
+       "mood": "sad"
+      },
+      {
+       "at": "Lina rechnet ihren",
+       "mood": "neutral"
+      },
+      {
+       "at": "Geometrie gut",
+       "mood": "smile"
+      },
+      {
+       "at": "Und dein Schnitt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Weiß ich nicht",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Weiß ich nicht",
+       "end:ich übe"
+      ]
+     ],
+     "hop": "Weiß ich nicht"
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#E59AA0",
+     "pants": "#6B6F8A",
+     "id": "sara0",
+     "type": "figure",
+     "x": 780,
+     "look": "left",
+     "mood": "grin",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Und dein Schnitt",
+       "mood": "open"
+      },
+      {
+       "at": "Weiß ich nicht",
+       "mood": "wow"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "ruft Sara-1.2",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Und dein Schnitt",
+       "end:dein Schnitt"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Ein Schnitt ist",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Ein Schnitt ist",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "lina0",
+     "text": "Alle rechnen laut ihren *Schnitt* aus.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 36,
+     "in": "always",
+     "out": "ruft Sara-1.2"
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "sara0",
+     "text": "*1,3!*",
+     "x": 720,
+     "y": 1060,
+     "maxW": 200,
+     "size": 48,
+     "in": "ruft Sara-1.2",
+     "out": "und sagt lieber"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Lina, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lina ist zehn",
+     "out": "und sagt lieber"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Lina: *sagt lieber nichts*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "und sagt lieber",
+     "out": "obwohl sie diesmal"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "obwohl: *diesmal ein Einser*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "obwohl sie diesmal",
+     "out": "Ein Schnitt ist"
+    }
+   ]
+  },
+  {
+   "at": "Ein Schnitt ist",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "t1",
+       "t2"
+      ],
+      [
+       "t3",
+       "t4"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Schnitt: 1,8",
+       "color": "kids",
+       "size": 40,
+       "in": "Schau dir das+1.0"
+      },
+      "t1": {
+       "label": "Einmaleins",
+       "color": "baby",
+       "size": 30,
+       "in": "Einmaleins",
+       "sub": "Einser"
+      },
+      "t2": {
+       "label": "schriftlich dividieren",
+       "color": "baby",
+       "size": 28,
+       "in": "Schriftlich dividieren",
+       "sub": "Zweier"
+      },
+      "t3": {
+       "label": "Sachaufgaben",
+       "color": "kids",
+       "size": 30,
+       "in": "Sachaufgaben",
+       "states": [
+        {
+         "at": "Sachaufgaben üben",
+         "state": "glow"
+        }
+       ],
+       "sub": "Dreier"
+      },
+      "t4": {
+       "label": "Geometrie",
+       "color": "baby",
+       "size": 30,
+       "in": "Und heute Geometrie",
+       "states": [
+        {
+         "at": "Geometrie gut",
+         "state": "gold+check"
+        }
+       ],
+       "sub": "Einser"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "brei",
+     "type": "node",
+     "x": 540,
+     "y": 736.0,
+     "w": 900,
+     "h": 216,
+     "label": "*1,8*",
+     "size": 60,
+     "color": "kids",
+     "in": "Im Brei sieht",
+     "out": "Lina rechnet ihren",
+     "states": [
+      {
+       "at": "Im Brei sieht",
+       "state": "shake"
+      }
+     ]
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "*eine Zahl* ganz oben",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ein Schnitt ist",
+     "out": "die alle Schubladen"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "alle Schubladen: *verrührt*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "die alle Schubladen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Im Brei sieht"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "was sie kann? *nicht mehr zu sehen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Im Brei sieht",
+     "out": "Das ist was"
+    }
+   ]
+  },
+  {
+   "at": "Das ist was",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st15",
+     "type": "stamp",
+     "text": "Notenbrei",
+     "x": 540,
+     "y": 1030,
+     "rot": -0.06,
+     "size": 64,
+     "in": "den Notenbrei",
+     "out": "Im Notenbrei wird"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Das ist, was ich *den Notenbrei* nenne.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das ist was",
+     "out": "Im Notenbrei wird"
+    }
+   ]
+  },
+  {
+   "at": "Im Notenbrei wird",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Einser in Geometrie: *Enttäuschung*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Im Notenbrei wird",
+     "out": "Und aus dem"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Dreier: *nur eine Zahl*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und aus dem",
+     "out": "Wie gut Sara"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Saras Schnitt: *weiß jeder*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Wie gut Sara",
+     "out": "Was Sara gerade"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "was Sara übt: *weiß keiner*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Was Sara gerade",
+     "out": "Bleib bis zum"
+    }
+   ]
+  },
+  {
+   "at": "Bleib bis zum",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "i21",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1060,
+     "size": 76,
+     "in": "Bleib bis zum",
+     "out": "Lina rechnet ihren"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Bleib bis zum Schluss: *Linas Antwort*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Bleib bis zum",
+     "out": "Lina rechnet ihren"
+    }
+   ]
+  },
+  {
+   "at": "Lina rechnet ihren",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "card23",
+     "type": "card",
+     "x": 560,
+     "y": 1070,
+     "lines": [
+      "Geometrie: *gut*",
+      "Sachaufgaben: *üben*"
+     ],
+     "size": 32,
+     "in": "Geometrie gut",
+     "out": "Bei der nächsten"
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "sara0",
+     "text": "Und dein *Schnitt*?",
+     "x": 720,
+     "y": 1060,
+     "maxW": 240,
+     "size": 38,
+     "in": "Und dein Schnitt",
+     "out": "Lina sagt"
+    },
+    {
+     "id": "b25",
+     "type": "bubble",
+     "from": "lina0",
+     "text": "Weiß ich nicht. Aber ich weiß, was ich *übe*.",
+     "x": 450,
+     "y": 1040,
+     "maxW": 300,
+     "size": 34,
+     "in": "Weiß ich nicht",
+     "out": "end"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "*kein* Schnitt mehr",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Lina rechnet ihren",
+     "out": "Nach jeder Rückgabe"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "nach jeder Rückgabe: *zwei Sachen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nach jeder Rückgabe",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "obwohl sie diesmal",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "die alle Schubladen",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Sachaufgaben",
+   "x": 310,
+   "y": 792.0
+  },
+  {
+   "at": "Im Brei sieht",
+   "x": 540,
+   "y": 680
+  },
+  {
+   "at": "den Notenbrei",
+   "x": 540,
+   "y": 1030
+  },
+  {
+   "at": "Was Sara gerade",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Geometrie gut",
+   "x": 560,
+   "y": 1070
+  },
+  {
+   "at": "Weiß ich nicht",
+   "x": 450,
+   "y": 1040
+  }
+ ]
+}

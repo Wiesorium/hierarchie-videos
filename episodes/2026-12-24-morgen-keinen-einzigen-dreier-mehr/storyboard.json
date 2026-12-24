@@ -1,0 +1,755 @@
+{
+ "slug": "keinen-einzigen-dreier-mehr",
+ "title": "Ich darf mir jetzt keinen einzigen Dreier mehr leisten.",
+ "cta": "folgen",
+ "hero": "lina0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Keinen einzigen Dreier mehr leisten.“",
+   "card": [
+    "Noch drei Tests.",
+    "*Dann das Zeugnis.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lina ist zehn und sitzt am Sonntag schon um acht über dem Mathebuch. „Ich darf mir jetzt keinen einzigen Dreier mehr leisten“, sagt sie zu Papa. Dabei ist der nächste Test erst in zwei Wochen.",
+  "block1": "Lina behandelt jeden einzelnen Test, als wäre er das ganze Zeugnis. Schau dir das als Schrank an. Oben: die Mathenote im Zeugnis. Darunter viele Schubladen: die Tests, die Hausübungen, die Mitarbeit, die Wiederholungen. Lina zieht eine einzige Schublade nach oben, den nächsten Test. Und plötzlich hängt an diesem Test das ganze Jahr.",
+  "rehook1": "Weißt du noch, warum Lina keinen Dreier mehr will? Jetzt kommt der Grund.",
+  "block2": "Nach diesem Schuljahr entscheidet das Zeugnis mit, ob Lina ins Gymnasium kann. Dafür braucht man in Mathe und Deutsch meistens einen Einser oder Zweier. Das hat sie in der Pause gehört, und seitdem ist jeder Test eine Aufnahmeprüfung. Am Abend rechnet sie im Bett ihre Noten durch.",
+  "rehook2": "Stopp.",
+  "block3": "Papa holt ein Blatt und schreibt mit Lina auf, was alles in die Mathenote kommt. Bis jetzt ein Einser, ein Zweier, ein Einser und fleißige Hausübungen. Ein Dreier im nächsten Test wäre eine Schublade von vielen. Lina atmet aus. Am Montag lernt sie für den nächsten Test, nicht mehr fürs ganze Jahr.",
+  "closing": "Wie viel Zeugnis hängt bei deinem Kind an einem einzigen Test?",
+  "cta": "Folg mir, wenn bei euch auch jeder Test wie ein Zeugnis wirkt."
+ },
+ "question": [
+  "Wie viel Zeugnis hängt bei deinem Kind",
+  "an einem einzigen Test?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn jeder Test",
+   "wie ein Zeugnis wirkt"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_l",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "Am Abend rechnet"
+    },
+    {
+     "id": "buch",
+     "type": "prop",
+     "kind": "book",
+     "x": 330,
+     "y": 1340,
+     "w": 120,
+     "h": 50,
+     "text": [
+      "Mathe"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "in": "always",
+     "out": "Am Abend rechnet"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#C9A7E0",
+     "pants": "#4F6D8F",
+     "id": "lina0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei ist der",
+       "mood": "neutral"
+      },
+      {
+       "at": "Lina behandelt jeden",
+       "mood": "neutral"
+      },
+      {
+       "at": "Lina zieht eine",
+       "mood": "worried"
+      },
+      {
+       "at": "das ganze Jahr",
+       "mood": "scared"
+      },
+      {
+       "at": "Am Abend rechnet",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa holt ein",
+       "mood": "neutral"
+      },
+      {
+       "at": "Lina atmet aus",
+       "mood": "happy"
+      },
+      {
+       "at": "Am Montag lernt",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Ich darf mir",
+       "end:mehr leisten"
+      ]
+     ],
+     "hop": "Lina atmet aus"
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#D98C5F",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "Am Abend rechnet",
+     "moods": [
+      {
+       "at": "Dabei ist der",
+       "mood": "wow"
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Lina behandelt jeden",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Lina behandelt jeden",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "clock",
+     "x": 560,
+     "y": 1020,
+     "size": 70,
+     "in": "über dem Mathebuch",
+     "out": "Ich darf mir"
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "lina0",
+     "text": "Keinen einzigen *Dreier* mehr …",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "always",
+     "out": "Ich darf mir"
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "lina0",
+     "text": "Ich darf mir jetzt keinen einzigen *Dreier* mehr leisten.",
+     "x": 430,
+     "y": 975,
+     "maxW": 320,
+     "size": 34,
+     "in": "Ich darf mir",
+     "out": "Dabei ist der"
+    },
+    {
+     "id": "i8",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1050,
+     "size": 76,
+     "in": "Dabei ist der+1.0",
+     "out": "Lina behandelt jeden"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Lina, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lina ist zehn",
+     "out": "und sitzt am"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Sonntag, *acht Uhr*: Mathebuch",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "und sitzt am",
+     "out": "Dabei ist der"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "nächster Test: *erst in zwei Wochen*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei ist der",
+     "out": "Lina behandelt jeden"
+    }
+   ]
+  },
+  {
+   "at": "Lina behandelt jeden",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 90,
+     "legs": 0,
+     "ground": 850,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "t1",
+       "t2",
+       "t3",
+       "t4"
+      ],
+      [
+       "hue",
+       "mit",
+       "wdh"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Mathenote im Zeugnis",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben die Mathenote",
+       "states": [
+        {
+         "at": "Lina zieht eine",
+         "state": "dim"
+        },
+        {
+         "at": "Ein Dreier im",
+         "state": "normal"
+        },
+        {
+         "at": "Am Montag lernt",
+         "state": "gold"
+        }
+       ]
+      },
+      "t1": {
+       "label": "Test",
+       "color": "fresh",
+       "size": 26,
+       "in": "Darunter viele Schubladen+0.3",
+       "states": [
+        {
+         "at": "Bis jetzt ein",
+         "state": "gold"
+        }
+       ],
+       "sub": "Einser"
+      },
+      "t2": {
+       "label": "Test",
+       "color": "fresh",
+       "size": 26,
+       "in": "Darunter viele Schubladen+0.5",
+       "states": [
+        {
+         "at": "Bis jetzt ein+0.6",
+         "state": "gold"
+        }
+       ],
+       "sub": "Zweier"
+      },
+      "t3": {
+       "label": "Test",
+       "color": "fresh",
+       "size": 26,
+       "in": "Darunter viele Schubladen+0.7",
+       "states": [
+        {
+         "at": "Bis jetzt ein+1.2",
+         "state": "gold"
+        }
+       ],
+       "sub": "Einser"
+      },
+      "t4": {
+       "label": "nächster Test",
+       "color": "kids",
+       "size": 24,
+       "in": "Darunter viele Schubladen+0.9",
+       "states": [
+        {
+         "at": "Lina zieht eine",
+         "state": "empty"
+        },
+        {
+         "at": "Ein Dreier im+1.0",
+         "state": "normal"
+        }
+       ],
+       "emptyLabel": ""
+      },
+      "hue": {
+       "label": "Hausübungen",
+       "color": "baby",
+       "size": 28,
+       "in": "die Hausübungen",
+       "states": [
+        {
+         "at": "fleißige Hausübungen",
+         "state": "gold"
+        }
+       ]
+      },
+      "mit": {
+       "label": "Mitarbeit",
+       "color": "baby",
+       "size": 28,
+       "in": "die Mitarbeit"
+      },
+      "wdh": {
+       "label": "Wiederholungen",
+       "color": "baby",
+       "size": 28,
+       "in": "die Wiederholungen"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "naechst",
+     "type": "node",
+     "x": 879.0,
+     "y": 671.0,
+     "w": 200,
+     "h": 90,
+     "label": "*nächster Test*",
+     "size": 34,
+     "color": "kids",
+     "in": "Lina zieht eine",
+     "out": "end",
+     "moves": [
+      {
+       "at": "Lina zieht eine+0.4",
+       "x": 540,
+       "y": 565.0,
+       "dur": 1.2
+      },
+      {
+       "at": "Ein Dreier im",
+       "x": 879.0,
+       "y": 671.0,
+       "dur": 1.0
+      }
+     ],
+     "states": [
+      {
+       "at": "das ganze Jahr",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Ein Dreier im",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "jeder Test = *das ganze Zeugnis*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Lina behandelt jeden",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter viele Schubladen"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "darunter: *viele Schubladen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter viele Schubladen",
+     "out": "Lina zieht eine"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "*ein* Test ganz nach oben",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Lina zieht eine",
+     "out": "Weißt du noch"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "i16",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1060,
+     "size": 76,
+     "in": "Weißt du noch",
+     "out": "Nach diesem Schuljahr"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Warum *kein Dreier*?",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Weißt du noch",
+     "out": "Nach diesem Schuljahr"
+    }
+   ]
+  },
+  {
+   "at": "Nach diesem Schuljahr",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "card18",
+     "type": "card",
+     "x": 560,
+     "y": 1120,
+     "lines": [
+      "Gymnasium?",
+      "Mathe und Deutsch: *1 oder 2*"
+     ],
+     "size": 30,
+     "in": "Dafür braucht man",
+     "out": "Am Abend rechnet"
+    },
+    {
+     "id": "p19",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend rechnet",
+     "out": "Stopp"
+    },
+    {
+     "id": "p20",
+     "type": "prop",
+     "kind": "bed",
+     "x": 620,
+     "w": 380,
+     "h": 150,
+     "color": "#9FB7D9",
+     "in": "Am Abend rechnet",
+     "out": "Stopp"
+    },
+    {
+     "id": "b21",
+     "type": "thought",
+     "from": "lina0",
+     "text": "Eins … zwei … eins … *drei?*",
+     "x": 430,
+     "y": 1080,
+     "maxW": 300,
+     "size": 36,
+     "in": "im Bett ihre",
+     "out": "Stopp"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "das Zeugnis: *Gymnasium ja oder nein*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nach diesem Schuljahr",
+     "out": "und seitdem ist"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "jeder Test: *eine Aufnahmeprüfung*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "und seitdem ist",
+     "out": "Am Abend rechnet"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "abends: *Noten durchrechnen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am Abend rechnet",
+     "out": "Stopp"
+    }
+   ]
+  },
+  {
+   "at": "Stopp",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st25",
+     "type": "stamp",
+     "text": "Stopp.",
+     "x": 540,
+     "y": 1020,
+     "rot": -0.06,
+     "size": 80,
+     "in": "Stopp",
+     "out": "Papa holt ein"
+    }
+   ]
+  },
+  {
+   "at": "Papa holt ein",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "tisch_p",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Papa holt ein",
+     "out": "end"
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#D98C5F",
+     "pants": "#4F5560",
+     "id": "papa1",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "in": "Papa holt ein",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Lina atmet aus",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Bis jetzt ein",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "card27",
+     "type": "card",
+     "x": 560,
+     "y": 1130,
+     "lines": [
+      "Mathe bis jetzt:",
+      "1 · 2 · 1",
+      "*+ Hausübungen*"
+     ],
+     "size": 28,
+     "in": "Bis jetzt ein",
+     "out": "Am Montag lernt"
+    },
+    {
+     "id": "i28",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1060,
+     "size": 46,
+     "in": "Am Montag lernt",
+     "out": "end"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "Papa schreibt *mit Lina* auf",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa holt ein",
+     "out": "Ein Dreier im"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "ein Dreier: *eine Schublade von vielen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ein Dreier im",
+     "out": "Lina atmet aus"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "Lina *atmet aus*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Lina atmet aus",
+     "out": "Am Montag lernt"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "lernen: *für den nächsten Test*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Am Montag lernt",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei ist der",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Lina behandelt jeden",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Lina zieht eine",
+   "x": 540,
+   "y": 565.0
+  },
+  {
+   "at": "das ganze Jahr",
+   "x": 540,
+   "y": 565.0
+  },
+  {
+   "at": "Weißt du noch",
+   "x": 470,
+   "y": 1060
+  },
+  {
+   "at": "und seitdem ist",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ein Dreier im",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Lina atmet aus",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

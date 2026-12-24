@@ -1,0 +1,652 @@
+{
+ "slug": "der-kommt-sicher-ins-gymnasium",
+ "title": "Max hat lauter Einser – der kommt sicher ins Gymnasium.",
+ "cta": "teaser",
+ "hero": "lina0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Der kommt sicher ins Gymnasium.“",
+   "card": [
+    "Max: nur Einser.",
+    "*Lina: ein Zweier.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lina ist zehn, und bei der Testrückgabe hat Max wieder einen Einser. „Max hat lauter Einser, der kommt sicher ins Gymnasium“, denkt sie. Dass Max unter der Bank die Hände knetet, sieht sie nicht.",
+  "block1": "„Sicher“ sieht man nur von außen, von innen hat auch Max eine Schublade, in der die Angst wohnt. Schau dir das als Schrank an. Oben: Max kommt ins Gymnasium. Darunter, was Lina sieht: lauter Einser. Und daneben eine Schublade, die von außen keiner sieht: Angst vor dem ersten Zweier.",
+  "rehook1": "Das dachte Lina auch. Bis zur großen Pause.",
+  "block2": "In der Pause sitzt Max allein auf der Bank. Lina setzt sich dazu. „Freust du dich nicht?“ Max zuckt mit den Schultern. „Bei mir ist jeder Zweier ein Absturz. Bei dir ist ein Zweier normal.“ Lina hat nie gedacht, dass ein Einser auch Angst machen kann.",
+  "rehook2": "Ich nenne das die Freitags-Regel.",
+  "block3": "Lina und Max machen einen Deal. Jeden Freitag erzählen sie sich eine Sache, die in der Woche schiefgegangen ist. Max erzählt vom vergessenen Turnsackerl, Lina von einem Rechenfehler. Sie lachen. Der Notendruck ist nicht weg. Aber er sitzt nicht mehr allein auf der Bank.",
+  "closing": "Wen hält dein Kind für sicher, ohne seine Schubladen zu kennen?",
+  "cta": "Im nächsten Teil: warum bei jeder Rückgabe alle laut ihren Schnitt ausrechnen. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Wen hält dein Kind für sicher,",
+  "ohne seine Schubladen zu kennen?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Alle rechnen laut",
+   "ihren Schnitt aus"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_l",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "tisch_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 790,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "id": "test_m",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 790,
+     "y": 1350,
+     "w": 120,
+     "h": 44,
+     "text": [
+      "*1*"
+     ],
+     "size": 26,
+     "z": 3.6,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#C9A7E0",
+     "pants": "#4F6D8F",
+     "id": "lina0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Sicher sieht man",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und daneben eine",
+       "mood": "wow"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "neutral"
+      },
+      {
+       "at": "Bei mir ist",
+       "mood": "wow"
+      },
+      {
+       "at": "Lina und Max",
+       "mood": "smile"
+      },
+      {
+       "at": "Sie lachen",
+       "mood": "laugh"
+      },
+      {
+       "at": "Aber er sitzt",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Lina setzt sich",
+       "x": 560,
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Freust du dich",
+       "end:dich nicht"
+      ],
+      [
+       "Lina von einem",
+       "end:einem Rechenfehler"
+      ]
+     ],
+     "hop": "Sie lachen"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#E8C77A",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 790,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "In der Pause",
+     "gestures": [
+      {
+       "at": "Dass Max unter",
+       "kind": "think",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Sicher sieht man",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 790,
+     "y": 1290,
+     "size": 40,
+     "in": "Dass Max unter",
+     "out": "In der Pause",
+     "beat": true,
+     "bpm": 150,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "lina0",
+     "text": "Der kommt sicher ins *Gymnasium*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "always",
+     "out": "Max hat lauter"
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "lina0",
+     "text": "Max hat lauter *Einser*, der kommt sicher ins Gymnasium.",
+     "x": 430,
+     "y": 970,
+     "maxW": 320,
+     "size": 32,
+     "in": "Max hat lauter",
+     "out": "Dass Max unter"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Lina, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lina ist zehn",
+     "out": "und bei der"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "*Testrückgabe*: Max wieder ein Einser",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "und bei der",
+     "out": "Dass Max unter"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Max *knetet die Hände*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dass Max unter",
+     "out": "Sicher sieht man"
+    }
+   ]
+  },
+  {
+   "at": "Sicher sieht man",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "einser",
+       "angst"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Max kommt ins Gymnasium",
+       "color": "idea",
+       "size": 36,
+       "in": "Oben Max kommt"
+      },
+      "einser": {
+       "label": "lauter Einser",
+       "color": "baby",
+       "size": 34,
+       "in": "was Lina sieht",
+       "sub": "sieht Lina"
+      },
+      "angst": {
+       "label": "Angst vor dem ersten Zweier",
+       "color": "kids",
+       "size": 28,
+       "states": [
+        {
+         "at": "Oben Max kommt",
+         "state": "empty"
+        },
+        {
+         "at": "Angst vor dem",
+         "state": "normal"
+        },
+        {
+         "at": "Bei mir ist",
+         "state": "glow+red"
+        },
+        {
+         "at": "nicht mehr allein",
+         "state": "gold"
+        }
+       ],
+       "sub": "sieht keiner",
+       "emptyLabel": "?"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "„sicher“: *nur von außen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sicher sieht man",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "was Lina sieht"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Lina sieht: *lauter Einser*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "was Lina sieht",
+     "out": "Und daneben eine"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "daneben: *sieht keiner*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und daneben eine",
+     "out": "Das dachte Lina"
+    }
+   ]
+  },
+  {
+   "at": "Das dachte Lina",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Das dachte Lina auch. *Bis zur Pause.*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das dachte Lina",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "p16",
+     "type": "prop",
+     "kind": "tree",
+     "x": 1010,
+     "w": 220,
+     "h": 440,
+     "in": "In der Pause",
+     "out": "end"
+    },
+    {
+     "id": "p17",
+     "type": "prop",
+     "kind": "bench",
+     "x": 820,
+     "w": 320,
+     "h": 150,
+     "in": "In der Pause",
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#E8C77A",
+     "pants": "#5E6A8A",
+     "id": "max1",
+     "type": "figure",
+     "x": 840,
+     "look": "left",
+     "mood": "sad",
+     "pose": "sit",
+     "in": "In der Pause",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Bei mir ist",
+       "mood": "worried"
+      },
+      {
+       "at": "Sie lachen",
+       "mood": "laugh"
+      },
+      {
+       "at": "Aber er sitzt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Max zuckt mit",
+       "kind": "shrug",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Bei mir ist",
+       "end:Zweier normal"
+      ],
+      [
+       "Max erzählt vom",
+       "end:vergessenen Turnsackerl"
+      ]
+     ]
+    },
+    {
+     "id": "b18",
+     "type": "bubble",
+     "from": "lina0",
+     "text": "Freust du dich *nicht*?",
+     "x": 560,
+     "y": 1080,
+     "maxW": 260,
+     "size": 38,
+     "in": "Freust du dich",
+     "out": "Max zuckt mit"
+    },
+    {
+     "id": "b19",
+     "type": "bubble",
+     "from": "max1",
+     "text": "Bei mir ist jeder Zweier ein *Absturz*. Bei dir ist ein Zweier normal.",
+     "x": 760,
+     "y": 1060,
+     "maxW": 320,
+     "size": 32,
+     "in": "Bei mir ist",
+     "out": "Lina hat nie"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Pause: *Max allein auf der Bank*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "In der Pause",
+     "out": "Lina hat nie"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "auch ein Einser *kann Angst machen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Lina hat nie",
+     "out": "Ich nenne das"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st22",
+     "type": "stamp",
+     "text": "Freitags-Regel",
+     "x": 540,
+     "y": 1030,
+     "rot": -0.06,
+     "size": 60,
+     "in": "Ich nenne das+1.2",
+     "out": "Lina und Max"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Ich nenne das:",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ich nenne das",
+     "out": "Lina und Max"
+    }
+   ]
+  },
+  {
+   "at": "Lina und Max",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "max1",
+     "text": "Ich hab mein *Turnsackerl* vergessen.",
+     "x": 760,
+     "y": 1060,
+     "maxW": 300,
+     "size": 34,
+     "in": "Max erzählt vom",
+     "out": "Lina von einem"
+    },
+    {
+     "id": "b25",
+     "type": "bubble",
+     "from": "lina0",
+     "text": "Und ich hab mich *verrechnet*.",
+     "x": 540,
+     "y": 1080,
+     "maxW": 280,
+     "size": 34,
+     "in": "Lina von einem",
+     "out": "Sie lachen"
+    },
+    {
+     "id": "i26",
+     "type": "icon",
+     "kind": "heart",
+     "x": 700,
+     "y": 1120,
+     "size": 50,
+     "in": "Aber er sitzt",
+     "out": "end"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "ein *Deal*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Lina und Max",
+     "out": "Jeden Freitag erzählen"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "jeden Freitag: *was schiefging*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Jeden Freitag erzählen",
+     "out": "Der Notendruck ist"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "Notendruck: *noch da*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Der Notendruck ist",
+     "out": "Aber er sitzt"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "*nicht mehr allein*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber er sitzt",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dass Max unter",
+   "x": 790,
+   "y": 1290
+  },
+  {
+   "at": "Sicher sieht man",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Angst vor dem",
+   "x": 770,
+   "y": 690
+  },
+  {
+   "at": "Das dachte Lina",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Bei mir ist",
+   "x": 760,
+   "y": 1060
+  },
+  {
+   "at": "Lina hat nie",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Sie lachen",
+   "x": 700,
+   "y": 1120
+  },
+  {
+   "at": "Aber er sitzt",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

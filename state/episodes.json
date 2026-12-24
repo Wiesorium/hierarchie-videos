@@ -4,6 +4,75 @@
   {
    "datum": "2026-12-24",
    "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 34",
+   "reihe": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "angst": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "zeile": 34,
+   "kind": "Julian, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-die-zahlen-verschwimmen",
+   "slug": "die-zahlen-verschwimmen",
+   "titel": "Die Zahlen verschwimmen – ich weiß nicht mal, wie ich anfangen soll.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Die Zahlen verschwimmen – ich weiß nicht mal, wie ich anfangen soll.",
+   "thema": "An der Tafel rechnet Julian nicht eine Aufgabe, sondern zwei auf einmal. Schrank: oben „vorrechnen“, darunter „rechnen – daheim: klappt“ und „zuschauen lassen – noch nie geübt“ (drückt). Zwanzig Augen im Rücken; die zweite Schublade wird so schwer, dass fürs Rechnen kein Platz bleibt. Rehook Nr. 6: Daheim üben fast alle nur das Rechnen. Kleiner Schritt: Papa übt das Zuschauen-Lassen – kleine Tafel an der Kühlschranktür, jeden Abend eine Aufgabe vorrechnen, Papa und Schwester Sophie schauen extra zu. Ehrlich: am ersten Abend verschwimmen die Zahlen wieder, am dritten nicht mehr.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn bei deinem Kind an der Tafel auch die Zahlen verschwimmen.",
+   "hooks": {
+    "a": "„Die Zahlen verschwimmen.“"
+   },
+   "stimme": {
+    "flow_id": "ggsBtVkr3QgrRHHJ1kMd",
+    "hook_a": {
+     "session_id": "AgcYaD0V70k7LRRkJz6R",
+     "generation_id": "MDKjp3bpjszr66oH6aF0"
+    },
+    "main": {
+     "session_id": "ItW4XTcWsOHDX7qMVgtj",
+     "generation_id": "C0VaAYJQVWdc2K0dHGpp"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), dritte Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 87.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-20 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/ESzJ8qQpOE.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1ek0hl040xp706923tdo7x",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1ek0i4040yp706wk2cce2j",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1ek0im040zp7065pm8eqtj",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1ek0j90410p706fqjwdsim",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 16",
    "reihe": "Angst, von Problemen in der Schule zu erzählen",
    "angst": "Angst, von Problemen in der Schule zu erzählen",

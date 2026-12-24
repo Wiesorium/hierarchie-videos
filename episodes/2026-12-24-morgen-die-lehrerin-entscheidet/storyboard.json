@@ -1,0 +1,693 @@
+{
+ "slug": "die-lehrerin-entscheidet",
+ "title": "Die Lehrerin entscheidet, ob ich gut genug bin.",
+ "cta": "kommentieren",
+ "hero": "lina0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die Lehrerin entscheidet.“",
+   "card": [
+    "Bald das Zeugnis.",
+    "*Gut genug?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lina ist zehn, und bald gibt es die Schulnachricht. „Die Lehrerin entscheidet, ob ich gut genug bin“, sagt sie beim Abendessen. Dabei weiß Frau Steiner gar nicht, dass Lina das glaubt.",
+  "block1": "Frau Steiner entscheidet über zwei Noten, nicht darüber, ob Lina gut genug ist. Schau dir das als Schrank an. Oben steht bei Lina: gut genug. Darunter drei Schubladen: gut genug in Mathe. Gut genug in Deutsch. Und gut genug als Lina. Die Noten gehören in die ersten zwei. Lina hat sie alle drei Frau Steiner gegeben.",
+  "rehook1": "Welche Frage würdest du Frau Steiner stellen?",
+  "block2": "Lina traut sich und fragt nach der Stunde: „Entscheiden Sie, ob ich gut genug bin?“ Frau Steiner setzt sich zu ihr. „Ich gebe Noten in Mathe und Deutsch. Ob du gut genug bist, steht auf keinem Zeugnis.“",
+  "rehook2": "Und die zweite Frage ist die, die Lina wirklich weiterbringt.",
+  "block3": "Lina fragt: „Was fehlt mir in Deutsch noch für einen Einser?“ Frau Steiner überlegt. „Bei den Aufsätzen die Absätze.“ Eine Schublade, so klein wie ein Absatz. Lina übt sie zu Hause mit Mama. Die Angst vor dem Zeugnis ist noch da. Aber die dritte Schublade hat sie Frau Steiner wieder weggenommen.",
+  "closing": "Welche Schublade hat dein Kind der Lehrerin gegeben?",
+  "cta": "Schreib mir „Mathe“, „Deutsch“ oder „sich selbst“ in die Kommentare."
+ },
+ "question": [
+  "Welche Schublade hat dein Kind",
+  "der Lehrerin gegeben?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "„Mathe“, „Deutsch“",
+   "oder „sich selbst“"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "Lina traut sich"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "Lina traut sich"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#C9A7E0",
+     "pants": "#4F6D8F",
+     "id": "lina0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei weiß Frau",
+       "mood": "neutral"
+      },
+      {
+       "at": "Lina hat sie",
+       "mood": "sad"
+      },
+      {
+       "at": "Lina traut sich",
+       "mood": "worried"
+      },
+      {
+       "at": "Ob du gut",
+       "mood": "wow"
+      },
+      {
+       "at": "Lina fragt Was",
+       "mood": "open"
+      },
+      {
+       "at": "Eine Schublade so",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber die dritte",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Die Lehrerin entscheidet",
+       "end:genug bin"
+      ],
+      [
+       "Entscheiden Sie ob",
+       "end:genug bin#2"
+      ],
+      [
+       "Was fehlt mir",
+       "end:einen Einser"
+      ]
+     ],
+     "hop": "Aber die dritte"
+    },
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#6FA3A8",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "Lina traut sich",
+     "moods": [
+      {
+       "at": "Dabei weiß Frau",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "prop",
+     "kind": "plate",
+     "x": 470,
+     "y": 1348,
+     "w": 120,
+     "h": 40,
+     "food": true,
+     "z": 3.6,
+     "in": "always",
+     "out": "Lina traut sich"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Frau Steiner entscheidet",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Frau Steiner entscheidet",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "lina0",
+     "text": "Die Lehrerin *entscheidet*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "Die Lehrerin entscheidet"
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "lina0",
+     "text": "Die Lehrerin entscheidet, ob ich *gut* *genug* bin.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 34,
+     "in": "Die Lehrerin entscheidet",
+     "out": "Dabei weiß Frau"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Lina, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lina ist zehn",
+     "out": "und bald gibt"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "bald: *die Schulnachricht*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "und bald gibt",
+     "out": "Dabei weiß Frau"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Frau Steiner *weiß davon nichts*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei weiß Frau",
+     "out": "Frau Steiner entscheidet"
+    }
+   ]
+  },
+  {
+   "at": "Frau Steiner entscheidet",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "m",
+       "d",
+       "l"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "gut genug?",
+       "color": "kids",
+       "size": 42,
+       "in": "Oben steht bei",
+       "states": [
+        {
+         "at": "Aber die dritte",
+         "state": "gold"
+        }
+       ]
+      },
+      "m": {
+       "label": "in Mathe",
+       "color": "baby",
+       "size": 32,
+       "in": "gut genug in Mathe",
+       "states": [
+        {
+         "at": "Die Noten gehören",
+         "state": "glow"
+        }
+       ],
+       "sub": "Note"
+      },
+      "d": {
+       "label": "in Deutsch",
+       "color": "baby",
+       "size": 32,
+       "in": "Gut genug in Deutsch",
+       "states": [
+        {
+         "at": "Die Noten gehören",
+         "state": "glow"
+        },
+        {
+         "at": "Eine Schublade so",
+         "state": "gold"
+        }
+       ],
+       "sub": "Note"
+      },
+      "l": {
+       "label": "als Lina",
+       "color": "fresh",
+       "size": 32,
+       "in": "Und gut genug als",
+       "states": [
+        {
+         "at": "Lina hat sie",
+         "state": "heavy+red"
+        },
+        {
+         "at": "steht auf keinem",
+         "state": "gold+check"
+        }
+       ],
+       "sub": "keine Note"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "fs",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 300,
+     "h": 70,
+     "label": "Frau Steiner",
+     "size": 34,
+     "color": "idea",
+     "in": "Die Noten gehören",
+     "out": "Lina traut sich"
+    },
+    {
+     "id": "lk_m",
+     "type": "link",
+     "from": "fs",
+     "to": "m",
+     "style": "gold",
+     "in": "Die Noten gehören",
+     "out": "Lina traut sich"
+    },
+    {
+     "id": "lk_d",
+     "type": "link",
+     "from": "fs",
+     "to": "d",
+     "style": "gold",
+     "in": "Die Noten gehören+0.3",
+     "out": "Lina traut sich"
+    },
+    {
+     "id": "lk_l",
+     "type": "link",
+     "from": "fs",
+     "to": "l",
+     "style": "red",
+     "in": "Lina hat sie",
+     "out": "Lina traut sich"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Frau Steiner: *zwei Noten*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Frau Steiner entscheidet",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Mathe, Deutsch, *Lina*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Darunter",
+     "out": "Lina hat sie"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "alle drei: *zu Frau Steiner*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Lina hat sie",
+     "out": "Welche Frage würdest"
+    }
+   ]
+  },
+  {
+   "at": "Welche Frage würdest",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Welche Frage *würdest du stellen*?",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Welche Frage würdest",
+     "out": "Lina traut sich"
+    }
+   ]
+  },
+  {
+   "at": "Lina traut sich",
+   "chord": "Bm",
+   "elements": [
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#7FA7D9",
+     "pants": "#5B5F7A",
+     "id": "steiner0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Lina traut sich",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Steiner überlegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Bei den Aufsätzen",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Frau Steiner überlegt",
+       "kind": "think",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Ich gebe Noten",
+       "end:keinem Zeugnis"
+      ],
+      [
+       "Bei den Aufsätzen",
+       "end:die Absätze"
+      ]
+     ]
+    },
+    {
+     "id": "tisch_l",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "in": "Lina traut sich"
+    },
+    {
+     "id": "b17",
+     "type": "bubble",
+     "from": "lina0",
+     "text": "Entscheiden Sie, ob ich *gut* *genug* bin?",
+     "x": 430,
+     "y": 1050,
+     "maxW": 300,
+     "size": 34,
+     "in": "Entscheiden Sie ob",
+     "out": "Frau Steiner setzt"
+    },
+    {
+     "id": "b18",
+     "type": "bubble",
+     "from": "steiner0",
+     "text": "Ich gebe Noten in Mathe und Deutsch. Ob du gut genug bist, steht auf *keinem* *Zeugnis*.",
+     "x": 640,
+     "y": 900,
+     "maxW": 340,
+     "size": 30,
+     "in": "Ich gebe Noten",
+     "out": "Und die zweite"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "nach der Stunde: *Lina fragt*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Lina traut sich",
+     "out": "Ich gebe Noten"
+    }
+   ]
+  },
+  {
+   "at": "Und die zweite",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "die zweite Frage: *bringt Lina weiter*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und die zweite",
+     "out": "Lina fragt Was"
+    }
+   ]
+  },
+  {
+   "at": "Lina fragt Was",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b21",
+     "type": "bubble",
+     "from": "lina0",
+     "text": "Was fehlt mir in Deutsch noch für einen *Einser*?",
+     "x": 430,
+     "y": 1050,
+     "maxW": 300,
+     "size": 32,
+     "in": "Lina fragt Was",
+     "out": "Frau Steiner überlegt"
+    },
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "steiner0",
+     "text": "Bei den Aufsätzen *die* *Absätze*.",
+     "x": 660,
+     "y": 900,
+     "maxW": 300,
+     "size": 36,
+     "in": "Bei den Aufsätzen",
+     "out": "Eine Schublade so"
+    },
+    {
+     "id": "abs",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 240,
+     "h": 66,
+     "label": "Absätze",
+     "size": 34,
+     "color": "fresh",
+     "in": "Eine Schublade so",
+     "out": "end",
+     "states": [
+      {
+       "at": "Lina übt sie",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "i23",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1060,
+     "size": 46,
+     "in": "Aber die dritte",
+     "out": "end"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "eine Schublade: *so klein wie ein Absatz*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Eine Schublade so",
+     "out": "Lina übt sie"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "üben: *mit Mama*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Lina übt sie",
+     "out": "Die Angst vor"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "Angst vorm Zeugnis: *noch da*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Die Angst vor",
+     "out": "Aber die dritte"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "die dritte Schublade: *wieder bei Lina*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Aber die dritte",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei weiß Frau",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Frau Steiner entscheidet",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Und gut genug als",
+   "x": 847,
+   "y": 690
+  },
+  {
+   "at": "Lina hat sie",
+   "x": 847,
+   "y": 690
+  },
+  {
+   "at": "Entscheiden Sie ob",
+   "x": 430,
+   "y": 1050
+  },
+  {
+   "at": "steht auf keinem",
+   "x": 847,
+   "y": 690
+  },
+  {
+   "at": "Bei den Aufsätzen",
+   "x": 660,
+   "y": 900
+  },
+  {
+   "at": "Aber die dritte",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}

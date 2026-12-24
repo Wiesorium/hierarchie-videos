@@ -1,0 +1,1342 @@
+{
+ "words": [
+  {
+   "text": "[warmly]",
+   "start": 0,
+   "end": 0.067,
+   "type": "word"
+  },
+  {
+   "text": "Julian",
+   "start": 0.08,
+   "end": 0.4,
+   "type": "word"
+  },
+  {
+   "text": "ist",
+   "start": 0.52,
+   "end": 0.64,
+   "type": "word"
+  },
+  {
+   "text": "acht,",
+   "start": 0.72,
+   "end": 1.16,
+   "type": "word"
+  },
+  {
+   "text": "und",
+   "start": 1.28,
+   "end": 1.44,
+   "type": "word"
+  },
+  {
+   "text": "morgen",
+   "start": 1.52,
+   "end": 1.84,
+   "type": "word"
+  },
+  {
+   "text": "ist",
+   "start": 1.92,
+   "end": 2,
+   "type": "word"
+  },
+  {
+   "text": "er",
+   "start": 2.08,
+   "end": 2.16,
+   "type": "word"
+  },
+  {
+   "text": "wieder",
+   "start": 2.24,
+   "end": 2.48,
+   "type": "word"
+  },
+  {
+   "text": "an",
+   "start": 2.52,
+   "end": 2.56,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 2.64,
+   "end": 2.72,
+   "type": "word"
+  },
+  {
+   "text": "Tafel",
+   "start": 2.8,
+   "end": 3.04,
+   "type": "word"
+  },
+  {
+   "text": "dran.",
+   "start": 3.08,
+   "end": 3.64,
+   "type": "word"
+  },
+  {
+   "text": "„An",
+   "start": 3.92,
+   "end": 4,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 4.08,
+   "end": 4.16,
+   "type": "word"
+  },
+  {
+   "text": "Tafel",
+   "start": 4.2,
+   "end": 4.48,
+   "type": "word"
+  },
+  {
+   "text": "sieht",
+   "start": 4.56,
+   "end": 4.72,
+   "type": "word"
+  },
+  {
+   "text": "jeder,",
+   "start": 4.8,
+   "end": 5.08,
+   "type": "word"
+  },
+  {
+   "text": "wie",
+   "start": 5.12,
+   "end": 5.2,
+   "type": "word"
+  },
+  {
+   "text": "lang",
+   "start": 5.28,
+   "end": 5.36,
+   "type": "word"
+  },
+  {
+   "text": "ich",
+   "start": 5.44,
+   "end": 5.52,
+   "type": "word"
+  },
+  {
+   "text": "brauch“,",
+   "start": 5.6,
+   "end": 6,
+   "type": "word"
+  },
+  {
+   "text": "sagt",
+   "start": 6.08,
+   "end": 6.24,
+   "type": "word"
+  },
+  {
+   "text": "er",
+   "start": 6.32,
+   "end": 6.4,
+   "type": "word"
+  },
+  {
+   "text": "zu",
+   "start": 6.44,
+   "end": 6.48,
+   "type": "word"
+  },
+  {
+   "text": "Mama.",
+   "start": 6.56,
+   "end": 7.08,
+   "type": "word"
+  },
+  {
+   "text": "Was",
+   "start": 7.36,
+   "end": 7.44,
+   "type": "word"
+  },
+  {
+   "text": "die",
+   "start": 7.52,
+   "end": 7.6,
+   "type": "word"
+  },
+  {
+   "text": "anderen",
+   "start": 7.68,
+   "end": 8,
+   "type": "word"
+  },
+  {
+   "text": "dabei",
+   "start": 8.04,
+   "end": 8.32,
+   "type": "word"
+  },
+  {
+   "text": "wirklich",
+   "start": 8.4,
+   "end": 8.72,
+   "type": "word"
+  },
+  {
+   "text": "sehen,",
+   "start": 8.88,
+   "end": 9.36,
+   "type": "word"
+  },
+  {
+   "text": "weiß",
+   "start": 9.44,
+   "end": 9.6,
+   "type": "word"
+  },
+  {
+   "text": "er",
+   "start": 9.64,
+   "end": 9.68,
+   "type": "word"
+  },
+  {
+   "text": "nicht.",
+   "start": 9.76,
+   "end": 10.48,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 10.96,
+   "end": 11.44,
+   "type": "word"
+  },
+  {
+   "text": "Die",
+   "start": 11.6,
+   "end": 11.68,
+   "type": "word"
+  },
+  {
+   "text": "Sekunden",
+   "start": 11.76,
+   "end": 12.16,
+   "type": "word"
+  },
+  {
+   "text": "an",
+   "start": 12.2,
+   "end": 12.24,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 12.32,
+   "end": 12.4,
+   "type": "word"
+  },
+  {
+   "text": "Tafel",
+   "start": 12.48,
+   "end": 12.88,
+   "type": "word"
+  },
+  {
+   "text": "zählt",
+   "start": 12.96,
+   "end": 13.2,
+   "type": "word"
+  },
+  {
+   "text": "fast",
+   "start": 13.28,
+   "end": 13.52,
+   "type": "word"
+  },
+  {
+   "text": "nur",
+   "start": 13.56,
+   "end": 13.76,
+   "type": "word"
+  },
+  {
+   "text": "einer",
+   "start": 13.8,
+   "end": 14.08,
+   "type": "word"
+  },
+  {
+   "text": "mit:",
+   "start": 14.2,
+   "end": 14.56,
+   "type": "word"
+  },
+  {
+   "text": "Julian",
+   "start": 14.8,
+   "end": 15.2,
+   "type": "word"
+  },
+  {
+   "text": "selbst.",
+   "start": 15.28,
+   "end": 15.68,
+   "type": "word"
+  },
+  {
+   "text": "Schau",
+   "start": 16.48,
+   "end": 16.64,
+   "type": "word"
+  },
+  {
+   "text": "dir",
+   "start": 16.68,
+   "end": 16.72,
+   "type": "word"
+  },
+  {
+   "text": "das",
+   "start": 16.8,
+   "end": 16.88,
+   "type": "word"
+  },
+  {
+   "text": "als",
+   "start": 16.96,
+   "end": 17.04,
+   "type": "word"
+  },
+  {
+   "text": "Schrank",
+   "start": 17.12,
+   "end": 17.44,
+   "type": "word"
+  },
+  {
+   "text": "an.",
+   "start": 17.52,
+   "end": 18.08,
+   "type": "word"
+  },
+  {
+   "text": "Oben:",
+   "start": 18.16,
+   "end": 18.8,
+   "type": "word"
+  },
+  {
+   "text": "alle",
+   "start": 18.92,
+   "end": 19.04,
+   "type": "word"
+  },
+  {
+   "text": "schauen",
+   "start": 19.12,
+   "end": 19.36,
+   "type": "word"
+  },
+  {
+   "text": "zu.",
+   "start": 19.44,
+   "end": 20.08,
+   "type": "word"
+  },
+  {
+   "text": "Darunter,",
+   "start": 20.16,
+   "end": 20.88,
+   "type": "word"
+  },
+  {
+   "text": "was",
+   "start": 20.96,
+   "end": 21.04,
+   "type": "word"
+  },
+  {
+   "text": "die",
+   "start": 21.12,
+   "end": 21.2,
+   "type": "word"
+  },
+  {
+   "text": "anderen",
+   "start": 21.32,
+   "end": 21.52,
+   "type": "word"
+  },
+  {
+   "text": "wirklich",
+   "start": 21.6,
+   "end": 22,
+   "type": "word"
+  },
+  {
+   "text": "tun:",
+   "start": 22.08,
+   "end": 22.72,
+   "type": "word"
+  },
+  {
+   "text": "Samuel",
+   "start": 22.8,
+   "end": 23.28,
+   "type": "word"
+  },
+  {
+   "text": "rechnet",
+   "start": 23.32,
+   "end": 23.6,
+   "type": "word"
+  },
+  {
+   "text": "selbst",
+   "start": 23.68,
+   "end": 23.92,
+   "type": "word"
+  },
+  {
+   "text": "mit.",
+   "start": 24,
+   "end": 24.56,
+   "type": "word"
+  },
+  {
+   "text": "Emma",
+   "start": 24.68,
+   "end": 24.8,
+   "type": "word"
+  },
+  {
+   "text": "schaut",
+   "start": 24.88,
+   "end": 25.04,
+   "type": "word"
+  },
+  {
+   "text": "aus",
+   "start": 25.12,
+   "end": 25.2,
+   "type": "word"
+  },
+  {
+   "text": "dem",
+   "start": 25.28,
+   "end": 25.36,
+   "type": "word"
+  },
+  {
+   "text": "Fenster.",
+   "start": 25.44,
+   "end": 26.24,
+   "type": "word"
+  },
+  {
+   "text": "Max",
+   "start": 26.4,
+   "end": 26.56,
+   "type": "word"
+  },
+  {
+   "text": "ist",
+   "start": 26.64,
+   "end": 26.72,
+   "type": "word"
+  },
+  {
+   "text": "schon",
+   "start": 26.76,
+   "end": 26.88,
+   "type": "word"
+  },
+  {
+   "text": "bei",
+   "start": 26.92,
+   "end": 26.96,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 27.04,
+   "end": 27.12,
+   "type": "word"
+  },
+  {
+   "text": "nächsten",
+   "start": 27.173,
+   "end": 27.44,
+   "type": "word"
+  },
+  {
+   "text": "Aufgabe.",
+   "start": 27.52,
+   "end": 28.48,
+   "type": "word"
+  },
+  {
+   "text": "Und",
+   "start": 28.6,
+   "end": 28.72,
+   "type": "word"
+  },
+  {
+   "text": "nur",
+   "start": 28.76,
+   "end": 28.96,
+   "type": "word"
+  },
+  {
+   "text": "in",
+   "start": 29.04,
+   "end": 29.12,
+   "type": "word"
+  },
+  {
+   "text": "Julians",
+   "start": 29.2,
+   "end": 29.6,
+   "type": "word"
+  },
+  {
+   "text": "eigener",
+   "start": 29.64,
+   "end": 30,
+   "type": "word"
+  },
+  {
+   "text": "Schublade",
+   "start": 30.04,
+   "end": 30.56,
+   "type": "word"
+  },
+  {
+   "text": "tickt",
+   "start": 30.72,
+   "end": 30.96,
+   "type": "word"
+  },
+  {
+   "text": "eine",
+   "start": 31,
+   "end": 31.2,
+   "type": "word"
+  },
+  {
+   "text": "Uhr.",
+   "start": 31.28,
+   "end": 31.547,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 31.573,
+   "end": 32.96,
+   "type": "word"
+  },
+  {
+   "text": "Rechnen",
+   "start": 33.04,
+   "end": 33.28,
+   "type": "word"
+  },
+  {
+   "text": "wir",
+   "start": 33.32,
+   "end": 33.4,
+   "type": "word"
+  },
+  {
+   "text": "mal",
+   "start": 33.44,
+   "end": 33.52,
+   "type": "word"
+  },
+  {
+   "text": "kurz",
+   "start": 33.6,
+   "end": 33.84,
+   "type": "word"
+  },
+  {
+   "text": "nach.",
+   "start": 33.92,
+   "end": 34.32,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 34.36,
+   "end": 35.36,
+   "type": "word"
+  },
+  {
+   "text": "An",
+   "start": 35.4,
+   "end": 35.44,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 35.48,
+   "end": 35.52,
+   "type": "word"
+  },
+  {
+   "text": "Tafel",
+   "start": 35.6,
+   "end": 36,
+   "type": "word"
+  },
+  {
+   "text": "braucht",
+   "start": 36.04,
+   "end": 36.24,
+   "type": "word"
+  },
+  {
+   "text": "Julian",
+   "start": 36.32,
+   "end": 36.64,
+   "type": "word"
+  },
+  {
+   "text": "für",
+   "start": 36.72,
+   "end": 36.88,
+   "type": "word"
+  },
+  {
+   "text": "achtunddreißig",
+   "start": 37,
+   "end": 37.6,
+   "type": "word"
+  },
+  {
+   "text": "plus",
+   "start": 37.68,
+   "end": 37.92,
+   "type": "word"
+  },
+  {
+   "text": "sieben",
+   "start": 38,
+   "end": 38.16,
+   "type": "word"
+  },
+  {
+   "text": "fast",
+   "start": 38.4,
+   "end": 38.64,
+   "type": "word"
+  },
+  {
+   "text": "eine",
+   "start": 38.72,
+   "end": 38.96,
+   "type": "word"
+  },
+  {
+   "text": "halbe",
+   "start": 39.04,
+   "end": 39.2,
+   "type": "word"
+  },
+  {
+   "text": "Minute.",
+   "start": 39.28,
+   "end": 40.16,
+   "type": "word"
+  },
+  {
+   "text": "In",
+   "start": 40.2,
+   "end": 40.24,
+   "type": "word"
+  },
+  {
+   "text": "seinem",
+   "start": 40.32,
+   "end": 40.56,
+   "type": "word"
+  },
+  {
+   "text": "Kopf",
+   "start": 40.613,
+   "end": 40.88,
+   "type": "word"
+  },
+  {
+   "text": "waren",
+   "start": 40.96,
+   "end": 41.12,
+   "type": "word"
+  },
+  {
+   "text": "es",
+   "start": 41.2,
+   "end": 41.28,
+   "type": "word"
+  },
+  {
+   "text": "fünf",
+   "start": 41.36,
+   "end": 41.52,
+   "type": "word"
+  },
+  {
+   "text": "Minuten.",
+   "start": 41.6,
+   "end": 42.56,
+   "type": "word"
+  },
+  {
+   "text": "In",
+   "start": 42.6,
+   "end": 42.64,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 42.68,
+   "end": 42.72,
+   "type": "word"
+  },
+  {
+   "text": "Pause",
+   "start": 42.8,
+   "end": 43.04,
+   "type": "word"
+  },
+  {
+   "text": "fragt",
+   "start": 43.12,
+   "end": 43.32,
+   "type": "word"
+  },
+  {
+   "text": "er",
+   "start": 43.36,
+   "end": 43.44,
+   "type": "word"
+  },
+  {
+   "text": "Samuel:",
+   "start": 43.56,
+   "end": 44.12,
+   "type": "word"
+  },
+  {
+   "text": "„Wie",
+   "start": 44.4,
+   "end": 44.56,
+   "type": "word"
+  },
+  {
+   "text": "lang",
+   "start": 44.64,
+   "end": 44.72,
+   "type": "word"
+  },
+  {
+   "text": "hab",
+   "start": 44.76,
+   "end": 44.8,
+   "type": "word"
+  },
+  {
+   "text": "ich",
+   "start": 44.88,
+   "end": 44.96,
+   "type": "word"
+  },
+  {
+   "text": "gebraucht?“",
+   "start": 45.08,
+   "end": 45.52,
+   "type": "word"
+  },
+  {
+   "text": "Samuel",
+   "start": 46.08,
+   "end": 46.48,
+   "type": "word"
+  },
+  {
+   "text": "überlegt.",
+   "start": 46.6,
+   "end": 47.32,
+   "type": "word"
+  },
+  {
+   "text": "„Keine",
+   "start": 47.6,
+   "end": 47.92,
+   "type": "word"
+  },
+  {
+   "text": "Ahnung.",
+   "start": 48,
+   "end": 48.48,
+   "type": "word"
+  },
+  {
+   "text": "Ich",
+   "start": 48.64,
+   "end": 48.693,
+   "type": "word"
+  },
+  {
+   "text": "hab",
+   "start": 48.747,
+   "end": 48.8,
+   "type": "word"
+  },
+  {
+   "text": "selber",
+   "start": 48.88,
+   "end": 49.04,
+   "type": "word"
+  },
+  {
+   "text": "gerechnet.“",
+   "start": 49.12,
+   "end": 49.68,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 49.72,
+   "end": 50.8,
+   "type": "word"
+  },
+  {
+   "text": "Und",
+   "start": 50.92,
+   "end": 51.04,
+   "type": "word"
+  },
+  {
+   "text": "das",
+   "start": 51.16,
+   "end": 51.28,
+   "type": "word"
+  },
+  {
+   "text": "hat",
+   "start": 51.36,
+   "end": 51.44,
+   "type": "word"
+  },
+  {
+   "text": "mich",
+   "start": 51.493,
+   "end": 51.6,
+   "type": "word"
+  },
+  {
+   "text": "selbst",
+   "start": 51.68,
+   "end": 51.92,
+   "type": "word"
+  },
+  {
+   "text": "überrascht.",
+   "start": 51.96,
+   "end": 52.507,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 52.533,
+   "end": 53.6,
+   "type": "word"
+  },
+  {
+   "text": "Julian",
+   "start": 53.68,
+   "end": 53.92,
+   "type": "word"
+  },
+  {
+   "text": "fragt",
+   "start": 54,
+   "end": 54.2,
+   "type": "word"
+  },
+  {
+   "text": "noch",
+   "start": 54.24,
+   "end": 54.4,
+   "type": "word"
+  },
+  {
+   "text": "zwei",
+   "start": 54.44,
+   "end": 54.56,
+   "type": "word"
+  },
+  {
+   "text": "andere,",
+   "start": 54.64,
+   "end": 55.28,
+   "type": "word"
+  },
+  {
+   "text": "und",
+   "start": 55.36,
+   "end": 55.44,
+   "type": "word"
+  },
+  {
+   "text": "keiner",
+   "start": 55.52,
+   "end": 55.84,
+   "type": "word"
+  },
+  {
+   "text": "weiß",
+   "start": 55.92,
+   "end": 56.16,
+   "type": "word"
+  },
+  {
+   "text": "es.",
+   "start": 56.28,
+   "end": 56.6,
+   "type": "word"
+  },
+  {
+   "text": "Die",
+   "start": 56.8,
+   "end": 56.96,
+   "type": "word"
+  },
+  {
+   "text": "Uhr",
+   "start": 57.04,
+   "end": 57.12,
+   "type": "word"
+  },
+  {
+   "text": "im",
+   "start": 57.2,
+   "end": 57.28,
+   "type": "word"
+  },
+  {
+   "text": "Kopf",
+   "start": 57.36,
+   "end": 57.68,
+   "type": "word"
+  },
+  {
+   "text": "geht",
+   "start": 57.76,
+   "end": 57.92,
+   "type": "word"
+  },
+  {
+   "text": "schneller",
+   "start": 57.96,
+   "end": 58.32,
+   "type": "word"
+  },
+  {
+   "text": "als",
+   "start": 58.4,
+   "end": 58.56,
+   "type": "word"
+  },
+  {
+   "text": "die",
+   "start": 58.64,
+   "end": 58.72,
+   "type": "word"
+  },
+  {
+   "text": "Uhr",
+   "start": 58.8,
+   "end": 58.88,
+   "type": "word"
+  },
+  {
+   "text": "an",
+   "start": 58.96,
+   "end": 59.04,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 59.08,
+   "end": 59.12,
+   "type": "word"
+  },
+  {
+   "text": "Wand.",
+   "start": 59.2,
+   "end": 59.84,
+   "type": "word"
+  },
+  {
+   "text": "Beim",
+   "start": 60.16,
+   "end": 60.32,
+   "type": "word"
+  },
+  {
+   "text": "nächsten",
+   "start": 60.4,
+   "end": 60.72,
+   "type": "word"
+  },
+  {
+   "text": "Mal",
+   "start": 60.8,
+   "end": 60.88,
+   "type": "word"
+  },
+  {
+   "text": "sagt",
+   "start": 60.96,
+   "end": 61.12,
+   "type": "word"
+  },
+  {
+   "text": "Julian",
+   "start": 61.2,
+   "end": 61.44,
+   "type": "word"
+  },
+  {
+   "text": "an",
+   "start": 61.52,
+   "end": 61.6,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 61.64,
+   "end": 61.68,
+   "type": "word"
+  },
+  {
+   "text": "Tafel",
+   "start": 61.76,
+   "end": 62.08,
+   "type": "word"
+  },
+  {
+   "text": "laut,",
+   "start": 62.16,
+   "end": 62.453,
+   "type": "word"
+  },
+  {
+   "text": "was",
+   "start": 62.507,
+   "end": 62.56,
+   "type": "word"
+  },
+  {
+   "text": "er",
+   "start": 62.6,
+   "end": 62.64,
+   "type": "word"
+  },
+  {
+   "text": "gerade",
+   "start": 62.72,
+   "end": 63.04,
+   "type": "word"
+  },
+  {
+   "text": "denkt:",
+   "start": 63.12,
+   "end": 63.84,
+   "type": "word"
+  },
+  {
+   "text": "„Bis",
+   "start": 63.867,
+   "end": 64,
+   "type": "word"
+  },
+  {
+   "text": "zur",
+   "start": 64.08,
+   "end": 64.24,
+   "type": "word"
+  },
+  {
+   "text": "Vierzig",
+   "start": 64.28,
+   "end": 64.64,
+   "type": "word"
+  },
+  {
+   "text": "fehlen",
+   "start": 64.72,
+   "end": 65.04,
+   "type": "word"
+  },
+  {
+   "text": "zwei.“",
+   "start": 65.12,
+   "end": 65.52,
+   "type": "word"
+  },
+  {
+   "text": "Dann",
+   "start": 66.08,
+   "end": 66.32,
+   "type": "word"
+  },
+  {
+   "text": "hören",
+   "start": 66.4,
+   "end": 66.64,
+   "type": "word"
+  },
+  {
+   "text": "die",
+   "start": 66.68,
+   "end": 66.72,
+   "type": "word"
+  },
+  {
+   "text": "anderen",
+   "start": 66.8,
+   "end": 67.12,
+   "type": "word"
+  },
+  {
+   "text": "Denken",
+   "start": 67.2,
+   "end": 67.6,
+   "type": "word"
+  },
+  {
+   "text": "und",
+   "start": 67.84,
+   "end": 68,
+   "type": "word"
+  },
+  {
+   "text": "keine",
+   "start": 68.08,
+   "end": 68.32,
+   "type": "word"
+  },
+  {
+   "text": "Stille.",
+   "start": 68.4,
+   "end": 69.04,
+   "type": "word"
+  },
+  {
+   "text": "Und",
+   "start": 69.28,
+   "end": 69.44,
+   "type": "word"
+  },
+  {
+   "text": "Julian",
+   "start": 69.52,
+   "end": 69.92,
+   "type": "word"
+  },
+  {
+   "text": "hört",
+   "start": 70,
+   "end": 70.16,
+   "type": "word"
+  },
+  {
+   "text": "seine",
+   "start": 70.2,
+   "end": 70.4,
+   "type": "word"
+  },
+  {
+   "text": "Uhr",
+   "start": 70.48,
+   "end": 70.72,
+   "type": "word"
+  },
+  {
+   "text": "ein",
+   "start": 70.84,
+   "end": 70.96,
+   "type": "word"
+  },
+  {
+   "text": "bisschen",
+   "start": 71.04,
+   "end": 71.36,
+   "type": "word"
+  },
+  {
+   "text": "leiser",
+   "start": 71.44,
+   "end": 71.76,
+   "type": "word"
+  },
+  {
+   "text": "ticken.",
+   "start": 71.84,
+   "end": 72.187,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 72.213,
+   "end": 73.28,
+   "type": "word"
+  },
+  {
+   "text": "Welche",
+   "start": 73.36,
+   "end": 73.6,
+   "type": "word"
+  },
+  {
+   "text": "Uhr",
+   "start": 73.68,
+   "end": 73.84,
+   "type": "word"
+  },
+  {
+   "text": "tickt",
+   "start": 73.92,
+   "end": 74.16,
+   "type": "word"
+  },
+  {
+   "text": "bei",
+   "start": 74.2,
+   "end": 74.24,
+   "type": "word"
+  },
+  {
+   "text": "deinem",
+   "start": 74.32,
+   "end": 74.64,
+   "type": "word"
+  },
+  {
+   "text": "Kind",
+   "start": 74.72,
+   "end": 74.88,
+   "type": "word"
+  },
+  {
+   "text": "an",
+   "start": 74.92,
+   "end": 74.96,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 75.04,
+   "end": 75.12,
+   "type": "word"
+  },
+  {
+   "text": "Tafel?",
+   "start": 75.2,
+   "end": 75.6,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 75.64,
+   "end": 75.84,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 77.52,
+   "end": 77.568,
+   "type": "word"
+  },
+  {
+   "text": "Schick",
+   "start": 77.584,
+   "end": 77.68,
+   "type": "word"
+  },
+  {
+   "text": "das",
+   "start": 77.76,
+   "end": 77.92,
+   "type": "word"
+  },
+  {
+   "text": "jemandem,",
+   "start": 77.96,
+   "end": 78.48,
+   "type": "word"
+  },
+  {
+   "text": "dessen",
+   "start": 78.6,
+   "end": 78.8,
+   "type": "word"
+  },
+  {
+   "text": "Kind",
+   "start": 78.88,
+   "end": 79.04,
+   "type": "word"
+  },
+  {
+   "text": "an",
+   "start": 79.08,
+   "end": 79.12,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 79.2,
+   "end": 79.28,
+   "type": "word"
+  },
+  {
+   "text": "Tafel",
+   "start": 79.36,
+   "end": 79.68,
+   "type": "word"
+  },
+  {
+   "text": "auch",
+   "start": 79.84,
+   "end": 80,
+   "type": "word"
+  },
+  {
+   "text": "die",
+   "start": 80.04,
+   "end": 80.08,
+   "type": "word"
+  },
+  {
+   "text": "Sekunden",
+   "start": 80.16,
+   "end": 80.64,
+   "type": "word"
+  },
+  {
+   "text": "zählt.",
+   "start": 80.72,
+   "end": 81.28,
+   "type": "word"
+  }
+ ]
+}
