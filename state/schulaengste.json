@@ -1633,7 +1633,7 @@
   },
   {
    "angst": "Angst vor dem Blackout",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Marie, dreizehn, 3. Klasse Gymnasium; schulterlange rote Haare, olivgrünes Shirt, dunkle Hose. Biologielehrerin Frau Berger (grauer Dutt, Brille, senfgelbe Strickjacke). Banknachbar Max (blonde Stachelhaare), Freundin Ella (schwarzer Pferdeschwanz). Papa Jürgen (Glatze, Bart-los, petrolfarbener Pulli; hatte selbst einen Blackout bei der Führerscheinprüfung), Mama Sandra (brauner Dutt). Stoff: Bio-Tests über die Zelle (Zellkern, Zellwand, Mitochondrien, Fotosynthese), mündliches Abprüfen, Karteikarten. Orte: Klassenzimmer mit Bänken, Tafel, Küche zu Hause. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -1699,10 +1699,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Wir haben doch zusammen gelernt – jetzt sind sie doppelt enttäuscht.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-jetzt-sind-sie-doppelt-enttaeuscht",
+     "titel": "Wir haben doch zusammen gelernt – jetzt sind sie doppelt enttäuscht.",
+     "online": "2027-02-15 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-24"
     }
    ],
    "zeile": 180,
