@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-hier-bin-ich-hinten",
+   "slug": "hier-bin-ich-hinten",
+   "titel": "In der alten Klasse war ich vorne dabei – hier bin ich hinten.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "In der alten Klasse war ich vorne dabei – hier bin ich hinten.",
+   "thema": "Matteo hat nicht nur Noten verloren, sondern eine Rolle: der, den man fragt. Schrank: oben „Matteo in der Klasse“, darunter „alte Klasse – den alle fragen“ (golden) und „neue Klasse – fragt selber“ mit rotem Knoten „also hinten?“. Wendung: In einer neuen Klasse fragen am Anfang alle; die Rolle nimmt man nicht mit dem Zeugnis mit, man sucht sie sich in jeder Klasse neu, Schublade für Schublade. Beleg: In Geografie zeigt Matteo seinem Banknachbarn Finn, wo Wien und Prag liegen. In Mathe fragt er weiter, aber in Geografie ist er wieder der, den man fragt.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind gerade die Schule gewechselt hat.",
+   "hooks": {
+    "a": "„Hier bin ich hinten.“"
+   },
+   "stimme": {
+    "flow_id": "iZKzSyF1vYmv8u18Xl7F",
+    "hook_a": {
+     "session_id": "LYxkF4dzdQEZoG1VMBmV",
+     "generation_id": "YTMO5EpFijI5d6qZuB71"
+    },
+    "main": {
+     "session_id": "bealLpooofEWIwz86ix7",
+     "generation_id": "mLnrA9D5H3PbINd9K4rO"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 zu Mittag auf Martins Wunsch („noch 20 weitere“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 76.17
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-27 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/4SKKGFWlSg.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1jawxy00cwod06vbm47skv",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1jawyf00cxod06kdfms9ju",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1jawyu00cyod06blf42ijv",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1jawzh00czod06wtnyb4te",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 104",
+   "reihe": "Angst vor schlechteren Noten an der neuen Schule",
+   "angst": "Angst vor schlechteren Noten an der neuen Schule",
+   "zeile": 104,
+   "kind": "Matteo, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-sind-hier-alle-viel-schlauer",
    "slug": "sind-hier-alle-viel-schlauer",
    "titel": "Die anderen sind hier alle viel schlauer.",

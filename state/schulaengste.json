@@ -1489,10 +1489,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "In der alten Klasse war ich vorne dabei – hier bin ich hinten.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-hier-bin-ich-hinten",
+     "titel": "In der alten Klasse war ich vorne dabei – hier bin ich hinten.",
+     "online": "2027-01-27 12:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
