@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-sie-sagt-die-noten-laut",
+   "slug": "sie-sagt-die-noten-laut",
+   "titel": "Sie sagt die Noten laut – und überall rote Striche.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie sagt die Noten laut – und überall rote Striche.",
+   "thema": "„Überall rot“ ist in Wahrheit fast nur eine einzige Schublade. Schrank: oben „Theos Englisch-Schularbeit“, darunter „Rechtschreibung – 14 Striche“, „Grammatik – 2 Striche“, „Inhalt – 0 Striche“; Theo legt das Rot über alle drei (alle rot), dann bleibt nur die Rechtschreibung schwer und rot. Folge: Wer überall Rot sieht, übt überall ein bisschen – Theo lernt die ganze Grammatik, die Rechtschreibung bleibt liegen. Auflösung: Ganz unten steht „Inhalt: tolle Ideen! Rechtschreibung üben.“ Kleiner Schritt: eine Liste nur mit den falsch geschriebenen Wörtern, jeden Tag fünf. Ehrlich: Frau Lang liest die Noten weiter laut vor – aber Theo zählt zuerst die Striche in der Rechtschreibung: nur noch sechs.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir das Fach und die Schublade in die Kommentare.",
+   "hooks": {
+    "a": "„Sie sagt die Noten laut.“"
+   },
+   "stimme": {
+    "flow_id": "pFJmEDg3twxOrevUmAcv",
+    "hook_a": {
+     "session_id": "wzbH4jOUookUhoCK4Tyc",
+     "generation_id": "VjBy08tqytsOkFEYAdw2"
+    },
+    "main": {
+     "session_id": "8pFa7I4Chy0iUQu8tAa0",
+     "generation_id": "DIWHAYrSDq2iJRUyzG7l"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („noch 20 weitere“), mit dem restlichen Guthaben: Videos 1–4 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 85.23
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-07 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/jLSNH1zKUQ.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1k2io40qwyqk0786s77s1p",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1k2iog0qwzqk078b8076a2",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1k2ioo0qx0qk07vdsbejpb",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1k2iow0qx1qk07sz10hhjd",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 181",
+   "reihe": "Angst, die Note zurückzubekommen",
+   "angst": "Angst, die Note zurückzubekommen",
+   "zeile": 181,
+   "kind": "Theo, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-wenn-die-anderen-meine-note-sehen",
    "slug": "wenn-die-anderen-meine-note-sehen",
    "titel": "Was, wenn die anderen meine Note sehen?",

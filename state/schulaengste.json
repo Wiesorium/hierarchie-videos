@@ -1584,10 +1584,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie sagt die Noten laut – und überall rote Striche.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-sie-sagt-die-noten-laut",
+     "titel": "Sie sagt die Noten laut – und überall rote Striche.",
+     "online": "2027-02-07 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Reaktion Mitschüler",
