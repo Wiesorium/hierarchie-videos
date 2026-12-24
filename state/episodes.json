@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/vLYRRBlHIohs8kiNRD8h",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-merkt-sie-dass-die-unterschrift-fehlt",
+   "slug": "merkt-sie-dass-die-unterschrift-fehlt",
+   "titel": "Morgen merkt sie, dass die Unterschrift fehlt.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Morgen merkt sie, dass die Unterschrift fehlt.",
+   "thema": "Oskar fürchtet nicht die leere Zeile, sondern das Erwischtwerden. Schrank: oben „Frau Lechner merkt es“, darunter zwei Schubladen mit derselben Tatsache: „sie findet es selbst“ (da wohnt die Angst) und eine leere, die erst am Schluss aufgeht: „Oskar sagt es vorher“. Am Morgen sagt Jonas, dass sie heute einsammelt; noch zehn Minuten bis zum Läuten. Kleiner Schritt: vor der Stunde selbst zum Lehrertisch gehen und es sagen. Ehrlich: Die Unterschrift fehlt immer noch, Frau Lechner: „Danke, dass du’s mir selbst sagst. Zeig es heute deiner Mama und bring es morgen mit.“ Nur die Schublade ist eine andere.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir „warten“ oder „sagen“ in die Kommentare.",
+   "hooks": {
+    "a": "„Merkt sie, dass die Unterschrift fehlt.“"
+   },
+   "stimme": {
+    "flow_id": "vLYRRBlHIohs8kiNRD8h",
+    "hook_a": {
+     "session_id": "EFNkHHGxrqaXfWZFG44D",
+     "generation_id": "MTdMd7lQGHs5CXpxtRmC"
+    },
+    "main": {
+     "session_id": "1VtX39wTJYR07k8vQE1M",
+     "generation_id": "0owyUbhVVfiYuZAOKS4J"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf vom 24.12.2026 (geplant), Video 4 von 7; Videos 6–7 folgen im Abendlauf. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 83.8
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-15 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/NBeEBdKInt.mp4",
+    "antwort": [
+     {
+      "postId": "cmy11l38o0n8aoh07kl5732ub",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy11l3960n8boh07yyjlxmj2",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy11l39m0n8coh07qe7o0ifu",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy11l3a60n8doh07tm31g5pa",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 14",
+   "reihe": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "angst": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "zeile": 14,
+   "kind": "Oskar, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/vLYRRBlHIohs8kiNRD8h",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-vergleichen-alle-ich-versteck-meins",
    "slug": "vergleichen-alle-ich-versteck-meins",
    "titel": "Am Zeugnistag vergleichen alle – ich versteck meins.",

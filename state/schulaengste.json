@@ -1159,10 +1159,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Morgen merkt sie, dass die Unterschrift fehlt.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-merkt-sie-dass-die-unterschrift-fehlt",
+     "titel": "Morgen merkt sie, dass die Unterschrift fehlt.",
+     "online": "2027-01-15 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Reaktion Mitschüler",
