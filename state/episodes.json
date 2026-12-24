@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/erjoUltzozpU0yfr2asd",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-findets-die-ganze-klasse-heraus",
+   "slug": "findets-die-ganze-klasse-heraus",
+   "titel": "Wenn meine Eltern was unternehmen, findet’s die ganze Klasse heraus.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Wenn meine Eltern was unternehmen, findet's die ganze Klasse heraus.",
+   "thema": "Unter dem Wort „unternehmen“ liegen viele Schubladen, und Ida sieht nur die lauteste. Schrank: oben „Mama unternimmt was“, darunter „Frau Wagner anrufen“, „nach der Schule reden“ und „vor allen schimpfen – in der Klasse“ (drückt, leuchtet rosé). Ida sagt nicht, welche sie meint; in der Nacht Bauchweh. Kleiner Schritt: Mama fragt „Was glaubst du, was ich mache?“ – „Das hab ich gar nicht vor.“ Gemeinsam aussuchen: Anruf am Nachmittag, wenn keine Kinder da sind. Ehrlich: Die Angst ist nicht weg, aber so groß wie ein Telefonat, nicht wie eine ganze Klasse.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind auch Angst hat, dass es alle erfahren.",
+   "hooks": {
+    "a": "„Findet’s die ganze Klasse heraus.“"
+   },
+   "stimme": {
+    "flow_id": "erjoUltzozpU0yfr2asd",
+    "hook_a": {
+     "session_id": "02U8OzF18Osc0tkgcrJC",
+     "generation_id": "Hdw0jicXC2H4uHux8ILb"
+    },
+    "main": {
+     "session_id": "8YdH4Mky5XUSp3Njnwcc",
+     "generation_id": "pVB4Ul1zjIMRYkhWT8uZ"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), zweite Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 86.43
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-22 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/WOgflSCBhs.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1dzqou03h4p706y8m1pcgl",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1dzqpg03h5p7068u3k8l41",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1dzqq203h6p706hm8btgtk",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1dzqql03h7p706yc3hvevf",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 16",
+   "reihe": "Angst, von Problemen in der Schule zu erzählen",
+   "angst": "Angst, von Problemen in der Schule zu erzählen",
+   "zeile": 16,
+   "kind": "Ida, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/erjoUltzozpU0yfr2asd",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-max-erzaehlt-daheim-alles",
    "slug": "max-erzaehlt-daheim-alles",
    "titel": "Max erzählt daheim alles – bei ihm ist eh alles gut.",
