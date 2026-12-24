@@ -1339,10 +1339,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "Seufzen, und jemand ruft das Ergebnis rein.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-jemand-ruft-das-ergebnis-rein",
+     "titel": "Seufzen, und jemand ruft das Ergebnis rein.",
+     "online": "2027-01-28 12:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zukunftslabel",

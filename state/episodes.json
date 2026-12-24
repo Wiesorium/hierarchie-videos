@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-jemand-ruft-das-ergebnis-rein",
+   "slug": "jemand-ruft-das-ergebnis-rein",
+   "titel": "Seufzen, und jemand ruft das Ergebnis rein.",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Seufzen, und jemand ruft das Ergebnis rein.",
+   "thema": "Emma kann das Ergebnis reinrufen, aber nicht Julians Weg dorthin. Schrank: oben „Ergebnis: 45“, darunter Julians drei Schritte („bis zur 40 – + 2“, „7 = 2 + 5 – zerlegen“, „40 + 5“). Das Ergebnis ist eine Schublade, der Weg sind drei. Label (Nr. 40): zwei Arten von richtig – die Zahl stimmt, oder man kann zeigen, wie man hinkommt. Frau Hofer: „Julian, schreib deinen Weg trotzdem auf.“ – „Emma, wie bist du draufgekommen?“ – „Einfach so.“ Kleiner Schritt: der Satz „Ich bin noch nicht fertig.“ und weiterrechnen. Ehrlich: Das Seufzen hört nicht ganz auf.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Tafel“ als Nachricht.",
+   "hooks": {
+    "a": "„Jemand ruft das Ergebnis rein.“"
+   },
+   "stimme": {
+    "flow_id": "ggsBtVkr3QgrRHHJ1kMd",
+    "hook_a": {
+     "session_id": "wMSTVrUAkYAnB1ToBGTm",
+     "generation_id": "I69bm6DgOHBlrgjntYAD"
+    },
+    "main": {
+     "session_id": "yQ7ztVblAnXlWJ7fYmuh",
+     "generation_id": "p6dZvAU5w7ftjS3E8GD7"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), dritte Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 83.23
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-28 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/zKVthxanjl.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1ekfqv0mkqqk07c08ypf7s",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1ekfr70mkrqk07aj5z0h2h",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1ekfrg0mksqk07g2u2mino",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1ekfs20mktqk07clublnck",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 34",
+   "reihe": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "angst": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "zeile": 34,
+   "kind": "Julian, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-sie-fragt-genau-den-schritt",
    "slug": "sie-fragt-genau-den-schritt",
    "titel": "Sie fragt genau den Schritt, den ich nicht versteh – und wartet.",
