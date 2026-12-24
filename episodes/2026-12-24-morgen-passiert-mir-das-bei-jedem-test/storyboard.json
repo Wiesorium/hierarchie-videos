@@ -1,0 +1,542 @@
+{
+ "slug": "passiert-mir-das-bei-jedem-test",
+ "title": "Vielleicht passiert mir das bei jedem Test.",
+ "cta": "kurs-bio",
+ "hero": "marie0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Passiert mir das bei jedem Test?“",
+   "card": [
+    "Nächster Test: Freitag.",
+    "*Schon jetzt Bauchweh.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Marie ist dreizehn, und am Freitag ist der nächste Test. „Vielleicht passiert mir das bei jedem Test“, sagt sie am Montag zu Mama. Dabei ist ihr der Blackout erst ein einziges Mal passiert.",
+  "block1": "Marie macht aus einem Test alle Tests, dabei hat dieser eine eine ganz eigene Schublade. Schau dir das als Schrank an. Oben: jeder Test. Darunter: Englisch im Oktober, gut. Mathe im November, gut. Geschichte, gut. Und Bio im Dezember: Blackout. Eine Schublade von vier.",
+  "rehook1": "Und warum gerade Bio, zeig ich dir jetzt.",
+  "block2": "Mama fragt: „Was war vor dem Bio-Test anders?“ Marie überlegt. Sie hat bis Mitternacht gelernt, kaum gefrühstückt und ist auf den letzten Drücker gekommen. Drei Dinge, die bei den anderen Tests nicht so waren.",
+  "rehook2": "Und der Plan dafür passt auf einen Zettel.",
+  "block3": "Für Freitag schreibt Marie drei Zeilen: Donnerstag um acht fertig lernen. Frühstück essen. Zehn Minuten früher da sein. Ob das jeden Blackout verhindert, weiß keiner. Aber „jeder Test“ ist jetzt kein Urteil mehr, sondern eine Schublade mit drei Griffen, an denen sie drehen kann.",
+  "closing": "Aus welchem einen Test macht dein Kind gerade alle?",
+  "cta": "Wie du mit deinem Kind so ein „immer“ wieder auseinandersortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Aus welchem einen Test macht",
+  "dein Kind gerade alle?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#8A9A5B",
+     "pants": "#3F4E6E",
+     "id": "marie0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Vielleicht passiert mir",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei ist ihr",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und Bio im",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama fragt Was",
+       "mood": "neutral"
+      },
+      {
+       "at": "Marie überlegt",
+       "mood": "open"
+      },
+      {
+       "at": "Für Freitag schreibt",
+       "mood": "smile"
+      },
+      {
+       "at": "an denen sie",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Vielleicht passiert mir",
+       "end:jedem Test"
+      ]
+     ],
+     "hop": "an denen sie"
+    },
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#B5546E",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 830,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mama fragt Was",
+       "mood": "neutral"
+      },
+      {
+       "at": "an denen sie",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Mama fragt Was",
+       "end:anders"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Marie macht aus",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Marie macht aus",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "marie0",
+     "text": "Passiert mir das bei *jedem* *Test*?",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 36,
+     "in": "always",
+     "out": "Vielleicht passiert mir"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "marie0",
+     "text": "Vielleicht passiert mir das bei *jedem* *Test*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 290,
+     "size": 34,
+     "in": "Vielleicht passiert mir",
+     "out": "Dabei ist ihr"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Marie, dreizehn, *3. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Marie ist dreizehn",
+     "out": "am Freitag ist"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Freitag: *der nächste Test*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "am Freitag ist",
+     "out": "Dabei ist ihr"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Blackout: *erst ein einziges Mal*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei ist ihr",
+     "out": "Marie macht aus"
+    }
+   ]
+  },
+  {
+   "at": "Marie macht aus",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "en",
+       "ma",
+       "ge",
+       "bio"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "jeder Test",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben jeder Test"
+      },
+      "en": {
+       "label": "Englisch",
+       "color": "fresh",
+       "size": 28,
+       "in": "Darunter Englisch im",
+       "states": [
+        {
+         "at": "Eine Schublade von",
+         "state": "gold"
+        }
+       ],
+       "sub": "gut"
+      },
+      "ma": {
+       "label": "Mathe",
+       "color": "fresh",
+       "size": 28,
+       "in": "Mathe im November",
+       "states": [
+        {
+         "at": "Eine Schublade von+0.2",
+         "state": "gold"
+        }
+       ],
+       "sub": "gut"
+      },
+      "ge": {
+       "label": "Geschichte",
+       "color": "fresh",
+       "size": 28,
+       "in": "Geschichte gut",
+       "states": [
+        {
+         "at": "Eine Schublade von+0.4",
+         "state": "gold"
+        }
+       ],
+       "sub": "gut"
+      },
+      "bio": {
+       "label": "Bio",
+       "color": "kids",
+       "size": 28,
+       "in": "Und Bio im",
+       "states": [
+        {
+         "at": "Und Bio im+0.6",
+         "state": "red"
+        },
+        {
+         "at": "Sie hat bis",
+         "state": "heavy"
+        },
+        {
+         "at": "Für Freitag schreibt",
+         "state": "normal"
+        },
+        {
+         "at": "an denen sie",
+         "state": "glow"
+        }
+       ],
+       "sub": "Blackout"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "aus einem Test: *alle*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Marie macht aus",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Eine Schublade von"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Blackout: *eine Schublade von vier*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Eine Schublade von",
+     "out": "Und warum gerade"
+    }
+   ]
+  },
+  {
+   "at": "Und warum gerade",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Und warum *gerade Bio*, zeig ich dir jetzt.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und warum gerade",
+     "out": "Mama fragt Was"
+    }
+   ]
+  },
+  {
+   "at": "Mama fragt Was",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "b14",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Was war vor dem Bio-Test *anders*?",
+     "x": 580,
+     "y": 1050,
+     "maxW": 280,
+     "size": 34,
+     "in": "Mama fragt Was",
+     "out": "Marie überlegt"
+    },
+    {
+     "id": "card15",
+     "type": "card",
+     "x": 590,
+     "y": 1160,
+     "lines": [
+      "bis Mitternacht gelernt",
+      "kaum gefrühstückt",
+      "*auf den letzten Drücker*"
+     ],
+     "size": 26,
+     "in": "Sie hat bis",
+     "out": "Und der Plan"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "drei Dinge: *anders als sonst*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Dinge die bei",
+     "out": "Und der Plan"
+    }
+   ]
+  },
+  {
+   "at": "Und der Plan",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Und der Plan dafür *passt auf einen Zettel*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und der Plan",
+     "out": "Für Freitag schreibt"
+    }
+   ]
+  },
+  {
+   "at": "Für Freitag schreibt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "card18",
+     "type": "card",
+     "x": 590,
+     "y": 1160,
+     "lines": [
+      "Do, 20 Uhr: fertig lernen",
+      "Frühstück essen",
+      "*10 Minuten früher da*"
+     ],
+     "size": 26,
+     "in": "Für Freitag schreibt",
+     "out": "end"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "für Freitag: *ein Plan*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Für Freitag schreibt",
+     "out": "Ob das jeden"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Garantie? *Gibt es keine.*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Ob das jeden",
+     "out": "an denen sie"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "„jeder Test“: *drei Griffe zum Drehen*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "an denen sie",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Vielleicht passiert mir",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Marie macht aus",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Und Bio im",
+   "x": 885,
+   "y": 701
+  },
+  {
+   "at": "Und warum gerade",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Sie hat bis",
+   "x": 590,
+   "y": 1160
+  },
+  {
+   "at": "Und der Plan",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Für Freitag schreibt",
+   "x": 590,
+   "y": 1160
+  },
+  {
+   "at": "an denen sie",
+   "x": 885,
+   "y": 701
+  }
+ ]
+}

@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-passiert-mir-das-bei-jedem-test",
+   "slug": "passiert-mir-das-bei-jedem-test",
+   "titel": "Vielleicht passiert mir das bei jedem Test.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Vielleicht passiert mir das bei jedem Test.",
+   "thema": "Marie macht aus einem Test alle Tests, dabei hat dieser eine eine ganz eigene Schublade. Schrank: oben „jeder Test“, darunter „Englisch – gut“, „Mathe – gut“, „Geschichte – gut“, „Bio – Blackout“: eine Schublade von vier. Mama fragt „Was war vor dem Bio-Test anders?“ – bis Mitternacht gelernt, kaum gefrühstückt, auf den letzten Drücker gekommen. Kleiner Schritt: ein Plan auf einem Zettel (Donnerstag um acht fertig lernen, Frühstück essen, zehn Minuten früher da sein). Ehrlich: Ob das jeden Blackout verhindert, weiß keiner – aber „jeder Test“ ist jetzt eine Schublade mit drei Griffen.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein „immer“ wieder auseinandersortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Passiert mir das bei jedem Test?“"
+   },
+   "stimme": {
+    "flow_id": "EnIhvsVJIa1fnzpJVCwY",
+    "hook_a": {
+     "session_id": "82L7aSstnW6DaDzrVd2V",
+     "generation_id": "IhucoEfPGWQlFBatpHIL"
+    },
+    "main": {
+     "session_id": "zOntoN2ik8GFGCPFbiN5",
+     "generation_id": "e9zlWmSIRiEOFmKr3LsZ"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 82.6
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-13 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/7GcLA9o9YM.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1q7ng303t9p6060zpbpqnx",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1q7ngn03tap606rx4uhqk8",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1q7nh603tbp606vwpdqate",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1q7nhu03tcp606avsotkam",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 180",
+   "reihe": "Angst vor dem Blackout",
+   "angst": "Angst vor dem Blackout",
+   "zeile": 180,
+   "kind": "Marie, dreizehn, 3. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-die-anderen-denken-ich-bin-bloed",
    "slug": "die-anderen-denken-ich-bin-bloed",
    "titel": "Die anderen denken, ich bin blöd.",
