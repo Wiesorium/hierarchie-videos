@@ -1254,10 +1254,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "„Hast du gepetzt? Du hast es deiner Mama erzählt!“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-hast-du-gepetzt",
+     "titel": "„Hast du gepetzt? Du hast es deiner Mama erzählt!“",
+     "online": "2027-01-26 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zukunftslabel",

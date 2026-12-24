@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/erjoUltzozpU0yfr2asd",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-hast-du-gepetzt",
+   "slug": "hast-du-gepetzt",
+   "titel": "„Hast du gepetzt? Du hast es deiner Mama erzählt!“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Hast du gepetzt? Du hast es deiner Mama erzählt!“",
+   "thema": "Petzen und Hilfe holen sehen von außen gleich aus, aber sie liegen in ganz verschiedenen Schubladen. Schrank: oben „jemandem etwas erzählen“, darunter „petzen – damit einer Ärger kriegt“ (wegen einer Kleinigkeit) und „Hilfe holen – damit etwas aufhört“ (das wehtut). Drei Wochen versteckter Turnbeutel sind keine Kleinigkeit; es hat erst aufgehört, als Ida es erzählt hat – „petzen“ heißt vor allem: Es hat gewirkt. Kleiner Schritt: ein mit Mama geübter Satz („Ich hab nicht gepetzt. Ich hab Hilfe geholt, weil es nicht aufgehört hat.“). Luis geht, Lotta stellt sich neben Ida. Hilfe-Satz: Falls es wieder anfängt, holt Ida wieder Hilfe – bei Mama, bei Frau Wagner oder bei der Schulpsychologin; das darf sie jedes Mal.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Petzen“ als Nachricht.",
+   "hooks": {
+    "a": "„Hast du gepetzt?“"
+   },
+   "stimme": {
+    "flow_id": "erjoUltzozpU0yfr2asd",
+    "hook_a": {
+     "session_id": "iBFsD04kvV12qaqldnX7",
+     "generation_id": "mmHYbRYcNkdTPz08rgRK"
+    },
+    "main": {
+     "session_id": "IQSxZkcUUmK5Jxb6dwgE",
+     "generation_id": "LnAgDZ8iaVQAirXFVLyR"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), zweite Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 89.8
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-26 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/17ivlCvuRN.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1dzwhm03hbp706yxik696m",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1dzwi503hcp706i2e5wy5n",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1dzwim03hdp706y1e2bcfm",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1dzwj503hep7067zg2r44f",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 16",
+   "reihe": "Angst, von Problemen in der Schule zu erzählen",
+   "angst": "Angst, von Problemen in der Schule zu erzählen",
+   "zeile": 16,
+   "kind": "Ida, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/erjoUltzozpU0yfr2asd",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-die-lehrerin-wird-sauer",
    "slug": "die-lehrerin-wird-sauer",
    "titel": "Die Lehrerin wird sauer, wenn meine Eltern sie ansprechen.",
