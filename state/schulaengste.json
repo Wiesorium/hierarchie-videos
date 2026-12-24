@@ -1264,10 +1264,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Danach wird alles noch schlimmer.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-danach-wird-alles-noch-schlimmer",
+     "titel": "Danach wird alles noch schlimmer.",
+     "online": "2027-01-28 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Versagensangst vor Eltern",

@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/erjoUltzozpU0yfr2asd",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-danach-wird-alles-noch-schlimmer",
+   "slug": "danach-wird-alles-noch-schlimmer",
+   "titel": "Danach wird alles noch schlimmer.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Danach wird alles noch schlimmer.",
+   "thema": "Ida schaut nur in die Schubladen vom Erzählen und nie in die vom Nicht-Erzählen. Zwei Schränke: links „erzählen“ mit „Luis ist sauer – vielleicht“ und „alle erfahren es – vielleicht“, rechts „nicht erzählen“ mit verschlossenen Fächern, die längst voll sind. Papa macht einen Zettel mit zwei Spalten; in die zweite schreibt Ida, was schon passiert: „Turnbeutel suchen – an jedem Turntag“, „Bauchweh – am Sonntag“, „allein damit“. Links steht zweimal vielleicht, rechts jede Woche. Ida erzählt Papa von der Garderobe. Ehrlich: Ob es danach schlimmer wird, weiß sie nicht – aber das Nicht-Erzählen hat sie schon drei Wochen ausprobiert.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind beide Schränke aufmachst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Danach wird alles noch schlimmer.“"
+   },
+   "stimme": {
+    "flow_id": "erjoUltzozpU0yfr2asd",
+    "hook_a": {
+     "session_id": "hbdMaIBMXZVbaV7VGHSl",
+     "generation_id": "ySx2BjHnmGSLd2BFENwK"
+    },
+    "main": {
+     "session_id": "kznXs9yhmzZXxrA2bu2W",
+     "generation_id": "4MVNYQ7D7bSQt2LrIQqd"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), zweite Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 88.87
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-28 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/T2s2I4ioMX.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1dzzmq03hfp706xcqkozjo",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1dzzn903hgp706aoyph2g5",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1dzznw03hhp706yvr0uaan",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1dzzon03hip706p6iiq7ey",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 16",
+   "reihe": "Angst, von Problemen in der Schule zu erzählen",
+   "angst": "Angst, von Problemen in der Schule zu erzählen",
+   "zeile": 16,
+   "kind": "Ida, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/erjoUltzozpU0yfr2asd",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-hast-du-gepetzt",
    "slug": "hast-du-gepetzt",
    "titel": "„Hast du gepetzt? Du hast es deiner Mama erzählt!“",
