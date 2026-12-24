@@ -1424,10 +1424,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "„Mit dem Zeugnis kommst du eh nicht ins Gymi.“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-kommst-du-eh-nicht-ins-gymi",
+     "titel": "„Mit dem Zeugnis kommst du eh nicht ins Gymi.“",
+     "online": "2027-01-29 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zukunftslabel",
@@ -1458,7 +1460,7 @@
   {
    "angst": "Angst vor schlechteren Noten an der neuen Schule",
    "status": "offen",
-   "kind": null,
+   "kind": "Matteo, elf, 1. Klasse Gymnasium (seit September); Mama Nina (lange rote Haare, mintgrüner Pulli), Papa Georg (kurze blonde Haare, Brille, lila Pulli), kleine Schwester Rosa (sieben). Matteo: braune Stachelhaare, petrolfarbenes Shirt, graue Hose. Mathelehrer Herr Huber (kurze dunkle Haare, Brille, graublaues Sakko). Banknachbar Finn (kurze rote Haare, gelbes Shirt). Mitschüler: Max (Mathe-Ass), Sophia (Englisch, lange blonde Haare, rosa Shirt), Ben (Deutsch). Stoff: in der Volksschule lauter Einser, erste Mathe-Schularbeit im Gymnasium ein Dreier (Dezimalzahlen, Teilbarkeit, Textaufgaben), am Rand: Rechenweg fehlt; stark in Geografie (Hauptstädte). Orte: Bus, Küche mit Kühlschrank (altes Zeugnis), Klassenzimmer, Pausenhof mit Baum. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",

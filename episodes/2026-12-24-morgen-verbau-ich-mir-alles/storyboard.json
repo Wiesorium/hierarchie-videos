@@ -1,0 +1,624 @@
+{
+ "slug": "verbau-ich-mir-alles",
+ "title": "Wenn meine Noten nicht reichen, verbau ich mir alles.",
+ "cta": "kurs-bio",
+ "hero": "lina0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Verbau ich mir alles.“",
+   "card": [
+    "Kein Gymnasium?",
+    "*Dann ist alles vorbei?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lina ist zehn und liegt am Abend wach. „Wenn meine Noten nicht reichen, verbau ich mir alles“, sagt sie zu ihrem großen Bruder Felix. Felix muss lachen, und zwar nicht über sie.",
+  "block1": "Lina glaubt, es gibt nur eine Tür nach oben, dabei führen mehrere Treppen dorthin. Schau dir das als Schrank an. Oben: was ich später mal werde. Darunter die Wege: Gymnasium gleich nach der Volksschule. Mittelschule und danach die Oberstufe. Mittelschule und danach eine höhere Schule wie die HTL. Lina sieht nur die erste Schublade, und die hängt an einem einzigen Zeugnis.",
+  "rehook1": "Und warum Felix lacht, zeig ich dir jetzt.",
+  "block2": "Felix’ bester Freund Jonas war in der Mittelschule. Seit diesem Herbst sitzt er in der Oberstufe neben Felix, im selben Gymnasium. „Jonas hat sich gar nichts verbaut“, sagt Felix. „Er ist nur über eine andere Treppe gekommen.“",
+  "rehook2": "Und jetzt vergleich das mal mit Linas Schrank.",
+  "block3": "Lina malt an diesem Abend alle Treppen in ihren Schrank. Das Gymnasium ist jetzt eine Schublade von dreien. Natürlich will sie trotzdem gute Noten. Aber ein Dreier ist jetzt kein Ende mehr, sondern höchstens ein anderer Weg.",
+  "closing": "Wie viele Treppen sieht dein Kind zu seinem Ziel?",
+  "cta": "Wie du mit deinem Kind so ein „alles“ wieder in einzelne Wege sortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Wie viele Treppen sieht",
+  "dein Kind zu seinem Ziel?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "bed",
+     "x": 320,
+     "w": 380,
+     "h": 150,
+     "color": "#9FB7D9",
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "p2",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 900,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "Lina glaubt es"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#C9A7E0",
+     "pants": "#4F6D8F",
+     "id": "lina0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "pose": "sit",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Felix muss lachen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Lina glaubt es",
+       "mood": "worried"
+      },
+      {
+       "at": "und die hängt",
+       "mood": "sad"
+      },
+      {
+       "at": "bester Freund Jonas",
+       "mood": "neutral"
+      },
+      {
+       "at": "andere Treppe gekommen",
+       "mood": "wow"
+      },
+      {
+       "at": "Lina malt an",
+       "mood": "smile"
+      },
+      {
+       "at": "kein Ende mehr",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Wenn meine Noten",
+       "end:mir alles"
+      ]
+     ],
+     "hop": "kein Ende mehr"
+    },
+    {
+     "role": "teen",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#5E8C8A",
+     "pants": "#4F5560",
+     "id": "felix0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Felix muss lachen",
+       "mood": "laugh"
+      },
+      {
+       "at": "Lina glaubt es",
+       "mood": "smile"
+      },
+      {
+       "at": "Jonas hat sich",
+       "mood": "grin"
+      }
+     ],
+     "talk": [
+      [
+       "Jonas hat sich",
+       "end:nichts verbaut"
+      ],
+      [
+       "Er ist nur",
+       "end:Treppe gekommen"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Lina glaubt es",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Lina glaubt es",
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "lina0",
+     "text": "Verbau ich mir *alles*?",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "liegt am Abend"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "lina0",
+     "text": "Wenn meine Noten nicht reichen, verbau ich mir *alles*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 320,
+     "size": 34,
+     "in": "Wenn meine Noten",
+     "out": "Felix muss lachen"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Lina, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lina ist zehn",
+     "out": "liegt am Abend"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "abends: *hellwach*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "liegt am Abend",
+     "out": "Felix muss lachen"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Felix lacht: *nicht über sie*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Felix muss lachen",
+     "out": "Lina glaubt es"
+    }
+   ]
+  },
+  {
+   "at": "Lina glaubt es",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "gym",
+       "mso",
+       "msh"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "was ich später werde",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben was ich"
+      },
+      "gym": {
+       "label": "Gymnasium",
+       "color": "baby",
+       "size": 32,
+       "in": "Gymnasium gleich nach",
+       "states": [
+        {
+         "at": "und die hängt",
+         "state": "heavy"
+        },
+        {
+         "at": "Lina malt an",
+         "state": "normal"
+        },
+        {
+         "at": "Das Gymnasium ist",
+         "state": "gold"
+        }
+       ],
+       "sub": "gleich danach"
+      },
+      "mso": {
+       "label": "Mittelschule",
+       "color": "fresh",
+       "size": 30,
+       "in": "danach die Oberstufe",
+       "states": [
+        {
+         "at": "Lina sieht nur",
+         "state": "dim"
+        },
+        {
+         "at": "in der Mittelschule",
+         "state": "glow"
+        },
+        {
+         "at": "Seit diesem Herbst",
+         "state": "gold+check"
+        },
+        {
+         "at": "Lina malt an",
+         "state": "normal"
+        },
+        {
+         "at": "Das Gymnasium ist+0.4",
+         "state": "gold"
+        }
+       ],
+       "sub": "+ Oberstufe"
+      },
+      "msh": {
+       "label": "Mittelschule",
+       "color": "fresh",
+       "size": 30,
+       "in": "danach eine höhere",
+       "states": [
+        {
+         "at": "Lina sieht nur",
+         "state": "dim"
+        },
+        {
+         "at": "Lina malt an",
+         "state": "normal"
+        },
+        {
+         "at": "Das Gymnasium ist+0.8",
+         "state": "gold"
+        }
+       ],
+       "sub": "+ HTL"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "zeugnis",
+     "type": "node",
+     "x": 233,
+     "y": 850,
+     "w": 240,
+     "h": 64,
+     "label": "ein Zeugnis",
+     "size": 30,
+     "color": "rose",
+     "in": "und die hängt",
+     "out": "Lina malt an"
+    },
+    {
+     "id": "lk_z",
+     "type": "link",
+     "from": "zeugnis",
+     "to": "gym",
+     "style": "red",
+     "in": "und die hängt",
+     "out": "Lina malt an"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "*eine Tür*? Oder *mehrere Treppen*?",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Lina glaubt es",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter die Wege"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "darunter: *die Wege*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Darunter die Wege",
+     "out": "Lina sieht nur"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Lina sieht: *nur eine Schublade*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Lina sieht nur",
+     "out": "Und warum Felix"
+    }
+   ]
+  },
+  {
+   "at": "Und warum Felix",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Und warum Felix lacht, *zeig ich dir jetzt*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und warum Felix",
+     "out": "bester Freund Jonas"
+    }
+   ]
+  },
+  {
+   "at": "bester Freund Jonas",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "jonas",
+     "type": "node",
+     "x": 540,
+     "y": 850,
+     "w": 200,
+     "h": 64,
+     "label": "Jonas",
+     "size": 32,
+     "color": "idea",
+     "in": "bester Freund Jonas",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "lk_j",
+     "type": "link",
+     "from": "jonas",
+     "to": "mso",
+     "style": "gold",
+     "in": "Seit diesem Herbst",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "b15",
+     "type": "bubble",
+     "from": "felix0",
+     "text": "Jonas hat sich gar nichts *verbaut*.",
+     "x": 590,
+     "y": 1050,
+     "maxW": 300,
+     "size": 36,
+     "in": "Jonas hat sich",
+     "out": "Er ist nur"
+    },
+    {
+     "id": "b16",
+     "type": "bubble",
+     "from": "felix0",
+     "text": "Er ist nur über eine *andere* *Treppe* gekommen.",
+     "x": 590,
+     "y": 1050,
+     "maxW": 300,
+     "size": 36,
+     "in": "Er ist nur",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Jonas: *Mittelschule*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "bester Freund Jonas",
+     "out": "Seit diesem Herbst"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "jetzt: *Oberstufe, neben Felix*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Seit diesem Herbst",
+     "out": "Jonas hat sich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Und jetzt vergleich das mal *mit Linas Schrank*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und jetzt vergleich",
+     "out": "Lina malt an"
+    }
+   ]
+  },
+  {
+   "at": "Lina malt an",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "i20",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 430,
+     "y": 1180,
+     "size": 54,
+     "in": "Lina malt an",
+     "out": "end"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "alle Treppen: *in den Schrank*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Lina malt an",
+     "out": "Das Gymnasium ist"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Gymnasium: *ein Weg von mehreren*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Das Gymnasium ist",
+     "out": "Natürlich will sie"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "gute Noten: *will sie trotzdem*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Natürlich will sie",
+     "out": "kein Ende mehr"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "kein Ende: *höchstens ein anderer Weg*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "kein Ende mehr",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Wenn meine Noten",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Lina glaubt es",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Lina sieht nur",
+   "x": 233,
+   "y": 700
+  },
+  {
+   "at": "Und warum Felix",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Seit diesem Herbst",
+   "x": 540,
+   "y": 700
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Das Gymnasium ist",
+   "x": 233,
+   "y": 700
+  },
+  {
+   "at": "kein Ende mehr",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}

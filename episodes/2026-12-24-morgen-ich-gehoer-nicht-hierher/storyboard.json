@@ -1,0 +1,604 @@
+{
+ "slug": "ich-gehoer-nicht-hierher",
+ "title": "Die Lehrer denken, ich gehör nicht hierher.",
+ "cta": "kommentieren",
+ "hero": "matteo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich gehör nicht hierher.“",
+   "card": [
+    "Rot am Rand:",
+    "*Rechenweg fehlt.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Matteo ist elf, und auf seiner Mathe-Schularbeit steht am Rand in Rot: Rechenweg fehlt. „Die Lehrer denken, ich gehör nicht hierher“, denkt Matteo. Was Herr Huber wirklich meint, hat er nicht gefragt.",
+  "block1": "Matteo baut aus drei roten Wörtern einen Turm bis ganz nach oben. Schau dir das als Schrank an. Ganz unten steht, was wirklich am Rand steht: Rechenweg fehlt. Darüber legt Matteo: Ich hab was falsch gemacht. Darüber: Ich kann Mathe nicht. Und ganz oben: Ich gehör nicht hierher.",
+  "rehook1": "Merk dir die unterste Schublade. Die wird gleich wichtig.",
+  "block2": "Nach der Stunde nimmt Matteo allen Mut zusammen: „Was meinen Sie mit Rechenweg fehlt?“ Herr Huber schaut nach. „Dein Ergebnis war richtig. Ich will nur sehen, wie du denkst.“",
+  "rehook2": "Ganz kurz noch das, dann kommt das Beste.",
+  "block3": "Der Turm fällt in sich zusammen. Übrig bleibt die unterste Schublade: den Rechenweg aufschreiben. Das kann man üben. Bei der nächsten Hausübung schreibt Matteo jeden Schritt hin, auch die, die er im Kopf macht. Und neben die Rechnung zeichnet Herr Huber einen Haken.",
+  "closing": "Welchen Turm baut dein Kind aus einer roten Randbemerkung?",
+  "cta": "Schreib mir die letzte Randbemerkung deines Kindes in die Kommentare."
+ },
+ "question": [
+  "Welchen Turm baut dein Kind",
+  "aus einer roten Randbemerkung?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "die letzte",
+   "Randbemerkung"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#4FA3A5",
+     "pants": "#7A7F8C",
+     "id": "matteo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Die Lehrer denken",
+       "mood": "sad"
+      },
+      {
+       "at": "Was Herr Huber",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und ganz oben",
+       "mood": "scared"
+      },
+      {
+       "at": "Merk dir die",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nach der Stunde",
+       "mood": "worried"
+      },
+      {
+       "at": "Dein Ergebnis war",
+       "mood": "wow"
+      },
+      {
+       "at": "Der Turm fällt",
+       "mood": "open"
+      },
+      {
+       "at": "Bei der nächsten",
+       "mood": "neutral"
+      },
+      {
+       "at": "zeichnet Herr Huber",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Was meinen Sie",
+       "end:Rechenweg fehlt"
+      ]
+     ],
+     "hop": "zeichnet Herr Huber"
+    },
+    {
+     "id": "sa",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 170,
+     "h": 48,
+     "text": [
+      "*Rechenweg fehlt*"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "in": "always",
+     "out": "Matteo baut aus"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Matteo baut aus",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Matteo baut aus",
+     "beat": true,
+     "bpm": 134,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "matteo0",
+     "text": "Ich gehör *nicht* *hierher*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "always",
+     "out": "steht am Rand"
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "matteo0",
+     "text": "Die Lehrer denken, ich gehör *nicht* *hierher*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 34,
+     "in": "Die Lehrer denken",
+     "out": "Was Herr Huber"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Matteo, elf, *1. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Matteo ist elf",
+     "out": "steht am Rand"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "am Rand, in Rot: *Rechenweg fehlt*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "steht am Rand",
+     "out": "Was Herr Huber"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "nachgefragt? *Noch nicht.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was Herr Huber",
+     "out": "Matteo baut aus"
+    }
+   ]
+  },
+  {
+   "at": "Matteo baut aus",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 720,
+     "rowH": 84,
+     "legs": 0,
+     "ground": 932,
+     "rows": [
+      [
+       "r4"
+      ],
+      [
+       "r3"
+      ],
+      [
+       "r2"
+      ],
+      [
+       "r1"
+      ]
+     ],
+     "drawers": {
+      "r4": {
+       "label": "Ich gehör nicht hierher",
+       "color": "rose",
+       "size": 32,
+       "in": "Und ganz oben",
+       "states": [
+        {
+         "at": "Und ganz oben+0.6",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Der Turm fällt",
+         "state": "empty"
+        }
+       ],
+       "emptyLabel": " "
+      },
+      "r3": {
+       "label": "Ich kann Mathe nicht",
+       "color": "kids",
+       "size": 32,
+       "in": "Darüber Ich kann",
+       "states": [
+        {
+         "at": "Der Turm fällt+0.3",
+         "state": "empty"
+        }
+       ],
+       "emptyLabel": " "
+      },
+      "r2": {
+       "label": "Ich hab was falsch gemacht",
+       "color": "kids",
+       "size": 30,
+       "in": "Darüber legt Matteo",
+       "states": [
+        {
+         "at": "Der Turm fällt+0.6",
+         "state": "empty"
+        }
+       ],
+       "emptyLabel": " "
+      },
+      "r1": {
+       "label": "Rechenweg fehlt",
+       "color": "fresh",
+       "size": 32,
+       "in": "Ganz unten steht",
+       "states": [
+        {
+         "at": "Merk dir die+0.5",
+         "state": "glow"
+        },
+        {
+         "at": "Übrig bleibt die",
+         "state": "gold"
+        }
+       ],
+       "sub": "steht wirklich da"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "drei rote Wörter: *ein Turm*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Matteo baut aus",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz unten steht"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "unten: *was wirklich dasteht*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Ganz unten steht",
+     "out": "Darüber legt Matteo"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "darüber: *was Matteo dazulegt*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Darüber legt Matteo",
+     "out": "Und ganz oben"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "ganz oben: *ich gehör nicht hierher*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Und ganz oben",
+     "out": "Merk dir die"
+    }
+   ]
+  },
+  {
+   "at": "Merk dir die",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Merk dir die *unterste Schublade*.",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Merk dir die",
+     "out": "Die wird gleich"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Die wird *gleich wichtig*.",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Die wird gleich",
+     "out": "Nach der Stunde"
+    }
+   ]
+  },
+  {
+   "at": "Nach der Stunde",
+   "chord": "Bm",
+   "elements": [
+    {
+     "role": "man",
+     "hair": "short",
+     "hairColor": "dark",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#5E6E8C",
+     "pants": "#4F5560",
+     "id": "huber0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Nach der Stunde",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Herr Huber schaut",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dein Ergebnis war",
+       "mood": "smile"
+      },
+      {
+       "at": "zeichnet Herr Huber",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Herr Huber schaut",
+       "kind": "think",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Dein Ergebnis war",
+       "end:wie du denkst"
+      ]
+     ]
+    },
+    {
+     "id": "b17",
+     "type": "bubble",
+     "from": "matteo0",
+     "text": "Was meinen Sie mit *Rechenweg* *fehlt*?",
+     "x": 430,
+     "y": 1050,
+     "maxW": 280,
+     "size": 34,
+     "in": "Was meinen Sie",
+     "out": "Herr Huber schaut"
+    },
+    {
+     "id": "b18",
+     "type": "bubble",
+     "from": "huber0",
+     "text": "Dein Ergebnis war *richtig*. Ich will nur sehen, *wie* *du* *denkst*.",
+     "x": 590,
+     "y": 1070,
+     "maxW": 300,
+     "size": 32,
+     "in": "Dein Ergebnis war",
+     "out": "Ganz kurz noch"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "nach der Stunde: *Matteo fragt*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Nach der Stunde",
+     "out": "Was meinen Sie"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Ganz kurz noch das, *dann kommt das Beste*.",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Ganz kurz noch",
+     "out": "Der Turm fällt"
+    }
+   ]
+  },
+  {
+   "at": "Der Turm fällt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "i21",
+     "type": "icon",
+     "kind": "check",
+     "x": 600,
+     "y": 1150,
+     "size": 74,
+     "in": "zeichnet Herr Huber",
+     "out": "end",
+     "color": "#6FBF73"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "der Turm: *fällt zusammen*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Der Turm fällt",
+     "out": "Übrig bleibt die"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "übrig: *den Rechenweg aufschreiben*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Übrig bleibt die",
+     "out": "Das kann man"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "*das kann man üben*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Das kann man",
+     "out": "Bei der nächsten"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "Hausübung: *jeder Schritt*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Bei der nächsten",
+     "out": "zeichnet Herr Huber"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "neben der Rechnung: *ein Haken*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "zeichnet Herr Huber",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Die Lehrer denken",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Matteo baut aus",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "Und ganz oben",
+   "x": 540,
+   "y": 562
+  },
+  {
+   "at": "Merk dir die",
+   "x": 540,
+   "y": 862
+  },
+  {
+   "at": "Dein Ergebnis war",
+   "x": 590,
+   "y": 1070
+  },
+  {
+   "at": "Ganz kurz noch",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "Der Turm fällt",
+   "x": 540,
+   "y": 662
+  },
+  {
+   "at": "zeichnet Herr Huber",
+   "x": 600,
+   "y": 1150
+  }
+ ]
+}

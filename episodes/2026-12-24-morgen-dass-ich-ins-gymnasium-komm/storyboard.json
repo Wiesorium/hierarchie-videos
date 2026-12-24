@@ -1,0 +1,663 @@
+{
+ "slug": "dass-ich-ins-gymnasium-komm",
+ "title": "Meine Eltern wollen unbedingt, dass ich ins Gymnasium komm.",
+ "cta": "eltern",
+ "hero": "lina0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Dass ich ins Gymnasium komm.“",
+   "card": [
+    "Mama und Papa wollen.",
+    "*Und Lina?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lina ist zehn, und beim Abendessen reden Mama und Papa schon wieder über die Anmeldung. „Meine Eltern wollen unbedingt, dass ich ins Gymnasium komm“, denkt Lina. Gefragt, warum, hat sie noch nie.",
+  "block1": "Unter dem Wunsch „Gymnasium“ liegen bei Linas Eltern ganz andere Schubladen, und die hat Lina nie gesehen. Schau dir das als Schrank an. Oben: Gymnasium. Lina sieht nur diese Schublade und das Wort unbedingt. Darunter liegt, was Mama und Papa wirklich wollen. Aber das haben sie nie laut gesagt.",
+  "rehook1": "Und jetzt wird’s spannend.",
+  "block2": "Lina fragt endlich: „Warum wollt ihr das so unbedingt?“ Mama legt die Gabel weg. „Weil wir glauben, dass es dir Türen aufmacht.“ Papa sagt: „Und weil wir möchten, dass du gern lernst. Das ist uns noch wichtiger.“ Zwei Schubladen, die Lina nie gesehen hat.",
+  "rehook2": "Weißt du, wie ich das nenne? Einen offenen Wunsch.",
+  "block3": "Ein offener Wunsch zeigt, was darunter liegt. „Unbedingt Gymnasium“ macht Angst. „Wir wünschen dir offene Türen, und dass du gern lernst“ macht Platz. Lina will immer noch ins Gymnasium. Aber jetzt weiß sie: Wenn es knapp wird, hat sie ihre Eltern trotzdem nicht enttäuscht.",
+  "closing": "Was liegt unter deinem größten Wunsch für dein Kind?",
+  "cta": "Sag deinem Kind heute, was unter deinem Wunsch liegt. Folg mir für mehr solche Sätze."
+ },
+ "question": [
+  "Was liegt unter deinem",
+  "größten Wunsch für dein Kind?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "Sag, was unter",
+   "deinem Wunsch liegt"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 600,
+     "w": 660,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#C9A7E0",
+     "pants": "#4F6D8F",
+     "id": "lina0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Gefragt warum hat",
+       "mood": "sad"
+      },
+      {
+       "at": "Unter dem Wunsch",
+       "mood": "neutral"
+      },
+      {
+       "at": "das Wort unbedingt",
+       "mood": "worried"
+      },
+      {
+       "at": "Weil wir glauben",
+       "mood": "wow"
+      },
+      {
+       "at": "gern lernst",
+       "mood": "smile"
+      },
+      {
+       "at": "Wenn es knapp",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Warum wollt ihr",
+       "end:so unbedingt"
+      ]
+     ],
+     "hop": "Wenn es knapp"
+    },
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#6FA3A8",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 640,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Lina fragt endlich",
+       "mood": "wow"
+      },
+      {
+       "at": "Weil wir glauben",
+       "mood": "smile"
+      },
+      {
+       "at": "Wenn es knapp",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "beim Abendessen reden",
+       "end:die Anmeldung"
+      ],
+      [
+       "Weil wir glauben",
+       "end:Türen aufmacht"
+      ]
+     ]
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#D98C5F",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 900,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Lina fragt endlich",
+       "mood": "wow"
+      },
+      {
+       "at": "Papa sagt",
+       "mood": "smile"
+      },
+      {
+       "at": "Wenn es knapp",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Und weil wir",
+       "end:noch wichtiger"
+      ]
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "prop",
+     "kind": "plate",
+     "x": 400,
+     "y": 1348,
+     "w": 110,
+     "h": 36,
+     "food": true,
+     "z": 3.6,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "p4",
+     "type": "prop",
+     "kind": "plate",
+     "x": 760,
+     "y": 1348,
+     "w": 110,
+     "h": 36,
+     "food": true,
+     "z": 3.6,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Unter dem Wunsch",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i6",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Unter dem Wunsch",
+     "beat": true,
+     "bpm": 132,
+     "z": 3.8
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "lina0",
+     "text": "Unbedingt *Gymnasium* …",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "always",
+     "out": "Meine Eltern wollen"
+    },
+    {
+     "id": "b8",
+     "type": "thought",
+     "from": "lina0",
+     "text": "Meine Eltern wollen *unbedingt*, dass ich ins Gymnasium komm.",
+     "x": 430,
+     "y": 970,
+     "maxW": 280,
+     "size": 30,
+     "in": "Meine Eltern wollen",
+     "out": "Gefragt warum hat"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Lina, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lina ist zehn",
+     "out": "beim Abendessen reden"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "beim Abendessen: *die Anmeldung*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "beim Abendessen reden",
+     "out": "Gefragt warum hat"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "warum? *Nie gefragt.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Gefragt warum hat",
+     "out": "Unter dem Wunsch"
+    }
+   ]
+  },
+  {
+   "at": "Unter dem Wunsch",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "a",
+       "b"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Gymnasium",
+       "color": "idea",
+       "size": 40,
+       "in": "Oben Gymnasium",
+       "states": [
+        {
+         "at": "das Wort unbedingt",
+         "state": "heavy"
+        },
+        {
+         "at": "Wir wünschen dir",
+         "state": "normal"
+        },
+        {
+         "at": "Lina will immer",
+         "state": "gold"
+        }
+       ]
+      },
+      "a": {
+       "label": "offene Türen",
+       "color": "fresh",
+       "size": 34,
+       "states": [
+        {
+         "at": "Oben Gymnasium",
+         "state": "empty"
+        },
+        {
+         "at": "dass es dir",
+         "state": "normal"
+        },
+        {
+         "at": "dass es dir+0.3",
+         "state": "glow"
+        },
+        {
+         "at": "Wir wünschen dir",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "?",
+       "sub": "Mama"
+      },
+      "b": {
+       "label": "gern lernen",
+       "color": "fresh",
+       "size": 34,
+       "states": [
+        {
+         "at": "Oben Gymnasium",
+         "state": "empty"
+        },
+        {
+         "at": "dass du gern",
+         "state": "normal"
+        },
+        {
+         "at": "dass du gern+0.3",
+         "state": "glow"
+        },
+        {
+         "at": "Wir wünschen dir+0.4",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": "?",
+       "sub": "Papa"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "st12",
+     "type": "stamp",
+     "text": "unbedingt",
+     "x": 540,
+     "y": 845,
+     "rot": -0.06,
+     "size": 50,
+     "in": "das Wort unbedingt",
+     "out": "Lina fragt endlich"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "unter „Gymnasium“: *andere Schubladen*",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Unter dem Wunsch",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter liegt was"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "darunter: *was sie wirklich wollen*",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "Darunter liegt was",
+     "out": "Aber das haben"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "*nie laut gesagt*",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Aber das haben",
+     "out": "Und jetzt wirds"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt wirds",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Und jetzt *wird’s spannend*.",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Und jetzt wirds",
+     "out": "Lina fragt endlich"
+    }
+   ]
+  },
+  {
+   "at": "Lina fragt endlich",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "b18",
+     "type": "bubble",
+     "from": "lina0",
+     "text": "Warum wollt ihr das *so* *unbedingt*?",
+     "x": 430,
+     "y": 1050,
+     "maxW": 280,
+     "size": 34,
+     "in": "Warum wollt ihr",
+     "out": "Mama legt die"
+    },
+    {
+     "id": "b19",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Weil wir glauben, dass es dir *Türen* *aufmacht*.",
+     "x": 600,
+     "y": 880,
+     "maxW": 320,
+     "size": 32,
+     "in": "Weil wir glauben",
+     "out": "Papa sagt"
+    },
+    {
+     "id": "b20",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Und weil wir möchten, dass du *gern* *lernst*. Das ist uns noch wichtiger.",
+     "x": 740,
+     "y": 880,
+     "maxW": 340,
+     "size": 30,
+     "in": "Papa sagt",
+     "out": "Zwei Schubladen die"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "*zwei Schubladen*, nie gesehen",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Zwei Schubladen die",
+     "out": "Weißt du wie"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st22",
+     "type": "stamp",
+     "text": "offener Wunsch",
+     "x": 540,
+     "y": 845,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Einen offenen Wunsch",
+     "out": "Ein offener Wunsch"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Weißt du, *wie ich das nenne*?",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Weißt du wie",
+     "out": "Ein offener Wunsch"
+    }
+   ]
+  },
+  {
+   "at": "Ein offener Wunsch",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "i24",
+     "type": "icon",
+     "kind": "heart",
+     "x": 450,
+     "y": 1110,
+     "size": 50,
+     "in": "Wenn es knapp",
+     "out": "end"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "offener Wunsch: *zeigt, was darunter liegt*",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "Ein offener Wunsch",
+     "out": "Unbedingt Gymnasium macht"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "„unbedingt“: *macht Angst*",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Unbedingt Gymnasium macht",
+     "out": "Wir wünschen dir"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "offene Türen, gern lernen: *macht Platz*",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "Wir wünschen dir",
+     "out": "Lina will immer"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "Gymnasium: *will sie immer noch*",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "Lina will immer",
+     "out": "Wenn es knapp"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "knapp? *Trotzdem niemand enttäuscht.*",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Wenn es knapp",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Meine Eltern wollen",
+   "x": 430,
+   "y": 970
+  },
+  {
+   "at": "Unter dem Wunsch",
+   "x": 540,
+   "y": 930
+  },
+  {
+   "at": "das Wort unbedingt",
+   "x": 540,
+   "y": 845
+  },
+  {
+   "at": "Und jetzt wirds",
+   "x": 540,
+   "y": 930
+  },
+  {
+   "at": "dass es dir",
+   "x": 310,
+   "y": 700
+  },
+  {
+   "at": "dass du gern",
+   "x": 770,
+   "y": 700
+  },
+  {
+   "at": "Einen offenen Wunsch",
+   "x": 540,
+   "y": 845
+  },
+  {
+   "at": "Wenn es knapp",
+   "x": 540,
+   "y": 930
+  }
+ ]
+}

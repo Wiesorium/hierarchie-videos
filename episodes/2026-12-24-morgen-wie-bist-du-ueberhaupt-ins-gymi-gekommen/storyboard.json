@@ -1,0 +1,637 @@
+{
+ "slug": "wie-bist-du-ueberhaupt-ins-gymi-gekommen",
+ "title": "„Wie bist du überhaupt ins Gymi gekommen?“",
+ "cta": "nachricht",
+ "hero": "matteo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Überhaupt ins Gymi gekommen?“",
+   "card": [
+    "Sophia, laut.",
+    "*Vor der halben Klasse.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Matteo ist elf, und nach der Mathe-Schularbeit fragt Sophia laut: „Wie bist du überhaupt ins Gymi gekommen?“ Ein paar lachen. Matteo wird rot und sagt nichts, obwohl er die Antwort weiß.",
+  "block1": "Sophias Satz sieht aus wie eine Frage, ist aber eine Spitze. Und Matteo antwortet auf die Spitze statt auf die Frage. Schau dir das als Schrank an. Oben: Sophias Satz. Darunter links, was sie wörtlich fragt: Wie bist du reingekommen? Rechts, was mitschwingt: Du gehörst nicht hierher. Matteo hört nur rechts.",
+  "rehook1": "Dafür gibt’s einen Namen, und wenn du ihn kennst, siehst du ihn überall: die wörtliche Antwort.",
+  "block2": "Bei der wörtlichen Antwort beantwortet man nur die linke Schublade, ruhig und ehrlich. Die rechte lässt man einfach stehen. Wer nicht auf die Spitze antwortet, macht sie stumpf. Matteo übt das am Abend mit Papa Georg, so lange, bis der Satz ruhig klingt.",
+  "rehook2": "Und der Satz dauert drei Sekunden.",
+  "block3": "Ein paar Tage später fragt Sophia wieder: „Wie bist du eigentlich ins Gymi gekommen?“ Matteo zuckt mit den Schultern: „Mit meinem Volksschulzeugnis. So wie du.“ Diesmal lacht keiner. Sophia dreht sich weg. Und falls es nicht aufhört, darf Matteo es seiner Klassenvorständin sagen.",
+  "closing": "Auf welche Schublade antwortet dein Kind, wenn jemand stichelt?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Neue Schule“ als Nachricht."
+ },
+ "question": [
+  "Auf welche Schublade antwortet dein Kind,",
+  "wenn jemand stichelt?"
+ ],
+ "endcard": {
+  "title": "Schreib mir „Neue Schule“",
+  "pill": "für Eltern",
+  "lines": [
+   "wenn dein Kind gerade",
+   "so etwas erlebt"
+  ],
+  "button": "Nachricht schreiben"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#4FA3A5",
+     "pants": "#7A7F8C",
+     "id": "matteo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ein paar lachen",
+       "mood": "sad"
+      },
+      {
+       "at": "Sophias Satz sieht",
+       "mood": "neutral"
+      },
+      {
+       "at": "Matteo hört nur",
+       "mood": "worried"
+      },
+      {
+       "at": "Bei der wörtlichen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Matteo übt das",
+       "mood": "smile"
+      },
+      {
+       "at": "Ein paar Tage",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mit meinem Volksschulzeugnis",
+       "mood": "smile"
+      },
+      {
+       "at": "Diesmal lacht keiner",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Matteo zuckt mit",
+       "kind": "shrug",
+       "dur": 1.3
+      }
+     ],
+     "talk": [
+      [
+       "Matteo übt das",
+       "end:ruhig klingt"
+      ],
+      [
+       "Mit meinem Volksschulzeugnis",
+       "end:wie du"
+      ]
+     ],
+     "hop": "Diesmal lacht keiner"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F4A6A6",
+     "pants": "#6B6F8A",
+     "id": "sophia0",
+     "type": "figure",
+     "x": 760,
+     "look": "left",
+     "mood": "grin",
+     "in": "always",
+     "out": "Sophias Satz sieht",
+     "talk": [
+      [
+       "Wie bist du",
+       "end:Gymi gekommen"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "tan",
+     "shirt": "#E59866",
+     "pants": "#5E6A8A",
+     "id": "ben0",
+     "type": "figure",
+     "x": 960,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "Sophias Satz sieht",
+     "moods": [
+      {
+       "at": "Ein paar lachen",
+       "mood": "laugh"
+      }
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Sophias Satz sieht",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Sophias Satz sieht",
+     "beat": true,
+     "bpm": 140,
+     "z": 3.8
+    },
+    {
+     "id": "b4",
+     "type": "thought",
+     "from": "matteo0",
+     "text": "„*Überhaupt* ins Gymi?“",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "always",
+     "out": "fragt Sophia laut"
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "sophia0",
+     "text": "Wie bist du *überhaupt* ins Gymi gekommen?",
+     "x": 600,
+     "y": 1010,
+     "maxW": 280,
+     "size": 32,
+     "in": "Wie bist du",
+     "out": "Ein paar lachen"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Matteo, elf, *1. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Matteo ist elf",
+     "out": "fragt Sophia laut"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "nach der Schularbeit: *Sophia, laut*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "fragt Sophia laut",
+     "out": "obwohl er die"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "die Antwort: *weiß er*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "obwohl er die",
+     "out": "Sophias Satz sieht"
+    }
+   ]
+  },
+  {
+   "at": "Sophias Satz sieht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "li",
+       "re"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Sophias Satz",
+       "color": "idea",
+       "size": 40,
+       "in": "Oben Sophias Satz"
+      },
+      "li": {
+       "label": "Wie bist du reingekommen?",
+       "color": "fresh",
+       "size": 28,
+       "in": "Darunter links was",
+       "states": [
+        {
+         "at": "Matteo hört nur",
+         "state": "dim"
+        },
+        {
+         "at": "nur die linke",
+         "state": "gold"
+        },
+        {
+         "at": "Mit meinem Volksschulzeugnis",
+         "state": "glow"
+        }
+       ],
+       "sub": "wörtlich"
+      },
+      "re": {
+       "label": "Du gehörst nicht hierher.",
+       "color": "rose",
+       "size": 28,
+       "in": "Rechts was mitschwingt",
+       "states": [
+        {
+         "at": "Matteo hört nur",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Die rechte lässt",
+         "state": "dim"
+        }
+       ],
+       "sub": "schwingt mit"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "sieht aus wie eine Frage: *ist eine Spitze*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Sophias Satz sieht",
+     "out": "Und Matteo antwortet"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Matteo antwortet: *auf die Spitze*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Und Matteo antwortet",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Matteo hört nur"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Matteo hört: *nur rechts*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Matteo hört nur",
+     "out": "Dafür gibts einen"
+    }
+   ]
+  },
+  {
+   "at": "Dafür gibts einen",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st13",
+     "type": "stamp",
+     "text": "die wörtliche Antwort",
+     "x": 540,
+     "y": 870,
+     "rot": -0.06,
+     "size": 50,
+     "in": "die wörtliche Antwort",
+     "out": "Bei der wörtlichen"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Dafür gibt’s *einen Namen* …",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Dafür gibts einen",
+     "out": "Bei der wörtlichen"
+    }
+   ]
+  },
+  {
+   "at": "Bei der wörtlichen",
+   "chord": "Bm",
+   "elements": [
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "blond",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#8C7BB5",
+     "pants": "#4F5560",
+     "id": "georg0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Matteo übt das",
+     "out": "Und der Satz dauert"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "wörtliche Antwort: *nur die linke Schublade*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Bei der wörtlichen",
+     "out": "Die rechte lässt"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "rechts: *einfach stehen lassen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Die rechte lässt",
+     "out": "Wer nicht auf"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "keine Antwort auf die Spitze: *macht sie stumpf*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Wer nicht auf",
+     "out": "Matteo übt das"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "abends: *üben mit Papa*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Matteo übt das",
+     "out": "Und der Satz dauert"
+    }
+   ]
+  },
+  {
+   "at": "Und der Satz dauert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "i19",
+     "type": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 880,
+     "size": 70,
+     "in": "Und der Satz dauert",
+     "out": "Ein paar Tage"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Und der Satz dauert *drei Sekunden*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und der Satz dauert",
+     "out": "Ein paar Tage"
+    }
+   ]
+  },
+  {
+   "at": "Ein paar Tage",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F4A6A6",
+     "pants": "#6B6F8A",
+     "id": "sophia1",
+     "type": "figure",
+     "x": 760,
+     "look": "left",
+     "mood": "grin",
+     "in": "Ein paar Tage",
+     "out": "Sophia dreht sich+0.5",
+     "moods": [
+      {
+       "at": "Diesmal lacht keiner",
+       "mood": "neutral"
+      }
+     ],
+     "talk": [
+      [
+       "Wie bist du eigentlich",
+       "end:Gymi gekommen"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "tan",
+     "shirt": "#E59866",
+     "pants": "#5E6A8A",
+     "id": "ben1",
+     "type": "figure",
+     "x": 960,
+     "look": "left",
+     "mood": "neutral",
+     "in": "Ein paar Tage",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mit meinem Volksschulzeugnis",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "b21",
+     "type": "bubble",
+     "from": "sophia1",
+     "text": "Wie bist du *eigentlich* ins Gymi gekommen?",
+     "x": 600,
+     "y": 1030,
+     "maxW": 280,
+     "size": 32,
+     "in": "Wie bist du eigentlich",
+     "out": "Matteo zuckt mit"
+    },
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "matteo0",
+     "text": "Mit meinem *Volksschulzeugnis*. So wie du.",
+     "x": 450,
+     "y": 1030,
+     "maxW": 280,
+     "size": 32,
+     "in": "Mit meinem Volksschulzeugnis",
+     "out": "Diesmal lacht keiner"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "ein paar Tage später: *wieder*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Ein paar Tage",
+     "out": "Diesmal lacht keiner"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "diesmal: *lacht keiner*",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Diesmal lacht keiner",
+     "out": "Und falls es"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "hört es nicht auf: *zur Klassenvorständin*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Und falls es",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Wie bist du",
+   "x": 600,
+   "y": 1010
+  },
+  {
+   "at": "Sophias Satz sieht",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Matteo hört nur",
+   "x": 770,
+   "y": 701
+  },
+  {
+   "at": "die wörtliche Antwort",
+   "x": 540,
+   "y": 870
+  },
+  {
+   "at": "nur die linke",
+   "x": 310,
+   "y": 701
+  },
+  {
+   "at": "Und der Satz dauert",
+   "x": 540,
+   "y": 880
+  },
+  {
+   "at": "Mit meinem Volksschulzeugnis",
+   "x": 450,
+   "y": 1030
+  },
+  {
+   "at": "Diesmal lacht keiner",
+   "x": 540,
+   "y": 900
+  }
+ ]
+}

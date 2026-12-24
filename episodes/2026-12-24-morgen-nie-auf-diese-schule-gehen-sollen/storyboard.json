@@ -1,0 +1,627 @@
+{
+ "slug": "nie-auf-diese-schule-gehen-sollen",
+ "title": "Ich hätte nie auf diese Schule gehen sollen.",
+ "cta": "kurs-bio",
+ "hero": "matteo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Nie auf diese Schule gehen sollen.“",
+   "card": [
+    "Zwei Monate Gymnasium.",
+    "*Schon alles falsch?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Matteo ist elf und seit zwei Monaten im Gymnasium. „Ich hätte nie auf diese Schule gehen sollen“, sagt er am Sonntagabend. Dabei war er am Anfang der Volksschule genauso unglücklich, er weiß es nur nicht mehr.",
+  "block1": "Matteo vergleicht seinen zweiten Monat im Gymnasium mit seinem vierten Jahr in der Volksschule. Schau dir das als Schrank an. Links: Volksschule, vier Jahre. Ganz unten der Anfang: Bauchweh, Heimweh, keine Freunde. Darüber: Freunde, Routine, lauter Einser. Rechts: Gymnasium, zwei Monate. Da gibt es bis jetzt nur die unterste Schublade.",
+  "rehook1": "Das ergibt gleich Sinn, wenn du siehst, was Mama aus der Lade holt.",
+  "block2": "Mama holt eine Zeichnung von Matteo aus der ersten Klasse Volksschule. Ein Bub mit Tränen vor einem großen Haus. Darunter, in Mamas Schrift: Matteo will nie wieder hingehen. Matteo lacht ein bisschen. Daran kann er sich gar nicht erinnern.",
+  "rehook2": "Schau, was passiert, wenn Matteo nur die Frage ändert.",
+  "block3": "Statt „War das ein Fehler?“ fragt Matteo: „Was kommt in die zweite Schublade?“ Er schreibt: mit Finn im Bus. Geografie. Die Pausen im Hof. Drei kleine Dinge, die schon da sind. Der Anfang bleibt schwer. Aber er ist ein Anfang, kein Urteil.",
+  "closing": "Mit welchem Jahr vergleicht dein Kind seinen Anfang?",
+  "cta": "Wie du mit deinem Kind so einen Anfang auseinandersortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Mit welchem Jahr vergleicht",
+  "dein Kind seinen Anfang?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "Matteo vergleicht seinen"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#4FA3A5",
+     "pants": "#7A7F8C",
+     "id": "matteo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ich hätte nie",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei war er",
+       "mood": "neutral"
+      },
+      {
+       "at": "nur die unterste",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama holt eine",
+       "mood": "wow"
+      },
+      {
+       "at": "Matteo lacht ein",
+       "mood": "laugh"
+      },
+      {
+       "at": "Statt War das",
+       "mood": "neutral"
+      },
+      {
+       "at": "Er schreibt mit",
+       "mood": "smile"
+      },
+      {
+       "at": "kein Urteil",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Ich hätte nie",
+       "end:gehen sollen"
+      ]
+     ],
+     "hop": "kein Urteil"
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#9FC9A0",
+     "pants": "#5E5A66",
+     "id": "nina0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei war er",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mama holt eine",
+       "mood": "smile"
+      },
+      {
+       "at": "kein Urteil",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Ein Bub mit",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Matteo vergleicht seinen",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Matteo vergleicht seinen",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "matteo0",
+     "text": "Nie auf diese *Schule* …",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "always",
+     "out": "Monaten im Gymnasium"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "matteo0",
+     "text": "Ich hätte nie auf diese Schule *gehen* *sollen*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 34,
+     "in": "Ich hätte nie",
+     "out": "Dabei war er"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Matteo, elf, *1. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Matteo ist elf",
+     "out": "sagt er am"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Sonntagabend: *zwei Monate Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "sagt er am",
+     "out": "Dabei war er"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Anfang der Volksschule: *genauso unglücklich*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei war er",
+     "out": "Matteo vergleicht seinen"
+    }
+   ]
+  },
+  {
+   "at": "Matteo vergleicht seinen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 100,
+     "legs": 0,
+     "ground": 880,
+     "rows": [
+      [
+       "vsh",
+       "gyh"
+      ],
+      [
+       "vs2",
+       "gy2"
+      ],
+      [
+       "vs1",
+       "gy1"
+      ]
+     ],
+     "drawers": {
+      "vsh": {
+       "label": "Volksschule",
+       "color": "idea",
+       "size": 34,
+       "in": "Links Volksschule",
+       "sub": "vier Jahre"
+      },
+      "gyh": {
+       "label": "Gymnasium",
+       "color": "idea",
+       "size": 34,
+       "in": "Rechts Gymnasium",
+       "sub": "zwei Monate"
+      },
+      "vs2": {
+       "label": "Freunde, Routine, Einser",
+       "color": "fresh",
+       "size": 28,
+       "in": "Darüber Freunde Routine"
+      },
+      "vs1": {
+       "label": "Bauchweh, Heimweh",
+       "color": "baby",
+       "size": 28,
+       "in": "Ganz unten der",
+       "states": [
+        {
+         "at": "Mama holt eine",
+         "state": "gold"
+        }
+       ],
+       "sub": "keine Freunde"
+      },
+      "gy2": {
+       "label": "Finn, Geografie, Pausen",
+       "color": "fresh",
+       "size": 28,
+       "in": "Rechts Gymnasium",
+       "states": [
+        {
+         "at": "Schau dir das",
+         "state": "empty"
+        },
+        {
+         "at": "mit Finn im",
+         "state": "normal"
+        },
+        {
+         "at": "Drei kleine Dinge",
+         "state": "gold"
+        }
+       ],
+       "emptyLabel": ""
+      },
+      "gy1": {
+       "label": "der Anfang",
+       "color": "baby",
+       "size": 30,
+       "in": "nur die unterste",
+       "states": [
+        {
+         "at": "nur die unterste+0.5",
+         "state": "heavy"
+        },
+        {
+         "at": "Der Anfang bleibt",
+         "state": "normal"
+        }
+       ],
+       "sub": "schwer"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Monat zwei *gegen Jahr vier*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Matteo vergleicht seinen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Ganz unten der"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "ganz unten: *der Anfang*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Ganz unten der",
+     "out": "nur die unterste"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Gymnasium: *bis jetzt nur der Anfang*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "nur die unterste",
+     "out": "Das ergibt gleich"
+    }
+   ]
+  },
+  {
+   "at": "Das ergibt gleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Das ergibt *gleich Sinn* …",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Das ergibt gleich",
+     "out": "wenn du siehst"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "… wenn du siehst, *was Mama holt*.",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "wenn du siehst",
+     "out": "Mama holt eine"
+    }
+   ]
+  },
+  {
+   "at": "Mama holt eine",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "p16",
+     "type": "prop",
+     "kind": "paper",
+     "x": 580,
+     "y": 1160,
+     "w": 280,
+     "h": 200,
+     "in": "Mama holt eine",
+     "out": "Schau was passiert"
+    },
+    {
+     "id": "i17",
+     "type": "icon",
+     "kind": "rain",
+     "x": 560,
+     "y": 1150,
+     "size": 44,
+     "in": "Ein Bub mit",
+     "out": "Schau was passiert",
+     "color": "#7FA7D9"
+    },
+    {
+     "id": "i18",
+     "type": "icon",
+     "kind": "house",
+     "x": 640,
+     "y": 1170,
+     "size": 60,
+     "in": "Ein Bub mit+0.3",
+     "out": "Schau was passiert"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "aus Mamas Lade: *eine Zeichnung*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Mama holt eine",
+     "out": "Ein Bub mit"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "ein Bub mit Tränen *vor einem großen Haus*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Ein Bub mit",
+     "out": "in Mamas Schrift"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "„Matteo will *nie wieder hingehen*.“",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "in Mamas Schrift",
+     "out": "Matteo lacht ein"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "erinnern? *Gar nicht.*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Matteo lacht ein",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Schau, was passiert, wenn Matteo *nur die Frage ändert*.",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Statt War das"
+    }
+   ]
+  },
+  {
+   "at": "Statt War das",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "i24",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 430,
+     "y": 1180,
+     "size": 54,
+     "in": "Er schreibt mit",
+     "out": "end"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "statt „War das *ein Fehler*?“",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Statt War das",
+     "out": "Was kommt in"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "„Was kommt *in die zweite Schublade*?“",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Was kommt in",
+     "out": "Er schreibt mit"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Finn im Bus, Geografie, *die Pausen*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Er schreibt mit",
+     "out": "Der Anfang bleibt"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "der Anfang: *bleibt schwer*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Der Anfang bleibt",
+     "out": "kein Urteil"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "ein Anfang, *kein Urteil*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "kein Urteil",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ich hätte nie",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Matteo vergleicht seinen",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "nur die unterste",
+   "x": 770,
+   "y": 802
+  },
+  {
+   "at": "Das ergibt gleich",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "in Mamas Schrift",
+   "x": 580,
+   "y": 1160
+  },
+  {
+   "at": "Schau was passiert",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "mit Finn im",
+   "x": 770,
+   "y": 686
+  },
+  {
+   "at": "kein Urteil",
+   "x": 540,
+   "y": 1000
+  }
+ ]
+}

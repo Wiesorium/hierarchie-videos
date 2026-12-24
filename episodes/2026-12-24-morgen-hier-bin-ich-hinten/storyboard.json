@@ -1,0 +1,669 @@
+{
+ "slug": "hier-bin-ich-hinten",
+ "title": "In der alten Klasse war ich vorne dabei – hier bin ich hinten.",
+ "cta": "teilen",
+ "hero": "matteo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Hier bin ich hinten.“",
+   "card": [
+    "Alte Klasse: vorne.",
+    "*Neue Klasse: hinten.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Matteo ist elf und war in der Volksschule der, den alle gefragt haben. „In der alten Klasse war ich vorne dabei, hier bin ich hinten“, sagt er zu Mama. Dabei hat ihn hier noch keiner etwas gefragt.",
+  "block1": "Matteo hat nicht nur seine Noten verloren, sondern eine Rolle: der, den man fragt. Schau dir das als Schrank an. Oben: Matteo in der Klasse. Darunter, alte Klasse: der, den alle fragen. Neue Klasse: der, der selber fragt. Und weil Matteo jetzt fragt, glaubt er, er sitzt hinten.",
+  "rehook1": "Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "In einer neuen Klasse fragen am Anfang alle, auch die, die früher vorne waren. Und die Rolle „der, den man fragt“ nimmt man nicht mit dem Zeugnis mit. Die sucht man sich in jeder Klasse neu, Schublade für Schublade.",
+  "rehook2": "Und das hat mich selbst überrascht.",
+  "block3": "In Geografie sollen alle eine Europakarte beschriften. Finn, Matteos Banknachbar, sitzt ratlos davor. Matteo kennt alle Hauptstädte und zeigt Finn, wo Wien und wo Prag liegt. In Mathe fragt Matteo weiter. Aber in Geografie ist er wieder der, den man fragt.",
+  "closing": "In welcher Schublade ist dein Kind in der neuen Klasse der, den man fragt?",
+  "cta": "Schick das jemandem, dessen Kind gerade die Schule gewechselt hat."
+ },
+ "question": [
+  "In welcher Schublade ist dein Kind",
+  "der, den man fragt?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an Eltern, deren Kind",
+   "die Schule gewechselt hat"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "always",
+     "out": "Matteo hat nicht"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "Matteo hat nicht"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#4FA3A5",
+     "pants": "#7A7F8C",
+     "id": "matteo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "In der alten",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei hat ihn",
+       "mood": "neutral"
+      },
+      {
+       "at": "er sitzt hinten",
+       "mood": "worried"
+      },
+      {
+       "at": "Klingt logisch oder",
+       "mood": "wow"
+      },
+      {
+       "at": "In einer neuen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Matteo kennt alle",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber in Geografie",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "In der alten",
+       "end:bin ich hinten"
+      ],
+      [
+       "zeigt Finn wo",
+       "end:Prag liegt"
+      ]
+     ],
+     "hop": "Aber in Geografie"
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#9FC9A0",
+     "pants": "#5E5A66",
+     "id": "nina0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "Matteo hat nicht",
+     "moods": [
+      {
+       "at": "Dabei hat ihn",
+       "mood": "wow"
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Matteo hat nicht",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Matteo hat nicht",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "matteo0",
+     "text": "Hier bin ich *hinten*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 42,
+     "in": "always",
+     "out": "war in der"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "matteo0",
+     "text": "In der alten Klasse war ich vorne dabei, hier bin ich *hinten*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 32,
+     "in": "In der alten",
+     "out": "Dabei hat ihn"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Matteo, elf, *1. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Matteo ist elf",
+     "out": "war in der"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Volksschule: *alle haben ihn gefragt*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "war in der",
+     "out": "Dabei hat ihn"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "hier: *noch keiner gefragt*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat ihn",
+     "out": "Matteo hat nicht"
+    }
+   ]
+  },
+  {
+   "at": "Matteo hat nicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "alt",
+       "neu"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Matteo in der Klasse",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben Matteo in"
+      },
+      "alt": {
+       "label": "alte Klasse",
+       "color": "baby",
+       "size": 32,
+       "in": "Darunter alte Klasse",
+       "states": [
+        {
+         "at": "Darunter alte Klasse+0.8",
+         "state": "gold"
+        },
+        {
+         "at": "nimmt man nicht",
+         "state": "dim"
+        }
+       ],
+       "sub": "den alle fragen"
+      },
+      "neu": {
+       "label": "neue Klasse",
+       "color": "kids",
+       "size": 32,
+       "in": "Neue Klasse der",
+       "states": [
+        {
+         "at": "er sitzt hinten",
+         "state": "heavy"
+        },
+        {
+         "at": "fragen am Anfang",
+         "state": "normal"
+        },
+        {
+         "at": "Aber in Geografie",
+         "state": "gold"
+        }
+       ],
+       "sub": "fragt selber"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "hinten",
+     "type": "node",
+     "x": 770,
+     "y": 850,
+     "w": 280,
+     "h": 64,
+     "label": "also hinten?",
+     "size": 32,
+     "color": "rose",
+     "in": "er sitzt hinten",
+     "out": "In einer neuen"
+    },
+    {
+     "id": "lk_h",
+     "type": "link",
+     "from": "neu",
+     "to": "hinten",
+     "style": "red",
+     "in": "er sitzt hinten",
+     "out": "In einer neuen"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "verloren: *eine Rolle*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Matteo hat nicht",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter alte Klasse"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "alte Klasse: *der, den alle fragen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Darunter alte Klasse",
+     "out": "Neue Klasse der"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "neue Klasse: *der, der selber fragt*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Neue Klasse der",
+     "out": "er sitzt hinten"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "selber fragen *heißt hinten*?",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "er sitzt hinten",
+     "out": "Klingt logisch oder"
+    }
+   ]
+  },
+  {
+   "at": "Klingt logisch oder",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Klingt logisch, oder? *Ist es aber nicht.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Klingt logisch oder",
+     "out": "In einer neuen"
+    }
+   ]
+  },
+  {
+   "at": "In einer neuen",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "i16",
+     "type": "icon",
+     "kind": "question",
+     "x": 520,
+     "y": 880,
+     "size": 56,
+     "in": "fragen am Anfang",
+     "out": "Und das hat"
+    },
+    {
+     "id": "i17",
+     "type": "icon",
+     "kind": "question",
+     "x": 700,
+     "y": 860,
+     "size": 56,
+     "in": "fragen am Anfang+0.3",
+     "out": "Und das hat"
+    },
+    {
+     "id": "i18",
+     "type": "icon",
+     "kind": "question",
+     "x": 880,
+     "y": 880,
+     "size": 56,
+     "in": "auch die die",
+     "out": "Und das hat",
+     "color": "#E0B44C"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "neue Klasse: *am Anfang fragen alle*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "In einer neuen",
+     "out": "nimmt man nicht"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "die Rolle: *wandert nicht mit*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "nimmt man nicht",
+     "out": "Schublade für Schublade"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "in jeder Klasse: *neu suchen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schublade für Schublade",
+     "out": "Und das hat"
+    }
+   ]
+  },
+  {
+   "at": "Und das hat",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Und das hat mich *selbst überrascht*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und das hat",
+     "out": "In Geografie sollen"
+    }
+   ]
+  },
+  {
+   "at": "In Geografie sollen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "tisch_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "in": "In Geografie sollen"
+    },
+    {
+     "id": "tisch_f",
+     "type": "prop",
+     "kind": "desk",
+     "x": 840,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "in": "In Geografie sollen"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F2CF6B",
+     "pants": "#5E6A8A",
+     "id": "finn0",
+     "type": "figure",
+     "x": 840,
+     "look": "left",
+     "mood": "worried",
+     "in": "In Geografie sollen",
+     "out": "end",
+     "moods": [
+      {
+       "at": "zeigt Finn wo",
+       "mood": "wow"
+      },
+      {
+       "at": "Aber in Geografie",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "card25",
+     "type": "card",
+     "x": 600,
+     "y": 1180,
+     "lines": [
+      "*Europakarte*",
+      "Wien? Prag?"
+     ],
+     "size": 30,
+     "in": "In Geografie sollen",
+     "out": "In Mathe fragt"
+    },
+    {
+     "id": "b26",
+     "type": "bubble",
+     "from": "matteo0",
+     "text": "Da ist *Wien*. Und da *Prag*.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 260,
+     "size": 34,
+     "in": "zeigt Finn wo",
+     "out": "In Mathe fragt"
+    },
+    {
+     "id": "geo",
+     "type": "node",
+     "x": 770,
+     "y": 850,
+     "w": 440,
+     "h": 64,
+     "label": "Geografie: der, den man fragt",
+     "size": 28,
+     "color": "idea",
+     "in": "Aber in Geografie",
+     "out": "end"
+    },
+    {
+     "id": "lk_g",
+     "type": "link",
+     "from": "neu",
+     "to": "geo",
+     "style": "gold",
+     "in": "Aber in Geografie",
+     "out": "end"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Geografie: *Europakarte beschriften*",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "In Geografie sollen",
+     "out": "Matteo kennt alle"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "Matteo: *kennt alle Hauptstädte*",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "Matteo kennt alle",
+     "out": "In Mathe fragt"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "Mathe: *fragt er weiter*",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "In Mathe fragt",
+     "out": "Aber in Geografie"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Geografie: *wieder der, den man fragt*",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Aber in Geografie",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "In der alten",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Matteo hat nicht",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Neue Klasse der",
+   "x": 770,
+   "y": 701
+  },
+  {
+   "at": "Klingt logisch oder",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "nimmt man nicht",
+   "x": 310,
+   "y": 701
+  },
+  {
+   "at": "Und das hat",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "zeigt Finn wo",
+   "x": 430,
+   "y": 1030
+  },
+  {
+   "at": "Aber in Geografie",
+   "x": 770,
+   "y": 850
+  }
+ ]
+}

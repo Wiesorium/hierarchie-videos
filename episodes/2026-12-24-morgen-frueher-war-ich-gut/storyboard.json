@@ -1,0 +1,678 @@
+{
+ "slug": "frueher-war-ich-gut",
+ "title": "Früher war ich gut, jetzt bin ich schlecht.",
+ "cta": "folgen",
+ "hero": "matteo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Jetzt bin ich schlecht.“",
+   "card": [
+    "Früher: lauter Einser.",
+    "*Und jetzt?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Matteo ist elf und sitzt mit seiner ersten Mathe-Schularbeit im Bus nach Hause. „Früher war ich gut, jetzt bin ich schlecht“, denkt er. Dabei kann er heute viel mehr Mathe als vor einem Jahr.",
+  "block1": "Matteo ist nicht schlechter geworden, sein Schrank hat nur ein Stockwerk mehr. Schau dir das als Schrank an. Unten: Volksschule. Einmaleins, schriftlich rechnen, lauter Einser. Darüber das neue Stockwerk: Gymnasium. Dezimalzahlen, Teilbarkeit, Textaufgaben. Und hier oben steht zum ersten Mal ein Dreier.",
+  "rehook1": "Gleicher Matteo. Völlig anderes Stockwerk.",
+  "block2": "Zu Hause legt Matteo die Schularbeit neben sein altes Zeugnis aus der Volksschule. Lauter Einser neben einem Dreier. Seine kleine Schwester Rosa fragt: „Bist du jetzt dumm geworden?“ Matteo sagt nichts. Genau das hat er sich auch gefragt.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Papa Georg legt das alte Zeugnis weg. „Vergleich die Schularbeit nicht mit der Volksschule. Vergleich sie mit der nächsten.“ Matteo schreibt auf einen Zettel: erste Schularbeit, Dreier. Darunter eine leere Zeile für die zweite. Jetzt ist der Dreier kein Absturz mehr, sondern ein Startpunkt im neuen Stockwerk.",
+  "closing": "Mit welchem Stockwerk vergleicht sich dein Kind gerade?",
+  "cta": "Folg mir, wenn dein Kind auch gerade auf eine neue Schule gewechselt hat."
+ },
+ "question": [
+  "Mit welchem Stockwerk",
+  "vergleicht sich dein Kind gerade?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn dein Kind gerade",
+   "die Schule gewechselt hat"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#4FA3A5",
+     "pants": "#7A7F8C",
+     "id": "matteo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Früher war ich",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei kann er",
+       "mood": "neutral"
+      },
+      {
+       "at": "zum ersten Mal",
+       "mood": "worried"
+      },
+      {
+       "at": "Gleicher Matteo",
+       "mood": "wow"
+      },
+      {
+       "at": "Bist du jetzt",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa Georg legt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Vergleich sie mit",
+       "mood": "open"
+      },
+      {
+       "at": "Matteo schreibt auf",
+       "mood": "smile"
+      },
+      {
+       "at": "ein Startpunkt",
+       "mood": "happy"
+      }
+     ],
+     "hop": "ein Startpunkt"
+    },
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 680,
+     "y": 900,
+     "w": 190,
+     "h": 140,
+     "in": "always",
+     "out": "Matteo ist nicht"
+    },
+    {
+     "id": "p2",
+     "type": "prop",
+     "kind": "window",
+     "x": 920,
+     "y": 900,
+     "w": 190,
+     "h": 140,
+     "in": "always",
+     "out": "Matteo ist nicht"
+    },
+    {
+     "id": "p3",
+     "type": "prop",
+     "kind": "bench",
+     "x": 820,
+     "w": 360,
+     "h": 150,
+     "in": "always",
+     "out": "Matteo ist nicht"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Matteo ist nicht",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Matteo ist nicht",
+     "beat": true,
+     "bpm": 132,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "matteo0",
+     "text": "Jetzt bin ich *schlecht*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "always",
+     "out": "im Bus nach"
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "matteo0",
+     "text": "Früher war ich gut, jetzt bin ich *schlecht*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 34,
+     "in": "Früher war ich",
+     "out": "Dabei kann er"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Matteo, elf, *1. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Matteo ist elf",
+     "out": "im Bus nach"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "im Bus: *die erste Mathe-Schularbeit*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "im Bus nach",
+     "out": "Dabei kann er"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "kann *viel mehr Mathe* als vor einem Jahr",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei kann er",
+     "out": "Matteo ist nicht"
+    }
+   ]
+  },
+  {
+   "at": "Matteo ist nicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "top"
+      ],
+      [
+       "dez",
+       "teil",
+       "txt"
+      ],
+      [
+       "ein",
+       "schr",
+       "eins"
+      ]
+     ],
+     "drawers": {
+      "top": {
+       "label": "Schularbeit: Dreier",
+       "color": "kids",
+       "size": 36,
+       "in": "zum ersten Mal",
+       "states": [
+        {
+         "at": "zum ersten Mal+0.4",
+         "state": "red"
+        },
+        {
+         "at": "Lauter Einser neben",
+         "state": "heavy+red"
+        },
+        {
+         "at": "kein Absturz mehr",
+         "state": "normal"
+        },
+        {
+         "at": "ein Startpunkt",
+         "state": "gold"
+        }
+       ]
+      },
+      "dez": {
+       "label": "Dezimalzahlen",
+       "color": "fresh",
+       "size": 28,
+       "in": "Dezimalzahlen",
+       "states": [
+        {
+         "at": "Völlig anderes Stockwerk",
+         "state": "glow"
+        }
+       ],
+       "sub": "Gymnasium"
+      },
+      "teil": {
+       "label": "Teilbarkeit",
+       "color": "fresh",
+       "size": 28,
+       "in": "Teilbarkeit",
+       "states": [
+        {
+         "at": "Völlig anderes Stockwerk+0.2",
+         "state": "glow"
+        }
+       ],
+       "sub": "Gymnasium"
+      },
+      "txt": {
+       "label": "Textaufgaben",
+       "color": "fresh",
+       "size": 28,
+       "in": "Textaufgaben",
+       "states": [
+        {
+         "at": "Völlig anderes Stockwerk+0.4",
+         "state": "glow"
+        }
+       ],
+       "sub": "Gymnasium"
+      },
+      "ein": {
+       "label": "Einmaleins",
+       "color": "baby",
+       "size": 28,
+       "in": "Unten Volksschule+0.9",
+       "states": [
+        {
+         "at": "legt das alte",
+         "state": "dim"
+        }
+       ],
+       "sub": "Volksschule"
+      },
+      "schr": {
+       "label": "schriftlich rechnen",
+       "color": "baby",
+       "size": 26,
+       "in": "schriftlich rechnen",
+       "states": [
+        {
+         "at": "legt das alte",
+         "state": "dim"
+        }
+       ],
+       "sub": "Volksschule"
+      },
+      "eins": {
+       "label": "lauter Einser",
+       "color": "baby",
+       "size": 28,
+       "in": "lauter Einser",
+       "states": [
+        {
+         "at": "lauter Einser+0.3",
+         "state": "gold"
+        },
+        {
+         "at": "Lauter Einser neben",
+         "state": "glow"
+        },
+        {
+         "at": "legt das alte",
+         "state": "dim"
+        }
+       ],
+       "sub": "Volksschule"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "nicht schlechter: *ein Stockwerk mehr*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Matteo ist nicht",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Unten Volksschule"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "unten: *Volksschule*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Unten Volksschule",
+     "out": "Darüber das neue"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "darüber: *Gymnasium*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Darüber das neue",
+     "out": "zum ersten Mal"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "oben: *zum ersten Mal ein Dreier*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "zum ersten Mal",
+     "out": "Gleicher Matteo"
+    }
+   ]
+  },
+  {
+   "at": "Gleicher Matteo",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Gleicher Matteo. *Völlig anderes Stockwerk.*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Gleicher Matteo",
+     "out": "Zu Hause legt"
+    }
+   ]
+  },
+  {
+   "at": "Zu Hause legt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "p17",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "Zu Hause legt",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 560,
+     "w": 520,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Zu Hause legt",
+     "out": "end"
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F2B5C8",
+     "pants": "#6B6F8A",
+     "scale": 0.82,
+     "id": "rosa0",
+     "type": "figure",
+     "x": 880,
+     "look": "left",
+     "mood": "open",
+     "in": "Zu Hause legt",
+     "out": "Papa Georg legt",
+     "talk": [
+      [
+       "Bist du jetzt",
+       "end:dumm geworden"
+      ]
+     ]
+    },
+    {
+     "id": "b19",
+     "type": "bubble",
+     "from": "rosa0",
+     "text": "Bist du jetzt *dumm* geworden?",
+     "x": 640,
+     "y": 1080,
+     "maxW": 280,
+     "size": 36,
+     "in": "Bist du jetzt",
+     "out": "Matteo sagt nichts"
+    },
+    {
+     "id": "b20",
+     "type": "thought",
+     "from": "matteo0",
+     "text": "Bin ich *dumm* geworden?",
+     "x": 430,
+     "y": 1060,
+     "maxW": 260,
+     "size": 36,
+     "in": "Genau das hat",
+     "out": "So Jetzt der"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "daheim: *altes Zeugnis daneben*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Zu Hause legt",
+     "out": "Lauter Einser neben"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "lauter Einser *neben einem Dreier*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Lauter Einser neben",
+     "out": "Seine kleine Schwester"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "So. *Jetzt der wichtige Teil.*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Papa Georg legt"
+    }
+   ]
+  },
+  {
+   "at": "Papa Georg legt",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "blond",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#8C7BB5",
+     "pants": "#4F5560",
+     "id": "georg0",
+     "type": "figure",
+     "x": 880,
+     "look": "left",
+     "mood": "smile",
+     "in": "Papa Georg legt",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Matteo schreibt auf",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Vergleich die Schularbeit",
+       "end:der nächsten"
+      ]
+     ]
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "georg0",
+     "text": "Vergleich die Schularbeit nicht mit der Volksschule. Vergleich sie mit der *nächsten*.",
+     "x": 590,
+     "y": 1060,
+     "maxW": 300,
+     "size": 30,
+     "in": "Vergleich die Schularbeit",
+     "out": "Matteo schreibt auf"
+    },
+    {
+     "id": "card25",
+     "type": "card",
+     "x": 600,
+     "y": 1160,
+     "lines": [
+      "1. Schularbeit: *Dreier*",
+      "2. Schularbeit: …"
+     ],
+     "size": 30,
+     "in": "Matteo schreibt auf",
+     "out": "end"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "Papa legt *das alte Zeugnis weg*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Papa Georg legt",
+     "out": "Matteo schreibt auf"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "ein Zettel: *Schularbeit für Schularbeit*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Matteo schreibt auf",
+     "out": "kein Absturz mehr"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "der Dreier: *ein Startpunkt*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "kein Absturz mehr",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Früher war ich",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Matteo ist nicht",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "zum ersten Mal",
+   "x": 540,
+   "y": 568
+  },
+  {
+   "at": "Gleicher Matteo",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "Lauter Einser neben",
+   "x": 847,
+   "y": 792
+  },
+  {
+   "at": "So Jetzt der",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "Vergleich sie mit",
+   "x": 590,
+   "y": 1060
+  },
+  {
+   "at": "ein Startpunkt",
+   "x": 540,
+   "y": 568
+  }
+ ]
+}

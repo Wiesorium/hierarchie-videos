@@ -1,0 +1,708 @@
+{
+ "slug": "kommst-du-eh-nicht-ins-gymi",
+ "title": "„Mit dem Zeugnis kommst du eh nicht ins Gymi.“",
+ "cta": "nachricht",
+ "hero": "lina0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Kommst du eh nicht ins Gymi.“",
+   "card": [
+    "Schulnachricht.",
+    "*Deutsch: ein Dreier.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Lina ist zehn, und am Tag der Schulnachricht schaut Paul ihr über die Schulter. „Mit dem Zeugnis kommst du eh nicht ins Gymi“, sagt er und geht. Woher Paul das weiß, fragt Lina gar nicht.",
+  "block1": "Lina legt Pauls Satz in die Schublade für Tatsachen, dabei gehört er in die für Vermutungen. Schau dir das als Schrank an. Oben: was ich übers Gymnasium weiß. Darunter links: Tatsachen, zum Beispiel von Frau Steiner. Rechts: Vermutungen, zum Beispiel von Paul. Lina hat Pauls Satz nach links gelegt, zu den Tatsachen.",
+  "rehook1": "Und genau da liegt das Problem.",
+  "block2": "Den ganzen Nachmittag rechnet Lina im Kopf: Deutsch ein Dreier, also kein Gymnasium, also war alles umsonst. Am Abend will sie nicht mal mehr die Absätze üben. Ein einziger Satz von Paul hat ihr den ganzen Nachmittag genommen.",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "Am nächsten Tag fragt Lina Frau Steiner: „Stimmt das?“ Frau Steiner sagt: „Mit einem Dreier schaut sich die Schule das genauer an. Und bis zum Jahreszeugnis ist noch Zeit.“ Das ist keine Garantie, aber eine Tatsache. Pauls Satz wandert nach rechts, zu den Vermutungen. Und am Abend übt Lina wieder Absätze.",
+  "closing": "Welche Vermutung hält dein Kind gerade für eine Tatsache?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Gymi“ als Nachricht."
+ },
+ "question": [
+  "Welche Vermutung hält dein Kind",
+  "gerade für eine Tatsache?"
+ ],
+ "endcard": {
+  "title": "Schreib mir „Gymi“",
+  "pill": "für Eltern",
+  "lines": [
+   "wenn dein Kind gerade",
+   "so etwas erlebt"
+  ],
+  "button": "Nachricht schreiben"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_l",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "Lina legt Pauls"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#C9A7E0",
+     "pants": "#4F6D8F",
+     "id": "lina0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Woher Paul das",
+       "mood": "sad"
+      },
+      {
+       "at": "Den ganzen Nachmittag",
+       "mood": "sad"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "mood": "worried"
+      },
+      {
+       "at": "Frau Steiner sagt",
+       "mood": "open"
+      },
+      {
+       "at": "Pauls Satz wandert",
+       "mood": "smile"
+      },
+      {
+       "at": "Und am Abend",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Stimmt das",
+       "end:Stimmt das"
+      ]
+     ],
+     "hop": "Und am Abend"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#8BC34A",
+     "pants": "#5E6A8A",
+     "id": "paul0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "grin",
+     "in": "always",
+     "out": "Woher Paul das",
+     "talk": [
+      [
+       "Mit dem Zeugnis",
+       "end:ins Gymi"
+      ]
+     ]
+    },
+    {
+     "id": "sn",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 150,
+     "h": 48,
+     "text": [
+      "*3*"
+     ],
+     "size": 26,
+     "z": 3.6,
+     "in": "always",
+     "out": "Lina legt Pauls"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Lina legt Pauls",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Lina legt Pauls",
+     "beat": true,
+     "bpm": 140,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "lina0",
+     "text": "Kein *Gymi*?",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 42,
+     "in": "always",
+     "out": "schaut Paul ihr"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "paul0",
+     "text": "Mit dem Zeugnis kommst du eh nicht ins *Gymi*.",
+     "x": 600,
+     "y": 1000,
+     "maxW": 300,
+     "size": 34,
+     "in": "Mit dem Zeugnis",
+     "out": "Woher Paul das"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Lina, zehn, *4. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Lina ist zehn",
+     "out": "am Tag der"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "heute: *die Schulnachricht*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "am Tag der",
+     "out": "Woher Paul das"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "woher Paul das weiß? *Keine Frage.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Woher Paul das",
+     "out": "Lina legt Pauls"
+    }
+   ]
+  },
+  {
+   "at": "Lina legt Pauls",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "t",
+       "v"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "was ich übers Gymnasium weiß",
+       "color": "idea",
+       "size": 34,
+       "in": "Oben was ich"
+      },
+      "t": {
+       "label": "Tatsachen",
+       "color": "baby",
+       "size": 36,
+       "in": "Darunter links",
+       "states": [
+        {
+         "at": "Lina hat Pauls",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Pauls Satz wandert",
+         "state": "normal"
+        },
+        {
+         "at": "Pauls Satz wandert+0.8",
+         "state": "gold"
+        }
+       ],
+       "sub": "Frau Steiner"
+      },
+      "v": {
+       "label": "Vermutungen",
+       "color": "kids",
+       "size": 36,
+       "in": "Rechts Vermutungen",
+       "states": [
+        {
+         "at": "Pauls Satz wandert",
+         "state": "glow"
+        }
+       ],
+       "sub": "Paul"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "satz_l",
+     "type": "node",
+     "x": 310,
+     "y": 850,
+     "w": 360,
+     "h": 66,
+     "label": "„eh nicht ins Gymi“",
+     "size": 30,
+     "color": "rose",
+     "in": "Lina hat Pauls",
+     "out": "Den ganzen Nachmittag"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Pauls Satz: *falsche Schublade*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Lina legt Pauls",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter links"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "links: *Tatsachen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Darunter links",
+     "out": "Rechts Vermutungen"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "rechts: *Vermutungen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Rechts Vermutungen",
+     "out": "Lina hat Pauls"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Pauls Satz: *bei den Tatsachen*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Lina hat Pauls",
+     "out": "Und genau da"
+    }
+   ]
+  },
+  {
+   "at": "Und genau da",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Und genau da *liegt das Problem*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und genau da",
+     "out": "Den ganzen Nachmittag"
+    }
+   ]
+  },
+  {
+   "at": "Den ganzen Nachmittag",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "k1",
+     "type": "node",
+     "x": 233,
+     "y": 860,
+     "w": 220,
+     "h": 64,
+     "label": "Dreier",
+     "size": 32,
+     "color": "baby",
+     "in": "im Kopf Deutsch",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "k2",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 240,
+     "h": 64,
+     "label": "kein Gymi",
+     "size": 32,
+     "color": "kids",
+     "in": "also kein Gymnasium",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "k3",
+     "type": "node",
+     "x": 847,
+     "y": 860,
+     "w": 260,
+     "h": 64,
+     "label": "alles umsonst",
+     "size": 32,
+     "color": "rose",
+     "in": "also war alles",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "lk12",
+     "type": "link",
+     "from": "k1",
+     "to": "k2",
+     "style": "red",
+     "in": "also kein Gymnasium",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "lk23",
+     "type": "link",
+     "from": "k2",
+     "to": "k3",
+     "style": "red",
+     "in": "also war alles",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "i16",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "Den ganzen Nachmittag",
+     "out": "Ich zeig dir",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "den ganzen Nachmittag: *im Kopf rechnen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Den ganzen Nachmittag",
+     "out": "Am Abend will"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "abends: *keine Absätze*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Am Abend will",
+     "out": "Ein einziger Satz"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "ein Satz: *ein ganzer Nachmittag*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Ein einziger Satz",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Ich zeig dir, wie das *konkret aussieht*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "Am nächsten Tag"
+    }
+   ]
+  },
+  {
+   "at": "Am nächsten Tag",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#7FA7D9",
+     "pants": "#5B5F7A",
+     "id": "steiner0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am nächsten Tag",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Steiner sagt",
+       "mood": "neutral"
+      },
+      {
+       "at": "bis zum Jahreszeugnis",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Mit einem Dreier",
+       "end:noch Zeit"
+      ]
+     ]
+    },
+    {
+     "id": "tisch_2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end",
+     "in": "Am nächsten Tag"
+    },
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "lina0",
+     "text": "Stimmt das?",
+     "x": 430,
+     "y": 1050,
+     "maxW": 240,
+     "size": 40,
+     "in": "Stimmt das",
+     "out": "Frau Steiner sagt"
+    },
+    {
+     "id": "b23",
+     "type": "bubble",
+     "from": "steiner0",
+     "text": "Mit einem Dreier schaut sich die Schule das *genauer* *an*. Und bis zum Jahreszeugnis ist *noch* *Zeit*.",
+     "x": 600,
+     "y": 1075,
+     "maxW": 300,
+     "size": 28,
+     "in": "Frau Steiner sagt",
+     "out": "Das ist keine"
+    },
+    {
+     "id": "zeit",
+     "type": "node",
+     "x": 310,
+     "y": 850,
+     "w": 380,
+     "h": 66,
+     "label": "Frau Steiner: noch Zeit",
+     "size": 30,
+     "color": "idea",
+     "in": "Pauls Satz wandert+0.8",
+     "out": "end"
+    },
+    {
+     "id": "i24",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 420,
+     "y": 1180,
+     "size": 54,
+     "in": "Und am Abend",
+     "out": "end"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "am nächsten Tag: *Lina fragt*",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "Am nächsten Tag",
+     "out": "Das ist keine"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "keine Garantie, aber *eine Tatsache*",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Das ist keine",
+     "out": "Pauls Satz wandert"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Pauls Satz: *zu den Vermutungen*",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "Pauls Satz wandert",
+     "out": "Und am Abend"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "abends: *wieder Absätze*",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Und am Abend",
+     "out": "end"
+    },
+    {
+     "id": "satz_l2",
+     "type": "node",
+     "x": 310,
+     "y": 850,
+     "w": 360,
+     "h": 66,
+     "label": "„eh nicht ins Gymi“",
+     "size": 30,
+     "color": "rose",
+     "in": "Am nächsten Tag",
+     "out": "Pauls Satz wandert"
+    },
+    {
+     "id": "satz_r",
+     "type": "node",
+     "x": 770,
+     "y": 850,
+     "w": 360,
+     "h": 66,
+     "label": "„eh nicht ins Gymi“",
+     "size": 30,
+     "color": "kids",
+     "in": "Pauls Satz wandert",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Mit dem Zeugnis",
+   "x": 600,
+   "y": 1000
+  },
+  {
+   "at": "Lina legt Pauls",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Lina hat Pauls",
+   "x": 310,
+   "y": 690
+  },
+  {
+   "at": "Und genau da",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "also war alles",
+   "x": 847,
+   "y": 860
+  },
+  {
+   "at": "Ich zeig dir",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Pauls Satz wandert",
+   "x": 770,
+   "y": 850
+  },
+  {
+   "at": "Und am Abend",
+   "x": 540,
+   "y": 930
+  }
+ ]
+}

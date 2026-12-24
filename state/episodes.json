@@ -10,6 +10,75 @@
    "zeile": 100,
    "kind": "Lina, zehn, 4. Klasse Volksschule",
    "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/SyQviizkZK4aDaZECcvH",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-kommst-du-eh-nicht-ins-gymi",
+   "slug": "kommst-du-eh-nicht-ins-gymi",
+   "titel": "„Mit dem Zeugnis kommst du eh nicht ins Gymi.“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Mit dem Zeugnis kommst du eh nicht ins Gymi.“",
+   "thema": "Lina legt Pauls Satz in die Schublade für Tatsachen, dabei gehört er zu den Vermutungen. Schrank: oben „was ich übers Gymnasium weiß“, darunter links „Tatsachen – Frau Steiner“, rechts „Vermutungen – Paul“; der Knoten „eh nicht ins Gymi“ liegt links, die Tatsachen-Schublade wird schwer. Folge: ein ganzer Nachmittag Kopfrechnen (Dreier → kein Gymi → alles umsonst), am Abend keine Absätze. Kleiner Schritt: Lina fragt Frau Steiner. Antwort: „Mit einem Dreier schaut sich die Schule das genauer an. Und bis zum Jahreszeugnis ist noch Zeit.“ Keine Garantie, aber eine Tatsache; Pauls Satz wandert nach rechts, und Lina übt wieder Absätze.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Gymi“ als Nachricht.",
+   "hooks": {
+    "a": "„Kommst du eh nicht ins Gymi.“"
+   },
+   "stimme": {
+    "flow_id": "SyQviizkZK4aDaZECcvH",
+    "hook_a": {
+     "session_id": "UFHi2GNNHxh29tvAh9VK",
+     "generation_id": "LpqtAinZZF8X000TltqJ"
+    },
+    "main": {
+     "session_id": "vE9pRtqIl36akmfP58QO",
+     "generation_id": "cqtxskcpv8H5ixkvDW3O"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 zu Mittag auf Martins Wunsch („noch 20 weitere“), Videos 5–7 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 82.87
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-29 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/oLQfsTGPOB.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1j5el30qixqk07jcfhou7y",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1j5em00qiyqk079viw6dip",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1j5eme0qizqk0725xdj9he",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1j5en10qj0qk07ounctqeb",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 100",
+   "reihe": "Angst vor dem Notendruck in der 4. Klasse",
+   "angst": "Angst vor dem Notendruck in der 4. Klasse",
+   "zeile": 100,
+   "kind": "Lina, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/20xZpzoTLDxzgSSKSwiM",
    "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-die-lehrerin-entscheidet",

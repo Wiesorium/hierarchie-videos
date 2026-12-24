@@ -1,0 +1,711 @@
+{
+ "slug": "sind-hier-alle-viel-schlauer",
+ "title": "Die anderen sind hier alle viel schlauer.",
+ "cta": "teaser",
+ "hero": "matteo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sind hier alle viel schlauer.“",
+   "card": [
+    "Neue Klasse.",
+    "*Lauter Einserkinder.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Matteo ist elf und seit September im Gymnasium. „Die anderen sind hier alle viel schlauer“, denkt er. Dabei ist keiner von den anderen in allem vorne.",
+  "block1": "„Die anderen“ ist kein Mensch, sondern ein Superkind, das Matteo aus den besten Schubladen aller anderen zusammenbaut. Schau dir das als Schrank an. Oben: die anderen. Darunter: Max in Mathe. Sophia in Englisch. Ben in Deutsch. Von jedem nimmt Matteo nur die beste Schublade. Und mit diesem Superkind vergleicht er sich jeden Tag.",
+  "rehook1": "Und dann ist Folgendes passiert:",
+  "block2": "In der Pause hört Matteo, wie Max stöhnt: In Englisch hat er einen Vierer. Und Sophia fragt Ben, wie man Dezimalzahlen dividiert. Das Superkind gibt es nicht. Es gibt nur Kinder, die in einer Schublade gut sind und in anderen nicht.",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "Matteo macht eine Liste mit drei Spalten: wer, worin gut, worin noch nicht. Max: Mathe gut, Englisch noch nicht. Sophia: Englisch gut, Mathe so lala. Dann schreibt er sich selbst dazu: Geografie gut, Hauptstädte kann er auswendig. Das Superkind schrumpft. Übrig bleiben Kinder, und Matteo ist eins davon.",
+  "closing": "Mit welchem Superkind vergleicht sich dein Kind?",
+  "cta": "Im nächsten Teil: warum Matteo in der alten Klasse vorne war und sich hier hinten fühlt. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Mit welchem Superkind",
+  "vergleicht sich dein Kind?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Früher vorne,",
+   "jetzt hinten?"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "In der Pause"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#4FA3A5",
+     "pants": "#7A7F8C",
+     "id": "matteo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Die anderen sind",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei ist keiner",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und mit diesem",
+       "mood": "worried"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "neutral"
+      },
+      {
+       "at": "wie Max stöhnt",
+       "mood": "wow"
+      },
+      {
+       "at": "Das Superkind gibt",
+       "mood": "open"
+      },
+      {
+       "at": "Matteo macht eine",
+       "mood": "neutral"
+      },
+      {
+       "at": "Geografie gut",
+       "mood": "smile"
+      },
+      {
+       "at": "Übrig bleiben Kinder",
+       "mood": "happy"
+      }
+     ],
+     "hop": "Übrig bleiben Kinder"
+    },
+    {
+     "id": "p2",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 760,
+     "w": 400,
+     "h": 220,
+     "text": [
+      "Mathe",
+      "Dezimalzahlen"
+     ],
+     "size": 36,
+     "in": "always",
+     "out": "anderen ist kein"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "anderen ist kein",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "anderen ist kein",
+     "beat": true,
+     "bpm": 130,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "matteo0",
+     "text": "Alle viel *schlauer* …",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "always",
+     "out": "seit September im"
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "matteo0",
+     "text": "Die anderen sind hier alle viel *schlauer*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 34,
+     "in": "Die anderen sind",
+     "out": "Dabei ist keiner"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Matteo, elf, *1. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Matteo ist elf",
+     "out": "seit September im"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "seit September: *neue Schule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "seit September im",
+     "out": "Dabei ist keiner"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "keiner ist *in allem vorne*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei ist keiner",
+     "out": "anderen ist kein"
+    }
+   ]
+  },
+  {
+   "at": "anderen ist kein",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "max",
+       "sophia",
+       "ben"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "die anderen",
+       "color": "idea",
+       "size": 40,
+       "in": "Oben die anderen"
+      },
+      "max": {
+       "label": "Max",
+       "color": "fresh",
+       "size": 34,
+       "in": "Max in Mathe",
+       "states": [
+        {
+         "at": "Von jedem nimmt",
+         "state": "gold"
+        }
+       ],
+       "sub": "Mathe"
+      },
+      "sophia": {
+       "label": "Sophia",
+       "color": "fresh",
+       "size": 34,
+       "in": "Sophia in Englisch",
+       "states": [
+        {
+         "at": "Von jedem nimmt+0.3",
+         "state": "gold"
+        }
+       ],
+       "sub": "Englisch"
+      },
+      "ben": {
+       "label": "Ben",
+       "color": "fresh",
+       "size": 34,
+       "in": "Ben in Deutsch",
+       "states": [
+        {
+         "at": "Von jedem nimmt+0.6",
+         "state": "gold"
+        }
+       ],
+       "sub": "Deutsch"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "Matteo macht eine"
+    },
+    {
+     "id": "superkind",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 300,
+     "h": 66,
+     "label": "Superkind",
+     "size": 36,
+     "color": "idea",
+     "in": "Und mit diesem",
+     "out": "Matteo macht eine",
+     "states": [
+      {
+       "at": "Das Superkind gibt",
+       "state": "cross"
+      }
+     ]
+    },
+    {
+     "id": "lk_mx",
+     "type": "link",
+     "from": "max",
+     "to": "superkind",
+     "style": "gold",
+     "in": "Und mit diesem",
+     "out": "In der Pause"
+    },
+    {
+     "id": "lk_so",
+     "type": "link",
+     "from": "sophia",
+     "to": "superkind",
+     "style": "gold",
+     "in": "Und mit diesem+0.2",
+     "out": "In der Pause"
+    },
+    {
+     "id": "lk_be",
+     "type": "link",
+     "from": "ben",
+     "to": "superkind",
+     "style": "gold",
+     "in": "Und mit diesem+0.4",
+     "out": "In der Pause"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "„die anderen“: *ein Superkind*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "anderen ist kein",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Von jedem nimmt"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "von jedem: *nur die beste Schublade*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Von jedem nimmt",
+     "out": "Und mit diesem"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Vergleich: *jeden Tag*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und mit diesem",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes passiert*:",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "Bm",
+   "elements": [
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#7FA7D9",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 560,
+     "look": "right",
+     "mood": "neutral",
+     "in": "In der Pause",
+     "out": "Matteo macht eine",
+     "moods": [
+      {
+       "at": "wie Max stöhnt",
+       "mood": "sad"
+      }
+     ],
+     "talk": [
+      [
+       "In Englisch hat",
+       "end:einen Vierer"
+      ]
+     ]
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F4A6A6",
+     "pants": "#6B6F8A",
+     "id": "sophia0",
+     "type": "figure",
+     "x": 780,
+     "look": "right",
+     "mood": "neutral",
+     "in": "In der Pause",
+     "out": "Matteo macht eine",
+     "moods": [
+      {
+       "at": "Und Sophia fragt",
+       "mood": "worried"
+      }
+     ],
+     "talk": [
+      [
+       "Und Sophia fragt",
+       "end:Dezimalzahlen dividiert"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "tan",
+     "shirt": "#E59866",
+     "pants": "#5E6A8A",
+     "id": "ben0",
+     "type": "figure",
+     "x": 970,
+     "look": "left",
+     "mood": "smile",
+     "in": "In der Pause",
+     "out": "Matteo macht eine"
+    },
+    {
+     "id": "b15",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Ein *Vierer* in Englisch …",
+     "x": 560,
+     "y": 1030,
+     "maxW": 260,
+     "size": 32,
+     "in": "wie Max stöhnt",
+     "out": "Und Sophia fragt"
+    },
+    {
+     "id": "b16",
+     "type": "bubble",
+     "from": "sophia0",
+     "text": "Wie dividiert man *Dezimalzahlen*?",
+     "x": 780,
+     "y": 1030,
+     "maxW": 280,
+     "size": 30,
+     "in": "Und Sophia fragt",
+     "out": "Das Superkind gibt"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Pause: *Matteo hört zu*",
+     "x": 540,
+     "y": 950,
+     "color": "plum",
+     "in": "In der Pause",
+     "out": "Das Superkind gibt"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "das Superkind: *gibt es nicht*",
+     "x": 540,
+     "y": 950,
+     "color": "rose",
+     "in": "Das Superkind gibt",
+     "out": "Es gibt nur"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "gut in einer Schublade, *nicht in allen*",
+     "x": 540,
+     "y": 950,
+     "color": "plum",
+     "in": "Es gibt nur",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Ich zeig dir, wie das *konkret aussieht*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "Matteo macht eine"
+    }
+   ]
+  },
+  {
+   "at": "Matteo macht eine",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "liste",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 84,
+     "legs": 0,
+     "ground": 932,
+     "rows": [
+      [
+       "kopf"
+      ],
+      [
+       "mxg",
+       "mxn"
+      ],
+      [
+       "sog",
+       "son"
+      ],
+      [
+       "mag"
+      ]
+     ],
+     "drawers": {
+      "kopf": {
+       "label": "wer · worin gut · worin noch nicht",
+       "color": "idea",
+       "size": 30
+      },
+      "mxg": {
+       "label": "Max: Mathe",
+       "color": "fresh",
+       "size": 30,
+       "in": "Max Mathe gut",
+       "sub": "gut"
+      },
+      "mxn": {
+       "label": "Max: Englisch",
+       "color": "baby",
+       "size": 30,
+       "in": "Englisch noch nicht",
+       "sub": "noch nicht"
+      },
+      "sog": {
+       "label": "Sophia: Englisch",
+       "color": "fresh",
+       "size": 30,
+       "in": "Sophia Englisch gut",
+       "sub": "gut"
+      },
+      "son": {
+       "label": "Sophia: Mathe",
+       "color": "baby",
+       "size": 30,
+       "in": "Mathe so lala",
+       "sub": "so lala"
+      },
+      "mag": {
+       "label": "Matteo: Geografie",
+       "color": "fresh",
+       "size": 32,
+       "in": "Geografie gut",
+       "states": [
+        {
+         "at": "Hauptstädte kann er",
+         "state": "gold"
+        },
+        {
+         "at": "Übrig bleiben Kinder",
+         "state": "glow"
+        }
+       ],
+       "sub": "alle Hauptstädte"
+      }
+     },
+     "in": "Matteo macht eine",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "eine Liste: *wer, worin gut, worin noch nicht*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Matteo macht eine",
+     "out": "Dann schreibt er"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "dann: *Matteo selbst*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Dann schreibt er",
+     "out": "Das Superkind schrumpft"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "das Superkind: *schrumpft*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Das Superkind schrumpft",
+     "out": "Übrig bleiben Kinder"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "übrig: *Kinder. Matteo ist eins davon.*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Übrig bleiben Kinder",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Die anderen sind",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "anderen ist kein",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Von jedem nimmt",
+   "x": 540,
+   "y": 701
+  },
+  {
+   "at": "Und dann ist",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Das Superkind gibt",
+   "x": 540,
+   "y": 860
+  },
+  {
+   "at": "Ich zeig dir",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Geografie gut",
+   "x": 540,
+   "y": 862
+  },
+  {
+   "at": "Übrig bleiben Kinder",
+   "x": 540,
+   "y": 1000
+  }
+ ]
+}

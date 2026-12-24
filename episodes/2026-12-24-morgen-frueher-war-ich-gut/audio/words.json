@@ -1,0 +1,1210 @@
+{
+ "words": [
+  {
+   "text": "[warmly]",
+   "start": 0,
+   "end": 0.067,
+   "type": "word"
+  },
+  {
+   "text": "Matteo",
+   "start": 0.08,
+   "end": 0.56,
+   "type": "word"
+  },
+  {
+   "text": "ist",
+   "start": 0.68,
+   "end": 0.8,
+   "type": "word"
+  },
+  {
+   "text": "elf",
+   "start": 0.88,
+   "end": 1.2,
+   "type": "word"
+  },
+  {
+   "text": "und",
+   "start": 1.44,
+   "end": 1.6,
+   "type": "word"
+  },
+  {
+   "text": "sitzt",
+   "start": 1.653,
+   "end": 1.84,
+   "type": "word"
+  },
+  {
+   "text": "mit",
+   "start": 1.92,
+   "end": 2,
+   "type": "word"
+  },
+  {
+   "text": "seiner",
+   "start": 2.04,
+   "end": 2.24,
+   "type": "word"
+  },
+  {
+   "text": "ersten",
+   "start": 2.32,
+   "end": 2.64,
+   "type": "word"
+  },
+  {
+   "text": "Mathe-Schularbeit",
+   "start": 2.72,
+   "end": 3.44,
+   "type": "word"
+  },
+  {
+   "text": "im",
+   "start": 3.52,
+   "end": 3.6,
+   "type": "word"
+  },
+  {
+   "text": "Bus",
+   "start": 3.68,
+   "end": 3.76,
+   "type": "word"
+  },
+  {
+   "text": "nach",
+   "start": 3.84,
+   "end": 4,
+   "type": "word"
+  },
+  {
+   "text": "Hause.",
+   "start": 4.04,
+   "end": 4.72,
+   "type": "word"
+  },
+  {
+   "text": "„Früher",
+   "start": 5.04,
+   "end": 5.36,
+   "type": "word"
+  },
+  {
+   "text": "war",
+   "start": 5.44,
+   "end": 5.52,
+   "type": "word"
+  },
+  {
+   "text": "ich",
+   "start": 5.6,
+   "end": 5.68,
+   "type": "word"
+  },
+  {
+   "text": "gut,",
+   "start": 5.76,
+   "end": 6.4,
+   "type": "word"
+  },
+  {
+   "text": "jetzt",
+   "start": 6.48,
+   "end": 6.64,
+   "type": "word"
+  },
+  {
+   "text": "bin",
+   "start": 6.72,
+   "end": 6.8,
+   "type": "word"
+  },
+  {
+   "text": "ich",
+   "start": 6.88,
+   "end": 6.96,
+   "type": "word"
+  },
+  {
+   "text": "schlecht“,",
+   "start": 7,
+   "end": 7.6,
+   "type": "word"
+  },
+  {
+   "text": "denkt",
+   "start": 7.68,
+   "end": 7.92,
+   "type": "word"
+  },
+  {
+   "text": "er.",
+   "start": 8,
+   "end": 8.64,
+   "type": "word"
+  },
+  {
+   "text": "Dabei",
+   "start": 8.72,
+   "end": 8.88,
+   "type": "word"
+  },
+  {
+   "text": "kann",
+   "start": 8.933,
+   "end": 9.04,
+   "type": "word"
+  },
+  {
+   "text": "er",
+   "start": 9.08,
+   "end": 9.12,
+   "type": "word"
+  },
+  {
+   "text": "heute",
+   "start": 9.16,
+   "end": 9.52,
+   "type": "word"
+  },
+  {
+   "text": "viel",
+   "start": 9.56,
+   "end": 9.84,
+   "type": "word"
+  },
+  {
+   "text": "mehr",
+   "start": 9.893,
+   "end": 10,
+   "type": "word"
+  },
+  {
+   "text": "Mathe",
+   "start": 10.08,
+   "end": 10.32,
+   "type": "word"
+  },
+  {
+   "text": "als",
+   "start": 10.4,
+   "end": 10.48,
+   "type": "word"
+  },
+  {
+   "text": "vor",
+   "start": 10.56,
+   "end": 10.64,
+   "type": "word"
+  },
+  {
+   "text": "einem",
+   "start": 10.72,
+   "end": 10.88,
+   "type": "word"
+  },
+  {
+   "text": "Jahr.",
+   "start": 10.92,
+   "end": 11.173,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 11.227,
+   "end": 12.32,
+   "type": "word"
+  },
+  {
+   "text": "Matteo",
+   "start": 12.4,
+   "end": 12.72,
+   "type": "word"
+  },
+  {
+   "text": "ist",
+   "start": 12.8,
+   "end": 12.96,
+   "type": "word"
+  },
+  {
+   "text": "nicht",
+   "start": 13.013,
+   "end": 13.12,
+   "type": "word"
+  },
+  {
+   "text": "schlechter",
+   "start": 13.2,
+   "end": 13.52,
+   "type": "word"
+  },
+  {
+   "text": "geworden,",
+   "start": 13.6,
+   "end": 14.24,
+   "type": "word"
+  },
+  {
+   "text": "sein",
+   "start": 14.36,
+   "end": 14.48,
+   "type": "word"
+  },
+  {
+   "text": "Schrank",
+   "start": 14.56,
+   "end": 14.88,
+   "type": "word"
+  },
+  {
+   "text": "hat",
+   "start": 14.96,
+   "end": 15.04,
+   "type": "word"
+  },
+  {
+   "text": "nur",
+   "start": 15.067,
+   "end": 15.12,
+   "type": "word"
+  },
+  {
+   "text": "ein",
+   "start": 15.2,
+   "end": 15.28,
+   "type": "word"
+  },
+  {
+   "text": "Stockwerk",
+   "start": 15.4,
+   "end": 15.68,
+   "type": "word"
+  },
+  {
+   "text": "mehr.",
+   "start": 15.76,
+   "end": 16,
+   "type": "word"
+  },
+  {
+   "text": "Schau",
+   "start": 16.64,
+   "end": 16.8,
+   "type": "word"
+  },
+  {
+   "text": "dir",
+   "start": 16.88,
+   "end": 16.96,
+   "type": "word"
+  },
+  {
+   "text": "das",
+   "start": 17.04,
+   "end": 17.12,
+   "type": "word"
+  },
+  {
+   "text": "als",
+   "start": 17.2,
+   "end": 17.28,
+   "type": "word"
+  },
+  {
+   "text": "Schrank",
+   "start": 17.36,
+   "end": 17.68,
+   "type": "word"
+  },
+  {
+   "text": "an.",
+   "start": 17.8,
+   "end": 18.24,
+   "type": "word"
+  },
+  {
+   "text": "Unten:",
+   "start": 18.36,
+   "end": 18.96,
+   "type": "word"
+  },
+  {
+   "text": "Volksschule.",
+   "start": 19,
+   "end": 19.92,
+   "type": "word"
+  },
+  {
+   "text": "Einmaleins,",
+   "start": 20,
+   "end": 20.72,
+   "type": "word"
+  },
+  {
+   "text": "schriftlich",
+   "start": 20.827,
+   "end": 21.2,
+   "type": "word"
+  },
+  {
+   "text": "rechnen,",
+   "start": 21.28,
+   "end": 21.84,
+   "type": "word"
+  },
+  {
+   "text": "lauter",
+   "start": 21.92,
+   "end": 22.24,
+   "type": "word"
+  },
+  {
+   "text": "Einser.",
+   "start": 22.32,
+   "end": 23.12,
+   "type": "word"
+  },
+  {
+   "text": "Darüber",
+   "start": 23.24,
+   "end": 23.6,
+   "type": "word"
+  },
+  {
+   "text": "das",
+   "start": 23.68,
+   "end": 23.76,
+   "type": "word"
+  },
+  {
+   "text": "neue",
+   "start": 23.84,
+   "end": 24,
+   "type": "word"
+  },
+  {
+   "text": "Stockwerk:",
+   "start": 24.08,
+   "end": 24.88,
+   "type": "word"
+  },
+  {
+   "text": "Gymnasium.",
+   "start": 24.933,
+   "end": 25.68,
+   "type": "word"
+  },
+  {
+   "text": "Dezimalzahlen,",
+   "start": 25.84,
+   "end": 26.88,
+   "type": "word"
+  },
+  {
+   "text": "Teilbarkeit,",
+   "start": 26.96,
+   "end": 27.76,
+   "type": "word"
+  },
+  {
+   "text": "Textaufgaben.",
+   "start": 27.92,
+   "end": 28.88,
+   "type": "word"
+  },
+  {
+   "text": "Und",
+   "start": 28.96,
+   "end": 29.04,
+   "type": "word"
+  },
+  {
+   "text": "hier",
+   "start": 29.093,
+   "end": 29.2,
+   "type": "word"
+  },
+  {
+   "text": "oben",
+   "start": 29.28,
+   "end": 29.52,
+   "type": "word"
+  },
+  {
+   "text": "steht",
+   "start": 29.68,
+   "end": 29.84,
+   "type": "word"
+  },
+  {
+   "text": "zum",
+   "start": 29.92,
+   "end": 30.08,
+   "type": "word"
+  },
+  {
+   "text": "ersten",
+   "start": 30.16,
+   "end": 30.48,
+   "type": "word"
+  },
+  {
+   "text": "Mal",
+   "start": 30.56,
+   "end": 30.72,
+   "type": "word"
+  },
+  {
+   "text": "ein",
+   "start": 30.8,
+   "end": 30.88,
+   "type": "word"
+  },
+  {
+   "text": "Dreier.",
+   "start": 30.96,
+   "end": 31.44,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 32.4,
+   "end": 32.448,
+   "type": "word"
+  },
+  {
+   "text": "Gleicher",
+   "start": 32.464,
+   "end": 32.8,
+   "type": "word"
+  },
+  {
+   "text": "Matteo.",
+   "start": 32.88,
+   "end": 33.36,
+   "type": "word"
+  },
+  {
+   "text": "Völlig",
+   "start": 33.76,
+   "end": 34.08,
+   "type": "word"
+  },
+  {
+   "text": "anderes",
+   "start": 34.16,
+   "end": 34.48,
+   "type": "word"
+  },
+  {
+   "text": "Stockwerk.",
+   "start": 34.64,
+   "end": 35.12,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 36.08,
+   "end": 36.128,
+   "type": "word"
+  },
+  {
+   "text": "Zu",
+   "start": 36.144,
+   "end": 36.2,
+   "type": "word"
+  },
+  {
+   "text": "Hause",
+   "start": 36.24,
+   "end": 36.56,
+   "type": "word"
+  },
+  {
+   "text": "legt",
+   "start": 36.68,
+   "end": 36.8,
+   "type": "word"
+  },
+  {
+   "text": "Matteo",
+   "start": 36.88,
+   "end": 37.2,
+   "type": "word"
+  },
+  {
+   "text": "die",
+   "start": 37.24,
+   "end": 37.28,
+   "type": "word"
+  },
+  {
+   "text": "Schularbeit",
+   "start": 37.36,
+   "end": 37.92,
+   "type": "word"
+  },
+  {
+   "text": "neben",
+   "start": 38,
+   "end": 38.16,
+   "type": "word"
+  },
+  {
+   "text": "sein",
+   "start": 38.28,
+   "end": 38.4,
+   "type": "word"
+  },
+  {
+   "text": "altes",
+   "start": 38.44,
+   "end": 38.72,
+   "type": "word"
+  },
+  {
+   "text": "Zeugnis",
+   "start": 38.8,
+   "end": 39.2,
+   "type": "word"
+  },
+  {
+   "text": "aus",
+   "start": 39.24,
+   "end": 39.28,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 39.36,
+   "end": 39.44,
+   "type": "word"
+  },
+  {
+   "text": "Volksschule.",
+   "start": 39.48,
+   "end": 40.28,
+   "type": "word"
+  },
+  {
+   "text": "Lauter",
+   "start": 40.48,
+   "end": 40.8,
+   "type": "word"
+  },
+  {
+   "text": "Einser",
+   "start": 40.88,
+   "end": 41.28,
+   "type": "word"
+  },
+  {
+   "text": "neben",
+   "start": 41.36,
+   "end": 41.6,
+   "type": "word"
+  },
+  {
+   "text": "einem",
+   "start": 41.653,
+   "end": 41.76,
+   "type": "word"
+  },
+  {
+   "text": "Dreier.",
+   "start": 41.84,
+   "end": 42.32,
+   "type": "word"
+  },
+  {
+   "text": "Seine",
+   "start": 42.72,
+   "end": 42.96,
+   "type": "word"
+  },
+  {
+   "text": "kleine",
+   "start": 43,
+   "end": 43.2,
+   "type": "word"
+  },
+  {
+   "text": "Schwester",
+   "start": 43.24,
+   "end": 43.52,
+   "type": "word"
+  },
+  {
+   "text": "Rosa",
+   "start": 43.6,
+   "end": 43.92,
+   "type": "word"
+  },
+  {
+   "text": "fragt:",
+   "start": 44,
+   "end": 44.4,
+   "type": "word"
+  },
+  {
+   "text": "„Bist",
+   "start": 44.72,
+   "end": 44.8,
+   "type": "word"
+  },
+  {
+   "text": "du",
+   "start": 44.88,
+   "end": 44.96,
+   "type": "word"
+  },
+  {
+   "text": "jetzt",
+   "start": 45.04,
+   "end": 45.2,
+   "type": "word"
+  },
+  {
+   "text": "dumm",
+   "start": 45.28,
+   "end": 45.44,
+   "type": "word"
+  },
+  {
+   "text": "geworden?“",
+   "start": 45.52,
+   "end": 46.24,
+   "type": "word"
+  },
+  {
+   "text": "Matteo",
+   "start": 46.48,
+   "end": 46.84,
+   "type": "word"
+  },
+  {
+   "text": "sagt",
+   "start": 46.88,
+   "end": 47.12,
+   "type": "word"
+  },
+  {
+   "text": "nichts.",
+   "start": 47.16,
+   "end": 47.6,
+   "type": "word"
+  },
+  {
+   "text": "Genau",
+   "start": 47.92,
+   "end": 48.24,
+   "type": "word"
+  },
+  {
+   "text": "das",
+   "start": 48.32,
+   "end": 48.56,
+   "type": "word"
+  },
+  {
+   "text": "hat",
+   "start": 48.64,
+   "end": 48.72,
+   "type": "word"
+  },
+  {
+   "text": "er",
+   "start": 48.76,
+   "end": 48.8,
+   "type": "word"
+  },
+  {
+   "text": "sich",
+   "start": 48.853,
+   "end": 48.96,
+   "type": "word"
+  },
+  {
+   "text": "auch",
+   "start": 49.04,
+   "end": 49.2,
+   "type": "word"
+  },
+  {
+   "text": "gefragt.",
+   "start": 49.28,
+   "end": 49.76,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 50.72,
+   "end": 50.78,
+   "type": "word"
+  },
+  {
+   "text": "So.",
+   "start": 50.8,
+   "end": 51.28,
+   "type": "word"
+  },
+  {
+   "text": "Jetzt",
+   "start": 51.52,
+   "end": 51.76,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 51.84,
+   "end": 51.92,
+   "type": "word"
+  },
+  {
+   "text": "wichtige",
+   "start": 51.96,
+   "end": 52.32,
+   "type": "word"
+  },
+  {
+   "text": "Teil.",
+   "start": 52.4,
+   "end": 52.72,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 53.68,
+   "end": 53.8,
+   "type": "word"
+  },
+  {
+   "text": "Papa",
+   "start": 53.84,
+   "end": 53.92,
+   "type": "word"
+  },
+  {
+   "text": "Georg",
+   "start": 54,
+   "end": 54.32,
+   "type": "word"
+  },
+  {
+   "text": "legt",
+   "start": 54.4,
+   "end": 54.48,
+   "type": "word"
+  },
+  {
+   "text": "das",
+   "start": 54.56,
+   "end": 54.64,
+   "type": "word"
+  },
+  {
+   "text": "alte",
+   "start": 54.72,
+   "end": 54.96,
+   "type": "word"
+  },
+  {
+   "text": "Zeugnis",
+   "start": 55.04,
+   "end": 55.36,
+   "type": "word"
+  },
+  {
+   "text": "weg.",
+   "start": 55.44,
+   "end": 55.88,
+   "type": "word"
+  },
+  {
+   "text": "„Vergleich",
+   "start": 56.08,
+   "end": 56.48,
+   "type": "word"
+  },
+  {
+   "text": "die",
+   "start": 56.56,
+   "end": 56.64,
+   "type": "word"
+  },
+  {
+   "text": "Schularbeit",
+   "start": 56.72,
+   "end": 57.2,
+   "type": "word"
+  },
+  {
+   "text": "nicht",
+   "start": 57.28,
+   "end": 57.44,
+   "type": "word"
+  },
+  {
+   "text": "mit",
+   "start": 57.52,
+   "end": 57.6,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 57.64,
+   "end": 57.68,
+   "type": "word"
+  },
+  {
+   "text": "Volksschule.",
+   "start": 57.76,
+   "end": 58.52,
+   "type": "word"
+  },
+  {
+   "text": "Vergleich",
+   "start": 58.64,
+   "end": 58.96,
+   "type": "word"
+  },
+  {
+   "text": "sie",
+   "start": 59,
+   "end": 59.04,
+   "type": "word"
+  },
+  {
+   "text": "mit",
+   "start": 59.12,
+   "end": 59.2,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 59.28,
+   "end": 59.36,
+   "type": "word"
+  },
+  {
+   "text": "nächsten.“",
+   "start": 59.44,
+   "end": 59.92,
+   "type": "word"
+  },
+  {
+   "text": "Matteo",
+   "start": 60.4,
+   "end": 60.8,
+   "type": "word"
+  },
+  {
+   "text": "schreibt",
+   "start": 60.84,
+   "end": 61.04,
+   "type": "word"
+  },
+  {
+   "text": "auf",
+   "start": 61.12,
+   "end": 61.2,
+   "type": "word"
+  },
+  {
+   "text": "einen",
+   "start": 61.253,
+   "end": 61.36,
+   "type": "word"
+  },
+  {
+   "text": "Zettel:",
+   "start": 61.44,
+   "end": 61.96,
+   "type": "word"
+  },
+  {
+   "text": "erste",
+   "start": 62.16,
+   "end": 62.4,
+   "type": "word"
+  },
+  {
+   "text": "Schularbeit,",
+   "start": 62.48,
+   "end": 63.28,
+   "type": "word"
+  },
+  {
+   "text": "Dreier.",
+   "start": 63.32,
+   "end": 63.76,
+   "type": "word"
+  },
+  {
+   "text": "Darunter",
+   "start": 64.08,
+   "end": 64.56,
+   "type": "word"
+  },
+  {
+   "text": "eine",
+   "start": 64.64,
+   "end": 64.88,
+   "type": "word"
+  },
+  {
+   "text": "leere",
+   "start": 64.92,
+   "end": 65.12,
+   "type": "word"
+  },
+  {
+   "text": "Zeile",
+   "start": 65.2,
+   "end": 65.52,
+   "type": "word"
+  },
+  {
+   "text": "für",
+   "start": 65.56,
+   "end": 65.6,
+   "type": "word"
+  },
+  {
+   "text": "die",
+   "start": 65.68,
+   "end": 65.76,
+   "type": "word"
+  },
+  {
+   "text": "zweite.",
+   "start": 65.84,
+   "end": 66.48,
+   "type": "word"
+  },
+  {
+   "text": "Jetzt",
+   "start": 66.72,
+   "end": 66.96,
+   "type": "word"
+  },
+  {
+   "text": "ist",
+   "start": 67.04,
+   "end": 67.12,
+   "type": "word"
+  },
+  {
+   "text": "der",
+   "start": 67.2,
+   "end": 67.28,
+   "type": "word"
+  },
+  {
+   "text": "Dreier",
+   "start": 67.32,
+   "end": 67.6,
+   "type": "word"
+  },
+  {
+   "text": "kein",
+   "start": 67.68,
+   "end": 67.76,
+   "type": "word"
+  },
+  {
+   "text": "Absturz",
+   "start": 67.84,
+   "end": 68.32,
+   "type": "word"
+  },
+  {
+   "text": "mehr,",
+   "start": 68.4,
+   "end": 68.72,
+   "type": "word"
+  },
+  {
+   "text": "sondern",
+   "start": 68.8,
+   "end": 69.04,
+   "type": "word"
+  },
+  {
+   "text": "ein",
+   "start": 69.12,
+   "end": 69.2,
+   "type": "word"
+  },
+  {
+   "text": "Startpunkt",
+   "start": 69.28,
+   "end": 69.84,
+   "type": "word"
+  },
+  {
+   "text": "im",
+   "start": 69.92,
+   "end": 70,
+   "type": "word"
+  },
+  {
+   "text": "neuen",
+   "start": 70.08,
+   "end": 70.32,
+   "type": "word"
+  },
+  {
+   "text": "Stockwerk.",
+   "start": 70.4,
+   "end": 70.96,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 71.92,
+   "end": 72.016,
+   "type": "word"
+  },
+  {
+   "text": "Mit",
+   "start": 72.048,
+   "end": 72.08,
+   "type": "word"
+  },
+  {
+   "text": "welchem",
+   "start": 72.16,
+   "end": 72.4,
+   "type": "word"
+  },
+  {
+   "text": "Stockwerk",
+   "start": 72.48,
+   "end": 72.96,
+   "type": "word"
+  },
+  {
+   "text": "vergleicht",
+   "start": 73.04,
+   "end": 73.36,
+   "type": "word"
+  },
+  {
+   "text": "sich",
+   "start": 73.413,
+   "end": 73.52,
+   "type": "word"
+  },
+  {
+   "text": "dein",
+   "start": 73.6,
+   "end": 73.76,
+   "type": "word"
+  },
+  {
+   "text": "Kind",
+   "start": 73.84,
+   "end": 74.08,
+   "type": "word"
+  },
+  {
+   "text": "gerade?",
+   "start": 74.16,
+   "end": 74.56,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 74.6,
+   "end": 74.8,
+   "type": "word"
+  },
+  {
+   "text": "[pause]",
+   "start": 76,
+   "end": 76.06,
+   "type": "word"
+  },
+  {
+   "text": "Folg",
+   "start": 76.08,
+   "end": 76.32,
+   "type": "word"
+  },
+  {
+   "text": "mir,",
+   "start": 76.4,
+   "end": 76.72,
+   "type": "word"
+  },
+  {
+   "text": "wenn",
+   "start": 76.747,
+   "end": 76.8,
+   "type": "word"
+  },
+  {
+   "text": "dein",
+   "start": 76.88,
+   "end": 77.04,
+   "type": "word"
+  },
+  {
+   "text": "Kind",
+   "start": 77.12,
+   "end": 77.28,
+   "type": "word"
+  },
+  {
+   "text": "auch",
+   "start": 77.36,
+   "end": 77.52,
+   "type": "word"
+  },
+  {
+   "text": "gerade",
+   "start": 77.64,
+   "end": 77.84,
+   "type": "word"
+  },
+  {
+   "text": "auf",
+   "start": 77.92,
+   "end": 78,
+   "type": "word"
+  },
+  {
+   "text": "eine",
+   "start": 78.053,
+   "end": 78.16,
+   "type": "word"
+  },
+  {
+   "text": "neue",
+   "start": 78.24,
+   "end": 78.4,
+   "type": "word"
+  },
+  {
+   "text": "Schule",
+   "start": 78.48,
+   "end": 78.72,
+   "type": "word"
+  },
+  {
+   "text": "gewechselt",
+   "start": 78.8,
+   "end": 79.2,
+   "type": "word"
+  },
+  {
+   "text": "hat.",
+   "start": 79.32,
+   "end": 79.68,
+   "type": "word"
+  }
+ ]
+}
