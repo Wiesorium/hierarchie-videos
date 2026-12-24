@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/20xZpzoTLDxzgSSKSwiM",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-alle-rechnen-laut-ihren-schnitt-aus",
+   "slug": "alle-rechnen-laut-ihren-schnitt-aus",
+   "titel": "Bei jeder Rückgabe rechnen alle laut ihren Schnitt aus.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Bei jeder Rückgabe rechnen alle laut ihren Schnitt aus.",
+   "thema": "Ein Schnitt ist eine Zahl ganz oben, die alle Schubladen darunter zu einem Brei verrührt. Schrank: oben „Schnitt: 1,8“, darunter „Einmaleins – Einser“, „schriftlich dividieren – Zweier“, „Sachaufgaben – Dreier“, „Geometrie – Einser“; ein großer rosa Knoten „1,8“ legt sich darüber. Label (Nr. 35): der Notenbrei – ein Einser wird zur Enttäuschung, ein Dreier zur Zahl statt zur Schublade, die man üben kann. Kleiner Schritt: nach jeder Rückgabe nur zwei Sachen ins Heft („Geometrie: gut“, „Sachaufgaben: üben“). Linas Antwort an Sara: „Weiß ich nicht. Aber ich weiß, was ich übe.“",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, bei dessen Kind auch alle laut ihren Schnitt ausrechnen.",
+   "hooks": {
+    "a": "„Alle rechnen laut ihren Schnitt aus.“"
+   },
+   "stimme": {
+    "flow_id": "20xZpzoTLDxzgSSKSwiM",
+    "hook_a": {
+     "session_id": "ezz80MDVdtROkR2ckGVT",
+     "generation_id": "Cm4wvQfVvtmFdYHzk0iQ"
+    },
+    "main": {
+     "session_id": "S8VJnDUcYnGtgBmkU6gE",
+     "generation_id": "Dcac1sjLKHRwlFpJVj94"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), vierte Reihe des Laufs, Videos 1–4 von 7; die Videos 5–7 folgen im nächsten Lauf. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 94.17
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-25 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/hg6vSbjJQR.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1eqlr4045op706tvypy8bz",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1eqlrn045pp706tb8busee",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1eqls8045qp7061492xq2m",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1eqlsz045rp706ag6ewppm",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 100",
+   "reihe": "Angst vor dem Notendruck in der 4. Klasse",
+   "angst": "Angst vor dem Notendruck in der 4. Klasse",
+   "zeile": 100,
+   "kind": "Lina, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/20xZpzoTLDxzgSSKSwiM",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-der-kommt-sicher-ins-gymnasium",
    "slug": "der-kommt-sicher-ins-gymnasium",
    "titel": "Max hat lauter Einser – der kommt sicher ins Gymnasium.",
