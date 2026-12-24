@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-max-hat-schon-wieder-einen-einser",
+   "slug": "max-hat-schon-wieder-einen-einser",
+   "titel": "Max hat schon wieder einen Einser.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max hat schon wieder einen Einser.",
+   "thema": "Theo misst seine Note an einem Schrank, der gar nicht ihm gehört. Zwei Schränke: links „Max“ mit lauter Einsern, rechts „Theo“ mit „letzte – Fünfer“ und „diesmal – jeden Tag Vokabeln“; Theo schaut zuerst in den linken (roter Pfeil). Sein Heft: ein Vierer (Knoten). Neben Max’ Einser wie nichts, neben dem letzten Fünfer eine ganze Note besser – dieselbe Zahl, zwei Geschichten. Label (Nr. 37): die Gestern-Regel – eine Note zuerst mit der eigenen letzten vergleichen. Theo schreibt „Fünfer, dann Vierer, jeden Tag Vokabeln“; Max’ Schrank wird blass, der eigene golden.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: warum Theo sein Heft vor den anderen versteckt. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max hat schon wieder einen Einser.“"
+   },
+   "stimme": {
+    "flow_id": "pFJmEDg3twxOrevUmAcv",
+    "hook_a": {
+     "session_id": "qABSD0Jrx2ZxzEqD6bV9",
+     "generation_id": "cHANaIBi6MvfRFCXxNYg"
+    },
+    "main": {
+     "session_id": "BtF8YeEUbErtHGFqZRny",
+     "generation_id": "IS1L9OJ9fljkYox73NiN"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („noch 20 weitere“), mit dem restlichen Guthaben: Videos 1–4 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-03 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/DoUouMfqV8.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1k0snv00oeod068mpai17x",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1k0soe00ofod069e4zjt2v",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1k0sou00ogod061m232dq4",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1k0spc00ohod0685vej0js",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 181",
+   "reihe": "Angst, die Note zurückzubekommen",
+   "angst": "Angst, die Note zurückzubekommen",
+   "zeile": 181,
+   "kind": "Theo, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-bitte-sei-keine-schlechte-note",
    "slug": "bitte-sei-keine-schlechte-note",
    "titel": "Bitte sei keine schlechte Note.",
