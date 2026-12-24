@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-auf-mich-ist-nicht-mal-verlass",
+   "slug": "auf-mich-ist-nicht-mal-verlass",
+   "titel": "Auf mich ist nicht mal Verlass, wenn ich’s kann.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Auf mich ist nicht mal Verlass, wenn ich’s kann.",
+   "thema": "David hält sich für unzuverlässig, dabei ist er in einer Schublade sogar zu schnell. Schrank: oben „David in Mathe“, darunter „verstehen – gut“, „Kopfrechnen – schneller als alle“, „Hinschreiben – langsamer als der Kopf“; der rosa Knoten „die Lücke“ dazwischen: Dort entstehen die Fehler. Mamas Stoppuhr: zehn leichte Aufgaben, im Kopf nach zwanzig Sekunden, aufgeschrieben nach einer Minute – der Kopf läuft die ganze Zeit voraus. Kleiner Schritt: Nach jeder Zeile wartet der Kopf kurz auf die Hand (Ergebnis einmal lesen, eine Sekunde pro Zeile); bei den nächsten zehn Aufgaben kein einziger Fehler.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so eine Lücke findest, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Auf mich ist nicht mal Verlass.“"
+   },
+   "stimme": {
+    "flow_id": "DdbrV80xnlk6KtYjXD6f",
+    "hook_a": {
+     "session_id": "7zoydApN9coqPwMh2gRs",
+     "generation_id": "h2G7RwIsMVYOIVewkruU"
+    },
+    "main": {
+     "session_id": "fYDaaYayoxSxKvYskvmS",
+     "generation_id": "93NNF4zcYLElwKYOdsKa"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 80.9
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-14 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/ns8SLQ4hQT.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1qagy20vfpqk07wqup6lm2",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1qagyd0vfqqk070fh336ae",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1qagym0vfrqk0703lp2fz3",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1qagyu0vfsqk071ab9ygt9",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 186",
+   "reihe": "Angst vor Leichtsinnsfehlern",
+   "angst": "Angst vor Leichtsinnsfehlern",
+   "zeile": 186,
+   "kind": "David, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-wie-kann-man-sich-da-verrechnen",
    "slug": "wie-kann-man-sich-da-verrechnen",
    "titel": "„Wie kann man sich da verrechnen?“",

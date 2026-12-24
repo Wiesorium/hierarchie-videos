@@ -1,0 +1,561 @@
+{
+ "slug": "auf-mich-ist-nicht-mal-verlass",
+ "title": "Auf mich ist nicht mal Verlass, wenn ich’s kann.",
+ "cta": "kurs-bio",
+ "hero": "david0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Auf mich ist nicht mal Verlass.“",
+   "card": [
+    "Wieder ein Leichtsinnsfehler.",
+    "*Immer ich?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "David ist elf und hat schon wieder einen Leichtsinnsfehler gemacht. „Auf mich ist nicht mal Verlass, wenn ich’s kann“, sagt er zu Mama. Dabei rechnet er im Kopf schneller als alle in seiner Klasse.",
+  "block1": "David hält sich für unzuverlässig, dabei ist er in einer Schublade sogar zu schnell. Schau dir das als Schrank an. Oben: David in Mathe. Darunter: verstehen, gut. Kopfrechnen, schneller als alle. Hinschreiben, langsamer als der Kopf. Die Fehler entstehen genau in der Lücke zwischen Kopf und Hand.",
+  "rehook1": "Das ergibt gleich Sinn, wenn du siehst, was Mama mit der Stoppuhr macht.",
+  "block2": "Mama nimmt die Stoppuhr am Handy und gibt David zehn leichte Aufgaben. Im Kopf hat er sie nach zwanzig Sekunden. Aufgeschrieben braucht er eine Minute. In dieser Minute läuft der Kopf die ganze Zeit voraus.",
+  "rehook2": "Und der Trick dagegen dauert eine Sekunde pro Zeile.",
+  "block3": "Nach jeder Zeile wartet der Kopf kurz auf die Hand: David liest das Ergebnis einmal, bevor er weiterrechnet. Bei Mamas nächsten zehn Aufgaben macht er keinen einzigen Fehler. Auf David ist Verlass, er muss seinen Kopf nur kurz warten lassen.",
+  "closing": "In welcher Lücke entstehen die Fehler deines Kindes?",
+  "cta": "Wie du mit deinem Kind so eine Lücke findest, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "In welcher Lücke entstehen",
+  "die Fehler deines Kindes?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#D96B5F",
+     "pants": "#3F5F8A",
+     "id": "david0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Auf mich ist",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei rechnet er",
+       "mood": "neutral"
+      },
+      {
+       "at": "in der Lücke",
+       "mood": "open"
+      },
+      {
+       "at": "Mama nimmt die",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nach jeder Zeile",
+       "mood": "smile"
+      },
+      {
+       "at": "Bei Mamas nächsten",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Auf mich ist",
+       "end:ichs kann"
+      ]
+     ],
+     "hop": "Bei Mamas nächsten"
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#9FC9A0",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mama nimmt die",
+       "mood": "smile"
+      },
+      {
+       "at": "Bei Mamas nächsten",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "David hält sich",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "David hält sich",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "david0",
+     "text": "Auf mich ist nicht mal *Verlass*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Auf mich ist"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "david0",
+     "text": "Auf mich ist nicht mal *Verlass*, wenn ich’s kann.",
+     "x": 430,
+     "y": 975,
+     "maxW": 290,
+     "size": 34,
+     "in": "Auf mich ist",
+     "out": "Dabei rechnet er"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "David, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "David ist elf",
+     "out": "schon wieder einen"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "*schon wieder* ein Leichtsinnsfehler",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "schon wieder einen",
+     "out": "Dabei rechnet er"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Kopfrechnen: *schneller als alle*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei rechnet er",
+     "out": "David hält sich"
+    }
+   ]
+  },
+  {
+   "at": "David hält sich",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "vers",
+       "kopf",
+       "hand"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "David in Mathe",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben David in"
+      },
+      "vers": {
+       "label": "verstehen",
+       "color": "fresh",
+       "size": 30,
+       "in": "Darunter verstehen gut",
+       "sub": "gut"
+      },
+      "kopf": {
+       "label": "Kopfrechnen",
+       "color": "fresh",
+       "size": 30,
+       "in": "Kopfrechnen schneller als",
+       "states": [
+        {
+         "at": "Kopfrechnen schneller als+0.6",
+         "state": "gold"
+        }
+       ],
+       "sub": "schneller als alle"
+      },
+      "hand": {
+       "label": "Hinschreiben",
+       "color": "kids",
+       "size": 30,
+       "in": "Hinschreiben langsamer als",
+       "states": [
+        {
+         "at": "in der Lücke",
+         "state": "heavy"
+        },
+        {
+         "at": "liest das Ergebnis",
+         "state": "normal"
+        },
+        {
+         "at": "Bei Mamas nächsten",
+         "state": "gold"
+        }
+       ],
+       "sub": "langsamer als der Kopf"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "luecke",
+     "type": "node",
+     "x": 694,
+     "y": 860,
+     "w": 220,
+     "h": 64,
+     "label": "die Lücke",
+     "size": 32,
+     "color": "rose",
+     "in": "in der Lücke",
+     "out": "Bei Mamas nächsten",
+     "states": [
+      {
+       "at": "Nach jeder Zeile",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "lk_k",
+     "type": "link",
+     "from": "kopf",
+     "to": "luecke",
+     "style": "red",
+     "in": "in der Lücke",
+     "out": "Nach jeder Zeile"
+    },
+    {
+     "id": "lk_h",
+     "type": "link",
+     "from": "hand",
+     "to": "luecke",
+     "style": "red",
+     "in": "in der Lücke+0.2",
+     "out": "Nach jeder Zeile"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "unzuverlässig? *Zu schnell.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "David hält sich",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "in der Lücke"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Fehler: *zwischen Kopf und Hand*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "in der Lücke",
+     "out": "Das ergibt gleich"
+    }
+   ]
+  },
+  {
+   "at": "Das ergibt gleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Das ergibt *gleich Sinn* …",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Das ergibt gleich",
+     "out": "wenn du siehst"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "… wenn du siehst, *was Mama mit der Stoppuhr macht*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "wenn du siehst",
+     "out": "Mama nimmt die"
+    }
+   ]
+  },
+  {
+   "at": "Mama nimmt die",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "i15",
+     "type": "icon",
+     "kind": "clock",
+     "x": 580,
+     "y": 1090,
+     "size": 60,
+     "in": "Mama nimmt die",
+     "out": "Und der Trick"
+    },
+    {
+     "id": "card16",
+     "type": "card",
+     "x": 590,
+     "y": 1180,
+     "lines": [
+      "im Kopf: *20 Sekunden*",
+      "aufgeschrieben: *1 Minute*"
+     ],
+     "size": 28,
+     "in": "Im Kopf hat",
+     "out": "Und der Trick"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Stoppuhr: *zehn leichte Aufgaben*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Mama nimmt die",
+     "out": "In dieser Minute"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "der Kopf: *läuft voraus*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "In dieser Minute",
+     "out": "Und der Trick"
+    }
+   ]
+  },
+  {
+   "at": "Und der Trick",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Und der Trick dagegen: *eine Sekunde pro Zeile*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und der Trick",
+     "out": "Nach jeder Zeile"
+    }
+   ]
+  },
+  {
+   "at": "Nach jeder Zeile",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "card20",
+     "type": "card",
+     "x": 590,
+     "y": 1180,
+     "lines": [
+      "zehn Aufgaben:",
+      "*kein einziger Fehler*"
+     ],
+     "size": 30,
+     "in": "Bei Mamas nächsten",
+     "out": "end"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "der Kopf *wartet kurz* auf die Hand",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Nach jeder Zeile",
+     "out": "Bei Mamas nächsten"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "*kein einziger Fehler*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Bei Mamas nächsten",
+     "out": "Auf David ist"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "auf David *ist Verlass*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Auf David ist",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Auf mich ist",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "David hält sich",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "in der Lücke",
+   "x": 694,
+   "y": 860
+  },
+  {
+   "at": "Das ergibt gleich",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "In dieser Minute",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Und der Trick",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Bei Mamas nächsten",
+   "x": 590,
+   "y": 1180
+  },
+  {
+   "at": "Auf David ist",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}

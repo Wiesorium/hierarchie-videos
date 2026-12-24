@@ -1774,10 +1774,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Auf mich ist nicht mal Verlass, wenn ich's kann.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-auf-mich-ist-nicht-mal-verlass",
+     "titel": "Auf mich ist nicht mal Verlass, wenn ich’s kann.",
+     "online": "2027-02-14 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Versagensangst vor Eltern",
