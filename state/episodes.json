@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-meine-eltern-sind-enttaeuscht",
+   "slug": "meine-eltern-sind-enttaeuscht",
+   "titel": "Meine Eltern sind enttäuscht, weil ich früher bessere Noten hatte.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Meine Eltern sind enttäuscht, weil ich früher bessere Noten hatte.",
+   "thema": "Nicht Mama und Papa vergleichen, das alte Zeugnis am Kühlschrank tut es jeden Tag für sie. Schrank: oben „was Mama und Papa von Matteo halten“, darunter „das alte Zeugnis – sieht Matteo“ (schwer) und ein leeres Fach „was sie denken“, das Matteo selbst füllt (roter Knoten „enttäuscht“). Beim Frühstück fragt er: „Seid ihr enttäuscht?“ Mama: „Nein. Wieso?“ Papa: „Das hängt da nur, weil wir es nie abgenommen haben.“ Label (Nr. 36): der stille Vergleich – er redet jeden Tag, obwohl keiner etwas sagt. Kleiner Schritt: Papa nimmt das alte Zeugnis ab, dort hängt jetzt Matteos Europakarte; Mama sagt den Satz für die leere Schublade: „Wir sind stolz, wie du dich da reinkämpfst.“",
+   "cta": "eltern",
+   "cta_text": "Schau heute, was bei euch am Kühlschrank hängt. Folg mir für mehr solche Ideen.",
+   "hooks": {
+    "a": "„Meine Eltern sind enttäuscht.“"
+   },
+   "stimme": {
+    "flow_id": "iZKzSyF1vYmv8u18Xl7F",
+    "hook_a": {
+     "session_id": "cPpZglAJDAzeE3twXwo5",
+     "generation_id": "obG4meG0cUjiwtnKRiL9"
+    },
+    "main": {
+     "session_id": "kdTxHfeHwyKEczrSHVrR",
+     "generation_id": "miBFIU05VK0vSiCZmhhw"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 zu Mittag auf Martins Wunsch („noch 20 weitere“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 88.63
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-04 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/GqI9foabmV.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1jdsmm00dusj07ia35t35g",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1jdsnb00dvsj0725zx0xf0",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1jdsnk00dwsj07yt49jnya",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1jdsnv00dxsj07jyk4x21n",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 104",
+   "reihe": "Angst vor schlechteren Noten an der neuen Schule",
+   "angst": "Angst vor schlechteren Noten an der neuen Schule",
+   "zeile": 104,
+   "kind": "Matteo, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-nie-auf-diese-schule-gehen-sollen",
    "slug": "nie-auf-diese-schule-gehen-sollen",
    "titel": "Ich hätte nie auf diese Schule gehen sollen.",

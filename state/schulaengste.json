@@ -1463,7 +1463,7 @@
   },
   {
    "angst": "Angst vor schlechteren Noten an der neuen Schule",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Matteo, elf, 1. Klasse Gymnasium (seit September); Mama Nina (lange rote Haare, mintgrüner Pulli), Papa Georg (kurze blonde Haare, Brille, lila Pulli), kleine Schwester Rosa (sieben). Matteo: braune Stachelhaare, petrolfarbenes Shirt, graue Hose. Mathelehrer Herr Huber (kurze dunkle Haare, Brille, graublaues Sakko). Banknachbar Finn (kurze rote Haare, gelbes Shirt). Mitschüler: Max (Mathe-Ass), Sophia (Englisch, lange blonde Haare, rosa Shirt), Ben (Deutsch). Stoff: in der Volksschule lauter Einser, erste Mathe-Schularbeit im Gymnasium ein Dreier (Dezimalzahlen, Teilbarkeit, Textaufgaben), am Rand: Rechenweg fehlt; stark in Geografie (Hauptstädte). Orte: Bus, Küche mit Kühlschrank (altes Zeugnis), Klassenzimmer, Pausenhof mit Baum. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -1529,10 +1529,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Meine Eltern sind enttäuscht, weil ich früher bessere Noten hatte.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-meine-eltern-sind-enttaeuscht",
+     "titel": "Meine Eltern sind enttäuscht, weil ich früher bessere Noten hatte.",
+     "online": "2027-02-04 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-24"
     }
    ],
    "zeile": 104,
