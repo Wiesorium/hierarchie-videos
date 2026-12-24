@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-sie-glaubt-mir-nicht-dass-ich-gelernt-hab",
+   "slug": "sie-glaubt-mir-nicht-dass-ich-gelernt-hab",
+   "titel": "Sie glaubt mir nicht, dass ich gelernt hab.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie glaubt mir nicht, dass ich gelernt hab.",
+   "thema": "Frau Berger sieht nur eine Schublade, das leere Blatt, und Marie hält die andere zu. Schrank: oben „was Frau Berger weiß“, darunter „das Blatt – fast leer“ und „drei Nachmittage – Karteikarten“ (nie gesehen). Folge: Marie glaubt, Frau Berger denkt „faul“, sagt nichts und schaut auf den Boden – so bleibt rechts zu. Kleiner Schritt: Karteikarten mitnehmen und fragen „Darf ich Ihnen zeigen, was ich gelernt hab?“; Frau Berger fragt drei Karten ab, Marie weiß alle: „Du hast gelernt. Jetzt üben wir, wie es im Test auch rauskommt.“",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir in die Kommentare, was dein Kind beim Lernen macht, das keiner sieht.",
+   "hooks": {
+    "a": "„Sie glaubt mir nicht.“"
+   },
+   "stimme": {
+    "flow_id": "EnIhvsVJIa1fnzpJVCwY",
+    "hook_a": {
+     "session_id": "kwBloXYyRPbTFvQRoj0x",
+     "generation_id": "jwLM1WJrcbVgNwTOIRpX"
+    },
+    "main": {
+     "session_id": "yVB6hWzA5xEFhj0NQsLh",
+     "generation_id": "h4F1uMJnY1vYXwsHXaEZ"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 78.03
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-09 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/mfzJYyWtm3.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1q7fms03swp606tlvhrff2",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1q7fnb03sxp6068prpwfsw",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1q7fnt03syp606pinbou4f",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1q7fog03szp606fdhqqd7y",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 180",
+   "reihe": "Angst vor dem Blackout",
+   "angst": "Angst vor dem Blackout",
+   "zeile": 180,
+   "kind": "Marie, dreizehn, 3. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-schwarzes-loch-im-kopf",
    "slug": "schwarzes-loch-im-kopf",
    "titel": "Beim Abprüfen steh ich da mit einem schwarzen Loch im Kopf.",

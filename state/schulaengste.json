@@ -1669,10 +1669,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie glaubt mir nicht, dass ich gelernt hab.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-sie-glaubt-mir-nicht-dass-ich-gelernt-hab",
+     "titel": "Sie glaubt mir nicht, dass ich gelernt hab.",
+     "online": "2027-02-09 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Reaktion Mitschüler",
