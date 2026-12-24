@@ -228,7 +228,12 @@ def resolve(ep, sb, words, main_dur, hook_durs, hook_spans=None):
     # closing and CTA in the transcript
     def first_words(txt, k=3):
         return ' '.join(txt.split()[:k])
-    closing_t = R(first_words(s['closing']), after=main_dur * 0.4, where='script.closing')
+    # Prefer the first five words: three can also occur earlier in a block ("in welchen Schrank …"); fall back to three.
+    long_hit = R.find(first_words(s['closing'], 5), main_dur * 0.4)
+    if long_hit and long_hit[0]:
+        closing_t = R.words[long_hit[0][0]]['s']
+    else:
+        closing_t = R(first_words(s['closing']), after=main_dur * 0.4, where='script.closing')
     cta_t = R(first_words(s['cta']), after=closing_t, where='script.cta')
     ci = next(i for i, w in enumerate(words) if w['s'] >= closing_t - 0.02)
     ki = next((i for i, w in enumerate(words) if w['s'] >= cta_t - 0.02), len(words))
