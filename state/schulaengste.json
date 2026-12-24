@@ -1649,10 +1649,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Neben mir schreibt Max einfach los.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-neben-mir-schreibt-max-einfach-los",
+     "titel": "Neben mir schreibt Max einfach los.",
+     "online": "2027-02-05 12:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",

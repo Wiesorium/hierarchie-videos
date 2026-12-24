@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-neben-mir-schreibt-max-einfach-los",
+   "slug": "neben-mir-schreibt-max-einfach-los",
+   "titel": "Neben mir schreibt Max einfach los.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Neben mir schreibt Max einfach los.",
+   "thema": "Marie vergleicht ihren Anfang mit dem von Max, dabei fangen die beiden ganz woanders an. Schrank: oben „der Test“, darunter „Frage 1“ bis „Frage 4“ („Frage 3 – die leichteste“); Knoten „Marie“ fest an Frage 1, „Max“ an Frage 3. Max erzählt nach dem Test: zuerst Stichwörter an den Rand, sonst ist alles weg vor Aufregung – auch er ist aufgeregt, er hat nur einen Trick. Label (Nr. 37): die Rand-Regel – in der ersten Minute an den Rand schreiben, was einem zu irgendeiner Frage einfällt, dann bei der Frage mit den meisten Stichwörtern anfangen.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: was passiert, wenn Marie vor der ganzen Klasse abgeprüft wird. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Neben mir schreibt Max einfach los.“"
+   },
+   "stimme": {
+    "flow_id": "EnIhvsVJIa1fnzpJVCwY",
+    "hook_a": {
+     "session_id": "iIq0VB2nxcmCp7k1UoFD",
+     "generation_id": "MNfNGFoUqQVPRYc0qSTh"
+    },
+    "main": {
+     "session_id": "2yCmsoXzRPqoG4OQ2YOm",
+     "generation_id": "gxyX6DzFUcBQCcQWHNCI"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 80.03
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-05 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/XWBrN6DFEr.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1q77pa027pnc07tijp9n1y",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1q77pp027qnc07cqm8jt1z",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1q77q2027rnc07gljd4qog",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1q77qq027snc0713d2vydo",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 180",
+   "reihe": "Angst vor dem Blackout",
+   "angst": "Angst vor dem Blackout",
+   "zeile": 180,
+   "kind": "Marie, dreizehn, 3. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-jetzt-weiss-ich-gar-nichts-mehr",
    "slug": "jetzt-weiss-ich-gar-nichts-mehr",
    "titel": "Gestern konnte ich’s noch – jetzt weiß ich gar nichts mehr.",

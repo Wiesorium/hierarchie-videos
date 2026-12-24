@@ -1,0 +1,579 @@
+{
+ "slug": "neben-mir-schreibt-max-einfach-los",
+ "title": "Neben mir schreibt Max einfach los.",
+ "cta": "teaser",
+ "hero": "marie0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Neben mir schreibt Max einfach los.“",
+   "card": [
+    "Test läuft.",
+    "*Max schreibt schon.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Marie ist dreizehn, und im Bio-Test kritzelt Max neben ihr schon los. „Neben mir schreibt Max einfach los“, denkt sie, und ihr Kopf wird leer. Dabei hat Max die erste Frage noch gar nicht angefangen.",
+  "block1": "Marie vergleicht ihren Anfang mit dem von Max, dabei fangen die beiden ganz woanders an. Schau dir das als Schrank an. Oben: der Test. Darunter: Frage eins bis vier. Marie steht vor Frage eins und kommt nicht weiter. Max ist längst bei Frage drei, der leichtesten.",
+  "rehook1": "Und das hat mich selbst überrascht.",
+  "block2": "Nach dem Test erzählt Max: „Ich schreib zuerst Stichwörter an den Rand, alles, was ich noch weiß. Sonst ist es weg vor lauter Aufregung.“ Max ist also auch aufgeregt. Er hat nur einen Trick dagegen.",
+  "rehook2": "Ich nenne das die Rand-Regel.",
+  "block3": "Die Rand-Regel heißt: In der ersten Minute schreibst du an den Rand, was dir zu irgendeiner Frage einfällt. Beim nächsten Test kritzelt Marie: Zellkern, Zellwand, Fotosynthese. Dann fängt sie bei der Frage an, die zu den meisten Stichwörtern passt. Jetzt schreiben zwei einfach los.",
+  "closing": "Bei welcher Frage fängt dein Kind im Test an?",
+  "cta": "Im nächsten Teil: was passiert, wenn Marie vor der ganzen Klasse abgeprüft wird. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Bei welcher Frage fängt",
+  "dein Kind im Test an?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Marie wird vor der",
+   "ganzen Klasse abgeprüft"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch_x",
+     "type": "prop",
+     "kind": "desk",
+     "x": 820,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#8A9A5B",
+     "pants": "#3F4E6E",
+     "id": "marie0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Neben mir schreibt",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei hat Max",
+       "mood": "wow"
+      },
+      {
+       "at": "Marie steht vor",
+       "mood": "worried"
+      },
+      {
+       "at": "Max ist also",
+       "mood": "wow"
+      },
+      {
+       "at": "Beim nächsten Test",
+       "mood": "neutral"
+      },
+      {
+       "at": "Jetzt schreiben zwei",
+       "mood": "happy"
+      }
+     ],
+     "hop": "Jetzt schreiben zwei"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Max ist also",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Ich schreib zuerst",
+       "end:lauter Aufregung"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 740,
+     "y": 1210,
+     "size": 44,
+     "in": "always",
+     "out": "Marie vergleicht ihren"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Marie vergleicht ihren",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Marie vergleicht ihren",
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "marie0",
+     "text": "Max schreibt *einfach* *los* …",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Dabei hat Max"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Marie, dreizehn, *3. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Marie ist dreizehn",
+     "out": "kritzelt Max neben"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Max: *schreibt schon*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "kritzelt Max neben",
+     "out": "Dabei hat Max"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Frage eins: *hat Max noch gar nicht*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat Max",
+     "out": "Marie vergleicht ihren"
+    }
+   ]
+  },
+  {
+   "at": "Marie vergleicht ihren",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "f1",
+       "f2",
+       "f3",
+       "f4"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "der Test",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben der Test"
+      },
+      "f1": {
+       "label": "Frage 1",
+       "color": "baby",
+       "size": 30,
+       "in": "Oben der Test+1.2",
+       "states": [
+        {
+         "at": "Marie steht vor",
+         "state": "heavy"
+        }
+       ]
+      },
+      "f2": {
+       "label": "Frage 2",
+       "color": "baby",
+       "size": 30,
+       "in": "Oben der Test+1.4",
+       "states": [
+        {
+         "at": "Dann fängt sie",
+         "state": "glow"
+        }
+       ]
+      },
+      "f3": {
+       "label": "Frage 3",
+       "color": "fresh",
+       "size": 30,
+       "in": "Oben der Test+1.6",
+       "states": [
+        {
+         "at": "Max ist längst",
+         "state": "glow"
+        },
+        {
+         "at": "Dann fängt sie",
+         "state": "gold"
+        }
+       ],
+       "sub": "die leichteste"
+      },
+      "f4": {
+       "label": "Frage 4",
+       "color": "baby",
+       "size": 30,
+       "in": "Oben der Test+1.8"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "nm",
+     "type": "node",
+     "x": 195,
+     "y": 850,
+     "w": 170,
+     "h": 60,
+     "label": "Marie",
+     "size": 30,
+     "color": "rose",
+     "in": "Marie steht vor",
+     "out": "heißt In der"
+    },
+    {
+     "id": "nx",
+     "type": "node",
+     "x": 655,
+     "y": 850,
+     "w": 150,
+     "h": 60,
+     "label": "Max",
+     "size": 30,
+     "color": "idea",
+     "in": "Max ist längst",
+     "out": "heißt In der"
+    },
+    {
+     "id": "lk_m",
+     "type": "link",
+     "from": "nm",
+     "to": "f1",
+     "style": "red",
+     "in": "Marie steht vor",
+     "out": "heißt In der"
+    },
+    {
+     "id": "lk_x",
+     "type": "link",
+     "from": "nx",
+     "to": "f3",
+     "style": "gold",
+     "in": "Max ist längst",
+     "out": "heißt In der"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "verschiedene *Anfänge*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Marie vergleicht ihren",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Marie steht vor"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Marie: *fest bei Frage 1*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Marie steht vor",
+     "out": "Max ist längst"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Max: *die leichteste zuerst*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Max ist längst",
+     "out": "Und das hat"
+    }
+   ]
+  },
+  {
+   "at": "Und das hat",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Und das hat mich *selbst überrascht*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und das hat",
+     "out": "Nach dem Test"
+    }
+   ]
+  },
+  {
+   "at": "Nach dem Test",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "b15",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Ich schreib zuerst *Stichwörter* an den Rand. Sonst ist es weg vor lauter Aufregung.",
+     "x": 600,
+     "y": 1030,
+     "maxW": 300,
+     "size": 30,
+     "in": "Ich schreib zuerst",
+     "out": "Max ist also"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Max: *auch aufgeregt*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Max ist also",
+     "out": "Er hat nur"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "er hat nur *einen Trick*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Er hat nur",
+     "out": "Ich nenne das"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st18",
+     "type": "stamp",
+     "text": "Rand-Regel",
+     "x": 540,
+     "y": 1000,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Ich nenne das+0.9",
+     "out": "heißt In der"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Ich nenne das:",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Ich nenne das",
+     "out": "heißt In der"
+    }
+   ]
+  },
+  {
+   "at": "heißt In der",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "card20",
+     "type": "card",
+     "x": 560,
+     "y": 1170,
+     "lines": [
+      "Rand: *Zellkern, Zellwand,*",
+      "*Fotosynthese*"
+     ],
+     "size": 28,
+     "in": "Beim nächsten Test",
+     "out": "end"
+    },
+    {
+     "id": "i21",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 430,
+     "y": 1180,
+     "size": 50,
+     "in": "Jetzt schreiben zwei",
+     "out": "end"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "erste Minute: *Stichwörter an den Rand*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "heißt In der",
+     "out": "Dann fängt sie"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Start: *bei den meisten Stichwörtern*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Dann fängt sie",
+     "out": "Jetzt schreiben zwei"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "*jetzt schreiben zwei los*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Jetzt schreiben zwei",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Neben mir schreibt",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Marie vergleicht ihren",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Max ist längst",
+   "x": 655,
+   "y": 701
+  },
+  {
+   "at": "Und das hat",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Max ist also",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Ich nenne das+0.9",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "Dann fängt sie",
+   "x": 655,
+   "y": 701
+  },
+  {
+   "at": "Jetzt schreiben zwei",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}
