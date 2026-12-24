@@ -4,6 +4,75 @@
   {
    "datum": "2026-12-24",
    "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 186",
+   "reihe": "Angst vor Leichtsinnsfehlern",
+   "angst": "Angst vor Leichtsinnsfehlern",
+   "zeile": 186,
+   "kind": "David, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-und-trotzdem-falsch-hingeschrieben",
+   "slug": "und-trotzdem-falsch-hingeschrieben",
+   "titel": "Ich hab’s gekonnt – und trotzdem falsch hingeschrieben.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich hab’s gekonnt – und trotzdem falsch hingeschrieben.",
+   "thema": "Davids Fehler wohnen nicht bei den schweren Aufgaben, sondern ausgerechnet bei den leichten. Schrank: oben „der Mathetest“, darunter „Textaufgabe – schwer: richtig“, „Brüche – mittel: richtig“, „leichte Plus-Aufgaben – drei Fehler“. Grund: Bei schweren Aufgaben ist David ganz da, bei leichten ist der Kopf schon bei der nächsten, während die Hand noch schreibt (im Kopf 15, auf dem Blatt 16). Kleiner Schritt: bei jeder leichten Aufgabe mit dem Stift aufs Ergebnis tippen und es leise im Kopf sagen – zwei Sekunden; diesmal ein Fehler statt drei.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind auch oft etwas kann und es trotzdem falsch hinschreibt.",
+   "hooks": {
+    "a": "„Und trotzdem falsch hingeschrieben.“"
+   },
+   "stimme": {
+    "flow_id": "DdbrV80xnlk6KtYjXD6f",
+    "hook_a": {
+     "session_id": "tqpzN6sIZnts06nImgsL",
+     "generation_id": "9UeGnCxvs2djR6wguL18"
+    },
+    "main": {
+     "session_id": "LqA8qqk4O83uCrnvmmgT",
+     "generation_id": "UthNoj4XruMMCPSYV6sf"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.1
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-04 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/pbpyyc0UTz.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1qa0zo029fnc0782sas9k9",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1qa104029gnc07fvgqm8a2",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1qa10k029hnc075pwmt4lj",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1qa11a029inc07z2xr6l2f",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 180",
    "reihe": "Angst vor dem Blackout",
    "angst": "Angst vor dem Blackout",

@@ -1718,16 +1718,18 @@
   },
   {
    "angst": "Angst vor Leichtsinnsfehlern",
-   "status": "offen",
+   "status": "in Arbeit",
    "kind": "David, elf, 1. Klasse Mittelschule; kurze braune Haare, rotes Shirt, Jeans. Mathelehrerin Frau Wolf (kurze graue Haare, türkise Bluse). Max (kontrolliert mit Plan), Banknachbar Emir, Mitschüler Mehmet. Mama Lisa, Papa Tom. Stoff: Mathetests mit Leichtsinnsfehlern (Sieben plus acht ist sechzehn), Brüche, Textaufgaben; Trick: mit dem Stift aufs Ergebnis tippen. Orte: Klassenzimmer, Tafel, Küchentisch bei der Hausübung. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich hab's gekonnt – und trotzdem falsch hingeschrieben.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-und-trotzdem-falsch-hingeschrieben",
+     "titel": "Ich hab’s gekonnt – und trotzdem falsch hingeschrieben.",
+     "online": "2027-02-04 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

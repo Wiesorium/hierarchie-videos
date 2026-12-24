@@ -1,0 +1,8 @@
+{
+ "main": "[warmly] David ist elf und hat im Mathetest geschrieben: Sieben plus acht ist sechzehn. „Ich hab’s gekonnt und trotzdem falsch hingeschrieben“, denkt er und starrt auf die rote Sechzehn. Dabei war die schwere Textaufgabe daneben ganz richtig. [pause] Davids Fehler wohnen nicht bei den schweren Aufgaben, sondern ausgerechnet bei den leichten. Schau dir das als Schrank an. Oben: der Mathetest. Darunter links: die Textaufgabe, schwer, alles richtig. In der Mitte: die Brüche, mittel, alles richtig. Rechts: die leichten Plusrechnungen. Genau dort stehen alle drei Fehler. [pause] Und das hat mich selbst überrascht. [pause] Bei schweren Aufgaben ist David ganz da, Zeile für Zeile. Bei leichten ist sein Kopf schon bei der nächsten Aufgabe, während die Hand noch schreibt. Im Kopf hat er fünfzehn gerechnet. Auf dem Blatt steht sechzehn. [pause] Ich zeig dir, wie das konkret aussieht. [pause] Beim nächsten Test macht David bei jeder leichten Aufgabe eine winzige Pause: Er tippt mit dem Stift auf das Ergebnis und sagt es leise im Kopf, bevor er weitermacht. Das dauert zwei Sekunden pro Aufgabe. In der Plus-Schublade steht diesmal nur ein Fehler statt drei. [pause] Bei welchen Aufgaben passieren deinem Kind die meisten Fehler? [pause] [pause] Folg mir, wenn dein Kind auch oft etwas kann und es trotzdem falsch hinschreibt.",
+ "hooks": {
+  "a": "[warmly] „Und trotzdem falsch hingeschrieben.“"
+ },
+ "voice_id": "xJgIGF3FqMGNm9nOnrvZ",
+ "model_id": "eleven_v4"
+}
