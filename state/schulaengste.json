@@ -1604,10 +1604,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Ich bin ein Fünfer-Schüler, das wird nie besser.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-ich-bin-ein-fuenfer-schueler",
+     "titel": "Ich bin ein Fünfer-Schüler, das wird nie besser.",
+     "online": "2027-02-11 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Versagensangst vor Eltern",
@@ -1630,7 +1632,7 @@
   {
    "angst": "Angst vor dem Blackout",
    "status": "offen",
-   "kind": null,
+   "kind": "Marie, dreizehn, 3. Klasse Gymnasium; schulterlange rote Haare, olivgrünes Shirt, dunkle Hose. Biologielehrerin Frau Berger (grauer Dutt, Brille, senfgelbe Strickjacke). Banknachbar Max (blonde Stachelhaare), Freundin Ella (schwarzer Pferdeschwanz). Papa Jürgen (Glatze, Bart-los, petrolfarbener Pulli; hatte selbst einen Blackout bei der Führerscheinprüfung), Mama Sandra (brauner Dutt). Stoff: Bio-Tests über die Zelle (Zellkern, Zellwand, Mitochondrien, Fotosynthese), mündliches Abprüfen, Karteikarten. Orte: Klassenzimmer mit Bänken, Tafel, Küche zu Hause. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
@@ -1701,7 +1703,7 @@
   {
    "angst": "Angst vor Leichtsinnsfehlern",
    "status": "offen",
-   "kind": null,
+   "kind": "David, elf, 1. Klasse Mittelschule; kurze braune Haare, rotes Shirt, Jeans. Mathelehrerin Frau Wolf (kurze graue Haare, türkise Bluse). Max (kontrolliert mit Plan), Banknachbar Emir, Mitschüler Mehmet. Mama Lisa, Papa Tom. Stoff: Mathetests mit Leichtsinnsfehlern (Sieben plus acht ist sechzehn), Brüche, Textaufgaben; Trick: mit dem Stift aufs Ergebnis tippen. Orte: Klassenzimmer, Tafel, Küchentisch bei der Hausübung. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
@@ -1772,7 +1774,7 @@
   {
    "angst": "Angst, trotz Nachhilfe nicht besser zu werden",
    "status": "offen",
-   "kind": null,
+   "kind": "Karla, zwölf, 2. Klasse Gymnasium; lange blonde Haare, lila Shirt, dunkle Hose. Mathe-Nachhilfe jeden Mittwoch bei der Studentin Lena (brauner Pferdeschwanz). Mathelehrerin Frau Novak. Freundin Ella, Max (übt mit seiner großen Schwester), Ben (Erklärvideos). Mama Eva (holt sie mit dem Auto ab), Papa Kurt. Stoff: Gleichungen (Klammern auflösen, auf beiden Seiten dasselbe rechnen, das x auf eine Seite bringen). Orte: Nachhilfe-Tisch, Klassenzimmer, Schultor. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",

@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-ich-bin-ein-fuenfer-schueler",
+   "slug": "ich-bin-ein-fuenfer-schueler",
+   "titel": "Ich bin ein Fünfer-Schüler, das wird nie besser.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ich bin ein Fünfer-Schüler, das wird nie besser.",
+   "thema": "Ein Fünfer ist eine riesige Schublade, und in ihr hat sich bei Theo schon viel bewegt. Schrank: oben „Englisch“, darunter „Einser“ bis „Vierer“ und groß „Fünfer – null bis knapp unter die Hälfte“; Theo sieht nur das Etikett. Papa fragt nach den Punkten: letztes Mal zwölf, jetzt siebenundzwanzig – mehr als doppelt so viele, von innen fast bis ganz oben (gleiche Note, völlig anderer Theo). Kleiner Schritt: Theo schreibt die Punkte ins Heft statt „Fünfer“; bis zum Vierer fehlen drei Punkte, zum Beispiel drei unregelmäßige Verben, die er diese Woche übt. „Fünfer-Schüler“ wird eine Schublade, aus der er herausklettert.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind hinter eine Note schaust, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Ich bin ein Fünfer-Schüler.“"
+   },
+   "stimme": {
+    "flow_id": "pFJmEDg3twxOrevUmAcv",
+    "hook_a": {
+     "session_id": "nrK6GtoTMEbHtDsue7Uo",
+     "generation_id": "yrWYlaVLyYtiSNCirDie"
+    },
+    "main": {
+     "session_id": "vyrT70PbjJRgnC20sG2n",
+     "generation_id": "1cyZ1SPqPWLQJjv8vSVB"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („noch 20 weitere“), mit dem restlichen Guthaben: Videos 1–4 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 90.23
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-11 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/n6DeLEoSFE.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1pm5cf03gap606nk6g471i",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1pm5cz03gbp606xbc0wisj",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1pm5di03gcp606kc2jv1yg",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1pm5e803gdp606t29qmt8m",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 181",
+   "reihe": "Angst, die Note zurückzubekommen",
+   "angst": "Angst, die Note zurückzubekommen",
+   "zeile": 181,
+   "kind": "Theo, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-was-hast-du-und-alle-vergleichen",
    "slug": "was-hast-du-und-alle-vergleichen",
    "titel": "„Was hast du?“ – und alle vergleichen.",

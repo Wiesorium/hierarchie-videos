@@ -1,0 +1,578 @@
+{
+ "slug": "ich-bin-ein-fuenfer-schueler",
+ "title": "Ich bin ein Fünfer-Schüler, das wird nie besser.",
+ "cta": "kurs-bio",
+ "hero": "theo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich bin ein Fünfer-Schüler.“",
+   "card": [
+    "Wieder ein Fünfer.",
+    "*Für immer?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Theo ist zwölf und hat in Englisch schon wieder einen Fünfer. „Ich bin ein Fünfer-Schüler, das wird nie besser“, sagt er zu Papa. Dabei hat er eine Zahl im Heft noch gar nicht angeschaut.",
+  "block1": "Ein Fünfer ist eine riesige Schublade, und in ihr hat sich bei Theo schon viel bewegt. Schau dir das als Schrank an. Oben: Englisch. Darunter die Noten von Eins bis Fünf. Die Fünfer-Schublade ist die größte, sie reicht von null bis knapp unter die Hälfte der Punkte. Theo sieht nur das Etikett, nicht, wo er drinnen steht.",
+  "rehook1": "Gleiche Note. Völlig anderer Theo.",
+  "block2": "Papa fragt: „Wie viele Punkte hattest du beim letzten Mal?“ Theo schaut nach: zwölf. Und jetzt: siebenundzwanzig. Mehr als doppelt so viele. Von außen steht zweimal dasselbe Wort da. Von innen ist Theo fast bis ganz nach oben geklettert.",
+  "rehook2": "Und der nächste Schritt ist nur drei Punkte groß.",
+  "block3": "Theo schreibt sich nicht mehr „Fünfer“ ins Heft, sondern die Punkte: zwölf, siebenundzwanzig. Darunter: noch drei bis zum Vierer. Drei Punkte, das sind zum Beispiel drei unregelmäßige Verben. Die übt er diese Woche. „Fünfer-Schüler“ ist jetzt kein Name mehr, sondern eine Schublade, aus der er gerade herausklettert.",
+  "closing": "Kennt dein Kind die Punkte hinter seiner Note?",
+  "cta": "Wie du mit deinem Kind hinter eine Note schaust, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Kennt dein Kind die Punkte",
+  "hinter seiner Note?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#E8A33D",
+     "pants": "#3F4E6E",
+     "id": "theo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ich bin ein",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei hat er",
+       "mood": "neutral"
+      },
+      {
+       "at": "Theo sieht nur",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa fragt Wie",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mehr als doppelt",
+       "mood": "wow"
+      },
+      {
+       "at": "Theo schreibt sich",
+       "mood": "smile"
+      },
+      {
+       "at": "aus der er",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Ich bin ein",
+       "end:nie besser"
+      ]
+     ],
+     "hop": "aus der er"
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "tan",
+     "shirt": "#6E8FB5",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Papa fragt Wie",
+       "mood": "smile"
+      },
+      {
+       "at": "Mehr als doppelt",
+       "mood": "wow"
+      },
+      {
+       "at": "aus der er",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Papa fragt Wie",
+       "end:letzten Mal"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Ein Fünfer ist",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Ein Fünfer ist",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "theo0",
+     "text": "Ich bin ein *Fünfer-Schüler*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Ich bin ein"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "theo0",
+     "text": "Ich bin ein *Fünfer-Schüler*, das wird nie besser.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 32,
+     "in": "Ich bin ein",
+     "out": "Dabei hat er"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Theo, zwölf, *2. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Theo ist zwölf",
+     "out": "schon wieder einen"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Englisch: *wieder ein Fünfer*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "schon wieder einen",
+     "out": "Dabei hat er"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "eine Zahl im Heft: *nie angeschaut*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat er",
+     "out": "Ein Fünfer ist"
+    }
+   ]
+  },
+  {
+   "at": "Ein Fünfer ist",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 868,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "n1",
+       "n2",
+       "n3",
+       "n4"
+      ],
+      [
+       "n5"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Englisch",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben Englisch"
+      },
+      "n1": {
+       "label": "Einser",
+       "color": "baby",
+       "size": 26,
+       "in": "Darunter die Noten"
+      },
+      "n2": {
+       "label": "Zweier",
+       "color": "baby",
+       "size": 26,
+       "in": "Darunter die Noten+0.2"
+      },
+      "n3": {
+       "label": "Dreier",
+       "color": "baby",
+       "size": 26,
+       "in": "Darunter die Noten+0.4"
+      },
+      "n4": {
+       "label": "Vierer",
+       "color": "baby",
+       "size": 26,
+       "in": "Darunter die Noten+0.6",
+       "states": [
+        {
+         "at": "bis zum Vierer",
+         "state": "glow"
+        }
+       ]
+      },
+      "n5": {
+       "label": "Fünfer",
+       "color": "kids",
+       "size": 34,
+       "in": "Darunter die Noten+0.8",
+       "states": [
+        {
+         "at": "ist die größte",
+         "state": "glow"
+        },
+        {
+         "at": "Theo sieht nur",
+         "state": "heavy"
+        },
+        {
+         "at": "Von innen ist",
+         "state": "glow"
+        },
+        {
+         "at": "aus der er",
+         "state": "gold"
+        }
+       ],
+       "sub": "null bis knapp unter die Hälfte"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "ein Fünfer: *eine riesige Schublade*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Ein Fünfer ist",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "ist die größte"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Fünfer: *null bis knapp unter die Hälfte*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "ist die größte",
+     "out": "Theo sieht nur"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Theo sieht nur: *das Etikett*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Theo sieht nur",
+     "out": "Gleiche Note Völlig"
+    }
+   ]
+  },
+  {
+   "at": "Gleiche Note Völlig",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Gleiche Note. *Völlig anderer Theo.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Gleiche Note Völlig",
+     "out": "Papa fragt Wie"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt Wie",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "b15",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Wie viele Punkte hattest du *beim* *letzten* *Mal*?",
+     "x": 580,
+     "y": 1050,
+     "maxW": 300,
+     "size": 32,
+     "in": "Papa fragt Wie",
+     "out": "Theo schaut nach"
+    },
+    {
+     "id": "card16",
+     "type": "card",
+     "x": 560,
+     "y": 1180,
+     "lines": [
+      "letztes Mal: *12 Punkte*",
+      "jetzt: *27 Punkte*"
+     ],
+     "size": 30,
+     "in": "Theo schaut nach",
+     "out": "Theo schreibt sich"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "*mehr als doppelt so viele*",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Mehr als doppelt",
+     "out": "Von außen steht"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "außen: *zweimal dasselbe Wort*",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "Von außen steht",
+     "out": "Von innen ist"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "innen: *fast bis ganz oben*",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Von innen ist",
+     "out": "Und der nächste"
+    }
+   ]
+  },
+  {
+   "at": "Und der nächste",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Und der nächste Schritt ist *nur drei Punkte groß*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und der nächste",
+     "out": "Theo schreibt sich"
+    }
+   ]
+  },
+  {
+   "at": "Theo schreibt sich",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "card21",
+     "type": "card",
+     "x": 560,
+     "y": 1180,
+     "lines": [
+      "12 → *27*",
+      "noch 3 bis zum Vierer"
+     ],
+     "size": 30,
+     "in": "Theo schreibt sich",
+     "out": "end"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "ins Heft: *die Punkte*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Theo schreibt sich",
+     "out": "bis zum Vierer"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "noch *drei Punkte* bis zum Vierer",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "bis zum Vierer",
+     "out": "Die übt er"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "diese Woche: *drei Verben*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Die übt er",
+     "out": "aus der er"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "eine Schublade, *aus der er klettert*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "aus der er",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ich bin ein",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Ein Fünfer ist",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "ist die größte",
+   "x": 540,
+   "y": 792
+  },
+  {
+   "at": "Gleiche Note Völlig",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Mehr als doppelt",
+   "x": 560,
+   "y": 1180
+  },
+  {
+   "at": "Und der nächste",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "bis zum Vierer",
+   "x": 885,
+   "y": 680
+  },
+  {
+   "at": "aus der er",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}
