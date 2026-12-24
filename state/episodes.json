@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/20xZpzoTLDxzgSSKSwiM",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-der-kommt-sicher-ins-gymnasium",
+   "slug": "der-kommt-sicher-ins-gymnasium",
+   "titel": "Max hat lauter Einser – der kommt sicher ins Gymnasium.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max hat lauter Einser – der kommt sicher ins Gymnasium.",
+   "thema": "„Sicher“ sieht man nur von außen; von innen hat auch Max eine Schublade, in der die Angst wohnt. Schrank: oben „Max kommt ins Gymnasium“, darunter „lauter Einser – sieht Lina“ und daneben ein Fach, das erst aufgeht: „Angst vor dem ersten Zweier – sieht keiner“. In der Pause sagt Max: „Bei mir ist jeder Zweier ein Absturz. Bei dir ist ein Zweier normal.“ Label (Nr. 37): die Freitags-Regel – jeden Freitag erzählen sich Lina und Max eine Sache, die schiefgegangen ist. Ehrlich: Der Notendruck ist nicht weg, aber er sitzt nicht mehr allein auf der Bank.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: warum bei jeder Rückgabe alle laut ihren Schnitt ausrechnen. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Der kommt sicher ins Gymnasium.“"
+   },
+   "stimme": {
+    "flow_id": "20xZpzoTLDxzgSSKSwiM",
+    "hook_a": {
+     "session_id": "9Nr3beI28nkptYMUV4oN",
+     "generation_id": "JAB6gUU6maBlvsVav03h"
+    },
+    "main": {
+     "session_id": "OQN7ZJ7bBOdsAeFgpFP3",
+     "generation_id": "uX8u6HKpKdcsNyOhDVd7"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), vierte Reihe des Laufs, Videos 1–4 von 7; die Videos 5–7 folgen im nächsten Lauf. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 88.1
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-23 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/PWd2tbeuMh.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1eqiv50mpzqk07wccor4ab",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1eqivh0mq0qk07ffblf5t4",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1eqivp0mq1qk07t9cxsywx",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1eqiwm0mq2qk07bwrwj7g6",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 100",
+   "reihe": "Angst vor dem Notendruck in der 4. Klasse",
+   "angst": "Angst vor dem Notendruck in der 4. Klasse",
+   "zeile": 100,
+   "kind": "Lina, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/20xZpzoTLDxzgSSKSwiM",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-keinen-einzigen-dreier-mehr",
    "slug": "keinen-einzigen-dreier-mehr",
    "titel": "Ich darf mir jetzt keinen einzigen Dreier mehr leisten.",
