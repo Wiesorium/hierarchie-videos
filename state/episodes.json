@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/SyQviizkZK4aDaZECcvH",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-verbau-ich-mir-alles",
+   "slug": "verbau-ich-mir-alles",
+   "titel": "Wenn meine Noten nicht reichen, verbau ich mir alles.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Wenn meine Noten nicht reichen, verbau ich mir alles.",
+   "thema": "Lina glaubt, es gibt nur eine Tür nach oben, dabei führen mehrere Treppen dorthin. Schrank: oben „was ich später werde“, darunter die Wege „Gymnasium – gleich danach“, „Mittelschule + Oberstufe“, „Mittelschule + HTL“; Lina sieht nur die erste Schublade, und die hängt an einem einzigen Zeugnis (roter Knoten). Beleg: Felix’ bester Freund Jonas war in der Mittelschule und sitzt seit Herbst in der Oberstufe neben Felix. „Er ist nur über eine andere Treppe gekommen.“ Kleiner Schritt: Lina malt alle Treppen in ihren Schrank. Ehrlich: Sie will trotzdem gute Noten, aber ein Dreier ist kein Ende mehr, höchstens ein anderer Weg.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein „alles“ wieder in einzelne Wege sortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Verbau ich mir alles.“"
+   },
+   "stimme": {
+    "flow_id": "SyQviizkZK4aDaZECcvH",
+    "hook_a": {
+     "session_id": "j82NYX2jTCx9juYkgrmd",
+     "generation_id": "P6DYEpxfBdTySpSF40wZ"
+    },
+    "main": {
+     "session_id": "KPbzsbZ9o1ummpCE6HdC",
+     "generation_id": "i0gCG964J2QngrSQ2cQj"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 zu Mittag auf Martins Wunsch („noch 20 weitere“), Videos 5–7 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 81.97
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-31 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/SIdt9sWCzX.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1j5i670qj2qk07p0kkfzba",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1j5i6k0qj3qk07bw9kabkq",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1j5i6s0qj4qk07l51yoe1d",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1j5i7c0qj5qk0754ozhfjt",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 100",
+   "reihe": "Angst vor dem Notendruck in der 4. Klasse",
+   "angst": "Angst vor dem Notendruck in der 4. Klasse",
+   "zeile": 100,
+   "kind": "Lina, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/SyQviizkZK4aDaZECcvH",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-kommst-du-eh-nicht-ins-gymi",
    "slug": "kommst-du-eh-nicht-ins-gymi",
    "titel": "„Mit dem Zeugnis kommst du eh nicht ins Gymi.“",
