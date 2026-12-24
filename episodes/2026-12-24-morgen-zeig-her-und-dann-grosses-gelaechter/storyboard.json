@@ -1,0 +1,784 @@
+{
+ "slug": "zeig-her-und-dann-grosses-gelaechter",
+ "title": "„Zeig her!“ – und dann großes Gelächter.",
+ "cta": "nachricht",
+ "hero": "oskar0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Zeig her!“ – und dann großes Gelächter.",
+   "card": [
+    "Leon hat den Fünfer.",
+    "*Vor allen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Oskar ist elf. Frau Lechner gibt die Mathetests zurück, und Leon schnappt sich Oskars Blatt. Am lautesten lacht ausgerechnet Emil, und warum, versteht Oskar erst am nächsten Tag.",
+  "block1": "Unter einem großen Gelächter liegen ganz verschiedene Lacher. Schau dir das als Schrank an. Oben: großes Gelächter. Darunter: Leon will lustig sein. Ein paar lachen mit, weil alle lachen. Und Oskar steckt alles in eine einzige Schublade: Die lachen über mich.",
+  "rehook1": "Und dann ist Folgendes passiert:",
+  "block2": "Am nächsten Tag kommt der Englischtest zurück. Emil schaut auf sein Blatt, wird rot und schiebt es ganz schnell unter die Bank. Ein Vierer. Da versteht Oskar: Emil hat nicht über ihn gelacht. Er hat gelacht, weil es diesmal nicht ihn erwischt hat.",
+  "rehook2": "Das ist, was ich das Zum-Glück-nicht-ich-Lachen nenne.",
+  "block3": "Es klingt laut, aber darunter liegt oft Angst. Oskar legt Emils Lachen in eine neue Schublade. In der Pause sagt er leise zu ihm: „Zurückkriegen ist das Schlimmste, oder?“ Emil grinst schief und nickt. Kommt das Lachen aber jeden Tag, ist es kein Spaß mehr. Dann darf Oskar Frau Lechner holen.",
+  "closing": "Welches Lachen nimmt dein Kind gerade mit nach Hause?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Lachen“ als Nachricht."
+ },
+ "question": [
+  "Welches Lachen nimmt dein Kind",
+  "gerade mit nach Hause?"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Lachen“",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "in": "always",
+     "out": "Unter einem großen",
+     "y": 700,
+     "w": 420,
+     "h": 240,
+     "text": [
+      "Mathe",
+      "Brüche"
+     ],
+     "size": 44
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 380,
+     "in": "always",
+     "out": "Es klingt laut",
+     "w": 420,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#E07B39",
+     "pants": "#7A7F8C",
+     "id": "oskar0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "scared",
+     "keep": true,
+     "out": "end",
+     "hop": "Frau Lechner holen",
+     "moods": [
+      {
+       "at": "Am lautesten lacht",
+       "mood": "sad"
+      },
+      {
+       "at": "Unter einem großen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Die lachen über",
+       "mood": "sad"
+      },
+      {
+       "at": "kommt der Englischtest",
+       "mood": "neutral"
+      },
+      {
+       "at": "Da versteht Oskar",
+       "mood": "wow"
+      },
+      {
+       "at": "Es klingt laut",
+       "mood": "neutral"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "smile"
+      },
+      {
+       "at": "Emil grinst schief",
+       "mood": "happy"
+      },
+      {
+       "at": "Kommt das Lachen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dann darf Oskar",
+       "mood": "smile"
+      }
+     ],
+     "moves": [
+      {
+       "at": "In der Pause",
+       "x": 380,
+       "dur": 0.9
+      }
+     ],
+     "talk": [
+      [
+       "Zurückkriegen ist das",
+       "end:Schlimmste oder"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D97C7C",
+     "pants": "#5E5A66",
+     "id": "leon0",
+     "type": "figure",
+     "x": 600,
+     "look": "left",
+     "mood": "grin",
+     "keep": true,
+     "out": "kommt der Englischtest",
+     "moods": [
+      {
+       "at": "Unter einem großen",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "@-2.3",
+       "@-1.8"
+      ]
+     ]
+    },
+    {
+     "id": "blatt0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 540,
+     "in": "always",
+     "out": "Unter einem großen",
+     "y": 1250,
+     "w": 110,
+     "h": 80,
+     "text": [
+      "5"
+     ],
+     "size": 40,
+     "z": 3.6
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#A58BC9",
+     "pants": "#6B6F8A",
+     "id": "emil0",
+     "type": "figure",
+     "x": 840,
+     "look": "left",
+     "mood": "laugh",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Unter einem großen",
+       "mood": "smile"
+      },
+      {
+       "at": "kommt der Englischtest",
+       "mood": "neutral"
+      },
+      {
+       "at": "wird rot und",
+       "mood": "worried"
+      },
+      {
+       "at": "Es klingt laut",
+       "mood": "neutral"
+      },
+      {
+       "at": "Emil grinst schief",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Am lautesten lacht",
+       "kind": "clap",
+       "dur": 1.2,
+       "rate": 2.4
+      }
+     ],
+     "moves": [
+      {
+       "at": "In der Pause",
+       "x": 640,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Unter einem großen",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Am lautesten lacht",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "oskar0",
+     "text": "„Zeig her!“ – und dann *großes* *Gelächter*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 34,
+     "in": "always",
+     "out": "Frau Lechner gibt"
+    },
+    {
+     "id": "b_leon",
+     "type": "bubble",
+     "from": "leon0",
+     "text": "Zeig *her*!",
+     "x": 700,
+     "y": 1060,
+     "maxW": 220,
+     "size": 46,
+     "in": "always",
+     "out": "Frau Lechner gibt"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Oskar, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Oskar ist elf",
+     "out": "Frau Lechner gibt"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Tests zurück: *Leon schnappt das Blatt*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Frau Lechner gibt",
+     "out": "Am lautesten lacht"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "am lautesten: *ausgerechnet Emil*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Am lautesten lacht",
+     "out": "und warum versteht"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Warum? *Erst am nächsten Tag.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "und warum versteht",
+     "out": "Unter einem großen"
+    },
+    {
+     "id": "i_frage0",
+     "type": "icon",
+     "kind": "question",
+     "x": 840,
+     "y": 1060,
+     "size": 70,
+     "in": "und warum versteht",
+     "out": "Unter einem großen"
+    }
+   ]
+  },
+  {
+   "at": "Unter einem großen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "g_top"
+      ],
+      [
+       "g_leon",
+       "g_mit",
+       "g_mich",
+       "g_angst"
+      ]
+     ],
+     "drawers": {
+      "g_top": {
+       "label": "großes Gelächter",
+       "color": "kids",
+       "size": 42,
+       "in": "Oben großes Gelächter"
+      },
+      "g_leon": {
+       "label": "Leon:",
+       "sub": "lustig sein",
+       "color": "baby",
+       "size": 30,
+       "in": "Leon will lustig"
+      },
+      "g_mit": {
+       "label": "lachen mit",
+       "sub": "weil alle lachen",
+       "color": "baby",
+       "size": 28,
+       "in": "Ein paar lachen"
+      },
+      "g_mich": {
+       "label": "über mich",
+       "sub": "denkt Oskar",
+       "color": "kids",
+       "size": 30,
+       "in": "Die lachen über",
+       "states": [
+        {
+         "at": "Die lachen über",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Emil hat nicht",
+         "state": "shake"
+        },
+        {
+         "at": "Oskar legt Emils",
+         "state": "dim"
+        }
+       ]
+      },
+      "g_angst": {
+       "label": "Zum Glück",
+       "sub": "nicht ich",
+       "emptyLabel": "?",
+       "color": "fresh",
+       "size": 30,
+       "states": [
+        {
+         "at": "Schau dir das",
+         "state": "empty"
+        },
+        {
+         "at": "Er hat gelacht",
+         "state": "normal"
+        },
+        {
+         "at": "Das ist was",
+         "state": "glow"
+        },
+        {
+         "at": "Oskar legt Emils",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "ein Gelächter – *viele Lacher*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Unter einem großen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Oben großes Gelächter"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "oben: *großes Gelächter*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Oben großes Gelächter",
+     "out": "Leon will lustig"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Leon will *lustig sein*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Leon will lustig",
+     "out": "Ein paar lachen"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "ein paar *lachen mit*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ein paar lachen",
+     "out": "Und Oskar steckt"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "alles in *eine Schublade*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und Oskar steckt",
+     "out": "Die lachen über"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "„Die lachen *über mich*.“",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Die lachen über",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes* passiert:",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "Am nächsten Tag"
+    }
+   ]
+  },
+  {
+   "at": "Am nächsten Tag",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "tisch1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 790,
+     "in": "Am nächsten Tag",
+     "out": "Es klingt laut",
+     "w": 380,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5
+    },
+    {
+     "id": "blatt1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 800,
+     "in": "Emil schaut auf",
+     "out": "Ein Vierer+0.8",
+     "y": 1352,
+     "w": 150,
+     "h": 56,
+     "text": [
+      "Englisch: 4"
+     ],
+     "size": 20,
+     "z": 3.6,
+     "moves": [
+      {
+       "at": "schiebt es ganz",
+       "x": 800,
+       "y": 1440,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "nächster Tag: *der Englischtest*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Am nächsten Tag",
+     "out": "Emil schaut auf"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Emil *wird rot*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "wird rot und",
+     "out": "schiebt es ganz"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "schnell *unter die Bank*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "schiebt es ganz",
+     "out": "Ein Vierer"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "ein *Vierer*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ein Vierer",
+     "out": "Da versteht Oskar"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "nicht *über Oskar* gelacht",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Da versteht Oskar",
+     "out": "Er hat gelacht"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "sondern: *diesmal nicht ich*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Er hat gelacht",
+     "out": "Das ist was"
+    }
+   ]
+  },
+  {
+   "at": "Das ist was",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st19",
+     "type": "stamp",
+     "text": "Zum-Glück-nicht-ich",
+     "x": 540,
+     "y": 940,
+     "rot": -0.06,
+     "size": 48,
+     "in": "Das ist was",
+     "out": "Es klingt laut"
+    }
+   ]
+  },
+  {
+   "at": "Es klingt laut",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "baum0",
+     "type": "prop",
+     "kind": "tree",
+     "x": 1000,
+     "in": "Es klingt laut",
+     "out": "end",
+     "w": 200,
+     "h": 420
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "laut – *darunter oft Angst*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Es klingt laut",
+     "out": "Oskar legt Emils"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "Emils Lachen: *neue Schublade*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Oskar legt Emils",
+     "out": "In der Pause"
+    },
+    {
+     "id": "b_o1",
+     "type": "bubble",
+     "from": "oskar0",
+     "text": "Zurückkriegen ist das *Schlimmste*, oder?",
+     "x": 500,
+     "y": 1000,
+     "maxW": 280,
+     "size": 36,
+     "in": "Zurückkriegen ist das",
+     "out": "Emil grinst schief"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Emil *nickt*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Emil grinst schief",
+     "out": "Kommt das Lachen"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "jeden Tag? *kein Spaß mehr*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Kommt das Lachen",
+     "out": "Dann darf Oskar"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "Dann: *Frau Lechner holen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Dann darf Oskar",
+     "out": "end"
+    },
+    {
+     "id": "stern0",
+     "type": "icon",
+     "kind": "star",
+     "x": 380,
+     "y": 1060,
+     "size": 46,
+     "in": "end:Frau Lechner holen+0.3",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Am lautesten lacht",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Oben großes Gelächter",
+   "x": 540,
+   "y": 528
+  },
+  {
+   "at": "Die lachen über",
+   "x": 655,
+   "y": 680
+  },
+  {
+   "at": "wird rot und",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Er hat gelacht",
+   "x": 885,
+   "y": 680
+  },
+  {
+   "at": "Das ist was",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Zurückkriegen ist das",
+   "x": 500,
+   "y": 1000
+  },
+  {
+   "at": "Dann darf Oskar",
+   "x": 540,
+   "y": 940
+  }
+ ]
+}

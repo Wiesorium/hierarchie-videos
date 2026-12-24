@@ -2,6 +2,75 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 14",
+   "reihe": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "angst": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "zeile": 14,
+   "kind": "Oskar, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/vLYRRBlHIohs8kiNRD8h",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-dass-max-lauter-einser-hat",
+   "slug": "dass-max-lauter-einser-hat",
+   "titel": "Mamas Freundin erzählt, dass Max lauter Einser hat.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Mamas Freundin erzählt, dass Max lauter Einser hat.",
+   "thema": "Oskar vergleicht einen einzigen Test mit Max’ ganzem Zeugnis: sein Unten mit Max’ Oben. Zwei Hängeschränke: bei Max nur die oberste Schublade „lauter Einser“ (darunter leere Fächer), bei Oskar ganz unten „Mathetest – Brüche: 5“. An der Tür erzählt Sonja, dass Max jeden Tag eine Stunde mit seinem Papa übt: Max’ Einser stehen auf kleinen Schubladen („jeden Tag üben“, „Papa hilft“). Gleiche-Höhe-Regel: Schublade mit Schublade vergleichen. Oskars Fünfer-Schublade zerfällt in „Kürzen“ (kann er) und „Erweitern“ (fehlt noch). Kleiner Schritt: am Abend mit Mama drei Aufgaben zum Erweitern, nur drei.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: der Zeugnistag, an dem alle vergleichen. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Dass Max lauter Einser hat.“"
+   },
+   "stimme": {
+    "flow_id": "vLYRRBlHIohs8kiNRD8h",
+    "hook_a": {
+     "session_id": "Jty0pwBiZ8zsB5DE1oEG",
+     "generation_id": "P3hbZZnZ7erxrjkEQIN6"
+    },
+    "main": {
+     "session_id": "n571YFKNQAVRVZ299Iwu",
+     "generation_id": "8ozwxxQLdZEshOSypMZx"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf vom 24.12.2026 (geplant), Video 2 von 7; Videos 6–7 folgen im Abendlauf. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 82.5
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-11 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/7fyMzI9PVB.mp4",
+    "antwort": [
+     {
+      "postId": "cmy11i2vz0n5joh07hhvyp1p2",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy11i2wi0n5koh07vvrtyw5x",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy11i2wy0n5loh07q2pm26pa",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy11i2xn0n5moh072srhy8d6",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-23",
    "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 14",

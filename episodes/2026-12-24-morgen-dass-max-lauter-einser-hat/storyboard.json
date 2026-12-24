@@ -1,0 +1,901 @@
+{
+ "slug": "dass-max-lauter-einser-hat",
+ "title": "Mamas Freundin erzählt, dass Max lauter Einser hat.",
+ "cta": "teaser",
+ "hero": "oskar0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Dass Max lauter Einser hat.“",
+   "card": [
+    "Max: lauter Einser.",
+    "*Oskar: ein Fünfer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Oskar ist elf. Mamas Freundin Sonja sitzt beim Kaffee in der Küche und erzählt, dass Max lauter Einser hat. Oskar wird ganz still, obwohl Mama noch kein Wort gesagt hat.",
+  "block1": "Oskar vergleicht einen einzigen Test mit Max’ ganzem Zeugnis. Schau dir das als zwei Schränke an. Bei Max hört Oskar nur die oberste Schublade: lauter Einser. Bei sich selbst schaut er ganz nach unten, in eine einzige Schublade: Mathetest, Brüche, ein Fünfer. Oben gegen unten. Diesen Vergleich verliert jeder.",
+  "rehook1": "Darüber redet kaum jemand.",
+  "block2": "An der Tür sagt Sonja noch: „Max sitzt dafür jeden Tag eine Stunde mit seinem Papa am Schreibtisch.“ Plötzlich hat Max’ Schrank auch untere Schubladen: jeden Tag üben, Papa hilft. Lauter Einser fallen nicht vom Himmel. Sie stehen auf vielen kleinen Schubladen.",
+  "rehook2": "Ich nenne das die Gleiche-Höhe-Regel.",
+  "block3": "Vergleichen geht nur auf gleicher Höhe: Schublade mit Schublade. Also zieht Oskar mit Mama seine Fünfer-Schublade auf. Kürzen kann er schon. Nur das Erweitern fehlt noch. Das ist keine Wand, das ist eine kleine Schublade. Am Abend rechnen die beiden drei Aufgaben zum Erweitern. Nur drei.",
+  "closing": "Mit wessen oberster Schublade vergleicht sich dein Kind gerade?",
+  "cta": "Im nächsten Teil: der Zeugnistag, an dem alle vergleichen. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Mit wessen oberster Schublade",
+  "vergleicht sich dein Kind gerade?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "der Zeugnistag,",
+   "an dem alle vergleichen"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster0",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "in": "always",
+     "out": "Schau dir das",
+     "y": 760,
+     "w": 150,
+     "h": 150
+    },
+    {
+     "id": "tisch0",
+     "type": "prop",
+     "kind": "table",
+     "x": 600,
+     "in": "always",
+     "out": "end",
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5
+    },
+    {
+     "id": "tasse1",
+     "type": "prop",
+     "kind": "cup",
+     "x": 560,
+     "in": "always",
+     "out": "end",
+     "y": 1348,
+     "w": 60,
+     "h": 60,
+     "z": 3.6,
+     "steam": true
+    },
+    {
+     "id": "tasse2",
+     "type": "prop",
+     "kind": "cup",
+     "x": 800,
+     "in": "always",
+     "out": "end",
+     "y": 1348,
+     "w": 60,
+     "h": 60,
+     "z": 3.6
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#E07B39",
+     "pants": "#7A7F8C",
+     "id": "oskar0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "hop": "end:zum Erweitern",
+     "moods": [
+      {
+       "at": "Oskar wird ganz",
+       "mood": "sad"
+      },
+      {
+       "at": "Oskar vergleicht einen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Oben gegen unten",
+       "mood": "sad"
+      },
+      {
+       "at": "Plötzlich hat Max",
+       "mood": "wow"
+      },
+      {
+       "at": "Vergleichen geht nur",
+       "mood": "neutral"
+      },
+      {
+       "at": "Kürzen kann er",
+       "mood": "smile"
+      },
+      {
+       "at": "Das ist keine",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "skin": "brown",
+     "shirt": "#6C8EBF",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 700,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Oskar wird ganz",
+       "mood": "neutral"
+      },
+      {
+       "at": "Also zieht Oskar",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Also zieht Oskar",
+       "kind": "point",
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "role": "woman",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#8FD3B6",
+     "pants": "#5B6F9A",
+     "id": "sonja0",
+     "type": "figure",
+     "x": 900,
+     "look": "left",
+     "mood": "happy",
+     "keep": true,
+     "out": "Ich nenne das",
+     "moods": [
+      {
+       "at": "An der Tür",
+       "mood": "smile"
+      }
+     ],
+     "moves": [
+      {
+       "at": "An der Tür",
+       "x": 940,
+       "dur": 0.9
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mamas Freundin Sonja",
+       "kind": "raise",
+       "dur": 1.4
+      },
+      {
+       "at": "Ich nenne das-0.6",
+       "kind": "wave",
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Max sitzt dafür",
+       "end:am Schreibtisch"
+      ]
+     ]
+    },
+    {
+     "id": "wolke0",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Oskar vergleicht einen",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "herz0",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Oskar wird ganz",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b_hook",
+     "type": "thought",
+     "from": "oskar0",
+     "text": "… dass Max *lauter* *Einser* hat.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "always",
+     "out": "Mamas Freundin Sonja"
+    },
+    {
+     "id": "b_sonja1",
+     "type": "bubble",
+     "from": "sonja0",
+     "text": "Max hat *lauter* *Einser*!",
+     "x": 780,
+     "y": 880,
+     "maxW": 300,
+     "size": 40,
+     "in": "dass Max lauter",
+     "out": "Oskar vergleicht einen"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Oskar, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Oskar ist elf",
+     "out": "Mamas Freundin Sonja"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Mamas Freundin *Sonja*, beim Kaffee",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mamas Freundin Sonja",
+     "out": "dass Max lauter"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Max: *lauter Einser*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "dass Max lauter",
+     "out": "Oskar wird ganz"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Mama: *noch kein Wort*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Oskar wird ganz",
+     "out": "Oskar vergleicht einen"
+    },
+    {
+     "id": "i_frage0",
+     "type": "icon",
+     "kind": "question",
+     "x": 700,
+     "y": 930,
+     "size": 64,
+     "in": "Oskar wird ganz",
+     "out": "Oskar vergleicht einen"
+    }
+   ]
+  },
+  {
+   "at": "Oskar vergleicht einen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank_o",
+     "type": "cabinet",
+     "x": 280,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "wobble": 0,
+     "rows": [
+      [
+       "o_top"
+      ],
+      [
+       "o_test"
+      ]
+     ],
+     "drawers": {
+      "o_top": {
+       "label": "Oskar",
+       "color": "people",
+       "size": 40,
+       "in": "Bei sich selbst",
+       "states": [
+        {
+         "at": "Bei sich selbst",
+         "state": "dim"
+        }
+       ]
+      },
+      "o_test": {
+       "label": "Mathetest",
+       "sub": "Brüche: *5*",
+       "color": "kids",
+       "size": 34,
+       "in": "Mathetest Brüche",
+       "states": [
+        {
+         "at": "ein Fünfer",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Diesen Vergleich verliert",
+         "state": "shake"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "out": "Vergleichen geht nur"
+    },
+    {
+     "id": "schrank_x",
+     "type": "cabinet",
+     "x": 800,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "wobble": 0,
+     "rows": [
+      [
+       "m_top"
+      ],
+      [
+       "m_ueben",
+       "m_papa"
+      ]
+     ],
+     "drawers": {
+      "m_top": {
+       "label": "lauter Einser",
+       "color": "idea",
+       "size": 36,
+       "in": "Bei Max hört",
+       "states": [
+        {
+         "at": "Bei Max hört",
+         "state": "glow"
+        },
+        {
+         "at": "Plötzlich hat Max",
+         "state": "normal"
+        }
+       ]
+      },
+      "m_ueben": {
+       "label": "jeden Tag üben",
+       "emptyLabel": "?",
+       "color": "fresh",
+       "size": 24,
+       "states": [
+        {
+         "at": "Schau dir das",
+         "state": "empty"
+        },
+        {
+         "at": "jeden Tag üben",
+         "state": "normal"
+        },
+        {
+         "at": "end:Papa hilft",
+         "state": "gold"
+        }
+       ]
+      },
+      "m_papa": {
+       "label": "Papa hilft",
+       "emptyLabel": "?",
+       "color": "fresh",
+       "size": 26,
+       "states": [
+        {
+         "at": "Schau dir das",
+         "state": "empty"
+        },
+        {
+         "at": "Papa hilft",
+         "state": "normal"
+        },
+        {
+         "at": "end:Papa hilft",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tn_o",
+     "type": "tag",
+     "text": "Oskar",
+     "x": 280,
+     "y": 800,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "end"
+    },
+    {
+     "id": "tn_x",
+     "type": "tag",
+     "text": "Max",
+     "x": 800,
+     "y": 800,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "end"
+    },
+    {
+     "id": "pfeil_rot",
+     "type": "link",
+     "from": "o_test",
+     "to": "m_top",
+     "style": "red",
+     "in": "Oben gegen unten",
+     "out": "Darüber redet kaum"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "ein Test *gegen ein ganzes Zeugnis*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Oskar vergleicht einen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Schau dir das als *zwei Schränke* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Bei Max hört"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "bei Max: *nur ganz oben*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei Max hört",
+     "out": "Bei sich selbst"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "bei sich: *ganz unten*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Bei sich selbst",
+     "out": "Oben gegen unten"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "*Oben* gegen *unten*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Oben gegen unten",
+     "out": "Diesen Vergleich verliert"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Den Vergleich *verliert jeder*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Diesen Vergleich verliert",
+     "out": "Darüber redet kaum"
+    }
+   ]
+  },
+  {
+   "at": "Darüber redet kaum",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Darüber redet *kaum jemand*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Darüber redet kaum",
+     "out": "An der Tür"
+    }
+   ]
+  },
+  {
+   "at": "An der Tür",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "tuer0",
+     "type": "prop",
+     "kind": "door",
+     "x": 1000,
+     "in": "An der Tür",
+     "out": "Ich nenne das",
+     "w": 150,
+     "h": 380,
+     "color": "#C9A27E"
+    },
+    {
+     "id": "b_sonja2",
+     "type": "bubble",
+     "from": "sonja0",
+     "text": "Max sitzt dafür *jeden Tag* eine Stunde mit seinem Papa am Schreibtisch.",
+     "x": 760,
+     "y": 880,
+     "maxW": 360,
+     "size": 30,
+     "in": "Max sitzt dafür",
+     "out": "Plötzlich hat Max"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "an der Tür: *Sonja erzählt noch was*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "An der Tür",
+     "out": "Max sitzt dafür"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Max’ Schrank: *auch untere Schubladen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Plötzlich hat Max",
+     "out": "Lauter Einser fallen"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Einser fallen *nicht vom Himmel*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Lauter Einser fallen",
+     "out": "Sie stehen auf"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Sie stehen auf *vielen kleinen Schubladen*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Sie stehen auf",
+     "out": "Ich nenne das"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st16",
+     "type": "stamp",
+     "text": "Gleiche Höhe",
+     "x": 540,
+     "y": 940,
+     "rot": -0.07,
+     "size": 54,
+     "in": "Ich nenne das",
+     "out": "Vergleichen geht nur"
+    }
+   ]
+  },
+  {
+   "at": "Vergleichen geht nur",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "schrank_o2",
+     "type": "cabinet",
+     "x": 280,
+     "y": 470,
+     "w": 440,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "wobble": 0,
+     "enter": "none",
+     "rows": [
+      [
+       "o2_top"
+      ],
+      [
+       "o2_kuerzen",
+       "o2_erw"
+      ]
+     ],
+     "drawers": {
+      "o2_top": {
+       "label": "Brüche",
+       "sub": "ein Fünfer",
+       "color": "kids",
+       "size": 32,
+       "states": [
+        {
+         "at": "Also zieht Oskar",
+         "state": "open"
+        },
+        {
+         "at": "Das ist keine",
+         "state": "normal"
+        }
+       ]
+      },
+      "o2_kuerzen": {
+       "label": "Kürzen",
+       "color": "baby",
+       "size": 30,
+       "emptyLabel": "?",
+       "states": [
+        {
+         "at": "Vergleichen geht nur",
+         "state": "empty"
+        },
+        {
+         "at": "Kürzen kann er",
+         "state": "check"
+        }
+       ]
+      },
+      "o2_erw": {
+       "label": "Erweitern",
+       "color": "kids",
+       "size": 28,
+       "emptyLabel": "?",
+       "states": [
+        {
+         "at": "Vergleichen geht nur",
+         "state": "empty"
+        },
+        {
+         "at": "Nur das Erweitern",
+         "state": "question"
+        },
+        {
+         "at": "Das ist keine",
+         "state": "glow"
+        },
+        {
+         "at": "Am Abend rechnen",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Vergleichen geht nur-0.2",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "faden",
+     "type": "link",
+     "from": {
+      "x": 500,
+      "y": 690
+     },
+     "to": {
+      "x": 580,
+      "y": 690
+     },
+     "style": "gold",
+     "in": "Schublade mit Schublade",
+     "out": "end"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 560,
+     "in": "Am Abend rechnen",
+     "out": "end",
+     "y": 1322,
+     "w": 200,
+     "h": 80,
+     "text": [
+      "Erweitern",
+      "1/2 = 2/4"
+     ],
+     "size": 24,
+     "z": 3.6
+    },
+    {
+     "id": "stift0",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 650,
+     "y": 1272,
+     "size": 50,
+     "in": "Am Abend rechnen",
+     "out": "end"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "nur auf *gleicher Höhe*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Vergleichen geht nur",
+     "out": "Also zieht Oskar"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "mit Mama: *die Fünfer-Schublade auf*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Also zieht Oskar",
+     "out": "Kürzen kann er"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Kürzen: *kann er schon*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Kürzen kann er",
+     "out": "Nur das Erweitern"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Erweitern: *fehlt noch*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Nur das Erweitern",
+     "out": "Das ist keine"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "keine Wand – *eine kleine Schublade*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Das ist keine",
+     "out": "Am Abend rechnen"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Aufgaben zum Erweitern. *Nur drei.*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Am Abend rechnen",
+     "out": "end"
+    },
+    {
+     "id": "stern0",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1060,
+     "size": 46,
+     "in": "end:Erweitern#2+0.4",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Oskar wird ganz",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Bei Max hört",
+   "x": 800,
+   "y": 528
+  },
+  {
+   "at": "Oben gegen unten",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Max sitzt dafür",
+   "x": 760,
+   "y": 880
+  },
+  {
+   "at": "Plötzlich hat Max",
+   "x": 800,
+   "y": 680
+  },
+  {
+   "at": "Ich nenne das",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Kürzen kann er",
+   "x": 170,
+   "y": 680
+  },
+  {
+   "at": "Das ist keine",
+   "x": 390,
+   "y": 680
+  }
+ ]
+}
