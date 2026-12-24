@@ -1548,16 +1548,18 @@
   },
   {
    "angst": "Angst, die Note zurückzubekommen",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Theo, zwölf, 2. Klasse Mittelschule; kurze schwarze Haare, senfgelbes Shirt, dunkelblaue Hose. Englischlehrerin Frau Lang (lange dunkle Haare, beerenfarbene Bluse; liest bei der Rückgabe die Noten laut vor). Mitschüler: Max (blonde Stachelhaare, grünes Shirt, lauter Einser), Banknachbarin Lea (brauner Pferdeschwanz, türkises Shirt), Jakob (kurze rote Haare, hellblaues Shirt). Eltern: Mama Petra, Papa Stefan (noch nicht im Bild). Stoff: Englisch-Schularbeiten; letzte ein Fünfer, jetzt ein Vierer nach täglichem Vokabelüben; rote Striche vor allem bei Rechtschreibung und unregelmäßigen Verben. Orte: Klassenzimmer mit Bänken, Pausenhof mit Baum, Schreibtisch zu Hause. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Bitte sei keine schlechte Note.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-bitte-sei-keine-schlechte-note",
+     "titel": "Bitte sei keine schlechte Note.",
+     "online": "2027-02-01 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

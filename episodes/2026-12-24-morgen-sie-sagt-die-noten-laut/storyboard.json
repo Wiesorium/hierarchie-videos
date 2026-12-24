@@ -1,0 +1,632 @@
+{
+ "slug": "sie-sagt-die-noten-laut",
+ "title": "Sie sagt die Noten laut – und überall rote Striche.",
+ "cta": "kommentieren",
+ "hero": "theo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie sagt die Noten laut.“",
+   "card": [
+    "Name, Note.",
+    "*Vor der ganzen Klasse.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Theo ist zwölf, und Frau Lang liest bei der Rückgabe jede Note laut vor. „Sie sagt die Noten laut – und überall rote Striche“, denkt Theo und blättert schnell durch. Den Satz ganz unten auf der letzten Seite liest er nicht.",
+  "block1": "„Überall rot“ ist in Wahrheit fast nur eine einzige Schublade. Schau dir das als Schrank an. Oben: Theos Englisch-Schularbeit. Darunter: Rechtschreibung, Grammatik, Inhalt. Theo sieht nur das Rot und legt es über alles drüber. Dabei stehen vierzehn von sechzehn Strichen in einer Schublade: Rechtschreibung.",
+  "rehook1": "Und genau da liegt das Problem.",
+  "block2": "Wer überall Rot sieht, übt überall ein bisschen und nirgends richtig. Theo lernt am Abend die ganze Grammatik noch einmal, obwohl dort kaum ein Strich war. Und die Rechtschreibung, wo fast alle Striche stehen, bleibt liegen.",
+  "rehook2": "Ganz kurz noch das, dann kommt das Beste.",
+  "block3": "Ganz unten auf der letzten Seite hat Frau Lang geschrieben: „Inhalt: tolle Ideen! Rechtschreibung üben.“ Theo macht eine Liste nur mit seinen falsch geschriebenen Wörtern, jeden Tag fünf. Bei der nächsten Schularbeit liest Frau Lang die Noten wieder laut vor. Aber Theo zählt zuerst die Striche in der Rechtschreibung. Es sind nur noch sechs.",
+  "closing": "Wo stehen bei deinem Kind die meisten roten Striche?",
+  "cta": "Schreib mir das Fach und die Schublade in die Kommentare."
+ },
+ "question": [
+  "Wo stehen bei deinem Kind",
+  "die meisten roten Striche?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Fach und Schublade",
+   "mit den meisten Strichen"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_t",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#E8A33D",
+     "pants": "#3F4E6E",
+     "id": "theo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Sie sagt die",
+       "mood": "sad"
+      },
+      {
+       "at": "Den Satz ganz",
+       "mood": "neutral"
+      },
+      {
+       "at": "Theo sieht nur",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei stehen",
+       "mood": "wow"
+      },
+      {
+       "at": "Theo lernt am",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und die Rechtschreibung",
+       "mood": "worried"
+      },
+      {
+       "at": "Ganz unten auf",
+       "mood": "wow"
+      },
+      {
+       "at": "Theo macht eine",
+       "mood": "smile"
+      },
+      {
+       "at": "Es sind nur",
+       "mood": "happy"
+      }
+     ],
+     "hop": "Es sind nur"
+    },
+    {
+     "role": "teacher",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#B5546E",
+     "pants": "#5B5F7A",
+     "id": "lang0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "rot ist in",
+     "talk": [
+      [
+       "liest bei der",
+       "end:laut vor"
+      ]
+     ]
+    },
+    {
+     "id": "heft_r",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 150,
+     "h": 48,
+     "text": [
+      "*rot, rot, rot*"
+     ],
+     "size": 15,
+     "z": 3.6,
+     "in": "always",
+     "out": "Theo lernt am"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "rot ist in",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "rot ist in",
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "theo0",
+     "text": "Sie sagt die *Noten* *laut*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "always",
+     "out": "liest bei der"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "lang0",
+     "text": "Max: *Einser*. Lea: *Dreier*. Theo …",
+     "x": 640,
+     "y": 880,
+     "maxW": 320,
+     "size": 32,
+     "in": "liest bei der",
+     "out": "Sie sagt die"
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "theo0",
+     "text": "Und überall *rote* *Striche*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 38,
+     "in": "Sie sagt die",
+     "out": "Den Satz ganz"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Theo, zwölf, *2. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Theo ist zwölf",
+     "out": "liest bei der"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Rückgabe: *jede Note laut*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "liest bei der",
+     "out": "Den Satz ganz"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "ganz unten: *ein Satz, ungelesen*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Den Satz ganz",
+     "out": "rot ist in"
+    }
+   ]
+  },
+  {
+   "at": "rot ist in",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "rs",
+       "gr",
+       "inh"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Theos Englisch-Schularbeit",
+       "color": "idea",
+       "size": 36,
+       "in": "Oben Theos"
+      },
+      "rs": {
+       "label": "Rechtschreibung",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter Rechtschreibung",
+       "states": [
+        {
+         "at": "legt es über",
+         "state": "red"
+        },
+        {
+         "at": "Dabei stehen",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Es sind nur",
+         "state": "gold"
+        }
+       ],
+       "sub": "14 Striche"
+      },
+      "gr": {
+       "label": "Grammatik",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter Rechtschreibung+0.7",
+       "states": [
+        {
+         "at": "legt es über+0.2",
+         "state": "red"
+        },
+        {
+         "at": "Dabei stehen",
+         "state": "normal"
+        },
+        {
+         "at": "die ganze Grammatik",
+         "state": "glow"
+        },
+        {
+         "at": "Ganz kurz noch",
+         "state": "normal"
+        }
+       ],
+       "sub": "2 Striche"
+      },
+      "inh": {
+       "label": "Inhalt",
+       "color": "baby",
+       "size": 30,
+       "in": "Darunter Rechtschreibung+1.4",
+       "states": [
+        {
+         "at": "legt es über+0.4",
+         "state": "red"
+        },
+        {
+         "at": "Dabei stehen",
+         "state": "normal"
+        },
+        {
+         "at": "Inhalt tolle Ideen",
+         "state": "gold"
+        }
+       ],
+       "sub": "0 Striche"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "„überall rot“: *fast nur eine Schublade*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "rot ist in",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Theo sieht nur"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Theo legt das Rot *über alles*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Theo sieht nur",
+     "out": "Dabei stehen"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "14 von 16: *Rechtschreibung*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Dabei stehen",
+     "out": "Und genau da"
+    }
+   ]
+  },
+  {
+   "at": "Und genau da",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Und genau da *liegt das Problem*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und genau da",
+     "out": "Wer überall Rot"
+    }
+   ]
+  },
+  {
+   "at": "Wer überall Rot",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "p16",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 870,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Theo lernt am",
+     "out": "Bei der nächsten"
+    },
+    {
+     "id": "buch_g",
+     "type": "prop",
+     "kind": "book",
+     "x": 320,
+     "y": 1340,
+     "w": 130,
+     "h": 50,
+     "text": [
+      "Grammatik"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "in": "Theo lernt am",
+     "out": "Ganz unten auf"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "überall ein bisschen, *nirgends richtig*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Wer überall Rot",
+     "out": "Theo lernt am"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "abends: *die ganze Grammatik*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Theo lernt am",
+     "out": "Und die Rechtschreibung"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Rechtschreibung: *bleibt liegen*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und die Rechtschreibung",
+     "out": "Ganz kurz noch"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "Ganz kurz noch das, *dann kommt das Beste*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Ganz kurz noch",
+     "out": "Ganz unten auf"
+    }
+   ]
+  },
+  {
+   "at": "Ganz unten auf",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "card22",
+     "type": "card",
+     "x": 600,
+     "y": 1150,
+     "lines": [
+      "Inhalt: *tolle Ideen!*",
+      "Rechtschreibung üben."
+     ],
+     "size": 32,
+     "in": "Ganz unten auf",
+     "out": "Theo macht eine"
+    },
+    {
+     "id": "card23",
+     "type": "card",
+     "x": 600,
+     "y": 1150,
+     "lines": [
+      "meine Wörter:",
+      "*jeden Tag fünf*"
+     ],
+     "size": 32,
+     "in": "Theo macht eine",
+     "out": "Bei der nächsten"
+    },
+    {
+     "role": "teacher",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#B5546E",
+     "pants": "#5B5F7A",
+     "id": "lang1",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Bei der nächsten",
+     "out": "end"
+    },
+    {
+     "id": "i24",
+     "type": "icon",
+     "kind": "check",
+     "x": 560,
+     "y": 1160,
+     "size": 70,
+     "in": "Es sind nur",
+     "out": "end",
+     "color": "#6FBF73"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "ganz unten: *„Inhalt: tolle Ideen!“*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Ganz unten auf",
+     "out": "Theo macht eine"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "Liste: *nur die falschen Wörter*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Theo macht eine",
+     "out": "Bei der nächsten"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "nächste Schularbeit: *wieder laut*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Bei der nächsten",
+     "out": "Es sind nur"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "Rechtschreibung: *nur noch sechs Striche*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Es sind nur",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Sie sagt die",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "rot ist in",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Dabei stehen",
+   "x": 233,
+   "y": 701
+  },
+  {
+   "at": "Und genau da",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "die ganze Grammatik",
+   "x": 540,
+   "y": 701
+  },
+  {
+   "at": "Ganz kurz noch",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Inhalt tolle Ideen",
+   "x": 847,
+   "y": 701
+  },
+  {
+   "at": "Es sind nur",
+   "x": 233,
+   "y": 701
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "slug": "bitte-sei-keine-schlechte-note",
+ "title": "Bitte sei keine schlechte Note.",
+ "cta": "folgen",
+ "hero": "theo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Bitte sei keine schlechte Note.“",
+   "card": [
+    "Schularbeit-Rückgabe.",
+    "*Gleich ist Theo dran.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Theo ist zwölf, und Frau Lang teilt die Englisch-Schularbeit aus. „Bitte sei keine schlechte Note“, denkt er, als sie bei seiner Reihe ankommt. Dabei steht die Note schon seit Montag fest.",
+  "block1": "Theo betet zu einer Schublade, die längst zu ist, und übersieht die, die noch offen ist. Schau dir das als Schrank an. Oben: die Schularbeit kommt zurück. Darunter links: die Note. Die steht schon fest. In der Mitte: der Moment, in dem er sie sieht. Der dauert zwei Sekunden. Rechts: was er danach damit macht. Diese Schublade ist noch ganz offen.",
+  "rehook1": "Warte – es wird noch schlimmer.",
+  "block2": "Theo bekommt einen Vierer. Er klappt das Heft sofort zu und schiebt es unter die Bank. Die roten Striche schaut er gar nicht an. Die ganze Angst ist in die linke Schublade geflossen, und die rechte bleibt leer.",
+  "rehook2": "So. Jetzt der wichtige Teil.",
+  "block3": "Am Nachmittag macht Theo das Heft wieder auf und schaut nur, wo die Striche stehen. Fast alle sind bei den unregelmäßigen Verben. Das ist keine Note mehr, das ist eine Schublade, die man üben kann. Bei der nächsten Rückgabe denkt Theo nicht mehr „Bitte sei keine schlechte Note“, sondern: „Wo sind die Striche?“",
+  "closing": "Zu welcher Schublade betet dein Kind vor der Rückgabe?",
+  "cta": "Folg mir, wenn dein Kind vor jeder Rückgabe auch so ein Stoßgebet kennt."
+ },
+ "question": [
+  "Zu welcher Schublade betet",
+  "dein Kind vor der Rückgabe?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn dein Kind vor jeder",
+   "Rückgabe ein Stoßgebet kennt"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_t",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#E8A33D",
+     "pants": "#3F4E6E",
+     "id": "theo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Bitte sei keine",
+       "mood": "scared"
+      },
+      {
+       "at": "Dabei steht die",
+       "mood": "neutral"
+      },
+      {
+       "at": "Theo betet zu",
+       "mood": "worried"
+      },
+      {
+       "at": "Theo bekommt einen",
+       "mood": "sad"
+      },
+      {
+       "at": "Am Nachmittag macht",
+       "mood": "neutral"
+      },
+      {
+       "at": "Fast alle sind",
+       "mood": "open"
+      },
+      {
+       "at": "die man üben",
+       "mood": "smile"
+      },
+      {
+       "at": "sondern Wo sind",
+       "mood": "happy"
+      }
+     ],
+     "hop": "sondern Wo sind"
+    },
+    {
+     "role": "teacher",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#B5546E",
+     "pants": "#5B5F7A",
+     "id": "lang0",
+     "type": "figure",
+     "x": 980,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "Theo betet zu",
+     "moves": [
+      {
+       "at": "als sie bei",
+       "x": 820,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Theo betet zu",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Theo betet zu",
+     "beat": true,
+     "bpm": 150,
+     "z": 3.8
+    },
+    {
+     "id": "b4",
+     "type": "thought",
+     "from": "theo0",
+     "text": "Bitte sei keine *schlechte* *Note* …",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "always",
+     "out": "Dabei steht die"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Theo, zwölf, *2. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Theo ist zwölf",
+     "out": "und Frau Lang"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Rückgabe: *die Englisch-Schularbeit*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "und Frau Lang",
+     "out": "Dabei steht die"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "die Note: *steht seit Montag fest*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei steht die",
+     "out": "Theo betet zu"
+    }
+   ]
+  },
+  {
+   "at": "Theo betet zu",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "note",
+       "moment",
+       "danach"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "die Schularbeit kommt zurück",
+       "color": "idea",
+       "size": 36,
+       "in": "Oben die Schularbeit"
+      },
+      "note": {
+       "label": "die Note",
+       "color": "baby",
+       "size": 32,
+       "in": "Darunter links die",
+       "states": [
+        {
+         "at": "Die steht schon",
+         "state": "dim"
+        },
+        {
+         "at": "Die ganze Angst",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Am Nachmittag macht",
+         "state": "dim"
+        }
+       ],
+       "sub": "steht schon fest"
+      },
+      "moment": {
+       "label": "der Moment",
+       "color": "kids",
+       "size": 32,
+       "in": "In der Mitte",
+       "sub": "zwei Sekunden"
+      },
+      "danach": {
+       "label": "was er danach macht",
+       "color": "fresh",
+       "size": 28,
+       "in": "Rechts was er",
+       "states": [
+        {
+         "at": "Diese Schublade ist",
+         "state": "glow"
+        },
+        {
+         "at": "die rechte bleibt",
+         "state": "empty"
+        },
+        {
+         "at": "Am Nachmittag macht",
+         "state": "normal"
+        },
+        {
+         "at": "die man üben",
+         "state": "gold"
+        }
+       ],
+       "sub": "noch offen",
+       "emptyLabel": " "
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "betet zu einer Schublade, *die längst zu ist*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Theo betet zu",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter links die"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "links: *die Note – steht fest*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Darunter links die",
+     "out": "In der Mitte"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Mitte: *zwei Sekunden*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "In der Mitte",
+     "out": "Diese Schublade ist"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "rechts: *noch ganz offen*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Diese Schublade ist",
+     "out": "Warte es wird"
+    }
+   ]
+  },
+  {
+   "at": "Warte es wird",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Warte – *es wird noch schlimmer.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Warte es wird",
+     "out": "Theo bekommt einen"
+    }
+   ]
+  },
+  {
+   "at": "Theo bekommt einen",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "heft4",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 130,
+     "h": 46,
+     "text": [
+      "*4*"
+     ],
+     "size": 26,
+     "z": 3.6,
+     "in": "Theo bekommt einen",
+     "out": "Er klappt das+0.6"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "ein *Vierer*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Theo bekommt einen",
+     "out": "Er klappt das"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Heft zu, *unter die Bank*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Er klappt das",
+     "out": "Die roten Striche"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "die roten Striche: *nicht angeschaut*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Die roten Striche",
+     "out": "Die ganze Angst"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "die ganze Angst: *links*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Die ganze Angst",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "So. *Jetzt der wichtige Teil.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "So Jetzt der",
+     "out": "Am Nachmittag macht"
+    }
+   ]
+  },
+  {
+   "at": "Am Nachmittag macht",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p20",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "in": "Am Nachmittag macht",
+     "out": "end"
+    },
+    {
+     "id": "heft_h",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 150,
+     "h": 48,
+     "text": [
+      "*Striche?*"
+     ],
+     "size": 18,
+     "z": 3.6,
+     "in": "Am Nachmittag macht",
+     "out": "end"
+    },
+    {
+     "id": "verben",
+     "type": "node",
+     "x": 770,
+     "y": 860,
+     "w": 380,
+     "h": 64,
+     "label": "unregelmäßige Verben",
+     "size": 30,
+     "color": "idea",
+     "in": "Fast alle sind",
+     "out": "end"
+    },
+    {
+     "id": "lk_v",
+     "type": "link",
+     "from": "danach",
+     "to": "verben",
+     "style": "gold",
+     "in": "Fast alle sind",
+     "out": "end"
+    },
+    {
+     "id": "b22",
+     "type": "thought",
+     "from": "theo0",
+     "text": "Wo sind die *Striche*?",
+     "x": 430,
+     "y": 1050,
+     "maxW": 260,
+     "size": 38,
+     "in": "sondern Wo sind",
+     "out": "end"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "nachmittags: *nur die Striche anschauen*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Am Nachmittag macht",
+     "out": "Fast alle sind"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "fast alle: *unregelmäßige Verben*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Fast alle sind",
+     "out": "Das ist keine"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "keine Note mehr: *eine Schublade zum Üben*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Das ist keine",
+     "out": "sondern Wo sind"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Bitte sei keine",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Theo betet zu",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "In der Mitte",
+   "x": 540,
+   "y": 701
+  },
+  {
+   "at": "Warte es wird",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Theo bekommt einen",
+   "x": 320,
+   "y": 1350
+  },
+  {
+   "at": "So Jetzt der",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Fast alle sind",
+   "x": 770,
+   "y": 860
+  },
+  {
+   "at": "sondern Wo sind",
+   "x": 430,
+   "y": 1050
+  }
+ ]
+}

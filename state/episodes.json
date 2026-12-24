@@ -4,6 +4,75 @@
   {
    "datum": "2026-12-24",
    "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 181",
+   "reihe": "Angst, die Note zurückzubekommen",
+   "angst": "Angst, die Note zurückzubekommen",
+   "zeile": 181,
+   "kind": "Theo, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-bitte-sei-keine-schlechte-note",
+   "slug": "bitte-sei-keine-schlechte-note",
+   "titel": "Bitte sei keine schlechte Note.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Bitte sei keine schlechte Note.",
+   "thema": "Theo betet zu einer Schublade, die längst zu ist, und übersieht die, die noch offen ist. Schrank: oben „die Schularbeit kommt zurück“, darunter „die Note – steht schon fest“ (blass), „der Moment – zwei Sekunden“, „was er danach macht – noch offen“ (leuchtet). Bei der Rückgabe: ein Vierer, Heft zu, unter die Bank; die ganze Angst fließt in die linke Schublade (schwer, rot), die rechte bleibt leer. Kleiner Schritt: am Nachmittag nur schauen, wo die Striche stehen – fast alle bei den unregelmäßigen Verben (Knoten, golden). Aus „Bitte sei keine schlechte Note“ wird „Wo sind die Striche?“.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind vor jeder Rückgabe auch so ein Stoßgebet kennt.",
+   "hooks": {
+    "a": "„Bitte sei keine schlechte Note.“"
+   },
+   "stimme": {
+    "flow_id": "pFJmEDg3twxOrevUmAcv",
+    "hook_a": {
+     "session_id": "PxosW1EbrrA4rerNs93x",
+     "generation_id": "GVRbElb3ROCowArYEzDv"
+    },
+    "main": {
+     "session_id": "7EsCO8y1Gfvr9GXAFfaa",
+     "generation_id": "W9eOQPH2HBibwG36QRit"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („noch 20 weitere“), mit dem restlichen Guthaben: Videos 1–4 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 82.07
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-01 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/7xcbQmmdyw.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1k0p0100o6od06ulxf1ayu",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1k0p0k00o7od06076n9q6l",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1k0p1100o8od06a3ilymyt",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1k0p1s00o9od06offk2u6p",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 104",
    "reihe": "Angst vor schlechteren Noten an der neuen Schule",
    "angst": "Angst vor schlechteren Noten an der neuen Schule",

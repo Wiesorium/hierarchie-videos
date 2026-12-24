@@ -1,0 +1,695 @@
+{
+ "slug": "max-hat-schon-wieder-einen-einser",
+ "title": "Max hat schon wieder einen Einser.",
+ "cta": "teaser",
+ "hero": "theo0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max hat schon wieder einen Einser.“",
+   "card": [
+    "Max: Einser.",
+    "*Theo: noch nicht aufgemacht.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Theo ist zwölf, und bei der Rückgabe der Englisch-Schularbeit dreht sich Max zu ihm um und hält sein Heft hoch. „Max hat schon wieder einen Einser“, denkt Theo. Sein eigenes Heft hat er noch gar nicht aufgemacht.",
+  "block1": "Theo misst seine Note an einem Schrank, der gar nicht ihm gehört. Schau dir das als zwei Schränke an. Links Max: lauter Einser, seit der ersten Klasse. Rechts Theo: letzte Schularbeit ein Fünfer, diesmal hat er jeden Tag Vokabeln geübt. Bevor Theo sein Heft aufmacht, schaut er schon in den linken Schrank.",
+  "rehook1": "Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "Theo macht sein Heft auf: ein Vierer. Neben Max’ Einser sieht das aus wie nichts. Neben seinem letzten Fünfer ist es eine ganze Note besser. Dieselbe Zahl, zwei völlig verschiedene Geschichten, je nachdem, in welchen Schrank er sie legt.",
+  "rehook2": "Ich nenne das die Gestern-Regel.",
+  "block3": "Die Gestern-Regel heißt: Eine Note vergleicht man zuerst mit der eigenen letzten. Theo schreibt in sein Heft: Fünfer, dann Vierer, und daneben „jeden Tag Vokabeln“. Max darf trotzdem seinen Einser haben. Aber Max’ Schrank ist nicht mehr der Maßstab für Theos Vierer.",
+  "closing": "In welchen Schrank legt dein Kind seine Noten?",
+  "cta": "Im nächsten Teil: warum Theo sein Heft vor den anderen versteckt. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "In welchen Schrank legt",
+  "dein Kind seine Noten?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Warum Theo sein Heft",
+   "vor den anderen versteckt"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_t",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 800,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "Theo misst seine"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#E8A33D",
+     "pants": "#3F4E6E",
+     "id": "theo0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Max hat schon",
+       "mood": "sad"
+      },
+      {
+       "at": "Sein eigenes Heft",
+       "mood": "worried"
+      },
+      {
+       "at": "Theo macht sein",
+       "mood": "neutral"
+      },
+      {
+       "at": "Neben Max",
+       "mood": "sad"
+      },
+      {
+       "at": "Neben seinem letzten",
+       "mood": "wow"
+      },
+      {
+       "at": "Theo schreibt in",
+       "mood": "smile"
+      },
+      {
+       "at": "nicht mehr der",
+       "mood": "happy"
+      }
+     ],
+     "hop": "nicht mehr der"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 800,
+     "look": "left",
+     "mood": "grin",
+     "in": "always",
+     "out": "Theo misst seine",
+     "gestures": [
+      {
+       "at": "hält sein Heft",
+       "kind": "raise",
+       "dur": 2.0
+      }
+     ]
+    },
+    {
+     "id": "heft_t",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 130,
+     "h": 46,
+     "text": [
+      "Englisch"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "in": "always",
+     "out": "Theo macht sein"
+    },
+    {
+     "id": "heft_m",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 700,
+     "y": 1170,
+     "w": 120,
+     "h": 60,
+     "text": [
+      "*1*"
+     ],
+     "size": 34,
+     "z": 5,
+     "in": "hält sein Heft",
+     "out": "Theo misst seine"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Theo misst seine",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i6",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Theo misst seine",
+     "beat": true,
+     "bpm": 132,
+     "z": 3.8
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "theo0",
+     "text": "Schon wieder ein *Einser* …",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "always",
+     "out": "Sein eigenes Heft"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Theo, zwölf, *2. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Theo ist zwölf",
+     "out": "dreht sich Max"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Max: *Heft hoch*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "dreht sich Max",
+     "out": "Sein eigenes Heft"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "sein eigenes Heft: *noch zu*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Sein eigenes Heft",
+     "out": "Theo misst seine"
+    }
+   ]
+  },
+  {
+   "at": "Theo misst seine",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "cmax",
+     "type": "cabinet",
+     "x": 285,
+     "y": 470,
+     "w": 470,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "mo"
+      ],
+      [
+       "m1",
+       "m2",
+       "m3"
+      ]
+     ],
+     "drawers": {
+      "mo": {
+       "label": "Max",
+       "color": "baby",
+       "size": 36,
+       "states": [
+        {
+         "at": "schaut er schon",
+         "state": "glow"
+        },
+        {
+         "at": "nicht mehr der",
+         "state": "dim"
+        }
+       ]
+      },
+      "m1": {
+       "label": "1",
+       "color": "baby",
+       "size": 34,
+       "in": "lauter Einser seit",
+       "states": [
+        {
+         "at": "nicht mehr der",
+         "state": "dim"
+        }
+       ],
+       "sub": "Einser"
+      },
+      "m2": {
+       "label": "1",
+       "color": "baby",
+       "size": 34,
+       "in": "lauter Einser seit+0.25",
+       "states": [
+        {
+         "at": "nicht mehr der",
+         "state": "dim"
+        }
+       ],
+       "sub": "Einser"
+      },
+      "m3": {
+       "label": "1",
+       "color": "baby",
+       "size": 34,
+       "in": "lauter Einser seit+0.5",
+       "states": [
+        {
+         "at": "nicht mehr der",
+         "state": "dim"
+        }
+       ],
+       "sub": "Einser"
+      }
+     },
+     "in": "Links Max",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ctheo",
+     "type": "cabinet",
+     "x": 795,
+     "y": 470,
+     "w": 470,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "to"
+      ],
+      [
+       "tl",
+       "tv"
+      ]
+     ],
+     "drawers": {
+      "to": {
+       "label": "Theo",
+       "color": "fresh",
+       "size": 36
+      },
+      "tl": {
+       "label": "letzte",
+       "color": "kids",
+       "size": 30,
+       "in": "letzte Schularbeit ein",
+       "states": [
+        {
+         "at": "Neben seinem letzten",
+         "state": "glow"
+        },
+        {
+         "at": "Theo schreibt in",
+         "state": "gold"
+        }
+       ],
+       "sub": "Fünfer"
+      },
+      "tv": {
+       "label": "diesmal",
+       "color": "fresh",
+       "size": 30,
+       "in": "diesmal hat er",
+       "states": [
+        {
+         "at": "jeden Tag Vokabeln",
+         "state": "gold"
+        }
+       ],
+       "sub": "jeden Tag Vokabeln"
+      }
+     },
+     "in": "Rechts Theo",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lk_look",
+     "type": "link",
+     "from": "to",
+     "to": "mo",
+     "style": "red",
+     "in": "schaut er schon",
+     "out": "Klingt logisch oder"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "sein Maßstab: *ein fremder Schrank*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Theo misst seine",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Schau dir das als *zwei Schränke* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Links Max"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "links: *Max*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Links Max",
+     "out": "Rechts Theo"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "rechts: *Theo*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Rechts Theo",
+     "out": "schaut er schon"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "zuerst: *der linke Schrank*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "schaut er schon",
+     "out": "Klingt logisch oder"
+    }
+   ]
+  },
+  {
+   "at": "Klingt logisch oder",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Klingt logisch, oder? *Ist es aber nicht.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Klingt logisch oder",
+     "out": "Theo macht sein"
+    }
+   ]
+  },
+  {
+   "at": "Theo macht sein",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "vier",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 180,
+     "h": 64,
+     "label": "Vierer",
+     "size": 34,
+     "color": "idea",
+     "in": "Theo macht sein",
+     "out": "end",
+     "states": [
+      {
+       "at": "Theo schreibt in",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "heft_4",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 130,
+     "h": 46,
+     "text": [
+      "*4*"
+     ],
+     "size": 26,
+     "z": 3.6,
+     "in": "Theo macht sein",
+     "out": "end"
+    },
+    {
+     "id": "lk_m",
+     "type": "link",
+     "from": "vier",
+     "to": "m2",
+     "style": "red",
+     "in": "Neben Max",
+     "out": "Neben seinem letzten"
+    },
+    {
+     "id": "lk_t",
+     "type": "link",
+     "from": "vier",
+     "to": "tl",
+     "style": "gold",
+     "in": "Neben seinem letzten",
+     "out": "end"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "sein Heft: *ein Vierer*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Theo macht sein",
+     "out": "Neben Max"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "neben Max: *wie nichts*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Neben Max",
+     "out": "Neben seinem letzten"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "neben dem Fünfer: *eine ganze Note besser*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Neben seinem letzten",
+     "out": "Dieselbe Zahl zwei"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "dieselbe Zahl, *zwei Geschichten*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Dieselbe Zahl zwei",
+     "out": "Ich nenne das"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st22",
+     "type": "stamp",
+     "text": "Gestern-Regel",
+     "x": 540,
+     "y": 1000,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Ich nenne das+0.9",
+     "out": "heißt Eine Note"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Ich nenne das:",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Ich nenne das",
+     "out": "heißt Eine Note"
+    }
+   ]
+  },
+  {
+   "at": "heißt Eine Note",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "card24",
+     "type": "card",
+     "x": 600,
+     "y": 1160,
+     "lines": [
+      "Fünfer → *Vierer*",
+      "jeden Tag Vokabeln"
+     ],
+     "size": 30,
+     "in": "Theo schreibt in",
+     "out": "end"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "zuerst: *mit der eigenen letzten*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "heißt Eine Note",
+     "out": "Theo schreibt in"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "Fünfer, Vierer, *jeden Tag Vokabeln*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Theo schreibt in",
+     "out": "Max darf trotzdem"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Max: *darf seinen Einser haben*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Max darf trotzdem",
+     "out": "nicht mehr der"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "Max’ Schrank: *kein Maßstab mehr*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "nicht mehr der",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Max hat schon",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Theo misst seine",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "schaut er schon",
+   "x": 285,
+   "y": 575
+  },
+  {
+   "at": "Klingt logisch oder",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Neben seinem letzten",
+   "x": 670,
+   "y": 701
+  },
+  {
+   "at": "Ich nenne das+0.9",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Theo schreibt in",
+   "x": 600,
+   "y": 1160
+  },
+  {
+   "at": "nicht mehr der",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}
