@@ -1,0 +1,593 @@
+{
+ "slug": "die-anderen-brauchen-keine-nachhilfe",
+ "title": "Die anderen brauchen sicher keine Nachhilfe.",
+ "cta": "teaser",
+ "hero": "karla0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die anderen brauchen sicher keine Nachhilfe.“",
+   "card": [
+    "Mittwoch, Nachhilfe.",
+    "*Nur Karla?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Karla ist zwölf und geht jeden Mittwoch zur Mathe-Nachhilfe. „Die anderen brauchen sicher keine Nachhilfe“, denkt sie, als Max nach der Schule zum Fußball läuft. Dabei sitzt Max jeden Montag mit seiner großen Schwester über der Mathehausübung.",
+  "block1": "Karlas Hilfe hat ein Schild, die Hilfe der anderen nicht. Schau dir das als Schrank an. Oben: Hilfe in Mathe. Darunter: Nachhilfe, das ist Karla. Die große Schwester, das ist Max. Papa am Küchentisch, das ist Ella. Erklärvideos am Abend, das ist Ben. Nur Karlas Schublade hat ein Namensschild.",
+  "rehook1": "Und dann ist Folgendes passiert:",
+  "block2": "In der Pause stöhnt Max: „Meine Schwester hat mich gestern eine Stunde lang Brüche üben lassen.“ Ella lacht: „Bei mir war’s Papa, mit Schokolade als Belohnung.“ Karla sagt nichts. Aber sie zählt mit.",
+  "rehook2": "Weißt du, wie ich das nenne? Unsichtbare Nachhilfe.",
+  "block3": "Unsichtbare Nachhilfe hat fast jeder, sie heißt nur nicht so. Karla hat eben eine mit Namen und fixem Termin. Am nächsten Mittwoch sagt sie zu Max: „Ich geh jetzt zu Lena, Mathe.“ Max nickt nur: „Cool. Meine Schwester hat diese Woche keine Zeit.“",
+  "closing": "Welche unsichtbare Nachhilfe haben die anderen in der Klasse deines Kindes?",
+  "cta": "Im nächsten Teil: warum Karla hofft, dass keiner von ihrer Nachhilfe erfährt. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Welche unsichtbare Nachhilfe haben",
+  "die anderen in der Klasse?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Warum Karla ihre",
+   "Nachhilfe geheim hält"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9C6BB5",
+     "pants": "#3F4E6E",
+     "id": "karla0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Die anderen brauchen",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei sitzt Max",
+       "mood": "wow"
+      },
+      {
+       "at": "Nur Karlas Schublade",
+       "mood": "worried"
+      },
+      {
+       "at": "Meine Schwester hat",
+       "mood": "wow"
+      },
+      {
+       "at": "Aber sie zählt",
+       "mood": "smile"
+      },
+      {
+       "at": "Ich geh jetzt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Max nickt nur",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Ich geh jetzt",
+       "end:Lena Mathe"
+      ]
+     ],
+     "hop": "Max nickt nur"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 780,
+     "look": "right",
+     "mood": "smile",
+     "in": "always",
+     "out": "Karlas Hilfe hat",
+     "moves": [
+      {
+       "at": "zum Fußball läuft",
+       "x": 1010,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "ball",
+     "x": 880,
+     "y": 1430,
+     "w": 70,
+     "h": 70,
+     "in": "always",
+     "out": "Karlas Hilfe hat"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Karlas Hilfe hat",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Karlas Hilfe hat",
+     "beat": true,
+     "bpm": 126,
+     "z": 3.8
+    },
+    {
+     "id": "b4",
+     "type": "thought",
+     "from": "karla0",
+     "text": "Die anderen brauchen *keine* *Nachhilfe*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 290,
+     "size": 36,
+     "in": "always",
+     "out": "Dabei sitzt Max"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Karla, zwölf, *2. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Karla ist zwölf",
+     "out": "jeden Mittwoch zur"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "jeden Mittwoch: *Nachhilfe*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "jeden Mittwoch zur",
+     "out": "Dabei sitzt Max"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Max: *jeden Montag mit seiner Schwester*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei sitzt Max",
+     "out": "Karlas Hilfe hat"
+    }
+   ]
+  },
+  {
+   "at": "Karlas Hilfe hat",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "nh",
+       "sw",
+       "pa",
+       "vid"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Hilfe in Mathe",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben Hilfe in"
+      },
+      "nh": {
+       "label": "Nachhilfe",
+       "color": "kids",
+       "size": 28,
+       "in": "Darunter Nachhilfe das",
+       "states": [
+        {
+         "at": "Nur Karlas Schublade",
+         "state": "heavy"
+        },
+        {
+         "at": "Unsichtbare Nachhilfe hat",
+         "state": "normal"
+        }
+       ],
+       "sub": "Karla"
+      },
+      "sw": {
+       "label": "große Schwester",
+       "color": "baby",
+       "size": 26,
+       "in": "Die große Schwester",
+       "states": [
+        {
+         "at": "Meine Schwester hat",
+         "state": "glow"
+        },
+        {
+         "at": "Unsichtbare Nachhilfe hat",
+         "state": "gold"
+        }
+       ],
+       "sub": "Max"
+      },
+      "pa": {
+       "label": "Papa am Tisch",
+       "color": "baby",
+       "size": 26,
+       "in": "Papa am Küchentisch",
+       "states": [
+        {
+         "at": "Bei mir wars",
+         "state": "glow"
+        },
+        {
+         "at": "Unsichtbare Nachhilfe hat+0.2",
+         "state": "gold"
+        }
+       ],
+       "sub": "Ella"
+      },
+      "vid": {
+       "label": "Erklärvideos",
+       "color": "baby",
+       "size": 26,
+       "in": "Erklärvideos am Abend",
+       "states": [
+        {
+         "at": "Unsichtbare Nachhilfe hat+0.4",
+         "state": "gold"
+        }
+       ],
+       "sub": "Ben"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "schild",
+     "type": "node",
+     "x": 300,
+     "y": 860,
+     "w": 400,
+     "h": 64,
+     "label": "Namensschild: Nachhilfe",
+     "size": 28,
+     "color": "rose",
+     "in": "Nur Karlas Schublade",
+     "out": "Weißt du wie"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Karlas Hilfe: *mit Schild*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Karlas Hilfe hat",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Nur Karlas Schublade"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "nur Karlas Schublade: *mit Namen*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Nur Karlas Schublade",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes passiert*:",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "Bm",
+   "elements": [
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#5E6A8A",
+     "id": "max1",
+     "type": "figure",
+     "x": 760,
+     "look": "left",
+     "mood": "neutral",
+     "in": "In der Pause",
+     "out": "Unsichtbare Nachhilfe hat",
+     "talk": [
+      [
+       "Meine Schwester hat",
+       "end:üben lassen"
+      ]
+     ]
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#E59AA0",
+     "pants": "#6B6F8A",
+     "id": "ella0",
+     "type": "figure",
+     "x": 960,
+     "look": "left",
+     "mood": "laugh",
+     "in": "In der Pause",
+     "out": "Unsichtbare Nachhilfe hat",
+     "talk": [
+      [
+       "Bei mir wars",
+       "end:als Belohnung"
+      ]
+     ]
+    },
+    {
+     "id": "b12",
+     "type": "bubble",
+     "from": "max1",
+     "text": "Meine Schwester hat mich gestern eine Stunde lang *Brüche* üben lassen.",
+     "x": 600,
+     "y": 1030,
+     "maxW": 300,
+     "size": 30,
+     "in": "Meine Schwester hat",
+     "out": "Ella lacht"
+    },
+    {
+     "id": "b13",
+     "type": "bubble",
+     "from": "ella0",
+     "text": "Bei mir war’s *Papa*, mit Schokolade als Belohnung.",
+     "x": 790,
+     "y": 1030,
+     "maxW": 280,
+     "size": 30,
+     "in": "Bei mir wars",
+     "out": "Karla sagt nichts"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Karla *zählt mit*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Aber sie zählt",
+     "out": "Weißt du wie"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st15",
+     "type": "stamp",
+     "text": "unsichtbare Nachhilfe",
+     "x": 540,
+     "y": 870,
+     "rot": -0.06,
+     "size": 50,
+     "in": "Unsichtbare Nachhilfe",
+     "out": "Unsichtbare Nachhilfe hat"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Weißt du, *wie ich das nenne*?",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Weißt du wie",
+     "out": "Unsichtbare Nachhilfe hat"
+    }
+   ]
+  },
+  {
+   "at": "Unsichtbare Nachhilfe hat",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#5E6A8A",
+     "id": "max2",
+     "type": "figure",
+     "x": 800,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am nächsten Mittwoch",
+     "out": "end",
+     "talk": [
+      [
+       "Max nickt nur",
+       "end:keine Zeit"
+      ]
+     ]
+    },
+    {
+     "id": "b17",
+     "type": "bubble",
+     "from": "karla0",
+     "text": "Ich geh jetzt zu Lena, *Mathe*.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 260,
+     "size": 34,
+     "in": "Ich geh jetzt",
+     "out": "Max nickt nur"
+    },
+    {
+     "id": "b18",
+     "type": "bubble",
+     "from": "max2",
+     "text": "*Cool.* Meine Schwester hat diese Woche keine Zeit.",
+     "x": 610,
+     "y": 1030,
+     "maxW": 280,
+     "size": 30,
+     "in": "Max nickt nur",
+     "out": "end"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "*fast jeder* hat Hilfe",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Unsichtbare Nachhilfe hat",
+     "out": "Karla hat eben"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Karlas Hilfe: *mit Namen und Termin*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Karla hat eben",
+     "out": "Ich geh jetzt"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Die anderen brauchen",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Karlas Hilfe hat",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Nur Karlas Schublade",
+   "x": 300,
+   "y": 860
+  },
+  {
+   "at": "Und dann ist",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Aber sie zählt",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Unsichtbare Nachhilfe",
+   "x": 540,
+   "y": 870
+  },
+  {
+   "at": "Karla hat eben",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Max nickt nur",
+   "x": 610,
+   "y": 1030
+  }
+ ]
+}
