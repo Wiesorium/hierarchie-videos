@@ -1149,10 +1149,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Am Zeugnistag vergleichen alle – ich versteck meins.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-vergleichen-alle-ich-versteck-meins",
+     "titel": "Am Zeugnistag vergleichen alle – ich versteck meins.",
+     "online": "2027-01-13 12:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

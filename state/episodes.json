@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/vLYRRBlHIohs8kiNRD8h",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-vergleichen-alle-ich-versteck-meins",
+   "slug": "vergleichen-alle-ich-versteck-meins",
+   "titel": "Am Zeugnistag vergleichen alle – ich versteck meins.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Am Zeugnistag vergleichen alle – ich versteck meins.",
+   "thema": "Oskar versteckt den ganzen Schrank wegen einer einzigen Schublade. Schrank: oben „das Zeugnis“, darunter Turnen (Einser), Englisch (Zweier), Werken (Einser), Mathe (Vierer). Oskar zieht die Mathe-Schublade nach oben, und das ganze Zeugnis sieht aus wie ein Vierer (Stempel). Jonas fragt nach Turnen, nicht nach Mathe, und erzählt von seinem eigenen Vierer: Jeder sucht in fremden Zeugnissen nach seinen eigenen Schubladen. Kleiner Schritt: eine Schublade zeigen, nicht den ganzen Schrank – mit einem Satz parat („In Turnen hab ich einen Einser. In Mathe einen Vierer, da arbeite ich dran.“).",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind sein Zeugnis auch lieber versteckt.",
+   "hooks": {
+    "a": "„Vergleichen alle – ich versteck meins.“"
+   },
+   "stimme": {
+    "flow_id": "vLYRRBlHIohs8kiNRD8h",
+    "hook_a": {
+     "session_id": "GefBHnvnEYLHjXw5OUCi",
+     "generation_id": "vk3M3PEehyOFMVRAnHKP"
+    },
+    "main": {
+     "session_id": "O4P5aQ0lpHMGv3HXeBIG",
+     "generation_id": "no0oe7mVNlbMqRAnpsdt"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf vom 24.12.2026 (geplant), Video 3 von 7; Videos 6–7 folgen im Abendlauf. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 85.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-13 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/b8kmQDwD0Z.mp4",
+    "antwort": [
+     {
+      "postId": "cmy11ixyi0n6soh07qye3g588",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy11ixz10n6uoh07ct3mnktf",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy11ixzq0n6woh075rrjajn1",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy11iy0b0n6yoh07nh2qypk3",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 14",
+   "reihe": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "angst": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "zeile": 14,
+   "kind": "Oskar, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/vLYRRBlHIohs8kiNRD8h",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-dass-max-lauter-einser-hat",
    "slug": "dass-max-lauter-einser-hat",
    "titel": "Mamas Freundin erzählt, dass Max lauter Einser hat.",
