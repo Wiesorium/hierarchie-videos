@@ -1,0 +1,781 @@
+{
+ "slug": "ich-hab-angst-vor-dem-blick",
+ "title": "Ich hab Angst vor dem Blick, wenn sie das aufmachen – wütend oder enttäuscht.",
+ "cta": "eltern",
+ "hero": "oskar0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich hab Angst vor dem Blick.“",
+   "card": [
+    "Ein Eintrag.",
+    "*Gleich lesen sie ihn.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Oskar ist elf, und im Mitteilungsheft steht ein Eintrag von Frau Lechner. „Wenn sie das aufmachen: wütend oder enttäuscht“, denkt er, als Mama und Papa das Heft nehmen. Etwas Drittes kann er sich nicht vorstellen.",
+  "block1": "Einen Blick ohne Worte sortiert ein Kind selbst ein, und meistens in die schlimmste Schublade. Schau dir das als Schrank an. Oben: der Blick von Mama und Papa. Darunter hat Oskar nur zwei Schubladen: wütend und enttäuscht. Und enttäuscht drückt mehr. Denn wütend ist man auf einen Eintrag, glaubt Oskar. Enttäuscht ist man von einem Menschen.",
+  "rehook1": "Mal ehrlich: Wie schaust du, wenn du so einen Eintrag liest?",
+  "block2": "Papa Emre liest. Er runzelt die Stirn und sagt lange nichts. Oskar hält es nicht mehr aus: „Bist du wütend oder enttäuscht?“ Papa schaut überrascht auf. „Keins von beiden. Ich hab überlegt, warum du die Hausübung nicht bringst.“ Eine dritte Schublade. Oskar hätte sie nie gefunden, weil Papas Gesicht keine Wörter hatte.",
+  "rehook2": "Meine Methode dafür hat einen Namen: der Blick mit Untertitel.",
+  "block3": "Bei Oskar daheim geht das jetzt so: Wer streng schaut, sagt dazu, was der Blick heißt. „Ich schau so, weil ich nachdenk.“ Und Oskar sagt endlich, warum die Hausübung fehlt: Das Erweitern kann er noch nicht. Mama unterschreibt den Eintrag. Und am Abend schaut Papa sich die Brüche mit ihm an.",
+  "closing": "Was sagt dein Gesicht, wenn du einen Eintrag liest?",
+  "cta": "Sag beim nächsten Eintrag dazu, was dein Blick gerade heißt. Folg mir für mehr solche Sätze."
+ },
+ "question": [
+  "Was sagt dein Gesicht,",
+  "wenn du einen Eintrag liest?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "„Ich schau so,",
+   "weil ich nachdenk.“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "mheft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 560,
+     "y": 1322,
+     "w": 190,
+     "h": 70,
+     "text": [
+      "Mitteilungsheft"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#E07B39",
+     "pants": "#7A7F8C",
+     "id": "oskar0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Etwas Drittes kann",
+       "mood": "scared"
+      },
+      {
+       "at": "Einen Blick ohne",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und enttäuscht drückt",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa Emre liest",
+       "mood": "worried"
+      },
+      {
+       "at": "Oskar hält es",
+       "mood": "scared"
+      },
+      {
+       "at": "Keins von beiden",
+       "mood": "wow"
+      },
+      {
+       "at": "Bei Oskar daheim",
+       "mood": "smile"
+      },
+      {
+       "at": "Und Oskar sagt",
+       "mood": "open"
+      },
+      {
+       "at": "Und am Abend",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Bist du wütend",
+       "end:oder enttäuscht#2"
+      ]
+     ],
+     "hop": "Und am Abend"
+    },
+    {
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "brown",
+     "skin": "brown",
+     "shirt": "#6C8EBF",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 650,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Bei Oskar daheim",
+       "mood": "smile"
+      },
+      {
+       "at": "Mama unterschreibt den",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama unterschreibt den",
+       "kind": "point",
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "black",
+     "glasses": true,
+     "skin": "brown",
+     "shirt": "#3F6B4E",
+     "pants": "#4F5560",
+     "id": "emre0",
+     "type": "figure",
+     "x": 895,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Er runzelt die",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa schaut überrascht",
+       "mood": "wow"
+      },
+      {
+       "at": "Keins von beiden",
+       "mood": "smile"
+      },
+      {
+       "at": "Ich schau so",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und am Abend",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er runzelt die",
+       "kind": "think",
+       "dur": 2.4
+      },
+      {
+       "at": "Ich schau so",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Keins von beiden",
+       "end:nicht bringst"
+      ],
+      [
+       "Ich schau so",
+       "end:ich nachdenk"
+      ]
+     ]
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Einen Blick ohne",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Einen Blick ohne",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "oskar0",
+     "text": "Ich hab Angst vor dem *Blick*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "steht ein Eintrag"
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "oskar0",
+     "text": "Wenn sie das aufmachen: *wütend* oder *enttäuscht*.",
+     "x": 450,
+     "y": 965,
+     "maxW": 320,
+     "size": 34,
+     "in": "Wenn sie das",
+     "out": "Etwas Drittes kann"
+    },
+    {
+     "id": "card8",
+     "type": "card",
+     "x": 600,
+     "y": 880,
+     "lines": [
+      "Mathe-Hausübung fehlt",
+      "*zum dritten Mal.*",
+      "Lechner"
+     ],
+     "size": 30,
+     "in": "steht ein Eintrag",
+     "out": "Wenn sie das"
+    },
+    {
+     "id": "i9",
+     "type": "icon",
+     "kind": "question",
+     "x": 470,
+     "y": 1040,
+     "size": 80,
+     "in": "Etwas Drittes kann",
+     "out": "Einen Blick ohne"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Oskar, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Oskar ist elf",
+     "out": "steht ein Eintrag"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "ein *Eintrag* im Mitteilungsheft",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "steht ein Eintrag",
+     "out": "als Mama und"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Mama und Papa *nehmen das Heft*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "als Mama und",
+     "out": "Etwas Drittes kann"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "etwas Drittes? *Gibt es nicht.*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Etwas Drittes kann",
+     "out": "Einen Blick ohne"
+    }
+   ]
+  },
+  {
+   "at": "Einen Blick ohne",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 96,
+     "legs": 0,
+     "ground": 756,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "wut",
+       "entt",
+       "leer"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "der Blick",
+       "color": "idea",
+       "size": 42,
+       "in": "Oben der Blick",
+       "sub": "von Mama und Papa"
+      },
+      "wut": {
+       "label": "wütend",
+       "color": "baby",
+       "size": 34,
+       "in": "Schubladen wütend",
+       "states": [
+        {
+         "at": "Denn wütend ist",
+         "state": "glow"
+        },
+        {
+         "at": "Enttäuscht ist man",
+         "state": "normal"
+        },
+        {
+         "at": "Keins von beiden",
+         "state": "cross"
+        }
+       ],
+       "sub": "auf den Eintrag"
+      },
+      "entt": {
+       "label": "enttäuscht",
+       "color": "kids",
+       "size": 34,
+       "in": "und enttäuscht",
+       "states": [
+        {
+         "at": "Und enttäuscht drückt",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Keins von beiden",
+         "state": "cross"
+        }
+       ],
+       "sub": "von mir"
+      },
+      "leer": {
+       "label": "Papa denkt nach",
+       "color": "fresh",
+       "size": 30,
+       "states": [
+        {
+         "at": "Oben der Blick",
+         "state": "empty"
+        },
+        {
+         "at": "Eine dritte Schublade",
+         "state": "gold+check"
+        }
+       ],
+       "sub": "Wie helfen wir?",
+       "emptyLabel": "?"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "ein Blick *ohne Worte*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Einen Blick ohne",
+     "out": "und meistens in"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "→ *die schlimmste Schublade*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "und meistens in",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Oben der Blick"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "oben: *der Blick*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Oben der Blick",
+     "out": "Darunter hat Oskar"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "darunter: *nur zwei* Schubladen",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter hat Oskar",
+     "out": "Denn wütend ist"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "wütend: *auf einen Eintrag*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Denn wütend ist",
+     "out": "Enttäuscht ist man"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "enttäuscht: *von einem Menschen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Enttäuscht ist man",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "Mal ehrlich: Wie *schaust du*?",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "Papa Emre liest"
+    }
+   ]
+  },
+  {
+   "at": "Papa Emre liest",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "oskar0",
+     "text": "Bist du *wütend* oder *enttäuscht*?",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "Bist du wütend",
+     "out": "Papa schaut überrascht"
+    },
+    {
+     "id": "b23",
+     "type": "bubble",
+     "from": "emre0",
+     "text": "Keins von beiden. Ich hab überlegt, warum du die *Hausübung* nicht bringst.",
+     "x": 720,
+     "y": 900,
+     "maxW": 360,
+     "size": 32,
+     "in": "Keins von beiden",
+     "out": "Eine dritte Schublade"
+    },
+    {
+     "id": "i24",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 895,
+     "y": 1000,
+     "size": 70,
+     "in": "Papa schaut überrascht",
+     "out": "Keins von beiden"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "Papa liest *und sagt nichts*.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa Emre liest",
+     "out": "Oskar hält es"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "Oskar *hält es nicht aus*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Oskar hält es",
+     "out": "Bist du wütend"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "eine *dritte* Schublade",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Eine dritte Schublade",
+     "out": "Oskar hätte sie"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "Papas Gesicht: *keine Wörter*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Oskar hätte sie",
+     "out": "Meine Methode dafür"
+    }
+   ]
+  },
+  {
+   "at": "Meine Methode dafür",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st29",
+     "type": "stamp",
+     "text": "Blick mit Untertitel",
+     "x": 540,
+     "y": 950,
+     "rot": -0.06,
+     "size": 60,
+     "in": "der Blick mit",
+     "out": "Bei Oskar daheim"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Meine Methode *hat einen Namen*:",
+     "x": 540,
+     "y": 1060,
+     "color": "rose",
+     "in": "Meine Methode dafür",
+     "out": "Bei Oskar daheim"
+    }
+   ]
+  },
+  {
+   "at": "Bei Oskar daheim",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b31",
+     "type": "bubble",
+     "from": "emre0",
+     "text": "Ich schau so, weil ich *nachdenk*.",
+     "x": 760,
+     "y": 970,
+     "maxW": 320,
+     "size": 36,
+     "in": "Ich schau so",
+     "out": "Und Oskar sagt"
+    },
+    {
+     "id": "b32",
+     "type": "bubble",
+     "from": "oskar0",
+     "text": "*Erweitern* kann ich noch nicht.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "Das Erweitern kann",
+     "out": "Mama unterschreibt den"
+    },
+    {
+     "id": "i33",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 600,
+     "y": 1270,
+     "size": 50,
+     "in": "Mama unterschreibt den",
+     "out": "end"
+    },
+    {
+     "id": "i34",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1040,
+     "size": 46,
+     "in": "Und am Abend",
+     "out": "end"
+    },
+    {
+     "id": "t35",
+     "type": "tag",
+     "text": "streng schauen *+ sagen, was es heißt*",
+     "x": 540,
+     "y": 820,
+     "color": "plum",
+     "in": "Bei Oskar daheim",
+     "out": "Und Oskar sagt"
+    },
+    {
+     "id": "t36",
+     "type": "tag",
+     "text": "der echte Grund: *Erweitern*",
+     "x": 540,
+     "y": 820,
+     "color": "rose",
+     "in": "Und Oskar sagt",
+     "out": "Mama unterschreibt den"
+    },
+    {
+     "id": "t37",
+     "type": "tag",
+     "text": "Mama *unterschreibt*.",
+     "x": 540,
+     "y": 820,
+     "color": "plum",
+     "in": "Mama unterschreibt den",
+     "out": "Und am Abend"
+    },
+    {
+     "id": "t38",
+     "type": "tag",
+     "text": "abends: *Brüche, zu zweit*",
+     "x": 540,
+     "y": 820,
+     "color": "rose",
+     "in": "Und am Abend",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Etwas Drittes kann",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Einen Blick ohne",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Und enttäuscht drückt",
+   "x": 540,
+   "y": 690
+  },
+  {
+   "at": "Enttäuscht ist man",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Bist du wütend",
+   "x": 450,
+   "y": 975
+  },
+  {
+   "at": "Eine dritte Schublade",
+   "x": 840,
+   "y": 690
+  },
+  {
+   "at": "Meine Methode dafür",
+   "x": 540,
+   "y": 950
+  },
+  {
+   "at": "Mama unterschreibt den",
+   "x": 600,
+   "y": 1270
+  }
+ ]
+}

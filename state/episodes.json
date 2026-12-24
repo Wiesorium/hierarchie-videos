@@ -10,6 +10,75 @@
    "zeile": 14,
    "kind": "Oskar, elf, 1. Klasse Mittelschule",
    "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/s4oZ1qqARp9JL9oDqOM2",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-mit-dem-zeugnis-wird-nie-was-aus-mir",
+   "slug": "mit-dem-zeugnis-wird-nie-was-aus-mir",
+   "titel": "Mit dem Zeugnis wird nie was aus mir.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Mit dem Zeugnis wird nie was aus mir.",
+   "thema": "Mit elf ist der Schrank für später noch fast leer, und ein Zeugnis ist darin nur eine Schublade ganz unten. Schrank: oben „Was aus mir wird“, darunter zwei Reihen leerer Fächer („kommt erst noch“), ganz unten „Schulnachricht – Mathe: 4“. Oskar hängt die unterste Schublade als Deckel über alles (Knoten „Mathe: 4“ wandert nach oben, drückt). Papas Schrank: unten „Englisch: 4 – 1. Klasse“, darüber „Arbeit“, „Englisch – jeden Tag am Telefon“, „Oskar und Ela“ – fast alles kam erst später. Kleiner Schritt: Schulnachricht zurück nach unten hängen und ins Fach darüber schreiben, was als Nächstes kommt: „Brüche erweitern – bis zum Sommer“. Ehrlich: Der Vierer bleibt ein Vierer, aber er ist der Anfang vom Schrank, nicht der Deckel.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so eine Schublade wieder nach unten hängst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Wird nie was aus mir.“"
+   },
+   "stimme": {
+    "flow_id": "s4oZ1qqARp9JL9oDqOM2",
+    "hook_a": {
+     "session_id": "TCBtmmn2uC8wmrfaxWOC",
+     "generation_id": "KWozEsOw3I68ufXdqueD"
+    },
+    "main": {
+     "session_id": "eW011xOyqZeX6tSkKRey",
+     "generation_id": "Ujnu1XOpkBpbscF4Gsuy"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“): Videos 6–7 dieser Angst, danach Zeile 16, Zeile 34 und Zeile 100. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 86.87
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-19 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/Vld7A7jYGQ.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1d6eof0kwyqk07qywn1cci",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1d6ep20kwzqk07ho7p4brw",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1d6epc0kx0qk07p1jkfltx",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1d6eq90kx1qk07y3cdamdv",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 14",
+   "reihe": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "angst": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "zeile": 14,
+   "kind": "Oskar, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/vLYRRBlHIohs8kiNRD8h",
    "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-zeig-her-und-dann-grosses-gelaechter",

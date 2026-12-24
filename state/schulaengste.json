@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-24 04:45",
+  "eingelesen": "2026-12-24 10:19",
   "statusspalte": "O"
  },
  "winkel": [
@@ -1179,10 +1179,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Mit dem Zeugnis wird nie was aus mir.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-mit-dem-zeugnis-wird-nie-was-aus-mir",
+     "titel": "Mit dem Zeugnis wird nie was aus mir.",
+     "online": "2027-01-19 12:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Versagensangst vor Eltern",
@@ -1205,7 +1207,7 @@
   {
    "angst": "Angst, von Problemen in der Schule zu erzählen",
    "status": "offen",
-   "kind": null,
+   "kind": "Ida, neun, 3. Klasse Volksschule; Mama Verena (dunkler Dutt, rosé Pulli), Papa Markus (kurze braune Haare, taubenblauer Pulli), kleiner Bruder Theo (vier; noch nicht im Bild). Ida: rote Haare mit Pferdeschwanz, gelbes Shirt, blaue Hose. Klassenlehrerin Frau Wagner (kurze dunkle Haare, Brille, petrolfarbene Strickjacke). Beste Freundin und Banknachbarin Lotta (lange blonde Haare, mintgrünes Shirt). Luis (kurze dunkle Haare, rotes Shirt) und Tobi (braune Stachelhaare, grünes Shirt) verstecken seit drei Wochen an jedem Turntag Idas gelben Turnbeutel in der Garderobe und rufen „Such, Ida, such!“. Cousin Max (Parallelklasse, erzählt daheim alles). Orte: Küche am Abend mit Mondfenster, Idas Bett, Garderobe mit Bank und Schild „3a“, Klassenzimmer mit Tafel, Pausenhof mit Baum. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
