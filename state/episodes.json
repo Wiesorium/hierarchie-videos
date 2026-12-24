@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-sind-hier-alle-viel-schlauer",
+   "slug": "sind-hier-alle-viel-schlauer",
+   "titel": "Die anderen sind hier alle viel schlauer.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Die anderen sind hier alle viel schlauer.",
+   "thema": "„Die anderen“ ist kein Mensch, sondern ein Superkind, das Matteo aus den besten Schubladen aller anderen zusammenbaut. Schrank: oben „die anderen“, darunter „Max – Mathe“, „Sophia – Englisch“, „Ben – Deutsch“; von jedem nimmt Matteo nur die beste Schublade (golden, Pfeile zum Knoten „Superkind“). In der Pause: Max hat einen Vierer in Englisch, Sophia fragt Ben, wie man Dezimalzahlen dividiert – das Superkind gibt es nicht. Kleiner Schritt: eine Liste mit drei Spalten (wer, worin gut, worin noch nicht), Matteo schreibt sich selbst dazu: Geografie, alle Hauptstädte. Übrig bleiben Kinder, und Matteo ist eins davon.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: warum Matteo in der alten Klasse vorne war und sich hier hinten fühlt. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Sind hier alle viel schlauer.“"
+   },
+   "stimme": {
+    "flow_id": "iZKzSyF1vYmv8u18Xl7F",
+    "hook_a": {
+     "session_id": "uw92icZpEwyOar8ECiQm",
+     "generation_id": "1VDLwdWlqPDW46fK6LYY"
+    },
+    "main": {
+     "session_id": "uIN1lorvRlpBYJQGAZk1",
+     "generation_id": "fhxI3Q8hysRAXHfxbJo7"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 zu Mittag auf Martins Wunsch („noch 20 weitere“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 88.67
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-25 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/PHcw4KwYI8.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1jatqz00axsj075f01xk3c",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1jatra00aysj076c58wlzm",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1jatri00azsj07p6y6ww50",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1jatrz00b0sj07b8yyqpw4",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 104",
+   "reihe": "Angst vor schlechteren Noten an der neuen Schule",
+   "angst": "Angst vor schlechteren Noten an der neuen Schule",
+   "zeile": 104,
+   "kind": "Matteo, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-frueher-war-ich-gut",
    "slug": "frueher-war-ich-gut",
    "titel": "Früher war ich gut, jetzt bin ich schlecht.",

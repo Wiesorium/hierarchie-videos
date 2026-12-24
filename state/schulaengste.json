@@ -1479,10 +1479,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Die anderen sind hier alle viel schlauer.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-sind-hier-alle-viel-schlauer",
+     "titel": "Die anderen sind hier alle viel schlauer.",
+     "online": "2027-01-25 12:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
