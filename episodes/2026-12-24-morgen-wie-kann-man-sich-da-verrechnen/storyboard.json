@@ -1,0 +1,560 @@
+{
+ "slug": "wie-kann-man-sich-da-verrechnen",
+ "title": "„Wie kann man sich da verrechnen?“",
+ "cta": "nachricht",
+ "hero": "david0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Wie kann man sich da verrechnen?“",
+   "card": [
+    "Sieben plus acht.",
+    "*Und alle lachen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "David ist elf, und Mehmet liest laut von Davids Blatt: Sieben plus acht ist sechzehn. „Wie kann man sich da verrechnen?“, ruft er, und ein paar lachen. Dabei geht es nur um einen einzigen Punkt.",
+  "block1": "David hat einen kleinen Fehler und eine riesige Scham, und die beiden gehören in verschiedene Schubladen. Schau dir das als Schrank an. Oben: Sieben plus acht. Darunter links: wie groß der Fehler ist. Ein Punkt. Rechts: wie groß er sich anfühlt. Riesig, seit gelacht wurde.",
+  "rehook1": "Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "Frau Wolf hört das Lachen und fragt in die Klasse: „Wer hat noch nie bei einer leichten Aufgabe falsch gerechnet?“ Keine einzige Hand geht hoch. Auch nicht die von Mehmet. Und Frau Wolf sagt: „Meine auch nicht.“",
+  "rehook2": "Gleicher Fehler. Völlig andere Größe.",
+  "block3": "Die rechte Schublade schrumpft auf das, was drin ist: ein Punkt. Als Mehmet beim nächsten Mal wieder grinst, sagt David nur: „Bei leichten Aufgaben bin ich zu schnell. Ich üb das.“ Mehmet nickt. Das Lachen ist nicht ganz weg, aber es bläst nichts mehr auf.",
+  "closing": "Welcher kleine Fehler fühlt sich für dein Kind gerade riesig an?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Leichtsinn“ als Nachricht."
+ },
+ "question": [
+  "Welcher kleine Fehler fühlt sich",
+  "für dein Kind gerade riesig an?"
+ ],
+ "endcard": {
+  "title": "Schreib mir „Leichtsinn“",
+  "pill": "für Eltern",
+  "lines": [
+   "wenn dein Kind gerade",
+   "so etwas erlebt"
+  ],
+  "button": "Nachricht schreiben"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_d",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#D96B5F",
+     "pants": "#3F5F8A",
+     "id": "david0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Wie kann man",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei geht es",
+       "mood": "neutral"
+      },
+      {
+       "at": "Riesig seit gelacht",
+       "mood": "worried"
+      },
+      {
+       "at": "Keine einzige Hand",
+       "mood": "wow"
+      },
+      {
+       "at": "Meine auch nicht",
+       "mood": "smile"
+      },
+      {
+       "at": "Mehmet nickt",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Bei leichten Aufgaben",
+       "end:üb das"
+      ]
+     ],
+     "hop": "Mehmet nickt"
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 150,
+     "h": 48,
+     "text": [
+      "*7 + 8 = 16*"
+     ],
+     "size": 16,
+     "z": 3.6,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F2CF6B",
+     "pants": "#5E6A8A",
+     "id": "mehmet0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "grin",
+     "in": "always",
+     "out": "David hat einen",
+     "moods": [
+      {
+       "at": "Wie kann man",
+       "mood": "laugh"
+      }
+     ],
+     "talk": [
+      [
+       "Wie kann man",
+       "end:da verrechnen"
+      ]
+     ]
+    },
+    {
+     "id": "b3",
+     "type": "bubble",
+     "from": "mehmet0",
+     "text": "Wie kann man sich da *verrechnen*?",
+     "x": 620,
+     "y": 1000,
+     "maxW": 280,
+     "size": 34,
+     "in": "Wie kann man",
+     "out": "Dabei geht es"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "David hat einen",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "David hat einen",
+     "beat": true,
+     "bpm": 140,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "david0",
+     "text": "„Wie kann man sich da *verrechnen*?“",
+     "x": 430,
+     "y": 975,
+     "maxW": 290,
+     "size": 34,
+     "in": "always",
+     "out": "Mehmet liest laut"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "David, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "David ist elf",
+     "out": "Mehmet liest laut"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Mehmet liest *laut vor*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Mehmet liest laut",
+     "out": "Dabei geht es"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "es geht um: *einen Punkt*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei geht es",
+     "out": "David hat einen"
+    }
+   ]
+  },
+  {
+   "at": "David hat einen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "fehler",
+       "gefuehl"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "7 + 8",
+       "color": "idea",
+       "size": 40,
+       "in": "Oben Sieben plus"
+      },
+      "fehler": {
+       "label": "wie groß der Fehler ist",
+       "color": "fresh",
+       "size": 28,
+       "in": "Darunter links wie",
+       "states": [
+        {
+         "at": "Die rechte Schublade",
+         "state": "gold"
+        }
+       ],
+       "sub": "1 Punkt"
+      },
+      "gefuehl": {
+       "label": "wie groß er sich anfühlt",
+       "color": "kids",
+       "size": 28,
+       "in": "Rechts wie groß",
+       "states": [
+        {
+         "at": "Riesig seit gelacht",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Die rechte Schublade",
+         "state": "normal"
+        }
+       ],
+       "sub": "riesig"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "kleiner Fehler, *riesige Scham*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "David hat einen",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Riesig seit gelacht"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "rechts: *aufgeblasen vom Lachen*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Riesig seit gelacht",
+     "out": "Klingt logisch oder"
+    }
+   ]
+  },
+  {
+   "at": "Klingt logisch oder",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Klingt logisch, oder? *Ist es aber nicht.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Klingt logisch oder",
+     "out": "Frau Wolf hört"
+    }
+   ]
+  },
+  {
+   "at": "Frau Wolf hört",
+   "chord": "Bm",
+   "elements": [
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "skin": "light",
+     "shirt": "#3FB5B0",
+     "pants": "#5B5F7A",
+     "id": "wolf0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "in": "Frau Wolf hört",
+     "out": "Die rechte Schublade",
+     "moods": [
+      {
+       "at": "Meine auch nicht",
+       "mood": "grin"
+      }
+     ],
+     "talk": [
+      [
+       "Wer hat noch",
+       "end:falsch gerechnet"
+      ],
+      [
+       "Meine auch nicht",
+       "end:auch nicht"
+      ]
+     ]
+    },
+    {
+     "id": "b14",
+     "type": "bubble",
+     "from": "wolf0",
+     "text": "Wer hat noch nie bei einer leichten Aufgabe *falsch* *gerechnet*?",
+     "x": 600,
+     "y": 1050,
+     "maxW": 300,
+     "size": 30,
+     "in": "Wer hat noch",
+     "out": "Keine einzige Hand"
+    },
+    {
+     "id": "b15",
+     "type": "bubble",
+     "from": "wolf0",
+     "text": "Meine *auch* *nicht*.",
+     "x": 620,
+     "y": 1050,
+     "maxW": 240,
+     "size": 38,
+     "in": "Meine auch nicht",
+     "out": "Gleicher Fehler Völlig"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "*keine einzige Hand* geht hoch",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Keine einzige Hand+0.5",
+     "out": "Auch nicht die"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "auch nicht: *Mehmet*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Auch nicht die",
+     "out": "Und Frau Wolf"
+    }
+   ]
+  },
+  {
+   "at": "Gleicher Fehler Völlig",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Gleicher Fehler. *Völlig andere Größe.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Gleicher Fehler Völlig",
+     "out": "Die rechte Schublade"
+    }
+   ]
+  },
+  {
+   "at": "Die rechte Schublade",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F2CF6B",
+     "pants": "#5E6A8A",
+     "id": "mehmet1",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "grin",
+     "in": "Als Mehmet beim",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mehmet nickt",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "b19",
+     "type": "bubble",
+     "from": "david0",
+     "text": "Bei leichten Aufgaben bin ich *zu* *schnell*. Ich üb das.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 280,
+     "size": 32,
+     "in": "Bei leichten Aufgaben",
+     "out": "Mehmet nickt"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "rechts: *schrumpft auf einen Punkt*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Die rechte Schublade",
+     "out": "Als Mehmet beim"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "Mehmet *nickt*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Mehmet nickt",
+     "out": "aber es bläst"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "das Lachen: *bläst nichts mehr auf*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "aber es bläst",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Wie kann man",
+   "x": 620,
+   "y": 1000
+  },
+  {
+   "at": "David hat einen",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Riesig seit gelacht",
+   "x": 770,
+   "y": 701
+  },
+  {
+   "at": "Klingt logisch oder",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Keine einzige Hand",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Gleicher Fehler Völlig",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Die rechte Schublade",
+   "x": 310,
+   "y": 701
+  },
+  {
+   "at": "aber es bläst",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}

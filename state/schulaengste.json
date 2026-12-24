@@ -1764,10 +1764,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "„Wie kann man sich da verrechnen?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-wie-kann-man-sich-da-verrechnen",
+     "titel": "„Wie kann man sich da verrechnen?“",
+     "online": "2027-02-12 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zukunftslabel",

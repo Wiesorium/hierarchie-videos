@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-wie-kann-man-sich-da-verrechnen",
+   "slug": "wie-kann-man-sich-da-verrechnen",
+   "titel": "„Wie kann man sich da verrechnen?“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Wie kann man sich da verrechnen?“",
+   "thema": "David hat einen kleinen Fehler und eine riesige Scham, und die beiden gehören in verschiedene Schubladen. Schrank: oben „7 + 8“, darunter „wie groß der Fehler ist – 1 Punkt“ und „wie groß er sich anfühlt – riesig“ (aufgeblasen vom Lachen). Frau Wolf fragt in die Klasse: „Wer hat noch nie bei einer leichten Aufgabe falsch gerechnet?“ – keine Hand, auch nicht Mehmets; „Meine auch nicht.“ Gleicher Fehler, völlig andere Größe: Die rechte Schublade schrumpft auf einen Punkt. Kleiner Schritt: David sagt beim nächsten Grinsen „Bei leichten Aufgaben bin ich zu schnell. Ich üb das.“ Ehrlich: Das Lachen ist nicht ganz weg, aber es bläst nichts mehr auf.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Leichtsinn“ als Nachricht.",
+   "hooks": {
+    "a": "„Wie kann man sich da verrechnen?“"
+   },
+   "stimme": {
+    "flow_id": "DdbrV80xnlk6KtYjXD6f",
+    "hook_a": {
+     "session_id": "29BTbndZGERpIQKe4g5N",
+     "generation_id": "hbPRKs2G3BP4MTjUcn1q"
+    },
+    "main": {
+     "session_id": "numSygzKgo7xMQSZ65Pw",
+     "generation_id": "53qsycxAqu94zeURalAz"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 79.47
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-12 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/hptWATVoYr.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1qadue0vfjqk071ivh1d86",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1qaduq0vfkqk07gjkk8fc2",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1qaduy0vflqk076uer9zcb",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1qadv60vfmqk07q6uuct8b",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 186",
+   "reihe": "Angst vor Leichtsinnsfehlern",
+   "angst": "Angst vor Leichtsinnsfehlern",
+   "zeile": 186,
+   "kind": "David, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-leichtsinnsfehler-kosten-genauso-punkte",
    "slug": "leichtsinnsfehler-kosten-genauso-punkte",
    "titel": "„Leichtsinnsfehler kosten genauso Punkte.“",
