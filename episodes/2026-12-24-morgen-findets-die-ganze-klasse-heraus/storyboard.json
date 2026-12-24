@@ -1,0 +1,684 @@
+{
+ "slug": "findets-die-ganze-klasse-heraus",
+ "title": "Wenn meine Eltern was unternehmen, findet’s die ganze Klasse heraus.",
+ "cta": "teilen",
+ "hero": "ida0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Findet’s die ganze Klasse heraus.“",
+   "card": [
+    "Mama will anrufen.",
+    "*Bei der Lehrerin.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Ida ist neun und hat Mama endlich von der Garderobe erzählt. Jetzt sagt Mama: „Da unternehmen wir was.“ Und Ida bekommt mehr Angst als vorher. „Wenn meine Eltern was unternehmen“, denkt sie, „findet’s die ganze Klasse heraus.“",
+  "block1": "Unter dem Wort unternehmen liegen viele Schubladen, und Ida sieht nur die lauteste. Schau dir das als Schrank an. Oben: Mama unternimmt was. Darunter: Mama ruft Frau Wagner an. Mama redet nach der Schule mit ihr. Und ganz am Rand die eine, die Ida vor sich sieht: Mama kommt in die Klasse und schimpft vor allen.",
+  "rehook1": "Aber genau da liegt das Problem.",
+  "block2": "Ida sagt nicht, welche Schublade sie meint. Sie nickt nur und hat in der Nacht Bauchweh. In ihrem Kopf weiß es morgen die ganze Klasse, und Luis und Tobi am allermeisten.",
+  "rehook2": "Schau, was passiert, wenn Mama nur eine Frage stellt.",
+  "block3": "„Was glaubst du, was ich mache?“, fragt Mama. „Du kommst in die Klasse und schimpfst vor allen.“ „Das hab ich gar nicht vor.“ Zusammen suchen sie die Schublade aus: Mama ruft Frau Wagner am Nachmittag an, wenn keine Kinder da sind. Die Angst ist nicht weg. Aber jetzt ist sie so groß wie ein Telefonat, nicht wie eine ganze Klasse.",
+  "closing": "Was stellt sich dein Kind vor, wenn du sagst: Da unternehmen wir was?",
+  "cta": "Schick das jemandem, dessen Kind auch Angst hat, dass es alle erfahren."
+ },
+ "question": [
+  "Was stellt sich dein Kind vor, wenn du sagst:",
+  "„Da unternehmen wir was“?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an Eltern, deren Kind",
+   "das auch kennt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "Ida sagt nicht"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "Ida sagt nicht"
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F2C94C",
+     "pants": "#4F6D8F",
+     "id": "ida0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "hat Mama endlich",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und Ida bekommt",
+       "mood": "scared"
+      },
+      {
+       "at": "Unter dem Wort",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mama kommt in",
+       "mood": "scared"
+      },
+      {
+       "at": "Ida sagt nicht",
+       "mood": "sad"
+      },
+      {
+       "at": "Was glaubst du",
+       "mood": "worried"
+      },
+      {
+       "at": "Das hab ich",
+       "mood": "wow"
+      },
+      {
+       "at": "Zusammen suchen sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber jetzt ist",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Du kommst in",
+       "end:vor allen#2"
+      ]
+     ],
+     "hop": "Aber jetzt ist"
+    },
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#E59AA0",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 800,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "Ida sagt nicht",
+     "moods": [
+      {
+       "at": "Jetzt sagt Mama",
+       "mood": "open"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Da unternehmen wir",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Da unternehmen wir",
+       "end:wir was"
+      ]
+     ]
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Unter dem Wort",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Unter dem Wort",
+     "beat": true,
+     "bpm": 140,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "ida0",
+     "text": "Findet’s die ganze *Klasse* heraus.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "Jetzt sagt Mama"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Da *unternehmen* wir was.",
+     "x": 760,
+     "y": 960,
+     "maxW": 300,
+     "size": 38,
+     "in": "Da unternehmen wir",
+     "out": "Wenn meine Eltern"
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "ida0",
+     "text": "Wenn meine Eltern was *unternehmen*, findet’s die ganze *Klasse* heraus.",
+     "x": 450,
+     "y": 960,
+     "maxW": 340,
+     "size": 32,
+     "in": "Wenn meine Eltern",
+     "out": "Unter dem Wort"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Ida, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Ida ist neun",
+     "out": "hat Mama endlich"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "endlich erzählt: *die Garderobe*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "hat Mama endlich",
+     "out": "Und Ida bekommt"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "*mehr Angst* als vorher",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Und Ida bekommt",
+     "out": "Unter dem Wort"
+    }
+   ]
+  },
+  {
+   "at": "Unter dem Wort",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 104,
+     "legs": 0,
+     "ground": 772,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "anrufen",
+       "reden",
+       "stuermen"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Mama unternimmt was",
+       "color": "idea",
+       "size": 40,
+       "in": "Oben Mama unternimmt",
+       "states": [
+        {
+         "at": "Aber jetzt ist",
+         "state": "gold"
+        }
+       ]
+      },
+      "anrufen": {
+       "label": "Frau Wagner anrufen",
+       "color": "baby",
+       "size": 26,
+       "in": "Mama ruft Frau",
+       "states": [
+        {
+         "at": "Frau Wagner am",
+         "state": "gold+check"
+        }
+       ]
+      },
+      "reden": {
+       "label": "nach der Schule reden",
+       "color": "baby",
+       "size": 26,
+       "in": "Mama redet nach",
+       "states": [
+        {
+         "at": "Zusammen suchen sie",
+         "state": "normal"
+        }
+       ]
+      },
+      "stuermen": {
+       "label": "vor allen schimpfen",
+       "color": "kids",
+       "size": 26,
+       "in": "Und ganz am",
+       "states": [
+        {
+         "at": "Mama kommt in",
+         "state": "heavy+red"
+        },
+        {
+         "at": "In ihrem Kopf",
+         "state": "glow+red"
+        },
+        {
+         "at": "Das hab ich",
+         "state": "cross"
+        }
+       ],
+       "sub": "in der Klasse"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "unter *unternehmen*: viele Schubladen",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Unter dem Wort",
+     "out": "und Ida sieht"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Ida sieht: *die lauteste*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "und Ida sieht",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Und ganz am"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "die eine, *die Ida vor sich sieht*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und ganz am",
+     "out": "Aber genau da"
+    }
+   ]
+  },
+  {
+   "at": "Aber genau da",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Aber genau da *liegt das Problem*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Aber genau da",
+     "out": "Ida sagt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Ida sagt nicht",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "p16",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Ida sagt nicht",
+     "out": "end"
+    },
+    {
+     "id": "p17",
+     "type": "prop",
+     "kind": "bed",
+     "x": 620,
+     "w": 380,
+     "h": 150,
+     "color": "#9FB7D9",
+     "in": "Ida sagt nicht",
+     "out": "end"
+    },
+    {
+     "id": "i18",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "Sie nickt nur",
+     "out": "Schau was passiert",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b19",
+     "type": "thought",
+     "from": "ida0",
+     "text": "Morgen weiß es die *ganze* *Klasse*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "In ihrem Kopf",
+     "out": "Schau was passiert"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "sie sagt *nicht*, welche",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Ida sagt nicht",
+     "out": "Sie nickt nur"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "nickt nur, *Bauchweh in der Nacht*",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Sie nickt nur",
+     "out": "In ihrem Kopf"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Mama stellt *nur eine Frage*.",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Was glaubst du"
+    }
+   ]
+  },
+  {
+   "at": "Was glaubst du",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#E59AA0",
+     "pants": "#5E5A66",
+     "id": "mama1",
+     "type": "figure",
+     "x": 840,
+     "look": "left",
+     "mood": "smile",
+     "in": "Schau was passiert",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Du kommst in",
+       "mood": "open"
+      },
+      {
+       "at": "Das hab ich",
+       "mood": "grin"
+      },
+      {
+       "at": "Aber jetzt ist",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Was glaubst du",
+       "end:ich mache"
+      ],
+      [
+       "Das hab ich",
+       "end:nicht vor"
+      ]
+     ]
+    },
+    {
+     "id": "b23",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "Was glaubst du, was ich *mache*?",
+     "x": 760,
+     "y": 960,
+     "maxW": 300,
+     "size": 38,
+     "in": "Was glaubst du",
+     "out": "Du kommst in"
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "ida0",
+     "text": "Du kommst in die Klasse und *schimpfst* vor allen.",
+     "x": 430,
+     "y": 1040,
+     "maxW": 300,
+     "size": 34,
+     "in": "Du kommst in",
+     "out": "Das hab ich"
+    },
+    {
+     "id": "b25",
+     "type": "bubble",
+     "from": "mama1",
+     "text": "Das hab ich *gar* *nicht* vor.",
+     "x": 760,
+     "y": 960,
+     "maxW": 300,
+     "size": 38,
+     "in": "Das hab ich",
+     "out": "Zusammen suchen sie"
+    },
+    {
+     "id": "p26",
+     "type": "prop",
+     "kind": "phone",
+     "x": 600,
+     "y": 1120,
+     "w": 70,
+     "h": 120,
+     "in": "wenn keine Kinder",
+     "out": "end"
+    },
+    {
+     "id": "st27",
+     "type": "stamp",
+     "text": "ein Telefonat",
+     "x": 560,
+     "y": 1000,
+     "rot": -0.06,
+     "size": 58,
+     "in": "so groß wie",
+     "out": "end"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "*gemeinsam* aussuchen",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Zusammen suchen sie",
+     "out": "wenn keine Kinder"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "nachmittags, *ohne Kinder*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "wenn keine Kinder",
+     "out": "Die Angst ist"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "die Angst: *nicht weg*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Die Angst ist",
+     "out": "Aber jetzt ist"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "so groß wie *ein Telefonat*",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Aber jetzt ist",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Und Ida bekommt",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "und Ida sieht",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Mama kommt in",
+   "x": 847,
+   "y": 690
+  },
+  {
+   "at": "Aber genau da",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "In ihrem Kopf",
+   "x": 450,
+   "y": 975
+  },
+  {
+   "at": "Das hab ich",
+   "x": 760,
+   "y": 960
+  },
+  {
+   "at": "Frau Wagner am",
+   "x": 233,
+   "y": 690
+  },
+  {
+   "at": "so groß wie",
+   "x": 560,
+   "y": 1000
+  }
+ ]
+}

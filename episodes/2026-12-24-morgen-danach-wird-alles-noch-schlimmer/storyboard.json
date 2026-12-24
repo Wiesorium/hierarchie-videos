@@ -1,0 +1,708 @@
+{
+ "slug": "danach-wird-alles-noch-schlimmer",
+ "title": "Danach wird alles noch schlimmer.",
+ "cta": "kurs-bio",
+ "hero": "ida0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Danach wird alles noch schlimmer.“",
+   "card": [
+    "Erzählen oder nicht?",
+    "*Morgen ist Turnen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Ida ist neun, morgen ist Turnen, und Papa Markus merkt, dass etwas nicht stimmt. Aber Ida will nichts erzählen: „Danach wird alles noch schlimmer.“ Dabei wird es auch ohne Erzählen jede Woche schlimmer.",
+  "block1": "Ida schaut nur in die Schubladen vom Erzählen und nie in die vom Nicht-Erzählen. Schau dir das als zwei Schränke an. Links: erzählen. Darin: Luis ist vielleicht sauer. Vielleicht erfahren es alle. Rechts: nicht erzählen. Den Schrank macht Ida nie auf. Dabei ist er längst voll.",
+  "rehook1": "Hier hören die meisten auf. Genau das ist der Fehler.",
+  "block2": "Papa nimmt einen Zettel und macht zwei Spalten: Wenn du’s erzählst. Wenn du’s nicht erzählst. In die erste schreibt Ida: vielleicht sauer, vielleicht alle. In die zweite schreibt sie, was schon passiert: an jedem Turntag den Turnbeutel suchen. Am Sonntag Bauchweh. Allein damit sein.",
+  "rehook2": "Und jetzt wird’s spannend.",
+  "block3": "In der ersten Spalte steht zweimal vielleicht. In der zweiten steht, was schon jede Woche passiert. Ida schaut lange auf den Zettel. Dann erzählt sie Papa von der Garderobe. Ob es danach schlimmer wird, weiß sie noch nicht. Aber das Nicht-Erzählen hat sie schon ausprobiert, drei Wochen lang.",
+  "closing": "In welchen Schrank schaut dein Kind, wenn es schweigt?",
+  "cta": "Wie du mit deinem Kind beide Schränke aufmachst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "In welchen Schrank schaut",
+  "dein Kind, wenn es schweigt?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "p2",
+     "type": "prop",
+     "kind": "bed",
+     "x": 640,
+     "w": 380,
+     "h": 150,
+     "color": "#9FB7D9",
+     "in": "always",
+     "out": "Ida schaut nur"
+    },
+    {
+     "id": "turnbeutel",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 470,
+     "y": 1478,
+     "w": 90,
+     "h": 110,
+     "color": "#F2C94C",
+     "z": 3.4,
+     "in": "always",
+     "out": "Ida schaut nur"
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F2C94C",
+     "pants": "#4F6D8F",
+     "id": "ida0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Aber Ida will",
+       "mood": "scared"
+      },
+      {
+       "at": "Dabei wird es",
+       "mood": "sad"
+      },
+      {
+       "at": "Ida schaut nur",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dabei ist er",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa nimmt einen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Am Sonntag Bauchweh",
+       "mood": "sad"
+      },
+      {
+       "at": "Ida schaut lange",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dann erzählt sie",
+       "mood": "open"
+      },
+      {
+       "at": "hat sie schon ausprobiert",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "In die erste",
+       "kind": "point",
+       "dur": 1.2
+      },
+      {
+       "at": "In die zweite",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Danach wird alles",
+       "end:noch schlimmer"
+      ]
+     ],
+     "hop": "hat sie schon ausprobiert"
+    },
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#7A9CC6",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Papa nimmt einen",
+       "mood": "smile"
+      },
+      {
+       "at": "Dann erzählt sie",
+       "mood": "open"
+      },
+      {
+       "at": "hat sie schon ausprobiert",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "und Papa Markus",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Ida schaut nur",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Ida schaut nur",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "ida0",
+     "text": "Danach wird alles noch *schlimmer*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "Aber Ida will"
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "ida0",
+     "text": "Danach wird alles noch *schlimmer*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "Danach wird alles",
+     "out": "Dabei wird es"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Ida, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Ida ist neun",
+     "out": "morgen ist Turnen"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "morgen: *Turnen*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "morgen ist Turnen",
+     "out": "und Papa Markus"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Papa merkt: *etwas stimmt nicht*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "und Papa Markus",
+     "out": "Dabei wird es"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "*ohne* Erzählen: auch schlimmer",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei wird es",
+     "out": "Ida schaut nur"
+    }
+   ]
+  },
+  {
+   "at": "Ida schaut nur",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "links",
+     "type": "cabinet",
+     "x": 290,
+     "y": 470,
+     "w": 440,
+     "rowH": 80,
+     "legs": 0,
+     "ground": 820,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "sauer"
+      ],
+      [
+       "alle"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "erzählen",
+       "color": "idea",
+       "size": 34,
+       "in": "Links erzählen"
+      },
+      "sauer": {
+       "label": "Luis ist sauer",
+       "color": "baby",
+       "size": 28,
+       "in": "Luis ist vielleicht",
+       "states": [
+        {
+         "at": "In die erste",
+         "state": "glow"
+        },
+        {
+         "at": "In der ersten Spalte",
+         "state": "dim"
+        }
+       ],
+       "sub": "vielleicht"
+      },
+      "alle": {
+       "label": "alle erfahren es",
+       "color": "baby",
+       "size": 28,
+       "in": "Vielleicht erfahren es",
+       "states": [
+        {
+         "at": "In die erste",
+         "state": "glow"
+        },
+        {
+         "at": "In der ersten Spalte",
+         "state": "dim"
+        }
+       ],
+       "sub": "vielleicht"
+      }
+     },
+     "in": "Links erzählen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "rechts",
+     "type": "cabinet",
+     "x": 790,
+     "y": 470,
+     "w": 440,
+     "rowH": 80,
+     "legs": 0,
+     "ground": 916,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "n1"
+      ],
+      [
+       "n2"
+      ],
+      [
+       "n3"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "nicht erzählen",
+       "color": "kids",
+       "size": 34,
+       "in": "Rechts nicht erzählen",
+       "states": [
+        {
+         "at": "In der zweiten",
+         "state": "heavy+red"
+        }
+       ]
+      },
+      "n1": {
+       "label": "Turnbeutel suchen",
+       "color": "kids",
+       "size": 26,
+       "in": "Rechts nicht erzählen",
+       "states": [
+        {
+         "at": "Rechts nicht erzählen",
+         "state": "empty"
+        },
+        {
+         "at": "an jedem Turntag",
+         "state": "normal"
+        }
+       ],
+       "sub": "an jedem Turntag",
+       "emptyLabel": "?"
+      },
+      "n2": {
+       "label": "Bauchweh",
+       "color": "kids",
+       "size": 26,
+       "in": "Rechts nicht erzählen",
+       "states": [
+        {
+         "at": "Rechts nicht erzählen",
+         "state": "empty"
+        },
+        {
+         "at": "Am Sonntag Bauchweh",
+         "state": "normal"
+        }
+       ],
+       "sub": "am Sonntag",
+       "emptyLabel": "?"
+      },
+      "n3": {
+       "label": "allein damit",
+       "color": "kids",
+       "size": 26,
+       "in": "Rechts nicht erzählen",
+       "states": [
+        {
+         "at": "Rechts nicht erzählen",
+         "state": "empty"
+        },
+        {
+         "at": "Allein damit sein",
+         "state": "normal"
+        }
+       ],
+       "emptyLabel": "?"
+      }
+     },
+     "in": "Rechts nicht erzählen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "nur in *Erzählen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Ida schaut nur",
+     "out": "und nie in"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "nie in *Nicht-Erzählen*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "und nie in",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Schau dir das als *zwei Schränke* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Den Schrank macht"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "den macht sie *nie auf*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Den Schrank macht",
+     "out": "Dabei ist er"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "dabei: *längst voll*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Dabei ist er",
+     "out": "Hier hören die"
+    }
+   ]
+  },
+  {
+   "at": "Hier hören die",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Hier hören *die meisten* auf.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Hier hören die",
+     "out": "Papa nimmt einen"
+    }
+   ]
+  },
+  {
+   "at": "Papa nimmt einen",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "card18",
+     "type": "card",
+     "x": 560,
+     "y": 1110,
+     "lines": [
+      "Wenn du’s erzählst …",
+      "*Wenn du’s nicht erzählst …*"
+     ],
+     "size": 30,
+     "in": "Papa nimmt einen",
+     "out": "In die erste"
+    },
+    {
+     "id": "i19",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 420,
+     "y": 1110,
+     "size": 54,
+     "in": "In die erste",
+     "out": "Und jetzt wirds"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "ein Zettel, *zwei Spalten*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Papa nimmt einen",
+     "out": "In die erste"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "erste Spalte: *vielleicht, vielleicht*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "In die erste",
+     "out": "In die zweite"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "zweite Spalte: *passiert schon*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "In die zweite",
+     "out": "Und jetzt wirds"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt wirds",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Und jetzt wird’s *spannend*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und jetzt wirds",
+     "out": "In der ersten Spalte"
+    }
+   ]
+  },
+  {
+   "at": "In der ersten Spalte",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "ida0",
+     "text": "Papa, in der *Garderobe* …",
+     "x": 430,
+     "y": 1110,
+     "maxW": 300,
+     "size": 38,
+     "in": "Dann erzählt sie",
+     "out": "Ob es danach"
+    },
+    {
+     "id": "i25",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1080,
+     "size": 46,
+     "in": "hat sie schon ausprobiert",
+     "out": "end"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "links: *zweimal vielleicht*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "In der ersten Spalte",
+     "out": "In der zweiten"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "rechts: *jede Woche*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "In der zweiten",
+     "out": "Ob es danach"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "schlimmer? *weiß sie noch nicht*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Ob es danach",
+     "out": "hat sie schon ausprobiert"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "Nicht-Erzählen: *schon ausprobiert*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "hat sie schon ausprobiert",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei wird es",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "und nie in",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Rechts nicht erzählen",
+   "x": 790,
+   "y": 560
+  },
+  {
+   "at": "Dabei ist er",
+   "x": 790,
+   "y": 760
+  },
+  {
+   "at": "In die zweite",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Allein damit sein",
+   "x": 790,
+   "y": 860
+  },
+  {
+   "at": "Dann erzählt sie",
+   "x": 450,
+   "y": 1060
+  },
+  {
+   "at": "hat sie schon ausprobiert",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}

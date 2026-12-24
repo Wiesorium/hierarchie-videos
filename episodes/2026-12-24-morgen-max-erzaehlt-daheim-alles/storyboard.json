@@ -352,10 +352,6 @@
          "state": "empty"
         },
         {
-         "at": "Bei Ida ist",
-         "state": "shake"
-        },
-        {
          "at": "Lotta hat mir",
          "state": "gold"
         }
@@ -372,10 +368,6 @@
         {
          "at": "Bei Ida seit+0.5",
          "state": "empty"
-        },
-        {
-         "at": "Bei Ida ist",
-         "state": "shake"
         },
         {
          "at": "Am Dienstag erzählt",
@@ -540,7 +532,7 @@
      "type": "stamp",
      "text": "Trampelpfad",
      "x": 540,
-     "y": 1000,
+     "y": 1070,
      "rot": -0.06,
      "size": 62,
      "in": "Den Trampelpfad",

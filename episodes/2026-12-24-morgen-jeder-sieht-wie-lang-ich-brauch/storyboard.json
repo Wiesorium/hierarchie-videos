@@ -1,0 +1,703 @@
+{
+ "slug": "jeder-sieht-wie-lang-ich-brauch",
+ "title": "An der Tafel sieht jeder, wie lang ich brauch.",
+ "cta": "teilen",
+ "hero": "julian0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Jeder sieht, wie lang ich brauch.“",
+   "card": [
+    "38 + 7",
+    "*vor allen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Julian ist acht, und morgen ist er wieder an der Tafel dran. „An der Tafel sieht jeder, wie lang ich brauch“, sagt er zu Mama. Was die anderen dabei wirklich sehen, weiß er nicht.",
+  "block1": "Die Sekunden an der Tafel zählt fast nur einer mit: Julian selbst. Schau dir das als Schrank an. Oben: alle schauen zu. Darunter, was die anderen wirklich tun: Samuel rechnet selbst mit. Emma schaut aus dem Fenster. Max ist schon bei der nächsten Aufgabe. Und nur in Julians eigener Schublade tickt eine Uhr.",
+  "rehook1": "Rechnen wir mal kurz nach.",
+  "block2": "An der Tafel braucht Julian für achtunddreißig plus sieben fast eine halbe Minute. In seinem Kopf waren es fünf Minuten. In der Pause fragt er Samuel: „Wie lang hab ich gebraucht?“ Samuel überlegt. „Keine Ahnung. Ich hab selber gerechnet.“",
+  "rehook2": "Und das hat mich selbst überrascht.",
+  "block3": "Julian fragt noch zwei andere, und keiner weiß es. Die Uhr im Kopf geht schneller als die Uhr an der Wand. Beim nächsten Mal sagt Julian an der Tafel laut, was er gerade denkt: „Bis zur Vierzig fehlen zwei.“ Dann hören die anderen Denken und keine Stille. Und Julian hört seine Uhr ein bisschen leiser ticken.",
+  "closing": "Welche Uhr tickt bei deinem Kind an der Tafel?",
+  "cta": "Schick das jemandem, dessen Kind an der Tafel auch die Sekunden zählt."
+ },
+ "question": [
+  "Welche Uhr tickt bei",
+  "deinem Kind an der Tafel?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an Eltern, deren Kind",
+   "die Sekunden zählt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "An der Tafel braucht"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "An der Tafel braucht"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#5DA9E9",
+     "pants": "#7A7F8C",
+     "id": "julian0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Was die anderen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und nur in",
+       "mood": "worried"
+      },
+      {
+       "at": "An der Tafel braucht",
+       "mood": "scared"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "neutral"
+      },
+      {
+       "at": "Keine Ahnung",
+       "mood": "wow"
+      },
+      {
+       "at": "Die Uhr im",
+       "mood": "smile"
+      },
+      {
+       "at": "was er gerade denkt",
+       "mood": "open"
+      },
+      {
+       "at": "Und Julian hört",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "An der Tafel sieht",
+       "end:ich brauch"
+      ],
+      [
+       "Wie lang hab",
+       "end:hab ich gebraucht"
+      ],
+      [
+       "end:was er gerade denkt",
+       "Dann hören die-0.2"
+      ]
+     ],
+     "hop": "Und Julian hört"
+    },
+    {
+     "role": "mama",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#B5546E",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "An der Tafel braucht"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Die Sekunden an",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Die Sekunden an",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "julian0",
+     "text": "Jeder sieht, wie lang ich *brauch*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "always",
+     "out": "An der Tafel sieht"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "julian0",
+     "text": "An der Tafel sieht *jeder*, wie lang ich brauch.",
+     "x": 430,
+     "y": 975,
+     "maxW": 300,
+     "size": 34,
+     "in": "An der Tafel sieht",
+     "out": "Was die anderen"
+    },
+    {
+     "id": "i7",
+     "type": "icon",
+     "kind": "question",
+     "x": 450,
+     "y": 1050,
+     "size": 80,
+     "in": "Was die anderen",
+     "out": "Die Sekunden an"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Julian, acht, *2. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Julian ist acht",
+     "out": "und morgen ist"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "morgen: *wieder an der Tafel*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "und morgen ist",
+     "out": "Was die anderen"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Was sehen *die anderen* wirklich?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was die anderen",
+     "out": "Die Sekunden an"
+    }
+   ]
+  },
+  {
+   "at": "Die Sekunden an",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 92,
+     "legs": 0,
+     "ground": 856,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "sam",
+       "emma",
+       "max"
+      ],
+      [
+       "uhr"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "alle schauen zu",
+       "color": "kids",
+       "size": 40,
+       "in": "Oben alle schauen",
+       "states": [
+        {
+         "at": "Und Julian hört",
+         "state": "normal"
+        }
+       ]
+      },
+      "sam": {
+       "label": "Samuel",
+       "color": "baby",
+       "size": 30,
+       "in": "Samuel rechnet selbst",
+       "sub": "rechnet selbst mit"
+      },
+      "emma": {
+       "label": "Emma",
+       "color": "baby",
+       "size": 30,
+       "in": "Emma schaut aus",
+       "sub": "schaut aus dem Fenster"
+      },
+      "max": {
+       "label": "Max",
+       "color": "baby",
+       "size": 30,
+       "in": "Max ist schon",
+       "sub": "schon bei der nächsten"
+      },
+      "uhr": {
+       "label": "Julian",
+       "color": "kids",
+       "size": 32,
+       "in": "Und nur in",
+       "states": [
+        {
+         "at": "Und nur in",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Die Uhr im",
+         "state": "shake"
+        },
+        {
+         "at": "Und Julian hört",
+         "state": "gold"
+        }
+       ],
+       "sub": "nur hier tickt eine Uhr",
+       "icon": "clock"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "die Sekunden zählt *fast nur einer*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Die Sekunden an",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter was die"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "was die anderen *wirklich* tun",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter was die",
+     "out": "Und nur in"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "*die Uhr* tickt nur bei Julian",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Und nur in",
+     "out": "Rechnen wir mal"
+    }
+   ]
+  },
+  {
+   "at": "Rechnen wir mal",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Rechnen wir mal *kurz nach*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Rechnen wir mal",
+     "out": "An der Tafel braucht"
+    }
+   ]
+  },
+  {
+   "at": "An der Tafel braucht",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "tafel1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 700,
+     "y": 1060,
+     "w": 480,
+     "h": 280,
+     "text": [
+      "38 + 7 = 45"
+     ],
+     "size": 56,
+     "in": "An der Tafel braucht",
+     "out": "In der Pause"
+    },
+    {
+     "id": "i17",
+     "type": "icon",
+     "kind": "clock",
+     "x": 170,
+     "y": 900,
+     "size": 70,
+     "in": "An der Tafel braucht",
+     "out": "In der Pause"
+    },
+    {
+     "id": "p18",
+     "type": "prop",
+     "kind": "tree",
+     "x": 1010,
+     "w": 220,
+     "h": 440,
+     "in": "In der Pause",
+     "out": "Beim nächsten Mal"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#3FB5B0",
+     "pants": "#5E6A8A",
+     "id": "samuel0",
+     "type": "figure",
+     "x": 760,
+     "look": "left",
+     "mood": "neutral",
+     "in": "In der Pause",
+     "out": "Beim nächsten Mal",
+     "moods": [
+      {
+       "at": "Samuel überlegt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Keine Ahnung",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Samuel überlegt",
+       "kind": "think",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Keine Ahnung",
+       "end:selber gerechnet"
+      ]
+     ]
+    },
+    {
+     "id": "b19",
+     "type": "bubble",
+     "from": "julian0",
+     "text": "Wie lang hab ich *gebraucht*?",
+     "x": 440,
+     "y": 1070,
+     "maxW": 300,
+     "size": 36,
+     "in": "Wie lang hab",
+     "out": "Samuel überlegt"
+    },
+    {
+     "id": "b20",
+     "type": "bubble",
+     "from": "samuel0",
+     "text": "Keine Ahnung. Ich hab *selber* gerechnet.",
+     "x": 640,
+     "y": 1040,
+     "maxW": 300,
+     "size": 34,
+     "in": "Keine Ahnung",
+     "out": "Und das hat"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "an der Tafel: *eine halbe Minute*",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "An der Tafel braucht",
+     "out": "In seinem Kopf"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "im Kopf: *fünf Minuten*",
+     "x": 540,
+     "y": 880,
+     "color": "rose",
+     "in": "In seinem Kopf",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "Und das hat",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "Und das hat *mich selbst überrascht*.",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Und das hat",
+     "out": "Julian fragt noch"
+    }
+   ]
+  },
+  {
+   "at": "Julian fragt noch",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F4A6A6",
+     "pants": "#6B6F8A",
+     "id": "emma0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "in": "Julian fragt noch",
+     "out": "Beim nächsten Mal",
+     "gestures": [
+      {
+       "at": "und keiner weiß",
+       "kind": "shrug",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#F2CF6B",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 960,
+     "look": "left",
+     "mood": "neutral",
+     "in": "Julian fragt noch",
+     "out": "Beim nächsten Mal",
+     "gestures": [
+      {
+       "at": "und keiner weiß",
+       "kind": "shrug",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "tafel2",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 700,
+     "y": 1060,
+     "w": 480,
+     "h": 280,
+     "text": [
+      "38 + 7"
+     ],
+     "size": 56,
+     "in": "Beim nächsten Mal",
+     "out": "end"
+    },
+    {
+     "id": "b25",
+     "type": "bubble",
+     "from": "julian0",
+     "text": "Bis zur Vierzig fehlen *zwei*.",
+     "x": 430,
+     "y": 880,
+     "maxW": 300,
+     "size": 36,
+     "in": "end:was er gerade denkt",
+     "out": "Dann hören die"
+    },
+    {
+     "id": "i26",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1060,
+     "size": 46,
+     "in": "Und Julian hört",
+     "out": "end"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "noch zwei gefragt: *keiner weiß es*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Julian fragt noch",
+     "out": "Die Uhr im"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "Kopf-Uhr *schneller* als Wand-Uhr",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Die Uhr im",
+     "out": "Beim nächsten Mal"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "*Denken* statt Stille",
+     "x": 540,
+     "y": 880,
+     "color": "plum",
+     "in": "Dann hören die",
+     "out": "Und Julian hört"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "die Uhr: *leiser*",
+     "x": 540,
+     "y": 880,
+     "color": "rose",
+     "in": "Und Julian hört",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Was die anderen",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Die Sekunden an",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Und nur in",
+   "x": 540,
+   "y": 782.0
+  },
+  {
+   "at": "In seinem Kopf",
+   "x": 540,
+   "y": 880
+  },
+  {
+   "at": "Keine Ahnung",
+   "x": 640,
+   "y": 1040
+  },
+  {
+   "at": "Die Uhr im",
+   "x": 540,
+   "y": 900
+  },
+  {
+   "at": "was er gerade denkt+1.0",
+   "x": 430,
+   "y": 880
+  },
+  {
+   "at": "Und Julian hört",
+   "x": 540,
+   "y": 782.0
+  }
+ ]
+}

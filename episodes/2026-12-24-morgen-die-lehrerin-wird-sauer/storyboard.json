@@ -1,0 +1,760 @@
+{
+ "slug": "die-lehrerin-wird-sauer",
+ "title": "Die Lehrerin wird sauer, wenn meine Eltern sie ansprechen.",
+ "cta": "kommentieren",
+ "hero": "ida0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die Lehrerin wird sauer.“",
+   "card": [
+    "Mama ruft sie an.",
+    "*Heute noch.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Ida ist neun, und Mama will heute noch Frau Wagner anrufen, wegen der Garderobe. „Die Lehrerin wird sauer, wenn meine Eltern sie ansprechen“, sagt Ida. Dabei mag Ida Frau Wagner sehr.",
+  "block1": "Ida glaubt, Probleme in der Garderobe gehen die Lehrerin nichts an. Schau dir das als Schrank an. Oben: Frau Wagner. Darunter sieht Ida nur, was vorne an der Tafel passiert: Rechnen, Lesen, Schreiben. Die Garderobe hat in diesem Schrank keinen Platz. Darum fühlt sich der Anruf an wie Stören.",
+  "rehook1": "Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "Am nächsten Morgen wartet Frau Wagner an der Garderobe. Ida macht sich ganz klein. Doch Frau Wagner ist nicht sauer. Sie sagt: „Gut, dass deine Mama angerufen hat. Dass sich hier alle sicher fühlen, gehört zu meiner Arbeit. Genauso wie Rechnen.“",
+  "rehook2": "Und dann ist Folgendes passiert:",
+  "block3": "Ida bekommt einen neuen Haken, gleich neben Lotta. Und Frau Wagner redet mit Luis und Tobi, in der Pause, ohne die anderen. In Idas Schrank ist eine Schublade dazugekommen: Frau Wagner kümmert sich auch um die Garderobe. Ganz weg ist das mulmige Gefühl am Turntag noch nicht. Aber jetzt weiß Ida, wen sie fragen kann.",
+  "closing": "Weiß dein Kind, dass auch die Garderobe zur Lehrerin gehört?",
+  "cta": "Schreib mir „ja“ oder „weiß nicht“ in die Kommentare."
+ },
+ "question": [
+  "Weiß dein Kind, dass auch die",
+  "Garderobe zur Lehrerin gehört?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "„ja“ oder",
+   "„weiß nicht“"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "always",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F2C94C",
+     "pants": "#4F6D8F",
+     "id": "ida0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei mag Ida",
+       "mood": "neutral"
+      },
+      {
+       "at": "Darum fühlt sich",
+       "mood": "worried"
+      },
+      {
+       "at": "Ida macht sich",
+       "mood": "scared"
+      },
+      {
+       "at": "Doch Frau Wagner",
+       "mood": "wow"
+      },
+      {
+       "at": "Gut dass deine",
+       "mood": "open"
+      },
+      {
+       "at": "Ida bekommt einen",
+       "mood": "smile"
+      },
+      {
+       "at": "Ganz weg ist",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber jetzt weiß",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Die Lehrerin wird",
+       "end:sie ansprechen"
+      ]
+     ],
+     "hop": "Aber jetzt weiß"
+    },
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#E59AA0",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 800,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "Am nächsten Morgen",
+     "gestures": [
+      {
+       "at": "und Mama will",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "prop",
+     "kind": "phone",
+     "x": 880,
+     "y": 1230,
+     "w": 60,
+     "h": 110,
+     "in": "always",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Ida glaubt Probleme",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Ida glaubt Probleme",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "ida0",
+     "text": "Die Lehrerin wird *sauer*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "Die Lehrerin wird"
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "ida0",
+     "text": "Die Lehrerin wird *sauer*, wenn meine Eltern sie ansprechen.",
+     "x": 450,
+     "y": 965,
+     "maxW": 320,
+     "size": 34,
+     "in": "Die Lehrerin wird",
+     "out": "Dabei mag Ida"
+    },
+    {
+     "id": "i8",
+     "type": "icon",
+     "kind": "heart",
+     "x": 470,
+     "y": 1060,
+     "size": 60,
+     "in": "Dabei mag Ida",
+     "out": "Ida glaubt Probleme"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Ida, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Ida ist neun",
+     "out": "und Mama will"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Mama will *Frau Wagner anrufen*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "und Mama will",
+     "out": "Dabei mag Ida"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "dabei: *Ida mag sie sehr*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei mag Ida",
+     "out": "Ida glaubt Probleme"
+    }
+   ]
+  },
+  {
+   "at": "Ida glaubt Probleme",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 90,
+     "legs": 0,
+     "ground": 850,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "rechnen",
+       "lesen",
+       "schreiben"
+      ],
+      [
+       "gard"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Frau Wagner",
+       "color": "idea",
+       "size": 42,
+       "in": "Oben Frau Wagner",
+       "states": [
+        {
+         "at": "Aber jetzt weiß",
+         "state": "gold"
+        }
+       ]
+      },
+      "rechnen": {
+       "label": "Rechnen",
+       "color": "baby",
+       "size": 30,
+       "in": "Rechnen"
+      },
+      "lesen": {
+       "label": "Lesen",
+       "color": "baby",
+       "size": 30,
+       "in": "Lesen"
+      },
+      "schreiben": {
+       "label": "Schreiben",
+       "color": "baby",
+       "size": 30,
+       "in": "Schreiben"
+      },
+      "gard": {
+       "label": "die Garderobe",
+       "color": "fresh",
+       "size": 30,
+       "states": [
+        {
+         "at": "Oben Frau Wagner",
+         "state": "empty"
+        },
+        {
+         "at": "gehört zu meiner+0.9",
+         "state": "gold+check"
+        }
+       ],
+       "sub": "alle fühlen sich sicher",
+       "emptyLabel": "?"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "gnode",
+     "type": "node",
+     "x": 860,
+     "y": 880,
+     "w": 280,
+     "h": 76,
+     "label": "die Garderobe",
+     "size": 34,
+     "color": "baby",
+     "in": "Die Garderobe hat",
+     "out": "gehört zu meiner+1.0",
+     "states": [
+      {
+       "at": "keinen Platz",
+       "state": "cross"
+      },
+      {
+       "at": "gehört zu meiner",
+       "state": "normal"
+      }
+     ],
+     "moves": [
+      {
+       "at": "gehört zu meiner",
+       "x": 540,
+       "y": 777.0,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Garderobe? *Geht sie nichts an.*",
+     "x": 540,
+     "y": 970,
+     "color": "plum",
+     "in": "Ida glaubt Probleme",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 970,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter sieht Ida"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "nur, was *vorne an der Tafel* passiert",
+     "x": 540,
+     "y": 970,
+     "color": "plum",
+     "in": "Darunter sieht Ida",
+     "out": "Darum fühlt sich"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Anruf = *Stören*",
+     "x": 540,
+     "y": 970,
+     "color": "rose",
+     "in": "Darum fühlt sich",
+     "out": "Klingt logisch"
+    }
+   ]
+  },
+  {
+   "at": "Klingt logisch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Klingt logisch? *Ist es aber nicht.*",
+     "x": 540,
+     "y": 970,
+     "color": "rose",
+     "in": "Klingt logisch",
+     "out": "Am nächsten Morgen"
+    }
+   ]
+  },
+  {
+   "at": "Am nächsten Morgen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "p17",
+     "type": "prop",
+     "kind": "bench",
+     "x": 640,
+     "w": 440,
+     "h": 150,
+     "in": "Am nächsten Morgen",
+     "out": "end"
+    },
+    {
+     "id": "p18",
+     "type": "prop",
+     "kind": "sign",
+     "x": 900,
+     "w": 150,
+     "h": 110,
+     "text": [
+      "3a"
+     ],
+     "size": 44,
+     "in": "Am nächsten Morgen",
+     "out": "end"
+    },
+    {
+     "id": "p19",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 520,
+     "y": 1250,
+     "w": 80,
+     "h": 100,
+     "color": "#B8A6D9",
+     "in": "Am nächsten Morgen",
+     "out": "end"
+    },
+    {
+     "id": "p20",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 650,
+     "y": 1250,
+     "w": 80,
+     "h": 100,
+     "color": "#9FD3C7",
+     "in": "Am nächsten Morgen",
+     "out": "end"
+    },
+    {
+     "id": "p21",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 770,
+     "y": 1250,
+     "w": 80,
+     "h": 100,
+     "color": "#F2C94C",
+     "in": "Am nächsten Morgen",
+     "out": "end"
+    },
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "dark",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#3E8A8A",
+     "pants": "#5B5F7A",
+     "id": "wagner0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "in": "Am nächsten Morgen",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Doch Frau Wagner",
+       "mood": "smile"
+      },
+      {
+       "at": "Gut dass deine",
+       "mood": "smile"
+      },
+      {
+       "at": "Und Frau Wagner",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber jetzt weiß",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Und Frau Wagner",
+       "x": 720,
+       "dur": 0.8
+      }
+     ],
+     "talk": [
+      [
+       "Gut dass deine",
+       "end:wie Rechnen"
+      ]
+     ]
+    },
+    {
+     "id": "b22",
+     "type": "bubble",
+     "from": "wagner0",
+     "text": "Gut, dass deine Mama *angerufen* hat.",
+     "x": 720,
+     "y": 950,
+     "maxW": 320,
+     "size": 36,
+     "in": "Gut dass deine",
+     "out": "Dass sich hier"
+    },
+    {
+     "id": "b23",
+     "type": "bubble",
+     "from": "wagner0",
+     "text": "Dass sich hier alle *sicher* fühlen, gehört zu meiner Arbeit. Genauso wie Rechnen.",
+     "x": 700,
+     "y": 950,
+     "maxW": 360,
+     "size": 32,
+     "in": "Dass sich hier",
+     "out": "Und dann ist"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "morgens: *Frau Wagner wartet*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Am nächsten Morgen",
+     "out": "Doch Frau Wagner"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "*nicht sauer*",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Doch Frau Wagner",
+     "out": "Gut dass deine"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes* passiert:",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "Ida bekommt einen"
+    }
+   ]
+  },
+  {
+   "at": "Ida bekommt einen",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9FD6C2",
+     "pants": "#6B6F8A",
+     "id": "lotta0",
+     "type": "figure",
+     "x": 450,
+     "look": "left",
+     "mood": "smile",
+     "in": "Ida bekommt einen",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Aber jetzt weiß",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "medium",
+     "shirt": "#E07A7A",
+     "pants": "#5E6A8A",
+     "id": "luis0",
+     "type": "figure",
+     "x": 900,
+     "look": "left",
+     "mood": "sad",
+     "in": "Und Frau Wagner",
+     "out": "In Idas Schrank"
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#5B6E8C",
+     "id": "tobi0",
+     "type": "figure",
+     "x": 1010,
+     "look": "left",
+     "mood": "worried",
+     "in": "Und Frau Wagner",
+     "out": "In Idas Schrank"
+    },
+    {
+     "id": "i27",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1060,
+     "size": 46,
+     "in": "Aber jetzt weiß",
+     "out": "end"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "neuer Haken: *neben Lotta*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Ida bekommt einen",
+     "out": "Und Frau Wagner"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "mit Luis und Tobi: *ohne die anderen*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Und Frau Wagner",
+     "out": "In Idas Schrank"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "neue Schublade: *die Garderobe*",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "In Idas Schrank",
+     "out": "Ganz weg ist"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "am Turntag: *noch mulmig*",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Ganz weg ist",
+     "out": "Aber jetzt weiß"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "Ida weiß, *wen sie fragen kann*",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Aber jetzt weiß",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei mag Ida",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Ida glaubt Probleme",
+   "x": 540,
+   "y": 900
+  },
+  {
+   "at": "Die Garderobe hat",
+   "x": 800,
+   "y": 1010
+  },
+  {
+   "at": "Klingt logisch",
+   "x": 540,
+   "y": 900
+  },
+  {
+   "at": "Doch Frau Wagner",
+   "x": 540,
+   "y": 900
+  },
+  {
+   "at": "gehört zu meiner",
+   "x": 540,
+   "y": 777
+  },
+  {
+   "at": "In Idas Schrank",
+   "x": 540,
+   "y": 777
+  },
+  {
+   "at": "Aber jetzt weiß",
+   "x": 540,
+   "y": 900
+  }
+ ]
+}

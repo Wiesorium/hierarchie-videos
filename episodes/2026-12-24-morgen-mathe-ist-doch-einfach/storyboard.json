@@ -1,0 +1,655 @@
+{
+ "slug": "mathe-ist-doch-einfach",
+ "title": "Zu Hause heißt es: „Mathe ist doch einfach!“",
+ "cta": "eltern",
+ "hero": "julian0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Mathe ist doch einfach!“",
+   "card": [
+    "Papa will helfen.",
+    "*Julian will weg.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Julian ist acht und sitzt mit Papa Thomas bei der Hausübung. „Mathe ist doch einfach!“, sagt Papa und rechnet achtunddreißig plus sieben in einer Sekunde vor. Julian klappt das Heft zu, dabei wollte Papa nur helfen.",
+  "block1": "„Einfach“ sagt, wie hoch Papa im Schrank steht, nicht wie schwer die Aufgabe für Julian ist. Schau dir das als Schrank an. Für Papa ist achtunddreißig plus sieben eine einzige Schublade, ganz oben, seit dreißig Jahren. Für Julian sind es drei Stufen. Bis zur Vierzig. Die Sieben zerlegen. Vierzig plus fünf.",
+  "rehook1": "Solche Sätze nenne ich Von-oben-Sätze.",
+  "block2": "Ein Von-oben-Satz ist von oben gesehen wahr. Von unten hört Julian etwas anderes: Wenn es einfach ist und ich es nicht kann, dann stimmt was mit mir nicht. Darum klappt er das Heft zu. Lieber gar nicht rechnen, als vor Papa zu langsam sein.",
+  "rehook2": "Gleiche Rechnung. Völlig andere Treppe.",
+  "block3": "Am nächsten Tag sagt Papa etwas anderes: „Für mich ist das inzwischen leicht. Zeig mir, wo du gerade stehst.“ Julian zeigt: Bis zur Vierzig kann er. Vierzig plus fünf auch. Nur das Zerlegen fehlt. Papa nickt. „Dann üben wir nur das.“ Julian macht das Heft wieder auf.",
+  "closing": "Welchen Von-oben-Satz hört dein Kind zu Hause?",
+  "cta": "Sag statt „Das ist doch einfach!“ lieber: „Zeig mir, wo du gerade stehst.“ Folg mir für mehr solche Sätze."
+ },
+ "question": [
+  "Welchen Von-oben-Satz",
+  "hört dein Kind zu Hause?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "„Zeig mir, wo du",
+   "gerade stehst.“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#5DA9E9",
+     "pants": "#7A7F8C",
+     "id": "julian0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Julian klappt das",
+       "mood": "sad"
+      },
+      {
+       "at": "Einfach sagt wie",
+       "mood": "neutral"
+      },
+      {
+       "at": "Von unten hört",
+       "mood": "sad"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "mood": "neutral"
+      },
+      {
+       "at": "Julian zeigt",
+       "mood": "open"
+      },
+      {
+       "at": "Dann üben wir",
+       "mood": "smile"
+      },
+      {
+       "at": "Julian macht das",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Julian zeigt",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "hop": "Julian macht das"
+    },
+    {
+     "role": "papa",
+     "hair": "bald",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#7D8B4F",
+     "pants": "#4F5560",
+     "id": "thomas0",
+     "type": "figure",
+     "x": 830,
+     "look": "left",
+     "mood": "grin",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Julian klappt das",
+       "mood": "wow"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "mood": "smile"
+      },
+      {
+       "at": "Papa nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "Julian macht das",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Papa nickt",
+       "kind": "point",
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Mathe ist doch",
+       "end:doch einfach"
+      ],
+      [
+       "Für mich ist",
+       "end:gerade stehst"
+      ],
+      [
+       "Dann üben wir",
+       "end:nur das"
+      ]
+     ]
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 470,
+     "y": 1322,
+     "w": 170,
+     "h": 70,
+     "text": [
+      "Mathe"
+     ],
+     "size": 22,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Einfach sagt wie",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Einfach sagt wie",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "thomas0",
+     "text": "Mathe ist doch *einfach*!",
+     "x": 540,
+     "y": 1000,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "Mathe ist doch"
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "thomas0",
+     "text": "Mathe ist doch *einfach*!",
+     "x": 560,
+     "y": 1030,
+     "maxW": 300,
+     "size": 38,
+     "in": "Mathe ist doch",
+     "out": "Julian klappt das"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Julian, acht, *2. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Julian ist acht",
+     "out": "und sitzt mit"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "*Hausübung* mit Papa Thomas",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "und sitzt mit",
+     "out": "Julian klappt das"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Heft *zu*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Julian klappt das",
+     "out": "dabei wollte Papa"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Papa wollte *nur helfen*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "dabei wollte Papa",
+     "out": "Einfach sagt wie"
+    }
+   ]
+  },
+  {
+   "at": "Einfach sagt wie",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "julschrank",
+     "type": "cabinet",
+     "x": 290,
+     "y": 470,
+     "w": 440,
+     "rowH": 72,
+     "legs": 0,
+     "ground": 884,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "a"
+      ],
+      [
+       "b"
+      ],
+      [
+       "c"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "38 + 7",
+       "color": "kids",
+       "size": 36,
+       "in": "Für Julian sind"
+      },
+      "a": {
+       "label": "bis zur 40",
+       "color": "fresh",
+       "size": 26,
+       "in": "Für Julian sind+0.8",
+       "states": [
+        {
+         "at": "Julian zeigt+0.6",
+         "state": "check"
+        }
+       ]
+      },
+      "b": {
+       "label": "7 = 2 + 5 zerlegen",
+       "color": "fresh",
+       "size": 26,
+       "in": "Für Julian sind+1.6",
+       "states": [
+        {
+         "at": "Nur das Zerlegen",
+         "state": "question+red"
+        },
+        {
+         "at": "Dann üben wir",
+         "state": "glow"
+        }
+       ]
+      },
+      "c": {
+       "label": "40 + 5",
+       "color": "fresh",
+       "size": 26,
+       "in": "Für Julian sind+2.4",
+       "states": [
+        {
+         "at": "Julian zeigt+2.0",
+         "state": "check"
+        }
+       ]
+      }
+     },
+     "in": "Für Julian sind",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "papaschrank",
+     "type": "cabinet",
+     "x": 790,
+     "y": 470,
+     "w": 440,
+     "rowH": 72,
+     "legs": 0,
+     "ground": 620,
+     "rows": [
+      [
+       "oben"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "38 + 7 = 45",
+       "color": "idea",
+       "size": 36,
+       "in": "Für Papa ist",
+       "sub": "eine Schublade"
+      }
+     },
+     "in": "Für Papa ist",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "„einfach“: *wie hoch Papa steht*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Einfach sagt wie",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Für Papa ist"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Papa: *eine Schublade*, ganz oben",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Für Papa ist",
+     "out": "Für Julian sind"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Julian: *drei Stufen*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Für Julian sind",
+     "out": "Solche Sätze nenne"
+    }
+   ]
+  },
+  {
+   "at": "Solche Sätze nenne",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st16",
+     "type": "stamp",
+     "text": "Von-oben-Satz",
+     "x": 540,
+     "y": 1050,
+     "rot": -0.06,
+     "size": 58,
+     "in": "Solche Sätze nenne",
+     "out": "ist von oben gesehen"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Solche Sätze nenne ich:",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Solche Sätze nenne",
+     "out": "ist von oben gesehen"
+    }
+   ]
+  },
+  {
+   "at": "ist von oben gesehen",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "b18",
+     "type": "thought",
+     "from": "julian0",
+     "text": "Wenn es *einfach* ist und ich es nicht kann …",
+     "x": 430,
+     "y": 1000,
+     "maxW": 320,
+     "size": 32,
+     "in": "Von unten hört",
+     "out": "Darum klappt er"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "von oben: *wahr*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "ist von oben gesehen",
+     "out": "Von unten hört"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "von unten: *mit mir stimmt was nicht*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Von unten hört",
+     "out": "Darum klappt er"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "lieber *gar nicht* rechnen",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Darum klappt er",
+     "out": "Gleiche Rechnung Völlig"
+    }
+   ]
+  },
+  {
+   "at": "Gleiche Rechnung Völlig",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "Gleiche Rechnung. *Völlig andere Treppe.*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Gleiche Rechnung Völlig",
+     "out": "Am nächsten Tag"
+    }
+   ]
+  },
+  {
+   "at": "Am nächsten Tag",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b23",
+     "type": "bubble",
+     "from": "thomas0",
+     "text": "Für mich ist das inzwischen leicht. Zeig mir, wo du gerade *stehst*.",
+     "x": 560,
+     "y": 1040,
+     "maxW": 320,
+     "size": 32,
+     "in": "Für mich ist",
+     "out": "Julian zeigt"
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "thomas0",
+     "text": "Dann üben wir *nur* *das*.",
+     "x": 580,
+     "y": 1050,
+     "maxW": 280,
+     "size": 38,
+     "in": "Dann üben wir",
+     "out": "Julian macht das"
+    },
+    {
+     "id": "i25",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1060,
+     "size": 46,
+     "in": "Julian macht das",
+     "out": "end"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "am nächsten Tag: *ein anderer Satz*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Am nächsten Tag",
+     "out": "Julian zeigt"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Julian zeigt: *wo er steht*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Julian zeigt",
+     "out": "Nur das Zerlegen"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "fehlt: *nur das Zerlegen*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Nur das Zerlegen",
+     "out": "Julian macht das"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "Heft *wieder auf*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Julian macht das",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "dabei wollte Papa",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Einfach sagt wie",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "Für Julian sind",
+   "x": 290,
+   "y": 560
+  },
+  {
+   "at": "Solche Sätze nenne",
+   "x": 540,
+   "y": 1050
+  },
+  {
+   "at": "Von unten hört",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "Für mich ist",
+   "x": 560,
+   "y": 1040
+  },
+  {
+   "at": "Nur das Zerlegen",
+   "x": 290,
+   "y": 744
+  },
+  {
+   "at": "Julian macht das",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}

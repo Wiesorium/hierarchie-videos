@@ -1,0 +1,739 @@
+{
+ "slug": "sie-fragt-genau-den-schritt",
+ "title": "Sie fragt genau den Schritt, den ich nicht versteh – und wartet.",
+ "cta": "kommentieren",
+ "hero": "julian0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie fragt genau den Schritt.“",
+   "card": [
+    "Über den Zehner?",
+    "*Und sie wartet.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Julian ist acht, und an der Tafel fragt Frau Hofer: „Wie kommst du über den Zehner?“ Genau den Schritt versteht Julian nicht, und sie wartet. Pech, denkt er, aber es war kein Pech.",
+  "block1": "Frau Hofer fragt genau diesen Schritt, weil sie ihn sucht, nicht um Julian zu erwischen. Schau dir das als Schrank an. Oben: achtunddreißig plus sieben. Darunter drei Schritte. Bis zur Vierzig fehlen zwei. Die Sieben in zwei und fünf zerlegen. Vierzig plus fünf. Den ersten und den letzten kann Julian. Nur der mittlere fehlt.",
+  "rehook1": "Merk dir die Sieben. Die wird gleich wichtig.",
+  "block2": "Julian sagt nichts, und das Warten wird immer länger. Dann sagt er leise: „Den Schritt versteh ich nicht.“ Frau Hofer nickt. „Danke. Genau den wollte ich finden.“ Sie malt sieben Punkte an die Tafel, zwei rot und fünf blau.",
+  "rehook2": "Ganz kurz noch das, dann kommt das Beste.",
+  "block3": "Die anderen Kinder schauen auf die Punkte, nicht auf Julian. Julian zählt die roten und legt sie zur Achtunddreißig. Vierzig. Dann die blauen. Fünfundvierzig. Die fehlende Schublade ist jetzt da, noch wackelig. Und Julian weiß: Sagen, welcher Schritt fehlt, ist an der Tafel erlaubt.",
+  "closing": "Weiß dein Kind, dass es sagen darf: Diesen Schritt versteh ich nicht?",
+  "cta": "Schreib mir „darf“ oder „traut sich nicht“ in die Kommentare."
+ },
+ "question": [
+  "Weiß dein Kind, dass es sagen darf:",
+  "„Diesen Schritt versteh ich nicht“?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "„darf“ oder",
+   "„traut sich nicht“"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 700,
+     "y": 1060,
+     "w": 480,
+     "h": 280,
+     "text": [
+      "38 + 7",
+      "über den Zehner?"
+     ],
+     "size": 44,
+     "in": "always",
+     "out": "Frau Hofer fragt genau"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#5DA9E9",
+     "pants": "#7A7F8C",
+     "id": "julian0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "aber es war",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nur der mittlere",
+       "mood": "worried"
+      },
+      {
+       "at": "Julian sagt nichts",
+       "mood": "scared"
+      },
+      {
+       "at": "Den Schritt versteh",
+       "mood": "sad"
+      },
+      {
+       "at": "Danke Genau den",
+       "mood": "wow"
+      },
+      {
+       "at": "Die anderen Kinder",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dann die blauen",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Den Schritt versteh",
+       "end:versteh ich nicht"
+      ]
+     ],
+     "hop": "Und Julian weiß"
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#E0B44C",
+     "pants": "#5B5F7A",
+     "id": "hofer0",
+     "type": "figure",
+     "x": 960,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Julian sagt nichts",
+       "mood": "neutral"
+      },
+      {
+       "at": "Frau Hofer nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "Dann die blauen",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Sie malt",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Wie kommst du",
+       "end:den Zehner"
+      ],
+      [
+       "Danke Genau den",
+       "end:ich finden"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Frau Hofer fragt genau",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Frau Hofer fragt genau",
+     "beat": true,
+     "bpm": 140,
+     "z": 3.8
+    },
+    {
+     "id": "b4",
+     "type": "thought",
+     "from": "julian0",
+     "text": "Sie fragt genau den *Schritt*.",
+     "x": 380,
+     "y": 860,
+     "maxW": 300,
+     "size": 38,
+     "in": "always",
+     "out": "Wie kommst du"
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "hofer0",
+     "text": "Wie kommst du über den *Zehner*?",
+     "x": 800,
+     "y": 890,
+     "maxW": 300,
+     "size": 36,
+     "in": "Wie kommst du",
+     "out": "Genau den Schritt"
+    },
+    {
+     "id": "b6",
+     "type": "thought",
+     "from": "julian0",
+     "text": "*Pech.*",
+     "x": 400,
+     "y": 870,
+     "maxW": 200,
+     "size": 44,
+     "in": "Pech denkt er",
+     "out": "Frau Hofer fragt genau"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Julian, acht, *2. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Julian ist acht",
+     "out": "Genau den Schritt"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "genau *der* Schritt, und sie *wartet*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Genau den Schritt",
+     "out": "aber es war"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "*kein Pech*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "aber es war",
+     "out": "Frau Hofer fragt genau"
+    }
+   ]
+  },
+  {
+   "at": "Frau Hofer fragt genau",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "s1",
+       "s2",
+       "s3"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "38 + 7",
+       "color": "idea",
+       "size": 48,
+       "in": "Schau dir das+0.8",
+       "states": [
+        {
+         "at": "Und Julian weiß",
+         "state": "gold"
+        }
+       ]
+      },
+      "s1": {
+       "label": "bis zur 40",
+       "color": "fresh",
+       "size": 30,
+       "in": "Darunter+0.8",
+       "states": [
+        {
+         "at": "Den ersten und",
+         "state": "check"
+        }
+       ],
+       "sub": "+ 2"
+      },
+      "s2": {
+       "label": "7 = 2 + 5",
+       "color": "kids",
+       "size": 32,
+       "in": "zerlegen",
+       "states": [
+        {
+         "at": "Nur der mittlere",
+         "state": "question+red"
+        },
+        {
+         "at": "Die fehlende Schublade",
+         "state": "glow"
+        },
+        {
+         "at": "Und Julian weiß",
+         "state": "gold+check"
+        }
+       ],
+       "sub": "zerlegen"
+      },
+      "s3": {
+       "label": "40 + 5",
+       "color": "fresh",
+       "size": 30,
+       "in": "zerlegen+1.2",
+       "states": [
+        {
+         "at": "Den ersten und+0.5",
+         "state": "check"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "nicht erwischen: *suchen*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Frau Hofer fragt genau",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "*drei* Schritte",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter",
+     "out": "Nur der mittlere"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "*nur der mittlere fehlt*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Nur der mittlere",
+     "out": "Merk dir die"
+    }
+   ]
+  },
+  {
+   "at": "Merk dir die",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st14",
+     "type": "stamp",
+     "text": "7",
+     "x": 540,
+     "y": 1010,
+     "rot": -0.06,
+     "size": 80,
+     "in": "Merk dir die",
+     "out": "Julian sagt nichts"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Merk dir *die Sieben*.",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Merk dir die",
+     "out": "Julian sagt nichts"
+    }
+   ]
+  },
+  {
+   "at": "Julian sagt nichts",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "tafel2",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 700,
+     "y": 1060,
+     "w": 480,
+     "h": 280,
+     "text": [
+      "38 + 7"
+     ],
+     "size": 50,
+     "in": "Julian sagt nichts",
+     "out": "end"
+    },
+    {
+     "id": "i17",
+     "type": "icon",
+     "kind": "clock",
+     "x": 170,
+     "y": 900,
+     "size": 70,
+     "in": "und das Warten",
+     "out": "Den Schritt versteh"
+    },
+    {
+     "id": "b18",
+     "type": "bubble",
+     "from": "julian0",
+     "text": "Den Schritt versteh ich *nicht*.",
+     "x": 400,
+     "y": 870,
+     "maxW": 280,
+     "size": 36,
+     "in": "Den Schritt versteh",
+     "out": "Frau Hofer nickt"
+    },
+    {
+     "id": "b19",
+     "type": "bubble",
+     "from": "hofer0",
+     "text": "Danke. Genau den wollte ich *finden*.",
+     "x": 800,
+     "y": 890,
+     "maxW": 300,
+     "size": 36,
+     "in": "Danke Genau den",
+     "out": "Sie malt"
+    },
+    {
+     "id": "pkt0",
+     "type": "icon",
+     "kind": "planet",
+     "x": 560,
+     "y": 1120,
+     "size": 34,
+     "in": "Sie malt+0.00",
+     "out": "end",
+     "color": "#E58E8E",
+     "z": 7
+    },
+    {
+     "id": "pkt1",
+     "type": "icon",
+     "kind": "planet",
+     "x": 606,
+     "y": 1120,
+     "size": 34,
+     "in": "Sie malt+0.12",
+     "out": "end",
+     "color": "#E58E8E",
+     "z": 7
+    },
+    {
+     "id": "pkt2",
+     "type": "icon",
+     "kind": "planet",
+     "x": 672,
+     "y": 1120,
+     "size": 34,
+     "in": "Sie malt+0.24",
+     "out": "end",
+     "color": "#7FA7D9",
+     "z": 7
+    },
+    {
+     "id": "pkt3",
+     "type": "icon",
+     "kind": "planet",
+     "x": 718,
+     "y": 1120,
+     "size": 34,
+     "in": "Sie malt+0.36",
+     "out": "end",
+     "color": "#7FA7D9",
+     "z": 7
+    },
+    {
+     "id": "pkt4",
+     "type": "icon",
+     "kind": "planet",
+     "x": 764,
+     "y": 1120,
+     "size": 34,
+     "in": "Sie malt+0.48",
+     "out": "end",
+     "color": "#7FA7D9",
+     "z": 7
+    },
+    {
+     "id": "pkt5",
+     "type": "icon",
+     "kind": "planet",
+     "x": 810,
+     "y": 1120,
+     "size": 34,
+     "in": "Sie malt+0.60",
+     "out": "end",
+     "color": "#7FA7D9",
+     "z": 7
+    },
+    {
+     "id": "pkt6",
+     "type": "icon",
+     "kind": "planet",
+     "x": 856,
+     "y": 1120,
+     "size": 34,
+     "in": "Sie malt+0.72",
+     "out": "end",
+     "color": "#7FA7D9",
+     "z": 7
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Julian sagt *nichts*",
+     "x": 540,
+     "y": 850,
+     "color": "plum",
+     "in": "Julian sagt nichts",
+     "out": "und das Warten"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "das Warten: *immer länger*",
+     "x": 540,
+     "y": 850,
+     "color": "rose",
+     "in": "und das Warten",
+     "out": "Den Schritt versteh"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "Ganz kurz noch das, *dann kommt das Beste*.",
+     "x": 540,
+     "y": 850,
+     "color": "rose",
+     "in": "Ganz kurz noch",
+     "out": "Die anderen Kinder"
+    }
+   ]
+  },
+  {
+   "at": "Die anderen Kinder",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "i30",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1060,
+     "size": 46,
+     "in": "Und Julian weiß",
+     "out": "end"
+    },
+    {
+     "id": "t31",
+     "type": "tag",
+     "text": "alle schauen *auf die Punkte*",
+     "x": 540,
+     "y": 850,
+     "color": "plum",
+     "in": "Die anderen Kinder",
+     "out": "Julian zählt die"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "rote dazu: *40*",
+     "x": 540,
+     "y": 850,
+     "color": "plum",
+     "in": "Julian zählt die",
+     "out": "Dann die blauen"
+    },
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "blaue dazu: *45*",
+     "x": 540,
+     "y": 850,
+     "color": "rose",
+     "in": "Dann die blauen",
+     "out": "Die fehlende Schublade"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "die fehlende Schublade: *da*",
+     "x": 540,
+     "y": 850,
+     "color": "plum",
+     "in": "Die fehlende Schublade",
+     "out": "Und Julian weiß"
+    },
+    {
+     "id": "t35",
+     "type": "tag",
+     "text": "*Sagen ist erlaubt.*",
+     "x": 540,
+     "y": 850,
+     "color": "rose",
+     "in": "Und Julian weiß",
+     "out": "end"
+    },
+    {
+     "id": "pkt0",
+     "type": "icon",
+     "kind": "planet",
+     "x": 560,
+     "y": 1120,
+     "size": 34,
+     "color": "#E58E8E",
+     "z": 7,
+     "moves": [
+      {
+       "at": "Julian zählt die",
+       "x": 520,
+       "y": 1010,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "pkt1",
+     "type": "icon",
+     "kind": "planet",
+     "x": 606,
+     "y": 1120,
+     "size": 34,
+     "color": "#E58E8E",
+     "z": 7,
+     "moves": [
+      {
+       "at": "Julian zählt die",
+       "x": 560,
+       "y": 1010,
+       "dur": 0.9
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "aber es war",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Frau Hofer fragt genau",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Nur der mittlere",
+   "x": 540,
+   "y": 686
+  },
+  {
+   "at": "Merk dir die",
+   "x": 540,
+   "y": 1010
+  },
+  {
+   "at": "Den Schritt versteh",
+   "x": 400,
+   "y": 870
+  },
+  {
+   "at": "Sie malt",
+   "x": 700,
+   "y": 1120
+  },
+  {
+   "at": "Dann die blauen",
+   "x": 700,
+   "y": 1120
+  },
+  {
+   "at": "Und Julian weiß",
+   "x": 540,
+   "y": 850
+  }
+ ]
+}

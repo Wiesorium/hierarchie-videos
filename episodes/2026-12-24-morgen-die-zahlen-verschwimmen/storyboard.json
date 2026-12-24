@@ -1,0 +1,636 @@
+{
+ "slug": "die-zahlen-verschwimmen",
+ "title": "Die Zahlen verschwimmen – ich weiß nicht mal, wie ich anfangen soll.",
+ "cta": "folgen",
+ "hero": "julian0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die Zahlen verschwimmen.“",
+   "card": [
+    "Vorne an der Tafel.",
+    "*Alle warten.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Julian ist acht und steht an der Tafel, vor ihm: achtunddreißig plus sieben. „Die Zahlen verschwimmen, ich weiß nicht mal, wie ich anfangen soll“, denkt er. Dabei hat er genau so eine Rechnung gestern daheim in einer Minute gelöst.",
+  "block1": "An der Tafel rechnet Julian nicht eine Aufgabe, sondern zwei auf einmal. Schau dir das als Schrank an. Oben: vorrechnen. Darunter links: rechnen. Das kann er, daheim klappt es fast jedes Mal. Darunter rechts: zuschauen lassen. Zwanzig Augen im Rücken. Diese Schublade hat Julian noch nie geübt.",
+  "rehook1": "Warte, es wird noch schlimmer.",
+  "block2": "Hinter ihm flüstert jemand. Frau Hofer sagt freundlich: „Lass dir Zeit.“ Aber jede Sekunde fühlt sich an wie eine Minute. Die zweite Schublade wird so schwer, dass für die erste kein Platz mehr bleibt. Nach einer halben Minute darf Julian sich setzen, ohne Ergebnis.",
+  "rehook2": "Diesen Schritt überspringen fast alle.",
+  "block3": "Daheim üben fast alle nur das Rechnen. Julians Papa übt mit ihm das Zuschauen-Lassen. An der Kühlschranktür hängt jetzt eine kleine Tafel, und jeden Abend rechnet Julian dort eine Aufgabe vor. Papa und seine Schwester Sophie schauen extra genau zu. Am ersten Abend verschwimmen die Zahlen wieder. Am dritten nicht mehr.",
+  "closing": "Welche Schublade hat dein Kind noch nie geübt?",
+  "cta": "Folg mir, wenn bei deinem Kind an der Tafel auch die Zahlen verschwimmen."
+ },
+ "question": [
+  "Welche Schublade hat",
+  "dein Kind noch nie geübt?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn an der Tafel auch",
+   "die Zahlen verschwimmen"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 700,
+     "y": 1060,
+     "w": 480,
+     "h": 280,
+     "text": [
+      "38 + 7 = ?"
+     ],
+     "size": 56,
+     "in": "always",
+     "out": "An der Tafel rechnet"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#5DA9E9",
+     "pants": "#7A7F8C",
+     "id": "julian0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat er",
+       "mood": "neutral"
+      },
+      {
+       "at": "An der Tafel rechnet",
+       "mood": "neutral"
+      },
+      {
+       "at": "Augen im Rücken",
+       "mood": "scared"
+      },
+      {
+       "at": "Hinter ihm flüstert",
+       "mood": "scared"
+      },
+      {
+       "at": "Nach einer halben",
+       "mood": "sad"
+      },
+      {
+       "at": "Daheim üben fast",
+       "mood": "neutral"
+      },
+      {
+       "at": "Am ersten Abend",
+       "mood": "worried"
+      },
+      {
+       "at": "Am dritten nicht",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Daheim üben fast",
+       "x": 330,
+       "dur": 0.8
+      }
+     ],
+     "hop": "Am dritten nicht"
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#E0B44C",
+     "pants": "#5B5F7A",
+     "id": "hofer0",
+     "type": "figure",
+     "x": 960,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "Daheim üben fast",
+     "moods": [
+      {
+       "at": "Hinter ihm flüstert",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Lass dir Zeit",
+       "end:Lass dir Zeit"
+      ]
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "An der Tafel rechnet",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "An der Tafel rechnet",
+     "beat": true,
+     "bpm": 140,
+     "z": 3.8
+    },
+    {
+     "id": "b4",
+     "type": "thought",
+     "from": "julian0",
+     "text": "Die Zahlen *verschwimmen*.",
+     "x": 380,
+     "y": 860,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "Die Zahlen verschwimmen"
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "julian0",
+     "text": "Ich weiß nicht mal, wie ich *anfangen* soll.",
+     "x": 380,
+     "y": 860,
+     "maxW": 320,
+     "size": 34,
+     "in": "Die Zahlen verschwimmen",
+     "out": "Dabei hat er"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Julian, acht, *2. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Julian ist acht",
+     "out": "Dabei hat er"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "gestern daheim: *eine Minute*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat er",
+     "out": "An der Tafel rechnet"
+    }
+   ]
+  },
+  {
+   "at": "An der Tafel rechnet",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "rechnen",
+       "zuschauen"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "vorrechnen",
+       "color": "idea",
+       "size": 44,
+       "in": "Oben vorrechnen",
+       "states": [
+        {
+         "at": "Am dritten nicht",
+         "state": "gold"
+        }
+       ]
+      },
+      "rechnen": {
+       "label": "rechnen",
+       "color": "fresh",
+       "size": 36,
+       "in": "Darunter links rechnen",
+       "states": [
+        {
+         "at": "Das kann er",
+         "state": "check"
+        },
+        {
+         "at": "kein Platz mehr",
+         "state": "dim"
+        },
+        {
+         "at": "Am dritten nicht",
+         "state": "check"
+        }
+       ],
+       "sub": "daheim: klappt"
+      },
+      "zuschauen": {
+       "label": "zuschauen lassen",
+       "color": "kids",
+       "size": 36,
+       "in": "Darunter rechts zuschauen",
+       "states": [
+        {
+         "at": "Diese Schublade hat",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Die zweite Schublade",
+         "state": "shake"
+        },
+        {
+         "at": "Papa und seine",
+         "state": "glow"
+        },
+        {
+         "at": "Am dritten nicht",
+         "state": "gold+check"
+        }
+       ],
+       "sub": "noch nie geübt"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "nicht eine Aufgabe, *sondern zwei*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "An der Tafel rechnet",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Augen im Rücken"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "*zwanzig Augen* im Rücken",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Augen im Rücken",
+     "out": "Diese Schublade hat"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "*noch nie geübt*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Diese Schublade hat",
+     "out": "Warte es wird"
+    }
+   ]
+  },
+  {
+   "at": "Warte es wird",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Warte, es wird *noch schlimmer*.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Warte es wird",
+     "out": "Hinter ihm flüstert"
+    }
+   ]
+  },
+  {
+   "at": "Hinter ihm flüstert",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "tafel2",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 700,
+     "y": 1060,
+     "w": 480,
+     "h": 280,
+     "text": [
+      "38 + 7 = ?"
+     ],
+     "size": 56,
+     "in": "Hinter ihm flüstert",
+     "out": "Daheim üben fast"
+    },
+    {
+     "id": "b14",
+     "type": "bubble",
+     "from": "hofer0",
+     "text": "Lass dir *Zeit*.",
+     "x": 820,
+     "y": 900,
+     "maxW": 240,
+     "size": 40,
+     "in": "Lass dir Zeit",
+     "out": "Aber jede Sekunde"
+    },
+    {
+     "id": "i15",
+     "type": "icon",
+     "kind": "clock",
+     "x": 170,
+     "y": 880,
+     "size": 80,
+     "in": "Aber jede Sekunde",
+     "out": "Daheim üben fast"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "hinten: *Flüstern*",
+     "x": 540,
+     "y": 830,
+     "color": "plum",
+     "in": "Hinter ihm flüstert",
+     "out": "Aber jede Sekunde"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "jede Sekunde: *eine Minute*",
+     "x": 540,
+     "y": 830,
+     "color": "rose",
+     "in": "Aber jede Sekunde",
+     "out": "Die zweite Schublade"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "kein Platz *fürs Rechnen*",
+     "x": 540,
+     "y": 830,
+     "color": "rose",
+     "in": "Die zweite Schublade",
+     "out": "Nach einer halben"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "hinsetzen, *ohne Ergebnis*",
+     "x": 540,
+     "y": 830,
+     "color": "plum",
+     "in": "Nach einer halben",
+     "out": "Diesen Schritt überspringen"
+    }
+   ]
+  },
+  {
+   "at": "Diesen Schritt überspringen",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Diesen Schritt *überspringen fast alle*.",
+     "x": 540,
+     "y": 840,
+     "color": "rose",
+     "in": "Diesen Schritt überspringen",
+     "out": "Daheim üben fast"
+    }
+   ]
+  },
+  {
+   "at": "Daheim üben fast",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p21",
+     "type": "prop",
+     "kind": "fridge",
+     "x": 600,
+     "w": 260,
+     "h": 440,
+     "in": "Daheim üben fast",
+     "out": "end"
+    },
+    {
+     "id": "p22",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 600,
+     "y": 1170,
+     "w": 190,
+     "h": 120,
+     "text": [
+      "38 + 7"
+     ],
+     "size": 34,
+     "z": 0.5,
+     "in": "Julians Papa übt",
+     "out": "end"
+    },
+    {
+     "role": "papa",
+     "hair": "bald",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#7D8B4F",
+     "pants": "#4F5560",
+     "id": "thomas0",
+     "type": "figure",
+     "x": 850,
+     "look": "left",
+     "mood": "smile",
+     "in": "Julians Papa übt",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Am dritten nicht",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "role": "teen",
+     "hair": "long",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F2B5C8",
+     "pants": "#5B6E8C",
+     "id": "sophie0",
+     "type": "figure",
+     "x": 990,
+     "look": "left",
+     "mood": "smile",
+     "in": "Papa und seine",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Am dritten nicht",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "i23",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1060,
+     "size": 46,
+     "in": "Am dritten nicht",
+     "out": "end"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "daheim: *nur rechnen*",
+     "x": 540,
+     "y": 840,
+     "color": "plum",
+     "in": "Daheim üben fast",
+     "out": "Julians Papa übt"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "Papa übt: *das Zuschauen*",
+     "x": 540,
+     "y": 840,
+     "color": "rose",
+     "in": "Julians Papa übt",
+     "out": "Am ersten Abend"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "erster Abend: *verschwimmt*",
+     "x": 540,
+     "y": 840,
+     "color": "plum",
+     "in": "Am ersten Abend",
+     "out": "Am dritten nicht"
+    },
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "dritter Abend: *klar*",
+     "x": 540,
+     "y": 840,
+     "color": "rose",
+     "in": "Am dritten nicht",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hat er",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "An der Tafel rechnet",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Darunter rechts zuschauen",
+   "x": 770,
+   "y": 690
+  },
+  {
+   "at": "Diese Schublade hat",
+   "x": 770,
+   "y": 690
+  },
+  {
+   "at": "Lass dir Zeit",
+   "x": 820,
+   "y": 900
+  },
+  {
+   "at": "Die zweite Schublade",
+   "x": 770,
+   "y": 690
+  },
+  {
+   "at": "Papa und seine",
+   "x": 770,
+   "y": 690
+  },
+  {
+   "at": "Am dritten nicht",
+   "x": 540,
+   "y": 840
+  }
+ ]
+}

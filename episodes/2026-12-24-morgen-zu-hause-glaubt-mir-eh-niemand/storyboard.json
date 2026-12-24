@@ -1,0 +1,677 @@
+{
+ "slug": "zu-hause-glaubt-mir-eh-niemand",
+ "title": "Zu Hause glaubt mir eh niemand.",
+ "cta": "eltern",
+ "hero": "ida0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Zu Hause glaubt mir eh niemand.“",
+   "card": [
+    "Einmal erzählt.",
+    "*Nie wieder.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Ida ist neun und erzählt daheim nichts von der Garderobe. „Zu Hause glaubt mir eh niemand“, sagt sie zu Lotta. Dabei hat Papa noch nie gesagt, dass er ihr nicht glaubt.",
+  "block1": "Wenn Eltern beruhigen, hören Kinder oft: Du glaubst mir nicht. Schau dir das als Schrank an. Oben: Papa hört zu. Darunter zwei Schubladen, die fast gleich klingen. Ich glaub dir nicht. Und: Ich will, dass es nicht so schlimm ist. Papa meint die zweite. Ida hört die erste.",
+  "rehook1": "Genau hier machen es die meisten falsch. Ich auch.",
+  "block2": "In der ersten Klasse hat Ida erzählt, dass Luis sie geschubst hat. Papa hat gesagt: „Ach, das war sicher nicht so gemeint.“ Er wollte sie beruhigen. Ida hat sich gemerkt: Erzählen bringt nichts. Seitdem landet alles ganz unten, auch der versteckte Turnbeutel.",
+  "rehook2": "Erinnerst du dich an die zwei Schubladen? Da sind sie wieder.",
+  "block3": "Als Ida es doch versucht, sagt Papa diesmal zuerst: „Ich glaub dir.“ Und erst danach: „Erzähl mir, wie das genau war.“ Ida erzählt alles, auch vom Schubsen damals. Papa sagt: „Das tut mir leid. Damals wollte ich dich beruhigen.“",
+  "closing": "Was hört dein Kind, wenn du es beruhigen willst?",
+  "cta": "Sag beim nächsten Mal zuerst: „Ich glaub dir.“ Und erst dann: „Erzähl mir mehr.“ Folg mir für mehr solche Sätze."
+ },
+ "question": [
+  "Was hört dein Kind,",
+  "wenn du es beruhigen willst?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "Zuerst: „Ich glaub dir.“",
+   "Dann: „Erzähl mir mehr.“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "tree",
+     "x": 960,
+     "w": 220,
+     "h": 440,
+     "in": "always",
+     "out": "Klasse hat Ida"
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F2C94C",
+     "pants": "#4F6D8F",
+     "id": "ida0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat Papa",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ida hört die",
+       "mood": "sad"
+      },
+      {
+       "at": "Klasse hat Ida",
+       "mood": "sad"
+      },
+      {
+       "at": "Er wollte sie",
+       "mood": "worried"
+      },
+      {
+       "at": "Als Ida es",
+       "mood": "worried"
+      },
+      {
+       "at": "Ich glaub dir#2",
+       "mood": "wow"
+      },
+      {
+       "at": "Ida erzählt alles",
+       "mood": "open"
+      },
+      {
+       "at": "Das tut mir",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Zu Hause glaubt",
+       "end:eh niemand"
+      ]
+     ],
+     "hop": "Das tut mir"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9FD6C2",
+     "pants": "#6B6F8A",
+     "id": "lotta0",
+     "type": "figure",
+     "x": 540,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "Klasse hat Ida",
+     "moods": [
+      {
+       "at": "Dabei hat Papa",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Wenn Eltern beruhigen",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Wenn Eltern beruhigen",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b4",
+     "type": "thought",
+     "from": "ida0",
+     "text": "Zu Hause glaubt mir eh *niemand*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "Zu Hause glaubt"
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "ida0",
+     "text": "Zu Hause glaubt mir eh *niemand*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 40,
+     "in": "Zu Hause glaubt",
+     "out": "Dabei hat Papa"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Ida, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Ida ist neun",
+     "out": "und erzählt daheim"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "daheim: *kein Wort* von der Garderobe",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "und erzählt daheim",
+     "out": "Dabei hat Papa"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Papa hat *nie* gesagt: „Ich glaub dir nicht.“",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat Papa",
+     "out": "Wenn Eltern beruhigen"
+    }
+   ]
+  },
+  {
+   "at": "Wenn Eltern beruhigen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 100,
+     "legs": 0,
+     "ground": 880,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "nicht",
+       "beruhigen"
+      ],
+      [
+       "glaub"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Papa hört zu",
+       "color": "idea",
+       "size": 40,
+       "in": "Oben Papa hört",
+       "states": [
+        {
+         "at": "Das tut mir",
+         "state": "gold"
+        }
+       ]
+      },
+      "nicht": {
+       "label": "„Ich glaub dir nicht.“",
+       "color": "kids",
+       "size": 28,
+       "in": "Ich glaub dir nicht",
+       "states": [
+        {
+         "at": "Ida hört die",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Ida hat sich",
+         "state": "glow+red"
+        },
+        {
+         "at": "sagt Papa diesmal",
+         "state": "cross"
+        }
+       ]
+      },
+      "beruhigen": {
+       "label": "„Ich will, dass es nicht so schlimm ist.“",
+       "color": "fresh",
+       "size": 22,
+       "in": "Und Ich will",
+       "states": [
+        {
+         "at": "Papa meint die",
+         "state": "glow"
+        },
+        {
+         "at": "Er wollte sie",
+         "state": "glow"
+        },
+        {
+         "at": "Damals wollte ich",
+         "state": "gold"
+        }
+       ]
+      },
+      "glaub": {
+       "label": "zuerst: „Ich glaub dir.“",
+       "color": "fresh",
+       "size": 30,
+       "states": [
+        {
+         "at": "Oben Papa hört",
+         "state": "empty"
+        },
+        {
+         "at": "sagt Papa diesmal",
+         "state": "gold+check"
+        }
+       ],
+       "emptyLabel": "?"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Eltern *beruhigen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Wenn Eltern beruhigen",
+     "out": "hören Kinder oft"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Kinder hören: *Du glaubst mir nicht.*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "hören Kinder oft",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Darunter zwei Schubladen"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "zwei Schubladen, *fast gleicher Klang*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Darunter zwei Schubladen",
+     "out": "Papa meint die"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Papa meint: *beruhigen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Papa meint die",
+     "out": "Ida hört die"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Ida hört: *nicht glauben*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ida hört die",
+     "out": "Genau hier machen"
+    }
+   ]
+  },
+  {
+   "at": "Genau hier machen",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Genau hier machen es *die meisten* falsch.",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Genau hier machen",
+     "out": "Klasse hat Ida"
+    }
+   ]
+  },
+  {
+   "at": "Klasse hat Ida",
+   "chord": "Bm",
+   "elements": [
+    {
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#7A9CC6",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "in": "Klasse hat Ida",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Als Ida es",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ida erzählt alles",
+       "mood": "open"
+      },
+      {
+       "at": "Das tut mir",
+       "mood": "sad"
+      },
+      {
+       "at": "Damals wollte ich",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Ach das war",
+       "kind": "shrug",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Ach das war",
+       "end:so gemeint"
+      ],
+      [
+       "Ich glaub dir",
+       "end:genau war"
+      ],
+      [
+       "Das tut mir",
+       "end:dich beruhigen"
+      ]
+     ]
+    },
+    {
+     "id": "b16",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Ach, das war sicher *nicht* *so* *gemeint*.",
+     "x": 560,
+     "y": 1050,
+     "maxW": 320,
+     "size": 34,
+     "in": "Ach das war",
+     "out": "Er wollte sie"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "früher: *Luis schubst*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Klasse hat Ida",
+     "out": "Er wollte sie"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Papa will: *beruhigen*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Er wollte sie",
+     "out": "Ida hat sich"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Ida merkt sich: *Erzählen bringt nichts.*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Ida hat sich",
+     "out": "Seitdem landet alles"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "alles *ganz unten*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Seitdem landet alles",
+     "out": "Erinnerst du dich"
+    }
+   ]
+  },
+  {
+   "at": "Erinnerst du dich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "die zwei Schubladen: *da sind sie wieder*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Erinnerst du dich",
+     "out": "Als Ida es"
+    }
+   ]
+  },
+  {
+   "at": "Als Ida es",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p22",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Als Ida es",
+     "out": "end"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Als Ida es",
+     "out": "end"
+    },
+    {
+     "id": "b24",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Ich glaub dir.",
+     "x": 580,
+     "y": 1060,
+     "maxW": 280,
+     "size": 42,
+     "in": "Ich glaub dir",
+     "out": "Und erst danach"
+    },
+    {
+     "id": "b25",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Erzähl mir, wie das *genau* war.",
+     "x": 560,
+     "y": 1050,
+     "maxW": 300,
+     "size": 36,
+     "in": "Und erst danach",
+     "out": "Ida erzählt alles"
+    },
+    {
+     "id": "b26",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Das tut mir *leid*. Damals wollte ich dich beruhigen.",
+     "x": 560,
+     "y": 1040,
+     "maxW": 320,
+     "size": 32,
+     "in": "Das tut mir",
+     "out": "end"
+    },
+    {
+     "id": "i27",
+     "type": "icon",
+     "kind": "heart",
+     "x": 330,
+     "y": 1060,
+     "size": 50,
+     "in": "Das tut mir",
+     "out": "end"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "diesmal: *zuerst glauben*",
+     "x": 540,
+     "y": 940,
+     "color": "rose",
+     "in": "Als Ida es",
+     "out": "Und erst danach"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "dann: *Erzähl mir mehr.*",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Und erst danach",
+     "out": "Ida erzählt alles"
+    },
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Ida erzählt *alles*, auch von damals",
+     "x": 540,
+     "y": 940,
+     "color": "plum",
+     "in": "Ida erzählt alles",
+     "out": "Das tut mir"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hat Papa",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "hören Kinder oft",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Ida hört die",
+   "x": 310,
+   "y": 686
+  },
+  {
+   "at": "Ach das war",
+   "x": 760,
+   "y": 1030
+  },
+  {
+   "at": "Ida hat sich",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "Erinnerst du dich",
+   "x": 540,
+   "y": 940
+  },
+  {
+   "at": "sagt Papa diesmal",
+   "x": 540,
+   "y": 802
+  },
+  {
+   "at": "Das tut mir",
+   "x": 740,
+   "y": 1020
+  }
+ ]
+}
