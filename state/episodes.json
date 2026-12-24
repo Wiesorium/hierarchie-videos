@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/s4oZ1qqARp9JL9oDqOM2",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-ich-hab-angst-vor-dem-blick",
+   "slug": "ich-hab-angst-vor-dem-blick",
+   "titel": "Ich hab Angst vor dem Blick, wenn sie das aufmachen – wütend oder enttäuscht.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Ich hab Angst vor dem Blick, wenn sie das aufmachen – wütend oder enttäuscht.",
+   "thema": "Einen Blick ohne Worte sortiert ein Kind selbst ein, meistens in die schlimmste Schublade. Schrank: oben „der Blick – von Mama und Papa“, darunter nur „wütend – auf den Eintrag“ und „enttäuscht – von mir“ (drückt mehr, weil Oskar glaubt: wütend ist man auf einen Eintrag, enttäuscht von einem Menschen) und ein leeres Fach. Papa runzelt beim Lesen die Stirn und sagt nichts; Oskar fragt: „Bist du wütend oder enttäuscht?“ – „Keins von beiden. Ich hab überlegt, warum du die Hausübung nicht bringst.“ Die dritte Schublade „Papa denkt nach – Wie helfen wir?“ geht auf. Label (Nr. 41): der Blick mit Untertitel. Kleiner Schritt: Wer streng schaut, sagt dazu, was der Blick heißt („Ich schau so, weil ich nachdenk.“); Oskar sagt den echten Grund (Erweitern kann er noch nicht), Mama unterschreibt, Papa schaut sich am Abend die Brüche mit ihm an.",
+   "cta": "eltern",
+   "cta_text": "Sag beim nächsten Eintrag dazu, was dein Blick gerade heißt. Folg mir für mehr solche Sätze.",
+   "hooks": {
+    "a": "„Ich hab Angst vor dem Blick.“"
+   },
+   "stimme": {
+    "flow_id": "s4oZ1qqARp9JL9oDqOM2",
+    "hook_a": {
+     "session_id": "XxW8lhOl5gm4Sdvzuusm",
+     "generation_id": "ZHKMkCy2dEsmetKLXlTW"
+    },
+    "main": {
+     "session_id": "Lg46pdteMu6Pu76w9z6J",
+     "generation_id": "1gKRrA2NLgFMMZR5Hdif"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“): Videos 6–7 dieser Angst, danach Zeile 16, Zeile 34 und Zeile 100. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 96.13
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-21 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/e6NWNwC0KS.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1db3f30kzvqk07r8dnqb9b",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1db3fg0kzwqk07td7yz42a",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1db3fo0kzxqk071grho6nw",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1db3g70kzyqk074xpt15s9",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 14",
+   "reihe": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "angst": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
+   "zeile": 14,
+   "kind": "Oskar, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/s4oZ1qqARp9JL9oDqOM2",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-mit-dem-zeugnis-wird-nie-was-aus-mir",
    "slug": "mit-dem-zeugnis-wird-nie-was-aus-mir",
    "titel": "Mit dem Zeugnis wird nie was aus mir.",

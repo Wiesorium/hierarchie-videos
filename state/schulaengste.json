@@ -1123,7 +1123,7 @@
   },
   {
    "angst": "Angst, mit schlechter Note oder Eintrag heimzukommen (Unterschrift, Zeugnis)",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Oskar, elf, 1. Klasse Mittelschule; Mama Andrea (lange braune Haare, taubenblauer Pulli); Papa Emre (kurze schwarze Haare, Brille, dunkelgrüner Pulli; noch nicht im Bild); kleine Schwester Ela (sechs; noch nicht im Bild). Oskar: kurze schwarze Haare, oranges Shirt, graue Hose, Rucksack. Klassenvorständin und Mathelehrerin Frau Lechner (brauner Dutt, Brille, salbeigrüne Strickjacke). Banknachbar Jonas (kurze rote Haare, hellblaues Shirt). Mitschüler Leon (blonde Stachelhaare, rotes Shirt) und Emil (kurze braune Haare, lila Shirt). Mamas Freundin Sonja (blonder Pferdeschwanz, mintgrüner Pulli), ihr Sohn Max (Parallelklasse, lauter Einser, übt jeden Tag mit seinem Papa). Stoff: Mathetest mit einem Fünfer und „Bitte unterschreiben“ (Brüche: Kürzen geht, Erweitern noch nicht), Schulnachricht mit Mathe-Vierer, Eintrag im Mitteilungsheft. Orte: Bushaltestelle mit Baum, Küche am Abend mit Mondfenster, Bett, Frühstückstisch am Morgen, Klassenzimmer mit Tafel „Mathe“ und Lehrertisch, Pausenhof mit Baum. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -1189,10 +1189,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Ich hab Angst vor dem Blick, wenn sie das aufmachen – wütend oder enttäuscht.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-ich-hab-angst-vor-dem-blick",
+     "titel": "Ich hab Angst vor dem Blick, wenn sie das aufmachen – wütend oder enttäuscht.",
+     "online": "2027-01-21 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-24"
     }
    ],
    "zeile": 14,

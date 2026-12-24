@@ -1,0 +1,793 @@
+{
+ "slug": "max-erzaehlt-daheim-alles",
+ "title": "Max erzählt daheim alles – bei ihm ist eh alles gut.",
+ "cta": "teaser",
+ "hero": "ida0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max erzählt daheim alles.“",
+   "card": [
+    "Ida erzählt nichts.",
+    "*Seit drei Wochen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Ida ist neun. Am Sonntag ist ihr Cousin Max zum Essen da und erzählt ohne Pause aus der Schule. „Bei ihm ist eh alles gut“, denkt Ida. Dabei erzählt Max gerade von einem Fünfer.",
+  "block1": "Max erzählt nicht alles, weil alles gut ist, sondern weil er jeden Tag die kleinen Sachen erzählt. Schau dir das als zwei Schränke an. Bei Max: lauter kleine Schubladen, jeden Tag eine. Das Tor in Turnen. Die getauschte Jause. Und heute eben der Fünfer. Bei Ida: seit drei Wochen keine kleinen Schubladen mehr. Nur eine große ganz unten: die Garderobe.",
+  "rehook1": "Weißt du, wie ich das nenne? Den Trampelpfad.",
+  "block2": "Wer jeden Tag eine Kleinigkeit erzählt, tritt einen Weg zu Mama und Papa fest. Kommt dann etwas Großes, ist der Weg schon da. Bei Ida ist er zugewachsen. Denn jede kleine Geschichte aus der Schule führt sie in Gedanken zur Garderobe, wo Luis und Tobi ihren Turnbeutel verstecken.",
+  "rehook2": "Und jetzt vergleich das mal mit Ida am Montag.",
+  "block3": "Am Montag erzählt Ida beim Abendessen nur eine Kleinigkeit: „Lotta hat mir ihren Glitzerradierer geborgt.“ Mama freut sich mit. Am Dienstag erzählt sie die nächste. Der Pfad ist noch schmal. Aber am Donnerstag erzählt Ida zum ersten Mal von der Garderobe.",
+  "closing": "Welche Kleinigkeit hat dir dein Kind heute erzählt?",
+  "cta": "Im nächsten Teil: warum Ida Angst hat, dass es die ganze Klasse erfährt. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Welche Kleinigkeit hat dir",
+  "dein Kind heute erzählt?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Was, wenn es",
+   "die ganze Klasse erfährt?"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "p1",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": false,
+     "in": "always",
+     "out": "Am Montag erzählt"
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "Am Montag erzählt"
+    },
+    {
+     "id": "p3",
+     "type": "prop",
+     "kind": "plate",
+     "x": 470,
+     "y": 1348,
+     "w": 120,
+     "h": 40,
+     "food": true,
+     "z": 3.6,
+     "in": "always",
+     "out": "Am Montag erzählt"
+    },
+    {
+     "id": "p4",
+     "type": "prop",
+     "kind": "plate",
+     "x": 700,
+     "y": 1348,
+     "w": 120,
+     "h": 40,
+     "food": true,
+     "z": 3.6,
+     "in": "always",
+     "out": "Am Montag erzählt"
+    },
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F2C94C",
+     "pants": "#4F6D8F",
+     "id": "ida0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei erzählt Max",
+       "mood": "wow"
+      },
+      {
+       "at": "Max erzählt nicht",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nur eine große",
+       "mood": "sad"
+      },
+      {
+       "at": "Bei Ida ist",
+       "mood": "sad"
+      },
+      {
+       "at": "Am Montag erzählt",
+       "mood": "smile"
+      },
+      {
+       "at": "Mama freut sich",
+       "mood": "happy"
+      },
+      {
+       "at": "Aber am Donnerstag",
+       "mood": "worried"
+      }
+     ],
+     "talk": [
+      [
+       "Lotta hat mir",
+       "end:Glitzerradierer geborgt"
+      ]
+     ],
+     "hop": "Mama freut sich"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F4B183",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "laugh",
+     "in": "always",
+     "out": "Am Montag erzählt",
+     "moods": [
+      {
+       "at": "Dabei erzählt Max",
+       "mood": "open"
+      },
+      {
+       "at": "Max erzählt nicht",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "erzählt ohne Pause",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "erzählt ohne Pause",
+       "end:aus der Schule"
+      ]
+     ]
+    },
+    {
+     "id": "i5",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Max erzählt nicht",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i6",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Dabei erzählt Max",
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8
+    },
+    {
+     "id": "b7",
+     "type": "thought",
+     "from": "ida0",
+     "text": "Max erzählt daheim *alles*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 40,
+     "in": "always",
+     "out": "Bei ihm ist"
+    },
+    {
+     "id": "b8",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Und dann … und dann …",
+     "x": 760,
+     "y": 1000,
+     "maxW": 280,
+     "size": 36,
+     "in": "erzählt ohne Pause",
+     "out": "Bei ihm ist"
+    },
+    {
+     "id": "b9",
+     "type": "thought",
+     "from": "ida0",
+     "text": "Bei ihm ist eh *alles* *gut*.",
+     "x": 450,
+     "y": 975,
+     "maxW": 300,
+     "size": 38,
+     "in": "Bei ihm ist",
+     "out": "Dabei erzählt Max"
+    },
+    {
+     "id": "b10",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Und in Mathe hab ich einen *Fünfer*.",
+     "x": 760,
+     "y": 990,
+     "maxW": 300,
+     "size": 36,
+     "in": "Dabei erzählt Max",
+     "out": "Max erzählt nicht"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Ida, neun, *3. Klasse Volksschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Ida ist neun",
+     "out": "Am Sonntag ist"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Sonntag: *Cousin Max* zum Essen",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Am Sonntag ist",
+     "out": "Dabei erzählt Max"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Max erzählt: *einen Fünfer*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei erzählt Max",
+     "out": "Max erzählt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Max erzählt nicht",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "idaschrank",
+     "type": "cabinet",
+     "x": 290,
+     "y": 470,
+     "w": 440,
+     "rowH": 72,
+     "legs": 0,
+     "ground": 884,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "k1"
+      ],
+      [
+       "k2"
+      ],
+      [
+       "gard"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Ida erzählt nichts",
+       "color": "kids",
+       "size": 28,
+       "in": "Bei Ida seit",
+       "states": [
+        {
+         "at": "Am Montag erzählt",
+         "state": "normal"
+        },
+        {
+         "at": "erzählt Ida zum",
+         "state": "gold"
+        }
+       ]
+      },
+      "k1": {
+       "label": "Glitzerradierer",
+       "color": "fresh",
+       "size": 26,
+       "in": "Bei Ida seit+0.3",
+       "states": [
+        {
+         "at": "Bei Ida seit+0.3",
+         "state": "empty"
+        },
+        {
+         "at": "Bei Ida ist",
+         "state": "shake"
+        },
+        {
+         "at": "Lotta hat mir",
+         "state": "gold"
+        }
+       ],
+       "sub": "Montag",
+       "emptyLabel": "?"
+      },
+      "k2": {
+       "label": "die nächste",
+       "color": "fresh",
+       "size": 26,
+       "in": "Bei Ida seit+0.5",
+       "states": [
+        {
+         "at": "Bei Ida seit+0.5",
+         "state": "empty"
+        },
+        {
+         "at": "Bei Ida ist",
+         "state": "shake"
+        },
+        {
+         "at": "Am Dienstag erzählt",
+         "state": "gold"
+        }
+       ],
+       "sub": "Dienstag",
+       "emptyLabel": "?"
+      },
+      "gard": {
+       "label": "die Garderobe",
+       "color": "kids",
+       "size": 28,
+       "in": "Nur eine große",
+       "states": [
+        {
+         "at": "Nur eine große",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Denn jede kleine",
+         "state": "glow+red"
+        },
+        {
+         "at": "erzählt Ida zum",
+         "state": "open+gold"
+        }
+       ]
+      }
+     },
+     "in": "Bei Ida seit",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "maxschrank",
+     "type": "cabinet",
+     "x": 790,
+     "y": 470,
+     "w": 440,
+     "rowH": 72,
+     "legs": 0,
+     "ground": 884,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "tor"
+      ],
+      [
+       "jause"
+      ],
+      [
+       "fuenf"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "Max erzählt alles",
+       "color": "idea",
+       "size": 28,
+       "in": "Bei Max lauter"
+      },
+      "tor": {
+       "label": "das Tor in Turnen",
+       "color": "baby",
+       "size": 26,
+       "in": "Das Tor in"
+      },
+      "jause": {
+       "label": "die getauschte Jause",
+       "color": "baby",
+       "size": 24,
+       "in": "Die getauschte Jause"
+      },
+      "fuenf": {
+       "label": "heute: der Fünfer",
+       "color": "kids",
+       "size": 26,
+       "in": "Und heute eben",
+       "states": [
+        {
+         "at": "Weißt du wie",
+         "state": "glow"
+        }
+       ]
+      }
+     },
+     "in": "Bei Max lauter",
+     "keep": true,
+     "out": "Am Montag erzählt"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "nicht, weil *alles gut* ist",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Max erzählt nicht",
+     "out": "sondern weil er"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "sondern: *jeden Tag die kleinen Sachen*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "sondern weil er",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Schau dir das als *zwei Schränke* an.",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Bei Max lauter"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Max: *jeden Tag eine*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Bei Max lauter",
+     "out": "Bei Ida seit"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Ida: *keine kleinen mehr*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Bei Ida seit",
+     "out": "Nur eine große"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "nur *eine große*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Nur eine große",
+     "out": "Weißt du wie"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st20",
+     "type": "stamp",
+     "text": "Trampelpfad",
+     "x": 540,
+     "y": 1000,
+     "rot": -0.06,
+     "size": 62,
+     "in": "Den Trampelpfad",
+     "out": "Wer jeden Tag"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "Weißt du, *wie ich das nenne*?",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Weißt du wie",
+     "out": "Wer jeden Tag"
+    }
+   ]
+  },
+  {
+   "at": "Wer jeden Tag",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "jeden Tag *eine Kleinigkeit*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Wer jeden Tag",
+     "out": "tritt einen Weg"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "→ ein *Weg* zu Mama und Papa",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "tritt einen Weg",
+     "out": "Kommt dann etwas"
+    },
+    {
+     "id": "t24",
+     "type": "tag",
+     "text": "dann ist der Weg *schon da*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Kommt dann etwas",
+     "out": "Bei Ida ist"
+    },
+    {
+     "id": "t25",
+     "type": "tag",
+     "text": "bei Ida: *zugewachsen*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Bei Ida ist",
+     "out": "Denn jede kleine"
+    },
+    {
+     "id": "t26",
+     "type": "tag",
+     "text": "jede Kleinigkeit *führt zur Garderobe*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Denn jede kleine",
+     "out": "Und jetzt vergleich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t27",
+     "type": "tag",
+     "text": "Und jetzt: *Ida am Montag*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Und jetzt vergleich",
+     "out": "Am Montag erzählt"
+    }
+   ]
+  },
+  {
+   "at": "Am Montag erzählt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "p28",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Montag erzählt",
+     "out": "end"
+    },
+    {
+     "id": "tisch_m",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Am Montag erzählt",
+     "out": "end"
+    },
+    {
+     "role": "mama",
+     "hair": "bun",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#E59AA0",
+     "pants": "#5E5A66",
+     "id": "mama0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Montag erzählt",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mama freut sich",
+       "mood": "happy"
+      },
+      {
+       "at": "Aber am Donnerstag",
+       "mood": "open"
+      }
+     ]
+    },
+    {
+     "id": "b30",
+     "type": "bubble",
+     "from": "ida0",
+     "text": "Lotta hat mir ihren *Glitzerradierer* geborgt.",
+     "x": 420,
+     "y": 1080,
+     "maxW": 300,
+     "size": 34,
+     "in": "Lotta hat mir",
+     "out": "Mama freut sich"
+    },
+    {
+     "id": "i31",
+     "type": "icon",
+     "kind": "star",
+     "x": 330,
+     "y": 1060,
+     "size": 46,
+     "in": "erzählt Ida zum",
+     "out": "end"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "Montag: *eine Kleinigkeit*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Am Montag erzählt",
+     "out": "Am Dienstag erzählt"
+    },
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "Dienstag: *die nächste*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Am Dienstag erzählt",
+     "out": "Der Pfad ist"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "der Pfad: *noch schmal*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Der Pfad ist",
+     "out": "Aber am Donnerstag"
+    },
+    {
+     "id": "t35",
+     "type": "tag",
+     "text": "Donnerstag: *die Garderobe*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Aber am Donnerstag",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei erzählt Max",
+   "x": 760,
+   "y": 990
+  },
+  {
+   "at": "sondern weil er",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "Und heute eben",
+   "x": 790,
+   "y": 800
+  },
+  {
+   "at": "Nur eine große",
+   "x": 290,
+   "y": 800
+  },
+  {
+   "at": "Den Trampelpfad",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "Denn jede kleine",
+   "x": 290,
+   "y": 800
+  },
+  {
+   "at": "Lotta hat mir",
+   "x": 420,
+   "y": 1080
+  },
+  {
+   "at": "Aber am Donnerstag",
+   "x": 290,
+   "y": 800
+  }
+ ]
+}
