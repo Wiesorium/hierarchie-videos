@@ -1414,10 +1414,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Die Lehrerin entscheidet, ob ich gut genug bin.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-die-lehrerin-entscheidet",
+     "titel": "Die Lehrerin entscheidet, ob ich gut genug bin.",
+     "online": "2027-01-27 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Reaktion Mitschüler",

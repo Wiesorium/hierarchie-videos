@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/20xZpzoTLDxzgSSKSwiM",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-die-lehrerin-entscheidet",
+   "slug": "die-lehrerin-entscheidet",
+   "titel": "Die Lehrerin entscheidet, ob ich gut genug bin.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Die Lehrerin entscheidet, ob ich gut genug bin.",
+   "thema": "Frau Steiner entscheidet über zwei Noten, nicht darüber, ob Lina gut genug ist. Schrank: oben „gut genug?“, darunter „in Mathe – Note“, „in Deutsch – Note“, „als Lina – keine Note“; goldene Fäden von „Frau Steiner“ zu Mathe und Deutsch, ein roter zu „als Lina“ – Lina hat ihr alle drei gegeben. Frau Steiner: „Ich gebe Noten in Mathe und Deutsch. Ob du gut genug bist, steht auf keinem Zeugnis.“ Kleiner Schritt: die zweite Frage – „Was fehlt mir in Deutsch noch für einen Einser?“ – „Bei den Aufsätzen die Absätze.“ Eine Schublade so klein wie ein Absatz. Ehrlich: Die Angst vor dem Zeugnis ist noch da.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir „Mathe“, „Deutsch“ oder „sich selbst“ in die Kommentare.",
+   "hooks": {
+    "a": "„Die Lehrerin entscheidet.“"
+   },
+   "stimme": {
+    "flow_id": "20xZpzoTLDxzgSSKSwiM",
+    "hook_a": {
+     "session_id": "dRns2WfLXDuJmzemKt0X",
+     "generation_id": "597TN7z9IbpLCFD3mvR2"
+    },
+    "main": {
+     "session_id": "I02CWNLDHMlqrIztUS58",
+     "generation_id": "a6NxfskRcUdtPG61zSa5"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), vierte Reihe des Laufs, Videos 1–4 von 7; die Videos 5–7 folgen im nächsten Lauf. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 83.97
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-27 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/CP2J57volZ.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1eqoj0045tp7069li4itjp",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1eqojr045up7061uegd5mh",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1eqok8045vp706sro1iar5",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1eqokv045wp706o2m3jr9k",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 100",
+   "reihe": "Angst vor dem Notendruck in der 4. Klasse",
+   "angst": "Angst vor dem Notendruck in der 4. Klasse",
+   "zeile": 100,
+   "kind": "Lina, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/20xZpzoTLDxzgSSKSwiM",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-alle-rechnen-laut-ihren-schnitt-aus",
    "slug": "alle-rechnen-laut-ihren-schnitt-aus",
    "titel": "Bei jeder Rückgabe rechnen alle laut ihren Schnitt aus.",
