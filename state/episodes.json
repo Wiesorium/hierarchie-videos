@@ -4,6 +4,75 @@
   {
    "datum": "2026-12-24",
    "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 180",
+   "reihe": "Angst vor dem Blackout",
+   "angst": "Angst vor dem Blackout",
+   "zeile": 180,
+   "kind": "Marie, dreizehn, 3. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
+   "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-jetzt-weiss-ich-gar-nichts-mehr",
+   "slug": "jetzt-weiss-ich-gar-nichts-mehr",
+   "titel": "Gestern konnte ich’s noch – jetzt weiß ich gar nichts mehr.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Gestern konnte ich’s noch – jetzt weiß ich gar nichts mehr.",
+   "thema": "Bei einem Blackout ist der Schrank nicht leer, nur die Griffe sind blockiert. Schrank: oben „die Zelle“, darunter „Zellkern“, „Zellwand“, „Mitochondrien“ – alles drin; davor der rosa Knoten „Aufregung“, der mit roten Pfeilen die Laden zuhält. Je fester Marie zieht, desto fester klemmt es: nach fünf Minuten kein Wort. Kleiner Schritt: Stift weg, dreimal langsam ausatmen, nur ein einziges Wort suchen („Zellkern“) – ein Griff geht auf, dahinter der nächste; nach der Hälfte der Zeit schreibt sie wieder.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind auch Tests kennt, bei denen plötzlich alles weg ist.",
+   "hooks": {
+    "a": "„Jetzt weiß ich gar nichts mehr.“"
+   },
+   "stimme": {
+    "flow_id": "EnIhvsVJIa1fnzpJVCwY",
+    "hook_a": {
+     "session_id": "oQcPD8dQrmxMlqh3iPEg",
+     "generation_id": "CCsFKzmztKw1T27npZbX"
+    },
+    "main": {
+     "session_id": "7G5mIgI7o9s7aN5Qsxlq",
+     "generation_id": "dxA1WihVJ73eHqRCmQb6"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 76.57
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-03 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/70aUHjUC0f.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1q73v903sjp60610ldcqku",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1q73vu03skp606p8zlxlf6",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1q73wb03slp606488251y2",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1q73x303smp606kw0ug03v",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 181",
    "reihe": "Angst, die Note zurückzubekommen",
    "angst": "Angst, die Note zurückzubekommen",

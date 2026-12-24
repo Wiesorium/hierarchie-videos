@@ -1633,16 +1633,18 @@
   },
   {
    "angst": "Angst vor dem Blackout",
-   "status": "offen",
+   "status": "in Arbeit",
    "kind": "Marie, dreizehn, 3. Klasse Gymnasium; schulterlange rote Haare, olivgrünes Shirt, dunkle Hose. Biologielehrerin Frau Berger (grauer Dutt, Brille, senfgelbe Strickjacke). Banknachbar Max (blonde Stachelhaare), Freundin Ella (schwarzer Pferdeschwanz). Papa Jürgen (Glatze, Bart-los, petrolfarbener Pulli; hatte selbst einen Blackout bei der Führerscheinprüfung), Mama Sandra (brauner Dutt). Stoff: Bio-Tests über die Zelle (Zellkern, Zellwand, Mitochondrien, Fotosynthese), mündliches Abprüfen, Karteikarten. Orte: Klassenzimmer mit Bänken, Tafel, Küche zu Hause. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Gestern konnte ich's noch – jetzt weiß ich gar nichts mehr.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-jetzt-weiss-ich-gar-nichts-mehr",
+     "titel": "Gestern konnte ich’s noch – jetzt weiß ich gar nichts mehr.",
+     "online": "2027-02-03 12:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

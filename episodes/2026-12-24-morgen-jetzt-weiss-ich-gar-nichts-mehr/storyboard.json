@@ -1,0 +1,573 @@
+{
+ "slug": "jetzt-weiss-ich-gar-nichts-mehr",
+ "title": "Gestern konnte ich’s noch – jetzt weiß ich gar nichts mehr.",
+ "cta": "folgen",
+ "hero": "marie0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Jetzt weiß ich gar nichts mehr.“",
+   "card": [
+    "Bio-Test. Frage eins.",
+    "*Kopf leer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Marie ist dreizehn und sitzt vor dem Bio-Test. „Gestern konnte ich’s noch, jetzt weiß ich gar nichts mehr“, denkt sie bei der ersten Frage. Dabei ist das Wissen noch genau da, wo es gestern war.",
+  "block1": "Bei einem Blackout ist der Schrank nicht leer, nur die Griffe sind blockiert. Schau dir das als Schrank an. Oben: die Zelle. Darunter: Zellkern, Zellwand, Mitochondrien. Alles drin, alles gestern gelernt. Davor steht etwas, das Marie nicht sieht: die Aufregung. Sie hält die Laden zu.",
+  "rehook1": "Warte – es wird noch schlimmer.",
+  "block2": "Marie zieht fester. Sie liest die erste Frage dreimal, das Herz klopft, und je mehr sie sucht, desto fester klemmt alles. Nach fünf Minuten steht noch immer kein einziges Wort auf dem Blatt.",
+  "rehook2": "Ich zeig dir, wie das konkret aussieht.",
+  "block3": "Marie legt den Stift weg und atmet dreimal langsam aus. Dann sucht sie nicht mehr die ganze Antwort, sondern nur ein einziges Wort: Zellkern. Der eine Griff geht auf, und dahinter kommt der nächste. Nach der Hälfte der Zeit schreibt sie wieder, Wort für Wort.",
+  "closing": "Was macht dein Kind, wenn die Laden plötzlich klemmen?",
+  "cta": "Folg mir, wenn dein Kind auch Tests kennt, bei denen plötzlich alles weg ist."
+ },
+ "question": [
+  "Was macht dein Kind, wenn",
+  "die Laden plötzlich klemmen?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "hierarchologie",
+  "lines": [
+   "wenn bei deinem Kind im Test",
+   "plötzlich alles weg ist"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#8A9A5B",
+     "pants": "#3F4E6E",
+     "id": "marie0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Gestern konnte",
+       "mood": "scared"
+      },
+      {
+       "at": "Dabei ist das",
+       "mood": "neutral"
+      },
+      {
+       "at": "Sie hält die",
+       "mood": "worried"
+      },
+      {
+       "at": "Marie zieht fester",
+       "mood": "scared"
+      },
+      {
+       "at": "Marie legt den",
+       "mood": "neutral"
+      },
+      {
+       "at": "Der eine Griff",
+       "mood": "smile"
+      },
+      {
+       "at": "Nach der Hälfte",
+       "mood": "happy"
+      }
+     ],
+     "hop": "Nach der Hälfte"
+    },
+    {
+     "id": "test",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 320,
+     "y": 1350,
+     "w": 150,
+     "h": 48,
+     "text": [
+      "Bio-Test"
+     ],
+     "size": 17,
+     "z": 3.6,
+     "in": "always",
+     "out": "end"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Bei einem Blackout",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Bei einem Blackout",
+     "beat": true,
+     "bpm": 140,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "marie0",
+     "text": "Jetzt weiß ich *gar* *nichts* mehr.",
+     "x": 430,
+     "y": 975,
+     "maxW": 290,
+     "size": 38,
+     "in": "always",
+     "out": "Dabei ist das"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Marie, dreizehn, *3. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Marie ist dreizehn",
+     "out": "bei der ersten"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Bio-Test: *Frage eins*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "bei der ersten",
+     "out": "Dabei ist das"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "das Wissen: *noch genau da*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei ist das",
+     "out": "Bei einem Blackout"
+    }
+   ]
+  },
+  {
+   "at": "Bei einem Blackout",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "kern",
+       "wand",
+       "mito"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "die Zelle",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben die Zelle"
+      },
+      "kern": {
+       "label": "Zellkern",
+       "color": "fresh",
+       "size": 32,
+       "in": "Darunter Zellkern",
+       "states": [
+        {
+         "at": "Alles drin alles",
+         "state": "gold"
+        },
+        {
+         "at": "Sie hält die",
+         "state": "dim"
+        },
+        {
+         "at": "desto fester klemmt",
+         "state": "red"
+        },
+        {
+         "at": "Der eine Griff",
+         "state": "gold"
+        }
+       ]
+      },
+      "wand": {
+       "label": "Zellwand",
+       "color": "fresh",
+       "size": 32,
+       "in": "Darunter Zellkern+0.6",
+       "states": [
+        {
+         "at": "Alles drin alles+0.2",
+         "state": "gold"
+        },
+        {
+         "at": "Sie hält die+0.2",
+         "state": "dim"
+        },
+        {
+         "at": "desto fester klemmt+0.2",
+         "state": "red"
+        },
+        {
+         "at": "dahinter kommt der",
+         "state": "gold"
+        }
+       ]
+      },
+      "mito": {
+       "label": "Mitochondrien",
+       "color": "fresh",
+       "size": 28,
+       "in": "Darunter Zellkern+1.2",
+       "states": [
+        {
+         "at": "Alles drin alles+0.4",
+         "state": "gold"
+        },
+        {
+         "at": "Sie hält die+0.4",
+         "state": "dim"
+        },
+        {
+         "at": "desto fester klemmt+0.4",
+         "state": "red"
+        },
+        {
+         "at": "Nach der Hälfte",
+         "state": "gold"
+        }
+       ]
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "auf",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 260,
+     "h": 64,
+     "label": "Aufregung",
+     "size": 32,
+     "color": "rose",
+     "in": "die Aufregung",
+     "out": "Der eine Griff",
+     "states": [
+      {
+       "at": "Marie legt den+1.5",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "lk_kern",
+     "type": "link",
+     "from": "auf",
+     "to": "kern",
+     "style": "red",
+     "in": "Sie hält die+0.0",
+     "out": "Marie legt den"
+    },
+    {
+     "id": "lk_wand",
+     "type": "link",
+     "from": "auf",
+     "to": "wand",
+     "style": "red",
+     "in": "Sie hält die+0.2",
+     "out": "Marie legt den"
+    },
+    {
+     "id": "lk_mito",
+     "type": "link",
+     "from": "auf",
+     "to": "mito",
+     "style": "red",
+     "in": "Sie hält die+0.4",
+     "out": "Marie legt den"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Blackout: *Schrank voll, Griffe blockiert*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Bei einem Blackout",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Alles drin alles"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "*alles drin*, alles gelernt",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Alles drin alles",
+     "out": "Sie hält die"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "die Aufregung: *hält die Laden zu*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Sie hält die",
+     "out": "Warte es wird"
+    }
+   ]
+  },
+  {
+   "at": "Warte es wird",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Warte – *es wird noch schlimmer.*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Warte es wird",
+     "out": "Marie zieht fester"
+    }
+   ]
+  },
+  {
+   "at": "Marie zieht fester",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "i14",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 52,
+     "in": "das Herz klopft",
+     "out": "Ich zeig dir",
+     "beat": true,
+     "bpm": 170,
+     "z": 3.8
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "Marie *zieht fester*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Marie zieht fester",
+     "out": "je mehr sie"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "je mehr sie sucht, *desto fester klemmt es*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "je mehr sie",
+     "out": "Nach fünf Minuten"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "nach fünf Minuten: *kein Wort*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Nach fünf Minuten",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "Ich zeig dir, wie das *konkret aussieht*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "Marie legt den"
+    }
+   ]
+  },
+  {
+   "at": "Marie legt den",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "i19",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 430,
+     "y": 1180,
+     "size": 54,
+     "in": "Nach der Hälfte",
+     "out": "end"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "Stift weg, *ausatmen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Marie legt den",
+     "out": "nur ein einziges"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "nur *ein Wort* suchen",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "nur ein einziges",
+     "out": "Der eine Griff"
+    },
+    {
+     "id": "t22",
+     "type": "tag",
+     "text": "*ein Griff* geht auf",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Der eine Griff",
+     "out": "Nach der Hälfte"
+    },
+    {
+     "id": "t23",
+     "type": "tag",
+     "text": "sie schreibt *wieder*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Nach der Hälfte",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Gestern konnte",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Bei einem Blackout",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "die Aufregung",
+   "x": 540,
+   "y": 860
+  },
+  {
+   "at": "Warte es wird",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "desto fester klemmt",
+   "x": 540,
+   "y": 701
+  },
+  {
+   "at": "Ich zeig dir",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Der eine Griff",
+   "x": 233,
+   "y": 701
+  },
+  {
+   "at": "Nach der Hälfte",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}
