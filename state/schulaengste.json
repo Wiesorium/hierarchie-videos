@@ -1718,7 +1718,7 @@
   },
   {
    "angst": "Angst vor Leichtsinnsfehlern",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "David, elf, 1. Klasse Mittelschule; kurze braune Haare, rotes Shirt, Jeans. Mathelehrerin Frau Wolf (kurze graue Haare, türkise Bluse). Max (kontrolliert mit Plan), Banknachbar Emir, Mitschüler Mehmet. Mama Lisa, Papa Tom. Stoff: Mathetests mit Leichtsinnsfehlern (Sieben plus acht ist sechzehn), Brüche, Textaufgaben; Trick: mit dem Stift aufs Ergebnis tippen. Orte: Klassenzimmer, Tafel, Küchentisch bei der Hausübung. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -1784,10 +1784,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "„Du kannst es doch! Warum schreibst du's dann falsch?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-warum-schreibst-dus-dann-falsch",
+     "titel": "„Du kannst es doch! Warum schreibst du’s dann falsch?“",
+     "online": "2027-02-16 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-24"
     }
    ],
    "zeile": 186,

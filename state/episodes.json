@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-warum-schreibst-dus-dann-falsch",
+   "slug": "warum-schreibst-dus-dann-falsch",
+   "titel": "„Du kannst es doch! Warum schreibst du’s dann falsch?“",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "„Du kannst es doch! Warum schreibst du’s dann falsch?“",
+   "thema": "Papas Satz legt zwei Schubladen übereinander, die nichts miteinander zu tun haben. Schrank: oben „Mathe“, darunter „rechnen können – kann David“ (Papa hat recht) und „richtig hinschreiben – noch nie geübt“ (eine eigene Fähigkeit). Folge: Wenn beides in einer Schublade liegt, klingt jeder Fehler wie Absicht; David hört „Du strengst dich nicht an“, schreibt noch schneller, und die Fehler werden mehr. Kleiner Schritt: Papa trennt die Schubladen („Rechnen kannst du. Jetzt üben wir das Hinschreiben.“), liest die Ergebnisse vor, David vergleicht und findet zwei Fehler selbst; gelobt wird das Finden.",
+   "cta": "eltern",
+   "cta_text": "Sag heute: „Rechnen kannst du. Jetzt üben wir das Hinschreiben.“ Folg mir für mehr solche Sätze.",
+   "hooks": {
+    "a": "„Warum schreibst du’s dann falsch?“"
+   },
+   "stimme": {
+    "flow_id": "DdbrV80xnlk6KtYjXD6f",
+    "hook_a": {
+     "session_id": "zVLjrkTvaVyg1aQHEm70",
+     "generation_id": "P9RS3ZihwVtdWf9qlQsD"
+    },
+    "main": {
+     "session_id": "R0QqZJWGNMiNoWHpttJI",
+     "generation_id": "EBCw4QHARBMtZW9btZCh"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 79.93
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-16 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/hpYcF1TFCt.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1qajzl03v2p606agmuhj1w",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1qak0403v3p606jgj80ql8",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1qak0n03v4p6065adyje5m",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1qak1f03v5p606x692vf7c",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 186",
+   "reihe": "Angst vor Leichtsinnsfehlern",
+   "angst": "Angst vor Leichtsinnsfehlern",
+   "zeile": 186,
+   "kind": "David, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-auf-mich-ist-nicht-mal-verlass",
    "slug": "auf-mich-ist-nicht-mal-verlass",
    "titel": "Auf mich ist nicht mal Verlass, wenn ich’s kann.",
