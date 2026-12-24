@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-was-hast-du-und-alle-vergleichen",
+   "slug": "was-hast-du-und-alle-vergleichen",
+   "titel": "„Was hast du?“ – und alle vergleichen.",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Was hast du?“ – und alle vergleichen.",
+   "thema": "Wer „Was hast du?“ fragt, fragt meistens nach sich selbst. Schrank: oben „„Was hast du?““, darunter, warum gefragt wird: „Max – will vorne sein“, „Lea – sucht jemanden zum Üben“, „Jakob – allein?“; Theo hört in allen drei Schubladen nur „Sag deine Zahl.“ (rosa Knoten mit roten Pfeilen). Theo fragt zurück: „Und du?“ – Jakob: „Fünfer. Ich wollt nur wissen, ob ich der Einzige bin.“ (Knoten bekommt ein Kreuz, Jakobs Schublade leuchtet). Kleiner Schritt: Theo antwortet ehrlich mit beiden Noten („Vierer. Letztes Mal hatte ich auch einen Fünfer.“); die beiden reden übers Vokabelüben. Ehrlich: Das Vergleichen in der Klasse hört nicht auf.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Rückgabe“ als Nachricht.",
+   "hooks": {
+    "a": "„Was hast du?“ – und alle vergleichen."
+   },
+   "stimme": {
+    "flow_id": "pFJmEDg3twxOrevUmAcv",
+    "hook_a": {
+     "session_id": "Qd0YED59a44fbueEgvsR",
+     "generation_id": "ojMFeYOlUQhSXl0q4BOe"
+    },
+    "main": {
+     "session_id": "EEfH8K6ObyD6T1bybZrH",
+     "generation_id": "5pOnxhRGPvvs91V54uMU"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („noch 20 weitere“), mit dem restlichen Guthaben: Videos 1–4 dieser Angst. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 85.17
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-09 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/P0zI9xtXhT.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1k8c840r16qk07cgciqq7s",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1k8c8e0r17qk07omby4p5m",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1k8c8o0r18qk074emkt9zr",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1k8c980r1bqk07kkh4djik",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 181",
+   "reihe": "Angst, die Note zurückzubekommen",
+   "angst": "Angst, die Note zurückzubekommen",
+   "zeile": 181,
+   "kind": "Theo, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/pFJmEDg3twxOrevUmAcv",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-sie-sagt-die-noten-laut",
    "slug": "sie-sagt-die-noten-laut",
    "titel": "Sie sagt die Noten laut – und überall rote Striche.",
