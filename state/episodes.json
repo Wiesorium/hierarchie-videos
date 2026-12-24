@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/erjoUltzozpU0yfr2asd",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-zu-hause-glaubt-mir-eh-niemand",
+   "slug": "zu-hause-glaubt-mir-eh-niemand",
+   "titel": "Zu Hause glaubt mir eh niemand.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Zu Hause glaubt mir eh niemand.",
+   "thema": "Wenn Eltern beruhigen, hören Kinder oft: Du glaubst mir nicht. Schrank: oben „Papa hört zu“, darunter zwei Schubladen, die fast gleich klingen: „Ich glaub dir nicht.“ (die hört Ida) und „Ich will, dass es nicht so schlimm ist.“ (die meint Papa). Ursprung: In der ersten Klasse sagte Papa „Ach, das war sicher nicht so gemeint.“ – Ida merkte sich: Erzählen bringt nichts. Neue Schublade unten: „zuerst: Ich glaub dir.“ Kleiner Schritt: Papa sagt diesmal zuerst „Ich glaub dir.“ und erst dann „Erzähl mir, wie das genau war.“; Ida erzählt alles, Papa entschuldigt sich für damals.",
+   "cta": "eltern",
+   "cta_text": "Sag beim nächsten Mal zuerst: „Ich glaub dir.“ Und erst dann: „Erzähl mir mehr.“ Folg mir für mehr solche Sätze.",
+   "hooks": {
+    "a": "„Zu Hause glaubt mir eh niemand.“"
+   },
+   "stimme": {
+    "flow_id": "erjoUltzozpU0yfr2asd",
+    "hook_a": {
+     "session_id": "JJzXLQMPmywUINYlEBJl",
+     "generation_id": "1txU1MprYpVklW32pRwZ"
+    },
+    "main": {
+     "session_id": "ShnQlaxPH7vbJH31Idr2",
+     "generation_id": "TdPuit7CQrTE8V71Nc9z"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), zweite Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 80.6
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-30 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/nZvjMZBRzN.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1e02qf03hmp7069wiosjks",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1e02qy03hnp7065iq8tjn8",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1e02rf03hop7063mmul5dr",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1e02ry03hpp706f6b1a2su",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 16",
+   "reihe": "Angst, von Problemen in der Schule zu erzählen",
+   "angst": "Angst, von Problemen in der Schule zu erzählen",
+   "zeile": 16,
+   "kind": "Ida, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/erjoUltzozpU0yfr2asd",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-danach-wird-alles-noch-schlimmer",
    "slug": "danach-wird-alles-noch-schlimmer",
    "titel": "Danach wird alles noch schlimmer.",

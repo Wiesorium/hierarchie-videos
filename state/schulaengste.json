@@ -1208,7 +1208,7 @@
   },
   {
    "angst": "Angst, von Problemen in der Schule zu erzählen",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Ida, neun, 3. Klasse Volksschule; Mama Verena (dunkler Dutt, rosé Pulli), Papa Markus (kurze braune Haare, taubenblauer Pulli), kleiner Bruder Theo (vier; noch nicht im Bild). Ida: rote Haare mit Pferdeschwanz, gelbes Shirt, blaue Hose. Klassenlehrerin Frau Wagner (kurze dunkle Haare, Brille, petrolfarbene Strickjacke). Beste Freundin und Banknachbarin Lotta (lange blonde Haare, mintgrünes Shirt). Luis (kurze dunkle Haare, rotes Shirt) und Tobi (braune Stachelhaare, grünes Shirt) verstecken seit drei Wochen an jedem Turntag Idas gelben Turnbeutel in der Garderobe und rufen „Such, Ida, such!“. Cousin Max (Parallelklasse, erzählt daheim alles). Orte: Küche am Abend mit Mondfenster, Idas Bett, Garderobe mit Bank und Schild „3a“, Klassenzimmer mit Tafel, Pausenhof mit Baum. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -1274,10 +1274,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Zu Hause glaubt mir eh niemand.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-zu-hause-glaubt-mir-eh-niemand",
+     "titel": "Zu Hause glaubt mir eh niemand.",
+     "online": "2027-01-30 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-24"
     }
    ],
    "zeile": 16,
