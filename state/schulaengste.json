@@ -1329,10 +1329,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie fragt genau den Schritt, den ich nicht versteh – und wartet.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-sie-fragt-genau-den-schritt",
+     "titel": "Sie fragt genau den Schritt, den ich nicht versteh – und wartet.",
+     "online": "2027-01-26 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Reaktion Mitschüler",

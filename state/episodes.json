@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-sie-fragt-genau-den-schritt",
+   "slug": "sie-fragt-genau-den-schritt",
+   "titel": "Sie fragt genau den Schritt, den ich nicht versteh – und wartet.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie fragt genau den Schritt, den ich nicht versteh – und wartet.",
+   "thema": "Frau Hofer fragt genau diesen Schritt, weil sie ihn sucht, nicht um Julian zu erwischen. Schrank: oben „38 + 7“, darunter drei Schritte „bis zur 40 – + 2“ (kann er), „7 = 2 + 5 – zerlegen“ (fehlt, Fragezeichen) und „40 + 5“ (kann er). Julian sagt: „Den Schritt versteh ich nicht.“ – Frau Hofer: „Danke. Genau den wollte ich finden.“ Sie malt sieben Punkte, zwei rot und fünf blau; alle schauen auf die Punkte, nicht auf Julian. Er legt die roten zur 38 (40), dann die blauen (45). Die fehlende Schublade ist da, noch wackelig. Kleiner Schritt: sagen, welcher Schritt fehlt.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir „darf“ oder „traut sich nicht“ in die Kommentare.",
+   "hooks": {
+    "a": "„Sie fragt genau den Schritt.“"
+   },
+   "stimme": {
+    "flow_id": "ggsBtVkr3QgrRHHJ1kMd",
+    "hook_a": {
+     "session_id": "YJSeORTX19bzTGUA7lN7",
+     "generation_id": "7yqvtwJ7liZOAPikyB8V"
+    },
+    "main": {
+     "session_id": "i7TvjWjLW2hcdl0KjMcW",
+     "generation_id": "k2CKxXTNBfXA78WcrOqc"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), dritte Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.77
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-26 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/suMhjiLWKT.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1ekc4m041pp706okmy7emp",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1ekc54041qp706wuw8tynv",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1ekc5m041rp706krnb13qu",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1ekc64041sp706hlda1ocw",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 34",
+   "reihe": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "angst": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "zeile": 34,
+   "kind": "Julian, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-jeder-sieht-wie-lang-ich-brauch",
    "slug": "jeder-sieht-wie-lang-ich-brauch",
    "titel": "An der Tafel sieht jeder, wie lang ich brauch.",
