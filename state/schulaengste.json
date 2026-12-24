@@ -1509,10 +1509,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "„Wie bist du überhaupt ins Gymi gekommen?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-wie-bist-du-ueberhaupt-ins-gymi-gekommen",
+     "titel": "„Wie bist du überhaupt ins Gymi gekommen?“",
+     "online": "2027-01-31 12:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zukunftslabel",

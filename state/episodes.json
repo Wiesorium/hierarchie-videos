@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-wie-bist-du-ueberhaupt-ins-gymi-gekommen",
+   "slug": "wie-bist-du-ueberhaupt-ins-gymi-gekommen",
+   "titel": "„Wie bist du überhaupt ins Gymi gekommen?“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Wie bist du überhaupt ins Gymi gekommen?“",
+   "thema": "Sophias Satz sieht aus wie eine Frage, ist aber eine Spitze, und Matteo antwortet auf die Spitze statt auf die Frage. Schrank: oben „Sophias Satz“, darunter links „Wie bist du reingekommen? – wörtlich“, rechts „Du gehörst nicht hierher. – schwingt mit“ (rot, schwer). Label (Nr. 38): die wörtliche Antwort – nur die linke Schublade beantworten, ruhig und ehrlich, die rechte stehen lassen. Wer nicht auf die Spitze antwortet, macht sie stumpf. Matteo übt den Satz mit Papa Georg. Ein paar Tage später: „Mit meinem Volksschulzeugnis. So wie du.“ – keiner lacht. Sicherheitsnetz: Hört es nicht auf, darf er es der Klassenvorständin sagen.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Neue Schule“ als Nachricht.",
+   "hooks": {
+    "a": "„Überhaupt ins Gymi gekommen?“"
+   },
+   "stimme": {
+    "flow_id": "iZKzSyF1vYmv8u18Xl7F",
+    "hook_a": {
+     "session_id": "xOjpWplwS7iZbAiZAM1C",
+     "generation_id": "2dM6BLo9Kk0ZzKDFnUr0"
+    },
+    "main": {
+     "session_id": "fhY36r3xRf15HUdvx3N8",
+     "generation_id": "wLWkZKo6nloVnSL9lC4r"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zweiter Zusatzlauf vom 24.12.2026 zu Mittag auf Martins Wunsch („noch 20 weitere“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 86.9
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-31 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/MzxyIDUOT9.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1jb3tr07xfp7069pgku7zh",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1jb3ua07xgp706xea2hp7l",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1jb3us07xhp706betp8m0m",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1jb3vb07xip706rlpejm7a",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 104",
+   "reihe": "Angst vor schlechteren Noten an der neuen Schule",
+   "angst": "Angst vor schlechteren Noten an der neuen Schule",
+   "zeile": 104,
+   "kind": "Matteo, elf, 1. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/iZKzSyF1vYmv8u18Xl7F",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-ich-gehoer-nicht-hierher",
    "slug": "ich-gehoer-nicht-hierher",
    "titel": "Die Lehrer denken, ich gehör nicht hierher.",
