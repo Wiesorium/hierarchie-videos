@@ -1319,10 +1319,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "An der Tafel sieht jeder, wie lang ich brauch.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-jeder-sieht-wie-lang-ich-brauch",
+     "titel": "An der Tafel sieht jeder, wie lang ich brauch.",
+     "online": "2027-01-24 12:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

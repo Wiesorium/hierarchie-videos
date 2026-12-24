@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-jeder-sieht-wie-lang-ich-brauch",
+   "slug": "jeder-sieht-wie-lang-ich-brauch",
+   "titel": "An der Tafel sieht jeder, wie lang ich brauch.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "An der Tafel sieht jeder, wie lang ich brauch.",
+   "thema": "Die Sekunden an der Tafel zählt fast nur einer mit: Julian selbst. Schrank: oben „alle schauen zu“, darunter, was die anderen wirklich tun: „Samuel – rechnet selbst mit“, „Emma – schaut aus dem Fenster“, „Max – schon bei der nächsten“; ganz unten „Julian – nur hier tickt eine Uhr“ (drückt). Nachgerechnet: an der Tafel fast eine halbe Minute, im Kopf fünf Minuten. Samuel: „Keine Ahnung. Ich hab selber gerechnet.“ Die Uhr im Kopf geht schneller als die Uhr an der Wand. Kleiner Schritt: an der Tafel laut denken („Bis zur Vierzig fehlen zwei.“) – die anderen hören Denken statt Stille.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind an der Tafel auch die Sekunden zählt.",
+   "hooks": {
+    "a": "„Jeder sieht, wie lang ich brauch.“"
+   },
+   "stimme": {
+    "flow_id": "ggsBtVkr3QgrRHHJ1kMd",
+    "hook_a": {
+     "session_id": "rNuYgoc7SA1xuhDJRub9",
+     "generation_id": "b59rmJQmSdYHps0blpPg"
+    },
+    "main": {
+     "session_id": "OX8t0LZlYiVajK8VGURJ",
+     "generation_id": "NDwWvUd1GBZPlDeppebx"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), dritte Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 84.53
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-24 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/7V2OJxI87s.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1ek8bd041fp706mf08fue8",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1ek8bv041gp7063y79vcpe",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1ek8cc041hp706ciy87ghl",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1ek8cu041ip706mwsvihh3",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 34",
+   "reihe": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "angst": "Mathe: Angst vor dem Vorrechnen an der Tafel",
+   "zeile": 34,
+   "kind": "Julian, acht, 2. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/ggsBtVkr3QgrRHHJ1kMd",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-ich-brauch-die-finger",
    "slug": "ich-brauch-die-finger",
    "titel": "Max rechnet’s im Kopf, ich brauch die Finger.",
