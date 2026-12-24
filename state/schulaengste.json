@@ -1244,10 +1244,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Die Lehrerin wird sauer, wenn meine Eltern sie ansprechen.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-die-lehrerin-wird-sauer",
+     "titel": "Die Lehrerin wird sauer, wenn meine Eltern sie ansprechen.",
+     "online": "2027-01-24 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Reaktion Mitschüler",

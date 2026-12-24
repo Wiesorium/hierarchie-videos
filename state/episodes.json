@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/erjoUltzozpU0yfr2asd",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-die-lehrerin-wird-sauer",
+   "slug": "die-lehrerin-wird-sauer",
+   "titel": "Die Lehrerin wird sauer, wenn meine Eltern sie ansprechen.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Die Lehrerin wird sauer, wenn meine Eltern sie ansprechen.",
+   "thema": "Ida glaubt, Probleme in der Garderobe gehen die Lehrerin nichts an. Schrank: oben „Frau Wagner“, darunter nur „Rechnen“, „Lesen“, „Schreiben“; ein leeres Fach, der Knoten „die Garderobe“ steht draußen (Kreuz: kein Platz) – darum fühlt sich der Anruf an wie Stören. Am Morgen sagt Frau Wagner: „Dass sich hier alle sicher fühlen, gehört zu meiner Arbeit. Genauso wie Rechnen.“ – der Knoten wandert ins leere Fach („die Garderobe – alle fühlen sich sicher“, golden). Danach: neuer Haken neben Lotta, Gespräch mit Luis und Tobi ohne die anderen. Ehrlich: Am Turntag ist es noch mulmig, aber Ida weiß, wen sie fragen kann.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir „ja“ oder „weiß nicht“ in die Kommentare.",
+   "hooks": {
+    "a": "„Die Lehrerin wird sauer.“"
+   },
+   "stimme": {
+    "flow_id": "erjoUltzozpU0yfr2asd",
+    "hook_a": {
+     "session_id": "rKIhktDDLHvtbq36yMQ4",
+     "generation_id": "pv9WdtF6YOk0HEDJNJne"
+    },
+    "main": {
+     "session_id": "zfV91B0Z7EwgcRemokEh",
+     "generation_id": "mC6Pq3c48RrzmPh1essV"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Zusatzlauf vom 24.12.2026 vormittags auf Martins Wunsch („mach 20 weitere“), zweite Reihe des Laufs, alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 82.6
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-01-24 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/BZmTtTJaDM.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1dztjh0lznqk07228bupzt",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1dztjr0lzoqk07bj6hw84f",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1dztjz0lzpqk07l6g4sk1i",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1dztki0lzqqk0707k11zyw",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 16",
+   "reihe": "Angst, von Problemen in der Schule zu erzählen",
+   "angst": "Angst, von Problemen in der Schule zu erzählen",
+   "zeile": 16,
+   "kind": "Ida, neun, 3. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/erjoUltzozpU0yfr2asd",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-findets-die-ganze-klasse-heraus",
    "slug": "findets-die-ganze-klasse-heraus",
    "titel": "Wenn meine Eltern was unternehmen, findet’s die ganze Klasse heraus.",
