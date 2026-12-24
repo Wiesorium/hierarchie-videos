@@ -1,0 +1,674 @@
+{
+ "slug": "alle-meine-bloeden-fehler",
+ "title": "Bei der Rückgabe sehen alle meine blöden Fehler.",
+ "cta": "teilen",
+ "hero": "david0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Alle meine blöden Fehler.“",
+   "card": [
+    "An der Tafel:",
+    "*sein Fehler.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "David ist elf, und bei der Rückgabe schreibt Frau Wolf typische Fehler an die Tafel, ganz oben seinen. „Bei der Rückgabe sehen alle meine blöden Fehler“, denkt David. Dabei steht kein einziger Name an der Tafel.",
+  "block1": "David glaubt, an der Tafel steht er, dabei steht dort nur eine Fehlerart. Schau dir das als Schrank an. Oben: die Tafel. Darunter die Fehlerarten: Plus bei leichten Aufgaben, Komma verrutscht, Einheit vergessen. Und in jeder Schublade liegen mehrere Hefte, nicht nur Davids.",
+  "rehook1": "Und jetzt wird’s spannend.",
+  "block2": "Frau Wolf zeigt auf Davids Fehler und sagt: „Den haben sechs von euch gemacht.“ Sechs Hefte in einer Schublade. Niemand dreht sich zu David um. Emir neben ihm murmelt nur: „Uff, das war meiner.“",
+  "rehook2": "Ganz kurz noch das, dann kommt das Beste.",
+  "block3": "David flüstert zurück: „Meiner auch.“ Beide grinsen. In der Pause machen sie einen Deal: Bei leichten Plusaufgaben tippt jeder mit dem Stift aufs Ergebnis, bevor er weiterschreibt. Davids Fehler steht immer noch an der Tafel. Aber jetzt ist es einer, den man zu zweit üben kann.",
+  "closing": "Weiß dein Kind, dass seine Fehler meistens eine Fehlerart sind?",
+  "cta": "Schick das jemandem, dessen Kind sich für seine Leichtsinnsfehler schämt."
+ },
+ "question": [
+  "Weiß dein Kind, dass seine Fehler",
+  "meistens eine Fehlerart sind?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an Eltern, deren Kind sich",
+   "für Leichtsinnsfehler schämt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_d",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#D96B5F",
+     "pants": "#3F5F8A",
+     "id": "david0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Bei der Rückgabe sehen",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei steht kein",
+       "mood": "neutral"
+      },
+      {
+       "at": "David glaubt an",
+       "mood": "worried"
+      },
+      {
+       "at": "Den haben",
+       "mood": "wow"
+      },
+      {
+       "at": "Emir neben ihm",
+       "mood": "smile"
+      },
+      {
+       "at": "Beide grinsen",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "David flüstert zurück",
+       "end:Meiner auch"
+      ]
+     ],
+     "hop": "Beide grinsen"
+    },
+    {
+     "id": "p2",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 790,
+     "y": 760,
+     "w": 400,
+     "h": 220,
+     "text": [
+      "typische Fehler",
+      "7 + 8 = 16"
+     ],
+     "size": 34,
+     "in": "always",
+     "out": "David glaubt an"
+    },
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "skin": "light",
+     "shirt": "#3FB5B0",
+     "pants": "#5B5F7A",
+     "id": "wolf0",
+     "type": "figure",
+     "x": 900,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "David glaubt an"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "David glaubt an",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "David glaubt an",
+     "beat": true,
+     "bpm": 132,
+     "z": 3.8
+    },
+    {
+     "id": "b5",
+     "type": "thought",
+     "from": "david0",
+     "text": "Alle meine *blöden* *Fehler* …",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Dabei steht kein"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "David, elf, *1. Klasse Mittelschule*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "David ist elf",
+     "out": "typische Fehler an"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "an der Tafel: *typische Fehler*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "typische Fehler an",
+     "out": "Dabei steht kein"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "an der Tafel: *kein einziger Name*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei steht kein",
+     "out": "David glaubt an"
+    }
+   ]
+  },
+  {
+   "at": "David glaubt an",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "plus",
+       "komma",
+       "einheit"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "die Tafel",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben die Tafel"
+      },
+      "plus": {
+       "label": "Plus bei leichten",
+       "color": "kids",
+       "size": 28,
+       "in": "Plus bei leichten",
+       "states": [
+        {
+         "at": "in einer Schublade",
+         "state": "glow"
+        },
+        {
+         "at": "den man zu",
+         "state": "gold"
+        }
+       ]
+      },
+      "komma": {
+       "label": "Komma verrutscht",
+       "color": "baby",
+       "size": 28,
+       "in": "Komma verrutscht"
+      },
+      "einheit": {
+       "label": "Einheit vergessen",
+       "color": "baby",
+       "size": 28,
+       "in": "Einheit vergessen"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "hb0",
+     "type": "icon",
+     "kind": "book",
+     "x": 140,
+     "y": 860,
+     "size": 34,
+     "in": "Und in jeder+0.00",
+     "out": "Frau Wolf zeigt"
+    },
+    {
+     "id": "hb1",
+     "type": "icon",
+     "kind": "book",
+     "x": 185,
+     "y": 860,
+     "size": 34,
+     "in": "Und in jeder+0.15",
+     "out": "Frau Wolf zeigt"
+    },
+    {
+     "id": "hb2",
+     "type": "icon",
+     "kind": "book",
+     "x": 230,
+     "y": 860,
+     "size": 34,
+     "in": "Und in jeder+0.30",
+     "out": "Frau Wolf zeigt"
+    },
+    {
+     "id": "hk0",
+     "type": "icon",
+     "kind": "book",
+     "x": 450,
+     "y": 860,
+     "size": 34,
+     "in": "Und in jeder+0.30",
+     "out": "Frau Wolf zeigt"
+    },
+    {
+     "id": "hk1",
+     "type": "icon",
+     "kind": "book",
+     "x": 495,
+     "y": 860,
+     "size": 34,
+     "in": "Und in jeder+0.45",
+     "out": "Frau Wolf zeigt"
+    },
+    {
+     "id": "he0",
+     "type": "icon",
+     "kind": "book",
+     "x": 770,
+     "y": 860,
+     "size": 34,
+     "in": "Und in jeder+0.60",
+     "out": "Frau Wolf zeigt"
+    },
+    {
+     "id": "he1",
+     "type": "icon",
+     "kind": "book",
+     "x": 815,
+     "y": 860,
+     "size": 34,
+     "in": "Und in jeder+0.75",
+     "out": "Frau Wolf zeigt"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "an der Tafel: *eine Fehlerart*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "David glaubt an",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t17",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Und in jeder"
+    },
+    {
+     "id": "t18",
+     "type": "tag",
+     "text": "in jeder Schublade: *mehrere Hefte*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Und in jeder",
+     "out": "Und jetzt wirds"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt wirds",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "Und jetzt *wird’s spannend*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und jetzt wirds",
+     "out": "Frau Wolf zeigt"
+    }
+   ]
+  },
+  {
+   "at": "Frau Wolf zeigt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "grey",
+     "skin": "light",
+     "shirt": "#3FB5B0",
+     "pants": "#5B5F7A",
+     "id": "wolf1",
+     "type": "figure",
+     "x": 900,
+     "look": "left",
+     "mood": "smile",
+     "in": "Frau Wolf zeigt",
+     "out": "Emir neben ihm",
+     "talk": [
+      [
+       "Den haben",
+       "end:gemacht"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#7FA7D9",
+     "pants": "#5E6A8A",
+     "id": "emir0",
+     "type": "figure",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "in": "Emir neben ihm",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Beide grinsen",
+       "mood": "grin"
+      }
+     ],
+     "talk": [
+      [
+       "Uff das war",
+       "end:meiner"
+      ]
+     ]
+    },
+    {
+     "id": "b20",
+     "type": "bubble",
+     "from": "wolf1",
+     "text": "Den haben *sechs* *von* *euch* gemacht.",
+     "x": 620,
+     "y": 1050,
+     "maxW": 260,
+     "size": 34,
+     "in": "Den haben",
+     "out": "in einer Schublade"
+    },
+    {
+     "id": "h60",
+     "type": "icon",
+     "kind": "book",
+     "x": 120,
+     "y": 860,
+     "size": 32,
+     "in": "in einer Schublade+0.0",
+     "out": "David flüstert zurück"
+    },
+    {
+     "id": "h61",
+     "type": "icon",
+     "kind": "book",
+     "x": 160,
+     "y": 860,
+     "size": 32,
+     "in": "in einer Schublade+0.1",
+     "out": "David flüstert zurück"
+    },
+    {
+     "id": "h62",
+     "type": "icon",
+     "kind": "book",
+     "x": 200,
+     "y": 860,
+     "size": 32,
+     "in": "in einer Schublade+0.2",
+     "out": "David flüstert zurück"
+    },
+    {
+     "id": "h63",
+     "type": "icon",
+     "kind": "book",
+     "x": 240,
+     "y": 860,
+     "size": 32,
+     "in": "in einer Schublade+0.3",
+     "out": "David flüstert zurück"
+    },
+    {
+     "id": "h64",
+     "type": "icon",
+     "kind": "book",
+     "x": 280,
+     "y": 860,
+     "size": 32,
+     "in": "in einer Schublade+0.4",
+     "out": "David flüstert zurück"
+    },
+    {
+     "id": "h65",
+     "type": "icon",
+     "kind": "book",
+     "x": 320,
+     "y": 860,
+     "size": 32,
+     "in": "in einer Schublade+0.5",
+     "out": "David flüstert zurück"
+    },
+    {
+     "id": "b27",
+     "type": "bubble",
+     "from": "emir0",
+     "text": "Uff, das war *meiner*.",
+     "x": 640,
+     "y": 1030,
+     "maxW": 240,
+     "size": 36,
+     "in": "Uff das war",
+     "out": "Ganz kurz noch"
+    },
+    {
+     "id": "t28",
+     "type": "tag",
+     "text": "*sechs Hefte* in einer Schublade",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "in einer Schublade",
+     "out": "Niemand dreht sich"
+    },
+    {
+     "id": "t29",
+     "type": "tag",
+     "text": "niemand *dreht sich um*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Niemand dreht sich",
+     "out": "Emir neben ihm"
+    }
+   ]
+  },
+  {
+   "at": "Ganz kurz noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t30",
+     "type": "tag",
+     "text": "Ganz kurz noch das, *dann kommt das Beste*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Ganz kurz noch",
+     "out": "David flüstert zurück"
+    }
+   ]
+  },
+  {
+   "at": "David flüstert zurück",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b31",
+     "type": "bubble",
+     "from": "david0",
+     "text": "Meiner *auch*.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 200,
+     "size": 40,
+     "in": "David flüstert zurück",
+     "out": "Beide grinsen"
+    },
+    {
+     "id": "deal",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 400,
+     "h": 64,
+     "label": "Deal: Stift aufs Ergebnis",
+     "size": 30,
+     "color": "idea",
+     "in": "In der Pause",
+     "out": "end"
+    },
+    {
+     "id": "t32",
+     "type": "tag",
+     "text": "*beide grinsen*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Beide grinsen",
+     "out": "In der Pause"
+    },
+    {
+     "id": "t33",
+     "type": "tag",
+     "text": "ein *Deal* in der Pause",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "In der Pause",
+     "out": "den man zu"
+    },
+    {
+     "id": "t34",
+     "type": "tag",
+     "text": "ein Fehler *zum Üben zu zweit*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "den man zu",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Bei der Rückgabe sehen",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "David glaubt an",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Und in jeder",
+   "x": 233,
+   "y": 860
+  },
+  {
+   "at": "Und jetzt wirds",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Den haben",
+   "x": 620,
+   "y": 1050
+  },
+  {
+   "at": "Ganz kurz noch",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "In der Pause",
+   "x": 540,
+   "y": 860
+  },
+  {
+   "at": "den man zu",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}

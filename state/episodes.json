@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-alle-meine-bloeden-fehler",
+   "slug": "alle-meine-bloeden-fehler",
+   "titel": "Bei der Rückgabe sehen alle meine blöden Fehler.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Bei der Rückgabe sehen alle meine blöden Fehler.",
+   "thema": "David glaubt, an der Tafel steht er, dabei steht dort nur eine Fehlerart. Schrank: oben „die Tafel“, darunter „Plus bei leichten“, „Komma verrutscht“, „Einheit vergessen“ – in jeder Schublade mehrere Hefte, nicht nur Davids. Frau Wolf: „Den haben sechs von euch gemacht.“ – sechs Hefte in einer Schublade, niemand dreht sich um, Emir murmelt „Uff, das war meiner.“ Kleiner Schritt: David flüstert „Meiner auch.“, beide grinsen und machen einen Deal (bei leichten Plusaufgaben mit dem Stift aufs Ergebnis tippen). Ehrlich: Der Fehler steht immer noch an der Tafel – aber jetzt ist es einer, den man zu zweit üben kann.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind sich für seine Leichtsinnsfehler schämt.",
+   "hooks": {
+    "a": "„Alle meine blöden Fehler.“"
+   },
+   "stimme": {
+    "flow_id": "DdbrV80xnlk6KtYjXD6f",
+    "hook_a": {
+     "session_id": "cRYVaKXFusvRIZQE4utc",
+     "generation_id": "HYzDfSOv3UNLalQPAvF0"
+    },
+    "main": {
+     "session_id": "LpAmcIIwCZomOD6KjmY8",
+     "generation_id": "vi6eAs07PDDnNrbpQ4Ia"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 79.27
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-08 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/0zKNWhzfSa.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1qa7jh03uup606c71s3u3p",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1qa7k203uvp606bwxfjvyb",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1qa7kj03uwp606lhdfbczm",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1qa7l203uxp606nrju6hxa",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 186",
+   "reihe": "Angst vor Leichtsinnsfehlern",
+   "angst": "Angst vor Leichtsinnsfehlern",
+   "zeile": 186,
+   "kind": "David, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-max-kontrolliert-alles-zweimal",
    "slug": "max-kontrolliert-alles-zweimal",
    "titel": "Max kontrolliert alles zweimal und findet jeden Fehler.",
