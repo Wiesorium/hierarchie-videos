@@ -1734,10 +1734,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max kontrolliert alles zweimal und findet jeden Fehler.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-24-morgen-max-kontrolliert-alles-zweimal",
+     "titel": "Max kontrolliert alles zweimal und findet jeden Fehler.",
+     "online": "2027-02-06 09:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-24"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",

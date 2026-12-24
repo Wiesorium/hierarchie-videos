@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-max-kontrolliert-alles-zweimal",
+   "slug": "max-kontrolliert-alles-zweimal",
+   "titel": "Max kontrolliert alles zweimal und findet jeden Fehler.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max kontrolliert alles zweimal und findet jeden Fehler.",
+   "thema": "David glaubt, Kontrollieren heißt alles noch einmal rechnen, dabei schaut Max nur in ein paar kleine Schubladen. Schrank: oben „kontrollieren“, darunter „alles neu rechnen – schafft keiner“ (Kreuz), daneben „richtig abgeschrieben?“, „Einheit dabei?“, „ungefähr möglich?“. Max: „Ich weiß, wo ich mich immer vertu. Bei mir ist es das Abschreiben.“ Label (Nr. 37): die Lieblingsfehler-Regel – jeder hat zwei, drei Fehler, die immer wiederkommen; David sammelt seine (Plus bei leichten Aufgaben, Komma verrutscht) und schaut in den letzten fünf Minuten nur in diese zwei Schubladen.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: was David macht, wenn alle seine Fehler an der Tafel sehen. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max kontrolliert alles zweimal.“"
+   },
+   "stimme": {
+    "flow_id": "DdbrV80xnlk6KtYjXD6f",
+    "hook_a": {
+     "session_id": "03nuoeFTKiIRK3mOUE5x",
+     "generation_id": "CGOSSBw8hvbHcQPevXNx"
+    },
+    "main": {
+     "session_id": "DjPxH98pVQquzI3bbyUD",
+     "generation_id": "4v5WCwZpVPU9YQvVaNUb"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 85.03
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-06 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/4d8CD9YZQH.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1qa49x03uop606ped5tudf",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1qa4al03upp606ls2vzflj",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1qa4b303uqp606szlqgi2e",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1qa4br03urp606et7ms3ps",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 186",
+   "reihe": "Angst vor Leichtsinnsfehlern",
+   "angst": "Angst vor Leichtsinnsfehlern",
+   "zeile": 186,
+   "kind": "David, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/DdbrV80xnlk6KtYjXD6f",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-und-trotzdem-falsch-hingeschrieben",
    "slug": "und-trotzdem-falsch-hingeschrieben",
    "titel": "Ich hab’s gekonnt – und trotzdem falsch hingeschrieben.",
