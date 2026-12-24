@@ -1,0 +1,570 @@
+{
+ "slug": "schwarzes-loch-im-kopf",
+ "title": "Beim Abprüfen steh ich da mit einem schwarzen Loch im Kopf.",
+ "cta": "teilen",
+ "hero": "marie0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Mit einem schwarzen Loch im Kopf.“",
+   "card": [
+    "Mündliche Prüfung.",
+    "*Alle schauen her.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Marie ist dreizehn und wird in Bio vor der Klasse abgeprüft. „Beim Abprüfen steh ich da mit einem schwarzen Loch im Kopf“, erzählt sie später ihrer Freundin Ella. Dabei hat Frau Berger nur eine Frage gestellt.",
+  "block1": "Vor der Klasse beantwortet Marie zwei Fragen gleichzeitig, und nur eine davon hat jemand gestellt. Schau dir das als Schrank an. Oben: abgeprüft werden. Darunter links: Frau Bergers Frage, was der Zellkern macht. Rechts: die Frage in Maries Kopf, was die anderen gerade denken. Die rechte ist so voll, dass für die linke kein Platz bleibt.",
+  "rehook1": "Und dann ist Folgendes passiert:",
+  "block2": "In der Pause sagt Ella: „Ich hab nur gehofft, dass ich nicht als Nächste drankomm.“ Und Max hat in der Zeit unter der Bank sein Heft durchgeblättert. Was die anderen gedacht haben, war ganz woanders als bei Marie.",
+  "rehook2": "Schau, was passiert, wenn Marie die Frage einfach laut wiederholt.",
+  "block3": "Beim nächsten Abprüfen fragt Frau Berger: „Was ist Fotosynthese?“ Marie sagt langsam: „Fotosynthese ist …“ Diese drei Sekunden reichen. Der halbe Satz zieht die linke Schublade auf, und das erste Wort kommt: Licht. Das schwarze Loch ist kleiner geworden, ganz weg ist es nicht.",
+  "closing": "Welche zweite Frage hört dein Kind, wenn es vor der Klasse steht?",
+  "cta": "Schick das jemandem, dessen Kind beim Abprüfen auch plötzlich alles vergisst."
+ },
+ "question": [
+  "Welche zweite Frage hört dein Kind,",
+  "wenn es vor der Klasse steht?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "hierarchologie",
+  "lines": [
+   "an Eltern, deren Kind",
+   "beim Abprüfen alles vergisst"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#8A9A5B",
+     "pants": "#3F4E6E",
+     "id": "marie0",
+     "type": "figure",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Beim Abprüfen steh",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei hat Frau",
+       "mood": "neutral"
+      },
+      {
+       "at": "Die rechte ist",
+       "mood": "worried"
+      },
+      {
+       "at": "Ich hab nur",
+       "mood": "wow"
+      },
+      {
+       "at": "Marie sagt langsam",
+       "mood": "neutral"
+      },
+      {
+       "at": "erste Wort kommt",
+       "mood": "smile"
+      },
+      {
+       "at": "Das schwarze Loch",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Marie sagt langsam",
+       "end:Fotosynthese ist"
+      ]
+     ],
+     "hop": "erste Wort kommt"
+    },
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#D9A441",
+     "pants": "#5B5F7A",
+     "id": "berger0",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "Vor der Klasse beantwortet",
+     "talk": [
+      [
+       "wird in Bio",
+       "end:abgeprüft"
+      ]
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "bubble",
+     "from": "berger0",
+     "text": "Was macht der *Zellkern*?",
+     "x": 680,
+     "y": 815,
+     "maxW": 260,
+     "size": 36,
+     "in": "wird in Bio",
+     "out": "Dabei hat Frau"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "in": "always",
+     "out": "Vor der Klasse beantwortet",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "in": "always",
+     "out": "Vor der Klasse beantwortet",
+     "beat": true,
+     "bpm": 146,
+     "z": 3.8
+    },
+    {
+     "id": "b4",
+     "type": "thought",
+     "from": "marie0",
+     "text": "Ein *schwarzes* *Loch* im Kopf …",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Dabei hat Frau"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Marie, dreizehn, *3. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Marie ist dreizehn",
+     "out": "vor der Klasse"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "*vor der Klasse* abgeprüft",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "vor der Klasse",
+     "out": "Dabei hat Frau"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Frau Berger: *nur eine Frage*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat Frau",
+     "out": "Vor der Klasse beantwortet"
+    }
+   ]
+  },
+  {
+   "at": "Vor der Klasse beantwortet",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 540,
+     "y": 470,
+     "w": 920,
+     "rowH": 110,
+     "legs": 0,
+     "ground": 784,
+     "rows": [
+      [
+       "oben"
+      ],
+      [
+       "frage",
+       "kopf"
+      ]
+     ],
+     "drawers": {
+      "oben": {
+       "label": "abgeprüft werden",
+       "color": "idea",
+       "size": 38,
+       "in": "Oben abgeprüft werden"
+      },
+      "frage": {
+       "label": "Frau Bergers Frage",
+       "color": "fresh",
+       "size": 30,
+       "in": "Darunter links Frau",
+       "states": [
+        {
+         "at": "Die rechte ist",
+         "state": "dim"
+        },
+        {
+         "at": "zieht die linke",
+         "state": "gold"
+        }
+       ],
+       "sub": "Was macht der Zellkern?"
+      },
+      "kopf": {
+       "label": "die Frage im Kopf",
+       "color": "kids",
+       "size": 30,
+       "in": "Rechts die Frage",
+       "states": [
+        {
+         "at": "Die rechte ist",
+         "state": "heavy+red"
+        },
+        {
+         "at": "Was die anderen#2",
+         "state": "dim"
+        }
+       ],
+       "sub": "Was denken die anderen?"
+      }
+     },
+     "in": "Schau dir das",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "*zwei Fragen* gleichzeitig",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Vor der Klasse beantwortet",
+     "out": "Schau dir das"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Schau dir das als *Schrank* an.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Schau dir das",
+     "out": "Die rechte ist"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "rechts so voll: *links kein Platz*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Die rechte ist",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Und dann ist *Folgendes passiert*:",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Und dann ist",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "Bm",
+   "elements": [
+    {
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#E59AA0",
+     "pants": "#6B6F8A",
+     "id": "ella0",
+     "type": "figure",
+     "x": 760,
+     "look": "left",
+     "mood": "smile",
+     "in": "In der Pause",
+     "out": "Beim nächsten Abprüfen",
+     "talk": [
+      [
+       "Ich hab nur",
+       "end:Nächste drankomm"
+      ]
+     ]
+    },
+    {
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "type": "figure",
+     "x": 960,
+     "look": "left",
+     "mood": "neutral",
+     "in": "In der Pause",
+     "out": "Beim nächsten Abprüfen"
+    },
+    {
+     "id": "p12",
+     "type": "prop",
+     "kind": "book",
+     "x": 900,
+     "y": 1250,
+     "w": 110,
+     "h": 46,
+     "text": [
+      "Bio"
+     ],
+     "size": 16,
+     "z": 5,
+     "in": "Und Max hat",
+     "out": "Beim nächsten Abprüfen"
+    },
+    {
+     "id": "b13",
+     "type": "bubble",
+     "from": "ella0",
+     "text": "Ich hab nur gehofft, dass ich *nicht* *als* *Nächste* drankomm.",
+     "x": 600,
+     "y": 1030,
+     "maxW": 300,
+     "size": 30,
+     "in": "Ich hab nur",
+     "out": "Und Max hat"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Max: *blättert im Heft*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Und Max hat",
+     "out": "Was die anderen"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "die anderen: *ganz woanders*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Was die anderen",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Schau, was passiert, wenn Marie *die Frage laut wiederholt*.",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Beim nächsten Abprüfen"
+    }
+   ]
+  },
+  {
+   "at": "Beim nächsten Abprüfen",
+   "chord": "D",
+   "elements": [
+    {
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#D9A441",
+     "pants": "#5B5F7A",
+     "id": "berger1",
+     "type": "figure",
+     "x": 860,
+     "look": "left",
+     "mood": "smile",
+     "in": "Beim nächsten Abprüfen",
+     "out": "end",
+     "talk": [
+      [
+       "fragt Frau Berger",
+       "end:Fotosynthese"
+      ]
+     ]
+    },
+    {
+     "id": "b17",
+     "type": "bubble",
+     "from": "berger1",
+     "text": "Was ist *Fotosynthese*?",
+     "x": 620,
+     "y": 1050,
+     "maxW": 240,
+     "size": 36,
+     "in": "fragt Frau Berger",
+     "out": "Marie sagt langsam"
+    },
+    {
+     "id": "b18",
+     "type": "bubble",
+     "from": "marie0",
+     "text": "*Fotosynthese* ist …",
+     "x": 430,
+     "y": 1030,
+     "maxW": 240,
+     "size": 36,
+     "in": "Marie sagt langsam",
+     "out": "Sekunden reichen"
+    },
+    {
+     "id": "licht",
+     "type": "node",
+     "x": 310,
+     "y": 850,
+     "w": 180,
+     "h": 60,
+     "label": "Licht",
+     "size": 32,
+     "color": "idea",
+     "in": "erste Wort kommt",
+     "out": "end"
+    },
+    {
+     "id": "t19",
+     "type": "tag",
+     "text": "*drei Sekunden* reichen",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Sekunden reichen",
+     "out": "zieht die linke"
+    },
+    {
+     "id": "t20",
+     "type": "tag",
+     "text": "der halbe Satz: *öffnet links*",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "zieht die linke",
+     "out": "Das schwarze Loch"
+    },
+    {
+     "id": "t21",
+     "type": "tag",
+     "text": "kleiner, *nicht ganz weg*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Das schwarze Loch",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Beim Abprüfen steh",
+   "x": 430,
+   "y": 975
+  },
+  {
+   "at": "Vor der Klasse beantwortet",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Die rechte ist",
+   "x": 770,
+   "y": 701
+  },
+  {
+   "at": "Und dann ist",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Ich hab nur",
+   "x": 600,
+   "y": 1030
+  },
+  {
+   "at": "Schau was passiert",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "erste Wort kommt",
+   "x": 310,
+   "y": 850
+  },
+  {
+   "at": "Das schwarze Loch",
+   "x": 540,
+   "y": 990
+  }
+ ]
+}

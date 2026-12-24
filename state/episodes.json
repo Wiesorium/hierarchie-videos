@@ -12,6 +12,75 @@
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
    "status": "fertig",
+   "ordner": "episodes/2026-12-24-morgen-schwarzes-loch-im-kopf",
+   "slug": "schwarzes-loch-im-kopf",
+   "titel": "Beim Abprüfen steh ich da mit einem schwarzen Loch im Kopf.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Beim Abprüfen steh ich da mit einem schwarzen Loch im Kopf.",
+   "thema": "Vor der Klasse beantwortet Marie zwei Fragen gleichzeitig, und nur eine davon hat jemand gestellt. Schrank: oben „abgeprüft werden“, darunter „Frau Bergers Frage – Was macht der Zellkern?“ und „die Frage im Kopf – Was denken die anderen?“; die rechte ist so voll, dass links kein Platz bleibt. Beleg: Ella hat nur gehofft, nicht als Nächste dranzukommen, Max hat unter der Bank sein Heft durchgeblättert – die anderen waren ganz woanders. Kleiner Schritt: die Frage laut wiederholen („Fotosynthese ist …“); drei Sekunden reichen, der halbe Satz öffnet die linke Schublade, das erste Wort kommt: Licht. Ehrlich: Das schwarze Loch wird kleiner, ganz weg ist es nicht.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind beim Abprüfen auch plötzlich alles vergisst.",
+   "hooks": {
+    "a": "„Mit einem schwarzen Loch im Kopf.“"
+   },
+   "stimme": {
+    "flow_id": "EnIhvsVJIa1fnzpJVCwY",
+    "hook_a": {
+     "session_id": "Y6m2dAX2XRSNQh4PpN76",
+     "generation_id": "03i0150ASYL0Hv84ta7b"
+    },
+    "main": {
+     "session_id": "wByUJ9VRZzg3AVByh3ZE",
+     "generation_id": "Z3HVcJzWaYZaLdVUyyLR"
+    }
+   },
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Dritter Zusatzlauf vom 24.12.2026 auf Martins Wunsch („weitere 20“), alle sieben Winkel. Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "dauer": {
+    "a": 86.0
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-07 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/7EGgsSMn9D.mp4",
+    "antwort": [
+     {
+      "postId": "cmy1q7bs60vdzqk07iznkghun",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy1q7bsh0ve0qk079zp23t6n",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy1q7bsq0ve1qk07dcxaosxl",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy1q7btc0ve2qk07055hz0wx",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-24",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 180",
+   "reihe": "Angst vor dem Blackout",
+   "angst": "Angst vor dem Blackout",
+   "zeile": 180,
+   "kind": "Marie, dreizehn, 3. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/EnIhvsVJIa1fnzpJVCwY",
+   "status": "fertig",
    "ordner": "episodes/2026-12-24-morgen-neben-mir-schreibt-max-einfach-los",
    "slug": "neben-mir-schreibt-max-einfach-los",
    "titel": "Neben mir schreibt Max einfach los.",
