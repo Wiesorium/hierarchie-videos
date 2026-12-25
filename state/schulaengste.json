@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-25 02:06",
+  "eingelesen": "2026-12-25 02:46",
   "statusspalte": "O"
  },
  "winkel": [
@@ -1888,16 +1888,18 @@
   },
   {
    "angst": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Jonas, zwölf, 2. Klasse Mittelschule; kurze rote Haare, petrolfarbenes Shirt, Jeans. Mama Nicole (dunkler Pferdeschwanz, ockergelber Pulli; ihr Handy mit der Schul-App piepst), Papa Patrick (kurze braune Haare, Brille, dunkelblaues Shirt), Schwester Emma (7). Klassenvorständin Frau Hofer (Deutsch; grauer Dutt, salbeigrüne Weste, Tablet). Banknachbar Max (blonde Stoppelhaare, oranges Shirt), Mitschülerin Sophie (brauner Pferdeschwanz, mintgrünes Shirt). Orte: Klasse, Heimweg mit Haustür, Küche. Graue Angstwolke.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich wollte es zu Hause selbst erzählen – auf meine Art.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-morgen-ich-wollte-es-zu-hause-selbst-erzaehlen",
+     "titel": "Ich wollte es zu Hause selbst erzählen – auf meine Art.",
+     "online": "2027-02-08 16:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

@@ -1,0 +1,718 @@
+{
+ "slug": "sie-traegt-alles-sofort-ein",
+ "title": "Sie trägt alles sofort ein – vergessene Hausübung, Noten, alles.",
+ "cta": "kommentieren",
+ "hero": "jonas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie trägt alles sofort ein.“",
+   "card": [
+    "Heft daheim.",
+    "*Ihr Tablet ist offen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Jonas ist zwölf. „Vergessene Hausübung, Noten, alles“, denkt er, während Frau Hofer tippt. Nach der Stunde bleibt er trotzdem bei ihrem Tisch stehen.",
+  "block1": "Jonas glaubt: Was eingetragen ist, bleibt für immer so. Darum macht ihm das Wort „sofort“ solche Angst.",
+  "rehook1": "Genau hier verwechseln viele Kinder zwei Schubladen.",
+  "block2": "Jonas fragt: „Was tragen Sie eigentlich alles ein?“ Frau Hofer dreht das Tablet zu ihm. Zwei Schubladen. In der einen: Noten. Der Dreier vom Test steht fest. In der anderen: Sachen, die man nachholen kann. Hausübung fehlt. Daneben ist ein leeres Feld. „Was, glaubst du, kommt da hinein?“ Jonas rät: „Nachgebracht?“ Frau Hofer nickt: „Frag dich bei jedem Eintrag: Bleibt das so, oder kann ich’s nachholen?“",
+  "rehook2": "Erinnerst du dich an das Wort „sofort“? Da ist es wieder.",
+  "block3": "Am nächsten Morgen bringt Jonas das Heft. Frau Hofer tippt, sofort: nachgebracht. Und Mamas Handy piepst noch einmal. Sofort gilt in beide Richtungen.",
+  "closing": "Was macht deinem Kind mehr Angst: die Note oder die Hausübung?",
+  "cta": "Schreib mir in die Kommentare: Note oder Hausübung?"
+ },
+ "question": [
+  "Was macht deinem Kind mehr Angst:",
+  "die Note oder die Hausübung?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Was macht mehr Angst:",
+   "Note oder Hausübung?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 640,
+     "y": 700,
+     "w": 560,
+     "h": 280,
+     "text": [
+      "Deutsch"
+     ],
+     "size": 56,
+     "in": "always",
+     "out": "Jonas glaubt"
+    },
+    {
+     "type": "figure",
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "grey",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#9DB89A",
+     "pants": "#5B5F7A",
+     "id": "hofer0",
+     "x": 850,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Jonas fragt",
+       "mood": "smile"
+      },
+      {
+       "at": "Frau Hofer nickt",
+       "mood": "happy"
+      },
+      {
+       "at": "Am nächsten Morgen",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "dreht das Tablet",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Was glaubst du",
+       "end:da hinein"
+      ],
+      [
+       "Frag dich bei",
+       "end:ichs nachholen"
+      ]
+     ]
+    },
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 800,
+     "w": 380,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tablet",
+     "type": "prop",
+     "kind": "phone",
+     "x": 720,
+     "y": 1290,
+     "w": 130,
+     "h": 96,
+     "screen": "#CFE7F5",
+     "z": 3.7,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#2F7F86",
+     "pants": "#4F6A8F",
+     "id": "jonas0",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "bleibt er trotzdem",
+       "x": 400,
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Nach der Stunde",
+       "mood": "neutral"
+      },
+      {
+       "at": "Jonas glaubt",
+       "mood": "sad"
+      },
+      {
+       "at": "Genau hier verwechseln",
+       "mood": "neutral"
+      },
+      {
+       "at": "Daneben ist ein",
+       "mood": "open"
+      },
+      {
+       "at": "Jonas rät",
+       "mood": "wow"
+      },
+      {
+       "at": "Am nächsten Morgen",
+       "mood": "smile"
+      },
+      {
+       "at": "Sofort gilt in",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Jonas rät",
+       "kind": "think",
+       "dur": 1.2
+      },
+      {
+       "at": "Am nächsten Morgen",
+       "kind": "raise",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Was tragen Sie",
+       "end:alles ein"
+      ],
+      [
+       "Jonas rät",
+       "end:Nachgebracht"
+      ]
+     ],
+     "hop": "Sofort gilt in"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "jonas0",
+     "text": "Sie trägt *alles* sofort ein.",
+     "x": 420,
+     "y": 990,
+     "maxW": 280,
+     "size": 36,
+     "in": "always",
+     "out": "Vergessene Hausübung Noten"
+    },
+    {
+     "id": "b2",
+     "type": "thought",
+     "from": "jonas0",
+     "text": "Vergessene Hausübung, Noten, *alles*.",
+     "x": 420,
+     "y": 990,
+     "maxW": 290,
+     "size": 34,
+     "in": "Vergessene Hausübung Noten",
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1050,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Genau hier verwechseln"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Jonas, zwölf",
+     "x": 560,
+     "y": 500,
+     "color": "plum",
+     "in": "Jonas ist zwölf",
+     "out": "während Frau Hofer"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Frau Hofer *tippt*",
+     "x": 560,
+     "y": 500,
+     "color": "rose",
+     "in": "während Frau Hofer",
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Nach der Stunde: *Er bleibt.*",
+     "x": 560,
+     "y": 500,
+     "color": "plum",
+     "in": "Nach der Stunde",
+     "out": "Jonas glaubt"
+    }
+   ]
+  },
+  {
+   "at": "Jonas glaubt",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_ein",
+     "type": "node",
+     "x": 520,
+     "y": 660,
+     "w": 420,
+     "h": 120,
+     "label": "eingetragen",
+     "size": 44,
+     "color": "kids",
+     "in": "Was eingetragen ist",
+     "sub": "= für immer",
+     "out": "Jonas fragt",
+     "states": [
+      {
+       "at": "bleibt für immer",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "s_sofort",
+     "type": "stamp",
+     "text": "sofort",
+     "x": 800,
+     "y": 860,
+     "rot": -0.09,
+     "size": 58,
+     "in": "das Wort sofort",
+     "out": "Genau hier verwechseln"
+    }
+   ]
+  },
+  {
+   "at": "Genau hier verwechseln",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Viele verwechseln *zwei Schubladen*.",
+     "x": 560,
+     "y": 880,
+     "color": "rose",
+     "in": "Genau hier verwechseln",
+     "out": "Jonas fragt"
+    }
+   ]
+  },
+  {
+   "at": "Jonas fragt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 880,
+     "nodeW": 400,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Zwei Schubladen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "alles",
+        "color": "kids",
+        "size": 40,
+        "in": "Zwei Schubladen"
+       }
+      ],
+      [
+       {
+        "id": "fest",
+        "label": "steht fest",
+        "color": "idea",
+        "size": 36,
+        "in": "In der einen"
+       },
+       {
+        "id": "nach",
+        "label": "kann man nachholen",
+        "color": "fresh",
+        "size": 34,
+        "in": "In der anderen",
+        "states": [
+         {
+          "at": "Daneben ist ein",
+          "state": "glow"
+         },
+         {
+          "at": "Sofort gilt in",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "fest",
+       "style": "gold",
+       "in": "In der einen"
+      },
+      {
+       "from": "top",
+       "to": "nach",
+       "style": "gold",
+       "in": "In der anderen"
+      }
+     ]
+    },
+    {
+     "id": "n_test",
+     "type": "node",
+     "x": 327,
+     "y": 800,
+     "w": 230,
+     "h": 92,
+     "label": "Test",
+     "size": 32,
+     "color": "idea",
+     "in": "Der Dreier vom",
+     "sub": "Dreier",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_hue",
+     "type": "node",
+     "x": 650,
+     "y": 800,
+     "w": 200,
+     "h": 92,
+     "label": "Hausübung",
+     "size": 30,
+     "color": "kids",
+     "in": "Hausübung fehlt",
+     "sub": "fehlt",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Hausübung fehlt",
+       "state": "red"
+      },
+      {
+       "at": "sofort nachgebracht",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "n_leer",
+     "type": "node",
+     "x": 870,
+     "y": 800,
+     "w": 200,
+     "h": 92,
+     "label": "nachgebracht",
+     "size": 30,
+     "color": "fresh",
+     "in": "Daneben ist ein",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Daneben ist ein",
+       "state": "empty"
+      },
+      {
+       "at": "sofort nachgebracht",
+       "state": "gold+check"
+      }
+     ],
+     "emptyLabel": "?"
+    },
+    {
+     "id": "l1",
+     "type": "link",
+     "from": "fest",
+     "to": "n_test",
+     "style": "gold",
+     "in": "Der Dreier vom",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l2",
+     "type": "link",
+     "from": "nach",
+     "to": "n_hue",
+     "style": "gold",
+     "in": "Hausübung fehlt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l3",
+     "type": "link",
+     "from": "n_hue",
+     "to": "n_leer",
+     "style": "dashed",
+     "in": "Daneben ist ein",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "b3",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Was tragen Sie eigentlich *alles* ein?",
+     "x": 460,
+     "y": 1030,
+     "maxW": 280,
+     "size": 32,
+     "in": "Was tragen Sie",
+     "out": "Frau Hofer dreht"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Der Dreier *steht fest*.",
+     "x": 560,
+     "y": 960,
+     "color": "plum",
+     "in": "Der Dreier vom",
+     "out": "In der anderen"
+    },
+    {
+     "id": "b4",
+     "type": "bubble",
+     "from": "hofer0",
+     "text": "Was, glaubst du, kommt *da hinein*?",
+     "x": 700,
+     "y": 950,
+     "maxW": 280,
+     "size": 32,
+     "in": "Was glaubst du",
+     "out": "Jonas rät"
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "*Nachgebracht?*",
+     "x": 440,
+     "y": 1050,
+     "maxW": 240,
+     "size": 38,
+     "in": "Jonas rät",
+     "out": "Frau Hofer nickt"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "hofer0",
+     "text": "Bleibt das so – oder kann ich’s *nachholen*?",
+     "x": 680,
+     "y": 950,
+     "maxW": 300,
+     "size": 31,
+     "in": "Frag dich bei",
+     "out": "Erinnerst du dich"
+    }
+   ]
+  },
+  {
+   "at": "Erinnerst du dich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "s_sofort2",
+     "type": "stamp",
+     "text": "sofort",
+     "x": 560,
+     "y": 990,
+     "rot": -0.09,
+     "size": 58,
+     "in": "das Wort sofort",
+     "out": "Am nächsten Morgen"
+    }
+   ]
+  },
+  {
+   "at": "Am nächsten Morgen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "heft",
+     "type": "icon",
+     "kind": "book",
+     "x": 470,
+     "y": 1250,
+     "size": 80,
+     "z": 3.9,
+     "in": "bringt Jonas das",
+     "out": "end",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Frau Hofer tippt",
+       "x": 600,
+       "y": 1300,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "handy_m",
+     "type": "prop",
+     "kind": "phone",
+     "x": 990,
+     "y": 960,
+     "w": 80,
+     "h": 136,
+     "screen": "#CFE7F5",
+     "in": "Und Mamas Handy",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "i_ex",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 1035,
+     "y": 880,
+     "size": 50,
+     "in": "Und Mamas Handy",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l4",
+     "type": "link",
+     "from": "n_leer",
+     "to": {
+      "x": 990,
+      "y": 892
+     },
+     "style": "gold",
+     "in": "Und Mamas Handy",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Mamas Handy: *nachgebracht*",
+     "x": 520,
+     "y": 960,
+     "color": "plum",
+     "in": "Und Mamas Handy",
+     "out": "Sofort gilt in"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Sofort gilt in *beide Richtungen*.",
+     "x": 520,
+     "y": 960,
+     "color": "rose",
+     "in": "Sofort gilt in",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "bleibt er trotzdem",
+   "x": 400,
+   "y": 1230
+  },
+  {
+   "at": "bleibt für immer",
+   "x": 520,
+   "y": 660
+  },
+  {
+   "at": "das Wort sofort",
+   "x": 800,
+   "y": 860
+  },
+  {
+   "at": "Frau Hofer dreht",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Daneben ist ein",
+   "x": 870,
+   "y": 800
+  },
+  {
+   "at": "Jonas rät",
+   "x": 440,
+   "y": 1050
+  },
+  {
+   "at": "sofort nachgebracht",
+   "x": 870,
+   "y": 800
+  },
+  {
+   "at": "Sofort gilt in",
+   "x": 753,
+   "y": 653
+  }
+ ]
+}

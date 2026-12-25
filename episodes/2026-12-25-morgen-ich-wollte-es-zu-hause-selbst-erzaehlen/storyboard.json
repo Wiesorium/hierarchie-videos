@@ -1,0 +1,688 @@
+{
+ "slug": "ich-wollte-es-zu-hause-selbst-erzaehlen",
+ "title": "Ich wollte es zu Hause selbst erzählen – auf meine Art.",
+ "cta": "folgen",
+ "hero": "jonas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Selbst erzählen – auf meine Art.“",
+   "card": [
+    "Der Heimweg.",
+    "*Mama weiß es schon.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Jonas ist zwölf und geht so langsam heim wie noch nie. „Ich wollte es zu Hause selbst erzählen“, denkt er. Dabei weiß Mama es schon seit zehn Uhr.",
+  "block1": "Jonas hat keine Angst, dass Mama es weiß. Er hat Angst, dass ihm das Erzählen nicht mehr gehört. Als hätte das Handy ihm alles weggenommen.",
+  "rehook1": "Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "Schau dir die Schubladen vom Erzählen an: was, wann und wie. In der Schublade Was liegt die Nachricht: Hausübung fehlt. Die ist schon bei Mama. Aber wo steckt das, was Jonas sagen wollte? Er zeigt auf Wie: mit dem Heft in der Hand. Denn die Hausübung ist gemacht. Sie liegt nur daheim am Schreibtisch. Und auf Wann: nach dem Essen, in Ruhe.",
+  "rehook2": "Zwei Schubladen gehören also noch ihm. Was sagt er an der Tür?",
+  "block3": "Mama macht auf, das Handy in der Hand. Jonas sagt: „Ich weiß, du hast eine Nachricht. Nach dem Essen zeig ich dir mein Heft.“ Mama legt das Handy weg: „Gut. Erzähl’s mir dann, auf deine Art.“ Die Nachricht war schneller. Erzählt hat es trotzdem Jonas.",
+  "closing": "Wer erzählt bei euch zuerst: das Handy oder dein Kind?",
+  "cta": "Folg mir, wenn bei euch das Handy oft schneller ist als dein Kind."
+ },
+ "question": [
+  "Wer erzählt bei euch zuerst:",
+  "das Handy oder dein Kind?"
+ ],
+ "endcard": {
+  "title": "Kennst du das?",
+  "pill": "hierarchologie",
+  "lines": [
+   "Das Handy war schneller –",
+   "erzählen darf dein Kind."
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "baum0",
+     "type": "prop",
+     "kind": "tree",
+     "x": 110,
+     "w": 200,
+     "h": 420,
+     "z": 0.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#2F7F86",
+     "pants": "#4F6A8F",
+     "id": "jonas0",
+     "x": 230,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "so langsam heim",
+       "x": 300,
+       "dur": 3.0
+      },
+      {
+       "at": "Mama macht auf",
+       "x": 470,
+       "dur": 1.4
+      }
+     ],
+     "moods": [
+      {
+       "at": "Dabei weiß Mama",
+       "mood": "worried"
+      },
+      {
+       "at": "Klingt logisch",
+       "mood": "neutral"
+      },
+      {
+       "at": "Er zeigt auf",
+       "mood": "open"
+      },
+      {
+       "at": "Denn die Hausübung",
+       "mood": "smile"
+      },
+      {
+       "at": "Was sagt er",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ich weiß du",
+       "mood": "smile"
+      },
+      {
+       "at": "Erzählt hat es",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er zeigt auf",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "Und auf Wann",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Ich weiß du hast",
+       "end:dir mein Heft"
+      ]
+     ],
+     "hop": "Erzählt hat es"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "jonas0",
+     "text": "Selbst *erzählen* – auf meine Art.",
+     "x": 420,
+     "y": 985,
+     "maxW": 290,
+     "size": 36,
+     "in": "always",
+     "out": "Ich wollte es"
+    },
+    {
+     "id": "b2",
+     "type": "thought",
+     "from": "jonas0",
+     "text": "Ich wollte es zu Hause *selbst* erzählen.",
+     "x": 440,
+     "y": 985,
+     "maxW": 300,
+     "size": 34,
+     "in": "Ich wollte es",
+     "out": "Dabei weiß Mama"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 210,
+     "y": 1050,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Klingt logisch"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 230,
+     "y": 1330,
+     "size": 44,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Klingt logisch",
+     "moves": [
+      {
+       "at": "so langsam heim",
+       "x": 300,
+       "dur": 3.0
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Jonas, zwölf: *so langsam wie nie*",
+     "x": 560,
+     "y": 560,
+     "color": "plum",
+     "in": "Jonas ist zwölf",
+     "out": "Ich wollte es"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Mama weiß es *seit zehn Uhr*",
+     "x": 560,
+     "y": 560,
+     "color": "rose",
+     "in": "Dabei weiß Mama",
+     "out": "Jonas hat keine"
+    }
+   ]
+  },
+  {
+   "at": "Jonas hat keine",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_erz",
+     "type": "node",
+     "x": 520,
+     "y": 660,
+     "w": 420,
+     "h": 120,
+     "label": "mein Erzählen",
+     "size": 44,
+     "color": "kids",
+     "in": "Er hat Angst",
+     "out": "Klingt logisch",
+     "states": [
+      {
+       "at": "Er hat Angst",
+       "state": "heavy+red"
+      },
+      {
+       "at": "alles weggenommen",
+       "state": "cross"
+      }
+     ]
+    },
+    {
+     "id": "handy0",
+     "type": "prop",
+     "kind": "phone",
+     "x": 880,
+     "y": 900,
+     "w": 170,
+     "h": 290,
+     "screen": "#CFE7F5",
+     "text": [
+      "Neue",
+      "Nachricht"
+     ],
+     "size": 28,
+     "in": "Als hätte das",
+     "out": "Klingt logisch"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "gehört *nicht mehr mir*?",
+     "x": 480,
+     "y": 1000,
+     "color": "rose",
+     "in": "nicht mehr gehört",
+     "out": "Klingt logisch"
+    }
+   ]
+  },
+  {
+   "at": "Klingt logisch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Ist es aber *nicht*.",
+     "x": 560,
+     "y": 1000,
+     "color": "rose",
+     "in": "Ist es aber",
+     "out": "Schau dir die"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir die",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Schau dir die",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Erzählen",
+        "color": "kids",
+        "size": 40,
+        "in": "Schau dir die"
+       }
+      ],
+      [
+       {
+        "id": "was",
+        "label": "was",
+        "color": "idea",
+        "size": 38,
+        "in": "was wann und",
+        "states": [
+         {
+          "at": "Die ist schon",
+          "state": "dim"
+         }
+        ]
+       },
+       {
+        "id": "wann",
+        "label": "wann",
+        "color": "fresh",
+        "size": 38,
+        "in": "wann und wie",
+        "states": [
+         {
+          "at": "Und auf Wann",
+          "state": "glow"
+         },
+         {
+          "at": "Erzählt hat es",
+          "state": "gold+check"
+         }
+        ]
+       },
+       {
+        "id": "wie",
+        "label": "wie",
+        "color": "fresh",
+        "size": 38,
+        "in": "und wie",
+        "states": [
+         {
+          "at": "Er zeigt auf",
+          "state": "glow"
+         },
+         {
+          "at": "Erzählt hat es",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "was",
+       "style": "gold",
+       "in": "was wann und"
+      },
+      {
+       "from": "top",
+       "to": "wann",
+       "style": "gold",
+       "in": "wann und wie"
+      },
+      {
+       "from": "top",
+       "to": "wie",
+       "style": "gold",
+       "in": "und wie"
+      }
+     ]
+    },
+    {
+     "id": "n_was",
+     "type": "node",
+     "x": 244,
+     "y": 800,
+     "w": 260,
+     "h": 100,
+     "label": "Hausübung fehlt",
+     "size": 30,
+     "color": "kids",
+     "in": "Hausübung fehlt",
+     "sub": "schon bei Mama",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Die ist schon",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "n_wie",
+     "type": "node",
+     "x": 836,
+     "y": 800,
+     "w": 260,
+     "h": 100,
+     "label": "mit dem Heft",
+     "size": 30,
+     "color": "fresh",
+     "in": "mit dem Heft",
+     "sub": "Hausübung gemacht",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Denn die Hausübung",
+       "state": "glow"
+      },
+      {
+       "at": "zeig ich dir mein",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "n_wann",
+     "type": "node",
+     "x": 540,
+     "y": 800,
+     "w": 260,
+     "h": 100,
+     "label": "nach dem Essen",
+     "size": 30,
+     "color": "fresh",
+     "in": "nach dem Essen",
+     "sub": "in Ruhe",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Nach dem Essen zeig",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "link",
+     "from": "was",
+     "to": "n_was",
+     "style": "gold",
+     "in": "Hausübung fehlt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l2",
+     "type": "link",
+     "from": "wie",
+     "to": "n_wie",
+     "style": "gold",
+     "in": "mit dem Heft",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l3",
+     "type": "link",
+     "from": "wann",
+     "to": "n_wann",
+     "style": "gold",
+     "in": "nach dem Essen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Wo steckt, was *Jonas* sagen wollte?",
+     "x": 560,
+     "y": 990,
+     "color": "rose",
+     "in": "Aber wo steckt",
+     "out": "Er zeigt auf"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "gemacht – nur *nicht eingepackt*",
+     "x": 560,
+     "y": 990,
+     "color": "plum",
+     "in": "Denn die Hausübung",
+     "out": "Und auf Wann"
+    }
+   ]
+  },
+  {
+   "at": "Zwei Schubladen gehören",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 935,
+     "w": 190,
+     "h": 390,
+     "color": "#C9B08F",
+     "in": "Zwei Schubladen gehören",
+     "enter": "fade",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Was sagt er *an der Tür*?",
+     "x": 560,
+     "y": 990,
+     "color": "rose",
+     "in": "Was sagt er",
+     "out": "Mama macht auf"
+    }
+   ]
+  },
+  {
+   "at": "Mama macht auf",
+   "chord": "D",
+   "elements": [
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#D9A441",
+     "pants": "#4F5560",
+     "id": "mama0",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "in": "Mama macht auf",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mama legt das",
+       "mood": "smile"
+      },
+      {
+       "at": "Erzählt hat es",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Mama legt das+0.9",
+       "end:auf deine Art"
+      ]
+     ]
+    },
+    {
+     "id": "handy_m",
+     "type": "prop",
+     "kind": "phone",
+     "x": 745,
+     "y": 1245,
+     "w": 48,
+     "h": 84,
+     "screen": "#CFE7F5",
+     "z": 3.9,
+     "in": "Mama macht auf",
+     "out": "Gut"
+    },
+    {
+     "id": "b3",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Ich weiß, du hast eine *Nachricht*.",
+     "x": 430,
+     "y": 1010,
+     "maxW": 300,
+     "size": 32,
+     "in": "Ich weiß du",
+     "out": "Nach dem Essen zeig"
+    },
+    {
+     "id": "b4",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Nach dem Essen zeig ich dir mein *Heft*.",
+     "x": 430,
+     "y": 1010,
+     "maxW": 300,
+     "size": 32,
+     "in": "Nach dem Essen zeig",
+     "out": "Mama legt das"
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Erzähl’s mir dann, *auf deine Art*.",
+     "x": 660,
+     "y": 960,
+     "maxW": 300,
+     "size": 32,
+     "in": "Mama legt das",
+     "out": "Die Nachricht war"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Die Nachricht war *schneller*.",
+     "x": 520,
+     "y": 960,
+     "color": "plum",
+     "in": "Die Nachricht war",
+     "out": "Erzählt hat es"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Erzählt hat es *Jonas*.",
+     "x": 520,
+     "y": 960,
+     "color": "rose",
+     "in": "Erzählt hat es",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "so langsam heim",
+   "x": 300,
+   "y": 1230
+  },
+  {
+   "at": "Er hat Angst",
+   "x": 520,
+   "y": 660
+  },
+  {
+   "at": "Ist es aber",
+   "x": 560,
+   "y": 1000
+  },
+  {
+   "at": "Schau dir die",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Er zeigt auf",
+   "x": 836,
+   "y": 653
+  },
+  {
+   "at": "Denn die Hausübung",
+   "x": 836,
+   "y": 800
+  },
+  {
+   "at": "Nach dem Essen zeig",
+   "x": 540,
+   "y": 800
+  },
+  {
+   "at": "Erzählt hat es",
+   "x": 540,
+   "y": 653
+  }
+ ]
+}

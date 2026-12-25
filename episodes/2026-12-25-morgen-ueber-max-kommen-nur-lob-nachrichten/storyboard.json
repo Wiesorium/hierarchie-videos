@@ -1,0 +1,810 @@
+{
+ "slug": "ueber-max-kommen-nur-lob-nachrichten",
+ "title": "Über Max kommen nur Lob-Nachrichten.",
+ "cta": "teaser",
+ "hero": "jonas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Über Max kommen nur Lob-Nachrichten.“",
+   "card": [
+    "Max: wieder gelobt.",
+    "*Jonas: Hausübung fehlt.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Jonas ist zwölf, und Max erzählt in der Pause: „Meine Mama hat schon wieder eine Lob-Nachricht gekriegt.“ Über Jonas kam heute auch eine: Hausübung fehlt. Dabei hat er sie diese Woche viermal gebracht.",
+  "block1": "Jonas vergleicht seine eine Nachricht mit der einen über Max. Aber eine Nachricht kommt meistens nur, wenn etwas auffällt.",
+  "rehook1": "Es gibt nämlich drei Arten von Schultagen. Und nur zwei davon schicken Nachrichten.",
+  "block2": "Schau dir die drei Schubladen an: ganz toll, ganz normal und vergessen. In ganz toll liegt das Referat von Max. In vergessen liegt das Heft von Jonas. Und in ganz normal? Da liegen die vier Hausübungen von Jonas. Und die meisten Tage von Max auch. Welche Schublade ist die größte? Und welche schickt nie eine Nachricht? Jonas schaut auf die Mitte: „Da bin ich ja fast immer.“",
+  "rehook2": "Das ist, was ich die stille Schublade nenne. Von ihr hört Papa nie etwas.",
+  "block3": "Am Abend fragt Papa: „Was war heute ganz normal?“ Jonas überlegt. „Ich hab mich in Deutsch zweimal gemeldet.“ Papa nickt: „Davon krieg ich nie eine Nachricht. Drum frag ich dich.“ Max kriegt weiter seine Lob-Nachrichten. Aber die stille Schublade hat jetzt auch eine Stimme.",
+  "closing": "Was liegt heute in der stillen Schublade deines Kindes?",
+  "cta": "Im nächsten Teil: ob die anderen wirklich keine Nachricht kriegen. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Was liegt heute in der",
+  "stillen Schublade deines Kindes?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Kriegen die anderen",
+   "wirklich keine Nachricht?"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "baum0",
+     "type": "prop",
+     "kind": "tree",
+     "x": 990,
+     "w": 220,
+     "h": 420,
+     "z": 0.5,
+     "in": "always",
+     "out": "Am Abend fragt"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#2F7F86",
+     "pants": "#4F6A8F",
+     "id": "jonas0",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Über Jonas kam",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei hat er",
+       "mood": "neutral"
+      },
+      {
+       "at": "Es gibt nämlich",
+       "mood": "open"
+      },
+      {
+       "at": "Jonas schaut auf",
+       "mood": "wow"
+      },
+      {
+       "at": "Das ist was",
+       "mood": "smile"
+      },
+      {
+       "at": "Was war heute",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ich hab mich",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber die stille",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Jonas schaut auf",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "Jonas überlegt",
+       "kind": "think",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Da bin ich",
+       "end:fast immer"
+      ],
+      [
+       "Ich hab mich",
+       "end:zweimal gemeldet"
+      ]
+     ],
+     "hop": "Aber die stille"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#E8893D",
+     "pants": "#3F4E6E",
+     "id": "max0",
+     "x": 760,
+     "look": "left",
+     "mood": "happy",
+     "in": "always",
+     "keep": true,
+     "out": "Am Abend fragt",
+     "moods": [
+      {
+       "at": "Jonas vergleicht",
+       "mood": "smile"
+      },
+      {
+       "at": "Jonas schaut auf",
+       "mood": "open"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Meine Mama hat",
+       "kind": "cheer",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Meine Mama hat",
+       "end:gekriegt"
+      ]
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "jonas0",
+     "text": "Über Max kommen nur *Lob*-Nachrichten.",
+     "x": 400,
+     "y": 985,
+     "maxW": 290,
+     "size": 34,
+     "in": "always",
+     "out": "Meine Mama hat"
+    },
+    {
+     "id": "b2",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Meine Mama hat schon wieder eine *Lob-Nachricht*!",
+     "x": 640,
+     "y": 985,
+     "maxW": 300,
+     "size": 32,
+     "in": "Meine Mama hat",
+     "out": "Über Jonas kam"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1050,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "Über Jonas kam",
+     "out": "Es gibt nämlich"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Jonas, zwölf",
+     "x": 560,
+     "y": 560,
+     "color": "plum",
+     "in": "Jonas ist zwölf",
+     "out": "Über Jonas kam"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Über Jonas: *Hausübung fehlt*",
+     "x": 560,
+     "y": 560,
+     "color": "rose",
+     "in": "Über Jonas kam",
+     "out": "Jonas vergleicht"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "diese Woche: *viermal gebracht*",
+     "x": 560,
+     "y": 480,
+     "color": "plum",
+     "in": "Dabei hat er",
+     "out": "Jonas vergleicht"
+    }
+   ]
+  },
+  {
+   "at": "Jonas vergleicht",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_j",
+     "type": "node",
+     "x": 310,
+     "y": 660,
+     "w": 360,
+     "h": 120,
+     "label": "Jonas",
+     "size": 40,
+     "color": "kids",
+     "in": "seine eine Nachricht",
+     "sub": "Hausübung fehlt",
+     "out": "Es gibt nämlich",
+     "states": [
+      {
+       "at": "Jonas vergleicht",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "n_m",
+     "type": "node",
+     "x": 770,
+     "y": 660,
+     "w": 360,
+     "h": 120,
+     "label": "Max",
+     "size": 40,
+     "color": "idea",
+     "in": "mit der einen",
+     "sub": "super Referat",
+     "out": "Es gibt nämlich"
+    },
+    {
+     "id": "l0",
+     "type": "link",
+     "from": "n_j",
+     "to": "n_m",
+     "style": "red",
+     "in": "mit der einen",
+     "keep": true,
+     "out": "Es gibt nämlich"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "nur, wenn etwas *auffällt*",
+     "x": 560,
+     "y": 880,
+     "color": "rose",
+     "in": "Aber eine Nachricht",
+     "out": "Es gibt nämlich"
+    }
+   ]
+  },
+  {
+   "at": "Es gibt nämlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "*drei* Arten von Schultagen",
+     "x": 560,
+     "y": 880,
+     "color": "plum",
+     "in": "Es gibt nämlich",
+     "out": "Und nur zwei"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "nur zwei *schicken Nachrichten*",
+     "x": 560,
+     "y": 880,
+     "color": "rose",
+     "in": "Und nur zwei",
+     "out": "Schau dir die"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir die",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Schau dir die",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Schultage",
+        "color": "kids",
+        "size": 40,
+        "in": "Schau dir die"
+       }
+      ],
+      [
+       {
+        "id": "toll",
+        "label": "ganz toll",
+        "color": "idea",
+        "size": 36,
+        "in": "ganz toll ganz"
+       },
+       {
+        "id": "normal",
+        "label": "ganz normal",
+        "color": "fresh",
+        "size": 36,
+        "in": "ganz normal und",
+        "states": [
+         {
+          "at": "Welche Schublade ist",
+          "state": "glow"
+         },
+         {
+          "at": "Aber die stille",
+          "state": "gold+check"
+         }
+        ]
+       },
+       {
+        "id": "verg",
+        "label": "vergessen",
+        "color": "kids",
+        "size": 36,
+        "in": "und vergessen"
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "toll",
+       "style": "gold",
+       "in": "ganz toll ganz"
+      },
+      {
+       "from": "top",
+       "to": "normal",
+       "style": "gold",
+       "in": "ganz normal und"
+      },
+      {
+       "from": "top",
+       "to": "verg",
+       "style": "gold",
+       "in": "und vergessen"
+      }
+     ]
+    },
+    {
+     "id": "n_ref",
+     "type": "node",
+     "x": 244,
+     "y": 790,
+     "w": 240,
+     "h": 92,
+     "label": "Referat",
+     "size": 32,
+     "color": "idea",
+     "in": "In ganz toll",
+     "sub": "Max",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_heft",
+     "type": "node",
+     "x": 836,
+     "y": 790,
+     "w": 240,
+     "h": 92,
+     "label": "Heft daheim",
+     "size": 32,
+     "color": "kids",
+     "in": "In vergessen liegt",
+     "sub": "Jonas",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_hue",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 250,
+     "h": 92,
+     "label": "vier Hausübungen",
+     "size": 30,
+     "color": "fresh",
+     "in": "Da liegen die",
+     "sub": "Jonas",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Welche Schublade ist",
+       "state": "glow"
+      },
+      {
+       "at": "Das ist was",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "n_maxn",
+     "type": "node",
+     "x": 540,
+     "y": 900,
+     "w": 250,
+     "h": 92,
+     "label": "die meisten Tage",
+     "size": 30,
+     "color": "fresh",
+     "in": "Und die meisten",
+     "sub": "Max",
+     "out": "Am Abend fragt"
+    },
+    {
+     "id": "l1",
+     "type": "link",
+     "from": "toll",
+     "to": "n_ref",
+     "style": "gold",
+     "in": "In ganz toll",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l2",
+     "type": "link",
+     "from": "verg",
+     "to": "n_heft",
+     "style": "gold",
+     "in": "In vergessen liegt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l3",
+     "type": "link",
+     "from": "normal",
+     "to": "n_hue",
+     "style": "gold",
+     "in": "Da liegen die",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l4",
+     "type": "link",
+     "from": "n_hue",
+     "to": "n_maxn",
+     "style": "line",
+     "in": "Und die meisten",
+     "keep": true,
+     "out": "Am Abend fragt"
+    },
+    {
+     "id": "i_ex1",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 375,
+     "y": 600,
+     "size": 54,
+     "in": "In ganz toll",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "i_ex2",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 967,
+     "y": 600,
+     "size": 54,
+     "in": "In vergessen liegt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "i_zzz",
+     "type": "icon",
+     "kind": "zzz",
+     "x": 670,
+     "y": 600,
+     "size": 56,
+     "in": "welche schickt nie",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Welche ist die *größte*?",
+     "x": 560,
+     "y": 1040,
+     "color": "plum",
+     "in": "Welche Schublade ist",
+     "out": "Und welche schickt"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Welche schickt *nie* eine Nachricht?",
+     "x": 560,
+     "y": 1040,
+     "color": "rose",
+     "in": "Und welche schickt",
+     "out": "Jonas schaut auf"
+    },
+    {
+     "id": "b3",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Da bin ich ja *fast immer*.",
+     "x": 360,
+     "y": 1040,
+     "maxW": 260,
+     "size": 34,
+     "in": "Da bin ich",
+     "out": "Das ist was"
+    }
+   ]
+  },
+  {
+   "at": "Das ist was",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "s_still",
+     "type": "stamp",
+     "text": "still",
+     "x": 640,
+     "y": 722,
+     "rot": -0.09,
+     "size": 44,
+     "in": "die stille Schublade",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "die *stille* Schublade",
+     "x": 560,
+     "y": 1040,
+     "color": "rose",
+     "in": "die stille Schublade",
+     "out": "Von ihr hört"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Von ihr hört *Papa* nie etwas.",
+     "x": 560,
+     "y": 1040,
+     "color": "plum",
+     "in": "Von ihr hört",
+     "out": "Am Abend fragt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend fragt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend fragt",
+     "enter": "fade",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#3F5A8A",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "x": 840,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Abend fragt",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Papa nickt",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Was war heute",
+       "end:ganz normal"
+      ],
+      [
+       "Davon krieg ich",
+       "end:frag ich dich"
+      ]
+     ]
+    },
+    {
+     "id": "n_dt",
+     "type": "node",
+     "x": 540,
+     "y": 900,
+     "w": 240,
+     "h": 92,
+     "label": "zweimal gemeldet",
+     "size": 30,
+     "color": "fresh",
+     "in": "Ich hab mich",
+     "sub": "Deutsch",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Drum frag ich",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "l5",
+     "type": "link",
+     "from": "n_hue",
+     "to": "n_dt",
+     "style": "gold",
+     "in": "Ich hab mich",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "b4",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Was war heute *ganz normal*?",
+     "x": 700,
+     "y": 1010,
+     "maxW": 260,
+     "size": 32,
+     "in": "Was war heute",
+     "out": "Jonas überlegt"
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Ich hab mich in Deutsch *zweimal* gemeldet.",
+     "x": 400,
+     "y": 1050,
+     "maxW": 280,
+     "size": 32,
+     "in": "Ich hab mich",
+     "out": "Papa nickt"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Davon krieg ich *nie* eine Nachricht. Drum frag ich dich.",
+     "x": 690,
+     "y": 1020,
+     "maxW": 300,
+     "size": 30,
+     "in": "Papa nickt",
+     "out": "Max kriegt weiter"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Max kriegt weiter *Lob*.",
+     "x": 470,
+     "y": 1050,
+     "color": "plum",
+     "in": "Max kriegt weiter",
+     "out": "Aber die stille"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Die stille Schublade hat *eine Stimme*.",
+     "x": 470,
+     "y": 1050,
+     "color": "rose",
+     "in": "Aber die stille",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Über Jonas kam",
+   "x": 540,
+   "y": 560
+  },
+  {
+   "at": "Jonas vergleicht",
+   "x": 310,
+   "y": 660
+  },
+  {
+   "at": "Es gibt nämlich",
+   "x": 560,
+   "y": 880
+  },
+  {
+   "at": "Schau dir die",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "welche schickt nie",
+   "x": 670,
+   "y": 600
+  },
+  {
+   "at": "Da bin ich",
+   "x": 540,
+   "y": 653
+  },
+  {
+   "at": "die stille Schublade",
+   "x": 640,
+   "y": 690
+  },
+  {
+   "at": "Ich hab mich",
+   "x": 540,
+   "y": 900
+  }
+ ]
+}
