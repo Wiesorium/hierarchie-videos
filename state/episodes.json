@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/d2ZfUywIsJ3WTGUN9oGr",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf 25.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-25-abend-das-haette-man-sich-halt-einteilen-muessen",
+   "slug": "das-haette-man-sich-halt-einteilen-muessen",
+   "titel": "„Das hätte man sich halt einteilen müssen.“",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "„Das hätte man sich halt einteilen müssen.“",
+   "thema": "Pia fragt Frau Ebner, wie sie das alles bis Freitag schaffen soll, und hört: „Das hätte man sich halt einteilen müssen.“ Sie will nie wieder fragen. Der Satz war die Antwort auf das riesige Wort „alles“. Unter „alles schaffen“ drei Schubladen: Wie lerne ich? (Karteikarten – kann ich), Wie viel pro Tag? (ausrechnen – kann ich), Was ist wichtig? (nur Frau Ebner). Schritt: am nächsten Morgen nur diese Frage – Frau Ebner zeigt auf die gelben Kästen: „Das kommt sicher. Gute Frage.“",
+   "cta": "kommentieren",
+   "cta_text": "Schreib sie mir in die Kommentare.",
+   "hooks": {
+    "a": "„Hätte man sich halt einteilen müssen.“"
+   },
+   "rehooks": "Nr. 40 angepasst, Nr. 11 angepasst",
+   "engagement": "E04, E06, E08, E09, E10",
+   "stimme": {
+    "flow_id": "d2ZfUywIsJ3WTGUN9oGr",
+    "hook_a": {
+     "session_id": "aq1KDRiL0NPeISH8YziD",
+     "generation_id": "ci1r3NVOnJyidDPvJDfO"
+    },
+    "main": {
+     "session_id": "yXLSEZZgBn8cXXLFXh16",
+     "generation_id": "RCFXNlYn64QxslFpmtDq"
+    }
+   },
+   "dauer": {
+    "a": 77.7
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-15 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/fSpiakRD85.mp4",
+    "antwort": [
+     {
+      "postId": "cmy3d8z0s15epp606h1ymja6n",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy3d8z1d15eqp606ljzt0t7j",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy3d8z1v15erp606nfwcx2wy",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy3d8z2q15esp606ymao0azi",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-25",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 11",
+   "reihe": "Angst vor zu viel Stoff",
+   "angst": "Angst vor zu viel Stoff",
+   "zeile": 11,
+   "kind": "Pia, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/d2ZfUywIsJ3WTGUN9oGr",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf 25.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-25-abend-alle-reden-schon-ueber-kapitel-fuenf",
    "slug": "alle-reden-schon-ueber-kapitel-fuenf",
    "titel": "Alle reden schon über Kapitel 5, ich bin noch bei 2.",

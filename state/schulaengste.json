@@ -2009,10 +2009,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "„Das hätte man sich halt einteilen müssen.“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-abend-das-haette-man-sich-halt-einteilen-muessen",
+     "titel": "„Das hätte man sich halt einteilen müssen.“",
+     "online": "2027-02-15 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Reaktion Mitschüler",
