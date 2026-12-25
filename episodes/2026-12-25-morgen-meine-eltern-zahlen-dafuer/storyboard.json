@@ -1,0 +1,694 @@
+{
+ "slug": "meine-eltern-zahlen-dafuer",
+ "title": "Meine Eltern zahlen dafür – und ich enttäusch sie trotzdem.",
+ "cta": "eltern",
+ "hero": "karla0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Meine Eltern zahlen dafür.“",
+   "card": [
+    "Wieder ein Vierer.",
+    "*Daneben: Lenas Geld.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Karla ist zwölf, und neben ihrem Vierer liegt das Kuvert mit dem Geld für Lena. „Und ich enttäusch sie trotzdem“, denkt sie. Dabei hat Papa die Schularbeit noch gar nicht gesehen.",
+  "block1": "Karla steckt die Note und sich selbst in dieselbe Schublade. Enttäuscht von der Note heißt für sie: enttäuscht von mir.",
+  "rehook1": "Das glaubt Karla, bis Papa ihr eine Frage stellt.",
+  "block2": "Papa setzt sich zu ihr: „Wovon, glaubst du, bin ich enttäuscht?“ Er zeichnet zwei Schubladen auf einen Zettel. Links: die Note. Rechts: Karla. In die linke legt er den Vierer: „Da bin ich ein bisschen enttäuscht, ja.“ In die rechte schreibt er: Geht jeden Mittwoch hin. Hat Aufgabe vier allein geschafft. Schau dir beide Schubladen an. In welcher steht Enttäuschung? Karla schaut lange: „Ich hab gedacht, das ist eine.“",
+  "rehook2": "Erinnerst du dich an das Kuvert? Da ist es wieder.",
+  "block3": "Papa schreibt drauf: „Für die Mittwoche, nicht für einen Dreier.“ Und sie machen etwas aus: Wer enttäuscht ist, sagt dazu, wovon. Der Vierer bleibt ein Vierer. Aber er liegt jetzt nur noch in einer Schublade.",
+  "closing": "In welche Schublade legt dein Kind eine schlechte Note?",
+  "cta": "Sag beim nächsten Vierer: „Schade um die Note. Auf dich bin ich stolz.“ Folg mir für mehr solche Sätze."
+ },
+ "question": [
+  "In welche Schublade legt",
+  "dein Kind eine schlechte Note?"
+ ],
+ "endcard": {
+  "title": "Probier’s beim nächsten Mal",
+  "pill": "für Eltern",
+  "lines": [
+   "„Schade um die Note.",
+   "Auf dich bin ich stolz.“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "karla0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9C6BB5",
+     "pants": "#3F4E6E",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat Papa",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa setzt sich",
+       "mood": "neutral"
+      },
+      {
+       "at": "ein bisschen enttäuscht",
+       "mood": "sad"
+      },
+      {
+       "at": "In die rechte",
+       "mood": "wow"
+      },
+      {
+       "at": "Karla schaut lange",
+       "mood": "open"
+      },
+      {
+       "at": "Für die Mittwoche",
+       "mood": "smile"
+      },
+      {
+       "at": "nur noch in einer",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Karla schaut lange",
+       "kind": "think",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Ich hab gedacht",
+       "end:das ist eine"
+      ]
+     ],
+     "hop": "nur noch in einer"
+    },
+    {
+     "id": "arbeit",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 450,
+     "y": 1294,
+     "w": 150,
+     "h": 104,
+     "text": "4",
+     "size": 64,
+     "z": 3.7,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "kuvert",
+     "type": "node",
+     "x": 660,
+     "y": 1294,
+     "w": 190,
+     "h": 104,
+     "label": "Lena",
+     "icon": "coin",
+     "size": 32,
+     "color": "food",
+     "z": 3.7,
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "das Kuvert Da",
+       "state": "glow"
+      },
+      {
+       "at": "Papa schreibt drauf",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "karla0",
+     "text": "Meine Eltern *zahlen* dafür.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 36,
+     "in": "always",
+     "out": "Und ich enttäusch"
+    },
+    {
+     "id": "b2",
+     "type": "thought",
+     "from": "karla0",
+     "text": "Und ich *enttäusch* sie trotzdem.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 34,
+     "in": "Und ich enttäusch",
+     "out": "Dabei hat Papa"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Papa setzt sich"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Papa setzt sich"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Karla, zwölf: *wieder ein Vierer*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Karla ist zwölf",
+     "out": "Und ich enttäusch"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Papa: *hat sie noch nicht gesehen*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat Papa",
+     "out": "Karla steckt die"
+    }
+   ]
+  },
+  {
+   "at": "Karla steckt die",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_eins",
+     "type": "node",
+     "x": 600,
+     "y": 660,
+     "w": 460,
+     "h": 120,
+     "label": "der Vierer",
+     "sub": "und ich",
+     "size": 44,
+     "color": "kids",
+     "in": "dieselbe Schublade",
+     "out": "Papa setzt sich",
+     "states": [
+      {
+       "at": "dieselbe Schublade",
+       "state": "heavy+red"
+      },
+      {
+       "at": "enttäuscht von mir",
+       "state": "shake"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "von der Note = *von mir*",
+     "x": 560,
+     "y": 990,
+     "color": "rose",
+     "in": "Enttäuscht von der",
+     "out": "Das glaubt Karla"
+    }
+   ]
+  },
+  {
+   "at": "Das glaubt Karla",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "… bis Papa *eine Frage* stellt",
+     "x": 560,
+     "y": 990,
+     "color": "rose",
+     "in": "Das glaubt Karla",
+     "out": "Papa setzt sich"
+    }
+   ]
+  },
+  {
+   "at": "Papa setzt sich",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#6F8FB5",
+     "pants": "#4F5560",
+     "x": 840,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Er zeichnet zwei",
+       "mood": "smile"
+      },
+      {
+       "at": "In die rechte",
+       "mood": "happy"
+      },
+      {
+       "at": "Papa schreibt drauf",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er zeichnet zwei",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Wovon glaubst du",
+       "end:bin ich enttäuscht"
+      ],
+      [
+       "Da bin ich",
+       "end:enttäuscht ja"
+      ]
+     ]
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Wovon, glaubst du, bin ich *enttäuscht*?",
+     "x": 640,
+     "y": 960,
+     "maxW": 300,
+     "size": 32,
+     "in": "Wovon glaubst du",
+     "out": "Er zeichnet zwei"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 480,
+     "w": 880,
+     "nodeW": 400,
+     "nodeH": 86,
+     "rowGap": 150,
+     "in": "Wovon glaubst du",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "enttäuscht?",
+        "color": "kids",
+        "size": 40,
+        "in": "Wovon glaubst du"
+       }
+      ],
+      [
+       {
+        "id": "note",
+        "label": "von der Note",
+        "color": "idea",
+        "size": 34,
+        "in": "Links die Note",
+        "states": [
+         {
+          "at": "ein bisschen enttäuscht",
+          "state": "red"
+         }
+        ]
+       },
+       {
+        "id": "ich",
+        "label": "von Karla",
+        "color": "fresh",
+        "size": 34,
+        "in": "Rechts Karla",
+        "states": [
+         {
+          "at": "In welcher steht",
+          "state": "glow"
+         },
+         {
+          "at": "nur noch in einer",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "note",
+       "style": "gold",
+       "in": "Links die Note"
+      },
+      {
+       "from": "top",
+       "to": "ich",
+       "style": "gold",
+       "in": "Rechts Karla"
+      }
+     ]
+    },
+    {
+     "id": "n_vier",
+     "type": "node",
+     "x": 327,
+     "y": 830,
+     "w": 300,
+     "h": 100,
+     "label": "der Vierer",
+     "sub": "ein bisschen enttäuscht",
+     "size": 36,
+     "color": "kids",
+     "in": "legt er den Vierer",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "ein bisschen enttäuscht",
+       "state": "red"
+      },
+      {
+       "at": "nur noch in einer",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "n_mi",
+     "type": "node",
+     "x": 630,
+     "y": 830,
+     "w": 230,
+     "h": 100,
+     "label": "jeden Mittwoch",
+     "sub": "geht hin",
+     "size": 32,
+     "color": "fresh",
+     "in": "Geht jeden Mittwoch",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Für die Mittwoche",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "n_a4",
+     "type": "node",
+     "x": 880,
+     "y": 830,
+     "w": 230,
+     "h": 100,
+     "label": "Aufgabe vier",
+     "sub": "allein geschafft",
+     "size": 32,
+     "color": "fresh",
+     "in": "Hat Aufgabe vier",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l1",
+     "type": "link",
+     "from": "note",
+     "to": "n_vier",
+     "style": "gold",
+     "in": "legt er den Vierer",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l2",
+     "type": "link",
+     "from": "ich",
+     "to": "n_mi",
+     "style": "gold",
+     "in": "Geht jeden Mittwoch",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l3",
+     "type": "link",
+     "from": "ich",
+     "to": "n_a4",
+     "style": "gold",
+     "in": "Hat Aufgabe vier",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Da bin ich ein *bisschen* enttäuscht, ja.",
+     "x": 640,
+     "y": 990,
+     "maxW": 300,
+     "size": 32,
+     "in": "Da bin ich",
+     "out": "In die rechte"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Er zeichnet *zwei Schubladen*.",
+     "x": 560,
+     "y": 990,
+     "color": "plum",
+     "in": "Er zeichnet zwei",
+     "out": "Da bin ich"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "In welcher steht *Enttäuschung*?",
+     "x": 560,
+     "y": 990,
+     "color": "rose",
+     "in": "In welcher steht",
+     "out": "Karla schaut lange"
+    },
+    {
+     "id": "b9",
+     "type": "bubble",
+     "from": "karla0",
+     "text": "Ich hab gedacht, das ist *eine*.",
+     "x": 430,
+     "y": 1040,
+     "maxW": 260,
+     "size": 36,
+     "in": "Ich hab gedacht",
+     "out": "Erinnerst du dich"
+    }
+   ]
+  },
+  {
+   "at": "Erinnerst du dich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Das *Kuvert* vom Anfang",
+     "x": 560,
+     "y": 990,
+     "color": "rose",
+     "in": "Erinnerst du dich",
+     "out": "Papa schreibt drauf"
+    }
+   ]
+  },
+  {
+   "at": "Papa schreibt drauf",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "c_kuv",
+     "type": "card",
+     "x": 600,
+     "y": 1110,
+     "lines": [
+      "Für die Mittwoche,",
+      "*nicht für einen Dreier.*"
+     ],
+     "size": 34,
+     "color": "food",
+     "in": "Für die Mittwoche",
+     "out": "Und sie machen"
+    },
+    {
+     "id": "l_geld",
+     "type": "link",
+     "from": "n_mi",
+     "to": "kuvert",
+     "style": "gold",
+     "in": "Für die Mittwoche",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Wer enttäuscht ist, *sagt: wovon*",
+     "x": 560,
+     "y": 990,
+     "color": "plum",
+     "in": "Und sie machen",
+     "out": "Der Vierer bleibt"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Der Vierer *bleibt* ein Vierer.",
+     "x": 560,
+     "y": 990,
+     "color": "plum",
+     "in": "Der Vierer bleibt",
+     "out": "Aber er liegt"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "nur noch in *einer* Schublade",
+     "x": 560,
+     "y": 990,
+     "color": "rose",
+     "in": "Aber er liegt",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "neben ihrem Vierer",
+   "x": 450,
+   "y": 1294
+  },
+  {
+   "at": "dieselbe Schublade",
+   "x": 600,
+   "y": 660
+  },
+  {
+   "at": "Das glaubt Karla",
+   "x": 560,
+   "y": 990
+  },
+  {
+   "at": "Wovon glaubst du",
+   "x": 540,
+   "y": 523
+  },
+  {
+   "at": "legt er den Vierer",
+   "x": 327,
+   "y": 830
+  },
+  {
+   "at": "In welcher steht",
+   "x": 753,
+   "y": 673
+  },
+  {
+   "at": "Für die Mittwoche",
+   "x": 600,
+   "y": 1110
+  },
+  {
+   "at": "nur noch in einer",
+   "x": 753,
+   "y": 673
+  }
+ ]
+}

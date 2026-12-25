@@ -2,6 +2,77 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-25",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 139",
+   "reihe": "Angst, trotz Nachhilfe nicht besser zu werden",
+   "angst": "Angst, trotz Nachhilfe nicht besser zu werden",
+   "zeile": 139,
+   "kind": "Karla, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/kWbdHah6abvqKC6JDfKe",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026, Videos 5–7 dieser Angst; erstes Paket nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-25-morgen-du-hast-nachhilfe-haha",
+   "slug": "du-hast-nachhilfe-haha",
+   "titel": "Du hast Nachhilfe? Haha.",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Du hast Nachhilfe? Haha.“",
+   "thema": "Aus einem Haha von Ben wird in Karlas Kopf „alle haben mich ausgelacht“. Knotenmodell: oben „Alle lachen.“, Schubladen „hat gelacht“ (Ben „Haha“) und „hat nicht gelacht“ (Ella „Na und?“, Max isst weiter, die anderen schauen nicht her). Mamas Frage „Wer genau?“. Markiert: Bens Schublade. Schritt: Karla antwortet Ben so ruhig wie Ella („Ja. Sie erklärt’s langsam.“); Ben fragt leise, ob Lena gut ist – er checkt das x auch nicht. Oben steht nicht mehr „alle“.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Nachhilfe“ als Nachricht.",
+   "hooks": {
+    "a": "„Du hast Nachhilfe? Haha.“"
+   },
+   "rehooks": "Nr. 25 angepasst, Nr. 5 angepasst",
+   "engagement": "E01, E03, E04, E05, E08",
+   "stimme": {
+    "flow_id": "kWbdHah6abvqKC6JDfKe",
+    "hook_a": {
+     "session_id": "lfpDnGo1qEH4Qq0IgGaC",
+     "generation_id": "b8niAzJxsFDbifH05xYM"
+    },
+    "main": {
+     "session_id": "Y2bV9fHSTXij7A2Dki2h",
+     "generation_id": "lnshDxN5BYBdVe2ylxsH"
+    }
+   },
+   "dauer": {
+    "a": 86.23
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-14 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/iMJyOY38ns.mp4",
+    "antwort": [
+     {
+      "postId": "cmy2ba1dg19x0qk0726lrev8y",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy2ba1dt19x1qk0788e87iqk",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy2ba1e319x2qk07zjuyjm2p",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy2ba1en19x3qk07hwuefunc",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-24",
    "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 139",

@@ -1,0 +1,833 @@
+{
+ "slug": "du-hast-nachhilfe-haha",
+ "title": "Du hast Nachhilfe? Haha.",
+ "cta": "nachricht",
+ "hero": "karla0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Du hast Nachhilfe? Haha.“",
+   "card": [
+    "Ben hat ihr Heft.",
+    "*Drauf: Nachhilfe.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Karla ist zwölf. In der Pause ist ihr Nachhilfeheft aus dem Rucksack gerutscht, und Ben hat es aufgehoben. Am Abend sagt sie zu Mama: „Alle haben mich ausgelacht.“ Mama fragt nur: „Wer genau?“",
+  "block1": "Aus einem einzigen Haha ist in Karlas Kopf die ganze Klasse geworden. Vielleicht kennst du diesen Sprung: mittags ein Satz, abends alle.",
+  "rehook1": "Mal ehrlich: Wie viele haben wirklich gelacht?",
+  "block2": "Mama und Karla sortieren die Pause. Oben steht: „Alle lachen.“ Darunter zwei Schubladen: Wer hat gelacht? Und wer nicht? In die erste kommt Ben. In die zweite Ella, die nur gesagt hat: „Na und? Mein Papa übt auch mit mir.“ Max, der weitergegessen hat. Und die anderen, die nicht mal hergeschaut haben. Welche Schublade ist voller? Karla zeigt trotzdem auf die erste: „Aber der Ben war so laut.“",
+  "rehook2": "Weißt du noch, wer das Heft aufgehoben hat?",
+  "block3": "Ben hat es ihr zurückgegeben, ohne es herumzuzeigen. Am nächsten Tag fragt er leise: „Ist die Lena gut? Ich check das mit dem x auch nicht.“ Karla antwortet so ruhig wie bei Ella: „Ja. Sie erklärt’s langsam.“ Das Haha gibt es noch. Aber oben steht nicht mehr „alle“.",
+  "closing": "Wer genau hat bei deinem Kind gelacht – und wer nicht?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Nachhilfe“ als Nachricht."
+ },
+ "question": [
+  "Wer genau hat bei deinem Kind",
+  "gelacht – und wer nicht?"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Nachhilfe“",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "out": "Am Abend sagt"
+    },
+    {
+     "id": "rucksack",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 110,
+     "w": 110,
+     "h": 140,
+     "out": "Am Abend sagt"
+    },
+    {
+     "id": "karla0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9C6BB5",
+     "pants": "#3F4E6E",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Alle haben mich",
+       "mood": "sad"
+      },
+      {
+       "at": "Wer genau",
+       "mood": "neutral"
+      },
+      {
+       "at": "Welche Schublade ist",
+       "mood": "open"
+      },
+      {
+       "at": "Aber der Ben",
+       "mood": "worried"
+      },
+      {
+       "at": "Ist die Lena",
+       "mood": "wow"
+      },
+      {
+       "at": "Ja Sie",
+       "mood": "smile"
+      },
+      {
+       "at": "nicht mehr alle",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Karla zeigt trotzdem",
+       "kind": "point",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Alle haben mich",
+       "end:mich ausgelacht"
+      ],
+      [
+       "Aber der Ben",
+       "end:so laut"
+      ],
+      [
+       "Ja Sie",
+       "end:langsam"
+      ]
+     ],
+     "hop": "nicht mehr alle"
+    },
+    {
+     "id": "ben0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "tan",
+     "shirt": "#E59866",
+     "pants": "#5E6A8A",
+     "x": 790,
+     "look": "left",
+     "mood": "laugh",
+     "in": "always",
+     "out": "Am Abend sagt",
+     "moods": [
+      {
+       "at": "Karla ist zwölf",
+       "mood": "grin"
+      }
+     ]
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 690,
+     "y": 1300,
+     "w": 150,
+     "h": 104,
+     "text": "Nachhilfe",
+     "size": 28,
+     "z": 3.7,
+     "in": "always",
+     "out": "Am Abend sagt"
+    },
+    {
+     "id": "b1",
+     "type": "bubble",
+     "from": "ben0",
+     "text": "Du hast *Nachhilfe*? Haha.",
+     "x": 700,
+     "y": 1010,
+     "maxW": 300,
+     "size": 36,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Aus einem einzigen"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Mama fragt nur"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Karla, zwölf, *2. Klasse Gymnasium*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Karla ist zwölf",
+     "out": "In der Pause"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Pause: *Heft aus dem Rucksack*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "In der Pause",
+     "out": "Am Abend sagt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend sagt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "out": "Mama und Karla"
+    },
+    {
+     "id": "tisch_h",
+     "type": "prop",
+     "kind": "table",
+     "x": 545,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "out": "Weißt du noch"
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D98C5F",
+     "pants": "#5E5A66",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "out": "Weißt du noch",
+     "moods": [
+      {
+       "at": "Mama und Karla",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Wer genau",
+       "end:Wer genau"
+      ]
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "bubble",
+     "from": "karla0",
+     "text": "*Alle* haben mich ausgelacht.",
+     "x": 430,
+     "y": 1040,
+     "maxW": 260,
+     "size": 36,
+     "in": "Alle haben mich",
+     "out": "Mama fragt nur"
+    },
+    {
+     "id": "b3",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Wer *genau*?",
+     "x": 660,
+     "y": 1000,
+     "maxW": 220,
+     "size": 42,
+     "in": "Wer genau",
+     "out": "Aus einem einzigen"
+    }
+   ]
+  },
+  {
+   "at": "Aus einem einzigen",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_haha",
+     "type": "node",
+     "x": 300,
+     "y": 860,
+     "w": 240,
+     "h": 90,
+     "label": "ein Haha",
+     "size": 38,
+     "color": "kids",
+     "in": "einzigen Haha",
+     "out": "Mama und Karla"
+    },
+    {
+     "id": "n_klasse",
+     "type": "node",
+     "x": 690,
+     "y": 580,
+     "w": 380,
+     "h": 110,
+     "label": "die ganze Klasse",
+     "size": 40,
+     "color": "kids",
+     "in": "die ganze Klasse",
+     "out": "Mama und Karla",
+     "states": [
+      {
+       "at": "die ganze Klasse",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Mal ehrlich",
+       "state": "question"
+      }
+     ]
+    },
+    {
+     "id": "l_sprung",
+     "type": "link",
+     "from": "n_haha",
+     "to": "n_klasse",
+     "style": "red",
+     "in": "die ganze Klasse",
+     "out": "Mama und Karla"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "mittags ein Satz, *abends alle*",
+     "x": 520,
+     "y": 990,
+     "color": "rose",
+     "in": "Vielleicht kennst du",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Wie viele haben *wirklich* gelacht?",
+     "x": 520,
+     "y": 990,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "Mama und Karla"
+    }
+   ]
+  },
+  {
+   "at": "Mama und Karla",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 480,
+     "y": 480,
+     "w": 880,
+     "nodeW": 400,
+     "nodeH": 86,
+     "rowGap": 150,
+     "in": "Mama und Karla",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Alle lachen.",
+        "color": "kids",
+        "size": 40,
+        "in": "Oben steht",
+        "states": [
+         {
+          "at": "Oben steht",
+          "state": "heavy"
+         },
+         {
+          "at": "nicht mehr alle",
+          "state": "dim+cross"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "gel",
+        "label": "hat gelacht",
+        "color": "idea",
+        "size": 34,
+        "in": "Wer hat gelacht"
+       },
+       {
+        "id": "nicht",
+        "label": "hat nicht gelacht",
+        "color": "fresh",
+        "size": 34,
+        "in": "Und wer nicht",
+        "states": [
+         {
+          "at": "Welche Schublade ist",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "gel",
+       "style": "gold",
+       "in": "Wer hat gelacht"
+      },
+      {
+       "from": "top",
+       "to": "nicht",
+       "style": "gold",
+       "in": "Und wer nicht"
+      }
+     ]
+    },
+    {
+     "id": "n_ben",
+     "type": "node",
+     "x": 210,
+     "y": 830,
+     "w": 250,
+     "h": 100,
+     "label": "Ben",
+     "sub": "„Haha“",
+     "size": 38,
+     "color": "kids",
+     "in": "kommt Ben",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Karla zeigt trotzdem",
+       "state": "red"
+      },
+      {
+       "at": "wer das Heft",
+       "state": "glow"
+      },
+      {
+       "at": "Ben hat es ihr",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "n_ella",
+     "type": "node",
+     "x": 470,
+     "y": 830,
+     "w": 225,
+     "h": 100,
+     "label": "Ella",
+     "sub": "„Na und?“",
+     "size": 34,
+     "color": "fresh",
+     "in": "In die zweite",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "so ruhig wie",
+       "state": "glow"
+      },
+      {
+       "at": "Das Haha gibt",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "n_max",
+     "type": "node",
+     "x": 700,
+     "y": 830,
+     "w": 225,
+     "h": 100,
+     "label": "Max",
+     "sub": "isst weiter",
+     "size": 34,
+     "color": "fresh",
+     "in": "Max der weitergegessen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_andere",
+     "type": "node",
+     "x": 926,
+     "y": 830,
+     "w": 225,
+     "h": 100,
+     "label": "die anderen",
+     "sub": "schauen nicht her",
+     "size": 32,
+     "color": "fresh",
+     "in": "Und die anderen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_ben",
+     "type": "link",
+     "from": "gel",
+     "to": "n_ben",
+     "style": "gold",
+     "in": "kommt Ben",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_ella",
+     "type": "link",
+     "from": "nicht",
+     "to": "n_ella",
+     "style": "gold",
+     "in": "In die zweite",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_max",
+     "type": "link",
+     "from": "nicht",
+     "to": "n_max",
+     "style": "gold",
+     "in": "Max der weitergegessen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_andere",
+     "type": "link",
+     "from": "nicht",
+     "to": "n_andere",
+     "style": "gold",
+     "in": "Und die anderen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Wer hat *gelacht*? Wer *nicht*?",
+     "x": 520,
+     "y": 990,
+     "color": "plum",
+     "in": "Darunter zwei Schubladen",
+     "out": "In die erste"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Welche Schublade ist *voller*?",
+     "x": 520,
+     "y": 990,
+     "color": "rose",
+     "in": "Welche Schublade ist",
+     "out": "Karla zeigt trotzdem"
+    },
+    {
+     "id": "b8",
+     "type": "bubble",
+     "from": "karla0",
+     "text": "Aber der Ben war so *laut*.",
+     "x": 440,
+     "y": 1040,
+     "maxW": 260,
+     "size": 36,
+     "in": "Aber der Ben",
+     "out": "Weißt du noch"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Wer hat das *Heft* aufgehoben?",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "Weißt du noch",
+     "out": "Ben hat es ihr"
+    },
+    {
+     "id": "heft1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 600,
+     "y": 1180,
+     "w": 150,
+     "h": 104,
+     "text": "Nachhilfe",
+     "size": 28,
+     "in": "das Heft aufgehoben",
+     "out": "Ben hat es ihr"
+    }
+   ]
+  },
+  {
+   "at": "Ben hat es ihr",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "tisch_k2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 320,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ben1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "tan",
+     "shirt": "#E59866",
+     "pants": "#5E6A8A",
+     "x": 790,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "fragt er leise",
+       "mood": "worried"
+      },
+      {
+       "at": "Ja Sie",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Ist die Lena",
+       "end:auch nicht"
+      ]
+     ]
+    },
+    {
+     "id": "heft2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 690,
+     "y": 1300,
+     "w": 150,
+     "h": 104,
+     "text": "Nachhilfe",
+     "size": 28,
+     "z": 3.7,
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "zurückgegeben",
+       "x": 440,
+       "y": 1316,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "b10",
+     "type": "bubble",
+     "from": "ben1",
+     "text": "Ist die Lena gut? Ich check das mit dem *x* auch nicht.",
+     "x": 690,
+     "y": 1010,
+     "maxW": 330,
+     "size": 32,
+     "in": "Ist die Lena",
+     "out": "Karla antwortet"
+    },
+    {
+     "id": "b11",
+     "type": "bubble",
+     "from": "karla0",
+     "text": "Ja. Sie erklärt’s *langsam*.",
+     "x": 440,
+     "y": 1040,
+     "maxW": 260,
+     "size": 36,
+     "in": "Ja Sie",
+     "out": "Das Haha gibt"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "wie bei Ella: *ruhig*",
+     "x": 470,
+     "y": 925,
+     "color": "plum",
+     "in": "Karla antwortet",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Das Haha gibt es *noch*.",
+     "x": 540,
+     "y": 990,
+     "color": "plum",
+     "in": "Das Haha gibt",
+     "out": "nicht mehr alle"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "nur *Ben, einmal*",
+     "x": 860,
+     "y": 523,
+     "color": "rose",
+     "in": "nicht mehr alle",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "oben: *nicht mehr „alle“*",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "nicht mehr alle",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Alle haben mich",
+   "x": 430,
+   "y": 1040
+  },
+  {
+   "at": "einzigen Haha",
+   "x": 300,
+   "y": 860
+  },
+  {
+   "at": "die ganze Klasse",
+   "x": 690,
+   "y": 580
+  },
+  {
+   "at": "Mal ehrlich",
+   "x": 520,
+   "y": 990
+  },
+  {
+   "at": "kommt Ben",
+   "x": 210,
+   "y": 830
+  },
+  {
+   "at": "Welche Schublade ist",
+   "x": 693,
+   "y": 673
+  },
+  {
+   "at": "Ich check das",
+   "x": 690,
+   "y": 1010
+  },
+  {
+   "at": "nicht mehr alle",
+   "x": 480,
+   "y": 523
+  }
+ ]
+}

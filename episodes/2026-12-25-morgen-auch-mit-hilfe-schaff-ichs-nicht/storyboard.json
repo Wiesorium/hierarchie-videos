@@ -1,0 +1,737 @@
+{
+ "slug": "auch-mit-hilfe-schaff-ichs-nicht",
+ "title": "Auch mit Hilfe schaff ich’s nicht.",
+ "cta": "kurs-bio",
+ "hero": "karla0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Auch mit Hilfe schaff ich’s nicht.“",
+   "card": [
+    "Freitag Schularbeit.",
+    "*Und wieder hängen geblieben.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Karla ist zwölf, und am Freitag ist Schularbeit. Bei Aufgabe vier klappt sie das Heft zu. Dabei hat sie genau so eine am Mittwoch richtig gerechnet.",
+  "block1": "Karla hat zwei verschiedene Nachmittage in ein einziges Etikett gepackt. Mit Hilfe schafft sie es nämlich schon. Allein noch nicht.",
+  "rehook1": "Gleiche Aufgabe. Völlig anderes Ergebnis.",
+  "block2": "Oben hängt Karlas Etikett: „Schaff ich nicht.“ Darunter zwei Schubladen: Mittwoch mit Lena. Sonntag allein. Am Mittwoch fragt Lena: „Was machst du zuerst mit dem x?“ Und Karla rechnet los. Am Sonntag fragt keiner. Karla sitzt da und starrt auf die Aufgabe. Schau dir die beiden Schubladen an. Was ist allein anders als mit Lena? Karla tippt auf die leere Stelle: „Die Frage. Ich weiß nicht, womit ich anfangen soll.“",
+  "rehook2": "Schau, was passiert, wenn Karla nur eine Sache ändert.",
+  "block3": "Sie schreibt Lenas Frage auf einen Zettel und klebt ihn vorn in das Heft, das sie zugeklappt hat. Am Sonntag liest sie ihn zuerst. Aufgabe vier schafft sie allein. Aufgabe fünf noch nicht. Aber oben steht jetzt: „Mit Hilfe: ja. Allein: noch nicht ganz.“",
+  "closing": "Welches Etikett hat sich dein Kind gerade aufgeklebt?",
+  "cta": "Wie du mit deinem Kind so ein Etikett wieder auseinandersortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Welches Etikett hat sich",
+  "dein Kind gerade aufgeklebt?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 1040,
+     "w": 150,
+     "h": 150,
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "tisch_k",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 340,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "karla0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9C6BB5",
+     "pants": "#3F4E6E",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat sie",
+       "mood": "neutral"
+      },
+      {
+       "at": "Allein noch nicht",
+       "mood": "worried"
+      },
+      {
+       "at": "Karla rechnet los",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Sonntag fragt",
+       "mood": "worried"
+      },
+      {
+       "at": "Karla tippt auf",
+       "mood": "open"
+      },
+      {
+       "at": "liest sie ihn",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aufgabe vier schafft",
+       "mood": "happy"
+      },
+      {
+       "at": "Aufgabe fünf noch",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber oben steht",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Karla tippt auf",
+       "kind": "point",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Die Frage",
+       "end:anfangen soll"
+      ]
+     ],
+     "hop": "Aufgabe vier schafft"
+    },
+    {
+     "id": "heft_auf",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 450,
+     "y": 1316,
+     "w": 160,
+     "h": 100,
+     "text": "Aufgabe 4",
+     "size": 26,
+     "z": 3.7,
+     "in": "always",
+     "out": "klappt sie das"
+    },
+    {
+     "id": "heft_zu",
+     "type": "prop",
+     "kind": "book",
+     "x": 450,
+     "y": 1330,
+     "w": 130,
+     "h": 70,
+     "color": "#9C6BB5",
+     "z": 3.7,
+     "in": "klappt sie das",
+     "out": "liest sie ihn"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "karla0",
+     "text": "Auch mit Hilfe schaff ich’s *nicht*.",
+     "x": 470,
+     "y": 975,
+     "maxW": 300,
+     "size": 34,
+     "in": "always",
+     "out": "Bei Aufgabe vier"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Karla hat zwei"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 46,
+     "beat": true,
+     "bpm": 124,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dabei hat sie"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Karla, zwölf: *Freitag Schularbeit*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Karla ist zwölf",
+     "out": "Bei Aufgabe vier"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Sonntag, Aufgabe vier: *Heft zu*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Bei Aufgabe vier",
+     "out": "Dabei hat sie"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Mittwoch: *genau so eine richtig*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat sie",
+     "out": "Karla hat zwei"
+    }
+   ]
+  },
+  {
+   "at": "Karla hat zwei",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "c_mi",
+     "type": "card",
+     "x": 300,
+     "y": 690,
+     "lines": [
+      "Mittwoch",
+      "*mit Lena*"
+     ],
+     "size": 46,
+     "in": "zwei verschiedene Nachmittage",
+     "out": "Oben hängt"
+    },
+    {
+     "id": "c_so",
+     "type": "card",
+     "x": 780,
+     "y": 690,
+     "lines": [
+      "Sonntag",
+      "*allein*"
+     ],
+     "size": 46,
+     "in": "verschiedene Nachmittage",
+     "out": "Oben hängt"
+    },
+    {
+     "id": "st1",
+     "type": "stamp",
+     "text": "Schaff ich nicht",
+     "x": 540,
+     "y": 690,
+     "rot": -0.09,
+     "size": 58,
+     "in": "einziges Etikett",
+     "out": "Mit Hilfe schafft"
+    },
+    {
+     "id": "i_ok",
+     "type": "icon",
+     "kind": "check",
+     "x": 300,
+     "y": 840,
+     "size": 80,
+     "in": "Mit Hilfe schafft",
+     "out": "Oben hängt"
+    },
+    {
+     "id": "i_no",
+     "type": "icon",
+     "kind": "cross",
+     "x": 780,
+     "y": 840,
+     "size": 80,
+     "in": "Allein noch nicht",
+     "out": "Oben hängt"
+    }
+   ]
+  },
+  {
+   "at": "Gleiche Aufgabe",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Gleiche Aufgabe. *Völlig anderes Ergebnis.*",
+     "x": 560,
+     "y": 990,
+     "color": "rose",
+     "in": "Gleiche Aufgabe",
+     "out": "Oben hängt"
+    }
+   ]
+  },
+  {
+   "at": "Oben hängt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 480,
+     "w": 940,
+     "nodeW": 420,
+     "nodeH": 86,
+     "rowGap": 150,
+     "in": "Oben hängt",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "lab",
+        "label": "Schaff ich nicht.",
+        "color": "kids",
+        "size": 40,
+        "in": "Oben hängt",
+        "states": [
+         {
+          "at": "Oben hängt",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Aber oben steht",
+          "state": "dim"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "mi",
+        "label": "Mittwoch mit Lena",
+        "color": "fresh",
+        "size": 34,
+        "in": "Mittwoch mit Lena"
+       },
+       {
+        "id": "so",
+        "label": "Sonntag allein",
+        "color": "ice",
+        "size": 34,
+        "in": "Sonntag allein"
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "lab",
+       "to": "mi",
+       "style": "gold",
+       "in": "Mittwoch mit Lena"
+      },
+      {
+       "from": "lab",
+       "to": "so",
+       "style": "gold",
+       "in": "Sonntag allein"
+      }
+     ]
+    },
+    {
+     "id": "n_mi1",
+     "type": "node",
+     "x": 165,
+     "y": 830,
+     "w": 235,
+     "h": 100,
+     "label": "Lena fragt:",
+     "sub": "Was zuerst mit x?",
+     "size": 34,
+     "color": "fresh",
+     "in": "Am Mittwoch fragt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_mi2",
+     "type": "node",
+     "x": 415,
+     "y": 830,
+     "w": 235,
+     "h": 100,
+     "label": "Karla rechnet",
+     "sub": "richtig",
+     "size": 34,
+     "color": "fresh",
+     "in": "Karla rechnet los",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Karla rechnet los",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n_so1",
+     "type": "node",
+     "x": 665,
+     "y": 830,
+     "w": 235,
+     "h": 100,
+     "label": "Zettel:",
+     "sub": "Was zuerst mit x?",
+     "size": 34,
+     "color": "idea",
+     "emptyLabel": "keine Frage",
+     "in": "Am Sonntag fragt",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Am Sonntag fragt",
+       "state": "empty"
+      },
+      {
+       "at": "Karla tippt auf",
+       "state": "empty+glow"
+      },
+      {
+       "at": "liest sie ihn",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "n_so2",
+     "type": "node",
+     "x": 915,
+     "y": 830,
+     "w": 235,
+     "h": 100,
+     "label": "Karla starrt",
+     "sub": "aufs Heft",
+     "size": 34,
+     "color": "ice",
+     "in": "starrt auf die",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Aufgabe vier schafft",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "link",
+     "from": "mi",
+     "to": "n_mi1",
+     "style": "gold",
+     "in": "Am Mittwoch fragt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l2",
+     "type": "link",
+     "from": "mi",
+     "to": "n_mi2",
+     "style": "gold",
+     "in": "Karla rechnet los",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l3",
+     "type": "link",
+     "from": "so",
+     "to": "n_so1",
+     "style": "gold",
+     "in": "Am Sonntag fragt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l4",
+     "type": "link",
+     "from": "so",
+     "to": "n_so2",
+     "style": "gold",
+     "in": "starrt auf die",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "stuhl",
+     "type": "prop",
+     "kind": "chair",
+     "x": 830,
+     "in": "Oben hängt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lena0",
+     "type": "figure",
+     "role": "woman",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#6FA3A8",
+     "pants": "#4F5560",
+     "x": 830,
+     "look": "left",
+     "mood": "smile",
+     "in": "Am Mittwoch fragt",
+     "out": "Am Sonntag fragt",
+     "talk": [
+      [
+       "Was machst du",
+       "end:mit dem x"
+      ]
+     ]
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "lena0",
+     "text": "Was machst du *zuerst* mit dem x?",
+     "x": 640,
+     "y": 975,
+     "maxW": 300,
+     "size": 32,
+     "in": "Was machst du",
+     "out": "Am Sonntag fragt"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Am Sonntag: *fragt keiner*",
+     "x": 600,
+     "y": 990,
+     "color": "plum",
+     "in": "Am Sonntag fragt",
+     "out": "Schau dir die"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Was ist allein *anders*?",
+     "x": 600,
+     "y": 990,
+     "color": "rose",
+     "in": "Schau dir die",
+     "out": "Karla tippt auf"
+    },
+    {
+     "id": "b8",
+     "type": "bubble",
+     "from": "karla0",
+     "text": "Die *Frage*. Ich weiß nicht, womit ich anfangen soll.",
+     "x": 470,
+     "y": 1030,
+     "maxW": 300,
+     "size": 32,
+     "in": "Die Frage",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "nur *eine Sache* ändern",
+     "x": 600,
+     "y": 990,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Sie schreibt Lenas"
+    }
+   ]
+  },
+  {
+   "at": "Sie schreibt Lenas",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "c_zettel",
+     "type": "card",
+     "x": 620,
+     "y": 1120,
+     "lines": [
+      "Was mach ich",
+      "*zuerst mit dem x?*"
+     ],
+     "size": 32,
+     "color": "idea",
+     "in": "auf einen Zettel",
+     "out": "liest sie ihn"
+    },
+    {
+     "id": "heft_auf2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 450,
+     "y": 1316,
+     "w": 160,
+     "h": 100,
+     "text": "Aufgabe 4",
+     "size": 26,
+     "z": 3.7,
+     "in": "liest sie ihn",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Aufgabe vier: *allein geschafft*",
+     "x": 600,
+     "y": 990,
+     "color": "plum",
+     "in": "Aufgabe vier schafft",
+     "out": "Aufgabe fünf noch"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Aufgabe fünf: *noch nicht*",
+     "x": 600,
+     "y": 990,
+     "color": "plum",
+     "in": "Aufgabe fünf noch",
+     "out": "Aber oben steht"
+    },
+    {
+     "id": "n_lab2",
+     "type": "node",
+     "x": 540,
+     "y": 523,
+     "w": 520,
+     "h": 96,
+     "label": "Mit Hilfe: ja.",
+     "sub": "Allein: noch nicht ganz.",
+     "size": 36,
+     "color": "idea",
+     "in": "Aber oben steht",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Aber oben steht",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Etikett: *neu sortiert*",
+     "x": 600,
+     "y": 990,
+     "color": "rose",
+     "in": "Aber oben steht",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "klappt sie das",
+   "x": 450,
+   "y": 1330
+  },
+  {
+   "at": "einziges Etikett",
+   "x": 540,
+   "y": 690
+  },
+  {
+   "at": "Gleiche Aufgabe",
+   "x": 560,
+   "y": 990
+  },
+  {
+   "at": "Karla rechnet los",
+   "x": 415,
+   "y": 830
+  },
+  {
+   "at": "Am Sonntag fragt",
+   "x": 665,
+   "y": 830
+  },
+  {
+   "at": "Karla tippt auf",
+   "x": 665,
+   "y": 830
+  },
+  {
+   "at": "Aufgabe vier schafft",
+   "x": 600,
+   "y": 990
+  },
+  {
+   "at": "Aber oben steht",
+   "x": 540,
+   "y": 523
+  }
+ ]
+}
