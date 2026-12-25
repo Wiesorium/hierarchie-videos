@@ -1859,10 +1859,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Auch mit Hilfe schaff ich's nicht.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-morgen-auch-mit-hilfe-schaff-ichs-nicht",
+     "titel": "Auch mit Hilfe schaff ich’s nicht.",
+     "online": "2027-02-16 12:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Versagensangst vor Eltern",
