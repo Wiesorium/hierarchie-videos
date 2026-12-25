@@ -1924,10 +1924,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie trägt alles sofort ein – vergessene Hausübung, Noten, alles.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-morgen-sie-traegt-alles-sofort-ein",
+     "titel": "Sie trägt alles sofort ein – vergessene Hausübung, Noten, alles.",
+     "online": "2027-02-14 16:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Reaktion Mitschüler",

@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/fsPewjBeel7SDsvsvQVg",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (von Hand gestartet, 02:45 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-25-morgen-sie-traegt-alles-sofort-ein",
+   "slug": "sie-traegt-alles-sofort-ein",
+   "titel": "Sie trägt alles sofort ein – vergessene Hausübung, Noten, alles.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie trägt alles sofort ein – vergessene Hausübung, Noten, alles.",
+   "thema": "Jonas glaubt: Was eingetragen ist, bleibt für immer. Nach der Stunde fragt er Frau Hofer, was sie einträgt. Zwei Schubladen: steht fest (Test – Dreier) und kann man nachholen (Hausübung fehlt, daneben ein leeres Feld). Jonas errät: „Nachgebracht?“ Frau Hofer: „Frag dich bei jedem Eintrag: Bleibt das so, oder kann ich’s nachholen?“ Schritt: Am nächsten Morgen bringt er das Heft, sie trägt sofort „nachgebracht“ ein, Mamas Handy piepst noch einmal. Sofort gilt in beide Richtungen.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir in die Kommentare: Note oder Hausübung?",
+   "hooks": {
+    "a": "„Sie trägt alles sofort ein.“"
+   },
+   "rehooks": "Nr. 7 angepasst, Nr. 42 angepasst",
+   "engagement": "E01, E04, E05, E08",
+   "stimme": {
+    "flow_id": "fsPewjBeel7SDsvsvQVg",
+    "hook_a": {
+     "session_id": "8eLDCggKuDlVy1GvNkvs",
+     "generation_id": "eVoI1wsuDfLJWd7746ML"
+    },
+    "main": {
+     "session_id": "h6HHfIJDc99tBuPjyHhm",
+     "generation_id": "jFz9cAzowMIzZzPs0qeL"
+    }
+   },
+   "dauer": {
+    "a": 73.53
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-14 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/8kwJzusp0c.mp4",
+    "antwort": [
+     {
+      "postId": "cmy2craki03m4lb07bq40kyhn",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy2crakz03m5lb0725toovqt",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy2crale03m6lb07b5pp6moe",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy2cram503m7lb0739enzdq7",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-25",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 115",
+   "reihe": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "angst": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "zeile": 115,
+   "kind": "Jonas, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/fsPewjBeel7SDsvsvQVg",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (von Hand gestartet, 02:45 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-25-morgen-die-anderen-kriegen-bestimmt-keine-nachricht",
    "slug": "die-anderen-kriegen-bestimmt-keine-nachricht",
    "titel": "Die anderen kriegen bestimmt keine Nachricht.",
