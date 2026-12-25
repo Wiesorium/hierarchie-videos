@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/fsPewjBeel7SDsvsvQVg",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (von Hand gestartet, 02:45 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-25-morgen-die-anderen-kriegen-bestimmt-keine-nachricht",
+   "slug": "die-anderen-kriegen-bestimmt-keine-nachricht",
+   "titel": "Die anderen kriegen bestimmt keine Nachricht.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Die anderen kriegen bestimmt keine Nachricht.",
+   "thema": "Frau Hofer tippt bei Jonas’ Tisch, er spürt zwanzig Augen im Rücken – dabei schaut fast niemand her. „Bestimmt“ heißt: gedacht, nicht gesehen. Zwei Schubladen: gesehen (Heft fehlt, Frau Hofer tippt) und gedacht (alle schauen her, nur ich krieg eine). Jonas zeigt auf „gedacht“: „Die macht mir Bauchweh.“ Schritt: einen Gedanken nachprüfen – Sophie: „Zwei. Wegen dem Turnsackerl.“ Frage für daheim: „Hast du das gesehen oder gedacht?“",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind das auch kennt.",
+   "hooks": {
+    "a": "„Die anderen kriegen bestimmt keine Nachricht.“"
+   },
+   "rehooks": "Nr. 25 angepasst, Nr. 29 angepasst",
+   "engagement": "E01, E03, E04, E06, E10",
+   "stimme": {
+    "flow_id": "fsPewjBeel7SDsvsvQVg",
+    "hook_a": {
+     "session_id": "UvyWGixnr7F1FvkdUamT",
+     "generation_id": "X0BjLExJGyjxfyCbiRPl"
+    },
+    "main": {
+     "session_id": "qPCKJHptZe4KDOfjOe8F",
+     "generation_id": "Is37MypWWns44laR4Vyq"
+    }
+   },
+   "dauer": {
+    "a": 75.83
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-12 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/r0Qi2BWnDv.mp4",
+    "antwort": [
+     {
+      "postId": "cmy2cqr4o03lplb07q821lbee",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy2cqr5503lqlb07k12w0xuq",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy2cqr5t03lrlb07bcurei9l",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy2cqr6903lslb07mggz46gv",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-25",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 115",
+   "reihe": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "angst": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "zeile": 115,
+   "kind": "Jonas, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/fsPewjBeel7SDsvsvQVg",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (von Hand gestartet, 02:45 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-25-morgen-ueber-max-kommen-nur-lob-nachrichten",
    "slug": "ueber-max-kommen-nur-lob-nachrichten",
    "titel": "Über Max kommen nur Lob-Nachrichten.",

@@ -1914,10 +1914,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Die anderen kriegen bestimmt keine Nachricht.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-morgen-die-anderen-kriegen-bestimmt-keine-nachricht",
+     "titel": "Die anderen kriegen bestimmt keine Nachricht.",
+     "online": "2027-02-12 16:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
