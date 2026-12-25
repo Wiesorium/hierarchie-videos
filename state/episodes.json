@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/zzR6SUBTMeToLXZtStNo",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (geplante Aufgabe, 04:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-25-morgen-mama-weiss-es-schon-bevor-ich-reinkomm",
+   "slug": "mama-weiss-es-schon-bevor-ich-reinkomm",
+   "titel": "Mama weiß es schon, bevor ich zur Tür reinkomm.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Mama weiß es schon, bevor ich zur Tür reinkomm.",
+   "thema": "Jonas steht vor der Haustür, drinnen lacht Mama, trotzdem sperrt er nicht auf: In seinem Kopf ist es noch zehn Uhr (Mama liest die Nachricht, enttäuscht). Mama fragt: „Was glaubst du, was ich gedacht hab?“ und zeigt drei Schubladen: um zehn (sauer: „Schon wieder das Heft!“), zu Mittag (Sorge: „Ist bei ihm was los?“), jetzt (neugierig: „Ich will’s von dir hören.“). Jonas tippt auf zehn Uhr. Abmachung: Mama sagt an der Tür zuerst, wo sie gerade ist – „Um zehn war ich sauer. Jetzt bin ich neugierig.“",
+   "cta": "eltern",
+   "cta_text": "Sag beim nächsten Piepsen an der Tür zuerst, wo du gerade bist. Folg mir für mehr solche Sätze.",
+   "hooks": {
+    "a": "„Bevor ich zur Tür reinkomm.“"
+   },
+   "rehooks": "Nr. 28 angepasst, Nr. 5 angepasst",
+   "engagement": "E01, E02, E03, E04, E05, E06",
+   "stimme": {
+    "flow_id": "zzR6SUBTMeToLXZtStNo",
+    "hook_a": {
+     "session_id": "lyMOmZciUynhIHyWl86x",
+     "generation_id": "vh2PTKjqBksu7crh6Fy6"
+    },
+    "main": {
+     "session_id": "MjeZoAi1CiSLS93VOPAQ",
+     "generation_id": "lZE29tSNTuTK9gZ7A9fP"
+    }
+   },
+   "dauer": {
+    "a": 79.8
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-20 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/C4mQndQdZA.mp4",
+    "antwort": [
+     {
+      "postId": "cmy2h1tyr06gplb07k19hm671",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy2h1tzb06gqlb07lpen9ksw",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy2h1tzq06grlb07pf0t3n24",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy2h1u0f06gslb07m4fq0gdr",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-25",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 115",
+   "reihe": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "angst": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "zeile": 115,
+   "kind": "Jonas, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/zzR6SUBTMeToLXZtStNo",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (geplante Aufgabe, 04:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-25-morgen-jeden-tag-nachrichten-wegen-mir",
    "slug": "jeden-tag-nachrichten-wegen-mir",
    "titel": "Jetzt gibt’s jeden Tag Nachrichten wegen mir.",
