@@ -1904,10 +1904,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Über Max kommen nur Lob-Nachrichten.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-morgen-ueber-max-kommen-nur-lob-nachrichten",
+     "titel": "Über Max kommen nur Lob-Nachrichten.",
+     "online": "2027-02-10 16:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",

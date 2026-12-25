@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/fsPewjBeel7SDsvsvQVg",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (von Hand gestartet, 02:45 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-25-morgen-ueber-max-kommen-nur-lob-nachrichten",
+   "slug": "ueber-max-kommen-nur-lob-nachrichten",
+   "titel": "Über Max kommen nur Lob-Nachrichten.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Über Max kommen nur Lob-Nachrichten.",
+   "thema": "Jonas vergleicht seine Nachricht „Hausübung fehlt“ mit dem Lob für Max, obwohl er die Hausübung viermal gebracht hat. Nachrichten kommen nur, wenn etwas auffällt. Drei Schubladen: ganz toll (Referat – Max), ganz normal (vier Hausübungen – Jonas; die meisten Tage – Max), vergessen (Heft daheim – Jonas). Die größte Schublade schickt nie eine Nachricht: „die stille Schublade“. Schritt: Papa fragt am Abend „Was war heute ganz normal?“ – „Ich hab mich in Deutsch zweimal gemeldet.“",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: ob die anderen wirklich keine Nachricht kriegen. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Über Max kommen nur Lob-Nachrichten.“"
+   },
+   "rehooks": "Nr. 40 angepasst, Nr. 35 angepasst",
+   "engagement": "E01, E04, E07, E09, E10",
+   "stimme": {
+    "flow_id": "fsPewjBeel7SDsvsvQVg",
+    "hook_a": {
+     "session_id": "2HjzSw9tljIBU069w3KC",
+     "generation_id": "KGyAxm94wMbxggTyUFOs"
+    },
+    "main": {
+     "session_id": "F14MtiOjlXzc1pAWhpXz",
+     "generation_id": "JCXNcExHq1UOGonRQDtN"
+    }
+   },
+   "dauer": {
+    "a": 88.97
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-10 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/N3CTgUjeWK.mp4",
+    "antwort": [
+     {
+      "postId": "cmy2coywf03kmlb072hpgzuxp",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy2coyww03knlb07flz2kg7g",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy2coyxa03kolb07d1m47t17",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy2coyxu03kplb07t95c6c8o",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-25",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 115",
+   "reihe": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "angst": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "zeile": 115,
+   "kind": "Jonas, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/fsPewjBeel7SDsvsvQVg",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (von Hand gestartet, 02:45 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-25-morgen-ich-wollte-es-zu-hause-selbst-erzaehlen",
    "slug": "ich-wollte-es-zu-hause-selbst-erzaehlen",
    "titel": "Ich wollte es zu Hause selbst erzählen – auf meine Art.",
