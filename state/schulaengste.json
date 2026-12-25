@@ -1803,7 +1803,7 @@
   },
   {
    "angst": "Angst, trotz Nachhilfe nicht besser zu werden",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Karla, zwölf, 2. Klasse Gymnasium; lange blonde Haare, lila Shirt, dunkle Hose. Mathe-Nachhilfe jeden Mittwoch bei der Studentin Lena (brauner Pferdeschwanz). Mathelehrerin Frau Novak. Freundin Ella, Max (übt mit seiner großen Schwester), Ben (Erklärvideos). Mama Eva (holt sie mit dem Auto ab), Papa Kurt. Stoff: Gleichungen (Klammern auflösen, auf beiden Seiten dasselbe rechnen, das x auf eine Seite bringen). Orte: Nachhilfe-Tisch, Klassenzimmer, Schultor. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -1869,10 +1869,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Meine Eltern zahlen dafür – und ich enttäusch sie trotzdem.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-morgen-meine-eltern-zahlen-dafuer",
+     "titel": "Meine Eltern zahlen dafür – und ich enttäusch sie trotzdem.",
+     "online": "2027-02-18 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-25"
     }
    ],
    "zeile": 139,
