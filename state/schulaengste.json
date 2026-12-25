@@ -1989,10 +1989,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max hat einen Lernplan und ist schon fertig.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-abend-max-hat-einen-lernplan",
+     "titel": "Max hat einen Lernplan und ist schon fertig.",
+     "online": "2027-02-11 16:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
