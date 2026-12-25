@@ -1999,10 +1999,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Alle reden schon über Kapitel 5, ich bin noch bei 2.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-abend-alle-reden-schon-ueber-kapitel-fuenf",
+     "titel": "Alle reden schon über Kapitel 5, ich bin noch bei 2.",
+     "online": "2027-02-13 16:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
