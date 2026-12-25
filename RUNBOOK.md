@@ -60,25 +60,315 @@ hierarchologe, YouTube Wiesorium und X Wiesorium. Ein Lauf läuft ohne Freigaben
    eltern). Im Paket steht bei `schon_fertig`, welche CTAs diese Angst schon hatte; innerhalb einer Angst abwechseln und
    mindestens einmal teilen, kommentieren und kurs-bio.
 
-## 2. Skripte schreiben (erst alle Videos des Pakets, dann weiter)
+## 2. Skripte schreiben – Hierarchologie und Engagement
 
-Jeder Winkel ist ein eigenes Video, einzeln geschrieben, vertont und gerendert. Erst alle Skripte des Pakets schreiben,
-damit jedes Video eine eigene Einsicht und eigene Rehooks bekommt. Ordner je Video:
-`episodes/JJJJ-MM-TT-morgen-<slug>` oder `…-abend-<slug>` (Uhrzeit des Laufs), `<slug>` aus dem Titel.
+*Martins Vorgabe vom 25.12.2026. Sie gilt vor älteren Regeln zum Skript in STYLE.md, im Produktions-Doc und in der
+Kurzfassung im Prompt der geplanten Aufgabe.*
 
-**So wird ein Video gebaut (Martins Methode):**
+### 2.1 Grundprinzip
 
-- **Start mitten in der Situation mit dem Satz des Kindes.** Der erste gesprochene Satz (Audio-Hook) ist das Zitat aus der
-  Zelle, wörtlich und **höchstens sechs Wörter**; ist es länger, ist der Hook sein stärkstes zusammenhängendes Stück – am
-  besten das mit einer sichtbaren Handlung, einem Ort oder Ding, gern eine Weigerung – und der Rest kommt im Lock-In.
-  Ab Bild 1 Nahaufnahme auf das Kind mit klarer Gefühlslage und Sprechblase, schon in Bewegung. Die Text-Karte (höchstens
-  sechs Wörter, zwei Zeilen) ergänzt die Stimme und wiederholt sie nicht: sie nennt, was auf dem Spiel steht oder gleich
-  passiert, nicht nur Ort und Zeit. Regeln und Zahlen: STYLE.md, „Einstieg: die ersten 20 Sekunden“ (10.12.2026).
-- **Gleich danach der erste Rehook:** wer das sagt, wie alt, wo und wann – „Lena ist neun. Montag, halb acht, im Flur.“ Das
-  Alter kommt immer in den ersten Sätzen. **Spätestens im dritten Satz (etwa Sekunde 8) eine Wendung**, die hängen lässt
-  („Warum, weiß er selbst nicht.“). **Die Kerneinsicht kommt bis etwa Sekunde 20**: im ersten Satz von Block 1, nach höchstens
-  etwa 55 gesprochenen Wörtern.
-- **Der Winkel bestimmt die Szene und die Bezugsperson:**
+In jedem Video ist Hierarchologie als Knotenmodell sichtbar. Die Eltern sollen erkennen, wo genau die Sorge des Kindes sitzt
+und wie sie selbst mit einer konkreten Frage den passenden Teil finden können.
+
+- Sage im Sprechtext mindestens einmal das Wort „Schubladen“, während die dazugehörigen Knoten im Bild zu sehen sind.
+  Formuliere es natürlich, etwa „Welche dieser Schubladen macht dir gerade Sorgen?“
+- Zeige oben einen Oberbegriff, darunter mindestens zwei klar unterscheidbare Schubladen als beschriftete Unterknoten und
+  darunter kurze, konkrete Beispiele. Verbinde die Ebenen sichtbar mit Linien. Ein gezeichneter Schrank allein genügt nicht.
+- Lass Eltern oder Kind mit der Struktur arbeiten. Erst vergleichen sie die Schubladen, dann markieren sie die schwierige
+  Stelle und leiten daraus einen kleinen Schritt ab.
+- Die Engagement-Techniken helfen den Zuschauern, diese Struktur selbst zu entdecken. Das Knotenmodell bleibt bei jeder
+  Auswahl von E01 bis E10 erhalten. Bei Zeitdruck kürze die Einleitung oder Wiederholungen und erhalte die sichtbare Zerlegung.
+
+Behandle jedes Video als kleine interaktive Lernerfahrung. Der Zuschauer soll während des Videos regelmäßig eine mentale
+Handlung ausführen.
+
+Mentale Handlungen zur Auswahl:
+
+- sich erinnern
+- sich selbst wiedererkennen
+- etwas vermuten
+- eine Erwartung entwickeln
+- eine Situation gedanklich simulieren
+- einen Zusammenhang entdecken
+- eine Entscheidung treffen
+- einen Perspektivwechsel vollziehen
+- eine bisherige Annahme hinterfragen
+- eine Erkenntnis auf das eigene Leben übertragen
+
+### 2.2 Hierarchie und Gedankenfolge vor dem Schreiben
+
+Plane für jeden Blickwinkel zuerst die Struktur der Situation und dann die Gedankenfolge der Eltern. Nutze das Zitat und die
+Bezugsperson aus der vorgegebenen Spalte. Trenne Skriptnotizen und gesprochenen Text. Übergib nur den Sprechtext an die
+Sprachproduktion.
+
+**Die Hierarchie aus Sicht des Kindes**
+
+- Oben steht das große Wort des Kindes. Worum scheint es auf den ersten Blick zu gehen?
+- Darunter liegen die Schubladen als verbundene Unterknoten. Welche konkreten Situationen, Beteiligten oder Teilaufgaben
+  gehören dazu? Stelle für die Schubladen einer Ebene eine gemeinsame Frage wie „Vor wem liest du?“
+- Unten stehen beobachtbare Beispiele. Was gelingt schon? Was sagt oder zeigt das Kind in der Situation, in der es schwierig wird?
+- Markiere die Schwierigkeit. Wo genau sitzt die Sorge? Welches Detail rechtfertigt diese Zuordnung? Wenn die Zuordnung offen
+  ist, plane eine echte Rückfrage. Erlaube mehrere betroffene Teile.
+- Leite einen Schritt ab. Was können Kind oder Eltern genau an der markierten Stelle tun?
+
+**Die Gedankenfolge der Eltern**
+
+Entwirf vor dem Sprechtext die Gedankenfolge des Zuschauers. Welche Frage stellt er sich? Was vermutet er? Was erkennt er
+wieder? Wo könnte er sich irren? Welchen Unterschied kann er in der Hierarchie selbst entdecken? Was möchte er anschließend
+ausprobieren oder jemandem erzählen? Schreibe daraus die Geschichte.
+
+Ordne jedem Rehook eine konkrete mentale Handlung zu. Halte als kurze Regienotiz fest, welche zwei Dinge die Eltern zum
+Beispiel vergleichen oder welchen fehlenden Teil sie ergänzen können. Verknüpfe die Notiz mit dem passenden Bild und der
+Rehook-Nummer. Vermeide zusätzliche Fachbegriffe im gesprochenen Text.
+
+### 2.3 Einstieg – Sekunde 0 bis 8
+
+Starte unmittelbar in einer konkreten Situation.
+
+Verwende das Kinderzitat aus der Tabelle wörtlich. Der erste gesprochene Abschnitt umfasst höchstens sechs Wörter. Bei
+längeren Zitaten verwende das stärkste zusammenhängende Stück und ergänze den Rest unmittelbar danach.
+
+Ab Bild 1 ist das Kind in Nahaufnahme sichtbar.
+
+Die Textkarte zeigt, was für das Kind auf dem Spiel steht oder gleich passiert. Ergänze damit eine konkrete Information zum
+gesprochenen Zitat. Lass die Auflösung offen.
+
+Nenne unmittelbar danach Name und Alter des Kindes. Verbinde diese Information möglichst mit einem überraschenden oder
+emotional relevanten Detail.
+
+> „Lena ist neun. Gestern hat sie genau diese Geschichte noch freiwillig dreimal vorgelesen.“
+
+Erzeuge spätestens im dritten Satz bzw. bis etwa Sekunde 8 eine konkrete offene Frage.
+
+Mögliche Auslöser einer offenen Frage:
+
+- ein unerwarteter Widerspruch
+- eine überraschende Verbindung
+- eine unterbrochene Handlung
+- eine ungewöhnliche Reaktion
+- eine fehlende Information
+- ein Unterschied zwischen Erwartung und Realität
+
+Der Zuschauer soll wissen, welche Antwort er im weiteren Verlauf des Videos bekommen möchte.
+
+### 2.4 Engagement-Mechanismen
+
+Wähle passend zur Geschichte drei bis fünf der folgenden Mechanismen aus. Variiere Auswahl und Reihenfolge zwischen den Videos.
+
+- **E01 – NEUGIER:** Gib ausreichend Informationen, damit eine konkrete unbeantwortete Frage entsteht.
+- **E02 – IRRITATION:** Verbinde zwei scheinbar unabhängige Dinge, deren tatsächlicher Zusammenhang später verständlich wird.
+- **E03 – SELBSTERKENNUNG:** Beschreibe einen konkreten Moment, Gedanken oder Satz, den Eltern aus ihrem eigenen Alltag kennen.
+- **E04 – MENTALE BETEILIGUNG:** Lass den Zuschauer einen Gedanken vervollständigen, eine Vorhersage treffen oder zwischen
+  möglichen Handlungen entscheiden.
+- **E05 – OPEN LOOP:** Führe früh ein relevantes Detail ein, dessen Bedeutung erst später erkennbar wird. Löse das Versprechen
+  innerhalb des Videos ein.
+- **E06 – PERSPEKTIVWECHSEL:** Lass den Zuschauer gedanklich die Position des Kindes einnehmen. Verwende konkrete Situationen,
+  Sinneseindrücke und nachvollziehbare Gedanken.
+- **E07 – MUSTERERKENNUNG:** Zeige mehrere zusammenhängende Beobachtungen. Gib dem Zuschauer die Gelegenheit, das gemeinsame
+  Muster selbst zu erkennen.
+- **E08 – REFRAMING:** Zeige eine überraschende, plausible alternative Interpretation eines bereits bekannten Verhaltens.
+- **E09 – BEGRIFFSBILDUNG:** Gib einer bereits erlebten oder verstandenen Struktur einen einfachen, bildhaften Namen, sofern
+  dieser das Verständnis verbessert.
+- **E10 – BETEILIGUNG:** Versetze den Zuschauer in eine konkrete Situation, in der er selbst etwas sagen, entscheiden oder
+  ausprobieren könnte.
+
+Dokumentiere die verwendeten Nummern intern im Skript. Sie werden nicht gesprochen.
+
+### 2.5 Dramaturgie
+
+Behalte Hook, Einstieg, drei inhaltliche Blöcke, Rehooks, Schlussfrage und CTA bei. Jeder Block erfüllt eine eigene Funktion.
+
+**BLOCK 1 – WIEDERERKENNEN UND IRRITIEREN**
+
+Zeige eine konkrete Alltagssituation. Aktiviere eine naheliegende Interpretation. Führe ein Detail ein, das diese
+Interpretation infrage stellt.
+
+Liefere bis etwa Sekunde 20 die erste zentrale Erkenntnis. Aus dieser Erkenntnis entsteht eine weiterführende Frage oder ein
+konkretes Problem.
+
+**BLOCK 2 – DIE SCHUBLADEN GEMEINSAM ENTDECKEN**
+
+Baue das Modell aus der konkreten Geschichte auf. Die Eltern sollen einen Unterschied entdecken können, bevor die
+Erzählerstimme ihn erklärt.
+
+1. Lass den Oberbegriff aus dem Kinderzitat oder der Handlung hervorgehen. Blende ihn als obersten Knoten ein.
+2. Stelle eine verständliche Sortierfrage. Zeige die Schubladen als verbundene Knoten derselben Ebene. Sage dabei „Schubladen“.
+   Verwende kurze Beschriftungen in der Sprache des Kindes.
+3. Zeige unter den Schubladen konkrete Beispiele. Mach sichtbar, was bereits gelingt und unter welchen Bedingungen es leichter
+   ist. Falls das noch offen ist, frage danach, statt eine Fähigkeit als gesichert anzunehmen.
+4. Greife ein Wort, eine Geste oder eine Beobachtung aus der Szene auf. Lass Kind oder Eltern zeigen, welche Stelle die Sorge
+   auslöst. Hebe den betreffenden Knoten hervor, während die übrigen Äste zum Vergleich sichtbar bleiben.
+5. Baue eine Frage ein, die Eltern zu Hause wörtlich verwenden können. Sie hilft, den entscheidenden Teil zu finden oder einen
+   Unterschied zwischen zwei Schubladen zu entdecken.
+
+Eine Gedankenfolge wie „Fünfer → schlechte Note → Zukunft vorbei“ kann die Angst veranschaulichen. Sie zeigt für sich allein
+noch keine Schubladen. Ergänze zum Beispiel unter „Was beeinflusst meine Mathenote?“ die Schubladen „Schularbeiten“ und
+„Mitarbeit“. Zeige unter „Schularbeiten“ die frühere und die morgige Arbeit. Markiere, auf welche sich die Angst bezieht. Ein
+Angst-Aufzug kann den gedanklichen Sprung über die Ebenen zeigen. Die Knoten bleiben erkennbar.
+
+**Übergabe an das Storyboard in Schritt 3**
+
+Notiere am passenden Sprechtext als Regieanweisung den Oberbegriff, die verbundenen Schubladen, ihre Beispiele, die Reihenfolge
+der Einblendungen und die Markierung. Halte fest, bei welchem gesprochenen Satz die Eltern die Äste vergleichen können. Plane
+dafür Platz innerhalb der vorgesehenen Szenen ein. Nutze in der Schrank-Szene das Knotenmodell als Darstellung der Schubladen.
+Die Bildanweisungen werden nicht mitgesprochen. (Im Storyboard geht das mit dem Element `tree` – Ebenen `levels` und
+Verbindungslinien `links` – siehe STORYBOARD.md, „tree – Knoten in Ebenen“.)
+
+**BLOCK 3 – DEN NÄCHSTEN SCHRITT AUS DER SCHUBLADE ABLEITEN**
+
+Greife ein Detail aus dem Einstieg erneut auf. Zeige, welche Bedeutung es durch die neue Erkenntnis bekommen hat.
+
+Der kleine nächste Schritt muss an der markierten Stelle ansetzen. Zeige, wie das Kind etwas nutzt, das ihm schon gelingt, oder
+welche konkrete Unterstützung es dort ausprobieren kann. Blende diesen Schritt beim zugehörigen Knoten ein.
+
+Zeige eine glaubwürdige Veränderung im Verhalten, im Verständnis oder in der Beziehung. Die Angst muss sich am Ende nicht
+vollständig auflösen. Die Elternfrage darf bereits im Dialog vorkommen, damit die Schlussfrage zum gewählten CTA passt.
+
+**Beispiel für die Umsetzung, frei erfundene Szene**
+
+| Funktion | Sprechtext oder Handlung | Bild für das Storyboard |
+| --- | --- | --- |
+| Einstieg | „Ich will nicht vorlesen.“ Lena ist neun. Gestern hat sie ihrer Schwester genau diese Seite dreimal vorgelesen. | Nahaufnahme von Lena. Dieselbe Buchseite zu Hause und heute in der Klasse. |
+| Eltern vergleichen | „Dieselbe Seite. Was ist anders? Schau dir die beiden Schubladen an. Vor wem liest Lena?“ | Oben erscheint „Vorlesen“. Zwei Linien führen zu den Knoten „Vor meiner Schwester“ und „Vor der Klasse“. |
+| Können zeigen | „Wenn Lena stockt, wartet ihre Schwester. Lena setzt von selbst wieder an.“ | Der linke Ast bekommt das Beispiel „Sie wartet. Ich lese selbst weiter.“ |
+| Schwierigkeit finden | „Was passiert in der Klasse, wenn du bei einem Wort hängen bleibst?“ Lena zeigt auf die rechte Schublade. „Ich hab Angst, dass der Max das Wort wieder reinruft. Ich will’s doch selber probieren.“ | Unter dem rechten Ast erscheint „Max ruft das Wort rein“. Lena zeigt auf diesen Knoten. |
+| Schritt ableiten | „Was wäre, wenn du in der Klasse auch diesen Moment Zeit hättest?“ Lena probiert einen Satz für Max aus. „Wart kurz, ich möchte es selber schaffen.“ | Die linke Seite bleibt sichtbar. Rechts steht neben der markierten Stelle „Zeit zum Selberlesen“. |
+
+Eltern können die Frage zum Stocken direkt übernehmen. Der Vergleich lenkt den Blick auf die Zeit, die Lena zum Weiterlesen
+braucht. Nutze das Beispiel als Anleitung für die Methode und wähle für jeden Winkel eine passende eigene Szene.
+
+### 2.6 Rehooks
+
+Verwende zwischen den Blöcken passende Rehooks aus dem bestehenden Rehook-Katalog und vermerke die Nummern intern im Skript.
+
+Jeder Rehook muss mindestens eine dieser Funktionen erfüllen:
+
+- eine neue Frage erzeugen
+- eine bisherige Annahme infrage stellen
+- eine unerwartete Konsequenz zeigen
+- ein früheres Detail wieder aufgreifen
+- den Zuschauer zu einer Vorhersage einladen
+- einen Perspektivwechsel einleiten
+- die persönliche Relevanz erhöhen
+
+Streiche austauschbare Ankündigungen wie „Und jetzt wird es spannend“, „Doch dahinter steckt noch mehr“ oder „Schauen wir uns
+das genauer an“.
+
+Ein möglicher Übergang beim Vorlesen wäre „Beide hören zu. Wer lässt Lena Zeit, wenn sie stockt?“ Die Eltern vergleichen die
+beiden Schubladen und achten auf die Reaktion der Zuhörer.
+
+### 2.7 Sprache und Dialoge
+
+Schreibe warm, einfach, konkret und ohne Urteil. Die Sprache soll sich beim lauten Vorlesen natürlich anhören.
+
+Sprachliche Mittel zur Auswahl:
+
+- kurze und lange Sätze im Wechsel
+- innere Monologe
+- authentische Kinderformulierungen
+- konkrete beobachtbare Handlungen
+- kleine körperliche Details
+- sprachliche Wiederholungen mit Steigerung
+- unvollständige Sätze
+- bewusst gesetzte Pausen
+- überraschende Vergleiche
+- kurze, eigenständig verständliche Merksätze
+- österreichische Alltagssprache
+
+Zeige Emotionen möglichst durch Handlungen, Gedanken und Dialoge. So lässt sich Lenas Angst vor dem Vorlesen zeigen:
+
+> „Lena zählt die Kinder vor sich. Noch vier. Noch drei. Noch zwei. Sie hat längst aufgehört, dem Text zuzuhören.“
+
+Behandle psychologische Interpretationen als mögliche Erklärungen, wenn die Situation keine eindeutige Schlussfolgerung erlaubt.
+
+Vermeide unbelegte Diagnosen, pauschale Aussagen und Schuldzuweisungen.
+
+Bei schweren Themen ergänze einen angemessenen Hinweis auf Unterstützungsmöglichkeiten.
+
+### 2.8 Unterschiedlichkeit der Videos
+
+Die Spalte bestimmt die Szene, die Bezugsperson und den inhaltlichen Blickwinkel. Wenn das Kind allein im Bild ist, kann es
+selbst auf eine Schublade zeigen. Die Erzählerstimme kann die Frage für die Eltern übernehmen.
+
+Behalte innerhalb einer Angst Figur, Familie, Lehrerin, Orte und Erscheinungsbild konsistent.
+
+Jeder Winkel benötigt eine eigenständige menschliche Erkenntnis.
+
+Variiere die folgenden Elemente innerhalb einer Reihe:
+
+- den dramaturgischen Einstieg
+- die mentale Aufgabe des Zuschauers
+- die überraschende Erkenntnis
+- die Dialogstruktur
+- die verwendeten Engagement-Mechanismen
+- die Beispiele, den Bildaufbau und den Moment der Entdeckung im wiederkehrenden Knotenmodell
+- die Art der Auflösung
+- den CTA
+
+Prüfe, ob sich zwei Videos lediglich durch ausgetauschte Namen und Bezugspersonen unterscheiden. Falls ja, überarbeite die
+inhaltliche Erkenntnis.
+
+### 2.9 Schlussfrage und CTA
+
+Wähle den CTA passend zur Geschichte und zum bestehenden CTA-Katalog in STYLE.md. Lege pro Video eine primäre gewünschte
+Zuschauerhandlung fest.
+
+- **KOMMENTIEREN:** Stelle eine konkrete, leicht beantwortbare Frage. Bevorzuge eine Entscheidung oder einen Satz, den der
+  Zuschauer selbst sagen würde.
+- **TEILEN:** Schaffe einen Erkenntnismoment, bei dem der Zuschauer unmittelbar an eine andere Person denkt.
+- **FOLGEN:** Zeige den konkreten Erkenntnisgewinn, den weitere Videos dieser Reihe bieten.
+- **SPEICHERN, sofern im CTA-Katalog vorgesehen:** Gib eine wiederverwendbare Frage, Formulierung oder ein kleines Werkzeug mit.
+- **KURS, NACHRICHT UND ELTERN:** Halte die bestehenden Vorgaben aus STYLE.md ein.
+
+Schlussfrage und CTA sollen dieselbe Handlung unterstützen. Halte die vorgeschriebene Verteilung der CTAs innerhalb einer Angst
+ein. Verlange keine öffentliche Preisgabe sensibler Erfahrungen eines Kindes.
+
+### 2.10 Qualitätsprüfung vor der Sprachproduktion
+
+Prüfe jedes Skript vor der Übergabe an ElevenLabs.
+
+Prüfe zuerst die Hierarchologie im Skript und in den Bildanweisungen:
+
+- Steht „Schubladen“ im Sprechtext, wenn die verbundenen Knoten erscheinen? Sind im aufgebauten Modell der Oberbegriff,
+  mindestens zwei Schubladen und ihre Beispiele gemeinsam zu sehen?
+- Woran erkennen Eltern, was dem Kind schon gelingt?
+- Welcher Hinweis des Kindes führt zur markierten Stelle? Bleibt eine Vermutung als solche erkennbar?
+- Was entdecken die Eltern durch den Vergleich der Teile? Könnte man die Grafik streichen, ohne dass dieser Unterschied verloren
+  geht? Falls ja, lass eine Figur die Struktur beim Entdecken nutzen.
+- Passt der nächste Schritt gerade zu dieser Stelle? Wenn er ebenso gut für jeden anderen Teil passen würde, formuliere ihn genauer.
+- Welche Frage können Eltern am nächsten Tag selbst verwenden?
+
+Wenn ein Punkt offen bleibt, überarbeite zuerst die Szene. Prüfe dann das Engagement.
+
+Interne Fragen zum Engagement:
+
+1. Welche konkrete Frage stellt sich der Zuschauer nach den ersten acht Sekunden?
+2. Wo erkennt er sich selbst wieder?
+3. An welcher Stelle muss er selbst mitdenken?
+4. Welche Erwartung wird aufgebaut und verändert?
+5. Welche Erkenntnis kann er selbst entdecken?
+6. Was lernt er nach der ersten Kerneinsicht noch?
+7. Welcher Satz bleibt wahrscheinlich im Gedächtnis?
+8. Wird jede eröffnete Informationslücke geschlossen?
+9. Warum sollte jemand dieses Video weiterempfehlen?
+10. Was unterscheidet dieses Video von den anderen Videos derselben Angst?
+
+Überarbeite schwache Stellen vor der Sprachproduktion.
+
+Wenn ein Satz weder die Geschichte voranbringt, noch Verständnis, Emotion, Orientierung oder mentale Beteiligung erzeugt, prüfe,
+ob er gestrichen werden kann.
+
+Halte die bestehende Videolänge von 45–100 Sekunden und alle technischen Produktionsvorgaben ein.
+
+### 2.11 Technisches (wie bisher)
+
+- Jeder Winkel ist ein eigenes Video, einzeln geschrieben, vertont und gerendert. Erst alle Skripte des Pakets schreiben, dann
+  weiter. Ordner je Video: `episodes/JJJJ-MM-TT-morgen-<slug>` oder `…-abend-<slug>` (Uhrzeit des Laufs), `<slug>` aus dem Titel.
+- Zahlen im Sprechtext als Wort schreiben (die Stimme liest sie so, und die Bild-Anker finden sie).
+- `script.md` je Video wie bisher (Kopf mit Datum/Lauf, Reihe „<Angst>“, „Video <nr> von <gesamt>: <Winkel>“, Zitat aus der
+  Tabelle, Figur, Einsicht in Knoten, Rehooks mit Nummern, dazu die Engagement-Nummern E01–E10 und die Regienotizen; dann
+  Erste 3 Sekunden, Hook-Tabelle, Skript mit Bildideen). Der CTA-Typ steht im Skript.
+- Winkel-Übersicht (welche Szene und Bezugsperson zu welcher Spalte gehört):
 
   | Winkel | Szene und Bezugsperson |
   | --- | --- |
@@ -91,26 +381,6 @@ damit jedes Video eine eigene Einsicht und eigene Rehooks bekommt. Ordner je Vid
   | Versagensangst vor Eltern | Die Angst, Mama oder Papa zu enttäuschen. Szene zu Hause. |
 
   Neue Spalten in der Tabelle sinngemäß behandeln: die Bezugsperson aus dem Spaltennamen nehmen.
-- **Hierarchologisch zerlegen:** oben die große Angst oder das große Wort („Schule“, „Mathe“, „Ich bin schlecht“), darunter
-  die Schubladen bzw. Knoten mit den konkreten Teilen, ganz unten Erlebnisse, Dinge und Personen, die das Kind schon
-  kennt oder kann (goldene Fäden). Die Angst wohnt meist nur in einer Schublade; die wird gefunden und bekommt einen kleinen,
-  konkreten Schritt. Jedes Video der Reihe hat eine eigene Einsicht, die zum Winkel passt (nicht siebenmal dieselbe).
-- **Immer wieder re-hooken:** zwischen allen Blöcken ein Rehook aus Martins Katalog (Nummer ins Skript schreiben), im Lauf und
-  in der Reihe abwechseln; in den ersten zwei Sekunden eine offene Schleife, die später aufgelöst wird.
-- **Aufbau nach dem Script-Guide (STYLE.md):** Hook (Kinderzitat) → Lock-In mit Alters-Rehook → Block 1 → Rehook 1 → Block 2 →
-  Rehook 2 → Block 3 → Closing-Frage → CTA aus dem Katalog. Hauptteil etwa 140–200 Wörter, Zahlen als Wort.
-- **CTA passend wählen** (Katalog und Regeln in STYLE.md): z. B. Wiedererkennen → folgen, die Reihe geht weiter → teaser
-  auf einen Winkel, der noch kommt, Video zum Weiterschicken → teilen, leicht beantwortbare Frage → kommentieren, Methode
-  deutlich gezeigt → kurs-bio (Minikurs, Link in Bio, kein Preis), Eltern-Winkel → eltern. Im Skript den Typ notieren.
-- **Ton:** warm, einfach, urteilt nie über Kind, Eltern, Lehrerin oder Mitschüler. Ehrlich bleiben, nichts versprechen. Bei
-  schweren Themen (Mobbing, Krankheit, Trennung, Gewalt) einen Satz, dass man sich Hilfe holen darf (Lehrerin,
-  Schulpsychologie, Beratungsstelle).
-
-`script.md` je Video wie bisher (Kopf mit Datum/Lauf, Reihe „<Angst>“, „Video <nr> von <gesamt>: <Winkel>“, Zitat aus der
-Tabelle, Figur, Einsicht in Knoten, Rehooks mit Nummern; dann Erste 3 Sekunden, Hook-Tabelle, Skript mit Bildideen).
-Vor dem Weitermachen gegenlesen: startet es mit dem Zitat? Hook höchstens sechs Wörter und konkret? Text-Karte nennt, was auf
-dem Spiel steht? Alter früh? Wendung spätestens im dritten Satz? Kerneinsicht nach höchstens etwa 55 Wörtern? Bezugsperson des
-Winkels sichtbar? Knoten klar? Rehooks zwischen allen Blöcken?
 
 ## 3. Storyboard bauen (je Video)
 
