@@ -1,0 +1,857 @@
+{
+ "slug": "hat-dich-deine-mama-schon-angerufen",
+ "title": "„Hat dich deine Mama schon angerufen?“",
+ "cta": "nachricht",
+ "hero": "jonas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Hat dich deine Mama schon angerufen?“",
+   "card": [
+    "Pause.",
+    "*Alle drehen sich um.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Jonas ist zwölf und daheim der Lustigste in der Familie. Aber als Max das in der Pause fragt, wird er rot und sagt: nichts. Die halbe Klasse lacht.",
+  "block1": "Die Frage dauert zwei Sekunden. Weh tut die Stille danach. Nicht der Anruf macht Jonas Angst, sondern der Moment, in dem ihm kein Satz einfällt.",
+  "rehook1": "Merk dir das mit dem Lustigsten. Das wird gleich wichtig.",
+  "block2": "Was kann man auf so eine Frage sagen? Schau dir die drei Schubladen an: rot werden, zurückmotzen, locker antworten. In rot werden liegt die Pause von heute. In zurückmotzen liegt „Und deine?“. Daraus wird schnell ein Streit. Jonas zeigt auf locker antworten: „Da fällt mir nie was ein.“ Beim Abendessen sagt Papa: „Stell dir vor, Emma fragt dich das.“ Emma, sieben, macht Max nach: „Hat dich deine Mama schon angerufen?“ Und Jonas grinst: „Nein. Die schreibt lieber.“",
+  "rehook2": "Und jetzt vergleich das mit der nächsten Pause.",
+  "block3": "Max grinst wieder: „Schon angerufen?“ Jonas schluckt. Dann sagt er: „Nein. Die schreibt lieber.“ Max lacht, Sophie auch. Diesmal mit ihm. Die Schublade war nie leer. Der Satz lag nur daheim.",
+  "closing": "Bei welcher Frage fällt deinem Kind gerade kein Satz ein?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Anruf“ als Nachricht."
+ },
+ "question": [
+  "Bei welcher Frage fällt deinem Kind",
+  "gerade kein Satz ein?"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Anruf“",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "baum0",
+     "type": "prop",
+     "kind": "tree",
+     "x": 1010,
+     "w": 200,
+     "h": 420,
+     "z": 0.5,
+     "in": "always",
+     "out": "Was kann man"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#2F7F86",
+     "pants": "#4F6A8F",
+     "id": "jonas0",
+     "x": 300,
+     "look": "right",
+     "keep": true,
+     "out": "end",
+     "mood": "worried",
+     "moods": [
+      {
+       "at": "Jonas ist zwölf",
+       "mood": "neutral"
+      },
+      {
+       "at": "wird er rot",
+       "mood": "scared"
+      },
+      {
+       "at": "Die halbe Klasse",
+       "mood": "sad"
+      },
+      {
+       "at": "Merk dir das",
+       "mood": "neutral"
+      },
+      {
+       "at": "Jonas zeigt auf",
+       "mood": "worried"
+      },
+      {
+       "at": "Stell dir vor",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und Jonas grinst",
+       "mood": "grin"
+      },
+      {
+       "at": "Max grinst wieder",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dann sagt er",
+       "mood": "grin"
+      },
+      {
+       "at": "Max lacht",
+       "mood": "laugh"
+      },
+      {
+       "at": "Die Schublade war",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Jonas zeigt auf",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Jonas schluckt",
+       "kind": "think",
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Da fällt mir",
+       "end:nie was ein"
+      ],
+      [
+       "Und Jonas grinst",
+       "end:schreibt lieber"
+      ],
+      [
+       "Dann sagt er",
+       "end:schreibt lieber"
+      ]
+     ],
+     "hop": "Diesmal mit ihm"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#E8893D",
+     "pants": "#3F4E6E",
+     "id": "max0",
+     "look": "left",
+     "x": 650,
+     "mood": "grin",
+     "in": "always",
+     "out": "Was kann man",
+     "moods": [
+      {
+       "at": "Die halbe Klasse",
+       "mood": "laugh"
+      },
+      {
+       "at": "Die Frage dauert",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Aber als Max",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#8FD1B5",
+     "pants": "#5B5F7A",
+     "id": "sophie0",
+     "look": "left",
+     "x": 840,
+     "mood": "smile",
+     "in": "always",
+     "out": "Was kann man",
+     "moods": [
+      {
+       "at": "Die halbe Klasse",
+       "mood": "laugh"
+      },
+      {
+       "at": "Die Frage dauert",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Hat dich deine *Mama* schon angerufen?",
+     "x": 480,
+     "y": 975,
+     "maxW": 290,
+     "size": 34,
+     "in": "always",
+     "out": "wird er rot"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1050,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Merk dir das"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Jonas, zwölf: *daheim der Lustigste*",
+     "x": 560,
+     "y": 520,
+     "color": "plum",
+     "in": "Jonas ist zwölf",
+     "out": "Aber als Max"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Er sagt: *nichts.*",
+     "x": 560,
+     "y": 520,
+     "color": "rose",
+     "in": "sagt nichts",
+     "out": "Die halbe Klasse"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Die halbe Klasse *lacht*.",
+     "x": 560,
+     "y": 520,
+     "color": "plum",
+     "in": "Die halbe Klasse",
+     "out": "Die Frage dauert"
+    }
+   ]
+  },
+  {
+   "at": "Die Frage dauert",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_frage",
+     "type": "node",
+     "x": 290,
+     "y": 660,
+     "w": 360,
+     "h": 120,
+     "label": "die Frage",
+     "size": 42,
+     "color": "idea",
+     "in": "Die Frage dauert",
+     "out": "Merk dir das",
+     "sub": "zwei Sekunden"
+    },
+    {
+     "id": "n_still",
+     "type": "node",
+     "x": 780,
+     "y": 660,
+     "w": 380,
+     "h": 120,
+     "label": "die Stille danach",
+     "size": 40,
+     "color": "kids",
+     "in": "Weh tut die",
+     "out": "Merk dir das",
+     "states": [
+      {
+       "at": "Weh tut die",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "l0",
+     "type": "link",
+     "from": "n_frage",
+     "to": "n_still",
+     "style": "red",
+     "in": "Weh tut die",
+     "keep": true,
+     "out": "Merk dir das"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "der Moment *ohne Satz*",
+     "x": 560,
+     "y": 880,
+     "color": "rose",
+     "in": "sondern der Moment",
+     "out": "Merk dir das"
+    }
+   ]
+  },
+  {
+   "at": "Merk dir das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Merk dir: *der Lustigste*",
+     "x": 560,
+     "y": 880,
+     "color": "plum",
+     "in": "Merk dir das",
+     "out": "Was kann man"
+    }
+   ]
+  },
+  {
+   "at": "Was kann man",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Was kann man",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "„Schon angerufen?“",
+        "color": "kids",
+        "size": 40,
+        "in": "Was kann man"
+       }
+      ],
+      [
+       {
+        "id": "rot",
+        "label": "rot werden",
+        "color": "kids",
+        "size": 36,
+        "in": "rot werden"
+       },
+       {
+        "id": "motz",
+        "label": "zurückmotzen",
+        "color": "idea",
+        "size": 34,
+        "in": "zurückmotzen"
+       },
+       {
+        "id": "locker",
+        "label": "locker antworten",
+        "color": "fresh",
+        "size": 32,
+        "in": "locker antworten",
+        "states": [
+         {
+          "at": "Jonas zeigt auf",
+          "state": "glow"
+         },
+         {
+          "at": "Und Jonas grinst",
+          "state": "gold"
+         },
+         {
+          "at": "Die Schublade war",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "rot",
+       "style": "gold",
+       "in": "rot werden"
+      },
+      {
+       "from": "top",
+       "to": "motz",
+       "style": "gold",
+       "in": "zurückmotzen"
+      },
+      {
+       "from": "top",
+       "to": "locker",
+       "style": "gold",
+       "in": "locker antworten"
+      }
+     ]
+    },
+    {
+     "id": "n_pause",
+     "type": "node",
+     "x": 244,
+     "y": 800,
+     "w": 250,
+     "h": 92,
+     "label": "Pause heute",
+     "size": 30,
+     "color": "kids",
+     "in": "In rot werden",
+     "out": "end",
+     "keep": true,
+     "sub": "rot, still"
+    },
+    {
+     "id": "n_deine",
+     "type": "node",
+     "x": 540,
+     "y": 800,
+     "w": 250,
+     "h": 92,
+     "label": "„Und deine?“",
+     "size": 30,
+     "color": "idea",
+     "in": "In zurückmotzen",
+     "out": "end",
+     "keep": true,
+     "sub": "wird Streit"
+    },
+    {
+     "id": "n_satz",
+     "type": "node",
+     "x": 836,
+     "y": 800,
+     "w": 260,
+     "h": 92,
+     "label": "Die schreibt lieber.",
+     "size": 28,
+     "color": "fresh",
+     "in": "Jonas zeigt auf",
+     "out": "end",
+     "keep": true,
+     "sub": "daheim",
+     "emptyLabel": "?",
+     "states": [
+      {
+       "at": "Jonas zeigt auf",
+       "state": "empty"
+      },
+      {
+       "at": "Und Jonas grinst",
+       "state": "gold"
+      },
+      {
+       "at": "Die Schublade war",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "link",
+     "from": "rot",
+     "to": "n_pause",
+     "style": "gold",
+     "in": "In rot werden",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l2",
+     "type": "link",
+     "from": "motz",
+     "to": "n_deine",
+     "style": "gold",
+     "in": "In zurückmotzen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l3",
+     "type": "link",
+     "from": "locker",
+     "to": "n_satz",
+     "style": "dashed",
+     "in": "Jonas zeigt auf",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Was kann man *drauf sagen*?",
+     "x": 560,
+     "y": 980,
+     "color": "plum",
+     "in": "Was kann man",
+     "out": "In rot werden"
+    },
+    {
+     "id": "b2",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Da fällt mir *nie* was ein.",
+     "x": 420,
+     "y": 1050,
+     "maxW": 260,
+     "size": 34,
+     "in": "Da fällt mir",
+     "out": "Beim Abendessen"
+    }
+   ]
+  },
+  {
+   "at": "Beim Abendessen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Beim Abendessen",
+     "enter": "fade",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#3F5A8A",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "look": "left",
+     "x": 880,
+     "mood": "smile",
+     "in": "Beim Abendessen",
+     "out": "Und jetzt vergleich",
+     "moods": [
+      {
+       "at": "Und Jonas grinst",
+       "mood": "laugh"
+      }
+     ],
+     "talk": [
+      [
+       "Stell dir vor",
+       "end:fragt dich das"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F2B7C6",
+     "pants": "#6A6F8F",
+     "id": "emma0",
+     "look": "left",
+     "x": 660,
+     "mood": "grin",
+     "in": "Beim Abendessen",
+     "out": "Und jetzt vergleich",
+     "moods": [
+      {
+       "at": "Und Jonas grinst",
+       "mood": "laugh"
+      }
+     ],
+     "talk": [
+      [
+       "macht Max nach",
+       "end:schon angerufen"
+      ]
+     ],
+     "hop": "Und Jonas grinst"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 640,
+     "w": 560,
+     "h": 140,
+     "z": 3.5,
+     "in": "Beim Abendessen",
+     "enter": "fade",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "teller",
+     "type": "prop",
+     "kind": "plate",
+     "x": 560,
+     "y": 1338,
+     "w": 120,
+     "food": true,
+     "z": 3.6,
+     "in": "Beim Abendessen",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "b3",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Stell dir vor, *Emma* fragt dich das.",
+     "x": 720,
+     "y": 960,
+     "maxW": 280,
+     "size": 32,
+     "in": "Stell dir vor",
+     "out": "macht Max nach"
+    },
+    {
+     "id": "b4",
+     "type": "bubble",
+     "from": "emma0",
+     "text": "Hat dich deine *Mama* schon angerufen?",
+     "x": 680,
+     "y": 1020,
+     "maxW": 280,
+     "size": 30,
+     "in": "macht Max nach",
+     "out": "Und Jonas grinst"
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Nein. Die schreibt *lieber*.",
+     "x": 420,
+     "y": 1050,
+     "maxW": 260,
+     "size": 34,
+     "in": "Und Jonas grinst",
+     "out": "Und jetzt vergleich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "die *nächste* Pause",
+     "x": 560,
+     "y": 1000,
+     "color": "plum",
+     "in": "Und jetzt vergleich",
+     "out": "Max grinst wieder"
+    }
+   ]
+  },
+  {
+   "at": "Max grinst wieder",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "baum1",
+     "type": "prop",
+     "kind": "tree",
+     "x": 1010,
+     "w": 200,
+     "h": 420,
+     "z": 0.5,
+     "in": "Max grinst wieder",
+     "enter": "fade",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#E8893D",
+     "pants": "#3F4E6E",
+     "id": "max1",
+     "look": "left",
+     "x": 720,
+     "mood": "grin",
+     "in": "Max grinst wieder",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Max lacht",
+       "mood": "laugh"
+      },
+      {
+       "at": "Die Schublade war",
+       "mood": "smile"
+      }
+     ],
+     "talk": [
+      [
+       "Max grinst wieder",
+       "end:Schon angerufen"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#8FD1B5",
+     "pants": "#5B5F7A",
+     "id": "sophie1",
+     "look": "left",
+     "x": 900,
+     "mood": "smile",
+     "in": "Max grinst wieder",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Sophie auch",
+       "mood": "laugh"
+      },
+      {
+       "at": "Die Schublade war",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "max1",
+     "text": "Schon *angerufen*?",
+     "x": 660,
+     "y": 990,
+     "maxW": 240,
+     "size": 36,
+     "in": "Max grinst wieder",
+     "out": "Jonas schluckt"
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Nein. Die schreibt *lieber*.",
+     "x": 420,
+     "y": 1050,
+     "maxW": 260,
+     "size": 34,
+     "in": "Dann sagt er",
+     "out": "Diesmal mit ihm"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Diesmal *mit ihm*.",
+     "x": 560,
+     "y": 1000,
+     "color": "rose",
+     "in": "Diesmal mit ihm",
+     "out": "Die Schublade war"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Der Satz lag nur *daheim*.",
+     "x": 560,
+     "y": 1000,
+     "color": "rose",
+     "in": "Der Satz lag",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "wird er rot",
+   "x": 300,
+   "y": 1150
+  },
+  {
+   "at": "Weh tut die",
+   "x": 780,
+   "y": 660
+  },
+  {
+   "at": "Merk dir das",
+   "x": 560,
+   "y": 880
+  },
+  {
+   "at": "drei Schubladen an",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Jonas zeigt auf",
+   "x": 836,
+   "y": 800
+  },
+  {
+   "at": "Die schreibt lieber",
+   "x": 836,
+   "y": 800
+  },
+  {
+   "at": "Max lacht",
+   "x": 720,
+   "y": 1120
+  },
+  {
+   "at": "Der Satz lag",
+   "x": 836,
+   "y": 800
+  }
+ ]
+}

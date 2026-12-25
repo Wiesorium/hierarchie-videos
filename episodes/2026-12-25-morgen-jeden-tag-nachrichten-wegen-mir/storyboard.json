@@ -1,0 +1,968 @@
+{
+ "slug": "jeden-tag-nachrichten-wegen-mir",
+ "title": "Jetzt gibt’s jeden Tag Nachrichten wegen mir.",
+ "cta": "kurs-bio",
+ "hero": "jonas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Jeden Tag Nachrichten wegen mir.“",
+   "card": [
+    "Papas Handy piepst.",
+    "*Schon wieder.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Jonas ist zwölf und kennt den Ton schon: Papas Handy. „Jetzt gibt’s jeden Tag Nachrichten wegen mir“, sagt er. Papa scrollt nach unten. Es sind drei. In drei Wochen.",
+  "block1": "Aus drei Nachrichten hat Jonas ein Etikett für die Zukunft gemacht: ab jetzt jeden Tag, wegen mir. So ein Etikett schaut nur nach vorn. Was darunter liegt, liest keiner mehr.",
+  "rehook1": "Genau diesen Blick nach unten überspringen fast alle.",
+  "block2": "Papa fragt: „An welchem Tag kam welche?“ Oben hängt das Etikett. Darunter fünf Schubladen, Montag bis Freitag. Heft vergessen. Turnsackerl vergessen. Hausübung fehlt. Schau dir die Schubladen an. Fällt dir was auf? Jonas sieht es selbst: „Die sind ja alle am Dienstag.“ Und am Montagabend ist Fußballtraining. Danach packt er um neun die Schultasche, todmüde.",
+  "rehook2": "Die Lösung dauert zwei Minuten. Und sie steht schon an der Tür.",
+  "block3": "Dort steht die Fußballtasche, gepackt seit Sonntag. Die hat Jonas noch nie vergessen. Also packt er die Schultasche für Dienstag jetzt vor dem Training und stellt sie daneben. Am nächsten Dienstag piepst nichts. Am Freitag schon, Lineal vergessen. Aber das Etikett stimmt nicht mehr. Nicht jeden Tag. Nicht wegen mir. Wegen Montagabend.",
+  "closing": "Steht bei deinem Kind gerade ein „jeden Tag“ ganz oben?",
+  "cta": "Wie du mit deinem Kind so ein „jeden Tag“ nach Tagen sortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Steht bei deinem Kind gerade",
+  "ein „jeden Tag“ ganz oben?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 990,
+     "w": 170,
+     "h": 380,
+     "color": "#C9B08F",
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "fussball",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 900,
+     "w": 120,
+     "h": 140,
+     "color": "#7FB77E",
+     "z": 3.6,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ball",
+     "type": "prop",
+     "kind": "ball",
+     "x": 975,
+     "w": 60,
+     "color": "#F4F1EA",
+     "z": 3.7,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#3F5A8A",
+     "pants": "#4F5560",
+     "id": "papa0",
+     "look": "left",
+     "x": 690,
+     "mood": "neutral",
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Papa scrollt",
+       "mood": "open"
+      },
+      {
+       "at": "Papa fragt",
+       "mood": "smile"
+      },
+      {
+       "at": "Die sind ja",
+       "mood": "wow"
+      },
+      {
+       "at": "Dort steht die",
+       "mood": "smile"
+      },
+      {
+       "at": "Wegen Montagabend",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Papa scrollt",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Dort steht die",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "An welchem Tag",
+       "end:kam welche"
+      ]
+     ]
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 600,
+     "w": 400,
+     "h": 130,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "handy",
+     "type": "prop",
+     "kind": "phone",
+     "x": 560,
+     "y": 1300,
+     "w": 60,
+     "h": 100,
+     "screen": "#CFE7F5",
+     "z": 3.7,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "i_ex",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 600,
+     "y": 1215,
+     "size": 44,
+     "z": 3.8,
+     "in": "always",
+     "out": "Aus drei Nachrichten"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#2F7F86",
+     "pants": "#4F6A8F",
+     "id": "jonas0",
+     "x": 300,
+     "look": "right",
+     "keep": true,
+     "out": "end",
+     "mood": "worried",
+     "moods": [
+      {
+       "at": "Jonas ist zwölf",
+       "mood": "sad"
+      },
+      {
+       "at": "Es sind",
+       "mood": "open"
+      },
+      {
+       "at": "Nachrichten hat Jonas",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa fragt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Fällt dir was",
+       "mood": "open"
+      },
+      {
+       "at": "Die sind ja",
+       "mood": "wow"
+      },
+      {
+       "at": "todmüde",
+       "mood": "worried"
+      },
+      {
+       "at": "Also packt er",
+       "mood": "smile"
+      },
+      {
+       "at": "Dienstag piepst nichts",
+       "mood": "happy"
+      },
+      {
+       "at": "Lineal vergessen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Wegen Montagabend",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Die sind ja",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Jetzt gibts jeden",
+       "end:wegen mir"
+      ],
+      [
+       "Die sind ja",
+       "end:am Dienstag"
+      ]
+     ],
+     "hop": "Dienstag piepst nichts"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "jonas0",
+     "text": "*Jeden Tag* Nachrichten wegen mir.",
+     "x": 420,
+     "y": 990,
+     "maxW": 280,
+     "size": 34,
+     "in": "always",
+     "out": "Jonas ist zwölf"
+    },
+    {
+     "id": "b2",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Jetzt gibt’s *jeden* Tag Nachrichten wegen mir.",
+     "x": 420,
+     "y": 1000,
+     "maxW": 290,
+     "size": 32,
+     "in": "Tag Nachrichten wegen",
+     "out": "Papa scrollt"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1050,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Genau diesen Blick"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Jonas, zwölf",
+     "x": 560,
+     "y": 520,
+     "color": "plum",
+     "in": "Jonas ist zwölf",
+     "out": "Tag Nachrichten wegen"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Es sind *drei*.",
+     "x": 560,
+     "y": 520,
+     "color": "rose",
+     "in": "Es sind",
+     "out": "Wochen"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "*drei* in drei Wochen",
+     "x": 560,
+     "y": 520,
+     "color": "rose",
+     "in": "Wochen",
+     "out": "Nachrichten hat Jonas"
+    }
+   ]
+  },
+  {
+   "at": "Nachrichten hat Jonas",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_etik",
+     "type": "node",
+     "x": 540,
+     "y": 660,
+     "w": 560,
+     "h": 130,
+     "label": "jeden Tag – wegen mir",
+     "size": 42,
+     "color": "kids",
+     "in": "ein Etikett für",
+     "out": "Papa fragt",
+     "sub": "ab jetzt",
+     "states": [
+      {
+       "at": "ein Etikett für",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "s_zuk",
+     "type": "stamp",
+     "text": "Zukunft",
+     "x": 800,
+     "y": 820,
+     "rot": -0.09,
+     "size": 52,
+     "in": "die Zukunft gemacht",
+     "out": "Genau diesen Blick"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "schaut nur *nach vorn*",
+     "x": 560,
+     "y": 900,
+     "color": "rose",
+     "in": "schaut nur nach",
+     "out": "Genau diesen Blick"
+    }
+   ]
+  },
+  {
+   "at": "Genau diesen Blick",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "pfeil",
+     "type": "arrow",
+     "from": {
+      "x": 540,
+      "y": 735
+     },
+     "to": {
+      "x": 540,
+      "y": 860
+     },
+     "style": "arrow",
+     "in": "nach unten",
+     "out": "Papa fragt"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "der Blick *nach unten*",
+     "x": 560,
+     "y": 930,
+     "color": "plum",
+     "in": "Genau diesen Blick",
+     "out": "Papa fragt"
+    }
+   ]
+  },
+  {
+   "at": "Papa fragt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "b3",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "An welchem *Tag* kam welche?",
+     "x": 700,
+     "y": 960,
+     "maxW": 270,
+     "size": 32,
+     "in": "An welchem Tag",
+     "out": "Oben hängt das"
+    },
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 513,
+     "w": 540,
+     "h": 86,
+     "label": "jeden Tag – wegen mir",
+     "size": 36,
+     "color": "kids",
+     "in": "Oben hängt das",
+     "out": "Wegen Montagabend",
+     "keep": true,
+     "states": [
+      {
+       "at": "Oben hängt das",
+       "state": "heavy"
+      },
+      {
+       "at": "stimmt nicht mehr",
+       "state": "cross"
+      }
+     ]
+    },
+    {
+     "id": "n_top2",
+     "type": "node",
+     "x": 540,
+     "y": 513,
+     "w": 540,
+     "h": 86,
+     "label": "wegen Montagabend",
+     "size": 38,
+     "color": "fresh",
+     "in": "Wegen Montagabend",
+     "out": "end",
+     "keep": true,
+     "z": 2.5,
+     "states": [
+      {
+       "at": "Wegen Montagabend",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "tage",
+     "type": "tree",
+     "x": 540,
+     "y": 600,
+     "w": 960,
+     "nodeW": 172,
+     "nodeH": 80,
+     "rowGap": 130,
+     "in": "Darunter",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "mo",
+        "label": "Mo",
+        "color": "idea",
+        "size": 40,
+        "in": "Darunter"
+       },
+       {
+        "id": "di",
+        "label": "Di",
+        "color": "idea",
+        "size": 40,
+        "in": "Darunter+0.15",
+        "states": [
+         {
+          "at": "Fällt dir was",
+          "state": "glow"
+         },
+         {
+          "at": "Die sind ja",
+          "state": "red"
+         },
+         {
+          "at": "Dienstag piepst nichts",
+          "state": "gold+check"
+         }
+        ]
+       },
+       {
+        "id": "mi",
+        "label": "Mi",
+        "color": "idea",
+        "size": 40,
+        "in": "Darunter+0.3"
+       },
+       {
+        "id": "do",
+        "label": "Do",
+        "color": "idea",
+        "size": 40,
+        "in": "Darunter+0.45"
+       },
+       {
+        "id": "fr",
+        "label": "Fr",
+        "color": "idea",
+        "size": 40,
+        "in": "Darunter+0.6"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "lt1",
+     "type": "link",
+     "from": "n_top",
+     "to": "mo",
+     "style": "gold",
+     "in": "Darunter",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lt2",
+     "type": "link",
+     "from": "n_top",
+     "to": "di",
+     "style": "gold",
+     "in": "Darunter+0.15",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lt3",
+     "type": "link",
+     "from": "n_top",
+     "to": "mi",
+     "style": "gold",
+     "in": "Darunter+0.3",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lt4",
+     "type": "link",
+     "from": "n_top",
+     "to": "do",
+     "style": "gold",
+     "in": "Darunter+0.45",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lt5",
+     "type": "link",
+     "from": "n_top",
+     "to": "fr",
+     "style": "gold",
+     "in": "Darunter+0.6",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "e1",
+     "type": "node",
+     "x": 343,
+     "y": 760,
+     "w": 190,
+     "h": 70,
+     "label": "Heft",
+     "size": 28,
+     "color": "kids",
+     "in": "Heft vergessen",
+     "out": "end",
+     "keep": true,
+     "sub": "vergessen"
+    },
+    {
+     "id": "e2",
+     "type": "node",
+     "x": 343,
+     "y": 845,
+     "w": 190,
+     "h": 70,
+     "label": "Turnsackerl",
+     "size": 26,
+     "color": "kids",
+     "in": "Turnsackerl vergessen",
+     "out": "end",
+     "keep": true,
+     "sub": "vergessen"
+    },
+    {
+     "id": "e3",
+     "type": "node",
+     "x": 343,
+     "y": 930,
+     "w": 190,
+     "h": 70,
+     "label": "Hausübung",
+     "size": 26,
+     "color": "kids",
+     "in": "Hausübung fehlt",
+     "out": "end",
+     "keep": true,
+     "sub": "fehlt"
+    },
+    {
+     "id": "le1",
+     "type": "link",
+     "from": "di",
+     "to": "e1",
+     "style": "gold",
+     "in": "Heft vergessen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "le2",
+     "type": "link",
+     "from": "e1",
+     "to": "e2",
+     "style": "line",
+     "in": "Turnsackerl vergessen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "le3",
+     "type": "link",
+     "from": "e2",
+     "to": "e3",
+     "style": "line",
+     "in": "Hausübung fehlt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "e_mo",
+     "type": "node",
+     "x": 146,
+     "y": 760,
+     "w": 172,
+     "h": 70,
+     "label": "Training",
+     "size": 26,
+     "color": "fresh",
+     "in": "Schau dir die",
+     "out": "end",
+     "keep": true,
+     "sub": "packen um neun",
+     "emptyLabel": "nichts",
+     "states": [
+      {
+       "at": "Schau dir die",
+       "state": "empty"
+      },
+      {
+       "at": "Fußballtraining",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "e_mi",
+     "type": "node",
+     "x": 540,
+     "y": 760,
+     "w": 172,
+     "h": 70,
+     "label": "nichts",
+     "size": 30,
+     "color": "paper",
+     "in": "Schau dir die",
+     "out": "end",
+     "keep": true,
+     "emptyLabel": "nichts",
+     "states": [
+      {
+       "at": "Schau dir die",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "e_do",
+     "type": "node",
+     "x": 737,
+     "y": 760,
+     "w": 172,
+     "h": 70,
+     "label": "nichts",
+     "size": 30,
+     "color": "paper",
+     "in": "Schau dir die",
+     "out": "end",
+     "keep": true,
+     "emptyLabel": "nichts",
+     "states": [
+      {
+       "at": "Schau dir die",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "e_fr",
+     "type": "node",
+     "x": 934,
+     "y": 760,
+     "w": 172,
+     "h": 70,
+     "label": "Lineal",
+     "size": 26,
+     "color": "kids",
+     "in": "Schau dir die",
+     "out": "end",
+     "keep": true,
+     "sub": "vergessen",
+     "emptyLabel": "nichts",
+     "states": [
+      {
+       "at": "Schau dir die",
+       "state": "empty"
+      },
+      {
+       "at": "Lineal vergessen",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "lmo",
+     "type": "link",
+     "from": "mo",
+     "to": "e_mo",
+     "style": "gold",
+     "in": "Fußballtraining",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lred",
+     "type": "link",
+     "from": "e_mo",
+     "to": "e1",
+     "style": "red",
+     "in": "Danach packt er",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lfr",
+     "type": "link",
+     "from": "fr",
+     "to": "e_fr",
+     "style": "gold",
+     "in": "Lineal vergessen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Fällt dir *was auf*?",
+     "x": 690,
+     "y": 960,
+     "color": "rose",
+     "in": "Fällt dir was",
+     "out": "Die sind ja"
+    },
+    {
+     "id": "b4",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Die sind ja alle am *Dienstag*!",
+     "x": 420,
+     "y": 1060,
+     "maxW": 270,
+     "size": 34,
+     "in": "Die sind ja",
+     "out": "Und am Montagabend"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Montagabend: *Training*",
+     "x": 690,
+     "y": 960,
+     "color": "plum",
+     "in": "Und am Montagabend",
+     "out": "Die Lösung dauert"
+    }
+   ]
+  },
+  {
+   "at": "Die Lösung dauert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "steht schon *an der Tür*",
+     "x": 690,
+     "y": 960,
+     "color": "rose",
+     "in": "an der Tür",
+     "out": "Dort steht die"
+    }
+   ]
+  },
+  {
+   "at": "Dort steht die",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Fußballtasche: *noch nie vergessen*",
+     "x": 690,
+     "y": 960,
+     "color": "plum",
+     "in": "noch nie vergessen",
+     "out": "Also packt er"
+    },
+    {
+     "id": "schul",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 420,
+     "w": 120,
+     "h": 150,
+     "color": "#5B7FB5",
+     "z": 3.6,
+     "enter": "hop",
+     "in": "Also packt er",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "stellt sie daneben",
+       "x": 790,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Dienstag: *kein Piepsen*",
+     "x": 690,
+     "y": 960,
+     "color": "plum",
+     "in": "Dienstag piepst nichts",
+     "out": "Am Freitag schon"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Freitag: *Lineal* vergessen",
+     "x": 690,
+     "y": 960,
+     "color": "plum",
+     "in": "Am Freitag schon",
+     "out": "Aber das Etikett"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Nicht jeden Tag. *Nicht wegen mir.*",
+     "x": 690,
+     "y": 960,
+     "color": "plum",
+     "in": "Nicht jeden Tag",
+     "out": "Wegen Montagabend"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "Wegen *Montagabend*.",
+     "x": 690,
+     "y": 960,
+     "color": "rose",
+     "in": "Wegen Montagabend",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Es sind",
+   "x": 560,
+   "y": 1250
+  },
+  {
+   "at": "ein Etikett für",
+   "x": 540,
+   "y": 660
+  },
+  {
+   "at": "Darunter",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Hausübung fehlt",
+   "x": 343,
+   "y": 930
+  },
+  {
+   "at": "Die sind ja",
+   "x": 343,
+   "y": 640
+  },
+  {
+   "at": "an der Tür",
+   "x": 900,
+   "y": 1380
+  },
+  {
+   "at": "Dienstag piepst nichts",
+   "x": 343,
+   "y": 640
+  },
+  {
+   "at": "Wegen Montagabend",
+   "x": 540,
+   "y": 513
+  }
+ ]
+}

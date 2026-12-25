@@ -1,0 +1,742 @@
+{
+ "slug": "mama-weiss-es-schon-bevor-ich-reinkomm",
+ "title": "Mama weiß es schon, bevor ich zur Tür reinkomm.",
+ "cta": "eltern",
+ "hero": "jonas0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Bevor ich zur Tür reinkomm.“",
+   "card": [
+    "Tür noch zu.",
+    "*Mama weiß es längst.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Jonas ist zwölf. „Mama weiß es schon“, denkt er. Drinnen hört er sie lachen. Trotzdem sperrt er nicht auf.",
+  "block1": "In Jonas’ Kopf ist es noch zehn Uhr: Mama liest die Nachricht und ist enttäuscht. Aber hinter der Tür ist es schon vier.",
+  "rehook1": "Ich zeig dir, was dazwischen in Mamas Kopf passiert ist.",
+  "block2": "Mama macht auf: „Was glaubst du, was ich gedacht hab?“ „Dass du enttäuscht bist.“ Mama nickt. „Um zehn war ich sauer. Schon wieder das Heft!“ Dann zeigt sie ihm drei Schubladen: zehn Uhr, Mittag, jetzt. „Zu Mittag hab ich mich gefragt, ob bei dir was los ist. Und jetzt will ich’s einfach von dir hören.“ Welche davon hat Jonas gekannt? Er tippt auf zehn Uhr: „Ich hab gedacht, da bist du den ganzen Tag drin.“",
+  "rehook2": "Weißt du noch, wie Mama hinter der Tür gelacht hat? Jetzt kommt, was das verraten hat.",
+  "block3": "Mama war längst bei vier Uhr. Nur Jonas war noch bei zehn. Sie machen was aus: Wenn’s wieder piepst, sagt Mama an der Tür zuerst, wo sie gerade ist. „Um zehn war ich sauer. Jetzt bin ich neugierig.“ Die Nachricht ist dieselbe. Aber Jonas kommt jetzt bei der Mama von vier an.",
+  "closing": "Bei welcher Uhrzeit bist du, wenn dein Kind heimkommt?",
+  "cta": "Sag beim nächsten Piepsen an der Tür zuerst, wo du gerade bist. Folg mir für mehr solche Sätze."
+ },
+ "question": [
+  "Bei welcher Uhrzeit bist du,",
+  "wenn dein Kind heimkommt?"
+ ],
+ "endcard": {
+  "title": "Probier’s an der Tür",
+  "pill": "für Eltern",
+  "lines": [
+   "„Um zehn war ich sauer.",
+   "Jetzt bin ich neugierig.“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 900,
+     "w": 200,
+     "h": 400,
+     "color": "#C9B08F",
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#2F7F86",
+     "pants": "#4F6A8F",
+     "id": "jonas0",
+     "x": 470,
+     "look": "right",
+     "keep": true,
+     "out": "end",
+     "mood": "worried",
+     "moods": [
+      {
+       "at": "Jonas ist zwölf",
+       "mood": "sad"
+      },
+      {
+       "at": "sie lachen",
+       "mood": "open"
+      },
+      {
+       "at": "Trotzdem sperrt er",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama macht auf",
+       "mood": "scared"
+      },
+      {
+       "at": "Mama nickt",
+       "mood": "sad"
+      },
+      {
+       "at": "Zu Mittag hab",
+       "mood": "open"
+      },
+      {
+       "at": "Er tippt auf",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama war längst",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber Jonas kommt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er tippt auf",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Dass du enttäuscht",
+       "end:enttäuscht bist"
+      ],
+      [
+       "Ich hab gedacht da",
+       "end:Tag drin"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "Aber Jonas kommt",
+       "x": 600,
+       "dur": 1.4
+      }
+     ],
+     "hop": "Aber Jonas kommt"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "jonas0",
+     "text": "Bevor ich zur *Tür* reinkomm …",
+     "x": 470,
+     "y": 990,
+     "maxW": 290,
+     "size": 34,
+     "in": "always",
+     "out": "Mama weiß es"
+    },
+    {
+     "id": "b2",
+     "type": "thought",
+     "from": "jonas0",
+     "text": "*Mama* weiß es schon.",
+     "x": 470,
+     "y": 990,
+     "maxW": 280,
+     "size": 36,
+     "in": "Mama weiß es",
+     "out": "Drinnen hört er"
+    },
+    {
+     "id": "i_note1",
+     "type": "icon",
+     "kind": "note",
+     "x": 860,
+     "y": 900,
+     "size": 56,
+     "in": "sie lachen",
+     "out": "Kopf ist es"
+    },
+    {
+     "id": "i_note2",
+     "type": "icon",
+     "kind": "note",
+     "x": 940,
+     "y": 850,
+     "size": 46,
+     "in": "sie lachen+0.3",
+     "out": "Kopf ist es"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 370,
+     "y": 1050,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Jonas, zwölf",
+     "x": 560,
+     "y": 520,
+     "color": "plum",
+     "in": "Jonas ist zwölf",
+     "out": "Mama weiß es"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Drinnen: *Mama lacht*.",
+     "x": 560,
+     "y": 520,
+     "color": "plum",
+     "in": "Drinnen hört er",
+     "out": "Trotzdem sperrt er"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Er sperrt *nicht* auf.",
+     "x": 560,
+     "y": 520,
+     "color": "rose",
+     "in": "Trotzdem sperrt er",
+     "out": "Kopf ist es"
+    }
+   ]
+  },
+  {
+   "at": "Kopf ist es",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n10",
+     "type": "node",
+     "x": 290,
+     "y": 660,
+     "w": 380,
+     "h": 120,
+     "label": "zehn Uhr",
+     "size": 42,
+     "color": "kids",
+     "in": "Kopf ist es",
+     "out": "Mama macht auf",
+     "sub": "Mama enttäuscht",
+     "icon": "clock",
+     "states": [
+      {
+       "at": "ist enttäuscht",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "node",
+     "x": 790,
+     "y": 660,
+     "w": 360,
+     "h": 120,
+     "label": "vier Uhr",
+     "size": 42,
+     "color": "fresh",
+     "in": "hinter der Tür",
+     "out": "Mama macht auf",
+     "sub": "hinter der Tür",
+     "icon": "clock"
+    },
+    {
+     "id": "l0",
+     "type": "link",
+     "from": "n10",
+     "to": "n4",
+     "style": "dashed",
+     "in": "hinter der Tür",
+     "keep": true,
+     "out": "Mama macht auf"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Was war *dazwischen*?",
+     "x": 560,
+     "y": 880,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "Mama macht auf"
+    }
+   ]
+  },
+  {
+   "at": "Mama macht auf",
+   "chord": "G",
+   "elements": [
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "ponytail",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#D9A441",
+     "pants": "#4F5560",
+     "id": "mama0",
+     "look": "left",
+     "x": 830,
+     "mood": "neutral",
+     "in": "Mama macht auf",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mama nickt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Zu Mittag hab",
+       "mood": "worried"
+      },
+      {
+       "at": "von dir hören",
+       "mood": "smile"
+      },
+      {
+       "at": "Mama war längst",
+       "mood": "smile"
+      },
+      {
+       "at": "Jetzt bin ich neugierig",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Dann zeigt sie",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Was glaubst du",
+       "end:gedacht hab"
+      ],
+      [
+       "war ich sauer",
+       "end:das Heft"
+      ],
+      [
+       "Zu Mittag hab",
+       "end:dir hören"
+      ]
+     ]
+    },
+    {
+     "id": "b3",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Was glaubst du, was ich *gedacht* hab?",
+     "x": 680,
+     "y": 960,
+     "maxW": 290,
+     "size": 32,
+     "in": "Was glaubst du",
+     "out": "Dass du enttäuscht"
+    },
+    {
+     "id": "b4",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Dass du *enttäuscht* bist.",
+     "x": 470,
+     "y": 1060,
+     "maxW": 260,
+     "size": 34,
+     "in": "Dass du enttäuscht",
+     "out": "Mama nickt"
+    },
+    {
+     "id": "b5",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Um zehn war ich *sauer*. Schon wieder das Heft!",
+     "x": 680,
+     "y": 980,
+     "maxW": 290,
+     "size": 30,
+     "in": "war ich sauer",
+     "out": "Dann zeigt sie"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Mama nickt",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Mama weiß es",
+        "color": "kids",
+        "size": 40,
+        "in": "Mama nickt"
+       }
+      ],
+      [
+       {
+        "id": "d10",
+        "label": "um zehn",
+        "color": "kids",
+        "size": 36,
+        "icon": "clock",
+        "in": "Dann zeigt sie",
+        "states": [
+         {
+          "at": "Er tippt auf",
+          "state": "glow+red"
+         },
+         {
+          "at": "Mama war längst",
+          "state": "dim"
+         }
+        ]
+       },
+       {
+        "id": "dmit",
+        "label": "zu Mittag",
+        "color": "idea",
+        "size": 34,
+        "icon": "clock",
+        "in": "Mittag jetzt"
+       },
+       {
+        "id": "djetzt",
+        "label": "jetzt",
+        "color": "fresh",
+        "size": 36,
+        "icon": "clock",
+        "in": "Mittag jetzt+0.5",
+        "states": [
+         {
+          "at": "Mama war längst",
+          "state": "gold"
+         },
+         {
+          "at": "Jetzt bin ich neugierig",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "d10",
+       "style": "gold",
+       "in": "Dann zeigt sie"
+      },
+      {
+       "from": "top",
+       "to": "dmit",
+       "style": "gold",
+       "in": "Mittag jetzt"
+      },
+      {
+       "from": "top",
+       "to": "djetzt",
+       "style": "gold",
+       "in": "Mittag jetzt+0.5"
+      }
+     ]
+    },
+    {
+     "id": "e10",
+     "type": "node",
+     "x": 244,
+     "y": 800,
+     "w": 260,
+     "h": 92,
+     "label": "Schon wieder das Heft!",
+     "size": 26,
+     "color": "kids",
+     "in": "Dann zeigt sie+0.4",
+     "out": "end",
+     "keep": true,
+     "sub": "sauer",
+     "states": [
+      {
+       "at": "Mama war längst",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "emit",
+     "type": "node",
+     "x": 540,
+     "y": 800,
+     "w": 260,
+     "h": 92,
+     "label": "Ist bei ihm was los?",
+     "size": 26,
+     "color": "idea",
+     "in": "Zu Mittag hab",
+     "out": "end",
+     "keep": true,
+     "sub": "Sorge"
+    },
+    {
+     "id": "ejetzt",
+     "type": "node",
+     "x": 836,
+     "y": 800,
+     "w": 260,
+     "h": 92,
+     "label": "Ich will’s hören.",
+     "size": 28,
+     "color": "fresh",
+     "in": "von dir hören",
+     "out": "end",
+     "keep": true,
+     "sub": "neugierig",
+     "states": [
+      {
+       "at": "Jetzt bin ich neugierig",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "link",
+     "from": "d10",
+     "to": "e10",
+     "style": "gold",
+     "in": "Dann zeigt sie+0.4",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l2",
+     "type": "link",
+     "from": "dmit",
+     "to": "emit",
+     "style": "gold",
+     "in": "Zu Mittag hab",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l3",
+     "type": "link",
+     "from": "djetzt",
+     "to": "ejetzt",
+     "style": "gold",
+     "in": "von dir hören",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Welche hat *Jonas* gekannt?",
+     "x": 560,
+     "y": 1000,
+     "color": "rose",
+     "in": "Welche davon hat",
+     "out": "Er tippt auf"
+    },
+    {
+     "id": "b6",
+     "type": "bubble",
+     "from": "jonas0",
+     "text": "Ich hab gedacht, da bist du den ganzen *Tag* drin.",
+     "x": 450,
+     "y": 1050,
+     "maxW": 290,
+     "size": 30,
+     "in": "Ich hab gedacht da",
+     "out": "Weißt du noch"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "i_note3",
+     "type": "icon",
+     "kind": "note",
+     "x": 990,
+     "y": 900,
+     "size": 52,
+     "in": "Tür gelacht",
+     "out": "Mama war längst"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Mama hat *gelacht*.",
+     "x": 560,
+     "y": 1000,
+     "color": "plum",
+     "in": "Tür gelacht",
+     "out": "Mama war längst"
+    }
+   ]
+  },
+  {
+   "at": "Mama war längst",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Mama: längst bei *vier Uhr*",
+     "x": 560,
+     "y": 1000,
+     "color": "plum",
+     "in": "Mama war längst",
+     "out": "Nur Jonas war"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Jonas: noch bei *zehn*",
+     "x": 560,
+     "y": 1000,
+     "color": "rose",
+     "in": "Nur Jonas war",
+     "out": "Sie machen was"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "an der Tür zuerst: *wo ich gerade bin*",
+     "x": 560,
+     "y": 920,
+     "color": "plum",
+     "in": "an der Tür zuerst",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "b7",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Um zehn war ich sauer. Jetzt bin ich *neugierig*.",
+     "x": 640,
+     "y": 1040,
+     "maxW": 300,
+     "size": 30,
+     "in": "war ich sauer",
+     "out": "Die Nachricht ist"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Jonas trifft die Mama *von vier*.",
+     "x": 560,
+     "y": 1040,
+     "color": "rose",
+     "in": "Aber Jonas kommt",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Trotzdem sperrt er",
+   "x": 470,
+   "y": 1150
+  },
+  {
+   "at": "ist enttäuscht",
+   "x": 290,
+   "y": 660
+  },
+  {
+   "at": "hinter der Tür",
+   "x": 790,
+   "y": 660
+  },
+  {
+   "at": "Dann zeigt sie",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Er tippt auf",
+   "x": 244,
+   "y": 653
+  },
+  {
+   "at": "Tür gelacht",
+   "x": 990,
+   "y": 900
+  },
+  {
+   "at": "Mama war längst",
+   "x": 836,
+   "y": 653
+  },
+  {
+   "at": "Jetzt bin ich neugierig",
+   "x": 836,
+   "y": 800
+  }
+ ]
+}

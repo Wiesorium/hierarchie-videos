@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-25 02:46",
+  "eingelesen": "2026-12-25 04:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -1889,7 +1889,7 @@
   {
    "angst": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
    "status": "in Arbeit",
-   "kind": "Jonas, zwölf, 2. Klasse Mittelschule; kurze rote Haare, petrolfarbenes Shirt, Jeans. Mama Nicole (dunkler Pferdeschwanz, ockergelber Pulli; ihr Handy mit der Schul-App piepst), Papa Patrick (kurze braune Haare, Brille, dunkelblaues Shirt), Schwester Emma (7). Klassenvorständin Frau Hofer (Deutsch; grauer Dutt, salbeigrüne Weste, Tablet). Banknachbar Max (blonde Stoppelhaare, oranges Shirt), Mitschülerin Sophie (brauner Pferdeschwanz, mintgrünes Shirt). Orte: Klasse, Heimweg mit Haustür, Küche. Graue Angstwolke.",
+   "kind": "Jonas, zwölf, 2. Klasse Mittelschule; kurze rote Haare, petrolfarbenes Shirt, Jeans. Mama Nicole (dunkler Pferdeschwanz, ockergelber Pulli; ihr Handy mit der Schul-App piepst), Papa Patrick (kurze braune Haare, Brille, dunkelblaues Shirt), Schwester Emma (7; lange rote Haare, rosa Shirt). Klassenvorständin Frau Hofer (Deutsch; grauer Dutt, salbeigrüne Weste, Tablet). Banknachbar Max (blonde Stoppelhaare, oranges Shirt), Mitschülerin Sophie (brauner Pferdeschwanz, mintgrünes Shirt). Orte: Klasse, Pausenhof, Heimweg mit Haustür, Küche. Graue Angstwolke.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
@@ -1934,10 +1934,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "„Hat dich deine Mama schon angerufen?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-morgen-hat-dich-deine-mama-schon-angerufen",
+     "titel": "„Hat dich deine Mama schon angerufen?“",
+     "online": "2027-02-16 16:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Zukunftslabel",

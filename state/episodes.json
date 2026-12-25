@@ -10,6 +10,77 @@
    "zeile": 115,
    "kind": "Jonas, zwölf, 2. Klasse Mittelschule",
    "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/zzR6SUBTMeToLXZtStNo",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (geplante Aufgabe, 04:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-25-morgen-hat-dich-deine-mama-schon-angerufen",
+   "slug": "hat-dich-deine-mama-schon-angerufen",
+   "titel": "„Hat dich deine Mama schon angerufen?“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Hat dich deine Mama schon angerufen?“",
+   "thema": "Max fragt in der Pause laut, Jonas (daheim der Lustigste) wird rot und sagt nichts. Die Angst sitzt in der Sekunde nach der Frage. Drei Schubladen: rot werden (Pause heute), zurückmotzen („Und deine?“ – wird Streit), locker antworten (leer, glaubt Jonas). Papa: „Stell dir vor, Emma fragt dich das.“ Emma macht Max nach, Jonas: „Nein. Die schreibt lieber.“ Am nächsten Tag sagt er den Satz in der Pause; Max und Sophie lachen mit ihm. Der Satz lag nur daheim.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Anruf“ als Nachricht.",
+   "hooks": {
+    "a": "„Hat dich deine Mama schon angerufen?“"
+   },
+   "rehooks": "Nr. 2 angepasst, Nr. 30 angepasst",
+   "engagement": "E01, E04, E05, E06, E10",
+   "stimme": {
+    "flow_id": "zzR6SUBTMeToLXZtStNo",
+    "hook_a": {
+     "session_id": "mBbm5bIizQIxzeAIKyVL",
+     "generation_id": "NcYSyYFns5p2U1VUCXNJ"
+    },
+    "main": {
+     "session_id": "icCu7fR5HgJsxWd168nK",
+     "generation_id": "ZeJdj0qmaTzk3dTJRYJY"
+    }
+   },
+   "dauer": {
+    "a": 78.5
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-16 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/DbbncaAVOh.mp4",
+    "antwort": [
+     {
+      "postId": "cmy2h10wn0lvap606payj86xe",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy2h10xc0lvbp6068a1clsk6",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy2h10xv0lvcp606qricxfn3",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy2h10yj0lvdp60609j6zesd",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-25",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 115",
+   "reihe": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "angst": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "zeile": 115,
+   "kind": "Jonas, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/fsPewjBeel7SDsvsvQVg",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (von Hand gestartet, 02:45 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
