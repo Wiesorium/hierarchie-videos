@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-25 04:45",
+  "eingelesen": "2026-12-25 19:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -1973,16 +1973,18 @@
   },
   {
    "angst": "Angst vor zu viel Stoff",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Pia, dreizehn, 3. Klasse Mittelschule; lange dunkle Haare, korallenrotes Shirt, dunkle Jeans. Mama Silvia (kurze blonde Haare, petrolfarbener Pulli), Papa Andreas (Glatze, Brille, dunkelgrünes Shirt), Bruder Ben (8; blonde Stoppelhaare, gelbes Shirt). Geschichtelehrerin und Klassenvorständin Frau Ebner (kurze rote Haare, Brille, pflaumefarbene Strickjacke). Banknachbarin Selin (schwarzer Pferdeschwanz, mintgrünes Shirt), Max (blonde Stoppelhaare, hellblaues Shirt). Geschichtetest am Freitag, Mittelalter, sechs Kapitel: Burgen, Grundherr und Bauern, Ritter, Städte, Klöster, Handel. Orte: Pias Schreibtisch im Kinderzimmer, Klasse mit Tafel, Gang beim Fenster, Küche. Graue Angstwolke.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "So viel – ich weiß nicht, wo anfangen. Also fang ich gar nicht an.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-abend-also-fang-ich-gar-nicht-an",
+     "titel": "So viel – ich weiß nicht, wo anfangen. Also fang ich gar nicht an.",
+     "online": "2027-02-09 16:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

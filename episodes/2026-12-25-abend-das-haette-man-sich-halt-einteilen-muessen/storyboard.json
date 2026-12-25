@@ -1,0 +1,107 @@
+{
+ "slug": "das-haette-man-sich-halt-einteilen-muessen",
+ "title": "„Das hätte man sich halt einteilen müssen.“",
+ "cta": "kommentieren",
+ "hero": "pia0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 300, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Hätte man sich halt einteilen müssen.“", "card": ["Noch zwei Tage.", "*Pia fragt nach.*"]}
+ },
+ "script": {
+  "lockin": "Pia ist dreizehn. Nach Geschichte geht sie zum Lehrertisch: „Wie soll ich das alles bis Freitag schaffen?“ Frau Ebner sagt: „Das hätte man sich halt einteilen müssen.“ Pia nickt. Und beschließt, nie wieder zu fragen.",
+  "block1": "Der Satz brennt. Aber er antwortet auf ein einziges Wort: alles. Auf eine Frage so groß wie ein Berg passt nur ein allgemeiner Satz.",
+  "rehook1": "Es gibt zwei Arten von Fragen.",
+  "block2": "Unter alles liegen drei Schubladen: Wie lerne ich? Wie viel pro Tag? Und was ist wichtig? Wie man lernt, weiß Pia: mit Karteikarten. Wie viel pro Tag, kann sie sich ausrechnen. Aber welche Schublade kann nur Frau Ebner füllen? Was wichtig ist. Denn sie schreibt den Test.",
+  "rehook2": "Nie wieder fragen, dachte Pia. Bis zum nächsten Morgen.",
+  "block3": "Vor der Stunde fragt sie: „Was ist bei den Klöstern das Wichtigste?“ Frau Ebner blättert und zeigt auf einen gelben Kasten am Ende vom Kapitel. „Das hier. Das kommt sicher.“ Dann lächelt sie: „Gute Frage.“ Sechs Kapitel, sechs gelbe Kästen. Dieselbe Lehrerin. Nur eine kleinere Frage.",
+  "closing": "Welche kleine Frage würdest du deinem Kind für die Lehrerin mitgeben?",
+  "cta": "Schreib sie mir in die Kommentare."
+ },
+ "question": ["Welche kleine Frage gibst du deinem Kind", "für die Lehrerin mit?"],
+ "endcard": {"title": "Schreib’s mir", "pill": "hierarchologie", "lines": ["Eine kleine Frage", "für die Lehrerin."], "button": "Kommentieren"},
+ "scenes": [
+  {"at": "start", "chord": "Bm", "elements": [
+   {"id": "fenster", "type": "prop", "kind": "window", "x": 130, "y": 960, "w": 150, "h": 150, "keep": true, "out": "end"},
+   {"id": "tafel", "type": "prop", "kind": "blackboard", "x": 640, "y": 700, "w": 560, "h": 280, "text": ["Geschichte"], "size": 56, "in": "always", "out": "Der Satz brennt"},
+   {"id": "ebner0", "type": "figure", "role": "teacher", "hair": "short", "hairColor": "red", "skin": "light", "glasses": true, "shirt": "#8E5B7E", "pants": "#4F5560",
+    "x": 860, "look": "left", "mood": "neutral", "in": "always", "keep": true, "out": "end",
+    "moods": [{"at": "Vor der Stunde", "mood": "open"}, {"at": "Das hier", "mood": "smile"}, {"at": "Dann lächelt sie", "mood": "happy"}],
+    "gestures": [{"at": "zeigt auf einen", "kind": "point", "dur": 1.6}],
+    "talk": [["Das hätte man", "end:einteilen müssen"], ["Das hier", "end:kommt sicher"], ["Gute Frage", "end:Gute Frage"]]},
+   {"id": "pult", "type": "prop", "kind": "desk", "x": 810, "w": 380, "h": 120, "color": "#D9B48C", "z": 3.5, "keep": true, "out": "end"},
+   {"id": "pia0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "dark", "skin": "tan", "shirt": "#E27D60", "pants": "#3F4E6E",
+    "x": 300, "look": "right", "mood": "sad", "keep": true, "out": "end",
+    "moods": [{"at": "Wie soll ich", "mood": "worried"}, {"at": "Pia nickt", "mood": "sad"}, {"at": "Es gibt zwei", "mood": "neutral"},
+              {"at": "Wie man lernt", "mood": "smile"}, {"at": "Aber welche Schublade", "mood": "open"}, {"at": "Vor der Stunde", "mood": "neutral"},
+              {"at": "Das hier", "mood": "open"}, {"at": "gelbe Kästen", "mood": "happy"}],
+    "gestures": [{"at": "Wie man lernt", "kind": "raise", "dur": 1.2}, {"at": "Was wichtig ist", "kind": "point", "dur": 1.4}],
+    "talk": [["Wie soll ich", "end:Freitag schaffen"], ["Was ist bei", "end:das Wichtigste"]],
+    "hop": "Gute Frage"},
+   {"id": "b1", "type": "thought", "from": "pia0", "text": "Hätte man sich halt *einteilen* müssen.", "x": 410, "y": 975, "maxW": 280, "size": 34, "in": "always", "out": "Nach Geschichte geht"},
+   {"id": "bp1", "type": "bubble", "from": "pia0", "text": "Wie soll ich das *alles* bis Freitag schaffen?", "x": 400, "y": 1000, "maxW": 290, "size": 32, "in": "Wie soll ich", "out": "Frau Ebner sagt"},
+   {"id": "be1", "type": "bubble", "from": "ebner0", "text": "Das hätte man sich halt *einteilen* müssen.", "x": 640, "y": 960, "maxW": 300, "size": 32, "in": "Frau Ebner sagt", "out": "Pia nickt"},
+   {"id": "i_rain", "type": "icon", "kind": "rain", "x": 200, "y": 1050, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Es gibt zwei"},
+   {"id": "i_heart", "type": "icon", "kind": "heart", "x": 300, "y": 1310, "size": 44, "beat": true, "bpm": 128, "z": 3.8, "in": "always", "out": "Es gibt zwei"},
+   {"id": "t1", "type": "tag", "text": "Pia, dreizehn: *Freitag Test*", "x": 560, "y": 500, "color": "plum", "in": "Pia ist", "out": "Frau Ebner sagt"},
+   {"id": "t2", "type": "tag", "text": "*nie wieder* fragen", "x": 560, "y": 500, "color": "rose", "in": "Und beschließt", "out": "Der Satz brennt"}
+  ]},
+  {"at": "Der Satz brennt", "chord": "F#m", "elements": [
+   {"id": "n_alles", "type": "node", "x": 540, "y": 640, "w": 440, "h": 130, "label": "alles", "size": 54, "color": "kids", "in": "auf ein einziges", "out": "Es gibt zwei",
+    "states": [{"at": "auf ein einziges", "state": "heavy+red"}]},
+   {"id": "c_satz", "type": "card", "x": 540, "y": 840, "lines": ["„einteilen müssen“"], "size": 38, "in": "Der Satz brennt", "out": "Es gibt zwei"},
+   {"id": "t3", "type": "tag", "text": "Berg-Frage: *allgemeiner Satz*", "x": 540, "y": 500, "color": "plum", "in": "so groß wie", "out": "Es gibt zwei"}
+  ]},
+  {"at": "Es gibt zwei", "chord": "A", "elements": [
+   {"id": "c_gross", "type": "card", "x": 300, "y": 720, "lines": ["große", "*Frage*"], "size": 56, "in": "Arten von Fragen", "out": "Unter alles liegen"},
+   {"id": "c_klein", "type": "card", "x": 780, "y": 740, "lines": ["kleine", "*Frage*"], "size": 38, "in": "Arten von Fragen+0.6", "out": "Unter alles liegen"}
+  ]},
+  {"at": "Unter alles liegen", "chord": "G", "elements": [
+   {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 270, "nodeH": 86, "rowGap": 140, "in": "Unter alles liegen", "keep": true, "out": "end",
+    "levels": [
+     [{"id": "top", "label": "alles schaffen", "color": "kids", "size": 38, "in": "Unter alles liegen"}],
+     [{"id": "wie", "label": "Wie lerne ich?", "color": "fresh", "size": 30, "in": "Wie lerne ich"},
+      {"id": "viel", "label": "Wie viel pro Tag?", "color": "fresh", "size": 28, "in": "Wie viel pro Tag"},
+      {"id": "wichtig", "label": "Was ist wichtig?", "color": "idea", "size": 30, "in": "Und was ist wichtig",
+       "states": [{"at": "Aber welche Schublade", "state": "question"}, {"at": "Was wichtig ist", "state": "glow"}, {"at": "Das hier", "state": "gold+check"}]}]
+    ],
+    "links": [{"from": "top", "to": "wie", "style": "gold", "in": "Wie lerne ich"}, {"from": "top", "to": "viel", "style": "gold", "in": "Wie viel pro Tag"},
+              {"from": "top", "to": "wichtig", "style": "gold", "in": "Und was ist wichtig"}]},
+   {"id": "e_wie", "type": "node", "x": 244, "y": 770, "w": 260, "h": 96, "label": "Karteikarten", "sub": "kann ich", "size": 30, "color": "paper",
+    "in": "mit Karteikarten", "keep": true, "out": "end", "states": [{"at": "mit Karteikarten", "state": "check"}]},
+   {"id": "e_viel", "type": "node", "x": 540, "y": 770, "w": 260, "h": 96, "label": "ausrechnen", "sub": "kann ich", "size": 30, "color": "paper",
+    "in": "kann sie sich", "keep": true, "out": "end", "states": [{"at": "kann sie sich", "state": "check"}]},
+   {"id": "e_q", "type": "node", "x": 836, "y": 770, "w": 260, "h": 96, "label": "?", "sub": "schreibt den Test", "size": 40, "color": "kids",
+    "in": "Aber welche Schublade", "out": "einen gelben Kasten", "states": [{"at": "Aber welche Schublade", "state": "question+red"}, {"at": "Was wichtig ist", "state": "glow"}]},
+   {"id": "e_gelb", "type": "node", "x": 836, "y": 770, "w": 260, "h": 96, "label": "gelbe Kästen", "sub": "kommt sicher", "size": 30, "color": "#F6D776",
+    "in": "einen gelben Kasten", "keep": true, "out": "end", "states": [{"at": "Das hier", "state": "gold"}, {"at": "gelbe Kästen", "state": "gold+check"}]},
+   {"id": "l1", "type": "link", "from": "wie", "to": "e_wie", "style": "gold", "in": "mit Karteikarten", "keep": true, "out": "end"},
+   {"id": "l2", "type": "link", "from": "viel", "to": "e_viel", "style": "gold", "in": "kann sie sich", "keep": true, "out": "end"},
+   {"id": "l3", "type": "link", "from": "wichtig", "to": "e_q", "style": "gold", "in": "Aber welche Schublade", "out": "einen gelben Kasten"},
+   {"id": "l3b", "type": "link", "from": "wichtig", "to": "e_gelb", "style": "gold", "in": "einen gelben Kasten", "keep": true, "out": "end"},
+   {"id": "t4", "type": "tag", "text": "Welche kann *nur Frau Ebner* füllen?", "x": 560, "y": 1110, "color": "rose", "in": "Aber welche Schublade", "out": "Denn sie schreibt"},
+   {"id": "t5", "type": "tag", "text": "Sie schreibt *den Test*.", "x": 560, "y": 1110, "color": "plum", "in": "Denn sie schreibt", "out": "Nie wieder fragen"}
+  ]},
+  {"at": "Nie wieder fragen", "chord": "A", "elements": [
+   {"id": "i_sun", "type": "icon", "kind": "sun", "x": 130, "y": 960, "size": 80, "in": "Bis zum nächsten", "out": "Vor der Stunde+1.2"},
+   {"id": "t6", "type": "tag", "text": "Bis zum *nächsten Morgen*.", "x": 560, "y": 1110, "color": "plum", "in": "Bis zum nächsten", "out": "Vor der Stunde"}
+  ]},
+  {"at": "Vor der Stunde", "chord": "D", "elements": [
+   {"id": "buch_g", "type": "prop", "kind": "book", "x": 740, "y": 1300, "w": 170, "h": 96, "color": "#F2C94C", "text": "Das Wichtigste", "size": 20, "z": 3.7, "in": "Frau Ebner blättert", "keep": true, "out": "end"},
+   {"id": "bp2", "type": "bubble", "from": "pia0", "text": "Was ist bei den Klöstern das *Wichtigste*?", "x": 400, "y": 1010, "maxW": 290, "size": 32, "in": "Was ist bei", "out": "Frau Ebner blättert"},
+   {"id": "be2", "type": "bubble", "from": "ebner0", "text": "Das hier. Das kommt *sicher*.", "x": 620, "y": 1000, "maxW": 260, "size": 32, "in": "Das hier", "out": "Dann lächelt sie"},
+   {"id": "be3", "type": "bubble", "from": "ebner0", "text": "Gute *Frage*.", "x": 640, "y": 1000, "maxW": 220, "size": 36, "in": "Gute Frage", "out": "gelbe Kästen"},
+   {"id": "t7", "type": "tag", "text": "Dieselbe Lehrerin.", "x": 560, "y": 1110, "color": "plum", "in": "Dieselbe Lehrerin", "out": "Nur eine kleinere"},
+   {"id": "t8", "type": "tag", "text": "Nur eine *kleinere Frage*.", "x": 560, "y": 1110, "color": "rose", "in": "Nur eine kleinere", "keep": true, "out": "end"}
+  ]}
+ ],
+ "hits": [
+  {"at": "Frau Ebner sagt", "x": 640, "y": 960},
+  {"at": "auf ein einziges", "x": 540, "y": 640},
+  {"at": "Arten von Fragen", "x": 300, "y": 720},
+  {"at": "Unter alles liegen", "x": 540, "y": 513},
+  {"at": "mit Karteikarten", "x": 244, "y": 770},
+  {"at": "Was wichtig ist", "x": 836, "y": 653},
+  {"at": "einen gelben Kasten", "x": 836, "y": 770},
+  {"at": "Gute Frage", "x": 640, "y": 1000}
+ ]
+}

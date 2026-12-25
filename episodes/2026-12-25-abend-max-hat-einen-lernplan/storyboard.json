@@ -1,0 +1,811 @@
+{
+ "slug": "max-hat-einen-lernplan",
+ "title": "Max hat einen Lernplan und ist schon fertig.",
+ "cta": "teaser",
+ "hero": "pia0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max hat einen Lernplan.“",
+   "card": [
+    "Noch drei Tage.",
+    "*Max ist fertig.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Pia ist dreizehn. In der Pause hält Max einen Zettel hoch, voller Häkchen. „Max hat einen Lernplan und ist schon fertig“, denkt Pia. Dabei hat Max erst gestern angefangen.",
+  "block1": "Pia vergleicht ihren ganzen Stoff mit diesem Häkchen. Aber das Häkchen hängt nicht oben bei alles. Es hängt unten, bei einem kleinen Kästchen: Dienstag. Max ist fertig – für heute.",
+  "rehook1": "Ich zeig dir, wie das konkret aussieht.",
+  "block2": "Schau dir die Schubladen im Lernplan von Max an. Oben steht: Test am Freitag. Darunter: Montag, Dienstag, Mittwoch, Donnerstag. In jeder Schublade nur ein Stück, zwanzig Minuten. Und bei Pia? Da gibt es eine einzige Schublade: alles. Welche würdest du lieber aufmachen? Zwanzig Minuten schafft Pia locker. Bei den Englisch-Vokabeln macht sie das jeden Tag.",
+  "rehook2": "Schau, was passiert, wenn Pia nur eine Sache ändert.",
+  "block3": "Am Abend nimmt Pia einen Zettel. Oben: Test am Freitag. Darunter nur ein Kästchen: heute, Burgen, zwanzig Minuten. Sie stellt den Wecker. Als er klingelt, macht sie ein Häkchen. Nicht fertig mit allem. Aber fertig für heute.",
+  "closing": "Was steht bei euch auf dem Zettel: alles oder nur heute?",
+  "cta": "Im nächsten Teil: Alle reden schon über Kapitel fünf, und Pia ist noch bei zwei. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Was steht bei euch auf dem Zettel:",
+  "alles oder nur heute?"
+ ],
+ "endcard": {
+  "title": "Nächster Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Alle sind bei Kapitel 5 –",
+   "Pia ist noch bei 2."
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "out": "Schau dir die"
+    },
+    {
+     "id": "pia0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#E27D60",
+     "pants": "#3F4E6E",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "Schau dir die",
+       "x": 230,
+       "dur": 1.0
+      },
+      {
+       "at": "Am Abend nimmt",
+       "x": 300,
+       "dur": 1.0
+      }
+     ],
+     "moods": [
+      {
+       "at": "Dabei hat Max",
+       "mood": "open"
+      },
+      {
+       "at": "Pia vergleicht ihren",
+       "mood": "sad"
+      },
+      {
+       "at": "Max ist fertig",
+       "mood": "open"
+      },
+      {
+       "at": "eine einzige Schublade",
+       "mood": "worried"
+      },
+      {
+       "at": "Minuten schafft Pia",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Abend nimmt",
+       "mood": "neutral"
+      },
+      {
+       "at": "macht sie ein",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Minuten schafft Pia",
+       "kind": "raise",
+       "dur": 1.4
+      },
+      {
+       "at": "macht sie ein",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "hop": "Aber fertig für"
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9CC7E8",
+     "pants": "#4F6A8F",
+     "x": 760,
+     "look": "left",
+     "mood": "happy",
+     "in": "always",
+     "out": "Schau dir die",
+     "gestures": [
+      {
+       "at": "hält Max einen",
+       "kind": "raise",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "id": "plan0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 660,
+     "y": 1240,
+     "w": 130,
+     "h": 150,
+     "text": "Lernplan",
+     "size": 24,
+     "z": 3.7,
+     "in": "always",
+     "out": "Schau dir die"
+    },
+    {
+     "id": "i_ok0",
+     "type": "icon",
+     "kind": "check",
+     "x": 660,
+     "y": 1130,
+     "size": 64,
+     "in": "voller Häkchen",
+     "out": "Ich zeig dir"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "pia0",
+     "text": "Max hat einen *Lernplan*.",
+     "x": 400,
+     "y": 985,
+     "maxW": 260,
+     "size": 36,
+     "in": "always",
+     "out": "Max hat einen"
+    },
+    {
+     "id": "b2",
+     "type": "thought",
+     "from": "pia0",
+     "text": "… und ist schon *fertig*.",
+     "x": 400,
+     "y": 985,
+     "maxW": 260,
+     "size": 36,
+     "in": "Max hat einen",
+     "out": "Dabei hat Max"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1050,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Max ist fertig"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 44,
+     "beat": true,
+     "bpm": 124,
+     "z": 3.8,
+     "in": "always",
+     "out": "Pia vergleicht ihren",
+     "moves": [
+      {
+       "at": "Schau dir die",
+       "x": 230,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Pia, dreizehn: *Dienstag, Pause*",
+     "x": 560,
+     "y": 540,
+     "color": "plum",
+     "in": "Pia ist",
+     "out": "Max hat einen"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Max: *erst gestern angefangen*",
+     "x": 560,
+     "y": 540,
+     "color": "rose",
+     "in": "Dabei hat Max",
+     "out": "Pia vergleicht ihren"
+    }
+   ]
+  },
+  {
+   "at": "Pia vergleicht ihren",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_alles0",
+     "type": "node",
+     "x": 300,
+     "y": 660,
+     "w": 320,
+     "h": 120,
+     "label": "alles",
+     "size": 46,
+     "color": "kids",
+     "in": "Pia vergleicht ihren",
+     "out": "Ich zeig dir",
+     "states": [
+      {
+       "at": "Pia vergleicht ihren",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "n_di0",
+     "type": "node",
+     "x": 790,
+     "y": 760,
+     "w": 240,
+     "h": 96,
+     "label": "Dienstag",
+     "size": 36,
+     "color": "fresh",
+     "in": "bei einem kleinen",
+     "out": "Ich zeig dir",
+     "states": [
+      {
+       "at": "Max ist fertig",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "i_no0",
+     "type": "icon",
+     "kind": "cross",
+     "x": 470,
+     "y": 600,
+     "size": 60,
+     "in": "nicht oben bei",
+     "out": "Es hängt unten"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "fertig – *für heute*",
+     "x": 560,
+     "y": 900,
+     "color": "rose",
+     "in": "Max ist fertig",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Wie schaut das *konkret* aus?",
+     "x": 560,
+     "y": 700,
+     "color": "plum",
+     "in": "Ich zeig dir",
+     "out": "Schau dir die"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir die",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "plan_max",
+     "type": "tree",
+     "x": 540,
+     "y": 610,
+     "w": 960,
+     "nodeW": 212,
+     "nodeH": 80,
+     "rowGap": 130,
+     "in": "Schau dir die",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "mo",
+        "label": "Montag",
+        "color": "fresh",
+        "size": 32,
+        "in": "Darunter Montag",
+        "states": [
+         {
+          "at": "Darunter Montag",
+          "state": "check"
+         }
+        ]
+       },
+       {
+        "id": "di",
+        "label": "Dienstag",
+        "color": "fresh",
+        "size": 32,
+        "in": "Dienstag Mittwoch",
+        "states": [
+         {
+          "at": "Dienstag Mittwoch",
+          "state": "gold+check"
+         }
+        ]
+       },
+       {
+        "id": "mi",
+        "label": "Mittwoch",
+        "color": "fresh",
+        "size": 32,
+        "in": "Mittwoch Donnerstag"
+       },
+       {
+        "id": "do",
+        "label": "Donnerstag",
+        "color": "fresh",
+        "size": 30,
+        "in": "end:Donnerstag"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "m_top",
+     "type": "node",
+     "x": 540,
+     "y": 513,
+     "w": 380,
+     "h": 86,
+     "label": "Test am Freitag",
+     "sub": "Lernplan von Max",
+     "size": 32,
+     "color": "idea",
+     "in": "Oben steht",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ml_mo",
+     "type": "link",
+     "from": "m_top",
+     "to": "mo",
+     "style": "gold",
+     "in": "Darunter Montag",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ml_di",
+     "type": "link",
+     "from": "m_top",
+     "to": "di",
+     "style": "gold",
+     "in": "Dienstag Mittwoch",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ml_mi",
+     "type": "link",
+     "from": "m_top",
+     "to": "mi",
+     "style": "gold",
+     "in": "Mittwoch Donnerstag",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ml_do",
+     "type": "link",
+     "from": "m_top",
+     "to": "do",
+     "style": "gold",
+     "in": "end:Donnerstag",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "e_mo",
+     "type": "node",
+     "x": 183,
+     "y": 760,
+     "w": 212,
+     "h": 90,
+     "label": "Burgen",
+     "sub": "20 Min",
+     "size": 28,
+     "color": "paper",
+     "in": "nur ein Stück",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "e_di",
+     "type": "node",
+     "x": 421,
+     "y": 760,
+     "w": 212,
+     "h": 90,
+     "label": "Bauern",
+     "sub": "20 Min",
+     "size": 28,
+     "color": "paper",
+     "in": "nur ein Stück+0.3",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "e_mi",
+     "type": "node",
+     "x": 659,
+     "y": 760,
+     "w": 212,
+     "h": 90,
+     "label": "Ritter, Städte",
+     "sub": "20 Min",
+     "size": 26,
+     "color": "paper",
+     "in": "nur ein Stück+0.6",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "e_do",
+     "type": "node",
+     "x": 897,
+     "y": 760,
+     "w": 212,
+     "h": 90,
+     "label": "Klöster, Handel",
+     "sub": "20 Min",
+     "size": 26,
+     "color": "paper",
+     "in": "nur ein Stück+0.9",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lm1",
+     "type": "link",
+     "from": "mo",
+     "to": "e_mo",
+     "style": "gold",
+     "in": "nur ein Stück",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lm2",
+     "type": "link",
+     "from": "di",
+     "to": "e_di",
+     "style": "gold",
+     "in": "nur ein Stück+0.3",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lm3",
+     "type": "link",
+     "from": "mi",
+     "to": "e_mi",
+     "style": "gold",
+     "in": "nur ein Stück+0.6",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lm4",
+     "type": "link",
+     "from": "do",
+     "to": "e_do",
+     "style": "gold",
+     "in": "nur ein Stück+0.9",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "plan_pia",
+     "type": "tree",
+     "x": 760,
+     "y": 880,
+     "w": 520,
+     "nodeW": 240,
+     "nodeH": 80,
+     "rowGap": 130,
+     "in": "Und bei Pia",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "p_top",
+        "label": "Test am Freitag",
+        "sub": "bei Pia",
+        "color": "idea",
+        "size": 28,
+        "in": "Und bei Pia"
+       }
+      ],
+      [
+       {
+        "id": "p_alles",
+        "label": "alles",
+        "color": "kids",
+        "size": 38,
+        "in": "Schublade alles",
+        "states": [
+         {
+          "at": "Schublade alles",
+          "state": "heavy+red"
+         },
+         {
+          "at": "lieber aufmachen",
+          "state": "heavy+red+shake"
+         },
+         {
+          "at": "Darunter nur ein",
+          "state": "dim"
+         }
+        ]
+       },
+       {
+        "id": "p_heute",
+        "label": "heute: Burgen",
+        "sub": "20 Min",
+        "color": "fresh",
+        "size": 30,
+        "in": "heute Burgen",
+        "states": [
+         {
+          "at": "heute Burgen",
+          "state": "glow"
+         },
+         {
+          "at": "macht sie ein",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "p_top",
+       "to": "p_alles",
+       "style": "gold",
+       "in": "Schublade alles"
+      },
+      {
+       "from": "p_top",
+       "to": "p_heute",
+       "style": "gold",
+       "in": "heute Burgen"
+      }
+     ]
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Welche würdest du *lieber aufmachen*?",
+     "x": 560,
+     "y": 1180,
+     "color": "rose",
+     "in": "Welche würdest du",
+     "out": "Minuten schafft Pia"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "zwanzig Minuten: *schafft Pia*",
+     "x": 600,
+     "y": 1180,
+     "color": "plum",
+     "in": "Minuten schafft Pia",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "*Eine* Sache ändern",
+     "x": 600,
+     "y": 1180,
+     "color": "plum",
+     "in": "nur eine Sache",
+     "out": "Am Abend nimmt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend nimmt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "fenster2",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1000,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "Am Abend nimmt",
+     "enter": "fade",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 360,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Am Abend nimmt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "zettel",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 430,
+     "y": 1300,
+     "w": 160,
+     "h": 96,
+     "text": [
+      "heute:",
+      "Burgen"
+     ],
+     "size": 24,
+     "z": 3.7,
+     "in": "Am Abend nimmt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "i_clock",
+     "type": "icon",
+     "kind": "clock",
+     "x": 520,
+     "y": 1180,
+     "size": 70,
+     "z": 3.8,
+     "in": "stellt den Wecker",
+     "out": "Nicht fertig mit"
+    },
+    {
+     "id": "i_ok",
+     "type": "icon",
+     "kind": "check",
+     "x": 430,
+     "y": 1200,
+     "size": 74,
+     "z": 3.9,
+     "in": "macht sie ein",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Nicht fertig *mit allem*.",
+     "x": 640,
+     "y": 1180,
+     "color": "plum",
+     "in": "Nicht fertig mit",
+     "out": "Aber fertig für"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Aber fertig *für heute*.",
+     "x": 640,
+     "y": 1180,
+     "color": "rose",
+     "in": "Aber fertig für",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "voller Häkchen",
+   "x": 660,
+   "y": 1130
+  },
+  {
+   "at": "Max ist fertig",
+   "x": 790,
+   "y": 760
+  },
+  {
+   "at": "Oben steht",
+   "x": 540,
+   "y": 510
+  },
+  {
+   "at": "Schublade alles",
+   "x": 630,
+   "y": 1010
+  },
+  {
+   "at": "lieber aufmachen",
+   "x": 630,
+   "y": 1010
+  },
+  {
+   "at": "heute Burgen",
+   "x": 890,
+   "y": 1010
+  },
+  {
+   "at": "stellt den Wecker",
+   "x": 520,
+   "y": 1180
+  },
+  {
+   "at": "macht sie ein",
+   "x": 890,
+   "y": 1010
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "slug": "also-fang-ich-gar-nicht-an",
+ "title": "So viel – ich weiß nicht, wo anfangen. Also fang ich gar nicht an.",
+ "cta": "folgen",
+ "hero": "pia0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 300, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Also fang ich gar nicht an.“", "card": ["Freitag Test.", "*Das Buch bleibt zu.*"]}
+ },
+ "script": {
+  "lockin": "Pia ist dreizehn und sitzt seit einer Stunde vor dem Geschichtebuch. Zugeklappt. „So viel – ich weiß nicht, wo anfangen“, sagt sie. Dabei liegt der Anfang längst in ihrer Schultasche.",
+  "block1": "Pia hat keine Angst vor Geschichte. Sie hat Angst vor diesem dicken Buch. Hundertzwanzig Seiten, und jede schaut gleich wichtig aus. Wo fängt man da an?",
+  "rehook1": "Und jetzt vergleich das mal damit.",
+  "block2": "Schau dir die Schubladen von Pias Stoff an. Was kommt zum Test? Das Buch: hundertzwanzig Seiten. Das Heft: zwölf Seiten in Pias eigener Schrift. Und drei Arbeitsblätter. Welche dieser Schubladen macht Pia Sorgen? Sie tippt aufs Buch. Im Heft kennt sie jede Zeichnung. Die Burg mit dem Wassergraben hat sie selbst gemalt.",
+  "rehook2": "Weißt du noch, was in ihrer Schultasche liegt? Jetzt kommt, warum.",
+  "block3": "Pia zieht das Heft heraus. Erste Seite: ihre Burg. Fünf Minuten liest sie nur, was sie selbst geschrieben hat. Dann schlägt sie im Buch genau diese Seite auf. Das Buch ist immer noch dick. Aber jetzt hat es einen Eingang. Die Frage dafür: Was davon steht schon in deinem Heft?",
+  "closing": "Womit fängt dein Kind an: mit dem dicken Buch oder mit dem eigenen Heft?",
+  "cta": "Folg mir, wenn du dieses zugeklappte Buch von zu Hause kennst."
+ },
+ "question": ["Womit fängt dein Kind an:", "mit dem dicken Buch oder dem eigenen Heft?"],
+ "endcard": {"title": "Kennst du das?", "pill": "hierarchologie", "lines": ["Das Buch ist dick –", "der Eingang steht im Heft."], "button": "Folgen"},
+ "scenes": [
+  {"at": "start", "chord": "Bm", "elements": [
+   {"id": "fenster", "type": "prop", "kind": "window", "x": 130, "y": 1000, "w": 150, "h": 150, "keep": true, "out": "end"},
+   {"id": "tisch", "type": "prop", "kind": "desk", "x": 330, "w": 360, "h": 110, "color": "#D9B48C", "z": 3.5, "keep": true, "out": "end"},
+   {"id": "tasche", "type": "prop", "kind": "backpack", "x": 640, "w": 130, "h": 165, "color": "#B9A3D6", "keep": true, "out": "end"},
+   {"id": "pia0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "dark", "skin": "tan", "shirt": "#E27D60", "pants": "#3F4E6E",
+    "x": 300, "look": "right", "mood": "sad", "keep": true, "out": "end",
+    "moods": [{"at": "Dabei liegt der", "mood": "worried"}, {"at": "Und jetzt vergleich", "mood": "neutral"}, {"at": "Sie tippt aufs", "mood": "worried"},
+              {"at": "Im Heft kennt", "mood": "smile"}, {"at": "Weißt du noch", "mood": "open"}, {"at": "Pia zieht das", "mood": "smile"}, {"at": "einen Eingang", "mood": "happy"}],
+    "gestures": [{"at": "Sie tippt aufs", "kind": "point", "dur": 1.6}, {"at": "Pia zieht das", "kind": "raise", "dur": 1.2}],
+    "hop": "einen Eingang"},
+   {"id": "buch_zu", "type": "prop", "kind": "book", "x": 420, "y": 1322, "w": 150, "h": 86, "color": "#7E9CC0", "text": "Geschichte", "size": 22, "z": 3.7, "in": "always", "out": "Dann schlägt sie"},
+   {"id": "b1", "type": "thought", "from": "pia0", "text": "Also fang ich gar *nicht* an.", "x": 420, "y": 985, "maxW": 290, "size": 36, "in": "always", "out": "So viel ich"},
+   {"id": "b2", "type": "thought", "from": "pia0", "text": "So viel – ich weiß nicht, wo *anfangen*.", "x": 430, "y": 985, "maxW": 300, "size": 34, "in": "So viel ich", "out": "Dabei liegt der"},
+   {"id": "i_rain", "type": "icon", "kind": "rain", "x": 200, "y": 1050, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Und jetzt vergleich"},
+   {"id": "i_heart", "type": "icon", "kind": "heart", "x": 300, "y": 1310, "size": 44, "beat": true, "bpm": 126, "z": 3.8, "in": "always", "out": "Pia hat keine"},
+   {"id": "t1", "type": "tag", "text": "Pia, dreizehn: *seit einer Stunde*", "x": 560, "y": 540, "color": "plum", "in": "Pia ist", "out": "So viel ich"},
+   {"id": "t2", "type": "tag", "text": "Der Anfang: *in der Schultasche*?", "x": 560, "y": 540, "color": "rose", "in": "Dabei liegt der", "out": "Pia hat keine"},
+   {"id": "i_q", "type": "icon", "kind": "question", "x": 640, "y": 1200, "size": 70, "in": "Dabei liegt der", "out": "Pia hat keine"}
+  ]},
+  {"at": "Pia hat keine", "chord": "F#m", "elements": [
+   {"id": "n_gesch", "type": "node", "x": 290, "y": 660, "w": 300, "h": 110, "label": "Geschichte", "size": 40, "color": "fresh", "in": "keine Angst vor",
+    "out": "Und jetzt vergleich", "states": [{"at": "keine Angst vor", "state": "check"}, {"at": "Sie hat Angst", "state": "dim+check"}]},
+   {"id": "n_buch0", "type": "node", "x": 760, "y": 660, "w": 360, "h": 120, "label": "das dicke Buch", "size": 42, "color": "kids", "in": "Sie hat Angst",
+    "out": "Und jetzt vergleich", "states": [{"at": "Sie hat Angst", "state": "heavy+red"}, {"at": "Wo fängt man", "state": "heavy+red+question"}]},
+   {"id": "t3", "type": "tag", "text": "120 Seiten – *alle gleich wichtig*?", "x": 560, "y": 860, "color": "rose", "in": "und jede schaut", "out": "Und jetzt vergleich"}
+  ]},
+  {"at": "Und jetzt vergleich", "chord": "A", "elements": [
+   {"id": "t4", "type": "tag", "text": "Und jetzt *vergleich*.", "x": 560, "y": 700, "color": "plum", "in": "Und jetzt vergleich", "out": "Schau dir die"}
+  ]},
+  {"at": "Schau dir die", "chord": "G", "elements": [
+   {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 270, "nodeH": 86, "rowGap": 140, "in": "Schau dir die", "keep": true, "out": "end",
+    "levels": [
+     [{"id": "top", "label": "Pias Stoff", "color": "kids", "size": 40, "in": "Schau dir die"}],
+     [{"id": "ab", "label": "Arbeitsblätter", "color": "fresh", "size": 32, "in": "Arbeitsblätter"},
+      {"id": "heft", "label": "Heft", "color": "fresh", "size": 38, "in": "Das Heft",
+       "states": [{"at": "Im Heft kennt", "state": "glow"}, {"at": "Pia zieht das", "state": "gold"}]},
+      {"id": "buch", "label": "Buch", "color": "idea", "size": 38, "in": "Das Buch",
+       "states": [{"at": "Sie tippt aufs", "state": "heavy+red"}, {"at": "Im Heft kennt", "state": "red"}, {"at": "einen Eingang", "state": "gold+check"}]}]
+    ],
+    "links": [{"from": "top", "to": "ab", "style": "gold", "in": "Arbeitsblätter"}, {"from": "top", "to": "heft", "style": "gold", "in": "Das Heft"},
+              {"from": "top", "to": "buch", "style": "gold", "in": "Das Buch"}]},
+   {"id": "n_buch", "type": "node", "x": 836, "y": 800, "w": 260, "h": 100, "label": "120 Seiten", "sub": "alle gleich wichtig?", "size": 30, "color": "kids",
+    "in": "Das Buch+0.6", "keep": true, "out": "end", "states": [{"at": "Sie tippt aufs", "state": "red"}]},
+   {"id": "n_heft", "type": "node", "x": 540, "y": 800, "w": 260, "h": 100, "label": "12 Seiten", "sub": "meine Schrift", "size": 30, "color": "fresh",
+    "in": "in Pias eigener", "keep": true, "out": "end", "states": [{"at": "Im Heft kennt", "state": "glow"}, {"at": "Minuten liest sie", "state": "gold"}]},
+   {"id": "n_ab", "type": "node", "x": 244, "y": 800, "w": 260, "h": 100, "label": "3 Blätter", "size": 30, "color": "fresh", "in": "Arbeitsblätter+0.5", "keep": true, "out": "end"},
+   {"id": "n_burg", "type": "node", "x": 540, "y": 930, "w": 260, "h": 90, "label": "Burg", "sub": "selbst gemalt", "size": 30, "color": "fresh", "icon": "house",
+    "in": "Die Burg mit", "keep": true, "out": "end", "states": [{"at": "Die Burg mit", "state": "check"}]},
+   {"id": "l1", "type": "link", "from": "ab", "to": "n_ab", "style": "gold", "in": "Arbeitsblätter+0.5", "keep": true, "out": "end"},
+   {"id": "l2", "type": "link", "from": "heft", "to": "n_heft", "style": "gold", "in": "in Pias eigener", "keep": true, "out": "end"},
+   {"id": "l3", "type": "link", "from": "buch", "to": "n_buch", "style": "gold", "in": "Das Buch+0.6", "keep": true, "out": "end"},
+   {"id": "l4", "type": "link", "from": "n_heft", "to": "n_burg", "style": "gold", "in": "Die Burg mit", "keep": true, "out": "end"},
+   {"id": "t5", "type": "tag", "text": "Welche Schublade macht *Sorgen*?", "x": 580, "y": 1080, "color": "rose", "in": "Welche dieser Schubladen", "out": "Im Heft kennt"}
+  ]},
+  {"at": "Weißt du noch", "chord": "A", "elements": [
+   {"id": "i_q2", "type": "icon", "kind": "question", "x": 640, "y": 1200, "size": 70, "in": "Weißt du noch", "out": "Pia zieht das"},
+   {"id": "t6", "type": "tag", "text": "Was liegt *in der Schultasche*?", "x": 600, "y": 1080, "color": "plum", "in": "Weißt du noch", "out": "Pia zieht das"}
+  ]},
+  {"at": "Pia zieht das", "chord": "D", "elements": [
+   {"id": "heft_p", "type": "prop", "kind": "notebook", "x": 430, "y": 1300, "w": 150, "h": 96, "text": "Burg", "size": 28, "z": 3.7, "in": "Pia zieht das", "out": "Dann schlägt sie"},
+   {"id": "buch_auf", "type": "prop", "kind": "notebook", "x": 420, "y": 1305, "w": 220, "h": 110, "text": ["Geschichte", "Burgen"], "size": 24, "z": 3.7, "in": "Dann schlägt sie", "keep": true, "out": "end"},
+   {"id": "n_seite", "type": "node", "x": 836, "y": 930, "w": 260, "h": 90, "label": "die Burg-Seite", "size": 30, "color": "idea", "in": "genau diese Seite", "keep": true, "out": "end",
+    "states": [{"at": "einen Eingang", "state": "gold+check"}]},
+   {"id": "l5", "type": "link", "from": "n_burg", "to": "n_seite", "style": "gold", "in": "genau diese Seite", "keep": true, "out": "end"},
+   {"id": "t7", "type": "tag", "text": "Jetzt hat es einen *Eingang*.", "x": 640, "y": 1080, "color": "plum", "in": "einen Eingang", "out": "Die Frage dafür"},
+   {"id": "t8", "type": "tag", "text": "Was steht schon *in deinem Heft*?", "x": 640, "y": 1080, "color": "rose", "in": "Die Frage dafür", "out": "end", "keep": true}
+  ]}
+ ],
+ "hits": [
+  {"at": "seit einer Stunde", "x": 300, "y": 1230},
+  {"at": "Sie hat Angst", "x": 760, "y": 660},
+  {"at": "Schau dir die", "x": 540, "y": 513},
+  {"at": "Sie tippt aufs", "x": 836, "y": 653},
+  {"at": "Im Heft kennt", "x": 540, "y": 653},
+  {"at": "Die Burg mit", "x": 540, "y": 930},
+  {"at": "genau diese Seite", "x": 836, "y": 930},
+  {"at": "einen Eingang", "x": 836, "y": 653}
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "slug": "alle-reden-schon-ueber-kapitel-fuenf",
+ "title": "Alle reden schon über Kapitel 5, ich bin noch bei 2.",
+ "cta": "teilen",
+ "hero": "pia0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 300, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Alle reden schon über Kapitel fünf.“", "card": ["Morgen Test.", "*Pia: erst Kapitel 2.*"]}
+ },
+ "script": {
+  "lockin": "Pia ist dreizehn. In der Pause reden Selin und Max beim Fenster über die Klöster. „Ich bin noch bei zwei“, denkt Pia und schiebt ihr Buch hinter den Rücken. Dabei fehlt den beiden gerade genau ein Stück aus Kapitel zwei.",
+  "block1": "Pia glaubt: Hinten sein heißt weniger wissen. Aber hör kurz hin. Selin fragt: „Warum mussten die Bauern dem Kloster was abgeben?“ Keiner weiß es.",
+  "rehook1": "Das ergibt gleich Sinn, wenn du die Schubladen siehst.",
+  "block2": "Kapitel fünf hat drei Schubladen: Beten, Bücher abschreiben und Abgaben der Bauern. Bei Beten und Abschreiben reden alle mit. Aber von den Abgaben führt eine Linie nach unten, zurück in Kapitel zwei: zum Grundherrn. Den kann Pia im Schlaf. Er gibt Land, die Bauern geben ihm einen Teil der Ernte. Und wer kennt Kapitel zwei gerade am besten?",
+  "rehook2": "Erinnerst du dich an das Buch hinter Pias Rücken? Da ist es wieder.",
+  "block3": "Pia holt es hervor. „Das ist Kapitel zwei. Das Kloster war ihr Grundherr.“ Selin beugt sich übers Buch: „Echt? Zeig mal.“ Und Pia fragt zurück: „Was ist bei den Klöstern sonst noch wichtig?“ Pia ist immer noch bei Kapitel zwei. Aber jetzt steht sie mittendrin.",
+  "closing": "Wer bei euch glaubt gerade, er ist hinten – und hat vielleicht das fehlende Stück?",
+  "cta": "Schick das jemandem, dessen Kind glaubt, es ist zu weit hinten."
+ },
+ "question": ["Wer glaubt bei euch, er ist hinten –", "und hat vielleicht das fehlende Stück?"],
+ "endcard": {"title": "Schick es weiter", "pill": "hierarchologie", "lines": ["Hinten sein heißt nicht", "weniger wissen."], "button": "Teilen"},
+ "scenes": [
+  {"at": "start", "chord": "Bm", "elements": [
+   {"id": "fenster", "type": "prop", "kind": "window", "x": 770, "y": 860, "w": 220, "h": 190, "out": "end:Schubladen siehst+0.15"},
+   {"id": "pia0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "dark", "skin": "tan", "shirt": "#E27D60", "pants": "#3F4E6E",
+    "x": 280, "look": "right", "mood": "worried", "keep": true, "out": "end",
+    "moods": [{"at": "Dabei fehlt den", "mood": "open"}, {"at": "Pia glaubt", "mood": "sad"}, {"at": "Keiner weiß es", "mood": "open"},
+              {"at": "Den kann Pia", "mood": "smile"}, {"at": "Und wer kennt", "mood": "wow"}, {"at": "Pia holt es", "mood": "smile"}, {"at": "steht sie mittendrin", "mood": "happy"}],
+    "gestures": [{"at": "Den kann Pia", "kind": "raise", "dur": 1.4}, {"at": "Das ist Kapitel", "kind": "point", "dur": 1.6}],
+    "talk": [["Das ist Kapitel", "end:ihr Grundherr"], ["Was ist bei", "end:noch wichtig"]],
+    "hop": "steht sie mittendrin"},
+   {"id": "buch0", "type": "prop", "kind": "book", "x": 360, "y": 1260, "w": 110, "h": 80, "color": "#7E9CC0", "z": 3.8, "in": "always", "out": "schiebt ihr Buch+0.8",
+    "moves": [{"at": "schiebt ihr Buch", "x": 215, "y": 1270, "dur": 0.8}]},
+   {"id": "buch_b", "type": "prop", "kind": "book", "x": 215, "y": 1270, "w": 110, "h": 80, "color": "#7E9CC0", "z": 2.5, "enter": "none", "in": "schiebt ihr Buch+0.8", "out": "end:Schubladen siehst+0.15"},
+   {"id": "selin0", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "black", "skin": "medium", "shirt": "#9ED9C3", "pants": "#4F5560",
+    "x": 640, "look": "right", "mood": "open", "in": "always", "out": "end:Schubladen siehst+0.15",
+    "moods": [{"at": "Keiner weiß es", "mood": "worried"}], "talk": [["Warum mussten die", "end:was abgeben"]]},
+   {"id": "max0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "blond", "skin": "light", "shirt": "#9CC7E8", "pants": "#4F6A8F",
+    "x": 880, "look": "left", "mood": "smile", "in": "always", "out": "end:Schubladen siehst+0.15",
+    "moods": [{"at": "Keiner weiß es", "mood": "worried"}], "gestures": [{"at": "Keiner weiß es", "kind": "shrug", "dur": 1.6}]},
+   {"id": "bs0", "type": "bubble", "from": "selin0", "text": "Kapitel 5: *Klöster* …", "x": 760, "y": 1000, "maxW": 260, "size": 32, "in": "always", "out": "Pia glaubt"},
+   {"id": "b1", "type": "thought", "from": "pia0", "text": "Alle reden schon über Kapitel *fünf*.", "x": 360, "y": 960, "maxW": 270, "size": 34, "in": "always", "out": "Ich bin noch"},
+   {"id": "b2", "type": "thought", "from": "pia0", "text": "Ich bin noch bei *zwei*.", "x": 360, "y": 960, "maxW": 250, "size": 36, "in": "Ich bin noch", "out": "Dabei fehlt den"},
+   {"id": "i_rain", "type": "icon", "kind": "rain", "x": 180, "y": 1050, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Keiner weiß es"},
+   {"id": "i_heart", "type": "icon", "kind": "heart", "x": 280, "y": 1310, "size": 44, "beat": true, "bpm": 126, "z": 3.6, "in": "always", "out": "Keiner weiß es"},
+   {"id": "t1", "type": "tag", "text": "Pia, dreizehn: *morgen Test*", "x": 560, "y": 540, "color": "plum", "in": "Pia ist", "out": "Ich bin noch"},
+   {"id": "t2", "type": "tag", "text": "Den beiden fehlt *ein Stück*.", "x": 560, "y": 540, "color": "rose", "in": "Dabei fehlt den", "out": "Pia glaubt"}
+  ]},
+  {"at": "Pia glaubt", "chord": "F#m", "elements": [
+   {"id": "t3", "type": "tag", "text": "hinten heißt *weniger wissen*?", "x": 560, "y": 560, "color": "rose", "in": "Pia glaubt", "out": "Aber hör kurz"},
+   {"id": "bs1", "type": "bubble", "from": "selin0", "text": "Warum mussten die Bauern dem Kloster was *abgeben*?", "x": 720, "y": 960, "maxW": 330, "size": 30, "in": "Warum mussten die", "out": "Das ergibt gleich"},
+   {"id": "i_q1", "type": "icon", "kind": "question", "x": 880, "y": 1060, "size": 64, "in": "Keiner weiß es", "out": "end:Schubladen siehst+0.15"},
+   {"id": "i_q2", "type": "icon", "kind": "question", "x": 560, "y": 1090, "size": 56, "in": "Keiner weiß es+0.3", "out": "end:Schubladen siehst+0.15"}
+  ]},
+  {"at": "Das ergibt gleich", "chord": "A", "elements": [
+   {"id": "t4", "type": "tag", "text": "Gleich *ergibt es Sinn*.", "x": 560, "y": 600, "color": "plum", "in": "Das ergibt gleich", "out": "end:Schubladen siehst+0.15"}
+  ]},
+  {"at": "end:Schubladen siehst+0.15", "chord": "G", "elements": [
+   {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 270, "nodeH": 86, "rowGap": 140, "in": "end:Schubladen siehst+0.15", "keep": true, "out": "end",
+    "levels": [
+     [{"id": "top", "label": "Kapitel 5: Klöster", "color": "kids", "size": 38, "in": "end:Schubladen siehst+0.15"}],
+     [{"id": "beten", "label": "Beten", "color": "fresh", "size": 36, "in": "Schubladen Beten"},
+      {"id": "abschr", "label": "Abschreiben", "color": "fresh", "size": 34, "in": "Bücher abschreiben"},
+      {"id": "abg", "label": "Abgaben", "color": "idea", "size": 36, "in": "Abgaben der Bauern",
+       "states": [{"at": "Aber von den", "state": "red"}, {"at": "Das Kloster war", "state": "gold"}]}]
+    ],
+    "links": [{"from": "top", "to": "beten", "style": "gold", "in": "Schubladen Beten"}, {"from": "top", "to": "abschr", "style": "gold", "in": "Bücher abschreiben"},
+              {"from": "top", "to": "abg", "style": "gold", "in": "Abgaben der Bauern"}]},
+   {"id": "e_beten", "type": "node", "x": 244, "y": 790, "w": 260, "h": 100, "label": "Mönche, Nonnen", "sub": "reden alle mit", "size": 28, "color": "paper",
+    "in": "Bei Beten und", "keep": true, "out": "end", "states": [{"at": "Bei Beten und", "state": "check"}]},
+   {"id": "e_abschr", "type": "node", "x": 540, "y": 790, "w": 260, "h": 100, "label": "mit der Hand", "sub": "reden alle mit", "size": 28, "color": "paper",
+    "in": "und Abschreiben reden", "keep": true, "out": "end", "states": [{"at": "und Abschreiben reden", "state": "check"}]},
+   {"id": "e_warum", "type": "node", "x": 836, "y": 790, "w": 260, "h": 100, "label": "Warum?", "size": 34, "color": "kids",
+    "in": "Aber von den", "keep": true, "out": "end", "states": [{"at": "Aber von den", "state": "question+red"}, {"at": "Das Kloster war", "state": "check"}]},
+   {"id": "n_grund", "type": "node", "x": 836, "y": 960, "w": 280, "h": 104, "label": "Kapitel 2: Grundherr", "sub": "Land gegen Ernte", "size": 28, "color": "fresh",
+    "in": "zum Grundherrn", "keep": true, "out": "end",
+    "states": [{"at": "Den kann Pia", "state": "glow"}, {"at": "Und wer kennt", "state": "glow"}, {"at": "Das Kloster war", "state": "gold+check"}]},
+   {"id": "l1", "type": "link", "from": "beten", "to": "e_beten", "style": "gold", "in": "Bei Beten und", "keep": true, "out": "end"},
+   {"id": "l2", "type": "link", "from": "abschr", "to": "e_abschr", "style": "gold", "in": "und Abschreiben reden", "keep": true, "out": "end"},
+   {"id": "l3", "type": "link", "from": "abg", "to": "e_warum", "style": "gold", "in": "Aber von den", "keep": true, "out": "end"},
+   {"id": "l4", "type": "link", "from": "e_warum", "to": "n_grund", "style": "red", "in": "eine Linie nach", "keep": true, "out": "end"},
+   {"id": "t5", "type": "tag", "text": "Wer kennt *Kapitel 2* am besten?", "x": 560, "y": 1110, "color": "rose", "in": "Und wer kennt", "out": "Erinnerst du dich"}
+  ]},
+  {"at": "Erinnerst du dich", "chord": "A", "elements": [
+   {"id": "buch1", "type": "prop", "kind": "book", "x": 215, "y": 1270, "w": 110, "h": 80, "color": "#7E9CC0", "z": 2.5, "in": "Erinnerst du dich", "out": "Pia holt es"},
+   {"id": "t6", "type": "tag", "text": "Das Buch hinter dem Rücken", "x": 560, "y": 1110, "color": "plum", "in": "Erinnerst du dich", "out": "Pia holt es"}
+  ]},
+  {"at": "Pia holt es", "chord": "D", "elements": [
+   {"id": "buch2", "type": "prop", "kind": "book", "x": 380, "y": 1250, "w": 130, "h": 90, "color": "#7E9CC0", "text": "Kap. 2", "size": 22, "z": 3.8, "in": "Pia holt es", "keep": true, "out": "end"},
+   {"id": "selin1", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "black", "skin": "medium", "shirt": "#9ED9C3", "pants": "#4F5560",
+    "x": 600, "look": "left", "mood": "open", "in": "Pia holt es", "keep": true, "out": "end",
+    "moods": [{"at": "Echt Zeig mal", "mood": "wow"}, {"at": "steht sie mittendrin", "mood": "happy"}], "talk": [["Echt Zeig mal", "end:Zeig mal"]]},
+   {"id": "max1", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "blond", "skin": "light", "shirt": "#9CC7E8", "pants": "#4F6A8F",
+    "x": 800, "look": "left", "mood": "smile", "in": "Pia holt es", "keep": true, "out": "end", "moods": [{"at": "steht sie mittendrin", "mood": "happy"}]},
+   {"id": "bp1", "type": "bubble", "from": "pia0", "text": "Das ist Kapitel *zwei*. Das Kloster war ihr *Grundherr*.", "x": 360, "y": 1040, "maxW": 300, "size": 30, "in": "Das ist Kapitel", "out": "Selin beugt sich"},
+   {"id": "bs2", "type": "bubble", "from": "selin1", "text": "*Echt?* Zeig mal.", "x": 520, "y": 1080, "maxW": 220, "size": 32, "in": "Echt Zeig mal", "out": "Und Pia fragt"},
+   {"id": "bp2", "type": "bubble", "from": "pia0", "text": "Was ist bei den Klöstern sonst noch *wichtig*?", "x": 380, "y": 1040, "maxW": 300, "size": 30, "in": "Was ist bei", "out": "Pia ist immer"},
+   {"id": "t7", "type": "tag", "text": "immer noch *bei Kapitel 2*", "x": 560, "y": 1110, "color": "plum", "in": "Pia ist immer", "out": "Aber jetzt steht"},
+   {"id": "t8", "type": "tag", "text": "Jetzt steht sie *mittendrin*.", "x": 560, "y": 1110, "color": "rose", "in": "Aber jetzt steht", "keep": true, "out": "end"}
+  ]}
+ ],
+ "hits": [
+  {"at": "schiebt ihr Buch", "x": 280, "y": 1230},
+  {"at": "Keiner weiß es", "x": 880, "y": 1060},
+  {"at": "end:Schubladen siehst+0.15", "x": 540, "y": 513},
+  {"at": "Bei Beten und", "x": 244, "y": 790},
+  {"at": "eine Linie nach", "x": 836, "y": 880},
+  {"at": "Den kann Pia", "x": 836, "y": 960},
+  {"at": "Das Kloster war", "x": 836, "y": 790},
+  {"at": "steht sie mittendrin", "x": 560, "y": 1110}
+ ]
+}
