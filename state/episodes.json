@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/zzR6SUBTMeToLXZtStNo",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (geplante Aufgabe, 04:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-25-morgen-jeden-tag-nachrichten-wegen-mir",
+   "slug": "jeden-tag-nachrichten-wegen-mir",
+   "titel": "Jetzt gibt’s jeden Tag Nachrichten wegen mir.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Jetzt gibt's jeden Tag Nachrichten wegen mir.",
+   "thema": "Jonas hat aus drei Nachrichten in drei Wochen ein Etikett für die Zukunft gemacht: jeden Tag, wegen mir. Papa fragt: „An welchem Tag kam welche?“ Fünf Schubladen Montag bis Freitag – alle drei liegen am Dienstag (Heft, Turnsackerl, Hausübung), nach dem Fußballtraining am Montagabend. Die Fußballtasche hat Jonas noch nie vergessen; jetzt packt er die Schultasche vor dem Training und stellt sie daneben. Dienstag kein Piepsen, Freitag schon (Lineal). Nicht wegen mir. Wegen Montagabend.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein „jeden Tag“ nach Tagen sortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Jeden Tag Nachrichten wegen mir.“"
+   },
+   "rehooks": "Nr. 6 angepasst, Nr. 24 angepasst",
+   "engagement": "E01, E04, E05, E07, E08",
+   "stimme": {
+    "flow_id": "zzR6SUBTMeToLXZtStNo",
+    "hook_a": {
+     "session_id": "76lIdwLK3ZGJLrjVJXpJ",
+     "generation_id": "gCVD17m2ZExVNYqpSpjH"
+    },
+    "main": {
+     "session_id": "n5gtXkWR9o9pDarzmdOx",
+     "generation_id": "lNutSbPtibTTeP4a6mKx"
+    }
+   },
+   "dauer": {
+    "a": 92.47
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-18 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/FwUZEwrGhW.mp4",
+    "antwort": [
+     {
+      "postId": "cmy2h1is30lvxp606kbm8b35g",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy2h1isp0lvyp606tllndep7",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy2h1it70lvzp606jfnkyrps",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy2h1itr0lw0p606pbg03ob7",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-25",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 115",
+   "reihe": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "angst": "Angst, dass die Eltern alles erfahren, bevor ich es erzählen kann (Hausübung, Noten)",
+   "zeile": 115,
+   "kind": "Jonas, zwölf, 2. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/zzR6SUBTMeToLXZtStNo",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 25.12.2026 (geplante Aufgabe, 04:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-25-morgen-hat-dich-deine-mama-schon-angerufen",
    "slug": "hat-dich-deine-mama-schon-angerufen",
    "titel": "„Hat dich deine Mama schon angerufen?“",

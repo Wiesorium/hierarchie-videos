@@ -1944,10 +1944,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Jetzt gibt's jeden Tag Nachrichten wegen mir.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-25-morgen-jeden-tag-nachrichten-wegen-mir",
+     "titel": "Jetzt gibt’s jeden Tag Nachrichten wegen mir.",
+     "online": "2027-02-18 12:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-25"
     },
     {
      "winkel": "Versagensangst vor Eltern",
