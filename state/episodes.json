@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/VDxUBe28j4ozfSBfnJDW",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 26.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-26-abend-kein-spielen-kein-handy",
+   "slug": "kein-spielen-kein-handy",
+   "titel": "Daheim gibt's die ganze Woche nur noch Lernen – kein Spielen, kein Handy.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Daheim gibt's die ganze Woche nur noch Lernen – kein Spielen, kein Handy.",
+   "thema": "Abendessen am Anfang der Testwoche; Papa beschließt „nur noch Lernen“. Fabian traut sich nicht zu fragen, ob er am Mittwoch klettern darf – es könnte klingen, als wär ihm der Test egal. Für Papa sind Handy und Klettern dasselbe (kein Lernen), für Fabian zwei Schubladen: Handy nimmt Kraft, Klettern übt dranbleiben. Schritt: Fabian zeigt Papa die Schubladen im Heft, gibt das Handy freiwillig ab und bittet ums Klettern; Papa: „Wenn du's so eingeteilt hast, geh klettern.“",
+   "cta": "eltern",
+   "cta_text": "Frag heute nicht „Hast du genug gelernt?“, sondern „Welche Pause gibt dir Kraft?“ Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Kein Spielen, kein Handy.“"
+   },
+   "rehooks": "Nr. 40, Nr. 19 angepasst",
+   "engagement": "E03, E01, E06, E09, E07, E10",
+   "stimme": {
+    "flow_id": "VDxUBe28j4ozfSBfnJDW",
+    "hook_a": {
+     "session_id": "QbWJtlJcLppop0xgESNa",
+     "generation_id": "zhP6vShdpuvgdcPcYHeo"
+    },
+    "main": {
+     "session_id": "Vd3kemRe7OldJIYJ2ddY",
+     "generation_id": "GIkZyFRrn3BvPZjsx5AD"
+    }
+   },
+   "dauer": {
+    "a": 92.1
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-27 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/SuXnu973ma.mp4",
+    "antwort": [
+     {
+      "postId": "cmy4sqe1d0azoll08xjjcfi13",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy4sqe2b0azpll08owevqiga",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy4sqe340azqll080jyng37s",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy4sqe530azrll08mawdajme",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-26",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 190",
+   "reihe": "Angst vor mehreren Tests in einer Woche",
+   "angst": "Angst vor mehreren Tests in einer Woche",
+   "zeile": 190,
+   "kind": "Fabian, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/VDxUBe28j4ozfSBfnJDW",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 26.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-26-abend-ich-geh-unter",
    "slug": "ich-geh-unter",
    "titel": "Ich geh unter.",

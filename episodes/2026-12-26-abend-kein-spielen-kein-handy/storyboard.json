@@ -1,0 +1,991 @@
+{
+ "slug": "kein-spielen-kein-handy",
+ "title": "Daheim gibt's die ganze Woche nur noch Lernen – kein Spielen, kein Handy.",
+ "cta": "eltern",
+ "hero": "fabian0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Kein Spielen, kein Handy.“",
+   "card": [
+    "Mittwoch Klettern.",
+    "*Fällt diese Woche aus?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Daheim gibt's die ganze Woche nur noch Lernen.“ Fabian ist zwölf, und Papa hat das beim Abendessen gerade beschlossen. Fabian nickt. Nur eine Frage traut er sich nicht zu stellen.",
+  "block1": "„Und Klettern am Mittwoch?“ Er hat Angst, dann klingt es so, als wär ihm der Test egal. Für Papa ist Klettern wie Handy: kein Lernen. Für Fabian sind das zwei ganz verschiedene Schubladen.",
+  "rehook1": "Es gibt nämlich zwei Arten von Pausen.",
+  "block2": "Schau dir Fabians Woche in Schubladen an. Lernen: zwei Mathe-Blätter, zehn Vokabeln, vier Seiten Physik. Handy: nur kurz schauen, und schon ist eine Stunde weg. Klettern: Vorigen Mittwoch ist er dreimal an derselben Stelle abgerutscht. Beim vierten Mal war er oben. Vergleich die beiden Pausen. Welche nimmt dem Lernen Kraft, und welche gibt ihm welche? Beim Klettern übt Fabian genau das, was er diese Woche braucht: dranbleiben.",
+  "rehook2": "Und dann ist Folgendes passiert: Fabian stellt seine Frage doch.",
+  "block3": "Nach dem Essen zeigt Fabian Papa die Schubladen im Heft. „Lernen ist eingeteilt. Das Handy kann die ganze Woche in der Lade bleiben. Aber Klettern brauch ich.“ Papa schaut lange aufs Heft. „Wenn du's so eingeteilt hast, geh klettern. Und nachher frag ich dich die Vokabeln ab.“ Am Mittwoch hängt Fabian wieder an der Wand. Dranbleiben, Griff für Griff.",
+  "closing": "Welche Pause würde dein Kind nie hergeben?",
+  "cta": "Frag heute nicht „Hast du genug gelernt?“, sondern „Welche Pause gibt dir Kraft?“ Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Welche Pause würde dein Kind",
+  "nie hergeben?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "Statt „Genug gelernt?“:",
+   "„Welche Pause gibt dir Kraft?“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 930,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "out": "Schau dir Fabians"
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#A9C3A2",
+     "pants": "#5A5F6B",
+     "x": 610,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "Schau dir Fabians",
+     "in": "always"
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#34466E",
+     "pants": "#4F5560",
+     "x": 880,
+     "look": "left",
+     "mood": "open",
+     "keep": true,
+     "out": "Schau dir Fabians",
+     "in": "always",
+     "talk": [
+      [
+       "Papa hat das",
+       "end:gerade beschlossen"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Papa hat das",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 600,
+     "w": 680,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller_f",
+     "type": "prop",
+     "kind": "plate",
+     "x": 360,
+     "y": 1348,
+     "w": 120,
+     "z": 3.6,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller_m",
+     "type": "prop",
+     "kind": "plate",
+     "x": 610,
+     "y": 1348,
+     "w": 120,
+     "z": 3.6,
+     "in": "always",
+     "out": "Schau dir Fabians"
+    },
+    {
+     "id": "teller_p",
+     "type": "prop",
+     "kind": "plate",
+     "x": 850,
+     "y": 1348,
+     "w": 120,
+     "z": 3.6,
+     "in": "always",
+     "out": "Schau dir Fabians"
+    },
+    {
+     "id": "handy",
+     "type": "prop",
+     "kind": "phone",
+     "x": 470,
+     "y": 1325,
+     "w": 44,
+     "h": 78,
+     "z": 3.7,
+     "in": "always",
+     "out": "in der Lade"
+    },
+    {
+     "id": "i_x",
+     "type": "icon",
+     "kind": "cross",
+     "x": 470,
+     "y": 1250,
+     "size": 54,
+     "in": "always",
+     "out": "Es gibt nämlich"
+    },
+    {
+     "id": "fabian0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#4FB3B0",
+     "pants": "#7A7F87",
+     "x": 270,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Fabian nickt",
+       "mood": "worried"
+      },
+      {
+       "at": "Schau dir Fabians",
+       "mood": "open"
+      },
+      {
+       "at": "Beim Klettern übt",
+       "mood": "smile"
+      },
+      {
+       "at": "Und dann ist",
+       "mood": "worried"
+      },
+      {
+       "at": "Aber Klettern brauch",
+       "mood": "open"
+      },
+      {
+       "at": "geh klettern",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Vergleich die beiden",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "hängt Fabian wieder",
+       "kind": "cheer",
+       "dur": 1.6
+      }
+     ],
+     "moves": [
+      {
+       "at": "Nach dem Essen",
+       "x": 380,
+       "dur": 0.8
+      }
+     ],
+     "talk": [
+      [
+       "Lernen ist eingeteilt",
+       "end:brauch ich"
+      ]
+     ],
+     "hop": "hängt Fabian wieder"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "fabian0",
+     "text": "Kein Spielen, kein *Handy*.",
+     "x": 400,
+     "y": 990,
+     "maxW": 260,
+     "size": 36,
+     "in": "always",
+     "out": "Daheim"
+    },
+    {
+     "id": "b2",
+     "type": "thought",
+     "from": "fabian0",
+     "text": "Daheim gibt's die ganze Woche nur noch *Lernen*.",
+     "x": 420,
+     "y": 980,
+     "maxW": 300,
+     "size": 30,
+     "in": "Daheim",
+     "out": "Fabian nickt"
+    },
+    {
+     "id": "bp0",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Diese Woche: nur *Lernen*.",
+     "x": 700,
+     "y": 880,
+     "maxW": 260,
+     "size": 32,
+     "in": "Papa hat das",
+     "out": "Nur eine Frage"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 170,
+     "y": 1080,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Schau dir Fabians"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 270,
+     "y": 1302,
+     "size": 38,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Es gibt nämlich"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Fabian, zwölf: *Abendessen*",
+     "x": 560,
+     "y": 520,
+     "color": "plum",
+     "in": "Fabian ist",
+     "out": "Fabian nickt"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "eine Frage: *traut er sich nicht*",
+     "x": 560,
+     "y": 520,
+     "color": "rose",
+     "in": "Nur eine Frage",
+     "out": "Und Klettern am"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 420,
+     "y": 1120,
+     "size": 60,
+     "in": "Nur eine Frage",
+     "out": "Und Klettern am"
+    }
+   ]
+  },
+  {
+   "at": "Und Klettern am",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "b3",
+     "type": "thought",
+     "from": "fabian0",
+     "text": "Und *Klettern* am Mittwoch?",
+     "x": 420,
+     "y": 980,
+     "maxW": 260,
+     "size": 34,
+     "in": "Und Klettern am",
+     "out": "Für Papa ist"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Angst: klingt nach *egal*",
+     "x": 560,
+     "y": 520,
+     "color": "rose",
+     "in": "Er hat Angst",
+     "out": "Für Papa ist"
+    },
+    {
+     "id": "n_handy",
+     "type": "node",
+     "x": 300,
+     "y": 680,
+     "w": 280,
+     "h": 100,
+     "label": "Handy",
+     "size": 40,
+     "color": "ice",
+     "in": "wie Handy",
+     "out": "Es gibt nämlich",
+     "states": [
+      {
+       "at": "kein Lernen",
+       "state": "cross"
+      }
+     ]
+    },
+    {
+     "id": "n_klett",
+     "type": "node",
+     "x": 780,
+     "y": 680,
+     "w": 280,
+     "h": 100,
+     "label": "Klettern",
+     "size": 40,
+     "color": "kids",
+     "in": "Für Papa ist",
+     "out": "Es gibt nämlich",
+     "states": [
+      {
+       "at": "kein Lernen",
+       "state": "cross"
+      },
+      {
+       "at": "verschiedene Schubladen",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Für Papa: *kein Lernen*",
+     "x": 540,
+     "y": 830,
+     "color": "plum",
+     "in": "kein Lernen",
+     "out": "Für Fabian sind"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Für Fabian: *zwei Schubladen*",
+     "x": 540,
+     "y": 830,
+     "color": "rose",
+     "in": "Für Fabian sind",
+     "out": "Es gibt nämlich"
+    }
+   ]
+  },
+  {
+   "at": "Es gibt nämlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st1",
+     "type": "stamp",
+     "text": "zwei Arten von Pausen",
+     "x": 540,
+     "y": 720,
+     "rot": -0.06,
+     "size": 54,
+     "in": "zwei Arten",
+     "out": "Schau dir Fabians"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir Fabians",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 96,
+     "rowGap": 140,
+     "in": "Schau dir Fabians",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "die ganze Woche",
+        "color": "idea",
+        "size": 40,
+        "in": "Schau dir Fabians"
+       }
+      ],
+      [
+       {
+        "id": "lern",
+        "label": "Lernen",
+        "color": "fresh",
+        "size": 38,
+        "in": "Schubladen an Lernen",
+        "states": [
+         {
+          "at": "Lernen ist eingeteilt",
+          "state": "check"
+         }
+        ]
+       },
+       {
+        "id": "handy2",
+        "label": "Handy",
+        "color": "ice",
+        "size": 38,
+        "in": "Handy nur kurz",
+        "states": [
+         {
+          "at": "nimmt dem Lernen",
+          "state": "red"
+         },
+         {
+          "at": "in der Lade",
+          "state": "cross"
+         }
+        ]
+       },
+       {
+        "id": "klett",
+        "label": "Klettern",
+        "color": "kids",
+        "size": 38,
+        "in": "Klettern Vorigen",
+        "states": [
+         {
+          "at": "gibt ihm welche",
+          "state": "gold"
+         },
+         {
+          "at": "geh klettern",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "lern",
+       "style": "gold",
+       "in": "Schubladen an Lernen"
+      },
+      {
+       "from": "top",
+       "to": "handy2",
+       "style": "gold",
+       "in": "Handy nur kurz"
+      },
+      {
+       "from": "top",
+       "to": "klett",
+       "style": "gold",
+       "in": "Klettern Vorigen"
+      }
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "node",
+     "x": 244,
+     "y": 790,
+     "w": 260,
+     "h": 76,
+     "label": "2 Mathe-Blätter",
+     "size": 28,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "Schubladen an Lernen+0.6"
+    },
+    {
+     "id": "l2",
+     "type": "node",
+     "x": 244,
+     "y": 882,
+     "w": 260,
+     "h": 76,
+     "label": "10 Vokabeln",
+     "size": 28,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "Vokabeln-0.5"
+    },
+    {
+     "id": "l3",
+     "type": "node",
+     "x": 244,
+     "y": 974,
+     "w": 260,
+     "h": 76,
+     "label": "4 Seiten Physik",
+     "size": 28,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "Seiten Physik-0.4"
+    },
+    {
+     "id": "h1",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 260,
+     "h": 76,
+     "label": "kurz schauen",
+     "size": 28,
+     "color": "ice",
+     "keep": true,
+     "out": "end",
+     "in": "nur kurz schauen"
+    },
+    {
+     "id": "h2",
+     "type": "node",
+     "x": 540,
+     "y": 882,
+     "w": 260,
+     "h": 76,
+     "label": "1 Stunde weg",
+     "size": 28,
+     "color": "kids",
+     "keep": true,
+     "out": "end",
+     "in": "Stunde weg",
+     "states": [
+      {
+       "at": "Stunde weg",
+       "state": "shake"
+      }
+     ]
+    },
+    {
+     "id": "k1",
+     "type": "node",
+     "x": 836,
+     "y": 790,
+     "w": 260,
+     "h": 76,
+     "label": "dreimal abgerutscht",
+     "size": 26,
+     "color": "kids",
+     "keep": true,
+     "out": "end",
+     "in": "derselben Stelle"
+    },
+    {
+     "id": "k2",
+     "type": "node",
+     "x": 836,
+     "y": 882,
+     "w": 260,
+     "h": 76,
+     "label": "4. Mal: oben",
+     "size": 28,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "war er oben",
+     "states": [
+      {
+       "at": "war er oben",
+       "state": "check"
+      },
+      {
+       "at": "dranbleiben",
+       "state": "glow+check"
+      },
+      {
+       "at": "Und dann ist",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "ll1",
+     "type": "link",
+     "from": "lern",
+     "to": "l1",
+     "style": "gold",
+     "in": "Schubladen an Lernen+0.6",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ll2",
+     "type": "link",
+     "from": "l1",
+     "to": "l2",
+     "style": "gold",
+     "in": "Vokabeln-0.5",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ll3",
+     "type": "link",
+     "from": "l2",
+     "to": "l3",
+     "style": "gold",
+     "in": "Seiten Physik-0.4",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lh1",
+     "type": "link",
+     "from": "handy2",
+     "to": "h1",
+     "style": "gold",
+     "in": "nur kurz schauen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lh2",
+     "type": "link",
+     "from": "h1",
+     "to": "h2",
+     "style": "gold",
+     "in": "Stunde weg",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lk1",
+     "type": "link",
+     "from": "klett",
+     "to": "k1",
+     "style": "gold",
+     "in": "derselben Stelle",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lk2",
+     "type": "link",
+     "from": "k1",
+     "to": "k2",
+     "style": "gold",
+     "in": "war er oben",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t_h",
+     "type": "tag",
+     "text": "nimmt *Kraft*",
+     "x": 540,
+     "y": 985,
+     "color": "rose",
+     "in": "nimmt dem Lernen",
+     "out": "Nach dem Essen"
+    },
+    {
+     "id": "t_k",
+     "type": "tag",
+     "text": "gibt *Kraft*",
+     "x": 836,
+     "y": 985,
+     "color": "plum",
+     "in": "gibt ihm welche",
+     "out": "Nach dem Essen"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Vergleich die beiden *Pausen*.",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Vergleich die beiden",
+     "out": "Welche nimmt"
+    },
+    {
+     "id": "t6b",
+     "type": "tag",
+     "text": "Welche nimmt, welche *gibt*?",
+     "x": 640,
+     "y": 1085,
+     "color": "rose",
+     "in": "Welche nimmt",
+     "out": "Beim Klettern übt"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Klettern übt: *dranbleiben*",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Beim Klettern übt",
+     "out": "Und dann ist"
+    }
+   ]
+  },
+  {
+   "at": "Und dann ist",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Fabian *fragt doch*.",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Und dann ist",
+     "out": "Nach dem Essen"
+    }
+   ]
+  },
+  {
+   "at": "Nach dem Essen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 500,
+     "y": 1318,
+     "w": 140,
+     "h": 86,
+     "text": [
+      "Woche"
+     ],
+     "size": 20,
+     "z": 3.7,
+     "in": "Nach dem Essen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "papa1",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "grey",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#34466E",
+     "pants": "#4F5560",
+     "x": 930,
+     "look": "left",
+     "mood": "open",
+     "keep": true,
+     "out": "end",
+     "in": "Nach dem Essen",
+     "moods": [
+      {
+       "at": "Papa schaut lange",
+       "mood": "neutral"
+      },
+      {
+       "at": "geh klettern",
+       "mood": "smile"
+      },
+      {
+       "at": "Und nachher frag",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Papa schaut lange",
+       "kind": "think",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Wenn du's so",
+       "end:Vokabeln ab"
+      ]
+     ]
+    },
+    {
+     "id": "bf1",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Lernen ist *eingeteilt*.",
+     "x": 470,
+     "y": 1050,
+     "maxW": 260,
+     "size": 32,
+     "in": "Lernen ist eingeteilt",
+     "out": "Das Handy kann"
+    },
+    {
+     "id": "bf2",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Das Handy bleibt in der *Lade*.",
+     "x": 480,
+     "y": 1050,
+     "maxW": 280,
+     "size": 30,
+     "in": "Das Handy kann",
+     "out": "Aber Klettern brauch"
+    },
+    {
+     "id": "bf3",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Aber *Klettern* brauch ich.",
+     "x": 480,
+     "y": 1050,
+     "maxW": 260,
+     "size": 32,
+     "in": "Aber Klettern brauch",
+     "out": "Papa schaut lange"
+    },
+    {
+     "id": "bp1",
+     "type": "bubble",
+     "from": "papa1",
+     "text": "Dann geh *klettern*.",
+     "x": 690,
+     "y": 1020,
+     "maxW": 240,
+     "size": 32,
+     "in": "Wenn du's so",
+     "out": "Und nachher frag"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "nachher: *Vokabeln abfragen*",
+     "x": 600,
+     "y": 1085,
+     "color": "plum",
+     "in": "Und nachher frag",
+     "out": "Am Mittwoch hängt"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Mittwoch: *Klettern*",
+     "x": 600,
+     "y": 1085,
+     "color": "plum",
+     "in": "Am Mittwoch hängt",
+     "out": "Dranbleiben Griff"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Welche Pause gibt *Kraft*?",
+     "x": 600,
+     "y": 1085,
+     "color": "rose",
+     "in": "Dranbleiben Griff",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Papa hat das",
+   "x": 700,
+   "y": 880
+  },
+  {
+   "at": "Und Klettern am",
+   "x": 420,
+   "y": 980
+  },
+  {
+   "at": "verschiedene Schubladen",
+   "x": 780,
+   "y": 680
+  },
+  {
+   "at": "zwei Arten",
+   "x": 540,
+   "y": 720
+  },
+  {
+   "at": "Schau dir Fabians",
+   "x": 540,
+   "y": 518
+  },
+  {
+   "at": "nimmt dem Lernen",
+   "x": 540,
+   "y": 658
+  },
+  {
+   "at": "gibt ihm welche",
+   "x": 836,
+   "y": 658
+  },
+  {
+   "at": "geh klettern",
+   "x": 836,
+   "y": 658
+  }
+ ]
+}
