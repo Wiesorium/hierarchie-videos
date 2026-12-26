@@ -10,6 +10,77 @@
    "zeile": 190,
    "kind": "Fabian, zwölf, 2. Klasse Gymnasium",
    "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/VDxUBe28j4ozfSBfnJDW",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 26.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-26-abend-mathe-war-eh-leicht-oder",
+   "slug": "mathe-war-eh-leicht-oder",
+   "titel": "„Mathe war eh leicht, oder?“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Mathe war eh leicht, oder?“",
+   "thema": "Gang nach dem Mathetest (Dienstag); Max: „Mathe war eh leicht, oder? Bei der Drei kommt sechzig Grad raus.“ Fabian hat fünfundfünfzig und sitzt im Kopf wieder im Test. Der fertige Test ist eine Schublade, die nur die Fragen der anderen wieder aufziehen; daneben wartet Englisch (zehn Vokabeln fehlen). Schritt: „Mathe ist zu. Fragst du mich die Vokabeln ab? Ich frag dich auch.“ – zwölf Stationen im Bus, daheim fehlen nur noch vier Wörter.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten in einer Testwoche? Schreib mir „Testwoche“ als Nachricht.",
+   "hooks": {
+    "a": "„Mathe war eh leicht, oder?“"
+   },
+   "rehooks": "Nr. 33 angepasst, Nr. 31 angepasst",
+   "engagement": "E03, E05, E06, E04, E08",
+   "stimme": {
+    "flow_id": "VDxUBe28j4ozfSBfnJDW",
+    "hook_a": {
+     "session_id": "eZY9dTpTK0eL7MWTF2t5",
+     "generation_id": "dP6Qm8xhwJuBIN00gubB"
+    },
+    "main": {
+     "session_id": "t7LL7Y1WUhB1FIMxX6yr",
+     "generation_id": "ULYRcMn0a92syNWWIt4C"
+    }
+   },
+   "dauer": {
+    "a": 94.9
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-23 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/IaiO7Bp4JT.mp4",
+    "antwort": [
+     {
+      "postId": "cmy4sphdg0bi6n006kfx789ud",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy4sphdw0bi7n006xookkmc1",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy4sphe50bi8n006g0j0ervt",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy4sphfo0bi9n006qas5zz1n",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-26",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 190",
+   "reihe": "Angst vor mehreren Tests in einer Woche",
+   "angst": "Angst vor mehreren Tests in einer Woche",
+   "zeile": 190,
+   "kind": "Fabian, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/vbRhSaauPKXYaLCeKbAC",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf am 26.12.2026 um 16:00 Wiener Zeit (geplante Aufgabe, von Hand gestartet; Ordner als „abend“), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",

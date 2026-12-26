@@ -1,0 +1,874 @@
+{
+ "slug": "mathe-war-eh-leicht-oder",
+ "title": "„Mathe war eh leicht, oder?“",
+ "cta": "nachricht",
+ "hero": "fabian0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Mathe war eh leicht, oder?“",
+   "card": [
+    "Morgen Englisch.",
+    "*Zehn Vokabeln fehlen noch.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Fabian ist zwölf. Der Mathetest ist seit fünf Minuten vorbei. Max sagt noch: „Bei der Drei kommt sechzig Grad raus.“ Fabian hat fünfundfünfzig.",
+  "block1": "Ab da ist Fabian nicht mehr im Gang. Im Kopf sitzt er wieder bei Aufgabe drei. Der Test ist vorbei, aber seine Mathe-Schublade ist noch offen. Und jede Frage im Gang zieht sie weiter auf.",
+  "rehook1": "Warte, es wird noch schlimmer. Morgen ist Englisch.",
+  "block2": "Schau dir Fabians Testwoche in Schubladen an. Mathe: vorbei, alles fertig. Englisch: morgen, dreißig von vierzig Vokabeln sitzen. Physik: Freitag. Welche dieser Schubladen braucht ihn heute? Und in welcher sitzt er gerade? Vergleich die beiden. In Mathe sitzt die Angst in einem einzigen Kästchen: Aufgabe drei, fünf Grad Unterschied. Ob das falsch ist, weiß noch keiner. Ändern kann er dort nichts mehr. In Englisch fehlen nur zehn Wörter.",
+  "rehook2": "Gleicher Max, gleiche Frage. Nur eine andere Antwort.",
+  "block3": "Beim Bus fragt Max wieder: „Was hast du bei der Drei?“ Fabian sagt: „Mathe ist zu. Fragst du mich die Vokabeln ab? Ich frag dich auch.“ Max grinst. Zwölf Stationen lang fragen sie sich ab. Daheim fehlen Fabian nur noch vier Wörter. Die Frage dafür: Welche Schublade ist schon zu, und welche ist morgen dran?",
+  "closing": "In welcher Schublade sitzt dein Kind nach einem Test noch fest?",
+  "cta": "Steckt ihr gerade mitten in einer Testwoche? Schreib mir „Testwoche“ als Nachricht."
+ },
+ "question": [
+  "In welcher Schublade sitzt dein Kind",
+  "nach einem Test noch fest?"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Testwoche“",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 930,
+     "w": 150,
+     "h": 150,
+     "in": "always",
+     "out": "Schau dir Fabians"
+    },
+    {
+     "id": "tuer1",
+     "type": "prop",
+     "kind": "door",
+     "x": 1000,
+     "w": 170,
+     "h": 340,
+     "color": "#C9A27E",
+     "text": "2b",
+     "size": 36,
+     "in": "always",
+     "out": "Ab da ist"
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#D9534F",
+     "pants": "#3F4E6E",
+     "x": 640,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "Ab da ist",
+     "talk": [
+      [
+       "Max sagt noch+0.6",
+       "end:Grad raus"
+      ]
+     ],
+     "gestures": [
+      {
+       "at": "Max sagt noch",
+       "kind": "shrug",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "fabian0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#4FB3B0",
+     "pants": "#7A7F87",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Fabian hat",
+       "mood": "sad"
+      },
+      {
+       "at": "Schau dir Fabians",
+       "mood": "open"
+      },
+      {
+       "at": "sitzt die Angst",
+       "mood": "worried"
+      },
+      {
+       "at": "Gleicher Max",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mathe ist zu",
+       "mood": "smile"
+      },
+      {
+       "at": "Max grinst",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Und in welcher sitzt",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "Daheim fehlen Fabian",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Mathe ist zu",
+       "end:frag dich auch+0.3"
+      ]
+     ],
+     "hop": "Daheim fehlen Fabian"
+    },
+    {
+     "id": "bm0",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Mathe war eh *leicht*, oder?",
+     "x": 450,
+     "y": 960,
+     "maxW": 240,
+     "size": 34,
+     "in": "always",
+     "out": "Max sagt noch"
+    },
+    {
+     "id": "bm1",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Bei der Drei: *sechzig Grad*.",
+     "x": 700,
+     "y": 960,
+     "maxW": 260,
+     "size": 34,
+     "in": "Max sagt noch",
+     "out": "Ab da ist"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 170,
+     "y": 1040,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Schau dir Fabians"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 126,
+     "z": 3.8,
+     "in": "always",
+     "out": "Warte es wird"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Fabian, zwölf: *Mathe vorbei*",
+     "x": 560,
+     "y": 540,
+     "color": "plum",
+     "in": "Fabian ist",
+     "out": "Max sagt noch"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Max: 60 · Fabian: *55*",
+     "x": 560,
+     "y": 540,
+     "color": "rose",
+     "in": "Fabian hat",
+     "out": "Ab da ist"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 450,
+     "y": 1130,
+     "size": 60,
+     "in": "Fabian hat",
+     "out": "Ab da ist"
+    }
+   ]
+  },
+  {
+   "at": "Ab da ist",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "fabian0",
+     "text": "Aufgabe drei … *55?*",
+     "x": 440,
+     "y": 1000,
+     "maxW": 260,
+     "size": 36,
+     "in": "Im Kopf sitzt",
+     "out": "Der Test ist"
+    },
+    {
+     "id": "schrank",
+     "type": "cabinet",
+     "x": 700,
+     "y": 600,
+     "w": 440,
+     "rowH": 118,
+     "legs": 40,
+     "rows": [
+      [
+       "mathe"
+      ]
+     ],
+     "in": "Der Test ist",
+     "out": "Schau dir Fabians",
+     "drawers": {
+      "mathe": {
+       "label": "Mathe",
+       "sub": "Test vorbei",
+       "color": "kids",
+       "size": 40,
+       "states": [
+        {
+         "at": "noch offen",
+         "state": "open+red"
+        },
+        {
+         "at": "weiter auf",
+         "state": "open+red+shake"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "jede Frage: *zieht sie auf*",
+     "x": 560,
+     "y": 540,
+     "color": "rose",
+     "in": "Und jede Frage",
+     "out": "Warte es wird"
+    }
+   ]
+  },
+  {
+   "at": "Warte es wird",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Morgen: *Englisch*",
+     "x": 560,
+     "y": 540,
+     "color": "plum",
+     "in": "Morgen ist Englisch",
+     "out": "Schau dir Fabians"
+    },
+    {
+     "id": "i_book",
+     "type": "icon",
+     "kind": "book",
+     "x": 400,
+     "y": 1000,
+     "size": 80,
+     "in": "Morgen ist Englisch",
+     "out": "Schau dir Fabians"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir Fabians",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 96,
+     "rowGap": 140,
+     "in": "Schau dir Fabians",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Testwoche",
+        "color": "idea",
+        "size": 42,
+        "in": "Schau dir Fabians"
+       }
+      ],
+      [
+       {
+        "id": "ma",
+        "label": "Mathe",
+        "sub": "vorbei",
+        "color": "kids",
+        "size": 36,
+        "in": "Mathe vorbei",
+        "states": [
+         {
+          "at": "Und in welcher sitzt",
+          "state": "open+red"
+         },
+         {
+          "at": "Mathe ist zu",
+          "state": "check"
+         }
+        ]
+       },
+       {
+        "id": "en",
+        "label": "Englisch",
+        "sub": "morgen",
+        "color": "fresh",
+        "size": 36,
+        "in": "Englisch morgen",
+        "states": [
+         {
+          "at": "Vergleich die beiden",
+          "state": "glow"
+         },
+         {
+          "at": "sitzt die Angst",
+          "state": "normal"
+         },
+         {
+          "at": "Englisch fehlen",
+          "state": "glow"
+         },
+         {
+          "at": "Fragst du mich",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "ph",
+        "label": "Physik",
+        "sub": "Freitag",
+        "color": "idea",
+        "size": 36,
+        "in": "Physik Freitag"
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "ma",
+       "style": "gold",
+       "in": "Mathe vorbei"
+      },
+      {
+       "from": "top",
+       "to": "en",
+       "style": "gold",
+       "in": "Englisch morgen"
+      },
+      {
+       "from": "top",
+       "to": "ph",
+       "style": "gold",
+       "in": "Physik Freitag"
+      }
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "node",
+     "x": 244,
+     "y": 790,
+     "w": 260,
+     "h": 76,
+     "label": "alles fertig",
+     "size": 30,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "alles fertig",
+     "states": [
+      {
+       "at": "alles fertig",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "node",
+     "x": 244,
+     "y": 882,
+     "w": 260,
+     "h": 76,
+     "label": "Aufgabe 3: 55?",
+     "size": 30,
+     "color": "kids",
+     "keep": true,
+     "out": "end",
+     "in": "sitzt die Angst",
+     "states": [
+      {
+       "at": "einem einzigen",
+       "state": "heavy+red+question"
+      },
+      {
+       "at": "Mathe ist zu",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 260,
+     "h": 84,
+     "label": "30 von 40",
+     "size": 28,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "Vokabeln sitzen",
+     "sub": "sitzen",
+     "states": [
+      {
+       "at": "Vokabeln sitzen",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "node",
+     "x": 540,
+     "y": 882,
+     "w": 260,
+     "h": 76,
+     "label": "10 fehlen",
+     "size": 30,
+     "color": "idea",
+     "keep": true,
+     "out": "end",
+     "in": "Englisch fehlen",
+     "states": [
+      {
+       "at": "Englisch fehlen",
+       "state": "glow"
+      },
+      {
+       "at": "Stationen lang",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "node",
+     "x": 540,
+     "y": 974,
+     "w": 260,
+     "h": 76,
+     "label": "nur noch 4",
+     "size": 30,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "Daheim fehlen Fabian",
+     "states": [
+      {
+       "at": "Daheim fehlen Fabian",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "node",
+     "x": 836,
+     "y": 790,
+     "w": 260,
+     "h": 84,
+     "label": "4 Seiten",
+     "size": 28,
+     "color": "idea",
+     "keep": true,
+     "out": "end",
+     "in": "Physik Freitag+0.4",
+     "sub": "+ 1 Blatt"
+    },
+    {
+     "id": "lm1",
+     "type": "link",
+     "from": "ma",
+     "to": "m1",
+     "style": "gold",
+     "in": "alles fertig",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lm2",
+     "type": "link",
+     "from": "m1",
+     "to": "m2",
+     "style": "gold",
+     "in": "sitzt die Angst",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "le1",
+     "type": "link",
+     "from": "en",
+     "to": "e1",
+     "style": "gold",
+     "in": "Vokabeln sitzen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "le2",
+     "type": "link",
+     "from": "e1",
+     "to": "e2",
+     "style": "gold",
+     "in": "Englisch fehlen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "le3",
+     "type": "link",
+     "from": "e2",
+     "to": "e3",
+     "style": "gold",
+     "in": "Daheim fehlen Fabian",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lp1",
+     "type": "link",
+     "from": "ph",
+     "to": "p1",
+     "style": "gold",
+     "in": "Physik Freitag+0.4",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Welche braucht ihn *heute*?",
+     "x": 640,
+     "y": 1085,
+     "color": "rose",
+     "in": "braucht ihn heute",
+     "out": "Und in welcher sitzt"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Und wo *sitzt* er?",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Und in welcher sitzt",
+     "out": "Vergleich die beiden"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Vergleich die *beiden*.",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Vergleich die beiden",
+     "out": "sitzt die Angst"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "ein Kästchen: *5 Grad*",
+     "x": 640,
+     "y": 1085,
+     "color": "rose",
+     "in": "Grad Unterschied",
+     "out": "Ob das falsch"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "falsch? *Weiß noch keiner.*",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Ob das falsch",
+     "out": "Ändern kann"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "dort ändern: *nichts mehr*",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Ändern kann",
+     "out": "Englisch fehlen"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Englisch: *nur 10 Wörter*",
+     "x": 640,
+     "y": 1085,
+     "color": "rose",
+     "in": "Englisch fehlen",
+     "out": "Gleicher Max"
+    }
+   ]
+  },
+  {
+   "at": "Gleicher Max",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "gleiche Frage – *andere Antwort*",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Gleicher Max",
+     "out": "Beim Bus fragt"
+    },
+    {
+     "id": "max1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#D9534F",
+     "pants": "#3F4E6E",
+     "x": 780,
+     "look": "left",
+     "mood": "smile",
+     "in": "Gleicher Max",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Mathe ist zu",
+       "mood": "open"
+      },
+      {
+       "at": "Max grinst",
+       "mood": "grin"
+      }
+     ],
+     "talk": [
+      [
+       "Beim Bus fragt Max wieder+0.8",
+       "end:Was hast du+0.9"
+      ]
+     ],
+     "hop": "Max grinst"
+    }
+   ]
+  },
+  {
+   "at": "Beim Bus fragt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "schild",
+     "type": "prop",
+     "kind": "sign",
+     "x": 985,
+     "w": 140,
+     "h": 320,
+     "text": [
+      "Bus"
+     ],
+     "size": 40,
+     "in": "Beim Bus fragt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bm2",
+     "type": "bubble",
+     "from": "max1",
+     "text": "Was hast du bei der *Drei*?",
+     "x": 720,
+     "y": 1040,
+     "maxW": 260,
+     "size": 32,
+     "in": "Beim Bus fragt",
+     "out": "Mathe ist zu"
+    },
+    {
+     "id": "bf1",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Mathe ist *zu*.",
+     "x": 450,
+     "y": 1040,
+     "maxW": 240,
+     "size": 34,
+     "in": "Mathe ist zu",
+     "out": "Fragst du mich"
+    },
+    {
+     "id": "bf2",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Fragst du mich die *Vokabeln* ab?",
+     "x": 470,
+     "y": 1040,
+     "maxW": 280,
+     "size": 30,
+     "in": "Fragst du mich",
+     "out": "Max grinst"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "im Bus: *Vokabeln abfragen*",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Stationen lang",
+     "out": "Daheim fehlen Fabian"
+    },
+    {
+     "id": "t15",
+     "type": "tag",
+     "text": "daheim: *nur noch 4*",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Daheim fehlen Fabian",
+     "out": "Die Frage dafür"
+    },
+    {
+     "id": "t16",
+     "type": "tag",
+     "text": "Was ist *zu*? Was ist *dran*?",
+     "x": 640,
+     "y": 1085,
+     "color": "rose",
+     "in": "Die Frage dafür",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Max sagt noch",
+   "x": 700,
+   "y": 960
+  },
+  {
+   "at": "noch offen",
+   "x": 700,
+   "y": 660
+  },
+  {
+   "at": "Schau dir Fabians",
+   "x": 540,
+   "y": 518
+  },
+  {
+   "at": "Und in welcher sitzt",
+   "x": 244,
+   "y": 658
+  },
+  {
+   "at": "einem einzigen",
+   "x": 244,
+   "y": 882
+  },
+  {
+   "at": "Englisch fehlen",
+   "x": 540,
+   "y": 882
+  },
+  {
+   "at": "Mathe ist zu",
+   "x": 244,
+   "y": 658
+  },
+  {
+   "at": "Daheim fehlen Fabian",
+   "x": 540,
+   "y": 974
+  }
+ ]
+}
