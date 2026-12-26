@@ -1,0 +1,904 @@
+{
+ "slug": "ich-bin-faul-und-schaff-das-nie",
+ "title": "Ich bin faul und schaff das nie.",
+ "cta": "kurs-bio",
+ "hero": "pia0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich bin faul.“",
+   "card": [
+    "Fünf Minuten.",
+    "*Dann Buch zu.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Und schaff das nie.“ Pia ist dreizehn und klappt nach fünf Minuten das Geschichtebuch zu. Ihr Bruder Ben, acht, schaut von seinem Bausteinturm hoch: „Du hast doch am Sonntag drei Stunden an einer Burg gemalt.“",
+  "block1": "Faul ist ein Etikett. Es klebt ganz oben, auf der ganzen Pia, für immer. Gemacht ist es aber aus fünf Minuten mit einem einzigen Buch.",
+  "rehook1": "Genau hier schauen fast alle nur aufs Etikett. Nicht darunter.",
+  "block2": "Schau dir die Schubladen unter faul an. Zeichnen: drei Stunden an einer Burg. Englisch: jeden Tag zwanzig Vokabeln. Geschichte: fünf Minuten, dann Buch zu. In wie vielen dieser Schubladen ist Pia faul? In einer. Was ist dort anders? Beim Zeichnen sieht sie die Burg wachsen. Bei Englisch wird die Liste kürzer. Bei Geschichte sind nach fünf Minuten immer noch hundertfünfzehn Seiten übrig.",
+  "rehook2": "Ich nenne das die Turm-Regel: Man bleibt dran, wo man sieht, wie es wächst.",
+  "block3": "Ben hat eine Idee. Für jede Seite, die Pia versteht, legt er einen Baustein auf einen neuen Turm. Pia liest. Klack. Noch eine Seite. Klack. Nach zwanzig Minuten zählt Ben: „Sechs!“ Fertig ist Pia noch lange nicht. Aber faul? Das glaubt hier keiner mehr. Nicht einmal Pia.",
+  "closing": "In welcher Schublade sieht dein Kind gerade nicht, wie es wächst?",
+  "cta": "Wie du mit deinem Kind so ein „faul“ in Schubladen sortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "In welcher Schublade sieht dein Kind",
+  "gerade nicht, wie es wächst?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 1000,
+     "w": 150,
+     "h": 150,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 360,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "pia0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#E27D60",
+     "pants": "#3F4E6E",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Geschichtebuch zu",
+       "mood": "worried"
+      },
+      {
+       "at": "Du hast doch",
+       "mood": "open"
+      },
+      {
+       "at": "Schau dir die",
+       "mood": "neutral"
+      },
+      {
+       "at": "In einer",
+       "mood": "open"
+      },
+      {
+       "at": "Bei Geschichte sind",
+       "mood": "sad"
+      },
+      {
+       "at": "Ben hat eine",
+       "mood": "open"
+      },
+      {
+       "at": "Pia liest",
+       "mood": "smile"
+      },
+      {
+       "at": "Sechs",
+       "mood": "happy"
+      },
+      {
+       "at": "Nicht einmal Pia",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Ich nenne das",
+       "kind": "think",
+       "dur": 1.8
+      }
+     ],
+     "hop": "Nicht einmal Pia"
+    },
+    {
+     "id": "buch_auf",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 455,
+     "y": 1328,
+     "w": 170,
+     "h": 80,
+     "text": [
+      "Geschichte",
+      "Seite 1"
+     ],
+     "z": 3.7,
+     "in": "always",
+     "out": "Geschichtebuch zu",
+     "size": 22
+    },
+    {
+     "id": "buch_zu",
+     "type": "prop",
+     "kind": "book",
+     "x": 450,
+     "y": 1338,
+     "w": 130,
+     "h": 66,
+     "color": "#7E9CC0",
+     "text": "Geschichte",
+     "size": 18,
+     "z": 3.7,
+     "in": "Geschichtebuch zu",
+     "enter": "none",
+     "keep": true,
+     "out": "Pia liest"
+    },
+    {
+     "id": "ben0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F2C94C",
+     "pants": "#4F6A8F",
+     "scale": 0.82,
+     "pose": "sit",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "schaut von seinem",
+       "mood": "open"
+      },
+      {
+       "at": "Ben hat eine",
+       "mood": "grin"
+      },
+      {
+       "at": "Sechs",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Ben hat eine",
+       "kind": "raise",
+       "dur": 1.3
+      },
+      {
+       "at": "Sechs",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Du hast doch",
+       "end:Burg gemalt"
+      ],
+      [
+       "Sechs",
+       "end:Sechs"
+      ]
+     ]
+    },
+    {
+     "id": "bt0",
+     "type": "prop",
+     "kind": "block",
+     "x": 955,
+     "y": 1478,
+     "w": 62,
+     "color": "baby",
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bt1",
+     "type": "prop",
+     "kind": "block",
+     "x": 955,
+     "y": 1416,
+     "w": 62,
+     "color": "idea",
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bt2",
+     "type": "prop",
+     "kind": "block",
+     "x": 955,
+     "y": 1354,
+     "w": 62,
+     "color": "people",
+     "text": "B",
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "pia0",
+     "text": "Ich bin *faul*.",
+     "x": 420,
+     "y": 975,
+     "maxW": 260,
+     "size": 38,
+     "in": "always",
+     "out": "Und schaff das"
+    },
+    {
+     "id": "b2",
+     "type": "thought",
+     "from": "pia0",
+     "text": "Und schaff das *nie*.",
+     "x": 420,
+     "y": 975,
+     "maxW": 260,
+     "size": 36,
+     "in": "Und schaff das",
+     "out": "Ihr Bruder Ben"
+    },
+    {
+     "id": "bben",
+     "type": "bubble",
+     "from": "ben0",
+     "text": "Du hast doch am Sonntag *drei Stunden* an einer Burg gemalt.",
+     "x": 680,
+     "y": 1090,
+     "maxW": 310,
+     "size": 30,
+     "in": "schaut von seinem",
+     "out": "Faul ist ein"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1070,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Genau hier"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Pia, dreizehn: *Test am Freitag*",
+     "x": 560,
+     "y": 500,
+     "color": "plum",
+     "in": "Pia ist dreizehn",
+     "out": "Ihr Bruder Ben"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Bruder Ben, *acht*",
+     "x": 560,
+     "y": 500,
+     "color": "rose",
+     "in": "Ihr Bruder Ben",
+     "out": "Faul ist ein"
+    }
+   ]
+  },
+  {
+   "at": "Faul ist ein",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st_faul",
+     "type": "stamp",
+     "text": "faul",
+     "x": 540,
+     "y": 650,
+     "rot": -0.08,
+     "size": 96,
+     "in": "Faul ist ein"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "auf der *ganzen Pia*, für immer",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "ganz oben",
+     "out": "Gemacht ist es"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Gemacht aus: *fünf Minuten*",
+     "x": 540,
+     "y": 500,
+     "color": "rose",
+     "in": "Gemacht ist es"
+    },
+    {
+     "id": "n_5",
+     "type": "node",
+     "x": 540,
+     "y": 880,
+     "w": 400,
+     "h": 104,
+     "label": "fünf Minuten",
+     "sub": "ein einziges Buch",
+     "size": 36,
+     "color": "paper",
+     "in": "aus fünf Minuten"
+    },
+    {
+     "id": "l_5",
+     "type": "link",
+     "from": {
+      "x": 540,
+      "y": 720
+     },
+     "to": "n_5",
+     "style": "dashed",
+     "in": "aus fünf Minuten"
+    }
+   ]
+  },
+  {
+   "at": "Genau hier",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "nur das *Etikett* gelesen",
+     "x": 540,
+     "y": 690,
+     "color": "rose",
+     "in": "aufs Etikett"
+    },
+    {
+     "id": "i_mag",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 540,
+     "y": 860,
+     "size": 96,
+     "in": "Nicht darunter"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir die",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Schau dir die",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Ich bin *faul*.",
+        "color": "kids",
+        "size": 36,
+        "in": "Schau dir die",
+        "states": [
+         {
+          "at": "Schau dir die",
+          "state": "heavy+red"
+         },
+         {
+          "at": "keiner mehr",
+          "state": "cross"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "z",
+        "label": "Zeichnen",
+        "color": "fresh",
+        "size": 32,
+        "in": "Zeichnen"
+       },
+       {
+        "id": "e",
+        "label": "Englisch",
+        "color": "fresh",
+        "size": 32,
+        "in": "Englisch"
+       },
+       {
+        "id": "g",
+        "label": "Geschichte",
+        "color": "kids",
+        "size": 32,
+        "in": "Geschichte",
+        "states": [
+         {
+          "at": "In einer",
+          "state": "question+red"
+         },
+         {
+          "at": "Was ist dort",
+          "state": "glow"
+         },
+         {
+          "at": "Sechs",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "z",
+       "style": "gold",
+       "in": "Zeichnen"
+      },
+      {
+       "from": "top",
+       "to": "e",
+       "style": "gold",
+       "in": "Englisch"
+      },
+      {
+       "from": "top",
+       "to": "g",
+       "style": "gold",
+       "in": "Geschichte"
+      }
+     ]
+    },
+    {
+     "id": "e_z",
+     "type": "node",
+     "x": 244,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "drei Stunden",
+     "sub": "an einer Burg",
+     "size": 30,
+     "color": "paper",
+     "in": "drei Stunden",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "drei Stunden",
+       "state": "check"
+      },
+      {
+       "at": "Beim Zeichnen sieht",
+       "state": "glow+check"
+      },
+      {
+       "at": "Bei Englisch wird",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "e_e",
+     "type": "node",
+     "x": 540,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "jeden Tag",
+     "sub": "zwanzig Vokabeln",
+     "size": 30,
+     "color": "paper",
+     "in": "jeden Tag",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "jeden Tag",
+       "state": "check"
+      },
+      {
+       "at": "Bei Englisch wird",
+       "state": "glow+check"
+      },
+      {
+       "at": "Bei Geschichte sind",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "e_g",
+     "type": "node",
+     "x": 836,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "fünf Minuten",
+     "sub": "dann Buch zu",
+     "size": 30,
+     "color": "kids",
+     "in": "dann Buch zu",
+     "out": "Sechs",
+     "states": [
+      {
+       "at": "dann Buch zu",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Bei Geschichte sind",
+       "state": "shake+red"
+      }
+     ]
+    },
+    {
+     "id": "l_z",
+     "type": "link",
+     "from": "z",
+     "to": "e_z",
+     "style": "gold",
+     "in": "drei Stunden",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_e",
+     "type": "link",
+     "from": "e",
+     "to": "e_e",
+     "style": "gold",
+     "in": "jeden Tag",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_g",
+     "type": "link",
+     "from": "g",
+     "to": "e_g",
+     "style": "gold",
+     "in": "dann Buch zu",
+     "out": "Sechs"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "In wie vielen ist Pia *faul*?",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "In wie vielen",
+     "out": "Was ist dort"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Was ist dort *anders*?",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Was ist dort",
+     "out": "Beim Zeichnen sieht"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Pia *sieht*, wie es wächst.",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Beim Zeichnen sieht",
+     "out": "Bei Geschichte sind"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Noch *115 Seiten* übrig.",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Bei Geschichte sind",
+     "out": "Ich nenne das"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "c_regel",
+     "type": "card",
+     "x": 540,
+     "y": 975,
+     "lines": [
+      "Die Turm-Regel:",
+      "*dran bleiben, wo man’s wachsen sieht*"
+     ],
+     "size": 32,
+     "in": "Ich nenne das+0.7",
+     "out": "Ben hat eine"
+    }
+   ]
+  },
+  {
+   "at": "Ben hat eine",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "buch_auf2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 455,
+     "y": 1328,
+     "w": 170,
+     "h": 80,
+     "text": [
+      "Geschichte",
+      "Burgen"
+     ],
+     "z": 3.7,
+     "in": "Pia liest",
+     "keep": true,
+     "out": "end",
+     "size": 22
+    },
+    {
+     "id": "pt1",
+     "type": "prop",
+     "kind": "block",
+     "x": 650,
+     "y": 1478,
+     "w": 58,
+     "color": "kids",
+     "enter": "hop",
+     "in": "legt er einen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "pt2",
+     "type": "prop",
+     "kind": "block",
+     "x": 650,
+     "y": 1420,
+     "w": 58,
+     "color": "fresh",
+     "enter": "hop",
+     "in": "Klack",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "pt3",
+     "type": "prop",
+     "kind": "block",
+     "x": 650,
+     "y": 1362,
+     "w": 58,
+     "color": "idea",
+     "enter": "hop",
+     "in": "Klack#2",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "pt4",
+     "type": "prop",
+     "kind": "block",
+     "x": 650,
+     "y": 1304,
+     "w": 58,
+     "color": "baby",
+     "enter": "hop",
+     "in": "Nach zwanzig Minuten",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "pt5",
+     "type": "prop",
+     "kind": "block",
+     "x": 650,
+     "y": 1246,
+     "w": 58,
+     "color": "people",
+     "enter": "hop",
+     "in": "Nach zwanzig Minuten+0.4",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "pt6",
+     "type": "prop",
+     "kind": "block",
+     "x": 650,
+     "y": 1188,
+     "w": 58,
+     "color": "ochre",
+     "text": "P",
+     "enter": "hop",
+     "in": "Nach zwanzig Minuten+0.8",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bben2",
+     "type": "bubble",
+     "from": "ben0",
+     "text": "*Sechs!*",
+     "x": 820,
+     "y": 1130,
+     "maxW": 200,
+     "size": 48,
+     "in": "Sechs",
+     "out": "Fertig ist Pia"
+    },
+    {
+     "id": "e_g2",
+     "type": "node",
+     "x": 836,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "sechs Steine",
+     "sub": "sieht, wie’s wächst",
+     "size": 30,
+     "color": "fresh",
+     "in": "Sechs",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Sechs",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_g2",
+     "type": "link",
+     "from": "g",
+     "to": "e_g2",
+     "style": "gold",
+     "in": "Sechs",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Pro Seite *ein Baustein*",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Für jede Seite",
+     "out": "Nach zwanzig Minuten"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Fertig? *Noch lange nicht.*",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Fertig ist Pia",
+     "out": "Aber faul"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Faul? *Glaubt keiner mehr.*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Aber faul",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "schaut von seinem",
+   "x": 680,
+   "y": 1090
+  },
+  {
+   "at": "Faul ist ein",
+   "x": 540,
+   "y": 650
+  },
+  {
+   "at": "Nicht darunter",
+   "x": 540,
+   "y": 860
+  },
+  {
+   "at": "Schau dir die",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "In einer",
+   "x": 836,
+   "y": 653
+  },
+  {
+   "at": "Beim Zeichnen sieht",
+   "x": 244,
+   "y": 770
+  },
+  {
+   "at": "Sechs",
+   "x": 650,
+   "y": 1188
+  },
+  {
+   "at": "Nicht einmal Pia",
+   "x": 300,
+   "y": 1200
+  }
+ ]
+}

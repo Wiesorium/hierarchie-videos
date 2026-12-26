@@ -1,0 +1,886 @@
+{
+ "slug": "du-hast-noch-nicht-mal-angefangen",
+ "title": "„Was, du hast noch nicht mal angefangen?“",
+ "cta": "nachricht",
+ "hero": "pia0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Du hast noch nicht mal angefangen?“",
+   "card": [
+    "Noch zwei Tage.",
+    "*Die halbe Klasse hört’s.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Pia ist dreizehn. „Was, du hast noch nicht mal angefangen?“, fragt Selin so laut, dass sich Max umdreht. „Eh schon“, sagt Pia schnell. Dabei wollte Selin ihr gerade ein Blatt zeigen.",
+  "block1": "Der Satz trifft, weil Pia nur eine Art kennt anzufangen: Buch auf, Seite eins. Und von Seite eins aus sind hundertzwanzig Seiten eine Treppe ohne Ende.",
+  "rehook1": "Worüber in der Pause kaum jemand redet: womit die anderen angefangen haben.",
+  "block2": "Unter anfangen liegen mehr Schubladen, als Pia denkt. Pia kennt nur eine: Seite eins. Max hat mit einem Plan angefangen: Montag, Burgen. Und Selin? Mit einem leeren Blatt, ganz ohne Buch. Welche dieser Schubladen braucht am wenigsten Kraft? Für das leere Blatt braucht Pia nur, was schon in ihrem Kopf ist. Und da ist mehr, als sie glaubt.",
+  "rehook2": "In der nächsten Pause passiert Folgendes: Pia fragt zurück.",
+  "block3": "„Womit hast du eigentlich angefangen?“ Selin zeigt ihr Blatt. Oben steht Mittelalter, darunter alles, was sie ohne Buch wusste. „Fünf Minuten. Dann erst das Buch.“ Am Abend probiert Pia es aus. Burg mit Wassergraben. Grundherr und Bauern. Ritter in Rüstung. Nach fünf Minuten ist das Blatt halb voll. Am nächsten Morgen sagt sie zu Selin: „Jetzt hab ich wirklich angefangen.“",
+  "closing": "Was würde dein Kind in fünf Minuten auf ein leeres Blatt schreiben?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Anfangen“ als Nachricht."
+ },
+ "question": [
+  "Was würde dein Kind in fünf Minuten",
+  "auf ein leeres Blatt schreiben?"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Anfangen“",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 900,
+     "w": 150,
+     "h": 150,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 640,
+     "y": 690,
+     "w": 540,
+     "h": 270,
+     "text": [
+      "Geschichte",
+      "Test: Freitag"
+     ],
+     "size": 48,
+     "in": "always",
+     "out": "Der Satz trifft"
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9CC7E8",
+     "pants": "#4F6A8F",
+     "x": 890,
+     "look": "left",
+     "mood": "wow",
+     "in": "dass sich Max",
+     "enter": "hop",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Eh schon",
+       "mood": "neutral"
+      },
+      {
+       "at": "Max hat mit",
+       "mood": "smile"
+      },
+      {
+       "at": "Jetzt hab ich",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Max hat mit",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "bank",
+     "type": "prop",
+     "kind": "desk",
+     "x": 440,
+     "w": 540,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "pia0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#E27D60",
+     "pants": "#3F4E6E",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Was du hast",
+       "mood": "scared"
+      },
+      {
+       "at": "Eh schon",
+       "mood": "worried"
+      },
+      {
+       "at": "Worüber in der",
+       "mood": "neutral"
+      },
+      {
+       "at": "Pia kennt nur",
+       "mood": "sad"
+      },
+      {
+       "at": "Für das leere",
+       "mood": "open"
+      },
+      {
+       "at": "Womit hast du",
+       "mood": "open"
+      },
+      {
+       "at": "Burg mit Wassergraben",
+       "mood": "smile"
+      },
+      {
+       "at": "halb voll",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Für das leere",
+       "kind": "think",
+       "dur": 1.8
+      },
+      {
+       "at": "Jetzt hab ich",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Eh schon",
+       "end:Eh schon"
+      ],
+      [
+       "Womit hast du",
+       "end:eigentlich angefangen"
+      ],
+      [
+       "Jetzt hab ich",
+       "end:wirklich angefangen"
+      ]
+     ]
+    },
+    {
+     "id": "selin0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#9ED9C3",
+     "pants": "#4F5560",
+     "x": 580,
+     "look": "left",
+     "mood": "wow",
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Eh schon",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dabei wollte",
+       "mood": "open"
+      },
+      {
+       "at": "Und Selin",
+       "mood": "smile"
+      },
+      {
+       "at": "Selin zeigt ihr",
+       "mood": "happy"
+      },
+      {
+       "at": "Jetzt hab ich",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Selin zeigt ihr",
+       "kind": "raise",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Was du hast",
+       "end:mal angefangen"
+      ],
+      [
+       "Fünf Minuten Dann",
+       "end:erst das Buch"
+      ]
+     ]
+    },
+    {
+     "id": "blatt_s",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 705,
+     "y": 1335,
+     "w": 120,
+     "h": 70,
+     "text": "Mittelalter",
+     "z": 3.7,
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "ein Blatt zeigen",
+       "x": 705,
+       "y": 1310,
+       "dur": 0.4
+      },
+      {
+       "at": "Der Satz trifft",
+       "x": 705,
+       "y": 1335,
+       "dur": 0.5
+      },
+      {
+       "at": "Selin zeigt ihr",
+       "x": 690,
+       "y": 1305,
+       "dur": 0.4
+      }
+     ],
+     "size": 20
+    },
+    {
+     "id": "b0",
+     "type": "bubble",
+     "from": "selin0",
+     "text": "Du hast noch nicht mal *angefangen*?",
+     "x": 470,
+     "y": 985,
+     "maxW": 280,
+     "size": 32,
+     "in": "always",
+     "out": "Pia ist dreizehn"
+    },
+    {
+     "id": "b1",
+     "type": "bubble",
+     "from": "selin0",
+     "text": "Was, du hast noch nicht mal *angefangen*?",
+     "x": 480,
+     "y": 985,
+     "maxW": 300,
+     "size": 32,
+     "in": "Was du hast",
+     "out": "Eh schon"
+    },
+    {
+     "id": "bp1",
+     "type": "bubble",
+     "from": "pia0",
+     "text": "Eh *schon*.",
+     "x": 360,
+     "y": 1030,
+     "maxW": 220,
+     "size": 38,
+     "in": "Eh schon",
+     "out": "Der Satz trifft"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1060,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Worüber in der"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1305,
+     "size": 40,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Worüber in der"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Pia, dreizehn: *Test am Freitag*",
+     "x": 560,
+     "y": 500,
+     "color": "plum",
+     "in": "Pia ist dreizehn",
+     "out": "Was du hast"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Max *dreht sich um*.",
+     "x": 560,
+     "y": 500,
+     "color": "plum",
+     "in": "dass sich Max",
+     "out": "Dabei wollte"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Selin wollte *ein Blatt* zeigen.",
+     "x": 560,
+     "y": 500,
+     "color": "rose",
+     "in": "Dabei wollte",
+     "out": "Der Satz trifft"
+    },
+    {
+     "id": "i_q0",
+     "type": "icon",
+     "kind": "question",
+     "x": 770,
+     "y": 1240,
+     "size": 54,
+     "in": "ein Blatt zeigen",
+     "out": "Der Satz trifft"
+    }
+   ]
+  },
+  {
+   "at": "Der Satz trifft",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_s1",
+     "type": "node",
+     "x": 540,
+     "y": 640,
+     "w": 520,
+     "h": 130,
+     "label": "anfangen = *Seite eins*",
+     "size": 46,
+     "color": "kids",
+     "in": "nur eine Art",
+     "states": [
+      {
+       "at": "Buch auf",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "nur *eine* Art anzufangen",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "nur eine Art",
+     "out": "Worüber in der"
+    },
+    {
+     "id": "c_treppe",
+     "type": "card",
+     "x": 540,
+     "y": 850,
+     "lines": [
+      "120 Seiten:",
+      "*Treppe ohne Ende*"
+     ],
+     "size": 40,
+     "in": "hundertzwanzig Seiten",
+     "out": "Worüber in der"
+    },
+    {
+     "id": "l_tr",
+     "type": "link",
+     "from": "n_s1",
+     "to": {
+      "x": 540,
+      "y": 790
+     },
+     "style": "dashed",
+     "in": "hundertzwanzig Seiten"
+    }
+   ]
+  },
+  {
+   "at": "Worüber in der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Womit haben die anderen *angefangen*?",
+     "x": 540,
+     "y": 680,
+     "color": "rose",
+     "in": "womit die anderen"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 840,
+     "size": 90,
+     "in": "Worüber in der"
+    }
+   ]
+  },
+  {
+   "at": "Unter anfangen liegen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Unter anfangen liegen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "anfangen",
+        "color": "kids",
+        "size": 40,
+        "in": "Unter anfangen liegen"
+       }
+      ],
+      [
+       {
+        "id": "p",
+        "label": "mit Seite eins",
+        "color": "kids",
+        "size": 30,
+        "in": "Pia kennt nur",
+        "states": [
+         {
+          "at": "Pia kennt nur",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Welche dieser Schubladen",
+          "state": "heavy"
+         }
+        ]
+       },
+       {
+        "id": "s",
+        "label": "mit leerem Blatt",
+        "color": "fresh",
+        "size": 30,
+        "in": "Und Selin",
+        "states": [
+         {
+          "at": "am wenigsten Kraft",
+          "state": "glow"
+         },
+         {
+          "at": "halb voll",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "m",
+        "label": "mit einem Plan",
+        "color": "fresh",
+        "size": 30,
+        "in": "Max hat mit"
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "p",
+       "style": "gold",
+       "in": "Pia kennt nur"
+      },
+      {
+       "from": "top",
+       "to": "s",
+       "style": "gold",
+       "in": "Und Selin"
+      },
+      {
+       "from": "top",
+       "to": "m",
+       "style": "gold",
+       "in": "Max hat mit"
+      }
+     ]
+    },
+    {
+     "id": "e_p",
+     "type": "node",
+     "x": 244,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "120 Seiten",
+     "sub": "Seite eins bis …",
+     "size": 30,
+     "color": "kids",
+     "in": "Pia kennt nur+0.6",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Pia kennt nur+0.6",
+       "state": "heavy+red"
+      },
+      {
+       "at": "am wenigsten Kraft",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "e_m",
+     "type": "node",
+     "x": 836,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "Montag: Burgen",
+     "sub": "ein Stück",
+     "size": 28,
+     "color": "paper",
+     "in": "Montag Burgen",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Montag Burgen",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "e_s",
+     "type": "node",
+     "x": 540,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "ohne Buch",
+     "sub": "nur aus dem Kopf",
+     "size": 30,
+     "color": "idea",
+     "in": "ganz ohne Buch",
+     "out": "halb voll",
+     "states": [
+      {
+       "at": "am wenigsten Kraft",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "l_p",
+     "type": "link",
+     "from": "p",
+     "to": "e_p",
+     "style": "gold",
+     "in": "Pia kennt nur+0.6",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_m",
+     "type": "link",
+     "from": "m",
+     "to": "e_m",
+     "style": "gold",
+     "in": "Montag Burgen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_s",
+     "type": "link",
+     "from": "s",
+     "to": "e_s",
+     "style": "gold",
+     "in": "ganz ohne Buch",
+     "out": "halb voll"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Welche braucht *am wenigsten Kraft*?",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Für das leere"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Mehr im Kopf, *als sie glaubt*.",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Für das leere",
+     "out": "In der nächsten"
+    }
+   ]
+  },
+  {
+   "at": "In der nächsten",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Pia *fragt zurück*.",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Pia fragt zurück",
+     "out": "Womit hast du"
+    }
+   ]
+  },
+  {
+   "at": "Womit hast du",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "bp2",
+     "type": "bubble",
+     "from": "pia0",
+     "text": "Womit hast du eigentlich *angefangen*?",
+     "x": 400,
+     "y": 1010,
+     "maxW": 290,
+     "size": 30,
+     "in": "Womit hast du",
+     "out": "Selin zeigt ihr"
+    },
+    {
+     "id": "c_blatt",
+     "type": "card",
+     "x": 560,
+     "y": 1010,
+     "lines": [
+      "*Mittelalter*",
+      "alles ohne Buch"
+     ],
+     "size": 34,
+     "in": "Selin zeigt ihr",
+     "out": "Fünf Minuten Dann"
+    },
+    {
+     "id": "bs2",
+     "type": "bubble",
+     "from": "selin0",
+     "text": "Fünf Minuten. Dann erst das *Buch*.",
+     "x": 600,
+     "y": 1010,
+     "maxW": 270,
+     "size": 30,
+     "in": "Fünf Minuten Dann",
+     "out": "Am Abend probiert"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Am Abend: *ein leeres Blatt*",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Am Abend probiert",
+     "out": "Nach fünf Minuten"
+    },
+    {
+     "id": "w1",
+     "type": "tag",
+     "text": "Burg mit Wassergraben",
+     "x": 540,
+     "y": 975,
+     "color": "plum",
+     "in": "Burg mit Wassergraben",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "w2",
+     "type": "tag",
+     "text": "Grundherr und Bauern",
+     "x": 540,
+     "y": 1040,
+     "color": "plum",
+     "in": "Grundherr und Bauern",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "w3",
+     "type": "tag",
+     "text": "Ritter in Rüstung",
+     "x": 540,
+     "y": 1105,
+     "color": "plum",
+     "in": "Ritter in Rüstung",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "e_s2",
+     "type": "node",
+     "x": 540,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "halb voll",
+     "sub": "nach fünf Minuten",
+     "size": 32,
+     "color": "fresh",
+     "in": "halb voll",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "halb voll",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_s2",
+     "type": "link",
+     "from": "s",
+     "to": "e_s2",
+     "style": "gold",
+     "in": "halb voll",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Das Blatt ist *halb voll*.",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "halb voll",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "bp3",
+     "type": "bubble",
+     "from": "pia0",
+     "text": "Jetzt hab ich *wirklich* angefangen.",
+     "x": 420,
+     "y": 1010,
+     "maxW": 280,
+     "size": 32,
+     "in": "Jetzt hab ich",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "dass sich Max",
+   "x": 890,
+   "y": 1200
+  },
+  {
+   "at": "Buch auf",
+   "x": 540,
+   "y": 640
+  },
+  {
+   "at": "womit die anderen",
+   "x": 540,
+   "y": 680
+  },
+  {
+   "at": "Unter anfangen liegen",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "ganz ohne Buch",
+   "x": 540,
+   "y": 770
+  },
+  {
+   "at": "am wenigsten Kraft",
+   "x": 540,
+   "y": 653
+  },
+  {
+   "at": "halb voll",
+   "x": 540,
+   "y": 770
+  },
+  {
+   "at": "Jetzt hab ich",
+   "x": 420,
+   "y": 1010
+  }
+ ]
+}

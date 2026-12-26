@@ -2,6 +2,77 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-26",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 11",
+   "reihe": "Angst vor zu viel Stoff",
+   "angst": "Angst vor zu viel Stoff",
+   "zeile": 11,
+   "kind": "Pia, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/LJTOBYlNFZprdRgr2Stu",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 26.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-26-morgen-du-hast-noch-nicht-mal-angefangen",
+   "slug": "du-hast-noch-nicht-mal-angefangen",
+   "titel": "„Was, du hast noch nicht mal angefangen?“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Was, du hast noch nicht mal angefangen?“",
+   "thema": "Selin fragt vor der halben Klasse: „Was, du hast noch nicht mal angefangen?“ Pia sagt schnell „Eh schon“. Der Satz trifft, weil Pia nur eine Art kennt anzufangen: Buch auf, Seite eins. Unter „anfangen“ drei Schubladen: mit Seite eins (Pia, 120 Seiten), mit leerem Blatt (Selin, ohne Buch), mit einem Plan (Max, Montag: Burgen). Schritt: Pia fragt zurück und schreibt fünf Minuten ohne Buch auf, was sie weiß – das Blatt ist halb voll. „Jetzt hab ich wirklich angefangen.“",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Anfangen“ als Nachricht.",
+   "hooks": {
+    "a": "„Du hast noch nicht mal angefangen?“"
+   },
+   "rehooks": "Nr. 8 angepasst, Nr. 19 angepasst",
+   "engagement": "E04, E05, E06, E08, E10",
+   "stimme": {
+    "flow_id": "LJTOBYlNFZprdRgr2Stu",
+    "hook_a": {
+     "session_id": "H0bRao1cnn7GNiqLPJM6",
+     "generation_id": "MEKDETDMZyxaLdUvEBED"
+    },
+    "main": {
+     "session_id": "AE7sQ23f9RxahgVd0hyy",
+     "generation_id": "xDnGaDKHtLdvmvYDjtC8"
+    }
+   },
+   "dauer": {
+    "a": 88.8
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-17 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/XSemQ8exLs.mp4",
+    "antwort": [
+     {
+      "postId": "cmy3wlj2a10ejlb07e9bpdgbs",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy3wlj2t10eklb07h4lv7yuy",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy3wlj3810ellb07g1b10qi3",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy3wlj3t10emlb07psbylyln",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-25",
    "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 11",

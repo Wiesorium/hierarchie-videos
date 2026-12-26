@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-25 19:45",
+  "eingelesen": "2026-12-26 04:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -2019,10 +2019,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "„Was, du hast noch nicht mal angefangen?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-26-morgen-du-hast-noch-nicht-mal-angefangen",
+     "titel": "„Was, du hast noch nicht mal angefangen?“",
+     "online": "2027-02-17 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-26"
     },
     {
      "winkel": "Zukunftslabel",

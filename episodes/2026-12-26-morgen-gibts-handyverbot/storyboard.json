@@ -1,0 +1,996 @@
+{
+ "slug": "gibts-handyverbot",
+ "title": "Wenn sie sehen, wie weit ich hinten bin, gibt's Handyverbot.",
+ "cta": "eltern",
+ "hero": "pia0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Gibt’s Handyverbot.“",
+   "card": [
+    "Papa fragt:",
+    "*Wie weit bist du?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Pia ist dreizehn, und beim Abendessen fragt Papa: „Wie weit bist du mit Geschichte?“ Pia denkt: „Wenn sie sehen, wie weit ich hinten bin, gibt’s Handyverbot.“ Dabei hat sie zwei von sechs Kapiteln längst geschafft.",
+  "block1": "Wie weit bist du? Die Frage misst vom Ende her. Und vom Ende her ist fast jedes Kind hinten. Pia sieht nur, was fehlt: vier Kapitel.",
+  "rehook1": "Gleiche sechs Kapitel. Völlig anderes Bild.",
+  "block2": "Oben steht der Test am Freitag. Darunter zwei Schubladen: geschafft und noch offen. Geschafft: Burgen, Grundherr und Bauern. Noch offen: Ritter, Städte, Klöster, Handel. In welche Schublade schaut Papas Frage? Nur in die rechte. Und wo genau sitzt Pias Angst? Sie tippt auf ein Kästchen: Handel. „Da versteh ich gar nix.“",
+  "rehook2": "Mal ehrlich: Was hättest du an Papas Stelle jetzt gesagt?",
+  "block3": "Papa beugt sich vor: „Handel? Salz! Wie in Hallstatt.“ Im Sommer waren sie im Salzbergwerk. Mama nimmt den Salzstreuer: „Wie kam das Salz bis nach Wien?“ Pia weiß es noch: mit Schiffen, auf der Traun und der Donau. Zwanzig Minuten reden sie über Salz. Das Handy liegt die ganze Zeit neben Pias Teller. Am nächsten Abend fragt Papa: „Was hast du heute geschafft?“",
+  "closing": "Von welchem Ende her fragst du dein Kind?",
+  "cta": "Frag heute nicht „Wie weit bist du?“, sondern „Was hast du schon geschafft?“ Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Von welchem Ende her",
+  "fragst du dein Kind?"
+ ],
+ "endcard": {
+  "title": "Probier’s heute Abend",
+  "pill": "für Eltern",
+  "lines": [
+   "Statt „Wie weit bist du?“:",
+   "„Was hast du geschafft?“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 930,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#2F7F86",
+     "pants": "#4F5560",
+     "x": 610,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Pia denkt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Papa beugt sich",
+       "mood": "happy"
+      },
+      {
+       "at": "Mama nimmt den",
+       "mood": "smile"
+      },
+      {
+       "at": "Pia weiß es",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mama nimmt den",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Wie kam das",
+       "end:nach Wien"
+      ]
+     ]
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "bald",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#3E6B4F",
+     "pants": "#4F5560",
+     "x": 870,
+     "look": "left",
+     "mood": "open",
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Pia denkt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mal ehrlich",
+       "mood": "neutral"
+      },
+      {
+       "at": "Papa beugt sich",
+       "mood": "wow"
+      },
+      {
+       "at": "Im Sommer waren",
+       "mood": "happy"
+      },
+      {
+       "at": "Am nächsten Abend",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mal ehrlich",
+       "kind": "think",
+       "dur": 2.0
+      },
+      {
+       "at": "Handel Salz",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Wie weit bist du",
+       "end:mit Geschichte"
+      ],
+      [
+       "Handel Salz",
+       "end:in Hallstatt"
+      ],
+      [
+       "Was hast du heute",
+       "end:heute geschafft"
+      ]
+     ]
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 600,
+     "w": 680,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller_p",
+     "type": "prop",
+     "kind": "plate",
+     "x": 360,
+     "y": 1348,
+     "w": 120,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller_m",
+     "type": "prop",
+     "kind": "plate",
+     "x": 610,
+     "y": 1348,
+     "w": 120,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "teller_v",
+     "type": "prop",
+     "kind": "plate",
+     "x": 850,
+     "y": 1348,
+     "w": 120,
+     "z": 3.6,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "handy",
+     "type": "prop",
+     "kind": "phone",
+     "x": 465,
+     "y": 1325,
+     "w": 44,
+     "h": 78,
+     "z": 3.7,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "salz0",
+     "type": "prop",
+     "kind": "salt",
+     "x": 730,
+     "y": 1348,
+     "w": 36,
+     "h": 66,
+     "z": 3.7,
+     "in": "always",
+     "out": "Mama nimmt den"
+    },
+    {
+     "id": "pia0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#E27D60",
+     "pants": "#3F4E6E",
+     "x": 270,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "fragt Papa",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei hat sie",
+       "mood": "sad"
+      },
+      {
+       "at": "Gleiche sechs",
+       "mood": "neutral"
+      },
+      {
+       "at": "Geschafft Burgen",
+       "mood": "smile"
+      },
+      {
+       "at": "Und wo genau",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa beugt sich",
+       "mood": "open"
+      },
+      {
+       "at": "Pia weiß es",
+       "mood": "happy"
+      },
+      {
+       "at": "Am nächsten Abend",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Sie tippt auf",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "Pia weiß es",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Da versteh ich",
+       "end:gar nix"
+      ]
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "pia0",
+     "text": "… gibt’s *Handyverbot*.",
+     "x": 400,
+     "y": 990,
+     "maxW": 260,
+     "size": 36,
+     "in": "always",
+     "out": "Pia ist dreizehn"
+    },
+    {
+     "id": "bv1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Wie weit bist du mit *Geschichte*?",
+     "x": 640,
+     "y": 880,
+     "maxW": 300,
+     "size": 32,
+     "in": "fragt Papa",
+     "out": "Pia denkt"
+    },
+    {
+     "id": "b2",
+     "type": "thought",
+     "from": "pia0",
+     "text": "Wenn sie sehen, wie weit ich *hinten* bin, gibt’s Handyverbot.",
+     "x": 430,
+     "y": 975,
+     "maxW": 310,
+     "size": 30,
+     "in": "Pia denkt",
+     "out": "Dabei hat sie"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 170,
+     "y": 1080,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Gleiche sechs"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 270,
+     "y": 1302,
+     "size": 38,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Gleiche sechs"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Pia, dreizehn: *Abendessen*",
+     "x": 560,
+     "y": 500,
+     "color": "plum",
+     "in": "Pia ist dreizehn",
+     "out": "Pia denkt"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Zwei von sechs: *längst geschafft*",
+     "x": 560,
+     "y": 500,
+     "color": "rose",
+     "in": "Dabei hat sie",
+     "out": "Wie weit bist du#2"
+    }
+   ]
+  },
+  {
+   "at": "Wie weit bist du#2",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "t3a",
+     "type": "tag",
+     "text": "Wie weit *bist du*?",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Wie weit bist du",
+     "out": "fast jedes Kind"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "vom Ende her: *jedes Kind hinten*",
+     "x": 540,
+     "y": 500,
+     "color": "rose",
+     "in": "fast jedes Kind",
+     "out": "Oben steht der"
+    },
+    {
+     "id": "k1",
+     "type": "node",
+     "x": 140,
+     "y": 680,
+     "w": 140,
+     "h": 84,
+     "label": "Burgen",
+     "size": 26,
+     "color": "paper",
+     "in": "Die Frage misst",
+     "out": "Oben steht der",
+     "states": [
+      {
+       "at": "was fehlt",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "type": "node",
+     "x": 300,
+     "y": 680,
+     "w": 140,
+     "h": 84,
+     "label": "Bauern",
+     "size": 26,
+     "color": "paper",
+     "in": "Die Frage misst+0.12",
+     "out": "Oben steht der",
+     "states": [
+      {
+       "at": "was fehlt",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "type": "node",
+     "x": 460,
+     "y": 680,
+     "w": 140,
+     "h": 84,
+     "label": "Ritter",
+     "size": 26,
+     "color": "paper",
+     "in": "Die Frage misst+0.24",
+     "out": "Oben steht der",
+     "states": [
+      {
+       "at": "was fehlt",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "type": "node",
+     "x": 620,
+     "y": 680,
+     "w": 140,
+     "h": 84,
+     "label": "Städte",
+     "size": 26,
+     "color": "paper",
+     "in": "Die Frage misst+0.36",
+     "out": "Oben steht der",
+     "states": [
+      {
+       "at": "was fehlt",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "type": "node",
+     "x": 780,
+     "y": 680,
+     "w": 140,
+     "h": 84,
+     "label": "Klöster",
+     "size": 26,
+     "color": "paper",
+     "in": "Die Frage misst+0.48",
+     "out": "Oben steht der",
+     "states": [
+      {
+       "at": "was fehlt",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "type": "node",
+     "x": 940,
+     "y": 680,
+     "w": 140,
+     "h": 84,
+     "label": "Handel",
+     "size": 26,
+     "color": "paper",
+     "in": "Die Frage misst+0.6",
+     "out": "Oben steht der",
+     "states": [
+      {
+       "at": "was fehlt",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "a_ende",
+     "type": "arrow",
+     "from": {
+      "x": 1010,
+      "y": 800
+     },
+     "to": {
+      "x": 420,
+      "y": 800
+     },
+     "style": "red",
+     "label": "vom Ende her",
+     "in": "vom Ende her",
+     "out": "Oben steht der"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Pia sieht: *vier fehlen*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "was fehlt",
+     "out": "Gleiche sechs"
+    }
+   ]
+  },
+  {
+   "at": "Gleiche sechs",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Gleiche sechs. *Völlig anderes Bild.*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Völlig anderes Bild",
+     "out": "Oben steht der"
+    }
+   ]
+  },
+  {
+   "at": "Oben steht der",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 940,
+     "nodeW": 300,
+     "nodeH": 80,
+     "rowGap": 150,
+     "in": "Oben steht der",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Test am Freitag",
+        "color": "kids",
+        "size": 34,
+        "in": "Oben steht der"
+       }
+      ],
+      [
+       {
+        "id": "g",
+        "label": "geschafft",
+        "color": "fresh",
+        "size": 32,
+        "in": "geschafft und",
+        "states": [
+         {
+          "at": "Geschafft Burgen",
+          "state": "gold"
+         },
+         {
+          "at": "Was hast du heute",
+          "state": "glow"
+         }
+        ]
+       },
+       {
+        "id": "o",
+        "label": "noch offen",
+        "color": "kids",
+        "size": 32,
+        "in": "und noch offen",
+        "states": [
+         {
+          "at": "Nur in die rechte",
+          "state": "glow"
+         },
+         {
+          "at": "Und wo genau",
+          "state": "normal"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "c1",
+        "label": "Burgen",
+        "color": "fresh",
+        "size": 24,
+        "in": "Geschafft Burgen",
+        "states": [
+         {
+          "at": "Geschafft Burgen",
+          "state": "check"
+         }
+        ]
+       },
+       {
+        "id": "c2",
+        "label": "Bauern",
+        "color": "fresh",
+        "size": 24,
+        "in": "Grundherr und Bauern",
+        "states": [
+         {
+          "at": "Grundherr und Bauern",
+          "state": "check"
+         }
+        ]
+       },
+       {
+        "id": "c3",
+        "label": "Ritter",
+        "color": "paper",
+        "size": 24,
+        "in": "Ritter"
+       },
+       {
+        "id": "c4",
+        "label": "Städte",
+        "color": "paper",
+        "size": 24,
+        "in": "Städte"
+       },
+       {
+        "id": "c5",
+        "label": "Klöster",
+        "color": "paper",
+        "size": 24,
+        "in": "Klöster"
+       },
+       {
+        "id": "c6",
+        "label": "Handel",
+        "color": "paper",
+        "size": 24,
+        "in": "Handel",
+        "states": [
+         {
+          "at": "wo genau sitzt",
+          "state": "question"
+         },
+         {
+          "at": "ein Kästchen",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Wie in Hallstatt",
+          "state": "glow"
+         },
+         {
+          "at": "Zwanzig Minuten reden",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "g",
+       "style": "gold",
+       "in": "geschafft und"
+      },
+      {
+       "from": "top",
+       "to": "o",
+       "style": "gold",
+       "in": "und noch offen"
+      },
+      {
+       "from": "g",
+       "to": "c1",
+       "style": "gold",
+       "in": "Geschafft Burgen"
+      },
+      {
+       "from": "g",
+       "to": "c2",
+       "style": "gold",
+       "in": "Grundherr und Bauern"
+      },
+      {
+       "from": "o",
+       "to": "c3",
+       "style": "gold",
+       "in": "Ritter"
+      },
+      {
+       "from": "o",
+       "to": "c4",
+       "style": "gold",
+       "in": "Städte"
+      },
+      {
+       "from": "o",
+       "to": "c5",
+       "style": "gold",
+       "in": "Klöster"
+      },
+      {
+       "from": "o",
+       "to": "c6",
+       "style": "gold",
+       "in": "Handel"
+      }
+     ]
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Papas Frage schaut *nur nach rechts*.",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "In welche Schublade",
+     "out": "Und wo genau"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Wo sitzt *die Angst*?",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Und wo genau",
+     "out": "Da versteh ich"
+    },
+    {
+     "id": "bp1",
+     "type": "bubble",
+     "from": "pia0",
+     "text": "Da versteh ich *gar nix*.",
+     "x": 400,
+     "y": 1010,
+     "maxW": 260,
+     "size": 32,
+     "in": "Da versteh ich",
+     "out": "Papa beugt sich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Was hättest *du* gesagt?",
+     "x": 540,
+     "y": 930,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "Papa beugt sich"
+    }
+   ]
+  },
+  {
+   "at": "Papa beugt sich",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "bv2",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Handel? *Salz!* Wie in Hallstatt.",
+     "x": 640,
+     "y": 1000,
+     "maxW": 280,
+     "size": 32,
+     "in": "Handel Salz",
+     "out": "Im Sommer waren"
+    },
+    {
+     "id": "e_salz",
+     "type": "node",
+     "x": 900,
+     "y": 935,
+     "w": 240,
+     "h": 76,
+     "label": "Salz aus Hallstatt",
+     "size": 24,
+     "color": "#F6D776",
+     "in": "Wie in Hallstatt",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Zwanzig Minuten reden",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_salz",
+     "type": "link",
+     "from": "c6",
+     "to": "e_salz",
+     "style": "gold",
+     "in": "Wie in Hallstatt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Im Sommer: *Salzbergwerk*",
+     "x": 470,
+     "y": 930,
+     "color": "plum",
+     "in": "Im Sommer waren",
+     "out": "Mama nimmt den"
+    },
+    {
+     "id": "salz1",
+     "type": "icon",
+     "kind": "salt",
+     "pour": true,
+     "x": 390,
+     "y": 960,
+     "size": 100,
+     "in": "Mama nimmt den",
+     "out": "Zwanzig Minuten reden"
+    },
+    {
+     "id": "bm1",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Wie kam das Salz bis nach *Wien*?",
+     "x": 560,
+     "y": 1020,
+     "maxW": 280,
+     "size": 30,
+     "in": "Wie kam das",
+     "out": "Pia weiß es"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "mit Schiffen: *Traun, Donau*",
+     "x": 575,
+     "y": 925,
+     "color": "plum",
+     "in": "Pia weiß es",
+     "out": "Zwanzig Minuten reden"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "*Zwanzig Minuten* über Salz",
+     "x": 540,
+     "y": 930,
+     "color": "plum",
+     "in": "Zwanzig Minuten reden",
+     "out": "Das Handy liegt"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Das Handy *bleibt liegen*.",
+     "x": 470,
+     "y": 930,
+     "color": "rose",
+     "in": "Das Handy liegt",
+     "out": "Am nächsten Abend"
+    },
+    {
+     "id": "i_ok",
+     "type": "icon",
+     "kind": "check",
+     "x": 465,
+     "y": 1250,
+     "size": 52,
+     "z": 7.5,
+     "in": "Das Handy liegt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bv3",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Was hast du heute *geschafft*?",
+     "x": 640,
+     "y": 1000,
+     "maxW": 280,
+     "size": 32,
+     "in": "Was hast du heute",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "fragt Papa",
+   "x": 640,
+   "y": 880
+  },
+  {
+   "at": "vom Ende her",
+   "x": 700,
+   "y": 800
+  },
+  {
+   "at": "was fehlt",
+   "x": 700,
+   "y": 680
+  },
+  {
+   "at": "Völlig anderes Bild",
+   "x": 540,
+   "y": 905
+  },
+  {
+   "at": "Oben steht der",
+   "x": 540,
+   "y": 510
+  },
+  {
+   "at": "ein Kästchen",
+   "x": 942,
+   "y": 810
+  },
+  {
+   "at": "Wie in Hallstatt",
+   "x": 900,
+   "y": 935
+  },
+  {
+   "at": "heute geschafft",
+   "x": 377,
+   "y": 660
+  }
+ ]
+}
