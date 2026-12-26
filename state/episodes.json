@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/LJTOBYlNFZprdRgr2Stu",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 26.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-26-morgen-ich-bin-faul-und-schaff-das-nie",
+   "slug": "ich-bin-faul-und-schaff-das-nie",
+   "titel": "Ich bin faul und schaff das nie.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ich bin faul und schaff das nie.",
+   "thema": "Pia klappt nach fünf Minuten das Geschichtebuch zu: „Ich bin faul und schaff das nie.“ Bruder Ben (8): „Du hast am Sonntag drei Stunden an einer Burg gemalt.“ Unter dem Etikett „faul“ drei Schubladen: Zeichnen (drei Stunden), Englisch (jeden Tag zwanzig Vokabeln), Geschichte (fünf Minuten, dann Buch zu). Muster: dranbleiben, wo man sieht, wie es wächst (Turm-Regel). Schritt: Ben legt für jede verstandene Seite einen Baustein auf einen Turm – nach zwanzig Minuten sechs; das Etikett wird durchgestrichen.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein „faul“ in Schubladen sortierst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Ich bin faul.“"
+   },
+   "rehooks": "Nr. 7 angepasst, Nr. 37 angepasst",
+   "engagement": "E02, E03, E05, E07, E09",
+   "stimme": {
+    "flow_id": "LJTOBYlNFZprdRgr2Stu",
+    "hook_a": {
+     "session_id": "BmtQ9qfXOz4wmZeiM66Y",
+     "generation_id": "8LkA3UzGfRGLuDyRwZcS"
+    },
+    "main": {
+     "session_id": "aNs8C5dDTZhwT9fVqGxA",
+     "generation_id": "BltgEmDbcRm3jDz19w36"
+    }
+   },
+   "dauer": {
+    "a": 93.7
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-19 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/U64M4gRCvM.mp4",
+    "antwort": [
+     {
+      "postId": "cmy3wlwi71f7yp6067di7s03b",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy3wlwit1f7zp606c6cc6pei",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy3wlwj91f80p606zdlz9dxq",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy3wlwk11f81p6065ksint4v",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-26",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 11",
+   "reihe": "Angst vor zu viel Stoff",
+   "angst": "Angst vor zu viel Stoff",
+   "zeile": 11,
+   "kind": "Pia, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/LJTOBYlNFZprdRgr2Stu",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 26.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-26-morgen-du-hast-noch-nicht-mal-angefangen",
    "slug": "du-hast-noch-nicht-mal-angefangen",
    "titel": "„Was, du hast noch nicht mal angefangen?“",

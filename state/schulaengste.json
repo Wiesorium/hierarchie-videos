@@ -2029,10 +2029,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Ich bin faul und schaff das nie.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-26-morgen-ich-bin-faul-und-schaff-das-nie",
+     "titel": "Ich bin faul und schaff das nie.",
+     "online": "2027-02-19 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-26"
     },
     {
      "winkel": "Versagensangst vor Eltern",
