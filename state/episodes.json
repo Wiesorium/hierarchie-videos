@@ -3,6 +3,77 @@
  "videos": [
   {
    "datum": "2026-12-26",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 190",
+   "reihe": "Angst vor mehreren Tests in einer Woche",
+   "angst": "Angst vor mehreren Tests in einer Woche",
+   "zeile": 190,
+   "kind": "Fabian, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/vbRhSaauPKXYaLCeKbAC",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf am 26.12.2026 um 16:00 Wiener Zeit (geplante Aufgabe, von Hand gestartet; Ordner als „abend“), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-26-abend-drei-tests-in-einer-woche",
+   "slug": "drei-tests-in-einer-woche",
+   "titel": "Drei Tests in einer Woche – ich weiß nicht, wo ich anfangen soll.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Drei Tests in einer Woche – ich weiß nicht, wo ich anfangen soll.",
+   "thema": "Sonntagabend, drei Hefte auf dem Schreibtisch; ein Heft ist noch zu. Fabian hat keine Angst vor drei Tests, sondern vor einem ohne Größe (Physik am Freitag). Unter „Fabians Woche“ drei Schubladen: Dienstag Mathe (2 Blätter, kenn ich), Mittwoch Englisch (30 von 40), Freitag Physik (?). Schritt: fünf Minuten das Physikheft aufschlagen und zählen – vier Seiten und ein Arbeitsblatt; dann ist klar, dass er beim Dienstag anfängt.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn du diesen Sonntagabend mit drei Heften kennst.",
+   "hooks": {
+    "a": "„Drei Tests in einer Woche.“"
+   },
+   "rehooks": "Nr. 25 angepasst, Nr. 24 angepasst",
+   "engagement": "E01, E03, E04, E05, E08",
+   "stimme": {
+    "flow_id": "vbRhSaauPKXYaLCeKbAC",
+    "hook_a": {
+     "session_id": "wS03HGEnPPFvHoxnrJAx",
+     "generation_id": "HVueFPgsUUk0dAuPkbMN"
+    },
+    "main": {
+     "session_id": "8sAEC2akp4Quy98d4RU8",
+     "generation_id": "i3wONVD6SBxJcer1WUZe"
+    }
+   },
+   "dauer": {
+    "a": 85.1
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-15 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/jVyqAGzLtG.mp4",
+    "antwort": [
+     {
+      "postId": "cmy4knkqa074all08hds9xjpm",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy4knkqx074bll089pc03pt9",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy4knkra074cll0885spx5x5",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy4knkt6074dll08mcu1u18g",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-26",
    "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 11",
    "reihe": "Angst vor zu viel Stoff",

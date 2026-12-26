@@ -1,0 +1,792 @@
+{
+ "slug": "max-schreibt-alle-drei-locker",
+ "title": "Max schreibt alle drei locker und geht trotzdem zum Training.",
+ "cta": "teaser",
+ "hero": "fabian0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max schreibt alle drei locker.“",
+   "card": [
+    "Drei Tests.",
+    "*Und Max geht kicken.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Fabian ist zwölf. An der Bushaltestelle erzählt Max vom Training, und Fabian denkt: „Max schreibt alle drei locker und geht trotzdem zum Training.“ Was er nicht weiß: Vor einem der drei graust es Max mehr als ihm.",
+  "block1": "Fabian sieht bei Max nur das Lockere obendrauf. Darunter liegen drei Tests, und die wiegen für Max ganz verschieden. Für Fabian übrigens auch.",
+  "rehook1": "Das merkt Fabian erst, als Max seufzt: „Nur die Vokabeln, die merk ich mir nie.“",
+  "block2": "Schau dir die Schubladen von beiden an. Wie schwer ist welcher Test? Bei Max: Mathe leicht, Physik geht, Englisch schwer. Bei Fabian: Mathe geht, Physik schwer. Und Englisch? Dreißig von vierzig Vokabeln sitzen schon. Vergleich die zwei. Wer schreibt hier Englisch locker? Fabian. In dieser einen Schublade ist er der Max.",
+  "rehook2": "Schau, was passiert, wenn Fabian nur eine Sache ändert.",
+  "block3": "Englisch kriegt nur noch zehn Minuten am Tag. Das reicht. Die Zeit, die übrig bleibt, wandert in die schwere Schublade: Physik. Dann fragt Fabian: „Soll ich dich die Vokabeln abfragen?“ Max grinst. Locker sind beide nicht. Aber jeder in einer anderen Schublade. Die Frage dafür: Welchen von den drei schreibst du locker?",
+  "closing": "Welchen Test schreibt dein Kind locker?",
+  "cta": "Im nächsten Teil: Alle jammern, aber die schaffen's dann trotzdem. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Welchen Test schreibt",
+  "dein Kind locker?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "hierarchologie",
+  "lines": [
+   "Alle jammern –",
+   "und schaffen's trotzdem?"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "schild",
+     "type": "prop",
+     "kind": "sign",
+     "x": 890,
+     "w": 150,
+     "h": 320,
+     "text": [
+      "Bus"
+     ],
+     "size": 40,
+     "in": "always",
+     "out": "Schau dir die"
+    },
+    {
+     "id": "baum_p",
+     "type": "prop",
+     "kind": "tree",
+     "x": 1045,
+     "w": 200,
+     "h": 420,
+     "in": "always",
+     "out": "Schau dir die"
+    },
+    {
+     "id": "fabian0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#4FB3B0",
+     "pants": "#7A7F87",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Fabian sieht bei",
+       "mood": "neutral"
+      },
+      {
+       "at": "als Max seufzt",
+       "mood": "wow"
+      },
+      {
+       "at": "Schau dir die",
+       "mood": "open"
+      },
+      {
+       "at": "Wer schreibt hier",
+       "mood": "smile"
+      },
+      {
+       "at": "Englisch kriegt nur",
+       "mood": "smile"
+      },
+      {
+       "at": "Dann fragt Fabian",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Wer schreibt hier",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "Dann fragt Fabian",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Soll ich dich",
+       "end:Vokabeln abfragen"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "Schau dir die",
+       "x": 220,
+       "dur": 0.8
+      }
+     ],
+     "hop": "Fabian In dieser"
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "medium",
+     "shirt": "#D9534F",
+     "pants": "#3F4E6E",
+     "x": 600,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "als Max seufzt",
+       "mood": "sad"
+      },
+      {
+       "at": "Schau dir die",
+       "mood": "neutral"
+      },
+      {
+       "at": "Englisch schwer",
+       "mood": "worried"
+      },
+      {
+       "at": "Max grinst",
+       "mood": "grin"
+      },
+      {
+       "at": "Locker sind beide",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "als Max seufzt",
+       "kind": "shrug",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Nur die Vokabeln",
+       "end:merk ich mir nie"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "Schau dir die",
+       "x": 860,
+       "dur": 0.8
+      }
+     ],
+     "hop": "Max grinst"
+    },
+    {
+     "id": "ball",
+     "type": "prop",
+     "kind": "ball",
+     "x": 690,
+     "y": 1478,
+     "w": 64,
+     "h": 64,
+     "z": 3.6,
+     "in": "always",
+     "out": "Schau dir die"
+    },
+    {
+     "id": "bm1",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Heute *Training*!",
+     "x": 690,
+     "y": 960,
+     "maxW": 220,
+     "size": 34,
+     "in": "Fabian ist",
+     "out": "Was er nicht"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "fabian0",
+     "text": "Max schreibt alle drei *locker*.",
+     "x": 380,
+     "y": 950,
+     "maxW": 280,
+     "size": 34,
+     "in": "always",
+     "out": "und Fabian denkt"
+    },
+    {
+     "id": "b2",
+     "type": "thought",
+     "from": "fabian0",
+     "text": "… und geht *trotzdem* zum Training.",
+     "x": 380,
+     "y": 950,
+     "maxW": 280,
+     "size": 34,
+     "in": "und Fabian denkt",
+     "out": "Was er nicht"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1050,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Schau dir die"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 126,
+     "z": 3.8,
+     "in": "always",
+     "out": "Fabian sieht bei"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Fabian, zwölf: *Montag früh*",
+     "x": 560,
+     "y": 540,
+     "color": "plum",
+     "in": "Fabian ist",
+     "out": "Was er nicht"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Max graust vor *einem*.",
+     "x": 560,
+     "y": 540,
+     "color": "rose",
+     "in": "Was er nicht",
+     "out": "Fabian sieht bei"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 700,
+     "y": 1010,
+     "size": 60,
+     "in": "Was er nicht",
+     "out": "Fabian sieht bei"
+    }
+   ]
+  },
+  {
+   "at": "Fabian sieht bei",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_locker",
+     "type": "node",
+     "x": 600,
+     "y": 640,
+     "w": 320,
+     "h": 104,
+     "label": "„locker“",
+     "size": 44,
+     "color": "fresh",
+     "in": "nur das Lockere",
+     "out": "Das merkt Fabian"
+    },
+    {
+     "id": "e1",
+     "type": "node",
+     "x": 420,
+     "y": 800,
+     "w": 150,
+     "h": 80,
+     "label": "",
+     "color": "paper",
+     "in": "Darunter liegen drei",
+     "out": "Das merkt Fabian",
+     "states": [
+      {
+       "at": "Darunter liegen drei",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "node",
+     "x": 600,
+     "y": 800,
+     "w": 150,
+     "h": 80,
+     "label": "",
+     "color": "paper",
+     "in": "Darunter liegen drei+0.2",
+     "out": "Das merkt Fabian",
+     "states": [
+      {
+       "at": "Darunter liegen drei",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "node",
+     "x": 780,
+     "y": 800,
+     "w": 150,
+     "h": 80,
+     "label": "",
+     "color": "paper",
+     "in": "Darunter liegen drei+0.4",
+     "out": "Das merkt Fabian",
+     "states": [
+      {
+       "at": "Darunter liegen drei",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "le1",
+     "type": "link",
+     "from": "n_locker",
+     "to": "e1",
+     "style": "line",
+     "in": "Darunter liegen drei",
+     "out": "Das merkt Fabian"
+    },
+    {
+     "id": "le2",
+     "type": "link",
+     "from": "n_locker",
+     "to": "e2",
+     "style": "line",
+     "in": "Darunter liegen drei+0.2",
+     "out": "Das merkt Fabian"
+    },
+    {
+     "id": "le3",
+     "type": "link",
+     "from": "n_locker",
+     "to": "e3",
+     "style": "line",
+     "in": "Darunter liegen drei+0.4",
+     "out": "Das merkt Fabian"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "ganz *verschieden* schwer",
+     "x": 600,
+     "y": 920,
+     "color": "plum",
+     "in": "wiegen für Max",
+     "out": "Für Fabian übrigens"
+    },
+    {
+     "id": "t3b",
+     "type": "tag",
+     "text": "Für Fabian *auch*.",
+     "x": 600,
+     "y": 920,
+     "color": "rose",
+     "in": "Für Fabian übrigens",
+     "out": "Das merkt Fabian"
+    }
+   ]
+  },
+  {
+   "at": "Das merkt Fabian",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "bm2",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Nur die *Vokabeln* – die merk ich mir nie.",
+     "x": 720,
+     "y": 960,
+     "maxW": 300,
+     "size": 32,
+     "in": "als Max seufzt",
+     "out": "Schau dir die"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir die",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum_max",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 250,
+     "nodeH": 86,
+     "rowGap": 130,
+     "in": "Schau dir die",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "mtop",
+        "label": "Max",
+        "color": "people",
+        "size": 40,
+        "in": "Bei Max"
+       }
+      ],
+      [
+       {
+        "id": "mm",
+        "label": "Mathe",
+        "sub": "leicht",
+        "color": "fresh",
+        "size": 34,
+        "in": "Mathe leicht"
+       },
+       {
+        "id": "mp",
+        "label": "Physik",
+        "sub": "geht",
+        "color": "idea",
+        "size": 34,
+        "in": "Physik geht"
+       },
+       {
+        "id": "me",
+        "label": "Englisch",
+        "sub": "schwer",
+        "color": "kids",
+        "size": 34,
+        "in": "Englisch schwer",
+        "states": [
+         {
+          "at": "Englisch schwer",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Soll ich dich",
+          "state": "red"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "mtop",
+       "to": "mm",
+       "style": "gold",
+       "in": "Mathe leicht"
+      },
+      {
+       "from": "mtop",
+       "to": "mp",
+       "style": "gold",
+       "in": "Physik geht"
+      },
+      {
+       "from": "mtop",
+       "to": "me",
+       "style": "gold",
+       "in": "Englisch schwer"
+      }
+     ]
+    },
+    {
+     "id": "baum_fab",
+     "type": "tree",
+     "x": 540,
+     "y": 760,
+     "w": 900,
+     "nodeW": 250,
+     "nodeH": 86,
+     "rowGap": 130,
+     "in": "Bei Fabian",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "ftop",
+        "label": "Fabian",
+        "color": "people",
+        "size": 40,
+        "in": "Bei Fabian"
+       }
+      ],
+      [
+       {
+        "id": "fm",
+        "label": "Mathe",
+        "sub": "geht",
+        "color": "idea",
+        "size": 34,
+        "in": "Mathe geht"
+       },
+       {
+        "id": "fp",
+        "label": "Physik",
+        "sub": "schwer",
+        "color": "kids",
+        "size": 34,
+        "in": "Physik schwer",
+        "states": [
+         {
+          "at": "Physik schwer",
+          "state": "heavy+red"
+         },
+         {
+          "at": "in die schwere",
+          "state": "glow"
+         }
+        ]
+       },
+       {
+        "id": "fe",
+        "label": "Englisch",
+        "sub": "30 von 40",
+        "color": "fresh",
+        "size": 34,
+        "in": "Und Englisch",
+        "states": [
+         {
+          "at": "Wer schreibt hier",
+          "state": "glow"
+         },
+         {
+          "at": "In dieser einen",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "ftop",
+       "to": "fm",
+       "style": "gold",
+       "in": "Mathe geht"
+      },
+      {
+       "from": "ftop",
+       "to": "fp",
+       "style": "gold",
+       "in": "Physik schwer"
+      },
+      {
+       "from": "ftop",
+       "to": "fe",
+       "style": "gold",
+       "in": "Und Englisch"
+      }
+     ]
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Vergleich die *zwei*.",
+     "x": 540,
+     "y": 1070,
+     "color": "plum",
+     "in": "Vergleich die zwei",
+     "out": "Wer schreibt hier"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Wer schreibt Englisch *locker*?",
+     "x": 540,
+     "y": 1070,
+     "color": "rose",
+     "in": "Wer schreibt hier",
+     "out": "In dieser einen"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Hier ist Fabian *der Max*.",
+     "x": 540,
+     "y": 1070,
+     "color": "plum",
+     "in": "In dieser einen",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "nur *eine Sache*",
+     "x": 540,
+     "y": 1070,
+     "color": "plum",
+     "in": "Schau was passiert",
+     "out": "Englisch kriegt nur"
+    }
+   ]
+  },
+  {
+   "at": "Englisch kriegt nur",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Englisch: *zehn Minuten* am Tag",
+     "x": 540,
+     "y": 1070,
+     "color": "plum",
+     "in": "Englisch kriegt nur",
+     "out": "Die Zeit die"
+    },
+    {
+     "id": "t8b",
+     "type": "tag",
+     "text": "die Zeit wandert zu *Physik*",
+     "x": 540,
+     "y": 1070,
+     "color": "plum",
+     "in": "Die Zeit die",
+     "out": "Dann fragt Fabian"
+    },
+    {
+     "id": "l_zeit",
+     "type": "link",
+     "from": "fe",
+     "to": "fp",
+     "style": "arrow",
+     "in": "Die Zeit die",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_hilfe",
+     "type": "link",
+     "from": "fe",
+     "to": "me",
+     "style": "gold",
+     "in": "Soll ich dich",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bf",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Soll ich dich die *Vokabeln* abfragen?",
+     "x": 400,
+     "y": 1060,
+     "maxW": 300,
+     "size": 32,
+     "in": "Soll ich dich",
+     "out": "Locker sind beide"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Locker sind *beide nicht*.",
+     "x": 540,
+     "y": 1070,
+     "color": "plum",
+     "in": "Locker sind beide",
+     "out": "Die Frage dafür"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Welchen schreibst du *locker*?",
+     "x": 540,
+     "y": 1070,
+     "color": "rose",
+     "in": "Die Frage dafür",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "erzählt Max vom",
+   "x": 600,
+   "y": 1150
+  },
+  {
+   "at": "nur das Lockere",
+   "x": 600,
+   "y": 640
+  },
+  {
+   "at": "als Max seufzt",
+   "x": 600,
+   "y": 1150
+  },
+  {
+   "at": "Schau dir die",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Englisch schwer",
+   "x": 816,
+   "y": 643
+  },
+  {
+   "at": "Wer schreibt hier",
+   "x": 816,
+   "y": 933
+  },
+  {
+   "at": "in die schwere",
+   "x": 540,
+   "y": 933
+  },
+  {
+   "at": "Max grinst",
+   "x": 860,
+   "y": 1150
+  }
+ ]
+}

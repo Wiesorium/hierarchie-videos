@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-26 04:45",
+  "eingelesen": "2026-12-26 16:01",
   "statusspalte": "O"
  },
  "winkel": [
@@ -2058,16 +2058,18 @@
   },
   {
    "angst": "Angst vor mehreren Tests in einer Woche",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Fabian, zwölf, 2. Klasse Gymnasium; Mama Tanja (lange blonde Haare, salbeigrüner Pulli), Papa Wolfgang (kurze graue Haare, Brille, dunkelblauer Pulli), kleine Schwester Lia (6, brauner Pferdeschwanz, rosa Shirt). Fabian: kurze blonde Haare, türkises Shirt, graue Hose; klettert jeden Mittwoch in der Kletterhalle. Klassenvorständin und Mathelehrerin Frau Gruber (kurze dunkle Haare, Brille, lavendelfarbene Strickjacke). Banknachbar Kilian (kurze rote Haare, gelbes Shirt; große Schwester fragt ihn Vokabeln ab). Max aus der Klasse (braune Stachelhaare, rotes Shirt; Fußballtraining Dienstag und Donnerstag; Mathe leicht, Vokabeln schwer). Testwoche: Dienstag Mathe-Test (Dreiecke: Winkel messen, Dreieck aus drei Seiten, Dreieck mit Winkel konstruieren; zwei Arbeitsblätter), Mittwoch Englisch-Vokabeltest Unit 4 (vierzig Wörter, dreißig sitzen schon), Freitag Physik-Test Stromkreis (vier Seiten im Heft und ein Arbeitsblatt; Reihen- und Parallelschaltung). Orte: Fabians Schreibtisch am Sonntagabend (Fenster mit Mond), Bushaltestelle mit Baum, Klasse 2b mit Tafel „Mathe“ und Lehrertisch, Pausenhof mit Baum, Küche. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Drei Tests in einer Woche – ich weiß nicht, wo ich anfangen soll.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-26-abend-drei-tests-in-einer-woche",
+     "titel": "Drei Tests in einer Woche – ich weiß nicht, wo ich anfangen soll.",
+     "online": "2027-02-15 16:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-26"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

@@ -1,0 +1,104 @@
+{
+ "slug": "drei-tests-in-einer-woche",
+ "title": "Drei Tests in einer Woche – ich weiß nicht, wo ich anfangen soll.",
+ "cta": "folgen",
+ "hero": "fabian0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 300, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Drei Tests in einer Woche.“", "card": ["Dienstag, Mittwoch, Freitag.", "*Heute ist Sonntag.*"]}
+ },
+ "script": {
+  "lockin": "Fabian ist zwölf. Sonntagabend, drei Hefte auf dem Schreibtisch. „Ich weiß nicht, wo ich anfangen soll“, sagt er. Dabei hat er eines davon noch gar nicht aufgeschlagen.",
+  "block1": "Fabian hat keine Angst vor drei Tests. Er hat Angst vor einem, von dem er nicht weiß, wie groß er ist. Physik am Freitag. Und was keine Größe hat, macht im Kopf die ganze Woche groß.",
+  "rehook1": "Mal ehrlich – kennst du so einen Test auch?",
+  "block2": "Schau dir Fabians Woche in Schubladen an. Was ist wann dran? Dienstag Mathe: zwei Arbeitsblätter, die kennt er. Mittwoch Englisch: vierzig Vokabeln, dreißig sitzen schon. Freitag Physik: ein Fragezeichen. Wo würdest du anfangen? Die meisten sagen: beim Dienstag. Fabian zeigt auf Freitag. Die anderen zwei Schubladen haben eine Größe. Diese nicht.",
+  "rehook2": "Was er jetzt macht, dauert fünf Minuten. Und es ist nicht einmal Lernen.",
+  "block3": "Er schlägt das Physikheft auf. Nur zählen. Stromkreis: vier Seiten und ein Arbeitsblatt. Mehr ist es nicht. Jetzt hat auch Freitag eine Größe. Und auf einmal ist klar, wo Fabian anfängt: doch beim Dienstag, mit dem ersten Mathe-Blatt. Die Frage dafür: Bei welchem Test weißt du noch gar nicht, wie viel es ist?",
+  "closing": "Welcher Test ist bei deinem Kind gerade noch ein Fragezeichen?",
+  "cta": "Folg mir, wenn du diesen Sonntagabend mit drei Heften kennst."
+ },
+ "question": ["Welcher Test ist bei deinem Kind", "gerade noch ein Fragezeichen?"],
+ "endcard": {"title": "Kennst du das?", "pill": "hierarchologie", "lines": ["Erst jede Schublade messen –", "dann anfangen."], "button": "Folgen"},
+ "scenes": [
+  {"at": "start", "chord": "Bm", "elements": [
+   {"id": "fenster", "type": "prop", "kind": "window", "x": 130, "y": 1000, "w": 150, "h": 150, "night": true, "keep": true, "out": "end"},
+   {"id": "tisch", "type": "prop", "kind": "desk", "x": 330, "w": 380, "h": 110, "color": "#D9B48C", "z": 3.5, "keep": true, "out": "end"},
+   {"id": "fabian0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "blond", "skin": "light", "shirt": "#4FB3B0", "pants": "#7A7F87",
+    "x": 300, "look": "right", "mood": "sad", "keep": true, "out": "end",
+    "moods": [{"at": "Dabei hat er", "mood": "worried"}, {"at": "Mal ehrlich", "mood": "neutral"}, {"at": "Schau dir Fabians", "mood": "open"},
+              {"at": "Fabian zeigt auf", "mood": "worried"}, {"at": "Was er jetzt", "mood": "open"}, {"at": "Mehr ist es", "mood": "smile"}, {"at": "Und auf einmal", "mood": "happy"}],
+    "gestures": [{"at": "Fabian zeigt auf", "kind": "point", "dur": 1.6}, {"at": "Er schlägt das", "kind": "raise", "dur": 1.2}],
+    "hop": "Mehr ist es"},
+   {"id": "h_mathe", "type": "prop", "kind": "notebook", "x": 210, "y": 1318, "w": 112, "h": 72, "text": "Mathe", "size": 20, "z": 3.7, "in": "always", "keep": true, "out": "end"},
+   {"id": "h_engl", "type": "prop", "kind": "notebook", "x": 328, "y": 1318, "w": 112, "h": 72, "text": "Englisch", "size": 18, "z": 3.7, "in": "always", "keep": true, "out": "end"},
+   {"id": "h_phys0", "type": "prop", "kind": "book", "x": 448, "y": 1318, "w": 104, "h": 70, "color": "#E8C77A", "text": "Physik", "size": 20, "z": 3.7, "in": "always", "out": "Er schlägt das"},
+   {"id": "b1", "type": "thought", "from": "fabian0", "text": "Drei Tests in einer *Woche*.", "x": 430, "y": 985, "maxW": 290, "size": 38, "in": "always", "out": "Ich weiß nicht"},
+   {"id": "b2", "type": "thought", "from": "fabian0", "text": "Ich weiß nicht, wo ich *anfangen* soll.", "x": 430, "y": 985, "maxW": 300, "size": 34, "in": "Ich weiß nicht", "out": "Dabei hat er"},
+   {"id": "i_rain", "type": "icon", "kind": "rain", "x": 200, "y": 1050, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Schau dir Fabians"},
+   {"id": "i_heart", "type": "icon", "kind": "heart", "x": 300, "y": 1300, "size": 44, "beat": true, "bpm": 126, "z": 3.8, "in": "always", "out": "Fabian hat keine"},
+   {"id": "t1", "type": "tag", "text": "Fabian, zwölf: *Sonntagabend*", "x": 560, "y": 540, "color": "plum", "in": "Fabian ist", "out": "Dabei hat er"},
+   {"id": "t2", "type": "tag", "text": "ein Heft: *noch zu*", "x": 560, "y": 540, "color": "rose", "in": "Dabei hat er", "out": "Fabian hat keine"},
+   {"id": "i_q", "type": "icon", "kind": "question", "x": 470, "y": 1210, "size": 60, "in": "Dabei hat er", "out": "Fabian hat keine"}
+  ]},
+  {"at": "Fabian hat keine", "chord": "F#m", "elements": [
+   {"id": "n_drei", "type": "node", "x": 290, "y": 660, "w": 300, "h": 110, "label": "drei Tests", "size": 40, "color": "fresh", "in": "keine Angst vor",
+    "out": "Mal ehrlich", "states": [{"at": "keine Angst vor", "state": "check"}, {"at": "Er hat Angst", "state": "dim+check"}]},
+   {"id": "n_einer", "type": "node", "x": 760, "y": 660, "w": 360, "h": 120, "label": "einer davon", "sub": "wie groß?", "size": 40, "color": "kids", "in": "Er hat Angst",
+    "out": "Mal ehrlich", "states": [{"at": "Er hat Angst", "state": "heavy+red"}, {"at": "Physik am Freitag", "state": "heavy+red+question"}]},
+   {"id": "t3", "type": "tag", "text": "*Physik*, Freitag", "x": 760, "y": 820, "color": "plum", "in": "Physik am Freitag", "out": "Mal ehrlich"},
+   {"id": "t4", "type": "tag", "text": "keine Größe = *riesig im Kopf*", "x": 560, "y": 920, "color": "rose", "in": "Und was keine", "out": "Mal ehrlich"}
+  ]},
+  {"at": "Mal ehrlich", "chord": "A", "elements": [
+   {"id": "t5", "type": "tag", "text": "Kennst du *so einen Test*?", "x": 560, "y": 700, "color": "plum", "in": "Mal ehrlich", "out": "Schau dir Fabians"}
+  ]},
+  {"at": "Schau dir Fabians", "chord": "G", "elements": [
+   {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 270, "nodeH": 96, "rowGap": 140, "in": "Schau dir Fabians", "keep": true, "out": "end",
+    "levels": [
+     [{"id": "top", "label": "Fabians Woche", "color": "kids", "size": 40, "in": "Schau dir Fabians"}],
+     [{"id": "di", "label": "Dienstag", "sub": "Mathe", "color": "fresh", "size": 36, "in": "Dienstag Mathe",
+       "states": [{"at": "Die anderen zwei", "state": "check"}, {"at": "mit dem ersten", "state": "glow+check"}]},
+      {"id": "mi", "label": "Mittwoch", "sub": "Englisch", "color": "fresh", "size": 36, "in": "Mittwoch Englisch",
+       "states": [{"at": "Die anderen zwei", "state": "check"}]},
+      {"id": "fr", "label": "Freitag", "sub": "Physik", "color": "idea", "size": 36, "in": "Freitag Physik",
+       "states": [{"at": "Fabian zeigt auf", "state": "heavy+red"}, {"at": "Diese nicht", "state": "heavy+red+question"}, {"at": "auch Freitag eine", "state": "gold+check"}]}]
+    ],
+    "links": [{"from": "top", "to": "di", "style": "gold", "in": "Dienstag Mathe"}, {"from": "top", "to": "mi", "style": "gold", "in": "Mittwoch Englisch"},
+              {"from": "top", "to": "fr", "style": "gold", "in": "Freitag Physik"}]},
+   {"id": "n_di", "type": "node", "x": 244, "y": 800, "w": 260, "h": 100, "label": "2 Blätter", "sub": "kenn ich", "size": 32, "color": "fresh",
+    "in": "die kennt er", "keep": true, "out": "end", "states": [{"at": "mit dem ersten", "state": "gold"}]},
+   {"id": "n_mi", "type": "node", "x": 540, "y": 800, "w": 260, "h": 100, "label": "30 von 40", "sub": "sitzen schon", "size": 32, "color": "fresh",
+    "in": "sitzen schon", "keep": true, "out": "end"},
+   {"id": "n_frq", "type": "node", "x": 836, "y": 800, "w": 260, "h": 100, "label": "", "color": "idea",
+    "in": "ein Fragezeichen", "out": "Seiten und ein", "states": [{"at": "ein Fragezeichen", "state": "empty"}]},
+   {"id": "l1", "type": "link", "from": "di", "to": "n_di", "style": "gold", "in": "die kennt er", "keep": true, "out": "end"},
+   {"id": "l2", "type": "link", "from": "mi", "to": "n_mi", "style": "gold", "in": "sitzen schon", "keep": true, "out": "end"},
+   {"id": "l3", "type": "link", "from": "fr", "to": "n_frq", "style": "dashed", "in": "ein Fragezeichen", "out": "Seiten und ein"},
+   {"id": "t6", "type": "tag", "text": "Wo würdest *du* anfangen?", "x": 600, "y": 1060, "color": "rose", "in": "Wo würdest du", "out": "Die meisten sagen"},
+   {"id": "t7", "type": "tag", "text": "die meisten: *Dienstag*", "x": 600, "y": 1060, "color": "plum", "in": "Die meisten sagen", "out": "Fabian zeigt auf"},
+   {"id": "t8", "type": "tag", "text": "Freitag hat *keine Größe*.", "x": 600, "y": 1060, "color": "rose", "in": "Diese nicht", "out": "Was er jetzt"}
+  ]},
+  {"at": "Was er jetzt", "chord": "A", "elements": [
+   {"id": "t9", "type": "tag", "text": "*fünf Minuten* – kein Lernen", "x": 600, "y": 1060, "color": "plum", "in": "Was er jetzt", "out": "Er schlägt das"},
+   {"id": "i_clock", "type": "icon", "kind": "clock", "x": 600, "y": 1190, "size": 64, "in": "Was er jetzt", "out": "Er schlägt das"}
+  ]},
+  {"at": "Er schlägt das", "chord": "D", "elements": [
+   {"id": "h_phys1", "type": "prop", "kind": "notebook", "x": 452, "y": 1312, "w": 150, "h": 92, "text": ["Physik", "Stromkreis"], "size": 18, "z": 3.7, "in": "Er schlägt das", "keep": true, "out": "end"},
+   {"id": "n_fr", "type": "node", "x": 836, "y": 800, "w": 260, "h": 100, "label": "4 Seiten", "sub": "+ 1 Blatt", "size": 32, "color": "idea",
+    "in": "Seiten und ein", "keep": true, "out": "end", "states": [{"at": "auch Freitag eine", "state": "gold"}]},
+   {"id": "l4", "type": "link", "from": "fr", "to": "n_fr", "style": "gold", "in": "Seiten und ein", "keep": true, "out": "end"},
+   {"id": "t10", "type": "tag", "text": "Mehr ist es *nicht*.", "x": 640, "y": 1060, "color": "plum", "in": "Mehr ist es", "out": "Und auf einmal"},
+   {"id": "t11", "type": "tag", "text": "Hier fängt er *an*.", "x": 640, "y": 1060, "color": "rose", "in": "Und auf einmal", "out": "Die Frage dafür"},
+   {"id": "t12", "type": "tag", "text": "Wie viel ist es *eigentlich*?", "x": 640, "y": 1060, "color": "rose", "in": "Die Frage dafür", "keep": true, "out": "end"}
+  ]}
+ ],
+ "hits": [
+  {"at": "Sonntagabend", "x": 300, "y": 1230},
+  {"at": "Er hat Angst", "x": 760, "y": 660},
+  {"at": "Schau dir Fabians", "x": 540, "y": 518},
+  {"at": "Fabian zeigt auf", "x": 836, "y": 658},
+  {"at": "Die anderen zwei", "x": 540, "y": 658},
+  {"at": "Er schlägt das", "x": 452, "y": 1300},
+  {"at": "Seiten und ein", "x": 836, "y": 800},
+  {"at": "mit dem ersten", "x": 244, "y": 658}
+ ]
+}

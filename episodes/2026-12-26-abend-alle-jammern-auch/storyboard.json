@@ -1,0 +1,110 @@
+{
+ "slug": "alle-jammern-auch",
+ "title": "Alle jammern auch – aber die schaffen's dann trotzdem.",
+ "cta": "teilen",
+ "hero": "fabian0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 300, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Aber die schaffen's dann trotzdem.“", "card": ["Alle jammern.", "*Fabian versteht Physik nicht.*"]}
+ },
+ "script": {
+  "lockin": "Fabian ist zwölf. In der Pause stöhnen alle über die Testwoche. „Alle jammern auch“, denkt er, „aber die schaffen's dann trotzdem.“ Dabei steht neben ihm einer, der in Physik genauso wenig versteht.",
+  "block1": "Fabian hört von den anderen nur zwei Dinge: das Jammern in der Pause und das Geschafft am Freitag. Was dazwischen passiert, sieht er nicht. Denn Jammern ist laut. Und Üben ist leise.",
+  "rehook1": "Darüber redet kaum jemand.",
+  "block2": "Schau dir die Schubladen an. Was sieht Fabian von den anderen? In der Pause: jammern. Am Freitag: geschafft, wie jedes Mal. Und dazwischen, daheim? Diese Schublade ist für ihn leer. Darum sieht es so aus, als könnten die anderen es einfach. Und darum zeigt er seine eigene Lücke lieber nicht.",
+  "rehook2": "Weißt du noch, wer neben ihm steht? Jetzt kommt, warum.",
+  "block3": "Mit Kilian redet Fabian sonst über alles. Also fragt er: „Was machst du eigentlich daheim dafür?“ Kilian zuckt mit den Schultern. „Meine Schwester fragt mich Vokabeln ab. Aber die Parallelschaltung check ich null.“ „Ich auch nicht“, sagt Fabian. Und auf einmal ist die leere Schublade voll. Am Mittwoch schauen sie sich das Physikheft zu zweit an. Die Frage dafür: Was, glaubst du, machen die anderen daheim dafür?",
+  "closing": "Weiß dein Kind, was die anderen daheim für den Test machen?",
+  "cta": "Schick das jemandem, dessen Kind in der Pause auch mitjammert."
+ },
+ "question": ["Weiß dein Kind, was die anderen", "daheim für den Test machen?"],
+ "endcard": {"title": "Schick das weiter", "pill": "hierarchologie", "lines": ["Jammern ist laut.", "Üben ist leise."], "button": "Teilen"},
+ "scenes": [
+  {"at": "start", "chord": "Bm", "elements": [
+   {"id": "baum_p", "type": "prop", "kind": "tree", "x": 1010, "w": 200, "h": 420, "in": "always", "out": "Schau dir die"},
+   {"id": "fabian0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "blond", "skin": "light", "shirt": "#4FB3B0", "pants": "#7A7F87",
+    "x": 300, "look": "right", "mood": "worried", "keep": true, "out": "end",
+    "moods": [{"at": "Fabian hört von", "mood": "neutral"}, {"at": "Schau dir die", "mood": "open"}, {"at": "Diese Schublade ist", "mood": "worried"},
+              {"at": "Mit Kilian redet", "mood": "smile"}, {"at": "Ich auch nicht", "mood": "laugh"}, {"at": "Und auf einmal", "mood": "happy"}],
+    "gestures": [{"at": "Also fragt er", "kind": "raise", "dur": 1.2}],
+    "talk": [["Was machst du", "end:daheim dafür"], ["Ich auch nicht", "end:Ich auch nicht"]],
+    "hop": "Und auf einmal"},
+   {"id": "kilian0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "red", "skin": "light", "shirt": "#F2C94C", "pants": "#4F5560",
+    "x": 520, "look": "left", "mood": "sad", "in": "always", "keep": true, "out": "end",
+    "moods": [{"at": "Schau dir die", "mood": "neutral"}, {"at": "Weißt du noch", "mood": "open"}, {"at": "Aber die Parallelschaltung", "mood": "worried"},
+              {"at": "Ich auch nicht", "mood": "laugh"}, {"at": "Am Mittwoch schauen", "mood": "happy"}],
+    "gestures": [{"at": "stöhnen alle über", "kind": "shrug", "dur": 1.4}, {"at": "Kilian zuckt mit", "kind": "shrug", "dur": 1.4}],
+    "talk": [["Meine Schwester fragt", "end:check ich null"]],
+    "moves": [{"at": "Schau dir die", "x": 790, "dur": 0.8}, {"at": "Mit Kilian redet", "x": 640, "dur": 0.8}], "hop": "Weißt du noch"},
+   {"id": "max0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "brown", "skin": "medium", "shirt": "#D9534F", "pants": "#3F4E6E",
+    "x": 800, "look": "left", "mood": "worried", "in": "always", "out": "Schau dir die",
+    "gestures": [{"at": "stöhnen alle über", "kind": "raise", "dur": 1.4}]},
+   {"id": "bm1", "type": "bubble", "from": "max0", "text": "Drei Tests, *oida*!", "x": 820, "y": 960, "maxW": 240, "size": 34, "in": "always", "out": "Dabei steht neben"},
+   {"id": "b1", "type": "thought", "from": "fabian0", "text": "Aber die schaffen's dann *trotzdem*.", "x": 330, "y": 900, "maxW": 270, "size": 34, "in": "always", "out": "Alle jammern auch"},
+   {"id": "b2", "type": "thought", "from": "fabian0", "text": "Alle jammern auch – aber die schaffen's dann *trotzdem*.", "x": 330, "y": 900, "maxW": 280, "size": 30, "in": "Alle jammern auch", "out": "Dabei steht neben"},
+   {"id": "i_rain", "type": "icon", "kind": "rain", "x": 170, "y": 1040, "size": 74, "color": "#B7B3C8", "in": "always", "out": "Schau dir die"},
+   {"id": "i_heart", "type": "icon", "kind": "heart", "x": 300, "y": 1300, "size": 44, "beat": true, "bpm": 126, "z": 3.8, "in": "always", "out": "Fabian hört von"},
+   {"id": "t1", "type": "tag", "text": "Fabian, zwölf: *Pause*", "x": 560, "y": 540, "color": "plum", "in": "Fabian ist", "out": "Dabei steht neben"},
+   {"id": "t2", "type": "tag", "text": "einer neben ihm: *auch Physik*?", "x": 560, "y": 540, "color": "rose", "in": "Dabei steht neben", "out": "Fabian hört von"},
+   {"id": "i_q", "type": "icon", "kind": "question", "x": 560, "y": 1030, "size": 60, "in": "Dabei steht neben", "out": "Fabian hört von"}
+  ]},
+  {"at": "Fabian hört von", "chord": "F#m", "elements": [
+   {"id": "n_pause", "type": "node", "x": 250, "y": 660, "w": 300, "h": 110, "label": "Pause", "sub": "jammern", "size": 40, "color": "kids", "in": "das Jammern in", "out": "Darüber redet kaum"},
+   {"id": "n_frei", "type": "node", "x": 830, "y": 660, "w": 300, "h": 110, "label": "Freitag", "sub": "geschafft", "size": 40, "color": "fresh", "in": "das Geschafft am", "out": "Darüber redet kaum"},
+   {"id": "lq", "type": "link", "from": "n_pause", "to": "n_frei", "style": "dashed", "in": "Was dazwischen passiert", "out": "Darüber redet kaum"},
+   {"id": "i_q2", "type": "icon", "kind": "question", "x": 540, "y": 590, "size": 64, "in": "Was dazwischen passiert", "out": "Darüber redet kaum"},
+   {"id": "t3", "type": "tag", "text": "Jammern ist *laut*.", "x": 540, "y": 860, "color": "plum", "in": "Denn Jammern ist", "out": "Und Üben ist"},
+   {"id": "t4", "type": "tag", "text": "Üben ist *leise*.", "x": 540, "y": 860, "color": "rose", "in": "Und Üben ist", "out": "Darüber redet kaum"}
+  ]},
+  {"at": "Darüber redet kaum", "chord": "A", "elements": [
+   {"id": "t5", "type": "tag", "text": "Darüber redet *kaum jemand*.", "x": 540, "y": 700, "color": "plum", "in": "Darüber redet kaum", "out": "Schau dir die"}
+  ]},
+  {"at": "Schau dir die", "chord": "G", "elements": [
+   {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 270, "nodeH": 96, "rowGap": 140, "in": "Schau dir die", "keep": true, "out": "end",
+    "levels": [
+     [{"id": "top", "label": "die anderen", "color": "people", "size": 40, "in": "Schau dir die"}],
+     [{"id": "pa", "label": "Pause", "sub": "jammern", "color": "kids", "size": 36, "in": "In der Pause jammern"},
+      {"id": "da", "label": "daheim", "emptyLabel": "daheim?", "color": "fresh", "size": 36, "in": "Und dazwischen daheim",
+       "states": [{"at": "Und dazwischen daheim", "state": "empty"}]},
+      {"id": "fr", "label": "Freitag", "sub": "geschafft", "color": "fresh", "size": 36, "in": "Am Freitag geschafft"}]
+    ],
+    "links": [{"from": "top", "to": "pa", "style": "gold", "in": "In der Pause jammern"}, {"from": "top", "to": "fr", "style": "gold", "in": "Am Freitag geschafft"},
+              {"from": "top", "to": "da", "style": "dashed", "in": "Und dazwischen daheim"}]},
+   {"id": "n_pa1", "type": "node", "x": 244, "y": 800, "w": 260, "h": 90, "label": "„Drei Tests!“", "size": 32, "color": "kids", "in": "In der Pause jammern+0.5", "keep": true, "out": "end"},
+   {"id": "n_fr1", "type": "node", "x": 836, "y": 800, "w": 260, "h": 90, "label": "wie jedes Mal", "size": 30, "color": "fresh", "in": "wie jedes Mal", "keep": true, "out": "end"},
+   {"id": "l1", "type": "link", "from": "pa", "to": "n_pa1", "style": "gold", "in": "In der Pause jammern+0.5", "keep": true, "out": "end"},
+   {"id": "l2", "type": "link", "from": "fr", "to": "n_fr1", "style": "gold", "in": "wie jedes Mal", "keep": true, "out": "end"},
+   {"id": "st_leer", "type": "stamp", "text": "leer", "x": 540, "y": 800, "rot": -0.08, "size": 58, "in": "Diese Schublade ist", "out": "Mit Kilian redet"},
+   {"id": "t6", "type": "tag", "text": "sieht aus wie: *einfach können*", "x": 540, "y": 1040, "color": "plum", "in": "Darum sieht es", "out": "Und darum zeigt"},
+   {"id": "t7", "type": "tag", "text": "eigene Lücke: *versteckt*", "x": 540, "y": 1040, "color": "rose", "in": "Und darum zeigt", "out": "Weißt du noch"}
+  ]},
+  {"at": "Weißt du noch", "chord": "A", "elements": [
+   {"id": "t8", "type": "tag", "text": "Wer steht *neben ihm*?", "x": 540, "y": 1040, "color": "plum", "in": "Weißt du noch", "out": "Mit Kilian redet"}
+  ]},
+  {"at": "Mit Kilian redet", "chord": "D", "elements": [
+   {"id": "bf1", "type": "bubble", "from": "fabian0", "text": "Was machst du *daheim* dafür?", "x": 330, "y": 1030, "maxW": 260, "size": 30, "in": "Also fragt er", "out": "Kilian zuckt mit"},
+   {"id": "bk1", "type": "bubble", "from": "kilian0", "text": "Meine Schwester fragt mich *Vokabeln* ab.", "x": 740, "y": 1030, "maxW": 280, "size": 30, "in": "Meine Schwester fragt", "out": "Aber die Parallelschaltung"},
+   {"id": "bk2", "type": "bubble", "from": "kilian0", "text": "Aber die Parallelschaltung check ich *null*.", "x": 740, "y": 1030, "maxW": 280, "size": 30, "in": "Aber die Parallelschaltung", "out": "Ich auch nicht"},
+   {"id": "bf2", "type": "bubble", "from": "fabian0", "text": "Ich auch *nicht*.", "x": 330, "y": 1030, "maxW": 240, "size": 32, "in": "Ich auch nicht", "out": "Und auf einmal"},
+   {"id": "n_daheim", "type": "node", "x": 540, "y": 658, "w": 270, "h": 96, "label": "daheim", "sub": "üben, leise", "size": 36, "color": "fresh", "z": 2.5,
+    "in": "die leere Schublade", "keep": true, "out": "end", "states": [{"at": "die leere Schublade", "state": "gold"}]},
+   {"id": "n_da1", "type": "node", "x": 540, "y": 800, "w": 260, "h": 90, "label": "Schwester", "sub": "fragt ab", "size": 30, "color": "fresh", "in": "Meine Schwester fragt", "keep": true, "out": "end"},
+   {"id": "n_da2", "type": "node", "x": 540, "y": 920, "w": 260, "h": 90, "label": "Physik: null", "sub": "wie bei mir", "size": 30, "color": "kids", "in": "Ich auch nicht", "keep": true, "out": "end",
+    "states": [{"at": "Am Mittwoch schauen", "state": "gold"}]},
+   {"id": "l3", "type": "link", "from": "da", "to": "n_da1", "style": "gold", "in": "Meine Schwester fragt", "keep": true, "out": "end"},
+   {"id": "l4", "type": "link", "from": "n_da1", "to": "n_da2", "style": "gold", "in": "Ich auch nicht", "keep": true, "out": "end"},
+   {"id": "t9", "type": "tag", "text": "Mittwoch: *Physik zu zweit*", "x": 470, "y": 1050, "color": "plum", "in": "Am Mittwoch schauen", "out": "Die Frage dafür"},
+   {"id": "t10", "type": "tag", "text": "Was machen die anderen *daheim*?", "x": 470, "y": 1050, "color": "rose", "in": "Die Frage dafür", "keep": true, "out": "end"}
+  ]}
+ ],
+ "hits": [
+  {"at": "stöhnen alle über", "x": 540, "y": 1150},
+  {"at": "das Jammern in", "x": 250, "y": 660},
+  {"at": "Schau dir die", "x": 540, "y": 518},
+  {"at": "Diese Schublade ist", "x": 540, "y": 658},
+  {"at": "Meine Schwester fragt", "x": 540, "y": 800},
+  {"at": "Ich auch nicht", "x": 540, "y": 920},
+  {"at": "die leere Schublade", "x": 540, "y": 658},
+  {"at": "Am Mittwoch schauen", "x": 470, "y": 1050}
+ ]
+}

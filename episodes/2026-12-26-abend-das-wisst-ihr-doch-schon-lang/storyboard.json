@@ -1,0 +1,801 @@
+{
+ "slug": "das-wisst-ihr-doch-schon-lang",
+ "title": "„Das wisst ihr doch schon lang!“",
+ "cta": "kommentieren",
+ "hero": "fabian0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Das wisst ihr doch schon lang!“",
+   "card": [
+    "Morgen Mathetest.",
+    "*Fabian kann's noch nicht.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Fabian ist zwölf. Morgen ist Mathetest, und Kilian hat gerade nach den Dreiecken gefragt. Das Seltsame: Frau Gruber hat recht. Und trotzdem kann Fabian es nicht.",
+  "block1": "Schon lang heißt hier: schon gesehen. Aber gesehen und gekonnt sind zwei verschiedene Schubladen. Dazwischen liegt das Üben. Und das fehlt Fabian an einer Stelle noch.",
+  "rehook1": "Das ist, was ich die Schon-lang-Lücke nenne.",
+  "block2": "Schau dir Fabians Dreiecke in zwei Schubladen an: gesehen und gekonnt. Gesehen hat er alles: Winkel messen, das Dreieck aus drei Seiten, das Dreieck mit dem Winkel. Und gekonnt? Winkel messen, ja. Drei Seiten, ja. Mit dem Winkel: noch nicht. Vergleich die beiden Schubladen. Nur an einer Stelle fehlt etwas. Genau dort sitzt die Angst, dass Frau Gruber es merkt.",
+  "rehook2": "Und was passiert, wenn er genau diese Stelle selbst ausspricht?",
+  "block3": "Nach der Stunde geht Fabian zum Lehrertisch. „Gesehen hab ich's. Aber allein kann ich's noch nicht.“ Frau Gruber nickt und gibt ihm ein Blatt mit zwei Beispielen, die Lösung hinten drauf. „Gut, dass du's heute merkst und nicht morgen.“ Am Nachmittag schafft Fabian ein Dreieck allein. Die Frage dafür: Was hast du schon gesehen, und was kannst du schon?",
+  "closing": "Mit welchem Satz würde dein Kind sagen: gesehen, aber noch nicht gekonnt?",
+  "cta": "Schreib ihn mir in die Kommentare."
+ },
+ "question": [
+  "Mit welchem Satz würde dein Kind sagen:",
+  "gesehen, aber noch nicht gekonnt?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Gesehen –",
+   "aber noch nicht gekonnt?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "in": "always",
+     "out": "Schon lang heißt"
+    },
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 640,
+     "y": 760,
+     "w": 560,
+     "h": 270,
+     "text": [
+      "Mathe",
+      "Dreiecke"
+     ],
+     "size": 52,
+     "in": "always",
+     "out": "Schon lang heißt"
+    },
+    {
+     "id": "gruber0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "tan",
+     "glasses": true,
+     "shirt": "#B9A3D6",
+     "pants": "#4F5560",
+     "x": 880,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "Schon lang heißt"
+    },
+    {
+     "id": "pult0",
+     "type": "prop",
+     "kind": "desk",
+     "x": 840,
+     "w": 340,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "Schon lang heißt"
+    },
+    {
+     "id": "kilian0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#F2C94C",
+     "pants": "#4F5560",
+     "x": 530,
+     "look": "right",
+     "mood": "open",
+     "in": "always",
+     "out": "Schon lang heißt",
+     "gestures": [
+      {
+       "at": "Kilian hat gerade",
+       "kind": "raise",
+       "dur": 2.0
+      }
+     ]
+    },
+    {
+     "id": "fabian0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#4FB3B0",
+     "pants": "#7A7F87",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Das Seltsame",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und trotzdem kann",
+       "mood": "sad"
+      },
+      {
+       "at": "Schau dir Fabians",
+       "mood": "open"
+      },
+      {
+       "at": "Mit dem Winkel noch",
+       "mood": "worried"
+      },
+      {
+       "at": "Nach der Stunde",
+       "mood": "open"
+      },
+      {
+       "at": "Frau Gruber nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "schafft Fabian ein",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Mit dem Winkel noch",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "schafft Fabian ein",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Gesehen hab",
+       "end:noch nicht+0.6"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "Nach der Stunde",
+       "x": 380,
+       "dur": 0.8
+      }
+     ],
+     "hop": "schafft Fabian ein"
+    },
+    {
+     "id": "bg0",
+     "type": "bubble",
+     "from": "gruber0",
+     "text": "Das wisst ihr doch schon *lang*!",
+     "x": 510,
+     "y": 990,
+     "maxW": 280,
+     "size": 34,
+     "in": "always",
+     "out": "Das Seltsame"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 170,
+     "y": 1040,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Schau dir Fabians"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 126,
+     "z": 3.8,
+     "in": "always",
+     "out": "Schon lang heißt"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Fabian, zwölf: *morgen Mathetest*",
+     "x": 560,
+     "y": 530,
+     "color": "plum",
+     "in": "Fabian ist",
+     "out": "Das Seltsame"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Sie hat *recht*.",
+     "x": 560,
+     "y": 530,
+     "color": "plum",
+     "in": "Das Seltsame",
+     "out": "Und trotzdem kann"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Und er kann's *nicht*.",
+     "x": 560,
+     "y": 530,
+     "color": "rose",
+     "in": "Und trotzdem kann",
+     "out": "Schon lang heißt"
+    }
+   ]
+  },
+  {
+   "at": "Schon lang heißt",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_ges",
+     "type": "node",
+     "x": 290,
+     "y": 660,
+     "w": 300,
+     "h": 110,
+     "label": "gesehen",
+     "size": 42,
+     "color": "idea",
+     "in": "schon gesehen",
+     "out": "Schau dir Fabians",
+     "states": [
+      {
+       "at": "schon gesehen",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n_gek",
+     "type": "node",
+     "x": 790,
+     "y": 660,
+     "w": 300,
+     "h": 110,
+     "label": "gekonnt",
+     "size": 42,
+     "color": "fresh",
+     "in": "gesehen und gekonnt",
+     "out": "Schau dir Fabians",
+     "states": [
+      {
+       "at": "an einer Stelle",
+       "state": "red+question"
+      }
+     ]
+    },
+    {
+     "id": "l_ueb",
+     "type": "link",
+     "from": "n_ges",
+     "to": "n_gek",
+     "style": "dashed",
+     "in": "Dazwischen liegt das",
+     "out": "Schau dir Fabians"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "dazwischen: *Üben*",
+     "x": 540,
+     "y": 840,
+     "color": "plum",
+     "in": "Dazwischen liegt das",
+     "out": "Das ist was"
+    }
+   ]
+  },
+  {
+   "at": "Das ist was",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st1",
+     "type": "stamp",
+     "text": "Schon-lang-Lücke",
+     "x": 540,
+     "y": 860,
+     "rot": -0.06,
+     "size": 56,
+     "in": "Das ist was",
+     "out": "Schau dir Fabians"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir Fabians",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 380,
+     "nodeH": 96,
+     "rowGap": 140,
+     "in": "Schau dir Fabians",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Dreiecke",
+        "color": "idea",
+        "size": 42,
+        "in": "Schau dir Fabians"
+       }
+      ],
+      [
+       {
+        "id": "ges",
+        "label": "gesehen",
+        "color": "idea",
+        "size": 40,
+        "in": "Schubladen an gesehen",
+        "states": [
+         {
+          "at": "Gesehen hat er",
+          "state": "check"
+         }
+        ]
+       },
+       {
+        "id": "gek",
+        "label": "gekonnt",
+        "color": "fresh",
+        "size": 40,
+        "in": "gesehen und gekonnt",
+        "states": [
+         {
+          "at": "Nur an einer",
+          "state": "red"
+         },
+         {
+          "at": "schafft Fabian ein",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "ges",
+       "style": "gold",
+       "in": "Schubladen an gesehen"
+      },
+      {
+       "from": "top",
+       "to": "gek",
+       "style": "gold",
+       "in": "gesehen und gekonnt"
+      }
+     ]
+    },
+    {
+     "id": "g1",
+     "type": "node",
+     "x": 337,
+     "y": 790,
+     "w": 270,
+     "h": 76,
+     "label": "Winkel messen",
+     "size": 30,
+     "color": "idea",
+     "in": "Winkel messen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "g2",
+     "type": "node",
+     "x": 337,
+     "y": 882,
+     "w": 270,
+     "h": 76,
+     "label": "aus drei Seiten",
+     "size": 30,
+     "color": "idea",
+     "in": "aus drei Seiten",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "g3",
+     "type": "node",
+     "x": 337,
+     "y": 974,
+     "w": 270,
+     "h": 76,
+     "label": "mit Winkel",
+     "size": 30,
+     "color": "idea",
+     "in": "mit dem Winkel",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Nur an einer",
+       "state": "glow"
+      },
+      {
+       "at": "Genau dort sitzt",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "k1",
+     "type": "node",
+     "x": 743,
+     "y": 790,
+     "w": 260,
+     "h": 76,
+     "label": "Winkel messen",
+     "size": 30,
+     "color": "fresh",
+     "in": "Winkel messen ja",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Winkel messen ja",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "type": "node",
+     "x": 743,
+     "y": 882,
+     "w": 260,
+     "h": 76,
+     "label": "aus drei Seiten",
+     "size": 30,
+     "color": "fresh",
+     "in": "Drei Seiten ja",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Drei Seiten ja",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "type": "node",
+     "x": 743,
+     "y": 974,
+     "w": 260,
+     "h": 76,
+     "label": "mit Winkel",
+     "size": 30,
+     "color": "fresh",
+     "in": "Mit dem Winkel noch",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Mit dem Winkel noch",
+       "state": "heavy+red+question"
+      },
+      {
+       "at": "gibt ihm ein",
+       "state": "glow"
+      },
+      {
+       "at": "schafft Fabian ein",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "lg1",
+     "type": "link",
+     "from": "ges",
+     "to": "g1",
+     "style": "gold",
+     "in": "Winkel messen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lg2",
+     "type": "link",
+     "from": "g1",
+     "to": "g2",
+     "style": "gold",
+     "in": "aus drei Seiten",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lg3",
+     "type": "link",
+     "from": "g2",
+     "to": "g3",
+     "style": "gold",
+     "in": "mit dem Winkel",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lk1",
+     "type": "link",
+     "from": "gek",
+     "to": "k1",
+     "style": "gold",
+     "in": "Winkel messen ja",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lk2",
+     "type": "link",
+     "from": "k1",
+     "to": "k2",
+     "style": "gold",
+     "in": "Drei Seiten ja",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "lk3",
+     "type": "link",
+     "from": "k2",
+     "to": "k3",
+     "style": "dashed",
+     "in": "Mit dem Winkel noch",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Vergleich die *beiden*.",
+     "x": 600,
+     "y": 1085,
+     "color": "plum",
+     "in": "Vergleich die beiden",
+     "out": "Genau dort sitzt"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Angst: *Frau Gruber merkt's*",
+     "x": 600,
+     "y": 1085,
+     "color": "rose",
+     "in": "Genau dort sitzt",
+     "out": "Und was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Und was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Was, wenn er's *selbst sagt*?",
+     "x": 600,
+     "y": 1085,
+     "color": "plum",
+     "in": "Und was passiert",
+     "out": "Nach der Stunde"
+    }
+   ]
+  },
+  {
+   "at": "Nach der Stunde",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "pult1",
+     "type": "prop",
+     "kind": "desk",
+     "x": 900,
+     "w": 300,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "Nach der Stunde",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "gruber1",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "tan",
+     "glasses": true,
+     "shirt": "#B9A3D6",
+     "pants": "#4F5560",
+     "x": 960,
+     "look": "left",
+     "mood": "open",
+     "in": "Nach der Stunde",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Gruber nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "Gut dass",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "gibt ihm ein",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Gut dass",
+       "end:nicht morgen"
+      ]
+     ]
+    },
+    {
+     "id": "bf1",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Gesehen hab ich's. Aber allein kann ich's *noch nicht*.",
+     "x": 420,
+     "y": 1050,
+     "maxW": 300,
+     "size": 30,
+     "in": "Gesehen hab",
+     "out": "Frau Gruber nickt"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Übungsblatt: *zwei Beispiele*",
+     "x": 600,
+     "y": 1085,
+     "color": "plum",
+     "in": "gibt ihm ein",
+     "out": "Gut dass"
+    },
+    {
+     "id": "bg1",
+     "type": "bubble",
+     "from": "gruber1",
+     "text": "Gut, dass du's *heute* merkst.",
+     "x": 720,
+     "y": 1060,
+     "maxW": 280,
+     "size": 30,
+     "in": "Gut dass",
+     "out": "Am Nachmittag schafft"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "ein Dreieck: *allein*",
+     "x": 600,
+     "y": 1085,
+     "color": "plum",
+     "in": "Am Nachmittag schafft",
+     "out": "Die Frage dafür"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Gesehen? *Gekonnt?*",
+     "x": 600,
+     "y": 1085,
+     "color": "rose",
+     "in": "Die Frage dafür",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Kilian hat gerade",
+   "x": 530,
+   "y": 1150
+  },
+  {
+   "at": "gesehen und gekonnt",
+   "x": 790,
+   "y": 660
+  },
+  {
+   "at": "Schau dir Fabians",
+   "x": 540,
+   "y": 518
+  },
+  {
+   "at": "Winkel messen ja",
+   "x": 743,
+   "y": 790
+  },
+  {
+   "at": "Mit dem Winkel noch",
+   "x": 743,
+   "y": 974
+  },
+  {
+   "at": "Nur an einer",
+   "x": 743,
+   "y": 658
+  },
+  {
+   "at": "gibt ihm ein",
+   "x": 900,
+   "y": 1300
+  },
+  {
+   "at": "schafft Fabian ein",
+   "x": 743,
+   "y": 974
+  }
+ ]
+}
