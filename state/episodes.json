@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/vbRhSaauPKXYaLCeKbAC",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf am 26.12.2026 um 16:00 Wiener Zeit (geplante Aufgabe, von Hand gestartet; Ordner als „abend“), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-26-abend-max-schreibt-alle-drei-locker",
+   "slug": "max-schreibt-alle-drei-locker",
+   "titel": "Max schreibt alle drei locker und geht trotzdem zum Training.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max schreibt alle drei locker und geht trotzdem zum Training.",
+   "thema": "An der Bushaltestelle erzählt Max vom Training; Fabian denkt, Max schreibt alle drei locker. Darunter wiegen die drei Tests für jeden verschieden: Max Mathe leicht, Physik geht, Englisch schwer; Fabian Mathe geht, Physik schwer, Englisch 30 von 40. In Englisch ist Fabian der Max. Schritt: Englisch nur noch zehn Minuten am Tag, die übrige Zeit zu Physik; Fabian bietet Max an, ihn die Vokabeln abzufragen.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: Alle jammern, aber die schaffen's dann trotzdem. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max schreibt alle drei locker.“"
+   },
+   "rehooks": "Nr. 11 angepasst, Nr. 29 angepasst",
+   "engagement": "E01, E03, E04, E07, E08",
+   "stimme": {
+    "flow_id": "vbRhSaauPKXYaLCeKbAC",
+    "hook_a": {
+     "session_id": "hE0CX3QvMRUeejKDyOv0",
+     "generation_id": "9nk2pzE4DO0hyuzzWNon"
+    },
+    "main": {
+     "session_id": "V3vQ3JLyCLDR5ZC0KV8w",
+     "generation_id": "KjfTRgQ2Nz5UXprSy78n"
+    }
+   },
+   "dauer": {
+    "a": 90.0
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-17 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/dxocPkHN3a.mp4",
+    "antwort": [
+     {
+      "postId": "cmy4ko5uf07pon006ashocm0x",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy4ko5uq07ppn006d0w0r7cl",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy4ko5uy07pqn0069ti48f1w",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy4ko5wl07prn0061s7qb3mv",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-26",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 190",
+   "reihe": "Angst vor mehreren Tests in einer Woche",
+   "angst": "Angst vor mehreren Tests in einer Woche",
+   "zeile": 190,
+   "kind": "Fabian, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/vbRhSaauPKXYaLCeKbAC",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf am 26.12.2026 um 16:00 Wiener Zeit (geplante Aufgabe, von Hand gestartet; Ordner als „abend“), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-26-abend-drei-tests-in-einer-woche",
    "slug": "drei-tests-in-einer-woche",
    "titel": "Drei Tests in einer Woche – ich weiß nicht, wo ich anfangen soll.",
