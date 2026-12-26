@@ -2084,10 +2084,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Alle jammern auch – aber die schaffen's dann trotzdem.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-26-abend-alle-jammern-auch",
+     "titel": "Alle jammern auch – aber die schaffen's dann trotzdem.",
+     "online": "2027-02-19 12:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-26"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

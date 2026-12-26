@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/vbRhSaauPKXYaLCeKbAC",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf am 26.12.2026 um 16:00 Wiener Zeit (geplante Aufgabe, von Hand gestartet; Ordner als „abend“), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-26-abend-alle-jammern-auch",
+   "slug": "alle-jammern-auch",
+   "titel": "Alle jammern auch – aber die schaffen's dann trotzdem.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Alle jammern auch – aber die schaffen's dann trotzdem.",
+   "thema": "In der Pause jammern alle über die Testwoche. Fabian sieht von den anderen nur das Jammern (Pause) und das Geschafft (Freitag); die Schublade „daheim“ dazwischen ist für ihn leer – Jammern ist laut, Üben ist leise. Darum versteckt er seine Lücke in Physik. Schritt: Er fragt Kilian, was er daheim dafür macht; Kilian versteht die Parallelschaltung auch nicht. Am Mittwoch schauen sie das Physikheft zu zweit an.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind in der Pause auch mitjammert.",
+   "hooks": {
+    "a": "„Aber die schaffen's dann trotzdem.“"
+   },
+   "rehooks": "Nr. 8, Nr. 5 angepasst",
+   "engagement": "E03, E05, E07, E08, E09",
+   "stimme": {
+    "flow_id": "vbRhSaauPKXYaLCeKbAC",
+    "hook_a": {
+     "session_id": "lS8Sa6uqHNtqXxthEGLc",
+     "generation_id": "U9yDSYMjNbbbevbEAkkn"
+    },
+    "main": {
+     "session_id": "8hU2yuqhDzOSnF3uYX36",
+     "generation_id": "V0fEAUBBV3BCgJdw8rAN"
+    }
+   },
+   "dauer": {
+    "a": 87.2
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-19 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/2j7SW6vKzr.mp4",
+    "antwort": [
+     {
+      "postId": "cmy4kodic01fjmn07k2y89ezb",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy4kodiw01fkmn079gijwli1",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy4kodje01flmn071ba4vzn1",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy4kodl901fmmn07pdxlzgdp",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-26",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 190",
+   "reihe": "Angst vor mehreren Tests in einer Woche",
+   "angst": "Angst vor mehreren Tests in einer Woche",
+   "zeile": 190,
+   "kind": "Fabian, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/vbRhSaauPKXYaLCeKbAC",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Lauf am 26.12.2026 um 16:00 Wiener Zeit (geplante Aufgabe, von Hand gestartet; Ordner als „abend“), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-26-abend-max-schreibt-alle-drei-locker",
    "slug": "max-schreibt-alle-drei-locker",
    "titel": "Max schreibt alle drei locker und geht trotzdem zum Training.",
