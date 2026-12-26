@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/LJTOBYlNFZprdRgr2Stu",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 26.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-26-morgen-gibts-handyverbot",
+   "slug": "gibts-handyverbot",
+   "titel": "Wenn sie sehen, wie weit ich hinten bin, gibt's Handyverbot.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Wenn sie sehen, wie weit ich hinten bin, gibt's Handyverbot.",
+   "thema": "Beim Abendessen fragt Papa: „Wie weit bist du mit Geschichte?“ Pia denkt: „Wenn sie sehen, wie weit ich hinten bin, gibt’s Handyverbot.“ Dabei hat sie zwei von sechs Kapiteln geschafft. Die Frage misst vom Ende her. Unter „Test am Freitag“ zwei Schubladen: geschafft (Burgen, Bauern) und noch offen (Ritter, Städte, Klöster, Handel); die Angst sitzt bei Handel. Schritt: Papa und Mama verbinden Handel mit dem Salzbergwerk in Hallstatt; zwanzig Minuten über Salz, das Handy bleibt liegen. Am nächsten Abend fragt Papa: „Was hast du heute geschafft?“",
+   "cta": "eltern",
+   "cta_text": "Frag heute nicht „Wie weit bist du?“, sondern „Was hast du schon geschafft?“ Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Gibt’s Handyverbot.“"
+   },
+   "rehooks": "Nr. 31 angepasst, Nr. 25 angepasst",
+   "engagement": "E01, E03, E04, E06, E08, E10",
+   "stimme": {
+    "flow_id": "LJTOBYlNFZprdRgr2Stu",
+    "hook_a": {
+     "session_id": "hv56Gawl47g1zqaq2rd3",
+     "generation_id": "GBiXuqU7MxXFiAaGzuXx"
+    },
+    "main": {
+     "session_id": "tAxmjTw69stKiwZLPsbR",
+     "generation_id": "BymWixiSutRwbinQlfu0"
+    }
+   },
+   "dauer": {
+    "a": 88.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-21 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/6EnMBKJdaB.mp4",
+    "antwort": [
+     {
+      "postId": "cmy3wm7bd1f83p606dwj9runk",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy3wm7c21f84p6065qc7fpsf",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy3wm7cl1f85p606o7ovigd1",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy3wm7de1f86p6067jn9e39f",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-26",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 11",
+   "reihe": "Angst vor zu viel Stoff",
+   "angst": "Angst vor zu viel Stoff",
+   "zeile": 11,
+   "kind": "Pia, dreizehn, 3. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/LJTOBYlNFZprdRgr2Stu",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf 26.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-26-morgen-ich-bin-faul-und-schaff-das-nie",
    "slug": "ich-bin-faul-und-schaff-das-nie",
    "titel": "Ich bin faul und schaff das nie.",

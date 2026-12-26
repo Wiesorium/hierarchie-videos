@@ -1973,7 +1973,7 @@
   },
   {
    "angst": "Angst vor zu viel Stoff",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Pia, dreizehn, 3. Klasse Mittelschule; lange dunkle Haare, korallenrotes Shirt, dunkle Jeans. Mama Silvia (kurze blonde Haare, petrolfarbener Pulli), Papa Andreas (Glatze, Brille, dunkelgrünes Shirt), Bruder Ben (8; blonde Stoppelhaare, gelbes Shirt). Geschichtelehrerin und Klassenvorständin Frau Ebner (kurze rote Haare, Brille, pflaumefarbene Strickjacke). Banknachbarin Selin (schwarzer Pferdeschwanz, mintgrünes Shirt), Max (blonde Stoppelhaare, hellblaues Shirt). Geschichtetest am Freitag, Mittelalter, sechs Kapitel: Burgen, Grundherr und Bauern, Ritter, Städte, Klöster, Handel. Orte: Pias Schreibtisch im Kinderzimmer, Klasse mit Tafel, Gang beim Fenster, Küche. Graue Angstwolke.",
    "videos": [
     {
@@ -2039,10 +2039,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Wenn sie sehen, wie weit ich hinten bin, gibt's Handyverbot.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-26-morgen-gibts-handyverbot",
+     "titel": "Wenn sie sehen, wie weit ich hinten bin, gibt's Handyverbot.",
+     "online": "2027-02-21 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-26"
     }
    ],
    "zeile": 11,
