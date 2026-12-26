@@ -2094,10 +2094,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "„Das wisst ihr doch schon lang!“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-26-abend-das-wisst-ihr-doch-schon-lang",
+     "titel": "„Das wisst ihr doch schon lang!“",
+     "online": "2027-02-21 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-26"
     },
     {
      "winkel": "Reaktion Mitschüler",
