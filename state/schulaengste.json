@@ -2114,10 +2114,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Ich geh unter.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-26-abend-ich-geh-unter",
+     "titel": "Ich geh unter.",
+     "online": "2027-02-25 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-26"
     },
     {
      "winkel": "Versagensangst vor Eltern",

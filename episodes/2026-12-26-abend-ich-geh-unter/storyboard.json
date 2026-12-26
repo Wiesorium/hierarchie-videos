@@ -1,0 +1,931 @@
+{
+ "slug": "ich-geh-unter",
+ "title": "Ich geh unter.",
+ "cta": "kurs-bio",
+ "hero": "fabian0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich geh unter.“",
+   "card": [
+    "Morgen Physik.",
+    "*Der letzte Test.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Fabian ist zwölf, und morgen ist Physik. Seine Schwester Lia, sechs, schaut erschrocken hoch: „Wo? Im Hallenbad?“ „Nein. Morgen in Physik. Und überhaupt im Gymnasium.“",
+  "block1": "Aus einem Test wird in einem Satz das ganze Gymnasium. „Ich geh unter“ ist ein Etikett. Es klebt ganz oben und redet über die Zukunft. Und in der Zukunft ist noch gar nichts passiert.",
+  "rehook1": "Vergiss kurz das Gymnasium. Lia fragt nämlich etwas Besseres.",
+  "block2": "„Bist du am Dienstag untergegangen?“ Mathe: alles fertig. „Nein.“ „Und am Mittwoch?“ Englisch: fast alle Vokabeln gewusst. „Auch nicht.“ Schau dir die zwei Schubladen unter dem Etikett an: schon passiert und noch nicht passiert. In welcher ist Fabian schon einmal untergegangen? In keiner. Das Etikett klebt auf der Schublade, in der noch nichts passiert ist: Physik, morgen. Die Reihenschaltung kann er. Übrig bleibt ein einziges Kästchen: die Parallelschaltung.",
+  "rehook2": "Und dann sagt Lia etwas, das mich selbst überrascht hat.",
+  "block3": "Fabian erklärt es Lia mit dem Physikheft. Zwei Lämpchen, jedes hat seinen eigenen Weg. „Wenn eins ausgeht, leuchtet das andere weiter.“ Lia denkt nach. „Also wie deine Tests. Wenn Physik ausgeht, leuchten Mathe und Englisch trotzdem.“ Fabian lacht. Die Parallelschaltung kann er jetzt sogar erklären. Die Frage dafür: Bist du da schon einmal untergegangen?",
+  "closing": "Welches Etikett klebt sich dein Kind vor einem Test auf?",
+  "cta": "Wie du mit deinem Kind so ein Etikett nach unten fragst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Welches Etikett klebt sich dein Kind",
+  "vor einem Test auf?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 1000,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 380,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "buch0",
+     "type": "prop",
+     "kind": "book",
+     "x": 440,
+     "y": 1318,
+     "w": 104,
+     "h": 70,
+     "color": "#E8C77A",
+     "text": "Physik",
+     "size": 20,
+     "z": 3.7,
+     "in": "always",
+     "out": "Fabian erklärt es"
+    },
+    {
+     "id": "fabian0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#4FB3B0",
+     "pants": "#7A7F87",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Nein Morgen",
+       "mood": "worried"
+      },
+      {
+       "at": "Bist du am",
+       "mood": "neutral"
+      },
+      {
+       "at": "Nein",
+       "mood": "open"
+      },
+      {
+       "at": "In keiner",
+       "mood": "smile"
+      },
+      {
+       "at": "Fabian erklärt es",
+       "mood": "open"
+      },
+      {
+       "at": "Fabian lacht",
+       "mood": "laugh"
+      },
+      {
+       "at": "kann er jetzt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Wenn eins ausgeht",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Nein Morgen",
+       "end:im Gymnasium"
+      ],
+      [
+       "Wenn eins ausgeht",
+       "end:andere weiter"
+      ]
+     ],
+     "hop": "Fabian lacht"
+    },
+    {
+     "id": "lia0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F2A7B8",
+     "pants": "#6E7FA8",
+     "scale": 0.85,
+     "x": 680,
+     "look": "left",
+     "mood": "open",
+     "keep": true,
+     "out": "end",
+     "in": "always",
+     "moods": [
+      {
+       "at": "erschrocken",
+       "mood": "scared"
+      },
+      {
+       "at": "Aus einem Test",
+       "mood": "worried"
+      },
+      {
+       "at": "Lia fragt nämlich",
+       "mood": "open"
+      },
+      {
+       "at": "In keiner",
+       "mood": "smile"
+      },
+      {
+       "at": "Also wie deine",
+       "mood": "wow"
+      },
+      {
+       "at": "Fabian lacht",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Lia fragt nämlich",
+       "kind": "raise",
+       "dur": 1.4
+      },
+      {
+       "at": "Also wie deine",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "erschrocken hoch+0.7",
+       "end:Hallenbad"
+      ],
+      [
+       "Bist du am",
+       "end:untergegangen"
+      ],
+      [
+       "Und am Mittwoch",
+       "end:Und am Mittwoch+0.6"
+      ],
+      [
+       "Also wie deine",
+       "end:trotzdem"
+      ]
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Ich geh *unter*.",
+     "x": 440,
+     "y": 1000,
+     "maxW": 240,
+     "size": 38,
+     "in": "always",
+     "out": "Schwester Lia"
+    },
+    {
+     "id": "bl1",
+     "type": "bubble",
+     "from": "lia0",
+     "text": "Wo? Im *Hallenbad*?",
+     "x": 720,
+     "y": 1030,
+     "maxW": 240,
+     "size": 34,
+     "in": "erschrocken hoch+0.7",
+     "out": "Nein Morgen"
+    },
+    {
+     "id": "bf2",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Morgen in Physik. Und überhaupt im *Gymnasium*.",
+     "x": 450,
+     "y": 1000,
+     "maxW": 290,
+     "size": 30,
+     "in": "Nein Morgen",
+     "out": "Aus einem Test"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 200,
+     "y": 1050,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Bist du am"
+    },
+    {
+     "id": "i_heart",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 126,
+     "z": 3.8,
+     "in": "always",
+     "out": "Vergiss kurz"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Fabian, zwölf: *morgen Physik*",
+     "x": 560,
+     "y": 540,
+     "color": "plum",
+     "in": "und morgen ist",
+     "out": "Schwester Lia"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Lia, sechs: *nimmt's wörtlich*",
+     "x": 560,
+     "y": 540,
+     "color": "plum",
+     "in": "Schwester Lia",
+     "out": "Nein Morgen"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "und *überhaupt*",
+     "x": 560,
+     "y": 540,
+     "color": "rose",
+     "in": "Und überhaupt",
+     "out": "Aus einem Test"
+    }
+   ]
+  },
+  {
+   "at": "Aus einem Test",
+   "chord": "F#m",
+   "elements": [
+    {
+     "id": "n_test",
+     "type": "node",
+     "x": 250,
+     "y": 680,
+     "w": 240,
+     "h": 96,
+     "label": "ein Test",
+     "size": 36,
+     "color": "idea",
+     "in": "Aus einem Test",
+     "out": "Vergiss kurz"
+    },
+    {
+     "id": "n_gym",
+     "type": "node",
+     "x": 740,
+     "y": 680,
+     "w": 400,
+     "h": 110,
+     "label": "das ganze Gymnasium",
+     "size": 34,
+     "color": "kids",
+     "in": "das ganze Gymnasium",
+     "out": "Vergiss kurz",
+     "states": [
+      {
+       "at": "das ganze Gymnasium",
+       "state": "heavy"
+      }
+     ]
+    },
+    {
+     "id": "l_gym",
+     "type": "link",
+     "from": "n_test",
+     "to": "n_gym",
+     "style": "arrow",
+     "in": "in einem Satz",
+     "out": "Vergiss kurz"
+    },
+    {
+     "id": "st1",
+     "type": "stamp",
+     "text": "Ich geh unter.",
+     "x": 540,
+     "y": 850,
+     "rot": -0.06,
+     "size": 60,
+     "in": "ist ein Etikett",
+     "out": "Vergiss kurz"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "redet über die *Zukunft*",
+     "x": 600,
+     "y": 980,
+     "color": "plum",
+     "in": "redet über die",
+     "out": "Und in der Zukunft"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "dort: *noch nichts passiert*",
+     "x": 600,
+     "y": 980,
+     "color": "rose",
+     "in": "Und in der Zukunft",
+     "out": "Vergiss kurz"
+    }
+   ]
+  },
+  {
+   "at": "Vergiss kurz",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Lia fragt *etwas Besseres*.",
+     "x": 600,
+     "y": 760,
+     "color": "plum",
+     "in": "Lia fragt nämlich",
+     "out": "Bist du am"
+    }
+   ]
+  },
+  {
+   "at": "Bist du am",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 380,
+     "nodeH": 96,
+     "rowGap": 140,
+     "in": "Bist du am",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "„Ich geh unter.“",
+        "color": "kids",
+        "size": 40,
+        "in": "Bist du am",
+        "states": [
+         {
+          "at": "Bist du am",
+          "state": "heavy+red"
+         },
+         {
+          "at": "Fabian lacht",
+          "state": "dim"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "schon",
+        "label": "schon passiert",
+        "color": "fresh",
+        "size": 36,
+        "in": "schon passiert",
+        "states": [
+         {
+          "at": "In keiner",
+          "state": "check"
+         },
+         {
+          "at": "leuchten Mathe",
+          "state": "glow+check"
+         },
+         {
+          "at": "Fabian lacht",
+          "state": "check"
+         }
+        ]
+       },
+       {
+        "id": "noch",
+        "label": "noch nicht passiert",
+        "color": "idea",
+        "size": 34,
+        "in": "noch nicht passiert",
+        "states": [
+         {
+          "at": "Das Etikett klebt",
+          "state": "red"
+         },
+         {
+          "at": "kann er jetzt",
+          "state": "normal"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "schon",
+       "style": "gold",
+       "in": "schon passiert"
+      },
+      {
+       "from": "top",
+       "to": "noch",
+       "style": "gold",
+       "in": "noch nicht passiert"
+      }
+     ]
+    },
+    {
+     "id": "l_red",
+     "type": "link",
+     "from": "top",
+     "to": "noch",
+     "style": "red",
+     "in": "Das Etikett klebt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "s1",
+     "type": "node",
+     "x": 337,
+     "y": 790,
+     "w": 340,
+     "h": 76,
+     "label": "Mathe: alles fertig",
+     "size": 28,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "Mathe alles",
+     "states": [
+      {
+       "at": "Nein",
+       "state": "check"
+      },
+      {
+       "at": "leuchten Mathe",
+       "state": "glow+check"
+      },
+      {
+       "at": "Fabian lacht",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "node",
+     "x": 337,
+     "y": 882,
+     "w": 340,
+     "h": 76,
+     "label": "Englisch: fast alles",
+     "size": 28,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "fast alle Vokabeln",
+     "states": [
+      {
+       "at": "Auch nicht",
+       "state": "check"
+      },
+      {
+       "at": "leuchten Mathe",
+       "state": "glow+check"
+      },
+      {
+       "at": "Fabian lacht",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "node",
+     "x": 743,
+     "y": 790,
+     "w": 340,
+     "h": 76,
+     "label": "Reihenschaltung",
+     "size": 28,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "in": "Die Reihenschaltung kann",
+     "states": [
+      {
+       "at": "Die Reihenschaltung kann",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "node",
+     "x": 743,
+     "y": 882,
+     "w": 340,
+     "h": 76,
+     "label": "Parallelschaltung",
+     "size": 28,
+     "color": "kids",
+     "keep": true,
+     "out": "end",
+     "in": "einziges Kästchen",
+     "states": [
+      {
+       "at": "einziges Kästchen",
+       "state": "heavy+red+question"
+      },
+      {
+       "at": "Fabian erklärt es",
+       "state": "glow"
+      },
+      {
+       "at": "kann er jetzt",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "ls1",
+     "type": "link",
+     "from": "schon",
+     "to": "s1",
+     "style": "gold",
+     "in": "schon passiert",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ls2",
+     "type": "link",
+     "from": "s1",
+     "to": "s2",
+     "style": "gold",
+     "in": "schon passiert",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ln1",
+     "type": "link",
+     "from": "noch",
+     "to": "n1",
+     "style": "gold",
+     "in": "Die Reihenschaltung kann",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "ln2",
+     "type": "link",
+     "from": "n1",
+     "to": "n2",
+     "style": "dashed",
+     "in": "einziges Kästchen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bl2",
+     "type": "bubble",
+     "from": "lia0",
+     "text": "Bist du am Dienstag *untergegangen*?",
+     "x": 730,
+     "y": 1050,
+     "maxW": 280,
+     "size": 30,
+     "in": "Bist du am",
+     "out": "Und am Mittwoch"
+    },
+    {
+     "id": "bf3",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Nein.",
+     "x": 420,
+     "y": 1060,
+     "maxW": 200,
+     "size": 36,
+     "in": "Nein",
+     "out": "Und am Mittwoch"
+    },
+    {
+     "id": "bl3",
+     "type": "bubble",
+     "from": "lia0",
+     "text": "Und am *Mittwoch*?",
+     "x": 730,
+     "y": 1050,
+     "maxW": 240,
+     "size": 32,
+     "in": "Und am Mittwoch",
+     "out": "Auch nicht"
+    },
+    {
+     "id": "bf4",
+     "type": "bubble",
+     "from": "fabian0",
+     "text": "Auch *nicht*.",
+     "x": 420,
+     "y": 1060,
+     "maxW": 220,
+     "size": 36,
+     "in": "Auch nicht",
+     "out": "Schau dir die"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Schon einmal *untergegangen*?",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "In welcher ist",
+     "out": "In keiner"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "In *keiner*.",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "In keiner",
+     "out": "Das Etikett klebt"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Etikett: auf der *leeren* Schublade",
+     "x": 640,
+     "y": 1085,
+     "color": "rose",
+     "in": "Das Etikett klebt",
+     "out": "Die Reihenschaltung kann"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "übrig: *ein Kästchen*",
+     "x": 640,
+     "y": 1085,
+     "color": "rose",
+     "in": "einziges Kästchen",
+     "out": "Und dann sagt"
+    }
+   ]
+  },
+  {
+   "at": "Und dann sagt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Lias *Satz*?",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Und dann sagt",
+     "out": "Fabian erklärt es"
+    }
+   ]
+  },
+  {
+   "at": "Fabian erklärt es",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "heft1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 450,
+     "y": 1312,
+     "w": 150,
+     "h": 92,
+     "text": [
+      "Physik",
+      "Stromkreis"
+     ],
+     "size": 18,
+     "z": 3.7,
+     "in": "Fabian erklärt es",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bulb1",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 560,
+     "y": 1060,
+     "size": 72,
+     "in": "Zwei Lämpchen",
+     "out": "Wenn eins ausgeht+0.5"
+    },
+    {
+     "id": "bulb2",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 720,
+     "y": 1060,
+     "size": 72,
+     "in": "Zwei Lämpchen+0.3",
+     "out": "Lia denkt nach"
+    },
+    {
+     "id": "l_b1",
+     "type": "link",
+     "from": {
+      "x": 470,
+      "y": 1130
+     },
+     "to": {
+      "x": 560,
+      "y": 1100
+     },
+     "style": "line",
+     "in": "eigenen Weg",
+     "out": "Wenn eins ausgeht+0.5"
+    },
+    {
+     "id": "l_b2",
+     "type": "link",
+     "from": {
+      "x": 470,
+      "y": 1130
+     },
+     "to": {
+      "x": 720,
+      "y": 1100
+     },
+     "style": "line",
+     "in": "eigenen Weg",
+     "out": "Lia denkt nach"
+    },
+    {
+     "id": "bl4",
+     "type": "bubble",
+     "from": "lia0",
+     "text": "Also wie deine *Tests*!",
+     "x": 730,
+     "y": 1040,
+     "maxW": 250,
+     "size": 32,
+     "in": "Also wie deine",
+     "out": "Fabian lacht"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "eins aus – *das andere leuchtet*",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "Wenn eins ausgeht+0.5",
+     "out": "Lia denkt nach"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "sogar für *Lia*",
+     "x": 640,
+     "y": 1085,
+     "color": "plum",
+     "in": "kann er jetzt",
+     "out": "Die Frage dafür"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "Schon einmal *untergegangen*?",
+     "x": 640,
+     "y": 1085,
+     "color": "rose",
+     "in": "Die Frage dafür",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "erschrocken hoch",
+   "x": 720,
+   "y": 1030
+  },
+  {
+   "at": "das ganze Gymnasium",
+   "x": 740,
+   "y": 680
+  },
+  {
+   "at": "ist ein Etikett",
+   "x": 540,
+   "y": 850
+  },
+  {
+   "at": "Bist du am",
+   "x": 540,
+   "y": 518
+  },
+  {
+   "at": "In keiner",
+   "x": 337,
+   "y": 658
+  },
+  {
+   "at": "einziges Kästchen",
+   "x": 743,
+   "y": 882
+  },
+  {
+   "at": "Wenn eins ausgeht",
+   "x": 560,
+   "y": 1060
+  },
+  {
+   "at": "kann er jetzt",
+   "x": 743,
+   "y": 882
+  }
+ ]
+}

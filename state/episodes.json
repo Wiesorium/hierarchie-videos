@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/VDxUBe28j4ozfSBfnJDW",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 26.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-26-abend-ich-geh-unter",
+   "slug": "ich-geh-unter",
+   "titel": "Ich geh unter.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ich geh unter.",
+   "thema": "Donnerstagabend vor dem Physiktest; Fabian: „Ich geh unter.“ Lia, sechs: „Wo? Im Hallenbad?“ – „Morgen in Physik. Und überhaupt im Gymnasium.“ Das Etikett redet über eine Zukunft, in der noch nichts passiert ist. Lias Fragen (Dienstag? Mittwoch?) zeigen: Es klebt nur auf der Schublade „noch nicht passiert“, dort auf der Parallelschaltung. Schritt: Fabian erklärt Lia die Parallelschaltung; Lia: „Also wie deine Tests. Wenn Physik ausgeht, leuchten Mathe und Englisch trotzdem.“",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein Etikett nach unten fragst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Ich geh unter.“"
+   },
+   "rehooks": "Nr. 32 angepasst, Nr. 14 angepasst",
+   "engagement": "E02, E08, E07, E05, E10",
+   "stimme": {
+    "flow_id": "VDxUBe28j4ozfSBfnJDW",
+    "hook_a": {
+     "session_id": "zpxGtJi8nB9sg7xd7zsp",
+     "generation_id": "ieeNxzdak3QxS7Nr6Blq"
+    },
+    "main": {
+     "session_id": "qRP0ZETe19ZWcNxFm682",
+     "generation_id": "zr15Eoi2U4fLMWk14sTE"
+    }
+   },
+   "dauer": {
+    "a": 97.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-25 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/wK6XXomrty.mp4",
+    "antwort": [
+     {
+      "postId": "cmy4sq25v0azgll087ci3c41s",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy4sq26c0azhll08pl0p8vx0",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy4sq26t0azill081ng9j044",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy4sq28r0azjll08r8p7kxwi",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-26",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 190",
+   "reihe": "Angst vor mehreren Tests in einer Woche",
+   "angst": "Angst vor mehreren Tests in einer Woche",
+   "zeile": 190,
+   "kind": "Fabian, zwölf, 2. Klasse Gymnasium",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/VDxUBe28j4ozfSBfnJDW",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 26.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-26-abend-mathe-war-eh-leicht-oder",
    "slug": "mathe-war-eh-leicht-oder",
    "titel": "„Mathe war eh leicht, oder?“",
