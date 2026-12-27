@@ -2169,10 +2169,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Die anderen sitzen schon da und warten auf mich.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-27-morgen-die-anderen-sitzen-schon-da",
+     "titel": "Die anderen sitzen schon da und warten auf mich.",
+     "online": "2027-02-21 16:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-27"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

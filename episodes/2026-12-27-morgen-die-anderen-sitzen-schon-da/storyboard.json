@@ -1,0 +1,141 @@
+{
+ "slug": "die-anderen-sitzen-schon-da",
+ "title": "Die anderen sitzen schon da und warten auf mich.",
+ "cta": "teilen",
+ "hero": "luisa0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 300, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Die anderen sitzen schon da.“", "card": ["Lesekreis fängt an.", "*Luisa schreibt noch.*"]}
+ },
+ "script": {
+  "lockin": "„Und warten auf mich.“ Luisa ist zehn und schreibt noch die Hausübung von der Tafel ab, während zwanzig Kinder im Kreis sitzen. Und je länger sie warten, desto langsamer wird Luisa.",
+  "block1": "Das Warten macht sie langsam, nicht das Schreiben. Stell dir vor, du sitzt da. Drei Wörter von der Tafel gemerkt. Ein Blick zum Kreis. Weg sind sie.",
+  "rehook1": "Und jetzt vergleich das mal mit gestern Nachmittag.",
+  "block2": "Schau dir die Schubladen unter Abschreiben an. Die Frage dafür: Wer wartet? Keiner wartet: gestern ein ganzer Brief an Oma, in zehn Minuten. Alle warten: heute drei Zeilen, und nach jedem zweiten Wort zurück zur Tafel. Welche Schublade macht Luisa langsam? Luisa zeigt auf die zweite. „Wenn alle schauen, vergess ich das Wort.“",
+  "rehook2": "Genau hier sagen fast alle: Schreib halt schneller. Aber solange alle warten, geht das nicht.",
+  "block3": "Am nächsten Tag hat Luisa mit Frau Kogler einen Plan. Fängt der Kreis an, macht sie einen kleinen Strich, wo sie gerade ist, und setzt sich dazu. Amira hat ihr einen Platz frei gehalten. Den Rest schreibt Luisa in der Freiarbeit, wenn keiner wartet. Zwei Minuten. Frag dein Kind ruhig: Wann schreibst du schneller, wenn jemand wartet oder wenn keiner wartet?",
+  "closing": "Kennst du ein Kind, das langsamer wird, sobald andere warten?",
+  "cta": "Dann schick das seinen Eltern. Vielleicht hilft ihm auch ein kleiner Strich."
+ },
+ "question": ["Kennst du ein Kind, das langsamer", "wird, sobald andere warten?"],
+ "endcard": {"title": "Kennst du so ein Kind?", "pill": "Weiterschicken", "lines": ["Schick das seinen Eltern.", "Ein kleiner Strich hilft."], "button": "Teilen"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "tafel", "type": "prop", "kind": "blackboard", "x": 640, "y": 720, "w": 520, "h": 250, "text": ["Hausübung:", "Lesebuch Seite 34"], "size": 46, "in": "always", "out": "Schau dir die Schubladen"},
+    {"id": "bank", "type": "prop", "kind": "desk", "x": 260, "w": 320, "h": 110, "color": "#D9B48C", "z": 3.5, "in": "always", "out": "setzt sich dazu"},
+    {"id": "luisa0", "type": "figure", "role": "girl", "hair": "bun", "hairColor": "brown", "skin": "light", "shirt": "#F2A66B", "pants": "#3F4E6E",
+     "x": 230, "look": "right", "mood": "worried", "in": "always", "out": "setzt sich dazu",
+     "moods": [
+      {"at": "Luisa ist zehn", "mood": "sad"},
+      {"at": "desto langsamer", "mood": "scared"},
+      {"at": "Wörter von der Tafel", "mood": "neutral"},
+      {"at": "Weg sind sie", "mood": "worried"},
+      {"at": "Schau dir die Schubladen", "mood": "neutral"},
+      {"at": "Luisa zeigt auf", "mood": "worried"},
+      {"at": "Am nächsten Tag", "mood": "open"},
+      {"at": "kleinen Strich", "mood": "smile"}
+     ],
+     "gestures": [{"at": "Luisa zeigt auf", "kind": "point", "dur": 1.6}],
+     "talk": [["Wenn alle schauen", "end:vergess ich das Wort"]]},
+    {"id": "heft0", "type": "prop", "kind": "notebook", "x": 300, "y": 1328, "w": 160, "h": 80, "text": ["Hausübung", "Lesebuch …"], "size": 22, "z": 3.7, "in": "always", "out": "kleinen Strich"},
+    {"id": "amira0", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "black", "skin": "tan", "shirt": "#F2C94C", "pants": "#4F6A8F", "pose": "sit", "scale": 0.9,
+     "x": 640, "look": "left", "mood": "neutral", "in": "always", "keep": true, "out": "end",
+     "moves": [{"at": "einen Platz frei", "x": 720, "dur": 0.8}],
+     "moods": [{"at": "einen Platz frei", "mood": "smile"}, {"at": "Frag dein Kind", "mood": "happy"}]},
+    {"id": "max0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "blond", "skin": "light", "shirt": "#E06C5F", "pants": "#4F5560", "pose": "sit", "scale": 0.9,
+     "x": 820, "look": "left", "mood": "neutral", "in": "always", "keep": true, "out": "end", "moods": [{"at": "setzt sich dazu", "mood": "smile"}]},
+    {"id": "kind3", "type": "figure", "role": "boy", "hair": "short", "hairColor": "dark", "skin": "brown", "shirt": "#8FCFB0", "pants": "#4F6A8F", "pose": "sit", "scale": 0.9,
+     "x": 970, "look": "left", "mood": "neutral", "in": "always", "keep": true, "out": "end"},
+    {"id": "teppich", "type": "prop", "kind": "mat", "x": 800, "w": 460, "h": 22, "color": "#E9C9D9", "z": 0.5, "in": "always", "keep": true, "out": "end"},
+    {"id": "i_heart", "type": "icon", "kind": "heart", "x": 230, "y": 1300, "size": 44, "beat": true, "bpm": 132, "z": 3.8, "in": "always", "out": "Das Warten macht"},
+    {"id": "i_rain", "type": "icon", "kind": "rain", "x": 110, "y": 1010, "size": 70, "color": "#B7B3C8", "in": "always", "out": "Schau dir die Schubladen"},
+    {"id": "t1", "type": "tag", "text": "Luisa, zehn: *schreibt noch ab*", "x": 560, "y": 520, "color": "plum", "in": "Luisa ist zehn", "out": "während"},
+    {"id": "t2", "type": "tag", "text": "zwanzig Kinder: *im Kreis*", "x": 560, "y": 520, "color": "rose", "in": "während", "out": "Und je länger"},
+    {"id": "t3", "type": "tag", "text": "je länger sie warten, *desto langsamer*", "x": 560, "y": 520, "color": "rose", "in": "Und je länger", "out": "Das Warten macht"}
+   ]
+  },
+  {
+   "at": "Das Warten macht",
+   "chord": "F#m",
+   "elements": [
+    {"id": "t4", "type": "tag", "text": "langsam macht: *das Warten*", "x": 560, "y": 520, "color": "rose", "in": "Das Warten macht", "out": "Stell dir vor"},
+    {"id": "t5", "type": "tag", "text": "Stell dir vor, *du sitzt da*.", "x": 560, "y": 520, "color": "plum", "in": "Stell dir vor", "out": "Und jetzt vergleich"},
+    {"id": "th1", "type": "thought", "from": "luisa0", "text": "Lesebuch, Seite, *vierunddreißig*", "x": 400, "y": 975, "maxW": 280, "size": 32, "in": "Wörter von der Tafel", "out": "Weg sind sie"},
+    {"id": "i_eye", "type": "link", "from": {"x": 330, "y": 1110}, "to": {"x": 700, "y": 1250}, "style": "dashed", "in": "Ein Blick zum", "out": "Weg sind sie"},
+    {"id": "th2", "type": "thought", "from": "luisa0", "text": "Lese… *was?*", "x": 400, "y": 975, "maxW": 260, "size": 40, "in": "Weg sind sie", "out": "Schau dir die Schubladen"}
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {"id": "t6", "type": "tag", "text": "gestern Nachmittag: *ein Brief an Oma*", "x": 560, "y": 520, "color": "plum", "in": "gestern Nachmittag"}
+   ]
+  },
+  {
+   "at": "Schau dir die Schubladen",
+   "chord": "G",
+   "elements": [
+    {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 380, "nodeH": 90, "rowGap": 140, "in": "Schau dir die Schubladen", "keep": true, "out": "end",
+     "levels": [
+      [{"id": "top", "label": "Abschreiben", "color": "idea", "size": 38, "in": "Schau dir die Schubladen"}],
+      [
+       {"id": "keiner", "label": "keiner wartet", "color": "fresh", "size": 34, "in": "Keiner wartet"},
+       {"id": "alle", "label": "alle warten", "color": "kids", "size": 34, "in": "Alle warten",
+        "states": [{"at": "Welche Schublade macht", "state": "question"}, {"at": "Luisa zeigt auf", "state": "question+red"}, {"at": "vergess ich das Wort", "state": "glow+red"}, {"at": "kleinen Strich", "state": "gold"}]}
+      ]
+     ],
+     "links": [
+      {"from": "top", "to": "keiner", "style": "gold", "in": "Keiner wartet"},
+      {"from": "top", "to": "alle", "style": "gold", "in": "Alle warten"}
+     ]},
+    {"id": "t7", "type": "tag", "text": "Wer *wartet*?", "x": 540, "y": 640, "color": "plum", "in": "Die Frage dafür", "out": "Keiner wartet"},
+    {"id": "e_k", "type": "node", "x": 337, "y": 780, "w": 320, "h": 100, "label": "Brief an Oma", "sub": "eine Seite, zehn Minuten", "size": 30, "color": "paper", "in": "ein ganzer Brief", "keep": true, "out": "end", "states": [{"at": "ein ganzer Brief", "state": "check"}]},
+    {"id": "e_a", "type": "node", "x": 743, "y": 780, "w": 320, "h": 100, "label": "drei Zeilen", "sub": "jedes zweite Wort zur Tafel", "size": 30, "color": "kids", "in": "warten heute", "out": "kleinen Strich", "states": [{"at": "warten heute", "state": "heavy+red"}, {"at": "vergess ich das Wort", "state": "shake+red"}]},
+    {"id": "l_k", "type": "link", "from": "keiner", "to": "e_k", "style": "gold", "in": "ein ganzer Brief", "keep": true, "out": "end"},
+    {"id": "l_a", "type": "link", "from": "alle", "to": "e_a", "style": "gold", "in": "warten heute", "out": "kleinen Strich"},
+    {"id": "t8", "type": "tag", "text": "dasselbe Kind, *dieselbe Schrift*", "x": 540, "y": 905, "color": "plum", "in": "zurück zur Tafel", "out": "Welche Schublade macht"},
+    {"id": "t9", "type": "tag", "text": "Welche macht *langsam*?", "x": 540, "y": 905, "color": "rose", "in": "Welche Schublade macht", "out": "Luisa zeigt auf"},
+    {"id": "bl1", "type": "bubble", "from": "luisa0", "text": "Wenn alle schauen, *vergess* ich das Wort.", "x": 470, "y": 1010, "maxW": 300, "size": 30, "in": "Wenn alle schauen", "out": "Genau hier sagen"}
+   ]
+  },
+  {
+   "at": "Genau hier sagen",
+   "chord": "Bm",
+   "elements": [
+    {"id": "t10", "type": "tag", "text": "„Schreib halt *schneller*.“", "x": 540, "y": 905, "color": "rose", "in": "Schreib halt schneller", "out": "Aber solange alle"},
+    {"id": "t11", "type": "tag", "text": "Geht nicht, *solange alle warten*.", "x": 540, "y": 905, "color": "plum", "in": "Aber solange alle", "out": "Am nächsten Tag"}
+   ]
+  },
+  {
+   "at": "Am nächsten Tag",
+   "chord": "D",
+   "elements": [
+    {"id": "t12", "type": "tag", "text": "Plan mit *Frau Kogler*", "x": 540, "y": 905, "color": "plum", "in": "Am nächsten Tag", "out": "kleinen Strich"},
+    {"id": "heft1", "type": "prop", "kind": "notebook", "x": 300, "y": 1328, "w": 160, "h": 80, "text": ["Hausübung", "Lese— |"], "size": 22, "z": 3.7, "in": "kleinen Strich", "enter": "none", "out": "setzt sich dazu"},
+    {"id": "i_pen", "type": "icon", "kind": "pencil", "x": 360, "y": 1290, "size": 60, "z": 3.9, "in": "kleinen Strich", "out": "setzt sich dazu"},
+    {"id": "e_a2", "type": "node", "x": 743, "y": 780, "w": 320, "h": 100, "label": "Strich, dann Kreis", "sub": "Rest in der Freiarbeit", "size": 30, "color": "fresh", "in": "kleinen Strich", "keep": true, "out": "end", "states": [{"at": "kleinen Strich", "state": "gold+check"}]},
+    {"id": "l_a2", "type": "link", "from": "alle", "to": "e_a2", "style": "gold", "in": "kleinen Strich", "keep": true, "out": "end"},
+    {"id": "luisa1", "type": "figure", "role": "girl", "hair": "bun", "hairColor": "brown", "skin": "light", "shirt": "#F2A66B", "pants": "#3F4E6E", "pose": "sit", "scale": 0.9,
+     "x": 560, "look": "right", "mood": "smile", "in": "setzt sich dazu", "enter": "hop", "keep": true, "out": "end",
+     "moods": [{"at": "einen Platz frei", "mood": "happy"}, {"at": "Minuten", "mood": "laugh"}], "hop": "Minuten"},
+    {"id": "t13", "type": "tag", "text": "Amira: *Platz frei gehalten*", "x": 540, "y": 905, "color": "plum", "in": "einen Platz frei", "out": "Den Rest schreibt"},
+    {"id": "t14", "type": "tag", "text": "der Rest: *Freiarbeit, zwei Minuten*", "x": 540, "y": 905, "color": "plum", "in": "Den Rest schreibt", "out": "Frag dein Kind"},
+    {"id": "t15", "type": "tag", "text": "Wann schreibst du *schneller*?", "x": 540, "y": 905, "color": "rose", "in": "Frag dein Kind", "keep": true, "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "desto langsamer", "x": 560, "y": 520},
+  {"at": "Das Warten macht", "x": 560, "y": 520},
+  {"at": "Weg sind sie", "x": 400, "y": 975},
+  {"at": "Schau dir die Schubladen", "x": 540, "y": 513},
+  {"at": "Luisa zeigt auf", "x": 743, "y": 653},
+  {"at": "Schreib halt schneller", "x": 540, "y": 905},
+  {"at": "kleinen Strich", "x": 743, "y": 780},
+  {"at": "Minuten#2", "x": 560, "y": 1300}
+ ]
+}
