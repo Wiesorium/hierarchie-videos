@@ -2143,7 +2143,7 @@
   },
   {
    "angst": "Angst, zu langsam zu arbeiten",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Luisa, zehn, 4. Klasse Volksschule; Mama Christina (kurze dunkle Haare, himmelblauer Pulli), Papa Harald (kurze rote Haare, Brille, ockerfarbener Pulli), kleiner Bruder Raphael (6, blonde Stachelhaare, grasgrünes Shirt); Klassenlehrerin Frau Kogler (blonder Dutt, Brille, beerenfarbene Strickjacke); Banknachbarin Amira (schwarzer Pferdeschwanz, gelbes Shirt); Max aus der Klasse (blonde Stachelhaare, rotes Shirt; meist als Erster fertig); Luisa: brauner Dutt, apricotfarbenes Shirt, dunkelblaue Hose; rechnet im Kopf schnell, schreibt sehr ordentlich, denkt in Bildern; Orte: Luisas Schreibtisch im Kinderzimmer (Fenster, Wanduhr), Klasse 4a mit Tafel und Lehrertisch, Lesekreis auf dem Teppich",
    "videos": [
     {
@@ -2209,10 +2209,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Meine Eltern sind enttäuscht, dass ich nicht mitkomm.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-27-abend-meine-eltern-sind-enttaeuscht",
+     "titel": "Meine Eltern sind enttäuscht, dass ich nicht mitkomm.",
+     "online": "2027-03-01 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-27"
     }
    ],
    "zeile": 8,

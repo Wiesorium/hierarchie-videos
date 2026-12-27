@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/k93zS7fE0yiAaebHaqDX",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 27.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-27-abend-meine-eltern-sind-enttaeuscht",
+   "slug": "meine-eltern-sind-enttaeuscht",
+   "titel": "Meine Eltern sind enttäuscht, dass ich nicht mitkomm.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Meine Eltern sind enttäuscht, dass ich nicht mitkomm.",
+   "thema": "Elternsprechtag; Luisa wartet im Pyjama. Mama erzählt nicht, sie fragt zuerst: „Was glaubst du, hat Frau Kogler gesagt?“ – Luisa erwartet nur die Schublade „zu langsam“. Papa zeichnet drei: Verstehen, Mitmachen, Tempo; die Eltern haben alle drei mitgebracht. Schritt bei Tempo: ab Montag liegt der Tafeltext auf einem Zettel neben dem Heft.",
+   "cta": "eltern",
+   "cta_text": "Erzähl nach dem nächsten Sprechtag nicht gleich. Frag zuerst: „Was glaubst du, hat sie gesagt?“ Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Meine Eltern sind enttäuscht.“"
+   },
+   "rehooks": "Nr. 31 angepasst, Nr. 15 angepasst",
+   "engagement": "E06, E01, E04, E08, E10",
+   "stimme": {
+    "flow_id": "k93zS7fE0yiAaebHaqDX",
+    "hook_a": {
+     "session_id": "MJC8qq47yBerNiIqLSTf",
+     "generation_id": "GXWOWflj7xmgCjTVLGVM"
+    },
+    "main": {
+     "session_id": "FG3M88gANPy5sgdFsuNi",
+     "generation_id": "iUAx2RtvaQbAqIDVu12H"
+    }
+   },
+   "dauer": {
+    "a": 81.4
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-01 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/yGz6Ri8K5U.mp4",
+    "antwort": [
+     {
+      "postId": "cmy6838rk167rn0060nrjrkdj",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy6838sq167sn006dbuk5plz",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy6838tv167tn0067fmpqmhj",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy6838vr167un006ipl0edy4",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-27",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 8",
+   "reihe": "Angst, zu langsam zu arbeiten",
+   "angst": "Angst, zu langsam zu arbeiten",
+   "zeile": 8,
+   "kind": "Luisa, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/k93zS7fE0yiAaebHaqDX",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 27.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-27-abend-ich-werd-immer-hinterherhinken",
    "slug": "ich-werd-immer-hinterherhinken",
    "titel": "Ich werd immer hinterherhinken.",

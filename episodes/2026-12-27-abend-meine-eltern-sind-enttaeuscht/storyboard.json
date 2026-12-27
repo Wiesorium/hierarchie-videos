@@ -1,0 +1,869 @@
+{
+ "slug": "meine-eltern-sind-enttaeuscht",
+ "title": "Meine Eltern sind enttäuscht, dass ich nicht mitkomm.",
+ "cta": "eltern",
+ "hero": "luisa0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1190
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Meine Eltern sind enttäuscht.“",
+   "card": [
+    "Elternsprechtag.",
+    "*Gleich sind sie zurück.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Dass ich nicht mitkomm.“ Luisa ist zehn, und gerade kommen Mama und Papa vom Sprechtag heim. Aber Mama erzählt nichts. Sie fragt etwas.",
+  "block1": "„Was glaubst du, hat Frau Kogler gesagt?“ „Dass ich zu langsam bin.“ Genau da sitzt Luisas Angst: Sie glaubt, der ganze Sprechtag hatte nur eine Schublade.",
+  "rehook1": "Gleicher Sprechtag. Ganz andere Schubladen.",
+  "block2": "Papa nimmt einen Zettel und zeichnet: oben Sprechtag, darunter drei Schubladen. Verstehen: „Sie stellt sich alles genau vor.“ Mitmachen: „Sie hilft Amira.“ Tempo: „Beim Abschreiben braucht sie länger.“ Schau dir die drei an. Welche hat Luisa erwartet? Nur die dritte. Und welche haben Mama und Papa mitgebracht? Alle drei.",
+  "rehook2": "Hätte Mama gleich erzählt, hätte Luisa wohl nur die dritte gehört.",
+  "block3": "Luisa tippt auf Tempo. „Und da seid ihr enttäuscht?“ Mama schüttelt den Kopf. „Da hat Frau Kogler einen Plan.“ Ab Montag liegt der Tafeltext auf einem Zettel neben Luisas Heft. Kein Hin und Her zur Tafel mehr. Papa lacht. „Gewundert haben wir uns nur, dass du um neun noch wach bist.“",
+  "closing": "Welche Schublade, glaubt dein Kind, bringst du vom Sprechtag mit heim?",
+  "cta": "Erzähl nach dem nächsten Sprechtag nicht gleich. Frag zuerst: „Was glaubst du, hat sie gesagt?“ Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Welche Schublade, glaubt dein Kind,",
+  "bringst du vom Sprechtag mit heim?"
+ ],
+ "endcard": {
+  "title": "Probier’s nach dem Sprechtag",
+  "pill": "für Eltern",
+  "lines": [
+   "Erst fragen:",
+   "„Was glaubst du, hat sie gesagt?“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1060,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 140,
+     "y": 1030,
+     "size": 44,
+     "z": 0.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "sofa",
+     "type": "prop",
+     "kind": "sofa",
+     "x": 300,
+     "w": 440,
+     "h": 210,
+     "color": "#E9C9D9",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 960,
+     "w": 190,
+     "h": 430,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "luisa0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "bun",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F2A66B",
+     "pants": "#F2A66B",
+     "pyjama": {
+      "dots": "#FFF6D6",
+      "buttons": 3,
+      "closed": 3
+     },
+     "pose": "sit",
+     "y": 1390,
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Aber Mama erzählt",
+       "mood": "open"
+      },
+      {
+       "at": "Dass ich zu langsam",
+       "mood": "sad"
+      },
+      {
+       "at": "Papa nimmt einen",
+       "mood": "neutral"
+      },
+      {
+       "at": "mitgebracht",
+       "mood": "wow"
+      },
+      {
+       "at": "Luisa tippt auf",
+       "mood": "worried"
+      },
+      {
+       "at": "Da hat Frau Kogler",
+       "mood": "open"
+      },
+      {
+       "at": "Ab Montag",
+       "mood": "smile"
+      },
+      {
+       "at": "noch wach",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Luisa tippt auf",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Dass ich zu langsam",
+       "end:langsam bin"
+      ],
+      [
+       "Und da seid ihr",
+       "end:ihr enttäuscht"
+      ]
+     ],
+     "hop": "noch wach"
+    },
+    {
+     "id": "mama0",
+     "type": "figure",
+     "role": "mama",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#9CC9E8",
+     "pants": "#4F5560",
+     "x": 960,
+     "look": "left",
+     "mood": "smile",
+     "in": "vom Sprechtag",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "vom Sprechtag+0.3",
+       "x": 690,
+       "dur": 1.0
+      }
+     ],
+     "moods": [
+      {
+       "at": "Was glaubst du",
+       "mood": "neutral"
+      },
+      {
+       "at": "Gleicher Sprechtag",
+       "mood": "smile"
+      },
+      {
+       "at": "Mama schüttelt",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Was glaubst du",
+       "end:Kogler gesagt"
+      ],
+      [
+       "Da hat Frau Kogler",
+       "end:einen Plan"
+      ]
+     ]
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "red",
+     "glasses": true,
+     "skin": "light",
+     "shirt": "#D9A441",
+     "pants": "#3F4E6E",
+     "x": 960,
+     "look": "left",
+     "mood": "smile",
+     "in": "vom Sprechtag+0.5",
+     "enter": "fade",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "vom Sprechtag+0.8",
+       "x": 910,
+       "dur": 0.8
+      }
+     ],
+     "moods": [
+      {
+       "at": "Papa nimmt einen",
+       "mood": "happy"
+      },
+      {
+       "at": "Papa lacht",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Papa nimmt einen",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Sie stellt sich",
+       "end:braucht sie länger"
+      ],
+      [
+       "Gewundert haben",
+       "end:noch wach bist"
+      ]
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "luisa0",
+     "text": "Meine Eltern sind *enttäuscht*.",
+     "x": 430,
+     "y": 1000,
+     "maxW": 300,
+     "size": 34,
+     "in": "always",
+     "out": "Luisa ist zehn"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "beat": true,
+     "bpm": 130,
+     "x": 305,
+     "y": 1272,
+     "size": 38,
+     "in": "always",
+     "out": "Was glaubst du"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Luisa, zehn: *wartet im Pyjama*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Luisa ist zehn",
+     "out": "vom Sprechtag"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Mama und Papa: *vom Sprechtag*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "vom Sprechtag",
+     "out": "Aber Mama erzählt"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Mama erzählt *nichts*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Aber Mama erzählt",
+     "out": "Sie fragt etwas"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Sie *fragt*.",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Sie fragt etwas",
+     "out": "Was glaubst du"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 690,
+     "y": 930,
+     "size": 64,
+     "in": "Sie fragt etwas",
+     "out": "Was glaubst du"
+    }
+   ]
+  },
+  {
+   "at": "Was glaubst du",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "bl_m",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Was glaubst du, hat Frau Kogler *gesagt*?",
+     "x": 480,
+     "y": 960,
+     "maxW": 320,
+     "size": 28,
+     "in": "Was glaubst du-0.2",
+     "out": "Dass ich zu langsam"
+    },
+    {
+     "id": "bl_l",
+     "type": "bubble",
+     "from": "luisa0",
+     "text": "Dass ich zu *langsam* bin.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 280,
+     "size": 30,
+     "in": "Dass ich zu langsam-0.2",
+     "out": "Gleicher Sprechtag"
+    },
+    {
+     "id": "n_s",
+     "type": "node",
+     "x": 540,
+     "y": 560,
+     "w": 300,
+     "h": 88,
+     "label": "Sprechtag",
+     "size": 34,
+     "color": "idea",
+     "in": "Genau da sitzt",
+     "out": "Papa nimmt einen",
+     "states": [
+      {
+       "at": "Gleicher Sprechtag",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "n_l",
+     "type": "node",
+     "x": 540,
+     "y": 720,
+     "w": 300,
+     "h": 92,
+     "label": "zu langsam",
+     "size": 32,
+     "color": "kids",
+     "in": "nur eine Schublade",
+     "out": "Papa nimmt einen",
+     "states": [
+      {
+       "at": "nur eine Schublade",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Gleicher Sprechtag",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "l_sl",
+     "type": "link",
+     "from": "n_s",
+     "to": "n_l",
+     "style": "gold",
+     "in": "nur eine Schublade",
+     "out": "Papa nimmt einen"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Luisas Version: *eine Schublade*",
+     "x": 540,
+     "y": 850,
+     "color": "rose",
+     "in": "nur eine Schublade",
+     "out": "Gleicher Sprechtag"
+    }
+   ]
+  },
+  {
+   "at": "Gleicher Sprechtag",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Gleicher Sprechtag. *Andere Schubladen.*",
+     "x": 540,
+     "y": 850,
+     "color": "plum",
+     "in": "Gleicher Sprechtag",
+     "out": "Papa nimmt einen"
+    }
+   ]
+  },
+  {
+   "at": "Papa nimmt einen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "i_pen",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 800,
+     "y": 1230,
+     "size": 64,
+     "in": "Papa nimmt einen",
+     "out": "Schau dir die drei"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Papa nimmt einen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Sprechtag",
+        "color": "idea",
+        "size": 36,
+        "in": "oben Sprechtag"
+       }
+      ],
+      [
+       {
+        "id": "verst",
+        "label": "Verstehen",
+        "color": "fresh",
+        "size": 32,
+        "in": "Verstehen",
+        "states": [
+         {
+          "at": "mitgebracht",
+          "state": "glow"
+         },
+         {
+          "at": "nur die dritte gehört",
+          "state": "dim"
+         },
+         {
+          "at": "Ab Montag",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "mitm",
+        "label": "Mitmachen",
+        "color": "fresh",
+        "size": 32,
+        "in": "Mitmachen",
+        "states": [
+         {
+          "at": "mitgebracht",
+          "state": "glow"
+         },
+         {
+          "at": "nur die dritte gehört",
+          "state": "dim"
+         },
+         {
+          "at": "Ab Montag",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "tempo",
+        "label": "Tempo",
+        "color": "kids",
+        "size": 32,
+        "in": "Tempo",
+        "states": [
+         {
+          "at": "Welche hat Luisa",
+          "state": "question"
+         },
+         {
+          "at": "Nur die dritte",
+          "state": "glow+red"
+         },
+         {
+          "at": "mitgebracht",
+          "state": "glow"
+         },
+         {
+          "at": "Luisa tippt auf",
+          "state": "question+red"
+         },
+         {
+          "at": "Ab Montag",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "verst",
+       "style": "gold",
+       "in": "Verstehen"
+      },
+      {
+       "from": "top",
+       "to": "mitm",
+       "style": "gold",
+       "in": "Mitmachen"
+      },
+      {
+       "from": "top",
+       "to": "tempo",
+       "style": "gold",
+       "in": "Tempo"
+      }
+     ]
+    },
+    {
+     "id": "e_v",
+     "type": "node",
+     "x": 244,
+     "y": 790,
+     "w": 270,
+     "h": 92,
+     "label": "stellt sich",
+     "sub": "alles genau vor",
+     "size": 30,
+     "color": "paper",
+     "in": "alles genau vor",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "alles genau vor",
+       "state": "check"
+      },
+      {
+       "at": "nur die dritte gehört",
+       "state": "dim+check"
+      },
+      {
+       "at": "Luisa tippt auf",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "e_m",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 270,
+     "h": 92,
+     "label": "hilft Amira",
+     "size": 30,
+     "color": "paper",
+     "in": "Sie hilft Amira",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Sie hilft Amira",
+       "state": "check"
+      },
+      {
+       "at": "nur die dritte gehört",
+       "state": "dim+check"
+      },
+      {
+       "at": "Luisa tippt auf",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "e_t",
+     "type": "node",
+     "x": 836,
+     "y": 790,
+     "w": 270,
+     "h": 92,
+     "label": "Abschreiben",
+     "sub": "braucht länger",
+     "size": 30,
+     "color": "kids",
+     "in": "Beim Abschreiben",
+     "out": "Ab Montag",
+     "states": [
+      {
+       "at": "Beim Abschreiben",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "l_v",
+     "type": "link",
+     "from": "verst",
+     "to": "e_v",
+     "style": "gold",
+     "in": "alles genau vor",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_m",
+     "type": "link",
+     "from": "mitm",
+     "to": "e_m",
+     "style": "gold",
+     "in": "Sie hilft Amira",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_t",
+     "type": "link",
+     "from": "tempo",
+     "to": "e_t",
+     "style": "gold",
+     "in": "Beim Abschreiben",
+     "out": "Ab Montag"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Welche hat Luisa *erwartet*?",
+     "x": 540,
+     "y": 915,
+     "color": "rose",
+     "in": "Welche hat Luisa",
+     "out": "Nur die dritte"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Luisa erwartet: *nur Tempo*",
+     "x": 540,
+     "y": 915,
+     "color": "plum",
+     "in": "Nur die dritte",
+     "out": "Und welche haben"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Mama und Papa: *alle drei*",
+     "x": 540,
+     "y": 915,
+     "color": "rose",
+     "in": "Und welche haben",
+     "out": "Hätte Mama gleich"
+    }
+   ]
+  },
+  {
+   "at": "Hätte Mama gleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "zuerst erzählt? *nur die dritte*",
+     "x": 540,
+     "y": 915,
+     "color": "plum",
+     "in": "Hätte Mama gleich",
+     "out": "Luisa tippt auf"
+    }
+   ]
+  },
+  {
+   "at": "Luisa tippt auf",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "bl_l2",
+     "type": "bubble",
+     "from": "luisa0",
+     "text": "Und da seid ihr *enttäuscht*?",
+     "x": 430,
+     "y": 1030,
+     "maxW": 290,
+     "size": 30,
+     "in": "Und da seid ihr-0.2",
+     "out": "Mama schüttelt"
+    },
+    {
+     "id": "bl_m2",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Da hat Frau Kogler *einen Plan*.",
+     "x": 480,
+     "y": 990,
+     "maxW": 300,
+     "size": 30,
+     "in": "Da hat Frau Kogler-0.2",
+     "out": "Ab Montag"
+    },
+    {
+     "id": "e_plan",
+     "type": "node",
+     "x": 836,
+     "y": 790,
+     "w": 270,
+     "h": 92,
+     "label": "Tafeltext am Zettel",
+     "sub": "kein Hin und Her",
+     "size": 26,
+     "color": "fresh",
+     "in": "Ab Montag",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Ab Montag",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_p",
+     "type": "link",
+     "from": "tempo",
+     "to": "e_plan",
+     "style": "gold",
+     "in": "Ab Montag",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "ab Montag: *Tafeltext am Zettel*",
+     "x": 540,
+     "y": 915,
+     "color": "plum",
+     "in": "Ab Montag",
+     "out": "Papa lacht"
+    },
+    {
+     "id": "bl_p",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Gewundert haben wir uns nur, dass du um neun *noch wach* bist.",
+     "x": 700,
+     "y": 930,
+     "maxW": 360,
+     "size": 26,
+     "in": "Gewundert haben-0.2",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "vom Sprechtag",
+   "x": 960,
+   "y": 1092
+  },
+  {
+   "at": "Sie fragt etwas",
+   "x": 690,
+   "y": 930
+  },
+  {
+   "at": "nur eine Schublade",
+   "x": 540,
+   "y": 720
+  },
+  {
+   "at": "Gleicher Sprechtag",
+   "x": 540,
+   "y": 850
+  },
+  {
+   "at": "Papa nimmt einen",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "mitgebracht",
+   "x": 540,
+   "y": 653
+  },
+  {
+   "at": "Ab Montag",
+   "x": 836,
+   "y": 790
+  },
+  {
+   "at": "noch wach",
+   "x": 300,
+   "y": 1190
+  }
+ ]
+}
