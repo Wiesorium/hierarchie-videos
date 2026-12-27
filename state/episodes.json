@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/GGczs2AgXFgw5Mh8OpBH",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 27.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-27-morgen-sie-denkt-ich-streng-mich-nicht-an",
+   "slug": "sie-denkt-ich-streng-mich-nicht-an",
+   "titel": "Sie denkt, ich streng mich nicht an.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie denkt, ich streng mich nicht an.",
+   "thema": "Sachaufgabe (drei Felder, je zwölf Apfelbäume); Luisa schaut fünf Minuten aus dem Fenster, das Blatt ist leer, Frau Kogler kommt. Anstrengen hat zwei Schubladen: was man sieht und was man nicht sieht; Luisa pflanzt die Bäume in Gedanken. Schritt: Luisa sagt es, Frau Kogler: „Dann zeichne, was du dir vorstellst.“ – drei Kästchen, die Arbeit steht auf dem Blatt.",
+   "cta": "kommentieren",
+   "cta_text": "Frag es heute und schreib mir seine Antwort in die Kommentare.",
+   "hooks": {
+    "a": "„Ich streng mich nicht an.“"
+   },
+   "rehooks": "Nr. 12, Nr. 24 angepasst",
+   "engagement": "E03, E02, E08, E06, E10",
+   "stimme": {
+    "flow_id": "GGczs2AgXFgw5Mh8OpBH",
+    "hook_a": {
+     "session_id": "W0dTpkczapqu2e3vwnet",
+     "generation_id": "vc3ewum7S0FQU7PJFQ6M"
+    },
+    "main": {
+     "session_id": "k43fWxiWKkKoWKoQYTkP",
+     "generation_id": "WnJ28AmYbPZZ90n5T4ZA"
+    }
+   },
+   "dauer": {
+    "a": 86.07
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-23 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/aNdK7ZxETl.mp4",
+    "antwort": [
+     {
+      "postId": "cmy5c3yoi0mvgn0065t0092et",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy5c3you0mvhn006nkehhwp9",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy5c3yp50mvin006ggwuumca",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy5c3yqo0mvjn0061vb0le6u",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-27",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 8",
+   "reihe": "Angst, zu langsam zu arbeiten",
+   "angst": "Angst, zu langsam zu arbeiten",
+   "zeile": 8,
+   "kind": "Luisa, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/GGczs2AgXFgw5Mh8OpBH",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 27.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-27-morgen-die-anderen-sitzen-schon-da",
    "slug": "die-anderen-sitzen-schon-da",
    "titel": "Die anderen sitzen schon da und warten auf mich.",

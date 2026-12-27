@@ -2179,10 +2179,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie denkt, ich streng mich nicht an.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-27-morgen-sie-denkt-ich-streng-mich-nicht-an",
+     "titel": "Sie denkt, ich streng mich nicht an.",
+     "online": "2027-02-23 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-27"
     },
     {
      "winkel": "Reaktion Mitschüler",

@@ -1,0 +1,838 @@
+{
+ "slug": "sie-denkt-ich-streng-mich-nicht-an",
+ "title": "Sie denkt, ich streng mich nicht an.",
+ "cta": "kommentieren",
+ "hero": "luisa0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich streng mich nicht an.“",
+   "card": [
+    "Leeres Blatt.",
+    "*Frau Kogler kommt.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Sie denkt das, sagt Luisa. Luisa ist zehn, schaut seit fünf Minuten aus dem Fenster, und auf ihrem Blatt steht noch keine Zahl. Dabei arbeitet sie gerade am meisten.",
+  "block1": "Anstrengen hat zwei Schubladen: was man sieht, und was man nicht sieht. Frau Kogler sieht nur die erste: Fenster, leeres Blatt. Also träumt Luisa.",
+  "rehook1": "Klingt logisch, oder? Ist es aber nicht.",
+  "block2": "Schau dir Luisas zwei Schubladen an. Was man sieht: Blick aus dem Fenster, leeres Blatt. Was man nicht sieht: drei Felder mit je zwölf Apfelbäumen. So steht es in der Aufgabe. Luisa pflanzt sie gerade in Gedanken auf die Wiese vor dem Fenster. Reihe für Reihe. Vergleich die beiden Schubladen. Wo steckt die Arbeit? Luisa zeigt auf die zweite. „Auf dem Blatt seh ich nur Wörter. Am Fenster seh ich die Bäume.“",
+  "rehook2": "Was jetzt hilft, dauert zwei Minuten und braucht nur einen Bleistift.",
+  "block3": "Frau Kogler bleibt stehen. Luisa sagt: „Ich stell's mir gerade vor.“ Frau Kogler nickt. „Dann zeichne, was du dir vorstellst.“ Drei Kästchen, zwölf Punkte in jedem. Jetzt steht Luisas Arbeit auf dem Blatt. Dreimal zwölf: sechsunddreißig. Frau Kogler lächelt. „Du hast ja die ganze Zeit gearbeitet.“",
+  "closing": "Was sieht dein Kind, wenn es aus dem Fenster schaut?",
+  "cta": "Frag es heute und schreib mir seine Antwort in die Kommentare."
+ },
+ "question": [
+  "Was sieht dein Kind, wenn es",
+  "aus dem Fenster schaut?"
+ ],
+ "endcard": {
+  "title": "Was sieht dein Kind?",
+  "pill": "Schreib's in die Kommentare",
+  "lines": [
+   "Frag es heute.",
+   "Schreib mir seine Antwort."
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 950,
+     "w": 170,
+     "h": 170,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 660,
+     "y": 700,
+     "w": 520,
+     "h": 250,
+     "text": [
+      "Sachaufgabe",
+      "3 Felder, je 12 Bäume"
+     ],
+     "size": 44,
+     "in": "always",
+     "out": "Anstrengen hat"
+    },
+    {
+     "id": "bank",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 340,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "luisa0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "bun",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F2A66B",
+     "pants": "#3F4E6E",
+     "x": 300,
+     "look": "left",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Luisa ist zehn",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dabei arbeitet sie",
+       "mood": "open"
+      },
+      {
+       "at": "Also träumt Luisa",
+       "mood": "sad"
+      },
+      {
+       "at": "Luisa pflanzt sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Luisa zeigt auf",
+       "mood": "open"
+      },
+      {
+       "at": "Frau Kogler bleibt",
+       "mood": "worried"
+      },
+      {
+       "at": "Dann zeichne",
+       "mood": "wow"
+      },
+      {
+       "at": "Jetzt steht Luisas",
+       "mood": "happy"
+      },
+      {
+       "at": "die ganze Zeit gearbeitet",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Luisa pflanzt sie",
+       "kind": "think",
+       "dur": 2.4
+      },
+      {
+       "at": "Luisa zeigt auf",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Auf dem Blatt seh",
+       "end:seh ich die Bäume"
+      ],
+      [
+       "Ich stell's mir",
+       "end:gerade vor"
+      ]
+     ],
+     "hop": "die ganze Zeit gearbeitet"
+    },
+    {
+     "id": "blatt0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 440,
+     "y": 1328,
+     "w": 160,
+     "h": 80,
+     "text": [
+      "Sachaufgabe",
+      ""
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "keep": true,
+     "out": "Jetzt steht Luisas"
+    },
+    {
+     "id": "kogler0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "blond",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#B5476B",
+     "pants": "#4F5560",
+     "x": 990,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "Schau dir Luisas",
+     "moves": [
+      {
+       "at": "Dabei arbeitet sie",
+       "x": 760,
+       "dur": 1.6
+      }
+     ],
+     "moods": [
+      {
+       "at": "Also träumt Luisa",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 360,
+     "y": 960,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Dabei arbeitet sie"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Sie denkt: *„strengt sich nicht an“*",
+     "x": 560,
+     "y": 520,
+     "color": "rose",
+     "in": "Sie denkt das",
+     "out": "Luisa ist zehn"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Luisa, zehn: *fünf Minuten Fenster*",
+     "x": 560,
+     "y": 520,
+     "color": "plum",
+     "in": "Luisa ist zehn",
+     "out": "und auf ihrem Blatt"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "auf dem Blatt: *noch keine Zahl*",
+     "x": 560,
+     "y": 520,
+     "color": "rose",
+     "in": "und auf ihrem Blatt",
+     "out": "Dabei arbeitet sie"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Dabei arbeitet sie *am meisten*.",
+     "x": 560,
+     "y": 520,
+     "color": "plum",
+     "in": "Dabei arbeitet sie",
+     "out": "Anstrengen hat"
+    }
+   ]
+  },
+  {
+   "at": "Anstrengen hat",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_s",
+     "type": "node",
+     "x": 330,
+     "y": 640,
+     "w": 300,
+     "h": 96,
+     "label": "sieht man",
+     "size": 36,
+     "color": "paper",
+     "in": "was man sieht",
+     "out": "Schau dir Luisas",
+     "states": [
+      {
+       "at": "sieht nur die erste",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "n_n",
+     "type": "node",
+     "x": 750,
+     "y": 640,
+     "w": 300,
+     "h": 96,
+     "label": "sieht man nicht",
+     "size": 36,
+     "color": "fresh",
+     "in": "was man nicht sieht",
+     "out": "Schau dir Luisas",
+     "states": [
+      {
+       "at": "sieht nur die erste",
+       "state": "dim"
+      },
+      {
+       "at": "Ist es aber nicht",
+       "state": "question"
+      }
+     ]
+    },
+    {
+     "id": "l_blick",
+     "type": "link",
+     "from": {
+      "x": 720,
+      "y": 1000
+     },
+     "to": "n_s",
+     "style": "dashed",
+     "in": "sieht nur die erste",
+     "out": "Klingt logisch"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Fenster, leeres Blatt: *träumt?*",
+     "x": 560,
+     "y": 790,
+     "color": "rose",
+     "in": "Fenster leeres Blatt",
+     "out": "Klingt logisch"
+    }
+   ]
+  },
+  {
+   "at": "Klingt logisch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Klingt logisch. *Ist es aber nicht.*",
+     "x": 560,
+     "y": 790,
+     "color": "plum",
+     "in": "Klingt logisch"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir Luisas",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 380,
+     "nodeH": 90,
+     "rowGap": 140,
+     "in": "Schau dir Luisas",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Anstrengen",
+        "color": "idea",
+        "size": 38,
+        "in": "Schau dir Luisas"
+       }
+      ],
+      [
+       {
+        "id": "sicht",
+        "label": "sieht man",
+        "color": "paper",
+        "size": 34,
+        "in": "Was man sieht",
+        "states": [
+         {
+          "at": "Jetzt steht Luisas",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "unsicht",
+        "label": "sieht man nicht",
+        "color": "fresh",
+        "size": 34,
+        "in": "Was man nicht sieht",
+        "states": [
+         {
+          "at": "Wo steckt die Arbeit",
+          "state": "question"
+         },
+         {
+          "at": "Luisa zeigt auf",
+          "state": "glow+red"
+         },
+         {
+          "at": "Dann zeichne",
+          "state": "glow"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "sicht",
+       "style": "gold",
+       "in": "Was man sieht"
+      },
+      {
+       "from": "top",
+       "to": "unsicht",
+       "style": "gold",
+       "in": "Was man nicht sieht"
+      }
+     ]
+    },
+    {
+     "id": "e_s",
+     "type": "node",
+     "x": 337,
+     "y": 780,
+     "w": 320,
+     "h": 100,
+     "label": "Fenster, leeres Blatt",
+     "sub": "schaut aus wie träumen",
+     "size": 30,
+     "color": "paper",
+     "in": "Blick aus dem Fenster",
+     "out": "Kästchen",
+     "states": [
+      {
+       "at": "Wo steckt die Arbeit",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "e_n",
+     "type": "node",
+     "x": 743,
+     "y": 780,
+     "w": 320,
+     "h": 100,
+     "label": "Felder mit Apfelbäumen",
+     "sub": "Reihe für Reihe gepflanzt",
+     "size": 28,
+     "color": "fresh",
+     "in": "Apfelbäumen",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Reihe für Reihe",
+       "state": "glow"
+      },
+      {
+       "at": "Luisa zeigt auf",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Dann zeichne",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "l_s",
+     "type": "link",
+     "from": "sicht",
+     "to": "e_s",
+     "style": "gold",
+     "in": "Blick aus dem Fenster",
+     "out": "Kästchen"
+    },
+    {
+     "id": "l_n",
+     "type": "link",
+     "from": "unsicht",
+     "to": "e_n",
+     "style": "gold",
+     "in": "Apfelbäumen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bm1",
+     "type": "prop",
+     "kind": "tree",
+     "x": 95,
+     "y": 1015,
+     "w": 40,
+     "h": 70,
+     "z": 0.3,
+     "enter": "pop",
+     "in": "Reihe für Reihe",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bm2",
+     "type": "prop",
+     "kind": "tree",
+     "x": 135,
+     "y": 1015,
+     "w": 40,
+     "h": 70,
+     "z": 0.3,
+     "enter": "pop",
+     "in": "Reihe für Reihe+0.4",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bm3",
+     "type": "prop",
+     "kind": "tree",
+     "x": 175,
+     "y": 1015,
+     "w": 40,
+     "h": 70,
+     "z": 0.3,
+     "enter": "pop",
+     "in": "Reihe für Reihe+0.8",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Vergleich die *beiden*.",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Vergleich die beiden",
+     "out": "Wo steckt die Arbeit"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Wo steckt *die Arbeit*?",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Wo steckt die Arbeit",
+     "out": "Was jetzt hilft"
+    },
+    {
+     "id": "bl1",
+     "type": "bubble",
+     "from": "luisa0",
+     "text": "Auf dem Blatt seh ich nur Wörter. Am Fenster seh ich *die Bäume*.",
+     "x": 560,
+     "y": 1060,
+     "maxW": 330,
+     "size": 28,
+     "in": "Auf dem Blatt seh",
+     "out": "Was jetzt hilft"
+    }
+   ]
+  },
+  {
+   "at": "Was jetzt hilft",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "zwei Minuten, *ein Bleistift*",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Was jetzt hilft"
+    },
+    {
+     "id": "i_pen",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 540,
+     "y": 1030,
+     "size": 80,
+     "in": "nur einen Bleistift"
+    }
+   ]
+  },
+  {
+   "at": "Frau Kogler bleibt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "kogler1",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "blond",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#B5476B",
+     "pants": "#4F5560",
+     "x": 760,
+     "look": "left",
+     "mood": "neutral",
+     "in": "Frau Kogler bleibt",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Kogler nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "Frau Kogler lächelt",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Dann zeichne",
+       "end:dir vorstellst"
+      ],
+      [
+       "Du hast ja",
+       "end:die ganze Zeit gearbeitet"
+      ]
+     ]
+    },
+    {
+     "id": "bl2",
+     "type": "bubble",
+     "from": "luisa0",
+     "text": "Ich stell's mir *gerade vor*.",
+     "x": 470,
+     "y": 1010,
+     "maxW": 260,
+     "size": 30,
+     "in": "Ich stell's mir",
+     "out": "Dann zeichne"
+    },
+    {
+     "id": "bk1",
+     "type": "bubble",
+     "from": "kogler1",
+     "text": "Dann *zeichne*, was du dir vorstellst.",
+     "x": 650,
+     "y": 1010,
+     "maxW": 280,
+     "size": 30,
+     "in": "Dann zeichne",
+     "out": "Kästchen"
+    },
+    {
+     "id": "k1",
+     "type": "node",
+     "x": 400,
+     "y": 1000,
+     "w": 96,
+     "h": 70,
+     "label": "12",
+     "size": 32,
+     "color": "fresh",
+     "in": "Kästchen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "k2",
+     "type": "node",
+     "x": 500,
+     "y": 1000,
+     "w": 96,
+     "h": 70,
+     "label": "12",
+     "size": 32,
+     "color": "fresh",
+     "in": "Kästchen+0.3",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "k3",
+     "type": "node",
+     "x": 600,
+     "y": 1000,
+     "w": 96,
+     "h": 70,
+     "label": "12",
+     "size": 32,
+     "color": "fresh",
+     "in": "Kästchen+0.6",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "blatt1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 440,
+     "y": 1328,
+     "w": 160,
+     "h": 80,
+     "text": [
+      "Sachaufgabe",
+      "3 × 12 = 36"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "Jetzt steht Luisas",
+     "enter": "none",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "e_s2",
+     "type": "node",
+     "x": 337,
+     "y": 780,
+     "w": 320,
+     "h": 100,
+     "label": "Zeichnung am Blatt",
+     "sub": "drei Kästchen",
+     "size": 30,
+     "color": "fresh",
+     "in": "Kästchen",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Jetzt steht Luisas",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_s2",
+     "type": "link",
+     "from": "sicht",
+     "to": "e_s2",
+     "style": "gold",
+     "in": "Kästchen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_move",
+     "type": "link",
+     "from": "e_n",
+     "to": "e_s2",
+     "style": "arrow",
+     "bend": 0.2,
+     "in": "Kästchen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Die Arbeit steht *jetzt am Blatt*.",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Jetzt steht Luisas",
+     "out": "Frau Kogler lächelt"
+    },
+    {
+     "id": "bk2",
+     "type": "bubble",
+     "from": "kogler1",
+     "text": "Du hast ja die *ganze Zeit* gearbeitet.",
+     "x": 760,
+     "y": 905,
+     "maxW": 300,
+     "size": 30,
+     "in": "Du hast ja",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei arbeitet sie",
+   "x": 560,
+   "y": 520
+  },
+  {
+   "at": "Anstrengen hat",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Ist es aber nicht",
+   "x": 560,
+   "y": 650
+  },
+  {
+   "at": "Schau dir Luisas",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Reihe für Reihe",
+   "x": 135,
+   "y": 990
+  },
+  {
+   "at": "Luisa zeigt auf",
+   "x": 743,
+   "y": 653
+  },
+  {
+   "at": "Jetzt steht Luisas",
+   "x": 337,
+   "y": 780
+  },
+  {
+   "at": "die ganze Zeit gearbeitet",
+   "x": 300,
+   "y": 1200
+  }
+ ]
+}
