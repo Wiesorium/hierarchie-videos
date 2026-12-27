@@ -2199,10 +2199,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Ich werd immer hinterherhinken.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-27-abend-ich-werd-immer-hinterherhinken",
+     "titel": "Ich werd immer hinterherhinken.",
+     "online": "2027-02-27 12:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-27"
     },
     {
      "winkel": "Versagensangst vor Eltern",

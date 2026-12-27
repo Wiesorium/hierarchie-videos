@@ -1,0 +1,859 @@
+{
+ "slug": "ich-werd-immer-hinterherhinken",
+ "title": "Ich werd immer hinterherhinken.",
+ "cta": "kurs-bio",
+ "hero": "luisa0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 720,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich werd immer hinterherhinken.“",
+   "card": [
+    "Morgen Schnuppertag.",
+    "*Im Gymnasium.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Luisa ist zehn und packt die Schultasche für morgen. Daneben schreibt Raphael, sechs, seinen Namen ins Heft. Ausgerechnet er zeigt ihr gleich, wo das „immer“ nicht stimmt.",
+  "block1": "„Immer“ klebt ganz oben und deckt alles zu. Darunter liegen drei Schubladen: der Herbst, jetzt, und nächstes Jahr. Die Angst wohnt in der letzten. Und die ist noch leer.",
+  "rehook1": "Mal ehrlich: Womit füllst du eine leere Schublade? Meistens mit dem, was schon war.",
+  "block2": "Raphael hält sein Heft hoch. „Schau! Im Herbst hat mein Name die ganze Zeile gebraucht. Jetzt nur noch die halbe.“ „Du bist ja richtig schnell geworden“, sagt Luisa. Dann wird sie still. Schau dir ihre eigenen Schubladen an. Herbst: bei der Ansage zwei Sätze hinterher. Jetzt: nur noch ein Wort. Vergleich die beiden. Wohin zeigt der Pfeil? Luisa tippt auf die leere Schublade. „Da hab ich einfach den Herbst reingelegt.“",
+  "rehook2": "Hier sagen die meisten: „Das wird schon.“ Aber davon füllt sich die Schublade nicht.",
+  "block3": "Luisa nimmt einen Bleistift und schreibt in die leere Schublade: „Bei der Ansage bin ich noch nicht so schnell.“ Aus immer wird noch nicht. Und noch nicht zeigt nach vorn. Raphael liest langsam mit. „Noch. Das kann ich schon schreiben.“",
+  "closing": "Was kann dein Kind heute, was im Herbst noch nicht ging?",
+  "cta": "Wie du mit deinem Kind aus einem Immer ein Noch-nicht machst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Was kann dein Kind heute,",
+  "was im Herbst noch nicht ging?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 960,
+     "w": 150,
+     "h": 150,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 160,
+     "y": 930,
+     "size": 44,
+     "z": 0.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 420,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "raphael0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#7FC27A",
+     "pants": "#4F6A8F",
+     "scale": 0.85,
+     "x": 300,
+     "look": "right",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Raphael hält",
+       "mood": "happy"
+      },
+      {
+       "at": "Dann wird sie still",
+       "mood": "smile"
+      },
+      {
+       "at": "Raphael liest",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Raphael hält",
+       "kind": "raise",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Im Herbst hat",
+       "end:die halbe"
+      ],
+      [
+       "end:langsam mit",
+       "end:schon schreiben"
+      ]
+     ]
+    },
+    {
+     "id": "heft_r",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 390,
+     "y": 1328,
+     "w": 160,
+     "h": 80,
+     "text": [
+      "Raphael"
+     ],
+     "size": 28,
+     "z": 3.7,
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "Raphael hält",
+       "x": 390,
+       "y": 1250,
+       "dur": 0.5
+      },
+      {
+       "at": "Du bist ja",
+       "x": 390,
+       "y": 1328,
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "id": "tasche",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 910,
+     "w": 150,
+     "h": 190,
+     "color": "#C9A3D9",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "luisa0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "bun",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F2A66B",
+     "pants": "#3F4E6E",
+     "x": 720,
+     "look": "left",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Luisa ist zehn",
+       "mood": "neutral"
+      },
+      {
+       "at": "Immer klebt",
+       "mood": "worried"
+      },
+      {
+       "at": "Raphael hält",
+       "mood": "smile"
+      },
+      {
+       "at": "Du bist ja",
+       "mood": "happy"
+      },
+      {
+       "at": "Dann wird sie still",
+       "mood": "neutral"
+      },
+      {
+       "at": "Da hab ich",
+       "mood": "worried"
+      },
+      {
+       "at": "Luisa nimmt einen",
+       "mood": "open"
+      },
+      {
+       "at": "Aus immer wird",
+       "mood": "smile"
+      },
+      {
+       "at": "Das kann ich schon",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Dann wird sie still",
+       "kind": "think",
+       "dur": 1.8
+      },
+      {
+       "at": "Luisa tippt auf",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Luisa nimmt einen",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Du bist ja",
+       "end:schnell geworden"
+      ],
+      [
+       "Da hab ich",
+       "end:Herbst reingelegt"
+      ]
+     ],
+     "hop": "Das kann ich schon"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "luisa0",
+     "text": "Ich werd *immer* hinterherhinken.",
+     "x": 660,
+     "y": 990,
+     "maxW": 300,
+     "size": 34,
+     "in": "always",
+     "out": "Luisa ist zehn"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 830,
+     "y": 1080,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Immer klebt"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Luisa, zehn: *packt für morgen*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Luisa ist zehn",
+     "out": "Daneben schreibt"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Raphael, sechs: *schreibt seinen Namen*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Daneben schreibt",
+     "out": "Ausgerechnet er"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "gleich *widerspricht* er",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Ausgerechnet er",
+     "out": "Immer klebt"
+    },
+    {
+     "id": "pf_r",
+     "type": "link",
+     "from": {
+      "x": 540,
+      "y": 560
+     },
+     "to": {
+      "x": 330,
+      "y": 1190
+     },
+     "style": "dashed",
+     "in": "Ausgerechnet er",
+     "out": "Immer klebt"
+    }
+   ]
+  },
+  {
+   "at": "Immer klebt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Immer klebt",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "immer hinterher",
+        "color": "kids",
+        "size": 34,
+        "in": "Immer klebt",
+        "states": [
+         {
+          "at": "Immer klebt",
+          "state": "heavy+red"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "herbst",
+        "label": "im Herbst",
+        "color": "paper",
+        "size": 32,
+        "in": "der Herbst"
+       },
+       {
+        "id": "jetzt",
+        "label": "jetzt",
+        "color": "fresh",
+        "size": 34,
+        "in": "jetzt"
+       },
+       {
+        "id": "naechst",
+        "label": "nächstes Jahr",
+        "color": "idea",
+        "size": 32,
+        "in": "nächstes Jahr",
+        "states": [
+         {
+          "at": "Die Angst wohnt",
+          "state": "glow+red"
+         },
+         {
+          "at": "Da hab ich",
+          "state": "question+red"
+         },
+         {
+          "at": "Luisa nimmt einen",
+          "state": "glow"
+         },
+         {
+          "at": "noch nicht so schnell",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "herbst",
+       "style": "gold",
+       "in": "der Herbst"
+      },
+      {
+       "from": "top",
+       "to": "jetzt",
+       "style": "gold",
+       "in": "jetzt"
+      },
+      {
+       "from": "top",
+       "to": "naechst",
+       "style": "gold",
+       "in": "nächstes Jahr"
+      }
+     ]
+    },
+    {
+     "id": "e_leer",
+     "type": "node",
+     "x": 836,
+     "y": 790,
+     "w": 270,
+     "h": 92,
+     "label": "?",
+     "size": 44,
+     "color": "paper",
+     "in": "noch leer",
+     "out": "den Herbst reingelegt",
+     "states": [
+      {
+       "at": "noch leer",
+       "state": "empty"
+      },
+      {
+       "at": "Luisa tippt auf",
+       "state": "empty+glow"
+      }
+     ]
+    },
+    {
+     "id": "l_leer",
+     "type": "link",
+     "from": "naechst",
+     "to": "e_leer",
+     "style": "dashed",
+     "in": "noch leer",
+     "out": "den Herbst reingelegt"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Die Angst wohnt: *nächstes Jahr*",
+     "x": 540,
+     "y": 915,
+     "color": "rose",
+     "in": "Die Angst wohnt",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Womit füllst du *eine leere Schublade*?",
+     "x": 540,
+     "y": 915,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "Meistens mit"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "mit dem, *was schon war*",
+     "x": 540,
+     "y": 915,
+     "color": "plum",
+     "in": "Meistens mit",
+     "out": "Raphael hält"
+    },
+    {
+     "id": "pf_h",
+     "type": "link",
+     "from": {
+      "x": 280,
+      "y": 705
+     },
+     "to": {
+      "x": 705,
+      "y": 790
+     },
+     "style": "dashed",
+     "in": "was schon war",
+     "out": "Raphael hält"
+    }
+   ]
+  },
+  {
+   "at": "Raphael hält",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "bl_r",
+     "type": "bubble",
+     "from": "raphael0",
+     "text": "Im Herbst: *die ganze Zeile*. Jetzt nur noch die halbe!",
+     "x": 420,
+     "y": 1070,
+     "maxW": 330,
+     "size": 28,
+     "in": "Im Herbst hat-0.2",
+     "out": "Du bist ja"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Raphael im Herbst: *ganze Zeile*",
+     "x": 540,
+     "y": 915,
+     "color": "plum",
+     "in": "Im Herbst hat",
+     "out": "Jetzt nur noch die"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Raphael jetzt: *halbe Zeile*",
+     "x": 540,
+     "y": 915,
+     "color": "rose",
+     "in": "Jetzt nur noch die",
+     "out": "Dann wird sie still"
+    },
+    {
+     "id": "bl_l",
+     "type": "bubble",
+     "from": "luisa0",
+     "text": "Du bist ja *richtig schnell* geworden.",
+     "x": 650,
+     "y": 1050,
+     "maxW": 300,
+     "size": 28,
+     "in": "Du bist ja-0.2",
+     "out": "Schau dir ihre"
+    },
+    {
+     "id": "e_h",
+     "type": "node",
+     "x": 244,
+     "y": 790,
+     "w": 270,
+     "h": 92,
+     "label": "Ansage",
+     "sub": "zwei Sätze hinterher",
+     "size": 30,
+     "color": "kids",
+     "in": "bei der Ansage",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "e_j",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 270,
+     "h": 92,
+     "label": "Ansage",
+     "sub": "nur noch ein Wort",
+     "size": 30,
+     "color": "fresh",
+     "in": "nur noch ein Wort",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "nur noch ein Wort",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "l_h",
+     "type": "link",
+     "from": "herbst",
+     "to": "e_h",
+     "style": "gold",
+     "in": "bei der Ansage",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_j",
+     "type": "link",
+     "from": "jetzt",
+     "to": "e_j",
+     "style": "gold",
+     "in": "nur noch ein Wort",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "pfeil",
+     "type": "link",
+     "from": "e_h",
+     "to": "e_j",
+     "style": "red",
+     "in": "Vergleich die beiden",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Wohin zeigt *der Pfeil*?",
+     "x": 540,
+     "y": 915,
+     "color": "rose",
+     "in": "Wohin zeigt",
+     "out": "Luisa tippt auf"
+    },
+    {
+     "id": "bl_l2",
+     "type": "bubble",
+     "from": "luisa0",
+     "text": "Da hab ich einfach *den Herbst* reingelegt.",
+     "x": 650,
+     "y": 1050,
+     "maxW": 310,
+     "size": 28,
+     "in": "Da hab ich-0.2",
+     "out": "Hier sagen die meisten"
+    },
+    {
+     "id": "e_kopie",
+     "type": "node",
+     "x": 836,
+     "y": 790,
+     "w": 270,
+     "h": 92,
+     "label": "zwei Sätze hinterher",
+     "sub": "aus dem Herbst",
+     "size": 26,
+     "color": "kids",
+     "in": "den Herbst reingelegt",
+     "out": "noch nicht so schnell",
+     "states": [
+      {
+       "at": "den Herbst reingelegt",
+       "state": "heavy+red"
+      }
+     ]
+    },
+    {
+     "id": "l_k",
+     "type": "link",
+     "from": "naechst",
+     "to": "e_kopie",
+     "style": "dashed",
+     "in": "den Herbst reingelegt",
+     "out": "noch nicht so schnell"
+    }
+   ]
+  },
+  {
+   "at": "Hier sagen die meisten",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "„Das wird *schon*.“",
+     "x": 540,
+     "y": 915,
+     "color": "plum",
+     "in": "Hier sagen die meisten",
+     "out": "Aber davon füllt"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "davon füllt sich *nichts*",
+     "x": 540,
+     "y": 915,
+     "color": "rose",
+     "in": "Aber davon füllt",
+     "out": "Luisa nimmt einen"
+    }
+   ]
+  },
+  {
+   "at": "Luisa nimmt einen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "i_pen",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 620,
+     "y": 1180,
+     "size": 70,
+     "in": "Luisa nimmt einen",
+     "out": "Raphael liest"
+    },
+    {
+     "id": "e_neu",
+     "type": "node",
+     "x": 836,
+     "y": 790,
+     "w": 270,
+     "h": 92,
+     "label": "noch nicht so schnell",
+     "sub": "bei der Ansage",
+     "size": 26,
+     "color": "fresh",
+     "in": "noch nicht so schnell",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "noch nicht so schnell",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_n",
+     "type": "link",
+     "from": "naechst",
+     "to": "e_neu",
+     "style": "gold",
+     "in": "noch nicht so schnell",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "n_top2",
+     "type": "node",
+     "x": 540,
+     "y": 513,
+     "w": 300,
+     "h": 90,
+     "label": "noch nicht",
+     "size": 36,
+     "color": "idea",
+     "z": 2.5,
+     "in": "Aus immer wird",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Aus immer wird",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Aus *immer* wird *noch nicht*.",
+     "x": 540,
+     "y": 915,
+     "color": "plum",
+     "in": "Aus immer wird",
+     "out": "zeigt nach vorn"
+    },
+    {
+     "id": "pfeil2",
+     "type": "link",
+     "from": "e_j",
+     "to": "e_neu",
+     "style": "gold",
+     "in": "zeigt nach vorn",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "*noch nicht* zeigt nach vorn",
+     "x": 540,
+     "y": 915,
+     "color": "rose",
+     "in": "zeigt nach vorn",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bl_r2",
+     "type": "bubble",
+     "from": "raphael0",
+     "text": "Noch. Das kann ich *schon* schreiben.",
+     "x": 420,
+     "y": 1070,
+     "maxW": 300,
+     "size": 28,
+     "in": "end:langsam mit",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Ausgerechnet er",
+   "x": 300,
+   "y": 1260
+  },
+  {
+   "at": "Immer klebt",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "nächstes Jahr",
+   "x": 836,
+   "y": 653
+  },
+  {
+   "at": "was schon war",
+   "x": 836,
+   "y": 790
+  },
+  {
+   "at": "Im Herbst hat",
+   "x": 390,
+   "y": 1250
+  },
+  {
+   "at": "Wohin zeigt",
+   "x": 392,
+   "y": 790
+  },
+  {
+   "at": "den Herbst reingelegt",
+   "x": 836,
+   "y": 790
+  },
+  {
+   "at": "Aus immer wird",
+   "x": 540,
+   "y": 513
+  }
+ ]
+}

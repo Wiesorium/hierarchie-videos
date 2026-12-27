@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/k93zS7fE0yiAaebHaqDX",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 27.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-27-abend-ich-werd-immer-hinterherhinken",
+   "slug": "ich-werd-immer-hinterherhinken",
+   "titel": "Ich werd immer hinterherhinken.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ich werd immer hinterherhinken.",
+   "thema": "Abend vor dem Schnuppertag im Gymnasium; „immer“ klebt über den Schubladen Herbst, jetzt, nächstes Jahr – die Angst wohnt in der leeren. Bruder Raphael (6) zeigt stolz, dass sein Name statt einer ganzen nur noch eine halbe Zeile braucht; Luisa vergleicht: Ansage im Herbst zwei Sätze hinterher, jetzt ein Wort. Schritt: in die leere Schublade „Bei der Ansage bin ich noch nicht so schnell.“ – aus immer wird noch nicht.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind aus einem Immer ein Noch-nicht machst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Ich werd immer hinterherhinken.“"
+   },
+   "rehooks": "Nr. 25 angepasst, Nr. 9 angepasst",
+   "engagement": "E03, E05, E06, E07, E08",
+   "stimme": {
+    "flow_id": "k93zS7fE0yiAaebHaqDX",
+    "hook_a": {
+     "session_id": "gNwIy6oN3a9zN6V0hPKd",
+     "generation_id": "l3eorq5BxMKQcG4MuBuO"
+    },
+    "main": {
+     "session_id": "vUlaQm5ujtkDeYtNqUCR",
+     "generation_id": "naZCwhuh1zIIECftLOOn"
+    }
+   },
+   "dauer": {
+    "a": 91.87
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-27 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/UgVJetnQ8W.mp4",
+    "antwort": [
+     {
+      "postId": "cmy681xk0165tn0062kq83x9i",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy681xkc165un006uoposlhy",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy681xkn165vn006ieaxu7mr",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy681xm7165wn006lktnlqbt",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-27",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 8",
+   "reihe": "Angst, zu langsam zu arbeiten",
+   "angst": "Angst, zu langsam zu arbeiten",
+   "zeile": 8,
+   "kind": "Luisa, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/k93zS7fE0yiAaebHaqDX",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 27.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-27-abend-wie-lang-brauchst-du-denn-noch",
    "slug": "wie-lang-brauchst-du-denn-noch",
    "titel": "Wie lang brauchst du denn noch?",
