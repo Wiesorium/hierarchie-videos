@@ -2,6 +2,77 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-27",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 8",
+   "reihe": "Angst, zu langsam zu arbeiten",
+   "angst": "Angst, zu langsam zu arbeiten",
+   "zeile": 8,
+   "kind": "Luisa, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/GGczs2AgXFgw5Mh8OpBH",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 27.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-27-morgen-ich-bin-so-langsam",
+   "slug": "ich-bin-so-langsam",
+   "titel": "Ich bin so langsam.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich bin so langsam.",
+   "thema": "Hausübung am Schreibtisch; Luisa rechnet im Kopf schneller als Papa und ist nach einer Stunde erst bei Rechnung vier, der Radiergummi ist halb so groß wie letzte Woche. Eine Rechnung hat drei Schubladen (Ausrechnen, Hinschreiben, Kontrollieren); die Zeit verschwindet nur beim Hinschreiben – jede Sieben soll perfekt sein. Schritt: Zettel „Lesbar reicht.“, radiert wird nur, was falsch ist; Elternfrage „Welcher Teil dauert so lang?“",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn du diesen Satz von zu Hause kennst. Mit Luisa öffnen wir noch mehr solche Schubladen.",
+   "hooks": {
+    "a": "„Ich bin so langsam.“"
+   },
+   "rehooks": "Nr. 2 angepasst, Nr. 5 angepasst",
+   "engagement": "E03, E02, E01, E05, E04",
+   "stimme": {
+    "flow_id": "GGczs2AgXFgw5Mh8OpBH",
+    "hook_a": {
+     "session_id": "tRFlMds5O9HquP1POm3Q",
+     "generation_id": "9OHL9Kqcp0IQTzpJGG1C"
+    },
+    "main": {
+     "session_id": "8tEUihXmiWDk4pVzi4Ue",
+     "generation_id": "EFWhwCxGA2cDI5V6OVh9"
+    }
+   },
+   "dauer": {
+    "a": 87.73
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-17 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/3RuVfKsIjZ.mp4",
+    "antwort": [
+     {
+      "postId": "cmy5c2x8908c0mo07ofstjv5v",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy5c2x9c08c1mo07uj27g7iu",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy5c2x9w08c2mo073e354luj",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy5c2xbt08c3mo079ia2niqh",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-26",
    "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 190",

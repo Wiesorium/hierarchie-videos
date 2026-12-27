@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-26 19:45",
+  "eingelesen": "2026-12-27 04:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -2143,16 +2143,18 @@
   },
   {
    "angst": "Angst, zu langsam zu arbeiten",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Luisa, zehn, 4. Klasse Volksschule; Mama Christina (kurze dunkle Haare, himmelblauer Pulli), Papa Harald (kurze rote Haare, Brille, ockerfarbener Pulli), kleiner Bruder Raphael (6, blonde Stachelhaare, grasgrünes Shirt); Klassenlehrerin Frau Kogler (blonder Dutt, Brille, beerenfarbene Strickjacke); Banknachbarin Amira (schwarzer Pferdeschwanz, gelbes Shirt); Max aus der Klasse (blonde Stachelhaare, rotes Shirt; meist als Erster fertig); Luisa: brauner Dutt, apricotfarbenes Shirt, dunkelblaue Hose; rechnet im Kopf schnell, schreibt sehr ordentlich, denkt in Bildern; Orte: Luisas Schreibtisch im Kinderzimmer (Fenster, Wanduhr), Klasse 4a mit Tafel und Lehrertisch, Lesekreis auf dem Teppich",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich bin so langsam.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-27-morgen-ich-bin-so-langsam",
+     "titel": "Ich bin so langsam.",
+     "online": "2027-02-17 16:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-27"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

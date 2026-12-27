@@ -1,0 +1,838 @@
+{
+ "slug": "ich-bin-so-langsam",
+ "title": "Ich bin so langsam.",
+ "cta": "folgen",
+ "hero": "luisa0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Ich bin so langsam.“",
+   "card": [
+    "Eine Stunde.",
+    "*Erst vier Rechnungen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Luisa ist zehn, und im Kopf rechnet sie schneller als ihr Papa. Trotzdem ist sie nach einer Stunde erst bei Rechnung vier. Neben dem Heft liegt ein Radiergummi, halb so groß wie letzte Woche.",
+  "block1": "Langsam klingt nach der ganzen Luisa. Aber jede Rechnung hat mehrere Teile, und die Stunde verschwindet nur in einem davon.",
+  "rehook1": "Merk dir den Radiergummi. Der wird gleich wichtig.",
+  "block2": "Schau dir die drei Schubladen einer Rechnung an: Ausrechnen, Hinschreiben, Kontrollieren. Ausrechnen: im Kopf, ein paar Sekunden. Kontrollieren: ein Blick, passt. Und welche Schublade frisst die Stunde? Luisa tippt auf die mittlere. „Meine Sieben schaut schief aus.“ Radieren. Neu schreiben. Radieren. Bei jeder Ziffer.",
+  "rehook2": "Weißt du noch, der halbe Radiergummi? Jetzt weißt du, wo die Stunde geblieben ist.",
+  "block3": "Luisa ist nicht langsam im Denken. Sie ist streng beim Schreiben. Darum hilft hier nicht „Mach schneller“, sondern die Frage: „Welcher Teil dauert so lang?“ Luisa klebt sich einen Zettel ans Heft: „Lesbar reicht.“ Radiert wird nur, was falsch ist. Rechnung fünf bis zehn: zwanzig Minuten. Eine Sieben ist ein bisschen schief. Luisa schaut sie an. Und lässt sie stehen.",
+  "closing": "In welcher Schublade verschwindet bei deinem Kind die Zeit?",
+  "cta": "Folg mir, wenn du diesen Satz von zu Hause kennst. Mit Luisa öffnen wir noch mehr solche Schubladen."
+ },
+ "question": [
+  "In welcher Schublade verschwindet",
+  "bei deinem Kind die Zeit?"
+ ],
+ "endcard": {
+  "title": "Kennst du den Satz?",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Mit Luisa öffnen wir",
+   "noch mehr Schubladen"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 1000,
+     "w": 150,
+     "h": 150,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "uhr",
+     "type": "prop",
+     "kind": "clock",
+     "x": 930,
+     "y": 1040,
+     "w": 120,
+     "keep": true,
+     "out": "Schau dir die drei"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 360,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "luisa0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "bun",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F2A66B",
+     "pants": "#3F4E6E",
+     "x": 300,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "im Kopf rechnet",
+       "mood": "neutral"
+      },
+      {
+       "at": "Trotzdem ist sie",
+       "mood": "worried"
+      },
+      {
+       "at": "Schau dir die drei",
+       "mood": "neutral"
+      },
+      {
+       "at": "tippt auf die mittlere",
+       "mood": "worried"
+      },
+      {
+       "at": "Luisa ist nicht langsam",
+       "mood": "open"
+      },
+      {
+       "at": "Lesbar reicht",
+       "mood": "smile"
+      },
+      {
+       "at": "Minuten",
+       "mood": "happy"
+      },
+      {
+       "at": "ein bisschen schief",
+       "mood": "neutral"
+      },
+      {
+       "at": "lässt sie stehen",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "tippt auf die mittlere",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "klebt sich einen",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "schaut schief aus-0.9",
+       "end:schaut schief aus"
+      ]
+     ],
+     "hop": "lässt sie stehen"
+    },
+    {
+     "id": "heft0",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 455,
+     "y": 1328,
+     "w": 170,
+     "h": 80,
+     "text": [
+      "Rechnen",
+      "4 von 10"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "keep": true,
+     "out": "Minuten"
+    },
+    {
+     "id": "radi",
+     "type": "prop",
+     "kind": "block",
+     "x": 185,
+     "y": 1368,
+     "w": 62,
+     "h": 30,
+     "color": "#F2A0B6",
+     "z": 3.7,
+     "in": "always",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "luisa0",
+     "text": "Ich bin so *langsam*.",
+     "x": 430,
+     "y": 975,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Trotzdem ist sie"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1070,
+     "size": 74,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Langsam klingt"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Luisa, zehn: *rechnet schnell im Kopf*",
+     "x": 560,
+     "y": 520,
+     "color": "plum",
+     "in": "Luisa ist zehn",
+     "out": "Trotzdem ist sie"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "nach einer Stunde: *Rechnung vier*",
+     "x": 560,
+     "y": 520,
+     "color": "rose",
+     "in": "Trotzdem ist sie",
+     "out": "Neben dem Heft"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Radiergummi: *halb so groß*",
+     "x": 560,
+     "y": 520,
+     "color": "plum",
+     "in": "Neben dem Heft",
+     "out": "Langsam klingt"
+    },
+    {
+     "id": "pf_radi",
+     "type": "link",
+     "from": {
+      "x": 470,
+      "y": 560
+     },
+     "to": {
+      "x": 190,
+      "y": 1335
+     },
+     "style": "dashed",
+     "in": "ein Radiergummi",
+     "out": "Langsam klingt"
+    }
+   ]
+  },
+  {
+   "at": "Langsam klingt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st_l",
+     "type": "stamp",
+     "text": "langsam",
+     "x": 540,
+     "y": 560,
+     "rot": -0.08,
+     "size": 90,
+     "in": "Langsam klingt"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "die *ganze* Luisa?",
+     "x": 540,
+     "y": 690,
+     "color": "plum",
+     "in": "der ganzen Luisa",
+     "out": "jede Rechnung"
+    },
+    {
+     "id": "n_r",
+     "type": "node",
+     "x": 540,
+     "y": 700,
+     "w": 360,
+     "h": 96,
+     "label": "eine Rechnung",
+     "size": 38,
+     "color": "idea",
+     "in": "jede Rechnung"
+    },
+    {
+     "id": "n_q1",
+     "type": "node",
+     "x": 250,
+     "y": 900,
+     "w": 220,
+     "h": 86,
+     "label": "?",
+     "size": 44,
+     "color": "paper",
+     "in": "mehrere Teile",
+     "states": [
+      {
+       "at": "mehrere Teile",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "n_q2",
+     "type": "node",
+     "x": 540,
+     "y": 900,
+     "w": 220,
+     "h": 86,
+     "label": "?",
+     "size": 44,
+     "color": "paper",
+     "in": "mehrere Teile+0.2",
+     "states": [
+      {
+       "at": "mehrere Teile",
+       "state": "empty"
+      },
+      {
+       "at": "nur in einem",
+       "state": "empty+glow"
+      }
+     ]
+    },
+    {
+     "id": "n_q3",
+     "type": "node",
+     "x": 830,
+     "y": 900,
+     "w": 220,
+     "h": 86,
+     "label": "?",
+     "size": 44,
+     "color": "paper",
+     "in": "mehrere Teile+0.4",
+     "states": [
+      {
+       "at": "mehrere Teile",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "l_q1",
+     "type": "link",
+     "from": "n_r",
+     "to": "n_q1",
+     "style": "gold",
+     "in": "mehrere Teile"
+    },
+    {
+     "id": "l_q2",
+     "type": "link",
+     "from": "n_r",
+     "to": "n_q2",
+     "style": "gold",
+     "in": "mehrere Teile+0.2"
+    },
+    {
+     "id": "l_q3",
+     "type": "link",
+     "from": "n_r",
+     "to": "n_q3",
+     "style": "gold",
+     "in": "mehrere Teile+0.4"
+    }
+   ]
+  },
+  {
+   "at": "Merk dir den",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Merk dir: *den Radiergummi*",
+     "x": 540,
+     "y": 700,
+     "color": "rose",
+     "in": "Merk dir den"
+    },
+    {
+     "id": "i_mag",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 175,
+     "y": 1300,
+     "size": 84,
+     "in": "Merk dir den+0.3",
+     "z": 3.9
+    },
+    {
+     "id": "pf_radi2",
+     "type": "link",
+     "from": {
+      "x": 540,
+      "y": 740
+     },
+     "to": {
+      "x": 185,
+      "y": 1270
+     },
+     "style": "dashed",
+     "in": "Merk dir den+0.3"
+    }
+   ]
+  },
+  {
+   "at": "Schau dir die drei",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Schau dir die drei",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "eine Rechnung",
+        "color": "idea",
+        "size": 36,
+        "in": "Schau dir die drei"
+       }
+      ],
+      [
+       {
+        "id": "aus",
+        "label": "Ausrechnen",
+        "color": "fresh",
+        "size": 32,
+        "in": "Ausrechnen"
+       },
+       {
+        "id": "hin",
+        "label": "Hinschreiben",
+        "color": "kids",
+        "size": 32,
+        "in": "Hinschreiben",
+        "states": [
+         {
+          "at": "welche Schublade frisst",
+          "state": "question"
+         },
+         {
+          "at": "tippt auf die mittlere",
+          "state": "question+red"
+         },
+         {
+          "at": "schaut schief aus",
+          "state": "glow+red"
+         },
+         {
+          "at": "Lesbar reicht",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "kon",
+        "label": "Kontrollieren",
+        "color": "fresh",
+        "size": 32,
+        "in": "Kontrollieren"
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "aus",
+       "style": "gold",
+       "in": "Ausrechnen"
+      },
+      {
+       "from": "top",
+       "to": "hin",
+       "style": "gold",
+       "in": "Hinschreiben"
+      },
+      {
+       "from": "top",
+       "to": "kon",
+       "style": "gold",
+       "in": "Kontrollieren"
+      }
+     ]
+    },
+    {
+     "id": "e_a",
+     "type": "node",
+     "x": 244,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "im Kopf",
+     "sub": "ein paar Sekunden",
+     "size": 30,
+     "color": "paper",
+     "in": "im Kopf ein paar",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "im Kopf ein paar",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "e_k",
+     "type": "node",
+     "x": 836,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "ein Blick",
+     "sub": "passt",
+     "size": 30,
+     "color": "paper",
+     "in": "ein Blick passt",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "ein Blick passt",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "e_h",
+     "type": "node",
+     "x": 540,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "schief?",
+     "sub": "radieren, neu, radieren",
+     "size": 30,
+     "color": "kids",
+     "in": "schaut schief aus",
+     "out": "Lesbar reicht",
+     "states": [
+      {
+       "at": "schaut schief aus",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Bei jeder Ziffer",
+       "state": "shake+red"
+      }
+     ]
+    },
+    {
+     "id": "l_ea",
+     "type": "link",
+     "from": "aus",
+     "to": "e_a",
+     "style": "gold",
+     "in": "im Kopf ein paar",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_ek",
+     "type": "link",
+     "from": "kon",
+     "to": "e_k",
+     "style": "gold",
+     "in": "ein Blick passt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_eh",
+     "type": "link",
+     "from": "hin",
+     "to": "e_h",
+     "style": "gold",
+     "in": "schaut schief aus",
+     "out": "Lesbar reicht"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Welche frisst *die Stunde*?",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "welche Schublade frisst",
+     "out": "schaut schief aus"
+    },
+    {
+     "id": "bl1",
+     "type": "bubble",
+     "from": "luisa0",
+     "text": "Meine Sieben schaut *schief* aus.",
+     "x": 560,
+     "y": 1060,
+     "maxW": 300,
+     "size": 32,
+     "in": "schaut schief aus-0.9",
+     "out": "Weißt du noch"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Radieren. *Neu.* Radieren.",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Radieren",
+     "out": "Weißt du noch"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "i_mag2",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 175,
+     "y": 1300,
+     "size": 84,
+     "in": "der halbe Radiergummi",
+     "z": 3.9
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Hier ist *die Stunde* hin.",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Jetzt weißt du"
+    }
+   ]
+  },
+  {
+   "at": "Luisa ist nicht langsam",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "nicht langsam im *Denken*",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Luisa ist nicht langsam",
+     "out": "Sie ist streng"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "streng beim *Schreiben*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Sie ist streng",
+     "out": "Darum hilft hier"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Welcher Teil *dauert so lang*?",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Welcher Teil",
+     "out": "klebt sich einen"
+    },
+    {
+     "id": "zettel",
+     "type": "card",
+     "x": 720,
+     "y": 1180,
+     "lines": [
+      "Lesbar *reicht*."
+     ],
+     "size": 40,
+     "in": "Lesbar reicht",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "e_h2",
+     "type": "node",
+     "x": 540,
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "label": "lesbar reicht",
+     "sub": "nur Falsches radieren",
+     "size": 30,
+     "color": "fresh",
+     "in": "Lesbar reicht",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Lesbar reicht",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_eh2",
+     "type": "link",
+     "from": "hin",
+     "to": "e_h2",
+     "style": "gold",
+     "in": "Lesbar reicht",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Radiert wird nur, *was falsch ist*.",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Radiert wird nur",
+     "out": "Minuten"
+    },
+    {
+     "id": "heft1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 455,
+     "y": 1328,
+     "w": 170,
+     "h": 80,
+     "text": [
+      "Rechnen",
+      "10 von 10"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "Minuten",
+     "enter": "none",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t13",
+     "type": "tag",
+     "text": "der Rest: *zwanzig Minuten*",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Minuten",
+     "out": "ein bisschen schief"
+    },
+    {
+     "id": "t14",
+     "type": "tag",
+     "text": "eine Sieben: *bleibt schief*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "ein bisschen schief",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Trotzdem ist sie",
+   "x": 560,
+   "y": 520
+  },
+  {
+   "at": "Langsam klingt",
+   "x": 540,
+   "y": 560
+  },
+  {
+   "at": "Merk dir den",
+   "x": 185,
+   "y": 1330
+  },
+  {
+   "at": "Schau dir die drei",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "tippt auf die mittlere",
+   "x": 540,
+   "y": 653
+  },
+  {
+   "at": "Jetzt weißt du",
+   "x": 185,
+   "y": 1330
+  },
+  {
+   "at": "Lesbar reicht",
+   "x": 720,
+   "y": 1180
+  },
+  {
+   "at": "lässt sie stehen",
+   "x": 300,
+   "y": 1200
+  }
+ ]
+}
