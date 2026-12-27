@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/GGczs2AgXFgw5Mh8OpBH",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 27.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-27-morgen-alle-anderen-sind-schon-fertig",
+   "slug": "alle-anderen-sind-schon-fertig",
+   "titel": "Alle anderen sind schon fertig.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Alle anderen sind schon fertig.",
+   "thema": "Mathe-Arbeitsblatt kurz vor dem Läuten; Max und drei andere geben ab, Luisa schaut bei jedem hoch. Unter „alle“ zwei Schubladen: schon fertig (vier Kinder) und noch dran (achtzehn); Luisa schaut immer in die kleinere und vergleicht ihre Mitte mit dem Ende von Max (Aufsteh-Brille). Schritt: neue Frage „Wer schreibt noch?“; Amira ist erst bei vier.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: Was passiert, wenn alle schon im Kreis sitzen und auf Luisa warten. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Alle anderen sind schon fertig.“"
+   },
+   "rehooks": "Nr. 29 angepasst, Nr. 36 angepasst",
+   "engagement": "E03, E01, E07, E04, E09",
+   "stimme": {
+    "flow_id": "GGczs2AgXFgw5Mh8OpBH",
+    "hook_a": {
+     "session_id": "5BLvc8ZQc17wivBIAvkk",
+     "generation_id": "WJvYolVQAE7CO73rqLoa"
+    },
+    "main": {
+     "session_id": "uGXy6ZHKB9NG7ewXXjyL",
+     "generation_id": "nvpIEpUEyOWLJxPjIW8R"
+    }
+   },
+   "dauer": {
+    "a": 87.67
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-19 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/HhSAO6vGRh.mp4",
+    "antwort": [
+     {
+      "postId": "cmy5c3h9n08c9mo071u0r4ewy",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy5c3hac08camo072kfpnrdt",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy5c3hau08cbmo07o7b79jfr",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy5c3hcv08ccmo07pfzauwkj",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-27",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 8",
+   "reihe": "Angst, zu langsam zu arbeiten",
+   "angst": "Angst, zu langsam zu arbeiten",
+   "zeile": 8,
+   "kind": "Luisa, zehn, 4. Klasse Volksschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/GGczs2AgXFgw5Mh8OpBH",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 27.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-27-morgen-ich-bin-so-langsam",
    "slug": "ich-bin-so-langsam",
    "titel": "Ich bin so langsam.",

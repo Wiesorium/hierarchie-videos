@@ -2159,10 +2159,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Alle anderen sind schon fertig.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-27-morgen-alle-anderen-sind-schon-fertig",
+     "titel": "Alle anderen sind schon fertig.",
+     "online": "2027-02-19 16:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-27"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",

@@ -1,0 +1,146 @@
+{
+ "slug": "alle-anderen-sind-schon-fertig",
+ "title": "Alle anderen sind schon fertig.",
+ "cta": "teaser",
+ "hero": "luisa0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 300, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Alle anderen sind schon fertig.“", "card": ["Gleich klingelt's.", "*Luisa: Aufgabe sechs.*"]}
+ },
+ "script": {
+  "lockin": "Luisa ist zehn. Gerade hat Max sein Blatt nach vorn getragen, nach ihm noch drei Kinder. Bei jedem schaut Luisa hoch, aber wie viele noch sitzen, hat sie nie gezählt.",
+  "block1": "„Alle“ ist das größte Wort in Luisas Satz. Und das ungenaueste. Wer aufsteht, fällt auf. Wer schreibt, fällt nicht auf. Also sieht Luisa vor allem die Schnellen.",
+  "rehook1": "Schau, was passiert, wenn Luisa nur eine Sache ändert: Sie zählt.",
+  "block2": "Schau dir die zwei Schubladen unter „alle“ an. Schon fertig: Max, Lea, Tim, Sara. Vier Kinder. Noch dran: achtzehn Kinder, Luisa ist eins davon. Vergleich die beiden Schubladen. Welche ist voller? Und in welche schaut Luisa jedes Mal, wenn einer aufsteht? Dazu kommt: Sie vergleicht ihre Mitte mit dem Ende von Max.",
+  "rehook2": "Weißt du, wie ich das nenne? Die Aufsteh-Brille. Mit ihr sieht man nur die, die fertig sind.",
+  "block3": "Amira, ihre Banknachbarin, flüstert: „Ich bin erst bei vier.“ Luisa schaut auf ihr Blatt. Sechs. Ab jetzt hat sie eine neue Frage, wenn einer aufsteht: Wer schreibt noch? Als es klingelt, ist Luisa bei acht. Fertig ist sie nicht. Aber allein ist sie auch nicht.",
+  "closing": "Wen zählt dein Kind mit, wenn es „alle“ sagt?",
+  "cta": "Im nächsten Teil: Was passiert, wenn alle schon im Kreis sitzen und auf Luisa warten. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": ["Wen zählt dein Kind mit,", "wenn es „alle“ sagt?"],
+ "endcard": {"title": "Im nächsten Teil", "pill": "Schulangst-Reihe", "lines": ["Alle sitzen schon im Kreis.", "Und warten auf Luisa."], "button": "Folgen"},
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {"id": "uhr", "type": "prop", "kind": "clock", "x": 150, "y": 640, "w": 110, "in": "always", "out": "Schau dir die zwei"},
+    {"id": "tafel", "type": "prop", "kind": "blackboard", "x": 640, "y": 760, "w": 560, "h": 270, "text": ["Mathe", "Arbeitsblatt"], "size": 52, "in": "always", "out": "Alle ist das größte"},
+    {"id": "kogler0", "type": "figure", "role": "teacher", "hair": "bun", "hairColor": "blond", "skin": "light", "glasses": true, "shirt": "#B5476B", "pants": "#4F5560", "x": 960, "look": "left", "mood": "smile", "in": "always", "out": "Alle ist das größte"},
+    {"id": "pult0", "type": "prop", "kind": "desk", "x": 930, "w": 260, "h": 120, "color": "#D9B48C", "z": 3.5, "in": "always", "out": "Alle ist das größte"},
+    {"id": "max0", "type": "figure", "role": "boy", "hair": "spiky", "hairColor": "blond", "skin": "light", "shirt": "#E06C5F", "pants": "#4F5560", "x": 620, "look": "right", "mood": "smile", "in": "always", "out": "Schau dir die zwei",
+     "moves": [{"at": "nach vorn getragen", "x": 790, "dur": 1.2}], "hop": "Wer aufsteht fällt"},
+    {"id": "bank", "type": "prop", "kind": "desk", "x": 320, "w": 380, "h": 110, "color": "#D9B48C", "z": 3.5, "keep": true, "out": "end"},
+    {"id": "luisa0", "type": "figure", "role": "girl", "hair": "bun", "hairColor": "brown", "skin": "light", "shirt": "#F2A66B", "pants": "#3F4E6E",
+     "x": 230, "look": "right", "mood": "worried", "keep": true, "out": "end",
+     "moods": [
+      {"at": "Luisa ist zehn", "mood": "sad"},
+      {"at": "Bei jedem schaut", "mood": "worried"},
+      {"at": "Sie zählt", "mood": "open"},
+      {"at": "in welche schaut Luisa", "mood": "worried"},
+      {"at": "Ich bin erst bei", "mood": "wow"},
+      {"at": "Ab jetzt hat sie", "mood": "smile"},
+      {"at": "Als es klingelt", "mood": "happy"},
+      {"at": "auch nicht", "mood": "laugh"}
+     ],
+     "gestures": [
+      {"at": "Sie zählt", "kind": "think", "dur": 1.6},
+      {"at": "Wer schreibt noch", "kind": "raise", "dur": 1.2}
+     ],
+     "hop": "auch nicht"},
+    {"id": "amira0", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "black", "skin": "tan", "shirt": "#F2C94C", "pants": "#4F6A8F",
+     "x": 410, "look": "left", "mood": "neutral", "keep": true, "out": "end",
+     "moods": [{"at": "Amira ihre Banknachbarin", "mood": "open"}, {"at": "Als es klingelt", "mood": "smile"}],
+     "talk": [["Ich bin erst bei", "end:erst bei vier"]]},
+    {"id": "heft0", "type": "prop", "kind": "notebook", "x": 240, "y": 1328, "w": 160, "h": 80, "text": ["Arbeitsblatt", "Aufgabe 6"], "size": 22, "z": 3.7, "in": "always", "keep": true, "out": "Als es klingelt"},
+    {"id": "i_rain", "type": "icon", "kind": "rain", "x": 120, "y": 1010, "size": 70, "color": "#B7B3C8", "in": "always", "out": "Schau dir die zwei"},
+    {"id": "i_ex", "type": "icon", "kind": "exclaim", "x": 230, "y": 1060, "size": 56, "in": "Bei jedem schaut", "out": "aber wie viele"},
+    {"id": "t1", "type": "tag", "text": "Luisa, zehn: *Aufgabe sechs*", "x": 560, "y": 520, "color": "plum", "in": "Luisa ist zehn", "out": "Gerade hat Max"},
+    {"id": "t2", "type": "tag", "text": "Max: *fertig*. Dann noch drei.", "x": 560, "y": 520, "color": "rose", "in": "Gerade hat Max", "out": "aber wie viele"},
+    {"id": "t3", "type": "tag", "text": "Wie viele *sitzen noch*?", "x": 560, "y": 520, "color": "rose", "in": "aber wie viele", "out": "Alle ist das größte"}
+   ]
+  },
+  {
+   "at": "Alle ist das größte",
+   "chord": "Bm",
+   "elements": [
+    {"id": "st_alle", "type": "stamp", "text": "alle", "x": 540, "y": 580, "rot": -0.08, "size": 100, "in": "Alle ist das größte"},
+    {"id": "t4", "type": "tag", "text": "das *größte* Wort", "x": 540, "y": 720, "color": "plum", "in": "größte Wort", "out": "Und das ungenaueste"},
+    {"id": "t5", "type": "tag", "text": "und das *ungenaueste*", "x": 540, "y": 720, "color": "rose", "in": "Und das ungenaueste", "out": "Wer aufsteht fällt"},
+    {"id": "n_auf", "type": "node", "x": 330, "y": 840, "w": 300, "h": 100, "label": "steht auf", "sub": "fällt auf", "size": 34, "color": "kids", "in": "Wer aufsteht fällt", "states": [{"at": "Wer aufsteht fällt", "state": "glow"}]},
+    {"id": "n_sch", "type": "node", "x": 750, "y": 840, "w": 300, "h": 100, "label": "schreibt", "sub": "fällt nicht auf", "size": 34, "color": "paper", "in": "Wer schreibt fällt", "states": [{"at": "Wer schreibt fällt", "state": "dim"}]},
+    {"id": "t6", "type": "tag", "text": "Luisa sieht: *die Schnellen*", "x": 540, "y": 720, "color": "rose", "in": "Also sieht Luisa"}
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {"id": "t7", "type": "tag", "text": "eine Sache ändern: *zählen*", "x": 540, "y": 700, "color": "plum", "in": "Schau was passiert"},
+    {"id": "i_q", "type": "icon", "kind": "question", "x": 540, "y": 860, "size": 90, "in": "Sie zählt"}
+   ]
+  },
+  {
+   "at": "Schau dir die zwei",
+   "chord": "G",
+   "elements": [
+    {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 380, "nodeH": 90, "rowGap": 140, "in": "Schau dir die zwei", "keep": true, "out": "end",
+     "levels": [
+      [{"id": "top", "label": "alle", "color": "kids", "size": 40, "in": "Schau dir die zwei", "states": [{"at": "Schau dir die zwei", "state": "heavy+red"}]}],
+      [
+       {"id": "fertig", "label": "schon fertig", "color": "idea", "size": 34, "in": "Schon fertig",
+        "states": [{"at": "in welche schaut Luisa", "state": "glow+red"}, {"at": "Ab jetzt hat sie", "state": "normal"}]},
+       {"id": "dran", "label": "noch dran", "color": "fresh", "size": 34, "in": "Noch dran",
+        "states": [{"at": "Welche ist voller", "state": "glow"}, {"at": "in welche schaut Luisa", "state": "normal"}, {"at": "Wer schreibt noch", "state": "gold"}]}
+      ]
+     ],
+     "links": [
+      {"from": "top", "to": "fertig", "style": "gold", "in": "Schon fertig"},
+      {"from": "top", "to": "dran", "style": "gold", "in": "Noch dran"}
+     ]},
+    {"id": "e_f", "type": "node", "x": 337, "y": 780, "w": 300, "h": 100, "label": "Max, Lea, Tim, Sara", "sub": "vier Kinder", "size": 30, "color": "paper", "in": "Lea Tim", "keep": true, "out": "end"},
+    {"id": "e_n", "type": "node", "x": 743, "y": 780, "w": 300, "h": 100, "label": "achtzehn Kinder", "sub": "Luisa ist eins davon", "size": 30, "color": "paper", "in": "Noch dran+0.4", "keep": true, "out": "end",
+     "states": [{"at": "Welche ist voller", "state": "glow+check"}, {"at": "in welche schaut Luisa", "state": "check"}]},
+    {"id": "l_f", "type": "link", "from": "fertig", "to": "e_f", "style": "gold", "in": "Lea Tim", "keep": true, "out": "end"},
+    {"id": "l_n", "type": "link", "from": "dran", "to": "e_n", "style": "gold", "in": "Noch dran+0.4", "keep": true, "out": "end"},
+    {"id": "t8", "type": "tag", "text": "Vergleich die *beiden*.", "x": 540, "y": 905, "color": "plum", "in": "Vergleich die beiden", "out": "Welche ist voller"},
+    {"id": "t9", "type": "tag", "text": "Welche ist *voller*?", "x": 540, "y": 905, "color": "rose", "in": "Welche ist voller", "out": "in welche schaut Luisa"},
+    {"id": "t10", "type": "tag", "text": "Wohin schaut Luisa *jedes Mal*?", "x": 540, "y": 905, "color": "rose", "in": "in welche schaut Luisa", "out": "Dazu kommt"},
+    {"id": "l_cmp", "type": "link", "from": "e_n", "to": "e_f", "style": "red", "bend": 0.25, "in": "ihre Mitte", "out": "Amira ihre Banknachbarin"},
+    {"id": "t11", "type": "tag", "text": "ihre *Mitte* mit seinem *Ende*", "x": 540, "y": 905, "color": "plum", "in": "ihre Mitte", "out": "Weißt du wie"}
+   ]
+  },
+  {
+   "at": "Weißt du wie",
+   "chord": "A",
+   "elements": [
+    {"id": "st_brille", "type": "stamp", "text": "Aufsteh-Brille", "x": 640, "y": 960, "rot": -0.06, "size": 58, "in": "Die Aufsteh-Brille"},
+    {"id": "t12", "type": "tag", "text": "sieht nur *die Fertigen*", "x": 640, "y": 1070, "color": "rose", "in": "Mit ihr sieht"}
+   ]
+  },
+  {
+   "at": "Amira ihre Banknachbarin",
+   "chord": "D",
+   "elements": [
+    {"id": "ba1", "type": "bubble", "from": "amira0", "text": "Ich bin erst bei *vier*.", "x": 620, "y": 1010, "maxW": 260, "size": 32, "in": "Ich bin erst bei", "out": "Ab jetzt hat sie"},
+    {"id": "t13", "type": "tag", "text": "Luisa: *Aufgabe sechs*", "x": 640, "y": 905, "color": "plum", "in": "Luisa schaut auf", "out": "Ab jetzt hat sie"},
+    {"id": "e_q", "type": "node", "x": 743, "y": 905, "w": 300, "h": 90, "label": "Wer schreibt noch?", "size": 30, "color": "fresh", "in": "Wer schreibt noch", "keep": true, "out": "end", "states": [{"at": "Wer schreibt noch", "state": "gold+check"}]},
+    {"id": "l_q", "type": "link", "from": "e_n", "to": "e_q", "style": "gold", "in": "Wer schreibt noch", "keep": true, "out": "end"},
+    {"id": "heft1", "type": "prop", "kind": "notebook", "x": 240, "y": 1328, "w": 160, "h": 80, "text": ["Arbeitsblatt", "Aufgabe 8"], "size": 22, "z": 3.7, "in": "Als es klingelt", "enter": "none", "keep": true, "out": "end"},
+    {"id": "t14", "type": "tag", "text": "Klingeln: *Aufgabe acht*", "x": 600, "y": 1060, "color": "plum", "in": "Als es klingelt", "out": "Fertig ist sie"},
+    {"id": "t15", "type": "tag", "text": "Fertig? *Nein.*", "x": 600, "y": 1060, "color": "plum", "in": "Fertig ist sie", "out": "Aber allein"},
+    {"id": "t16", "type": "tag", "text": "Allein? *Auch nicht.*", "x": 600, "y": 1060, "color": "rose", "in": "Aber allein", "keep": true, "out": "end"}
+   ]
+  }
+ ],
+ "hits": [
+  {"at": "nach vorn getragen", "x": 790, "y": 1200},
+  {"at": "Alle ist das größte", "x": 540, "y": 580},
+  {"at": "Wer aufsteht fällt", "x": 330, "y": 840},
+  {"at": "Sie zählt", "x": 540, "y": 860},
+  {"at": "Welche ist voller", "x": 743, "y": 780},
+  {"at": "Die Aufsteh-Brille", "x": 640, "y": 960},
+  {"at": "Wer schreibt noch", "x": 743, "y": 905},
+  {"at": "auch nicht", "x": 300, "y": 1200}
+ ]
+}
