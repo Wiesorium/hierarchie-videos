@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/mAMKTvZyIxH2MUTZhgeJ",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 28.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst (letzte drei); nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-28-abend-sie-werden-mir-nie-mehr-vertrauen",
+   "slug": "sie-werden-mir-nie-mehr-vertrauen",
+   "titel": "Sie werden mir nie mehr vertrauen.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Sie werden mir nie mehr vertrauen.",
+   "thema": "Küche am Abend: Noah hat „Hab ich schon“ gesagt, Papas Handy piepst (Hausübung fehlt), Papa setzt sich mit Noahs Busfahrplan dazu. „Nie mehr“ ist ein Etikett auf dem ganzen Noah, der Riss ist nur an einer Stelle. Drei Schubladen „Wobei vertrauen wir dir?“: Bus zum Training (ruft selbst an), auf Valerie aufpassen, Hausübung (ein Dienstag). „Das war echt blöd.“ – „Ja. Das eine.“ Schritt: „Noch nicht fertig“ wird ein erlaubter Satz (wie beim Bus); am Donnerstag sagt Noah ihn, das Etikett fällt ab.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein „nie mehr“ in Schubladen zerlegst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Sie werden mir nie mehr vertrauen.“"
+   },
+   "rehooks": "Nr. 4 angepasst, Nr. 31 angepasst",
+   "engagement": "E03, E02, E09, E05, E07",
+   "stimme": {
+    "flow_id": "mAMKTvZyIxH2MUTZhgeJ",
+    "hook_a": {
+     "session_id": "f5rAlFcpVXjaD869ITj7",
+     "generation_id": "54LlSeQcdU0OSdehzNrp"
+    },
+    "main": {
+     "session_id": "ARaCQYtOpW2DOKyIHIlW",
+     "generation_id": "glg2OcEcug708vqh6zQC"
+    }
+   },
+   "dauer": {
+    "a": 88.33
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-28 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/QxMLJZbysQ.mp4",
+    "antwort": [
+     {
+      "postId": "cmy7njeit07ywp307eoqsamto",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy7njej507yxp307wg13rr9x",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy7njejc07yyp307meh8h4i9",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy7njejj07yzp307e3yo89lj",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-28",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 117",
+   "reihe": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "angst": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "zeile": 117,
+   "kind": "Noah, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/mAMKTvZyIxH2MUTZhgeJ",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 28.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst (letzte drei); nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-28-abend-deine-mama-liest-eh-alles-mit",
    "slug": "deine-mama-liest-eh-alles-mit",
    "titel": "Deine Mama liest eh alles mit.",
