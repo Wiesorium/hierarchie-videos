@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/sFebAESmnbxmIxvypOEJ",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 28.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-28-morgen-nicht-mal-vor-den-anderen",
+   "slug": "nicht-mal-vor-den-anderen",
+   "titel": "Ich kann nix mehr für mich behalten – nicht mal vor den anderen.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Ich kann nix mehr für mich behalten – nicht mal vor den anderen.",
+   "thema": "Schultor; Mama fragt vor Tarik und Zoe nach der nachgebrachten Hausübung, dabei hatte es in der Klasse keiner gemerkt. Was die anderen wissen, liegt in drei Schubladen: selbst gesehen (Laufen: Letzter), von Noah erzählt (Fahrrad: weiß nur Tarik – entscheidet Noah), aus der Schul-App (genau eine Sache: die Frage am Schultor = das Loch). Schritt: App-Sachen daheim besprechen, am Schultor fragt Mama nur „Hunger?“; am nächsten Tag erzählt Noah daheim von selbst.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, der sein Kind von der Schule abholt.",
+   "hooks": {
+    "a": "„Nicht mal vor den anderen.“"
+   },
+   "rehooks": "Nr. 1 angepasst, Nr. 25 angepasst",
+   "engagement": "E06, E03, E02, E09, E10",
+   "stimme": {
+    "flow_id": "sFebAESmnbxmIxvypOEJ",
+    "hook_a": {
+     "session_id": "ZK9eQC3Qdola1RvZR8Bc",
+     "generation_id": "s0ChZWJEr2Drl7ygnBj4"
+    },
+    "main": {
+     "session_id": "eOY0GhrviTgCJq4MR2qD",
+     "generation_id": "ldZzh1Jdr9lMQzN5s9G9"
+    }
+   },
+   "dauer": {
+    "a": 84.53
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-22 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/5df5eneWMC.mp4",
+    "antwort": [
+     {
+      "postId": "cmy6rgoap00qtpk07w30hmf8e",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy6rgob800qupk07t2fiek87",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy6rgobr00qvpk078len3z4n",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy6rgodj00qwpk07v7u3ev1j",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-28",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 117",
+   "reihe": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "angst": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "zeile": 117,
+   "kind": "Noah, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/sFebAESmnbxmIxvypOEJ",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 28.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-28-morgen-die-anderen-duerfen-viel-mehr",
    "slug": "die-anderen-duerfen-viel-mehr",
    "titel": "Die anderen dürfen viel mehr selbst regeln.",
