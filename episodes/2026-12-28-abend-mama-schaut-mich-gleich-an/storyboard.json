@@ -1,0 +1,954 @@
+{
+ "slug": "mama-schaut-mich-gleich-an",
+ "title": "Mama schaut mich gleich an: „Was ist passiert?“",
+ "cta": "eltern",
+ "hero": "noah0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 380,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Mama schaut mich gleich an.“",
+   "card": [
+    "Nachricht von Frau Haas.",
+    "*Mama liest gerade.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Was ist passiert?“, wird sie fragen. Noah ist elf, und sein Herz klopft, sobald die Schul-App piepst. Dabei stand vorgestern in derselben App: Noah hat Zoe beim Rechnen geholfen.",
+  "block1": "Bei dieser Nachricht hat Mama nur gelächelt. Gefragt hat sie nichts. „Was ist passiert?“ kommt nur bei der anderen Sorte. Also heißt die Frage für Noah: schon wieder schiefgegangen.",
+  "rehook1": "Über die gute Sorte redet kaum jemand.",
+  "block2": "Am Abend scrollt Mama mit Noah durch die App. „Machen wir zwei Schubladen. Was stand über dich drin?“ Rate mal, welche voller ist. Links: schiefgegangen. Hausübung fehlt. Turnsackerl vergessen. Rechts: gut gelaufen. Zoe geholfen. Igel-Referat: sehr schön. Tor beim Schulturnier. Noah staunt. Dann tippt er nach links. „Aber nur da schaust du mich gleich an.“",
+  "rehook2": "Und das hat Mama selbst überrascht.",
+  "block3": "Die guten hat sie in der Arbeit gelesen, gelächelt – und weitergemacht. Also bekommt jetzt auch die rechte Schublade die Frage. Am Donnerstag piepst die App. Mama schaut Noah gleich an. „Was ist passiert?“ Noah zuckt. Dann sieht er ihr Grinsen. „Du hast dem Neuen die Schule gezeigt?“ Noah wird rot. „Der hat sich voll verlaufen.“",
+  "closing": "Bei welcher Nachricht schaust du dein Kind gleich an?",
+  "cta": "Probier's heute: Frag „Was ist passiert?“ auch bei einer guten Nachricht. Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Bei welcher Nachricht schaust du",
+  "dein Kind gleich an?"
+ ],
+ "endcard": {
+  "title": "Probier's heute",
+  "pill": "für Eltern",
+  "lines": [
+   "„Was ist passiert?“",
+   "auch bei guten Nachrichten"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster_d",
+     "type": "prop",
+     "kind": "window",
+     "x": 985,
+     "y": 1110,
+     "w": 120,
+     "h": 120,
+     "keep": true,
+     "out": "Am Abend scrollt"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 580,
+     "w": 600,
+     "h": 150,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tasche",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 150,
+     "y": 1478,
+     "w": 110,
+     "h": 130,
+     "color": "#7FA7C9",
+     "keep": true,
+     "out": "Am Abend scrollt"
+    },
+    {
+     "id": "handy0",
+     "type": "prop",
+     "kind": "phone",
+     "x": 660,
+     "y": 1294,
+     "w": 50,
+     "h": 84,
+     "screen": "#6B5E7A",
+     "z": 3.7,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "handy_l1",
+     "type": "prop",
+     "kind": "phone",
+     "x": 660,
+     "y": 1294,
+     "w": 50,
+     "h": 84,
+     "screen": "#FFF1B0",
+     "z": 3.75,
+     "enter": "none",
+     "in": "always",
+     "out": "Bei dieser Nachricht"
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#4FA3A5",
+     "pants": "#5B5F7A",
+     "id": "mama0",
+     "x": 800,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Bei dieser Nachricht",
+       "mood": "smile"
+      },
+      {
+       "at": "bei der anderen Sorte",
+       "mood": "neutral"
+      },
+      {
+       "at": "Am Abend scrollt",
+       "mood": "smile"
+      },
+      {
+       "at": "Aber nur da",
+       "mood": "open"
+      },
+      {
+       "at": "Und das hat Mama",
+       "mood": "wow"
+      },
+      {
+       "at": "Also bekommt jetzt",
+       "mood": "smile"
+      },
+      {
+       "at": "Mama schaut Noah",
+       "mood": "neutral"
+      },
+      {
+       "at": "Dann sieht er",
+       "mood": "grin"
+      },
+      {
+       "at": "Der hat sich",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Machen wir zwei",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "start",
+       "end:Was ist passiert"
+      ],
+      [
+       "Machen wir zwei",
+       "end:über dich drin"
+      ],
+      [
+       "Was ist passiert#3",
+       "end:Was ist passiert#3"
+      ],
+      [
+       "Du hast dem Neuen",
+       "end:Schule gezeigt"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#E3A857",
+     "pants": "#4B4F63",
+     "id": "noah0",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "start",
+       "mood": "scared"
+      },
+      {
+       "at": "Noah ist elf",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei stand vorgestern",
+       "mood": "neutral"
+      },
+      {
+       "at": "schon wieder schiefgegangen",
+       "mood": "sad"
+      },
+      {
+       "at": "Am Abend scrollt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Noah staunt",
+       "mood": "wow"
+      },
+      {
+       "at": "Dann tippt er",
+       "mood": "open"
+      },
+      {
+       "at": "Die guten hat sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Noah zuckt",
+       "mood": "scared"
+      },
+      {
+       "at": "Dann sieht er",
+       "mood": "smile"
+      },
+      {
+       "at": "Noah wird rot",
+       "mood": "grin"
+      },
+      {
+       "at": "Der hat sich",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "tippt er nach links",
+       "kind": "point",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Aber nur da",
+       "end:mich gleich an"
+      ],
+      [
+       "Der hat sich",
+       "end:voll verlaufen"
+      ]
+     ],
+     "hop": "voll verlaufen"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "noah0",
+     "text": "Mama schaut mich *gleich* an.",
+     "x": 440,
+     "y": 990,
+     "maxW": 280,
+     "size": 36,
+     "in": "always",
+     "out": "start"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "beat": true,
+     "bpm": 150,
+     "x": 312,
+     "y": 1306,
+     "size": 36,
+     "in": "always",
+     "keep": true,
+     "out": "Dann sieht er"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1080,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Über die gute Sorte"
+    },
+    {
+     "id": "bm1",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Was ist *passiert*?",
+     "x": 640,
+     "y": 960,
+     "maxW": 260,
+     "size": 40,
+     "in": "start",
+     "out": "sobald die Schul-App"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Noah, elf: *Herzklopfen*",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Noah ist elf",
+     "out": "Dabei stand vorgestern"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "vorgestern: *Zoe geholfen*",
+     "x": 540,
+     "y": 500,
+     "color": "rose",
+     "in": "Dabei stand vorgestern",
+     "out": "Bei dieser Nachricht"
+    }
+   ]
+  },
+  {
+   "at": "Bei dieser Nachricht",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "ph_a",
+     "type": "prop",
+     "kind": "phone",
+     "x": 330,
+     "y": 650,
+     "w": 170,
+     "h": 280,
+     "screen": "#E3F1D2",
+     "text": [
+      "Zoe",
+      "geholfen"
+     ],
+     "size": 34,
+     "in": "Bei dieser Nachricht",
+     "out": "Am Abend scrollt"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Mama *lächelt*",
+     "x": 330,
+     "y": 850,
+     "color": "plum",
+     "in": "nur gelächelt",
+     "out": "Über die gute Sorte"
+    },
+    {
+     "id": "ph_b",
+     "type": "prop",
+     "kind": "phone",
+     "x": 750,
+     "y": 650,
+     "w": 170,
+     "h": 280,
+     "screen": "#F6D6DE",
+     "text": [
+      "Hausübung",
+      "fehlt"
+     ],
+     "size": 30,
+     "in": "Was ist passiert",
+     "out": "Am Abend scrollt"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "„Was ist *passiert*?“",
+     "x": 750,
+     "y": 850,
+     "color": "rose",
+     "in": "Was ist passiert",
+     "out": "Am Abend scrollt"
+    },
+    {
+     "id": "st1",
+     "type": "stamp",
+     "text": "schon wieder?",
+     "x": 560,
+     "y": 940,
+     "rot": -0.08,
+     "size": 64,
+     "in": "schon wieder schiefgegangen",
+     "out": "Über die gute Sorte"
+    }
+   ]
+  },
+  {
+   "at": "Über die gute Sorte",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "die *gute* Sorte",
+     "x": 330,
+     "y": 850,
+     "color": "rose",
+     "in": "Über die gute Sorte",
+     "out": "Am Abend scrollt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend scrollt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "fenster_n",
+     "type": "prop",
+     "kind": "window",
+     "x": 985,
+     "y": 1110,
+     "w": 120,
+     "h": 120,
+     "night": true,
+     "in": "Am Abend scrollt",
+     "keep": true,
+     "out": "Am Donnerstag piepst"
+    },
+    {
+     "id": "bm2",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Was stand über *dich* drin?",
+     "x": 660,
+     "y": 960,
+     "maxW": 280,
+     "size": 36,
+     "in": "Was stand über",
+     "out": "Rate mal"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Rate mal: *Welche ist voller?*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Rate mal",
+     "out": "Links schiefgegangen+0.8"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 400,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "zwei Schubladen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Was über *Noah* drin stand",
+        "color": "idea",
+        "size": 34,
+        "in": "zwei Schubladen"
+       }
+      ],
+      [
+       {
+        "id": "schief",
+        "label": "schiefgegangen",
+        "emptyLabel": "?",
+        "color": "kids",
+        "size": 34,
+        "in": "zwei Schubladen+0.2",
+        "states": [
+         {
+          "at": "zwei Schubladen",
+          "state": "empty"
+         },
+         {
+          "at": "Links schiefgegangen",
+          "state": "normal"
+         },
+         {
+          "at": "tippt er nach links",
+          "state": "question+red"
+         },
+         {
+          "at": "Und das hat Mama",
+          "state": "red"
+         },
+         {
+          "at": "Also bekommt jetzt",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "gut",
+        "label": "gut gelaufen",
+        "emptyLabel": "?",
+        "color": "fresh",
+        "size": 34,
+        "in": "zwei Schubladen+0.4",
+        "states": [
+         {
+          "at": "zwei Schubladen",
+          "state": "empty"
+         },
+         {
+          "at": "Rechts gut gelaufen",
+          "state": "normal"
+         },
+         {
+          "at": "Noah staunt",
+          "state": "glow"
+         },
+         {
+          "at": "Also bekommt jetzt",
+          "state": "gold+glow"
+         },
+         {
+          "at": "Dann sieht er",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "schief",
+       "style": "gold",
+       "in": "zwei Schubladen+0.2"
+      },
+      {
+       "from": "top",
+       "to": "gut",
+       "style": "gold",
+       "in": "zwei Schubladen+0.4"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "id": "e_hu",
+     "x": 224,
+     "y": 770,
+     "w": 196,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "label": "Hausübung",
+     "sub": "fehlt",
+     "in": "Hausübung fehlt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "node",
+     "id": "e_ts",
+     "x": 430,
+     "y": 770,
+     "w": 196,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "label": "Turnsackerl",
+     "sub": "vergessen",
+     "in": "Turnsackerl vergessen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "node",
+     "id": "e_zoe",
+     "x": 650,
+     "y": 770,
+     "w": 196,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "label": "Zoe geholfen",
+     "sub": "beim Rechnen",
+     "in": "Zoe geholfen",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Zoe geholfen",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "id": "e_igel",
+     "x": 856,
+     "y": 770,
+     "w": 196,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "label": "Igel-Referat",
+     "sub": "sehr schön",
+     "in": "Igel-Referat",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "sehr schön",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "id": "e_tor",
+     "x": 640,
+     "y": 885,
+     "w": 180,
+     "h": 80,
+     "size": 26,
+     "color": "paper",
+     "label": "Tor",
+     "sub": "Schulturnier",
+     "in": "Tor beim Schulturnier",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Tor beim Schulturnier",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "l_hu",
+     "type": "link",
+     "from": "schief",
+     "to": "e_hu",
+     "style": "gold",
+     "in": "Hausübung fehlt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_ts",
+     "type": "link",
+     "from": "schief",
+     "to": "e_ts",
+     "style": "gold",
+     "in": "Turnsackerl vergessen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_zoe",
+     "type": "link",
+     "from": "gut",
+     "to": "e_zoe",
+     "style": "gold",
+     "in": "Zoe geholfen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_igel",
+     "type": "link",
+     "from": "gut",
+     "to": "e_igel",
+     "style": "gold",
+     "in": "Igel-Referat",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_tor",
+     "type": "link",
+     "from": "e_zoe",
+     "to": "e_tor",
+     "style": "gold",
+     "in": "Tor beim Schulturnier",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "node",
+     "id": "e_frage",
+     "x": 327,
+     "y": 885,
+     "w": 240,
+     "h": 80,
+     "size": 24,
+     "color": "kids",
+     "label": "„Was ist passiert?“",
+     "sub": "gleich",
+     "in": "Dann tippt er",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Dann tippt er",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Und das hat Mama",
+       "state": "red"
+      },
+      {
+       "at": "Also bekommt jetzt",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l_f1",
+     "type": "link",
+     "from": "e_hu",
+     "to": "e_frage",
+     "style": "red",
+     "in": "Dann tippt er",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_f2",
+     "type": "link",
+     "from": "e_ts",
+     "to": "e_frage",
+     "style": "red",
+     "in": "Dann tippt er",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bn1",
+     "type": "bubble",
+     "from": "noah0",
+     "text": "Aber nur da schaust du mich *gleich* an.",
+     "x": 430,
+     "y": 1010,
+     "maxW": 300,
+     "size": 32,
+     "in": "Aber nur da-0.2",
+     "out": "Und das hat Mama"
+    }
+   ]
+  },
+  {
+   "at": "Und das hat Mama",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Mama: *selbst überrascht*",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "selbst überrascht",
+     "out": "Die guten hat sie"
+    }
+   ]
+  },
+  {
+   "at": "Die guten hat sie",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "gelesen, gelächelt, *weiter*",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "Die guten hat sie",
+     "out": "Also bekommt jetzt"
+    },
+    {
+     "type": "node",
+     "id": "e_frage2",
+     "x": 858,
+     "y": 885,
+     "w": 210,
+     "h": 80,
+     "size": 24,
+     "color": "fresh",
+     "label": "„Was ist passiert?“",
+     "sub": "auch hier",
+     "in": "die rechte Schublade",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "die rechte Schublade",
+       "state": "gold+glow"
+      },
+      {
+       "at": "Dann sieht er",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_f3",
+     "type": "link",
+     "from": "e_igel",
+     "to": "e_frage2",
+     "style": "gold",
+     "in": "die rechte Schublade",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "fenster_d2",
+     "type": "prop",
+     "kind": "window",
+     "x": 985,
+     "y": 1110,
+     "w": 120,
+     "h": 120,
+     "in": "Am Donnerstag piepst",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "handy_l2",
+     "type": "prop",
+     "kind": "phone",
+     "x": 660,
+     "y": 1294,
+     "w": 50,
+     "h": 84,
+     "screen": "#FFF1B0",
+     "z": 3.75,
+     "enter": "none",
+     "in": "Am Donnerstag piepst",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bm3",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Was ist *passiert*?",
+     "x": 540,
+     "y": 1010,
+     "maxW": 260,
+     "size": 40,
+     "in": "Was ist passiert",
+     "out": "Dann sieht er"
+    },
+    {
+     "id": "bm4",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Du hast dem Neuen die *Schule* gezeigt?",
+     "x": 540,
+     "y": 1010,
+     "maxW": 300,
+     "size": 32,
+     "in": "Du hast dem Neuen-0.2",
+     "out": "Der hat sich"
+    },
+    {
+     "id": "bn2",
+     "type": "bubble",
+     "from": "noah0",
+     "text": "Der hat sich voll *verlaufen*.",
+     "x": 420,
+     "y": 1010,
+     "maxW": 280,
+     "size": 34,
+     "in": "Der hat sich-0.2",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei stand vorgestern",
+   "x": 540,
+   "y": 500
+  },
+  {
+   "at": "nur gelächelt",
+   "x": 330,
+   "y": 650
+  },
+  {
+   "at": "schon wieder schiefgegangen",
+   "x": 560,
+   "y": 940
+  },
+  {
+   "at": "zwei Schubladen",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Tor beim Schulturnier",
+   "x": 640,
+   "y": 885
+  },
+  {
+   "at": "tippt er nach links",
+   "x": 327,
+   "y": 653
+  },
+  {
+   "at": "die rechte Schublade",
+   "x": 858,
+   "y": 885
+  },
+  {
+   "at": "Dann sieht er ihr Grinsen",
+   "x": 640,
+   "y": 960
+  }
+ ]
+}

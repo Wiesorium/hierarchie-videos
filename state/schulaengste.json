@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-28 04:45",
+  "eingelesen": "2026-12-28 19:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -2274,10 +2274,12 @@
     {
      "winkel": "Reaktion Mitschüler",
      "zitat": "„Deine Mama liest eh alles mit.“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-28-abend-deine-mama-liest-eh-alles-mit",
+     "titel": "Deine Mama liest eh alles mit.",
+     "online": "2027-02-26 09:30 Wiener Zeit",
+     "cta": "nachricht",
+     "fertig_am": "2026-12-28"
     },
     {
      "winkel": "Zukunftslabel",

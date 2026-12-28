@@ -3,6 +3,77 @@
  "videos": [
   {
    "datum": "2026-12-28",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 117",
+   "reihe": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "angst": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "zeile": 117,
+   "kind": "Noah, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/mAMKTvZyIxH2MUTZhgeJ",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 28.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst (letzte drei); nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-28-abend-deine-mama-liest-eh-alles-mit",
+   "slug": "deine-mama-liest-eh-alles-mit",
+   "titel": "Deine Mama liest eh alles mit.",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Deine Mama liest eh alles mit.“",
+   "thema": "Pausenhof: Die Klasse plant hinter dem Baum eine Überraschung für Tariks Geburtstag, Zoe winkt Noah weg („Deine Mama liest eh alles mit.“), Noah widerspricht nicht. Gegen „alles“ kann man nichts sagen, gegen eine Schublade schon. Mama zeichnet zwei Schubladen „Was kann ich lesen?“: Schul-App (Hausübung fehlt, Elternabend) und Pausenhof (Muttertagskarte – Mama hat nichts gemerkt; Tariks Überraschung). Echtes gegen vorgestelltes Mitlesen. Schritt: Noahs Satz für Zoe; er malt die Fußball-Ecke mit.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Mitlesen“ als Nachricht.",
+   "hooks": {
+    "a": "„Deine Mama liest eh alles mit.“"
+   },
+   "rehooks": "Nr. 2 angepasst, Nr. 40 angepasst",
+   "engagement": "E01, E05, E08, E07",
+   "stimme": {
+    "flow_id": "mAMKTvZyIxH2MUTZhgeJ",
+    "hook_a": {
+     "session_id": "C0kq21zwlXExWrVHg3gd",
+     "generation_id": "FKWuAi9vap3G6UePQUWj"
+    },
+    "main": {
+     "session_id": "HrdgbtBZ8HewlQDqpn6M",
+     "generation_id": "na08Zl6qkfdrWldvpL5D"
+    }
+   },
+   "dauer": {
+    "a": 94.17
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-26 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/Q49FSMUCEK.mp4",
+    "antwort": [
+     {
+      "postId": "cmy7nix0207ybp3075svojpr3",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy7nix0i07ycp307u8s24x71",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy7nix1107ydp307e7ni8t80",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy7nix3207yep307743uqrgb",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-28",
    "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 117",
    "reihe": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",

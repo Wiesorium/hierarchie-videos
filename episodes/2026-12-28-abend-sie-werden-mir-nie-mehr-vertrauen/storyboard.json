@@ -1,0 +1,836 @@
+{
+ "slug": "sie-werden-mir-nie-mehr-vertrauen",
+ "title": "Sie werden mir nie mehr vertrauen.",
+ "cta": "kurs-bio",
+ "hero": "noah0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 380,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie werden mir nie mehr vertrauen.“",
+   "card": [
+    "Einmal geflunkert.",
+    "*Papas Handy piepst.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Noah ist elf, und vor einer Stunde hat er „Hab ich schon“ gesagt. Jetzt piepst Papas Handy: Hausübung fehlt. Und Papa setzt sich zu ihm – mit Noahs Busfahrplan in der Hand.",
+  "block1": "„Nie mehr“ ist ein Etikett. Noah klebt es ganz oben drauf, auf den ganzen Noah. Dabei ist der Riss nur an einer Stelle.",
+  "rehook1": "Was der Busfahrplan damit zu tun hat, zeig ich dir gleich.",
+  "block2": "Papa nimmt ein Blatt. „Wobei vertrauen wir dir? Schauen wir in die Schubladen.“ Erste: der Bus zum Training. Seit September fährt Noah jeden Montag allein. Und hat der Bus Verspätung, ruft er selbst an. Zweite: Valerie. Wenn Mama zum Bäcker geht, passt Noah auf seine Schwester auf. Dritte: die Hausübung. Da steht ein einziger Dienstag. „Hab ich schon.“ Noah schaut auf den Riss. „Das war echt blöd.“ Papa nickt. „Ja. Das eine.“",
+  "rehook2": "Gleicher Noah. Ganz anderes Bild.",
+  "block3": "Beim Bus sagt Noah es, wenn etwas nicht klappt. Darum der Busfahrplan. Genau das braucht die Hausübung: „Noch nicht fertig“ ist ab jetzt ein erlaubter Satz. Am Donnerstag sitzt Noah über Nummer drei. Er geht zu Papa. „Noch nicht fertig. Die versteh ich nicht.“ Papa setzt sich dazu. Und das Etikett fällt ab.",
+  "closing": "Welches „nie mehr“ hast du von deinem Kind schon gehört?",
+  "cta": "Wie du mit deinem Kind so ein „nie mehr“ in Schubladen zerlegst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Welches „nie mehr“ hast du",
+  "von deinem Kind schon gehört?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 120,
+     "y": 1100,
+     "w": 120,
+     "h": 120,
+     "night": true,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 560,
+     "w": 600,
+     "h": 150,
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "handy0",
+     "type": "prop",
+     "kind": "phone",
+     "x": 760,
+     "y": 1294,
+     "w": 50,
+     "h": 84,
+     "screen": "#6B5E7A",
+     "z": 3.7,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "handy_l1",
+     "type": "prop",
+     "kind": "phone",
+     "x": 760,
+     "y": 1294,
+     "w": 50,
+     "h": 84,
+     "screen": "#FFF1B0",
+     "z": 3.75,
+     "enter": "none",
+     "in": "Jetzt piepst",
+     "out": "Nie mehr ist"
+    },
+    {
+     "id": "plan",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 610,
+     "y": 1300,
+     "w": 160,
+     "h": 76,
+     "text": [
+      "Bus",
+      "Mo 16:10"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "Busfahrplan in der Hand",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#8FA8C8",
+     "pants": "#4F566B",
+     "id": "papa0",
+     "x": 930,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Papa nimmt ein Blatt",
+       "mood": "smile"
+      },
+      {
+       "at": "Noah schaut auf",
+       "mood": "neutral"
+      },
+      {
+       "at": "Papa nickt",
+       "mood": "smile"
+      },
+      {
+       "at": "Papa setzt sich dazu",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Schauen wir in die",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Wobei vertrauen",
+       "end:in die Schubladen"
+      ],
+      [
+       "Ja Das eine",
+       "end:Das eine"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "Und Papa setzt sich",
+       "x": 790,
+       "dur": 1.4
+      },
+      {
+       "at": "Papa setzt sich dazu",
+       "x": 560,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#E3A857",
+     "pants": "#4B4F63",
+     "id": "noah0",
+     "x": 330,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Jetzt piepst",
+       "mood": "scared"
+      },
+      {
+       "at": "Und Papa setzt sich",
+       "mood": "worried"
+      },
+      {
+       "at": "Dabei ist der Riss",
+       "mood": "open"
+      },
+      {
+       "at": "Erste der Bus",
+       "mood": "neutral"
+      },
+      {
+       "at": "ruft er selbst an",
+       "mood": "smile"
+      },
+      {
+       "at": "Noah schaut auf",
+       "mood": "sad"
+      },
+      {
+       "at": "Ja Das eine",
+       "mood": "open"
+      },
+      {
+       "at": "Gleicher Noah",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Donnerstag sitzt",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa setzt sich dazu",
+       "mood": "happy"
+      },
+      {
+       "at": "Und das Etikett",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Am Donnerstag sitzt",
+       "kind": "think",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Das war echt",
+       "end:echt blöd"
+      ],
+      [
+       "Noch nicht fertig Die",
+       "end:versteh ich nicht"
+      ]
+     ],
+     "hop": "Und das Etikett"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "noah0",
+     "text": "Sie werden mir *nie* mehr vertrauen.",
+     "x": 470,
+     "y": 990,
+     "maxW": 300,
+     "size": 34,
+     "in": "always",
+     "out": "Jetzt piepst"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 220,
+     "y": 1100,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Was der Busfahrplan"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Noah, elf: *„Hab ich schon.“*",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Noah ist elf",
+     "out": "Jetzt piepst"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Papas Handy: *Hausübung fehlt*",
+     "x": 540,
+     "y": 500,
+     "color": "rose",
+     "in": "Jetzt piepst",
+     "out": "Und Papa setzt sich"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Papa bringt *den Busfahrplan*",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Und Papa setzt sich",
+     "out": "Nie mehr ist"
+    }
+   ]
+  },
+  {
+   "at": "Nie mehr ist",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "etikett1",
+     "type": "stamp",
+     "text": "nie mehr",
+     "x": 560,
+     "y": 640,
+     "rot": -0.08,
+     "size": 100,
+     "in": "ein Etikett",
+     "out": "Papa nimmt ein Blatt"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "auf dem *ganzen* Noah",
+     "x": 560,
+     "y": 840,
+     "color": "plum",
+     "in": "auf den ganzen Noah",
+     "out": "Dabei ist der Riss"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "der Riss: *nur an einer Stelle*",
+     "x": 560,
+     "y": 840,
+     "color": "rose",
+     "in": "Dabei ist der Riss",
+     "out": "Was der Busfahrplan"
+    }
+   ]
+  },
+  {
+   "at": "Was der Busfahrplan",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 610,
+     "y": 1190,
+     "size": 80,
+     "in": "Busfahrplan damit",
+     "out": "Papa nimmt ein Blatt"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "der *Busfahrplan*?",
+     "x": 560,
+     "y": 840,
+     "color": "plum",
+     "in": "Busfahrplan damit",
+     "out": "Papa nimmt ein Blatt"
+    }
+   ]
+  },
+  {
+   "at": "Papa nimmt ein Blatt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "bp1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Wobei vertrauen wir *dir*?",
+     "x": 660,
+     "y": 960,
+     "maxW": 280,
+     "size": 36,
+     "in": "Wobei vertrauen",
+     "out": "Erste der Bus"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "in die Schubladen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*Vertrauen*",
+        "color": "idea",
+        "size": 38,
+        "in": "in die Schubladen"
+       }
+      ],
+      [
+       {
+        "id": "bus",
+        "label": "Bus zum Training",
+        "emptyLabel": "?",
+        "color": "baby",
+        "size": 30,
+        "in": "in die Schubladen+0.3",
+        "states": [
+         {
+          "at": "in die Schubladen",
+          "state": "empty"
+         },
+         {
+          "at": "Erste der Bus",
+          "state": "normal"
+         },
+         {
+          "at": "Beim Bus sagt",
+          "state": "glow"
+         },
+         {
+          "at": "Darum der Busfahrplan",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "val",
+        "label": "auf Valerie aufpassen",
+        "emptyLabel": "?",
+        "color": "fresh",
+        "size": 30,
+        "in": "in die Schubladen+0.5",
+        "states": [
+         {
+          "at": "in die Schubladen",
+          "state": "empty"
+         },
+         {
+          "at": "Zweite Valerie",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "hu",
+        "label": "Hausübung",
+        "emptyLabel": "?",
+        "color": "kids",
+        "size": 30,
+        "in": "in die Schubladen+0.7",
+        "states": [
+         {
+          "at": "in die Schubladen",
+          "state": "empty"
+         },
+         {
+          "at": "Dritte die Hausübung",
+          "state": "normal"
+         },
+         {
+          "at": "Noah schaut auf",
+          "state": "question+red"
+         },
+         {
+          "at": "Ja Das eine",
+          "state": "red"
+         },
+         {
+          "at": "ein erlaubter Satz",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "bus",
+       "style": "gold",
+       "in": "in die Schubladen+0.3"
+      },
+      {
+       "from": "top",
+       "to": "val",
+       "style": "gold",
+       "in": "in die Schubladen+0.5"
+      },
+      {
+       "from": "top",
+       "to": "hu",
+       "style": "gold",
+       "in": "in die Schubladen+0.7"
+      }
+     ]
+    },
+    {
+     "id": "etikett2",
+     "type": "stamp",
+     "text": "nie mehr",
+     "x": 740,
+     "y": 505,
+     "rot": -0.12,
+     "size": 50,
+     "in": "in die Schubladen+0.2",
+     "keep": true,
+     "out": "Und das Etikett fällt+1.2",
+     "moves": [
+      {
+       "at": "Und das Etikett fällt",
+       "x": 760,
+       "y": 1560,
+       "dur": 1.1
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "id": "e_bus",
+     "x": 244,
+     "y": 770,
+     "w": 250,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "label": "ruft selbst an",
+     "sub": "wenn der Bus zu spät ist",
+     "in": "ruft er selbst an",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "ruft er selbst an",
+       "state": "check"
+      },
+      {
+       "at": "Beim Bus sagt",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "id": "e_val",
+     "x": 540,
+     "y": 770,
+     "w": 250,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "label": "passt auf",
+     "sub": "Mama beim Bäcker",
+     "in": "auf seine Schwester",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "auf seine Schwester",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "id": "e_hu",
+     "x": 836,
+     "y": 770,
+     "w": 250,
+     "h": 96,
+     "size": 28,
+     "color": "kids",
+     "label": "ein Dienstag",
+     "sub": "„Hab ich schon.“",
+     "in": "ein einziger Dienstag",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "ein einziger Dienstag",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Noah schaut auf",
+       "state": "shake+red"
+      },
+      {
+       "at": "ein erlaubter Satz",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "l_bus",
+     "type": "link",
+     "from": "bus",
+     "to": "e_bus",
+     "style": "gold",
+     "in": "ruft er selbst an",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_val",
+     "type": "link",
+     "from": "val",
+     "to": "e_val",
+     "style": "gold",
+     "in": "auf seine Schwester",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_hu",
+     "type": "link",
+     "from": "hu",
+     "to": "e_hu",
+     "style": "gold",
+     "in": "ein einziger Dienstag",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F2A7C3",
+     "pants": "#6B7BA8",
+     "scale": 0.85,
+     "id": "val0",
+     "x": 1000,
+     "look": "left",
+     "mood": "happy",
+     "in": "Zweite Valerie",
+     "out": "Dritte die Hausübung"
+    },
+    {
+     "id": "bn1",
+     "type": "bubble",
+     "from": "noah0",
+     "text": "Das war echt *blöd*.",
+     "x": 430,
+     "y": 1000,
+     "maxW": 260,
+     "size": 38,
+     "in": "Das war echt-0.2",
+     "out": "Papa nickt+0.3"
+    },
+    {
+     "id": "bp2",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Ja. Das *eine*.",
+     "x": 680,
+     "y": 980,
+     "maxW": 240,
+     "size": 40,
+     "in": "Ja Das eine-0.2",
+     "out": "Gleicher Noah"
+    }
+   ]
+  },
+  {
+   "at": "Gleicher Noah",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Etikett: *nie mehr*",
+     "x": 260,
+     "y": 905,
+     "color": "rose",
+     "in": "Gleicher Noah",
+     "out": "Beim Bus sagt"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Schubladen: *zwei Haken, ein Riss*",
+     "x": 700,
+     "y": 905,
+     "color": "plum",
+     "in": "Ganz anderes Bild",
+     "out": "Beim Bus sagt"
+    }
+   ]
+  },
+  {
+   "at": "Beim Bus sagt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "wie beim Bus: *selbst sagen*",
+     "x": 420,
+     "y": 905,
+     "color": "plum",
+     "in": "Beim Bus sagt",
+     "out": "Am Donnerstag sitzt"
+    },
+    {
+     "id": "l_arrow",
+     "type": "link",
+     "from": "e_bus",
+     "to": "e_neu",
+     "style": "arrow",
+     "bend": 0.2,
+     "in": "Genau das braucht",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "node",
+     "id": "e_neu",
+     "x": 836,
+     "y": 885,
+     "w": 300,
+     "h": 80,
+     "size": 26,
+     "color": "fresh",
+     "label": "„Noch nicht fertig.“",
+     "sub": "erlaubter Satz",
+     "in": "Genau das braucht",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "ein erlaubter Satz",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_neu",
+     "type": "link",
+     "from": "e_hu",
+     "to": "e_neu",
+     "style": "line",
+     "in": "Genau das braucht",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Donnerstag: *Nummer drei*",
+     "x": 420,
+     "y": 905,
+     "color": "plum",
+     "in": "Am Donnerstag sitzt",
+     "out": "Er geht zu Papa"
+    },
+    {
+     "id": "bn2",
+     "type": "bubble",
+     "from": "noah0",
+     "text": "Noch nicht fertig. Die versteh ich *nicht*.",
+     "x": 430,
+     "y": 1000,
+     "maxW": 300,
+     "size": 32,
+     "in": "Noch nicht fertig Die-0.2",
+     "out": "Papa setzt sich dazu+0.6"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Jetzt piepst",
+   "x": 760,
+   "y": 1294
+  },
+  {
+   "at": "ein Etikett",
+   "x": 560,
+   "y": 640
+  },
+  {
+   "at": "Busfahrplan damit",
+   "x": 610,
+   "y": 1300
+  },
+  {
+   "at": "in die Schubladen",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "ruft er selbst an",
+   "x": 244,
+   "y": 770
+  },
+  {
+   "at": "ein einziger Dienstag",
+   "x": 836,
+   "y": 770
+  },
+  {
+   "at": "ein erlaubter Satz",
+   "x": 836,
+   "y": 885
+  },
+  {
+   "at": "Und das Etikett fällt",
+   "x": 700,
+   "y": 505
+  }
+ ]
+}
