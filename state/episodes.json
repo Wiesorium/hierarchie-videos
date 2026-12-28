@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/sFebAESmnbxmIxvypOEJ",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 28.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-28-morgen-die-anderen-duerfen-viel-mehr",
+   "slug": "die-anderen-duerfen-viel-mehr",
+   "titel": "Die anderen dürfen viel mehr selbst regeln.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Die anderen dürfen viel mehr selbst regeln.",
+   "thema": "Pausenhof; bei Max schaut keiner, ob die Hausübung fertig ist, obwohl seine Mama dieselben Nachrichten aus der Schul-App bekommt. „Selbst regeln“ hat Schubladen: Schultasche (beide selbst), Taschengeld (Max: Mama teilt ein; Noah spart selbst und schreibt ins Heft), Hausübung (Max selbst; bei Noah fragt Mama nach jeder Nachricht nach) – zwei zu zwei. Max zeigt seiner Mama jeden Freitag seinen Plan. Schritt: Noah überträgt seine Taschengeld-Methode, eine Seite für die Hausübung im Heft; Mama schaut nur am Freitag und wartet, als die App am Mittwoch piepst.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: was Noah nicht mal vor den anderen für sich behalten kann. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Die anderen dürfen viel mehr.“"
+   },
+   "rehooks": "Nr. 30 angepasst, Nr. 12 angepasst",
+   "engagement": "E03, E02, E01, E07, E04, E08",
+   "stimme": {
+    "flow_id": "sFebAESmnbxmIxvypOEJ",
+    "hook_a": {
+     "session_id": "7vPBFAhnJavdEej1CVyl",
+     "generation_id": "GDnNOeyUOv4us07f3t9L"
+    },
+    "main": {
+     "session_id": "WKn8i3cJh2jaWJ4i5RrU",
+     "generation_id": "rL2BGPQ9FpfkuihGFlzo"
+    }
+   },
+   "dauer": {
+    "a": 81.93
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-20 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/TbaUoWamI4.mp4",
+    "antwort": [
+     {
+      "postId": "cmy6rgeu200qdpk07365xcu01",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy6rgeuq00qepk07utom700c",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy6rgev700qfpk07y4ard02o",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy6rgewz00qgpk07pfalk3vl",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-28",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 117",
+   "reihe": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "angst": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "zeile": 117,
+   "kind": "Noah, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/sFebAESmnbxmIxvypOEJ",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 28.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-28-morgen-wenn-mamas-handy-aufleuchtet",
    "slug": "wenn-mamas-handy-aufleuchtet",
    "titel": "Ich krieg Angst, wenn Mamas Handy aufleuchtet.",

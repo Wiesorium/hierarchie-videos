@@ -2244,10 +2244,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Die anderen dürfen viel mehr selbst regeln.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-28-morgen-die-anderen-duerfen-viel-mehr",
+     "titel": "Die anderen dürfen viel mehr selbst regeln.",
+     "online": "2027-02-20 12:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-28"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
