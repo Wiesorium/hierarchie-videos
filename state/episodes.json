@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/sFebAESmnbxmIxvypOEJ",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 28.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-28-morgen-sie-meldet-jede-kleinigkeit",
+   "slug": "sie-meldet-jede-kleinigkeit",
+   "titel": "Sie meldet jede Kleinigkeit.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Sie meldet jede Kleinigkeit.",
+   "thema": "Klasse 1c; Noahs Mathe-Heft liegt daheim, Frau Haas geht mit dem Tablet durch die Reihen; bei Tarik kam letzte Woche keine Nachricht. Frau Haas meldet nur, was sie selber finden muss. Zwei Schubladen „Wer sagt es zuerst?“: Ich finde es (Noahs Hausübung vom Montag – Nachricht an Mama) und Das Kind sagt es mir (Tarik: „Heft vergessen, ich bring’s morgen“ – keine Nachricht; Noah beim Fußball mit dem Trainer). Zuerst-Regel. Schritt: Noah sagt am Donnerstag selbst, dass das Lineal fehlt; das Tablet bleibt liegen.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir in die Kommentare: selbst sagen oder warten?",
+   "hooks": {
+    "a": "„Sie meldet jede Kleinigkeit.“"
+   },
+   "rehooks": "Nr. 29 angepasst, Nr. 37 angepasst",
+   "engagement": "E03, E01, E08, E07, E09",
+   "stimme": {
+    "flow_id": "sFebAESmnbxmIxvypOEJ",
+    "hook_a": {
+     "session_id": "oFFEQ0n7v8cTaOC2Pap7",
+     "generation_id": "TLQN9QqCyT5FsEV6xFo5"
+    },
+    "main": {
+     "session_id": "iqjxjSeBOC1aGG5lQrbL",
+     "generation_id": "1yRcpJ47gNg6R9n2Ybpx"
+    }
+   },
+   "dauer": {
+    "a": 82.43
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-24 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/cgHCRio2XK.mp4",
+    "antwort": [
+     {
+      "postId": "cmy6rh9i300rkpk077mrzojuv",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy6rh9im00rlpk073ogudmf4",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy6rh9j700rmpk079nt5nzl3",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy6rh9l000rnpk07eoppi8iw",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-28",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 117",
+   "reihe": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "angst": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "zeile": 117,
+   "kind": "Noah, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/sFebAESmnbxmIxvypOEJ",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 28.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-28-morgen-nicht-mal-vor-den-anderen",
    "slug": "nicht-mal-vor-den-anderen",
    "titel": "Ich kann nix mehr für mich behalten – nicht mal vor den anderen.",

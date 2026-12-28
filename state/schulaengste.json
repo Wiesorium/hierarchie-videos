@@ -2264,10 +2264,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Sie meldet jede Kleinigkeit.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-28-morgen-sie-meldet-jede-kleinigkeit",
+     "titel": "Sie meldet jede Kleinigkeit.",
+     "online": "2027-02-24 09:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-28"
     },
     {
      "winkel": "Reaktion Mitschüler",
