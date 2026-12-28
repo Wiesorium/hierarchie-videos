@@ -1,0 +1,807 @@
+{
+ "slug": "sie-meldet-jede-kleinigkeit",
+ "title": "Sie meldet jede Kleinigkeit.",
+ "cta": "kommentieren",
+ "hero": "noah0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 380,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie meldet jede Kleinigkeit.“",
+   "card": [
+    "Mathe-Heft vergessen.",
+    "*Frau Haas kommt näher.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Noah ist elf, und sein Mathe-Heft liegt daheim auf dem Schreibtisch. Frau Haas geht mit dem Tablet durch die Reihen. Letzte Woche hatte Tarik sein Heft auch nicht – und seine Mama hat nichts bekommen.",
+  "block1": "Frau Haas meldet nicht jede Kleinigkeit. Sie meldet die, die sie selber finden muss.",
+  "rehook1": "Schau, was passiert, wenn nur eine Sache anders ist.",
+  "block2": "Nach der Stunde fragt Noah nach. Frau Haas zeichnet zwei Schubladen: Wer sagt es zuerst? Links: Ich finde es. Da steht Noahs Hausübung vom Montag, mit Nachricht an Mama. Rechts: Das Kind sagt es mir. Da steht Tarik: „Heft vergessen, ich bring's morgen.“ Keine Nachricht. Noah zeigt nach links. „Da bin immer ich.“ Dabei kennt Noah die rechte Schublade: Beim Fußball sagt er dem Trainer selbst, wenn die Schienbeinschoner daheim liegen.",
+  "rehook2": "Ich nenne das die Zuerst-Regel. Wer's zuerst sagt, behält es in der Hand.",
+  "block3": "Am Donnerstag fehlt Noahs Lineal. Vor der Stunde geht er zum Lehrertisch. „Frau Haas, ich hab kein Lineal. Ich borg mir eins von Tarik.“ Frau Haas nickt. Das Tablet bleibt liegen. Und Mamas Handy bleibt heute dunkel.",
+  "closing": "Würde dein Kind es zuerst selbst sagen – oder warten, bis es jemand findet?",
+  "cta": "Schreib mir in die Kommentare: selbst sagen oder warten?"
+ },
+ "question": [
+  "Würde dein Kind es zuerst selbst sagen –",
+  "oder warten, bis es jemand findet?"
+ ],
+ "endcard": {
+  "title": "Schreib's mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Selbst sagen",
+   "oder warten?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 110,
+     "y": 1040,
+     "w": 130,
+     "h": 130,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 600,
+     "y": 700,
+     "w": 560,
+     "h": 280,
+     "text": [
+      "Mathe"
+     ],
+     "size": 56,
+     "in": "start",
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 860,
+     "w": 340,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bank_n",
+     "type": "prop",
+     "kind": "desk",
+     "x": 230,
+     "w": 400,
+     "h": 110,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "teacher",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#9ED2B8",
+     "pants": "#5B5F7A",
+     "id": "haas0",
+     "x": 900,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Nach der Stunde",
+       "mood": "smile"
+      },
+      {
+       "at": "Da bin immer ich",
+       "mood": "open"
+      },
+      {
+       "at": "Frau Haas nickt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "zeichnet zwei Schubladen",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Wer sagt es zuerst",
+       "end:Wer sagt es zuerst"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "Frau Haas geht",
+       "x": 720,
+       "dur": 2.2
+      },
+      {
+       "at": "Nach der Stunde",
+       "x": 900,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "id": "tablet",
+     "type": "prop",
+     "kind": "phone",
+     "x": 800,
+     "y": 1250,
+     "w": 120,
+     "h": 86,
+     "screen": "#CFE7F5",
+     "z": 3.9,
+     "in": "always",
+     "keep": true,
+     "out": "Nach der Stunde",
+     "moves": [
+      {
+       "at": "Frau Haas geht",
+       "x": 620,
+       "y": 1250,
+       "dur": 2.2
+      }
+     ]
+    },
+    {
+     "id": "tablet2",
+     "type": "prop",
+     "kind": "phone",
+     "x": 800,
+     "y": 1295,
+     "w": 120,
+     "h": 86,
+     "screen": "#CFE7F5",
+     "z": 3.7,
+     "in": "Nach der Stunde",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F09A5B",
+     "pants": "#4F5A73",
+     "id": "tarik0",
+     "x": 120,
+     "look": "right",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Da steht Tarik",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#E3A857",
+     "pants": "#4B4F63",
+     "id": "noah0",
+     "x": 320,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Haas geht",
+       "mood": "scared"
+      },
+      {
+       "at": "Letzte Woche",
+       "mood": "worried"
+      },
+      {
+       "at": "Frau Haas meldet nicht",
+       "mood": "open"
+      },
+      {
+       "at": "Noah zeigt nach links",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei kennt Noah",
+       "mood": "neutral"
+      },
+      {
+       "at": "Beim Fußball",
+       "mood": "smile"
+      },
+      {
+       "at": "Am Donnerstag fehlt",
+       "mood": "worried"
+      },
+      {
+       "at": "Frau Haas nickt",
+       "mood": "happy"
+      },
+      {
+       "at": "Und Mamas Handy",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Noah zeigt nach links",
+       "kind": "point",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Da bin immer ich",
+       "end:Da bin immer ich"
+      ],
+      [
+       "Frau Haas ich hab",
+       "end:von Tarik"
+      ]
+     ],
+     "hop": "Und Mamas Handy",
+     "moves": [
+      {
+       "at": "Nach der Stunde",
+       "x": 560,
+       "dur": 1.2
+      },
+      {
+       "at": "Am Donnerstag fehlt",
+       "x": 320,
+       "dur": 0.8
+      },
+      {
+       "at": "Vor der Stunde geht",
+       "x": 600,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "noah0",
+     "text": "Sie meldet *jede* Kleinigkeit.",
+     "x": 440,
+     "y": 1000,
+     "maxW": 280,
+     "size": 36,
+     "in": "always",
+     "out": "Frau Haas geht"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 210,
+     "y": 1090,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Schau was passiert"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Noah, elf: *Heft daheim*",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Noah ist elf",
+     "out": "Frau Haas geht"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Frau Haas *kommt näher*",
+     "x": 540,
+     "y": 500,
+     "color": "rose",
+     "in": "Frau Haas geht",
+     "out": "Letzte Woche"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "letzte Woche Tarik: *keine Nachricht*",
+     "x": 540,
+     "y": 500,
+     "color": "plum",
+     "in": "Letzte Woche",
+     "out": "Frau Haas meldet nicht"
+    }
+   ]
+  },
+  {
+   "at": "Frau Haas meldet nicht",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st1",
+     "type": "stamp",
+     "text": "jede?",
+     "x": 600,
+     "y": 640,
+     "rot": -0.08,
+     "size": 90,
+     "in": "jede Kleinigkeit"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "nur, was sie *selber finden* muss",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "selber finden"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "*eine* Sache anders",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Nach der Stunde",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 400,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "zwei Schubladen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "eine *Kleinigkeit*",
+        "color": "idea",
+        "size": 36,
+        "in": "zwei Schubladen"
+       }
+      ],
+      [
+       {
+        "id": "find",
+        "label": "Ich finde es",
+        "emptyLabel": "?",
+        "color": "kids",
+        "size": 32,
+        "in": "zwei Schubladen+0.2",
+        "states": [
+         {
+          "at": "zwei Schubladen",
+          "state": "empty"
+         },
+         {
+          "at": "Links Ich finde",
+          "state": "normal"
+         },
+         {
+          "at": "Noah zeigt nach links",
+          "state": "question+red"
+         },
+         {
+          "at": "Dabei kennt Noah",
+          "state": "red"
+         },
+         {
+          "at": "Ich nenne das",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "say",
+        "label": "Das Kind sagt es mir",
+        "emptyLabel": "?",
+        "color": "fresh",
+        "size": 32,
+        "in": "zwei Schubladen+0.4",
+        "states": [
+         {
+          "at": "zwei Schubladen",
+          "state": "empty"
+         },
+         {
+          "at": "Rechts Das Kind",
+          "state": "normal"
+         },
+         {
+          "at": "Ich nenne das",
+          "state": "gold+glow"
+         },
+         {
+          "at": "Frau Haas nickt",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "find",
+       "style": "gold",
+       "in": "zwei Schubladen+0.2"
+      },
+      {
+       "from": "top",
+       "to": "say",
+       "style": "gold",
+       "in": "zwei Schubladen+0.4"
+      }
+     ]
+    },
+    {
+     "id": "bh1",
+     "type": "bubble",
+     "from": "haas0",
+     "text": "Wer sagt es *zuerst*?",
+     "x": 680,
+     "y": 945,
+     "maxW": 280,
+     "size": 36,
+     "in": "Wer sagt es zuerst",
+     "out": "Links Ich finde"
+    },
+    {
+     "type": "node",
+     "y": 770,
+     "h": 96,
+     "size": 28,
+     "color": "kids",
+     "keep": true,
+     "out": "end",
+     "id": "e_l",
+     "x": 327,
+     "w": 340,
+     "label": "Noah, Montag: Hausübung",
+     "sub": "Nachricht an Mama",
+     "in": "Da steht Noahs",
+     "states": [
+      {
+       "at": "Da steht Noahs",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Noah zeigt nach links",
+       "state": "shake+red"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "y": 770,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "e_r",
+     "x": 650,
+     "w": 196,
+     "label": "Tarik: Heft",
+     "sub": "keine Nachricht",
+     "in": "Da steht Tarik",
+     "states": [
+      {
+       "at": "Keine Nachricht",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "y": 770,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "e_r2",
+     "x": 856,
+     "w": 196,
+     "label": "Fußball",
+     "sub": "Noah sagt's selbst",
+     "in": "Beim Fußball",
+     "states": [
+      {
+       "at": "Beim Fußball",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "l_l",
+     "type": "link",
+     "from": "find",
+     "to": "e_l",
+     "style": "gold",
+     "in": "Da steht Noahs",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_r",
+     "type": "link",
+     "from": "say",
+     "to": "e_r",
+     "style": "gold",
+     "in": "Da steht Tarik",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_r2",
+     "type": "link",
+     "from": "say",
+     "to": "e_r2",
+     "style": "gold",
+     "in": "Beim Fußball",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bt1",
+     "type": "bubble",
+     "from": "tarik0",
+     "text": "Heft vergessen, ich bring's *morgen*.",
+     "x": 330,
+     "y": 1010,
+     "maxW": 300,
+     "size": 30,
+     "in": "Da steht Tarik",
+     "out": "Keine Nachricht+0.6"
+    },
+    {
+     "id": "bn1",
+     "type": "bubble",
+     "from": "noah0",
+     "text": "Da bin immer *ich*.",
+     "x": 400,
+     "y": 1040,
+     "maxW": 260,
+     "size": 38,
+     "in": "Da bin immer ich-0.2",
+     "out": "Dabei kennt Noah"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Noah kennt *die rechte* schon",
+     "x": 430,
+     "y": 905,
+     "color": "plum",
+     "in": "Dabei kennt Noah",
+     "out": "Ich nenne das"
+    }
+   ]
+  },
+  {
+   "at": "Ich nenne das",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st2",
+     "type": "stamp",
+     "text": "Zuerst-Regel",
+     "x": 470,
+     "y": 960,
+     "rot": -0.07,
+     "size": 60,
+     "in": "die Zuerst-Regel"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "wer's zuerst sagt, *behält es in der Hand*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "zuerst sagt behält"
+    }
+   ]
+  },
+  {
+   "at": "Am Donnerstag fehlt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Donnerstag: *Lineal fehlt*",
+     "x": 450,
+     "y": 905,
+     "color": "plum",
+     "in": "Am Donnerstag fehlt",
+     "out": "Frau Haas ich hab"
+    },
+    {
+     "id": "bn2",
+     "type": "bubble",
+     "from": "noah0",
+     "text": "Frau Haas, ich hab kein Lineal. Ich borg mir eins von *Tarik*.",
+     "x": 470,
+     "y": 1000,
+     "maxW": 320,
+     "size": 30,
+     "in": "Frau Haas ich hab-0.2",
+     "out": "Das Tablet bleibt"
+    },
+    {
+     "type": "node",
+     "y": 885,
+     "h": 80,
+     "size": 26,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "id": "e_r3",
+     "x": 753,
+     "w": 320,
+     "label": "Noah: Lineal",
+     "sub": "selbst gesagt – keine Nachricht",
+     "in": "Frau Haas nickt",
+     "states": [
+      {
+       "at": "Frau Haas nickt",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_r3",
+     "type": "link",
+     "from": "say",
+     "to": "e_r3",
+     "style": "line",
+     "in": "Frau Haas nickt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Tablet *bleibt liegen*",
+     "x": 450,
+     "y": 990,
+     "color": "plum",
+     "in": "Das Tablet bleibt",
+     "out": "Und Mamas Handy"
+    },
+    {
+     "id": "handy_m",
+     "type": "prop",
+     "kind": "phone",
+     "x": 990,
+     "y": 1010,
+     "w": 70,
+     "h": 116,
+     "screen": "#6B5E7A",
+     "in": "Und Mamas Handy",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Mamas Handy: *bleibt dunkel*",
+     "x": 450,
+     "y": 990,
+     "color": "rose",
+     "in": "Und Mamas Handy",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Letzte Woche hatte",
+   "x": 540,
+   "y": 500
+  },
+  {
+   "at": "Frau Haas meldet nicht",
+   "x": 600,
+   "y": 640
+  },
+  {
+   "at": "zwei Schubladen",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Da steht Noahs",
+   "x": 327,
+   "y": 770
+  },
+  {
+   "at": "Keine Nachricht",
+   "x": 650,
+   "y": 770
+  },
+  {
+   "at": "Noah zeigt nach links",
+   "x": 327,
+   "y": 653
+  },
+  {
+   "at": "die Zuerst-Regel",
+   "x": 470,
+   "y": 960
+  },
+  {
+   "at": "Das Tablet bleibt",
+   "x": 800,
+   "y": 1295
+  }
+ ]
+}

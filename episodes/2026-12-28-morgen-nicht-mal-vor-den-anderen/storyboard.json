@@ -1,0 +1,846 @@
+{
+ "slug": "nicht-mal-vor-den-anderen",
+ "title": "Ich kann nix mehr für mich behalten – nicht mal vor den anderen.",
+ "cta": "teilen",
+ "hero": "noah0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 540,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Nicht mal vor den anderen.“",
+   "card": [
+    "Mama fragt am Schultor.",
+    "*Alle hören mit.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Ich kann nix mehr für mich behalten“, sagt Noah. Noah ist elf, und am Schultor fragt Mama vor Tarik und Zoe: „Hast du die Hausübung nachgebracht?“ Dabei hat in der Klasse keiner gemerkt, dass sie gefehlt hat.",
+  "block1": "Für Noah fühlt es sich an, als wüssten jetzt alle alles. Aber was die anderen wissen, liegt in drei Schubladen. Und nur eine hat ein Loch.",
+  "rehook1": "Das ergibt gleich Sinn, wenn du die drei nebeneinander siehst.",
+  "block2": "Auf dem Heimweg fragt Mama: „Woher wissen die anderen was über dich?“ Erste Schublade: selbst gesehen. Beim Laufen war Noah Letzter, das haben alle gesehen. Zweite: von Noah erzählt. Das mit dem Fahrrad weiß nur Tarik. Das entscheidet Noah selbst. Dritte: aus der Schul-App. Da liegt genau eine Sache: die Frage am Schultor. Noah tippt drauf. „Da ist das Loch.“",
+  "rehook2": "Mal ehrlich: Was fragst du als Erstes, wenn dein Kind aus dem Schultor kommt?",
+  "block3": "Mama wollte nur wissen, ob alles passt. Wer daneben steht, hat sie gar nicht gesehen. Also stopfen die beiden das Loch: Was aus der App kommt, besprechen sie daheim. Am Schultor fragt Mama nur: „Hunger?“ Am nächsten Tag stehen Tarik und Zoe wieder daneben. „Hunger?“ „Voll.“ Und daheim erzählt Noah von selbst.",
+  "closing": "Was fragst du am Schultor – und was erst daheim?",
+  "cta": "Schick das jemandem, der sein Kind von der Schule abholt."
+ },
+ "question": [
+  "Was fragst du am Schultor –",
+  "und was erst daheim?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "an alle, die ihr Kind",
+   "von der Schule abholen"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tor",
+     "type": "prop",
+     "kind": "door",
+     "x": 930,
+     "w": 200,
+     "h": 380,
+     "color": "#E58E8E",
+     "text": "Schule",
+     "size": 36,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "baum_p",
+     "type": "prop",
+     "kind": "tree",
+     "x": 90,
+     "w": 240,
+     "h": 500,
+     "z": 0.3,
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F09A5B",
+     "pants": "#4F5A73",
+     "id": "tarik0",
+     "x": 140,
+     "look": "right",
+     "mood": "neutral",
+     "out": "Auf dem Heimweg+1.0",
+     "moods": [
+      {
+       "at": "Hast du die Hausübung",
+       "mood": "open"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Auf dem Heimweg",
+       "x": -220,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#B99BD6",
+     "pants": "#4F6A8F",
+     "id": "zoe0",
+     "x": 290,
+     "look": "right",
+     "mood": "neutral",
+     "out": "Auf dem Heimweg+1.0",
+     "moods": [
+      {
+       "at": "nachgebracht",
+       "mood": "wow"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Auf dem Heimweg",
+       "x": -120,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#E3A857",
+     "pants": "#4B4F63",
+     "id": "noah0",
+     "x": 520,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "nachgebracht",
+       "mood": "scared"
+      },
+      {
+       "at": "Für Noah fühlt",
+       "mood": "sad"
+      },
+      {
+       "at": "Auf dem Heimweg",
+       "mood": "neutral"
+      },
+      {
+       "at": "Das entscheidet Noah",
+       "mood": "smile"
+      },
+      {
+       "at": "Noah tippt drauf",
+       "mood": "worried"
+      },
+      {
+       "at": "Also stopfen",
+       "mood": "smile"
+      },
+      {
+       "at": "Voll",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Noah tippt drauf",
+       "kind": "point",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Da ist das Loch",
+       "end:Da ist das Loch"
+      ],
+      [
+       "Voll",
+       "end:Voll"
+      ]
+     ],
+     "hop": "Voll"
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#4FA3A5",
+     "pants": "#5B5F7A",
+     "id": "mama0",
+     "x": 770,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat in",
+       "mood": "neutral"
+      },
+      {
+       "at": "Auf dem Heimweg",
+       "mood": "smile"
+      },
+      {
+       "at": "Da ist das Loch",
+       "mood": "open"
+      },
+      {
+       "at": "Also stopfen",
+       "mood": "smile"
+      },
+      {
+       "at": "Voll",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Hast du die Hausübung",
+       "end:nachgebracht"
+      ],
+      [
+       "Woher wissen",
+       "end:was über dich"
+      ],
+      [
+       "nur Hunger",
+       "end:nur Hunger"
+      ],
+      [
+       "Hunger#2",
+       "end:Hunger#2"
+      ]
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "noah0",
+     "text": "Nicht mal vor den *anderen*.",
+     "x": 560,
+     "y": 1040,
+     "maxW": 280,
+     "size": 36,
+     "in": "always",
+     "out": "Noah ist elf"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 410,
+     "y": 1100,
+     "size": 68,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Auf dem Heimweg"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Noah, elf",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Noah ist elf",
+     "out": "vor Tarik und Zoe"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "daneben: *Tarik und Zoe*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "vor Tarik und Zoe",
+     "out": "Dabei hat in"
+    },
+    {
+     "id": "bm1",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Hast du die Hausübung *nachgebracht*?",
+     "x": 560,
+     "y": 930,
+     "maxW": 330,
+     "size": 34,
+     "in": "Hast du die Hausübung",
+     "out": "Für Noah fühlt"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "in der Klasse: *keiner hat's gemerkt*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat in",
+     "out": "Für Noah fühlt"
+    }
+   ]
+  },
+  {
+   "at": "Für Noah fühlt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st1",
+     "type": "stamp",
+     "text": "alle alles?",
+     "x": 540,
+     "y": 620,
+     "rot": -0.08,
+     "size": 80,
+     "in": "alle alles",
+     "out": "Aber was die"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Aber was die",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Was die anderen *wissen*",
+        "color": "idea",
+        "size": 34,
+        "in": "Aber was die"
+       }
+      ],
+      [
+       {
+        "id": "ges",
+        "label": "selbst gesehen",
+        "emptyLabel": "?",
+        "color": "baby",
+        "size": 30,
+        "in": "drei Schubladen",
+        "states": [
+         {
+          "at": "drei Schubladen",
+          "state": "empty"
+         },
+         {
+          "at": "Erste Schublade",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "erz",
+        "label": "von Noah erzählt",
+        "emptyLabel": "?",
+        "color": "fresh",
+        "size": 30,
+        "in": "drei Schubladen+0.2",
+        "states": [
+         {
+          "at": "drei Schubladen",
+          "state": "empty"
+         },
+         {
+          "at": "Zweite von Noah",
+          "state": "normal"
+         },
+         {
+          "at": "Das entscheidet Noah",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "app",
+        "label": "aus der Schul-App",
+        "emptyLabel": "?",
+        "color": "kids",
+        "size": 30,
+        "in": "drei Schubladen+0.4",
+        "states": [
+         {
+          "at": "drei Schubladen",
+          "state": "empty"
+         },
+         {
+          "at": "ein Loch",
+          "state": "empty+glow"
+         },
+         {
+          "at": "Dritte aus der",
+          "state": "normal"
+         },
+         {
+          "at": "Noah tippt drauf",
+          "state": "question+red"
+         },
+         {
+          "at": "Mal ehrlich",
+          "state": "red"
+         },
+         {
+          "at": "Am Schultor fragt",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "ges",
+       "style": "gold",
+       "in": "drei Schubladen"
+      },
+      {
+       "from": "top",
+       "to": "erz",
+       "style": "gold",
+       "in": "drei Schubladen+0.2"
+      },
+      {
+       "from": "top",
+       "to": "app",
+       "style": "gold",
+       "in": "drei Schubladen+0.4"
+      }
+     ]
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "eine hat *ein Loch*",
+     "x": 540,
+     "y": 800,
+     "color": "rose",
+     "in": "nur eine hat",
+     "out": "Das ergibt gleich"
+    }
+   ]
+  },
+  {
+   "at": "Das ergibt gleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "drei *nebeneinander*",
+     "x": 540,
+     "y": 800,
+     "color": "plum",
+     "in": "Das ergibt gleich"
+    }
+   ]
+  },
+  {
+   "at": "Auf dem Heimweg",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "bm2",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Woher wissen die anderen was über *dich*?",
+     "x": 580,
+     "y": 950,
+     "maxW": 330,
+     "size": 32,
+     "in": "Woher wissen",
+     "out": "Erste Schublade"
+    },
+    {
+     "type": "node",
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "e_ges",
+     "x": 244,
+     "label": "Laufen: Letzter",
+     "sub": "haben alle gesehen",
+     "in": "Beim Laufen"
+    },
+    {
+     "type": "node",
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "e_erz",
+     "x": 540,
+     "label": "Fahrrad",
+     "sub": "weiß nur Tarik",
+     "in": "Das mit dem Fahrrad",
+     "states": [
+      {
+       "at": "Das entscheidet Noah",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "y": 770,
+     "w": 260,
+     "h": 96,
+     "size": 28,
+     "color": "kids",
+     "keep": true,
+     "out": "end",
+     "id": "e_app",
+     "x": 836,
+     "label": "die Frage",
+     "sub": "am Schultor",
+     "in": "die Frage am Schultor",
+     "states": [
+      {
+       "at": "die Frage am Schultor",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Noah tippt drauf",
+       "state": "shake+red"
+      },
+      {
+       "at": "Mal ehrlich",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "l_g",
+     "type": "link",
+     "from": "ges",
+     "to": "e_ges",
+     "style": "gold",
+     "in": "Beim Laufen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_e",
+     "type": "link",
+     "from": "erz",
+     "to": "e_erz",
+     "style": "gold",
+     "in": "Das mit dem Fahrrad",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l_a",
+     "type": "link",
+     "from": "app",
+     "to": "e_app",
+     "style": "gold",
+     "in": "die Frage am Schultor",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "entscheidet *Noah selbst*",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Das entscheidet Noah",
+     "out": "Dritte aus der"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "genau *eine* Sache",
+     "x": 450,
+     "y": 905,
+     "color": "rose",
+     "in": "Da liegt genau",
+     "out": "Noah tippt drauf"
+    },
+    {
+     "id": "bn1",
+     "type": "bubble",
+     "from": "noah0",
+     "text": "Da ist das *Loch*.",
+     "x": 470,
+     "y": 1030,
+     "maxW": 260,
+     "size": 40,
+     "in": "Da ist das Loch-0.2",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Was fragst du *als Erstes*?",
+     "x": 450,
+     "y": 905,
+     "color": "rose",
+     "in": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mama wollte nur",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Mama wollte nur *wissen, ob's passt*.",
+     "x": 450,
+     "y": 905,
+     "color": "plum",
+     "in": "Mama wollte nur",
+     "out": "Also stopfen"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Loch stopfen: *App-Sachen daheim*",
+     "x": 450,
+     "y": 905,
+     "color": "rose",
+     "in": "Also stopfen",
+     "out": "Am nächsten Tag"
+    },
+    {
+     "type": "node",
+     "y": 885,
+     "w": 240,
+     "h": 80,
+     "size": 26,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "id": "e_app2",
+     "x": 836,
+     "label": "am Schultor nur:",
+     "sub": "Hunger?",
+     "in": "Am Schultor fragt",
+     "states": [
+      {
+       "at": "Am Schultor fragt",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_a2",
+     "type": "link",
+     "from": "e_app",
+     "to": "e_app2",
+     "style": "line",
+     "in": "Am Schultor fragt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bm3",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "*Hunger?*",
+     "x": 600,
+     "y": 980,
+     "maxW": 220,
+     "size": 44,
+     "in": "nur Hunger",
+     "out": "Am nächsten Tag"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F09A5B",
+     "pants": "#4F5A73",
+     "id": "tarik1",
+     "x": 140,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "slide",
+     "keep": true,
+     "out": "end",
+     "in": "Am nächsten Tag",
+     "moods": [
+      {
+       "at": "Voll",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#B99BD6",
+     "pants": "#4F6A8F",
+     "id": "zoe1",
+     "x": 290,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "slide",
+     "keep": true,
+     "out": "end",
+     "in": "Am nächsten Tag+0.2",
+     "moods": [
+      {
+       "at": "Voll",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "nächster Tag",
+     "x": 450,
+     "y": 905,
+     "color": "plum",
+     "in": "Am nächsten Tag",
+     "out": "Und daheim erzählt"
+    },
+    {
+     "id": "bm4",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "*Hunger?*",
+     "x": 640,
+     "y": 980,
+     "maxW": 220,
+     "size": 44,
+     "in": "Hunger#2",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bn2",
+     "type": "bubble",
+     "from": "noah0",
+     "text": "*Voll.*",
+     "x": 420,
+     "y": 1040,
+     "maxW": 200,
+     "size": 44,
+     "in": "Voll",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "daheim: *erzählt Noah von selbst*",
+     "x": 450,
+     "y": 905,
+     "color": "rose",
+     "in": "Und daheim erzählt",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hat in der Klasse",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "nur eine hat ein Loch",
+   "x": 836,
+   "y": 653
+  },
+  {
+   "at": "Erste Schublade",
+   "x": 244,
+   "y": 653
+  },
+  {
+   "at": "Das entscheidet Noah",
+   "x": 540,
+   "y": 770
+  },
+  {
+   "at": "Noah tippt drauf",
+   "x": 836,
+   "y": 770
+  },
+  {
+   "at": "Mal ehrlich",
+   "x": 450,
+   "y": 905
+  },
+  {
+   "at": "Also stopfen",
+   "x": 836,
+   "y": 885
+  },
+  {
+   "at": "Voll",
+   "x": 520,
+   "y": 1200
+  }
+ ]
+}

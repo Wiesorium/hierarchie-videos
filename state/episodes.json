@@ -2,6 +2,77 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-28",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 117",
+   "reihe": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "angst": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "zeile": 117,
+   "kind": "Noah, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/sFebAESmnbxmIxvypOEJ",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 28.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-28-morgen-wenn-mamas-handy-aufleuchtet",
+   "slug": "wenn-mamas-handy-aufleuchtet",
+   "titel": "Ich krieg Angst, wenn Mamas Handy aufleuchtet.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich krieg Angst, wenn Mamas Handy aufleuchtet.",
+   "thema": "Abendessen; Mamas Handy leuchtet neben ihrem Teller, Noah hört auf zu kauen, obwohl er nichts angestellt hat. Von seinem Platz aus hat ein Licht keinen Absender, also landet jedes in der Schublade „über mich“. Mama sortiert eine Woche in Schubladen: Oma (sechsmal, Kater-Foto), Arbeit (dreimal), Schul-App (zweimal, beide an alle); über Noah: keins. Die Angst wohnt in einer leeren Schublade. Schritt: Mama sagt bei jedem Leuchten die Schublade dazu; geht es um Noah: „Schule, über dich. Nach dem Essen schauen wir zusammen.“",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind bei jedem Leuchten zusammenzuckt. Mit Noah schauen wir noch in mehr Schubladen.",
+   "hooks": {
+    "a": "„Wenn Mamas Handy aufleuchtet.“"
+   },
+   "rehooks": "Nr. 17 angepasst, Nr. 5 angepasst",
+   "engagement": "E03, E01, E06, E04, E07, E08",
+   "stimme": {
+    "flow_id": "sFebAESmnbxmIxvypOEJ",
+    "hook_a": {
+     "session_id": "NnXCNoBep1cf7K2PyYnH",
+     "generation_id": "rlPSSvN4Xy1Rvo6D2Sgg"
+    },
+    "main": {
+     "session_id": "jDazSX1ucle4EjcNyNeF",
+     "generation_id": "Gz8KXsMvM2SHdykbrwSI"
+    }
+   },
+   "dauer": {
+    "a": 92.63
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-18 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/XnLn1DWsER.mp4",
+    "antwort": [
+     {
+      "postId": "cmy6rfeai00lhpe07ez3xm21s",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy6rfeat00lipe07p4zkgx5c",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy6rfeb300ljpe07vf8nmvxn",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy6rfecn00lkpe07iirrqpj4",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-27",
    "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 8",

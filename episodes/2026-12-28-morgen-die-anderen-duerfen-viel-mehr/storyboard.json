@@ -1,0 +1,929 @@
+{
+ "slug": "die-anderen-duerfen-viel-mehr",
+ "title": "Die anderen dürfen viel mehr selbst regeln.",
+ "cta": "teaser",
+ "hero": "noah0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 380,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die anderen dürfen viel mehr.“",
+   "card": [
+    "Max regelt alles.",
+    "*Noahs Mama liest mit.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Selbst regeln“, sagt Noah. Noah ist elf. Bei Max schaut daheim keiner, ob die Hausübung fertig ist. Dabei kriegt die Mama von Max dieselben Nachrichten aus der Schul-App.",
+  "block1": "Viel mehr klingt nach allem. Aber selbst regeln hat Schubladen. Und die zwei unterscheiden sich nur in einer.",
+  "rehook1": "Und jetzt vergleich die beiden, Schublade für Schublade.",
+  "block2": "Was regelst du selbst? Schultasche packen: Max selbst. Noah auch. Taschengeld: Bei Max teilt es die Mama ein. Noah spart selbst für ein Fahrrad und schreibt alles in ein Heft. Hausübung: Max selbst. Bei Noah fragt Mama nach jeder Nachricht nach. Zwei zu zwei. Noah zeigt auf die Hausübung. „Nur da.“",
+  "rehook2": "Max hat einfach Glück? Klingt logisch, oder? Ist es aber nicht.",
+  "block3": "Max zeigt seiner Mama seit der Volksschule jeden Freitag seinen Plan. Darum fragt sie nicht mehr nach. Selbst regeln kriegt man Schublade für Schublade. Beim Taschengeld kann Noah das schon: aufschreiben, zeigen. Also bekommt die Hausübung eine Seite in seinem Heft. „Schaust du nur am Freitag?“ Mama nickt. Am Mittwoch piepst die Schul-App. Mama liest. Und wartet bis Freitag.",
+  "closing": "In welcher Schublade darf dein Kind schon selbst regeln?",
+  "cta": "Im nächsten Teil: was Noah nicht mal vor den anderen für sich behalten kann. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "In welcher Schublade darf dein Kind",
+  "schon selbst regeln?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Nicht mal vor",
+   "den anderen …"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "baum_p",
+     "type": "prop",
+     "kind": "tree",
+     "x": 110,
+     "w": 260,
+     "h": 520,
+     "z": 0.3,
+     "keep": true,
+     "out": "Also bekommt die"
+    },
+    {
+     "id": "bank",
+     "type": "prop",
+     "kind": "bench",
+     "x": 900,
+     "w": 300,
+     "h": 130,
+     "z": 0.4,
+     "keep": true,
+     "out": "Also bekommt die"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#E3A857",
+     "pants": "#4B4F63",
+     "id": "noah0",
+     "x": 360,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Viel mehr klingt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Zwei zu zwei",
+       "mood": "open"
+      },
+      {
+       "at": "Noah zeigt auf die",
+       "mood": "worried"
+      },
+      {
+       "at": "Selbst regeln kriegt",
+       "mood": "smile"
+      },
+      {
+       "at": "Mama nickt",
+       "mood": "happy"
+      },
+      {
+       "at": "Und wartet bis",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Noah zeigt auf die",
+       "kind": "point",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Schaust du nur",
+       "end:am Freitag"
+      ]
+     ],
+     "hop": "Und wartet bis",
+     "moves": [
+      {
+       "at": "Also bekommt die",
+       "x": 330,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#A9CBEA",
+     "pants": "#5B6E8F",
+     "id": "max0",
+     "x": 720,
+     "look": "left",
+     "mood": "smile",
+     "out": "Also bekommt die+1.0",
+     "moods": [
+      {
+       "at": "Max hat einfach",
+       "mood": "grin"
+      }
+     ],
+     "moves": [
+      {
+       "at": "Also bekommt die",
+       "x": 1260,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "noah0",
+     "text": "Die anderen dürfen *viel mehr*.",
+     "x": 560,
+     "y": 1010,
+     "maxW": 280,
+     "size": 36,
+     "in": "always",
+     "out": "Noah ist elf"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 240,
+     "y": 1090,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Noah, elf",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Noah ist elf",
+     "out": "Bei Max schaut"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "bei Max: *keiner schaut nach*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Bei Max schaut",
+     "out": "Dabei kriegt"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "*dieselben* Nachrichten",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei kriegt",
+     "out": "Viel mehr klingt"
+    },
+    {
+     "id": "ph_n",
+     "type": "prop",
+     "kind": "phone",
+     "x": 360,
+     "y": 1030,
+     "w": 60,
+     "h": 100,
+     "screen": "#FFF1B0",
+     "in": "Dabei kriegt",
+     "out": "Viel mehr klingt"
+    },
+    {
+     "id": "ph_m",
+     "type": "prop",
+     "kind": "phone",
+     "x": 720,
+     "y": 1030,
+     "w": 60,
+     "h": 100,
+     "screen": "#FFF1B0",
+     "in": "Dabei kriegt+0.3",
+     "out": "Viel mehr klingt"
+    },
+    {
+     "id": "l_ph",
+     "type": "link",
+     "from": {
+      "x": 400,
+      "y": 1030
+     },
+     "to": {
+      "x": 680,
+      "y": 1030
+     },
+     "style": "gold",
+     "in": "dieselben Nachrichten",
+     "out": "Viel mehr klingt"
+    }
+   ]
+  },
+  {
+   "at": "Viel mehr klingt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "st1",
+     "type": "stamp",
+     "text": "viel mehr",
+     "x": 540,
+     "y": 600,
+     "rot": -0.08,
+     "size": 86,
+     "in": "Viel mehr klingt"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "*alles*?",
+     "x": 540,
+     "y": 730,
+     "color": "plum",
+     "in": "nach allem",
+     "out": "Aber selbst regeln"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "nur in *einer* Schublade",
+     "x": 540,
+     "y": 760,
+     "color": "rose",
+     "in": "nur in einer"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Und jetzt vergleich",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "selbst *regeln*",
+        "color": "idea",
+        "size": 38,
+        "in": "Und jetzt vergleich"
+       }
+      ],
+      [
+       {
+        "id": "tasche",
+        "label": "Schultasche",
+        "emptyLabel": "?",
+        "color": "fresh",
+        "size": 32,
+        "in": "Schublade für Schublade",
+        "states": [
+         {
+          "at": "Schublade für Schublade",
+          "state": "empty"
+         },
+         {
+          "at": "Schultasche packen",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "geld",
+        "label": "Taschengeld",
+        "emptyLabel": "?",
+        "color": "idea",
+        "size": 32,
+        "in": "Schublade für Schublade+0.2",
+        "states": [
+         {
+          "at": "Schublade für Schublade",
+          "state": "empty"
+         },
+         {
+          "at": "Taschengeld Bei Max",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "hue",
+        "label": "Hausübung",
+        "emptyLabel": "?",
+        "color": "kids",
+        "size": 32,
+        "in": "Schublade für Schublade+0.4",
+        "states": [
+         {
+          "at": "Schublade für Schublade",
+          "state": "empty"
+         },
+         {
+          "at": "Hausübung Max selbst",
+          "state": "normal"
+         },
+         {
+          "at": "Noah zeigt auf die",
+          "state": "question+red"
+         },
+         {
+          "at": "Selbst regeln kriegt",
+          "state": "red"
+         },
+         {
+          "at": "Mama nickt",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "tasche",
+       "style": "gold",
+       "in": "Schublade für Schublade"
+      },
+      {
+       "from": "top",
+       "to": "geld",
+       "style": "gold",
+       "in": "Schublade für Schublade+0.2"
+      },
+      {
+       "from": "top",
+       "to": "hue",
+       "style": "gold",
+       "in": "Schublade für Schublade+0.4"
+      }
+     ]
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Was regelst du *selbst*?",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Was regelst du",
+     "out": "Zwei zu zwei"
+    },
+    {
+     "id": "m_t",
+     "type": "node",
+     "x": 170,
+     "y": 770,
+     "w": 140,
+     "h": 92,
+     "label": "Max",
+     "size": 28,
+     "color": "paper",
+     "in": "Max selbst",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Max selbst",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n_t",
+     "type": "node",
+     "x": 318,
+     "y": 770,
+     "w": 140,
+     "h": 92,
+     "label": "Noah",
+     "size": 28,
+     "color": "paper",
+     "in": "Noah auch",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Noah auch",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "m_g",
+     "type": "node",
+     "x": 466,
+     "y": 770,
+     "w": 140,
+     "h": 92,
+     "label": "Max",
+     "size": 26,
+     "color": "paper",
+     "in": "Bei Max teilt",
+     "keep": true,
+     "out": "end",
+     "sub": "Mama teilt ein"
+    },
+    {
+     "id": "n_g",
+     "type": "node",
+     "x": 614,
+     "y": 770,
+     "w": 140,
+     "h": 92,
+     "label": "Noah",
+     "size": 28,
+     "color": "paper",
+     "in": "Noah spart selbst",
+     "keep": true,
+     "out": "end",
+     "sub": "Heft",
+     "states": [
+      {
+       "at": "in ein Heft",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "m_h",
+     "type": "node",
+     "x": 762,
+     "y": 770,
+     "w": 140,
+     "h": 92,
+     "label": "Max",
+     "size": 28,
+     "color": "paper",
+     "in": "Hausübung Max selbst",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Hausübung Max selbst",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n_h",
+     "type": "node",
+     "x": 910,
+     "y": 770,
+     "w": 140,
+     "h": 92,
+     "label": "Noah",
+     "size": 28,
+     "color": "kids",
+     "in": "Bei Noah fragt",
+     "keep": true,
+     "out": "end",
+     "sub": "Mama fragt",
+     "states": [
+      {
+       "at": "Bei Noah fragt",
+       "state": "heavy+red"
+      },
+      {
+       "at": "Noah zeigt auf die",
+       "state": "glow+red"
+      },
+      {
+       "at": "Mama nickt",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "link",
+     "from": "tasche",
+     "to": "m_t",
+     "style": "gold",
+     "in": "Max selbst",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l2",
+     "type": "link",
+     "from": "tasche",
+     "to": "n_t",
+     "style": "gold",
+     "in": "Noah auch",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l3",
+     "type": "link",
+     "from": "geld",
+     "to": "m_g",
+     "style": "gold",
+     "in": "Bei Max teilt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l4",
+     "type": "link",
+     "from": "geld",
+     "to": "n_g",
+     "style": "gold",
+     "in": "Noah spart selbst",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l5",
+     "type": "link",
+     "from": "hue",
+     "to": "m_h",
+     "style": "gold",
+     "in": "Hausübung Max selbst",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "l6",
+     "type": "link",
+     "from": "hue",
+     "to": "n_h",
+     "style": "gold",
+     "in": "Bei Noah fragt",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "*zwei* zu zwei",
+     "x": 540,
+     "y": 900,
+     "color": "rose",
+     "in": "Zwei zu zwei",
+     "out": "Max hat einfach"
+    },
+    {
+     "id": "bl1",
+     "type": "bubble",
+     "from": "noah0",
+     "text": "*Nur da.*",
+     "x": 520,
+     "y": 1020,
+     "maxW": 220,
+     "size": 44,
+     "in": "Nur da",
+     "out": "Max hat einfach"
+    }
+   ]
+  },
+  {
+   "at": "Max hat einfach",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "einfach *Glück*?",
+     "x": 540,
+     "y": 900,
+     "color": "plum",
+     "in": "Max hat einfach"
+    },
+    {
+     "id": "i_x",
+     "type": "icon",
+     "kind": "cross",
+     "x": 720,
+     "y": 900,
+     "size": 60,
+     "in": "Ist es aber nicht"
+    }
+   ]
+  },
+  {
+   "at": "Max zeigt seiner Mama",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "bl_m",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Jeden Freitag zeig ich Mama meinen *Plan*.",
+     "x": 600,
+     "y": 1000,
+     "maxW": 300,
+     "size": 32,
+     "in": "Max zeigt seiner Mama",
+     "out": "Selbst regeln kriegt"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Schublade für *Schublade*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Selbst regeln kriegt",
+     "out": "Beim Taschengeld kann"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "wie beim Taschengeld: *aufschreiben, zeigen*",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Beim Taschengeld kann",
+     "out": "Schaust du nur"
+    },
+    {
+     "id": "l_ueb",
+     "type": "link",
+     "from": {
+      "x": 640,
+      "y": 826
+     },
+     "to": {
+      "x": 892,
+      "y": 826
+     },
+     "style": "dashed",
+     "in": "aufschreiben zeigen",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 990,
+     "y": 1150,
+     "w": 130,
+     "h": 130,
+     "night": true,
+     "in": "Also bekommt die",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 560,
+     "w": 560,
+     "h": 150,
+     "z": 3.5,
+     "in": "Also bekommt die",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "long",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#4FA3A5",
+     "pants": "#5B5F7A",
+     "id": "mama0",
+     "x": 780,
+     "look": "left",
+     "mood": "neutral",
+     "enter": "slide",
+     "keep": true,
+     "out": "end",
+     "in": "Also bekommt die",
+     "moods": [
+      {
+       "at": "Mama nickt",
+       "mood": "happy"
+      },
+      {
+       "at": "Mama liest",
+       "mood": "neutral"
+      },
+      {
+       "at": "Und wartet bis",
+       "mood": "smile"
+      }
+     ]
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 450,
+     "y": 1300,
+     "w": 170,
+     "h": 80,
+     "text": [
+      "Hausübung",
+      "Mo Di Mi"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "eine Seite in",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "handy0",
+     "type": "prop",
+     "kind": "phone",
+     "x": 660,
+     "y": 1294,
+     "w": 50,
+     "h": 84,
+     "screen": "#6B5E7A",
+     "z": 3.7,
+     "keep": true,
+     "out": "end",
+     "in": "Also bekommt die"
+    },
+    {
+     "id": "handy1",
+     "type": "prop",
+     "kind": "phone",
+     "x": 660,
+     "y": 1294,
+     "w": 50,
+     "h": 84,
+     "screen": "#FFF1B0",
+     "z": 3.75,
+     "enter": "none",
+     "keep": true,
+     "out": "end",
+     "in": "Am Mittwoch piepst"
+    },
+    {
+     "id": "i_ex",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 700,
+     "y": 1220,
+     "size": 44,
+     "in": "Am Mittwoch piepst",
+     "out": "Und wartet bis"
+    },
+    {
+     "id": "n_h2",
+     "type": "node",
+     "x": 900,
+     "y": 885,
+     "w": 200,
+     "h": 80,
+     "label": "Plan im Heft",
+     "sub": "Freitag zeigen",
+     "size": 26,
+     "color": "fresh",
+     "in": "eine Seite in",
+     "keep": true,
+     "out": "end",
+     "states": [
+      {
+       "at": "Mama nickt",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_h2",
+     "type": "link",
+     "from": "n_h",
+     "to": "n_h2",
+     "style": "gold",
+     "in": "eine Seite in",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "id": "bl2",
+     "type": "bubble",
+     "from": "noah0",
+     "text": "Schaust du nur am *Freitag*?",
+     "x": 520,
+     "y": 1030,
+     "maxW": 280,
+     "size": 34,
+     "in": "Schaust du nur",
+     "out": "Am Mittwoch piepst"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Mittwoch: *die App piepst*",
+     "x": 470,
+     "y": 1010,
+     "color": "plum",
+     "in": "Am Mittwoch piepst",
+     "out": "Und wartet bis"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "Mama wartet *bis Freitag*",
+     "x": 470,
+     "y": 1010,
+     "color": "rose",
+     "in": "Und wartet bis",
+     "keep": true,
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei kriegt die Mama",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Viel mehr klingt",
+   "x": 540,
+   "y": 600
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Zwei zu zwei",
+   "x": 540,
+   "y": 900
+  },
+  {
+   "at": "Noah zeigt auf die",
+   "x": 910,
+   "y": 770
+  },
+  {
+   "at": "Ist es aber nicht",
+   "x": 720,
+   "y": 900
+  },
+  {
+   "at": "aufschreiben zeigen",
+   "x": 766,
+   "y": 826
+  },
+  {
+   "at": "Und wartet bis",
+   "x": 660,
+   "y": 1294
+  }
+ ]
+}
