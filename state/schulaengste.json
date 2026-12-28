@@ -2228,7 +2228,7 @@
   },
   {
    "angst": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Noah, elf, 1. Klasse Mittelschule; Mama Melanie (lange dunkle Haare, türkiser Pulli; ihr Handy liegt beim Abendessen neben dem Teller, mit Schul-App), Papa Gerald (kurze blonde Haare, Brille, taubenblauer Pulli), kleine Schwester Valerie (sechs, blonder Pferdeschwanz, rosa Shirt; noch nicht im Bild); Oma Gerti schickt fast jeden Tag ein Foto von ihrem Kater; Klassenvorständin und Mathelehrerin Frau Haas (brauner Pferdeschwanz, Brille, mintgrüne Strickjacke, Tablet); Banknachbar Tarik (schwarze kurze Haare, oranges Shirt); Max aus der Klasse (blonde Stachelhaare, hellblaues Shirt; regelt die Hausübung selbst, seit er seiner Mama jeden Freitag seinen Plan zeigt); Zoe aus der Klasse (blonder Pferdeschwanz, lila Shirt); Noah: schwarze Stachelhaare, ockergelbes Shirt, dunkelgraue Hose; spart selbst für ein Fahrrad und schreibt sein Taschengeld in ein Heft; spielt Fußball. Orte: Küche am Abend (Tisch, Mondfenster, Mamas Handy neben dem Teller), Pausenhof mit Baum, rotes Schultor, Klasse 1c mit Tafel und Lehrertisch. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -2294,10 +2294,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Mama schaut mich gleich an: „Was ist passiert?“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-28-abend-mama-schaut-mich-gleich-an",
+     "titel": "Mama schaut mich gleich an: „Was ist passiert?“",
+     "online": "2027-03-02 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-28"
     }
    ],
    "zeile": 117,

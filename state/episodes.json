@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/mAMKTvZyIxH2MUTZhgeJ",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 28.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst (letzte drei); nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-28-abend-mama-schaut-mich-gleich-an",
+   "slug": "mama-schaut-mich-gleich-an",
+   "titel": "Mama schaut mich gleich an: „Was ist passiert?“",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Mama schaut mich gleich an: „Was ist passiert?“",
+   "thema": "Küche: Sobald die Schul-App piepst, klopft Noahs Herz – gleich schaut Mama ihn an: „Was ist passiert?“ Bei der guten Nachricht von vorgestern (Zoe beim Rechnen geholfen) hat sie nur gelächelt. Die Frage kommt nur bei der anderen Sorte, also heißt sie für Noah: schon wieder schiefgegangen. Zwei Schubladen „Was stand über dich drin?“: schiefgegangen (Hausübung, Turnsackerl) und gut gelaufen (Zoe geholfen, Igel-Referat, Tor beim Turnier) – die gute ist voller, die Frage hängt nur links. Schritt: Die Frage bekommt auch die gute Schublade; am Donnerstag: „Du hast dem Neuen die Schule gezeigt?“",
+   "cta": "eltern",
+   "cta_text": "Probier's heute: Frag „Was ist passiert?“ auch bei einer guten Nachricht. Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Mama schaut mich gleich an.“"
+   },
+   "rehooks": "Nr. 8 angepasst, Nr. 14 angepasst",
+   "engagement": "E03, E01, E04, E07, E10",
+   "stimme": {
+    "flow_id": "mAMKTvZyIxH2MUTZhgeJ",
+    "hook_a": {
+     "session_id": "IwiBpoMcOhUrGhfjspSW",
+     "generation_id": "82Z8tDZFVRCsiYMviCe7"
+    },
+    "main": {
+     "session_id": "xD5fxKtIiplFpN6ieRBv",
+     "generation_id": "IfsVSA41aN29EQ5Gyo3e"
+    }
+   },
+   "dauer": {
+    "a": 84.63
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-02 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/30SzztrSuq.mp4",
+    "antwort": [
+     {
+      "postId": "cmy7njo2c02q9s2082aydn7mb",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy7njo3802qas2086k5pdvon",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy7njo3u02qbs208rl3izxwm",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy7njo7102qcs2087vvyfo4r",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-28",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 117",
+   "reihe": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "angst": "Angst bei jeder Benachrichtigung am Handy der Eltern (ständige Kontrolle)",
+   "zeile": 117,
+   "kind": "Noah, elf, 1. Klasse Mittelschule",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/mAMKTvZyIxH2MUTZhgeJ",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 28.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst (letzte drei); nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-28-abend-sie-werden-mir-nie-mehr-vertrauen",
    "slug": "sie-werden-mir-nie-mehr-vertrauen",
    "titel": "Sie werden mir nie mehr vertrauen.",
