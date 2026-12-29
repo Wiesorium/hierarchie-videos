@@ -1,0 +1,131 @@
+{
+ "slug": "sonst-gibts-daheim-aerger",
+ "title": "Meine Eltern erwarten, dass ich alles im Hort erledige – sonst gibt's daheim Ärger.",
+ "cta": "eltern",
+ "hero": "amelie0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 270, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Sonst gibt's daheim Ärger.“", "card": ["Um fünf: Mama.", "*Aufgabe drei offen.*"]}
+ },
+ "script": {
+  "lockin": "„Meine Eltern erwarten, dass ich alles im Hort erledige“, sagt Amelie. Amelie ist acht und schiebt das Blatt mit der offenen Aufgabe ganz nach unten in den Rucksack. Ärger gab's daheim bisher ein einziges Mal. Und da ging's um etwas ganz anderes.",
+  "block1": "Amelie hat sich eine Regel gebaut: offene Aufgabe gleich Ärger. Aber der Ärger hing nicht an der Aufgabe. Er hing an der Uhrzeit.",
+  "rehook1": "Und am Abend ist Folgendes passiert.",
+  "block2": "Um acht findet Papa Manuel das Blatt. Er setzt sich zu Amelie. „Legen wir unsere Abende in zwei Schubladen. Wann gab's wirklich Ärger?“ Links: um fünf erzählt. Die Zahlenmauer letzte Woche, zehn Minuten mitgerechnet. Rechts: um acht gefunden. Der Lesebogen am Dienstag, Amelie schon im Pyjama. Da war Papa laut. Offen waren beide. Amelie zeigt nach rechts. „Und heut wär's wieder so gewesen.“",
+  "rehook2": "Und dann sagt Amelie etwas, das Papa selbst überrascht.",
+  "block3": "„Ihr wollt doch, dass ich alles im Hort fertig mach.“ Papa schüttelt den Kopf. „Wir wollen, dass du's probierst. Und dass wir's um fünf wissen.“ Am Freitag liegt das Blatt ganz oben im Rucksack. Beim Abholen fragt Mama: „Was ist noch offen?“ Amelie zeigt auf Aufgabe drei. Nach dem Abendessen rechnen sie zehn Minuten. Alles erledigt hat Amelie nicht. Aber alles um fünf gesagt.",
+  "closing": "Wann erfahrt ihr, was bei euch noch offen ist – um fünf oder um acht?",
+  "cta": "Frag beim Abholen nicht „Hast du alles?“, sondern „Was ist noch offen?“ Folg mir für mehr solche Fragen."
+ },
+ "question": ["Wann erfahrt ihr, was noch offen ist –", "um fünf oder um acht?"],
+ "endcard": {"title": "Probier’s heute", "pill": "für Eltern", "lines": ["„Was ist noch offen?“", "schon beim Abholen"], "button": "Folgen"},
+ "scenes": [
+  {"at": "start", "chord": "Em", "elements": [
+   {"id": "uhr", "type": "prop", "kind": "clock", "x": 150, "y": 640, "w": 100, "in": "Amelie ist acht", "out": "Amelie hat sich"},
+   {"id": "tisch", "type": "prop", "kind": "table", "x": 290, "w": 440, "h": 150, "z": 3.5, "in": "always", "out": "findet Papa Manuel", "keep": true},
+   {"id": "rucksack", "type": "prop", "kind": "backpack", "x": 610, "y": 1478, "w": 120, "h": 140, "color": "#E8B86A", "z": 3.8, "in": "always", "out": "findet Papa Manuel", "keep": true},
+   {"id": "blatt", "type": "prop", "kind": "notebook", "x": 300, "y": 1308, "w": 190, "h": 86, "text": ["Aufgabe 3: ?"], "size": 22, "z": 3.7, "in": "always", "out": "ganz nach unten+0.4",
+    "moves": [{"at": "schiebt das Blatt", "x": 610, "y": 1400, "dur": 0.9}]},
+   {"id": "amelie0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "blond", "skin": "light", "shirt": "#D9606E", "pants": "#4F6A8F",
+    "x": 250, "look": "right", "mood": "worried", "keep": true, "out": "findet Papa Manuel",
+    "moods": [{"at": "Und da ging's", "mood": "neutral"}, {"at": "Er hing an", "mood": "open"}],
+    "moves": [{"at": "schiebt das Blatt", "x": 440, "dur": 0.8}]},
+   {"id": "th_a", "type": "thought", "from": "amelie0", "text": "Sonst gibt's *Ärger*.", "x": 430, "y": 1000, "maxW": 260, "size": 34, "in": "always", "out": "Amelie ist acht"},
+   {"id": "i_rain", "type": "icon", "kind": "rain", "x": 180, "y": 1080, "size": 62, "color": "#B7B3C8", "in": "always", "out": "an der Uhrzeit",
+    "moves": [{"at": "schiebt das Blatt", "x": 370, "y": 1080, "dur": 0.8}]},
+   {"id": "t1", "type": "tag", "text": "Amelie, acht: *Blatt ganz unten*", "x": 540, "y": 520, "color": "plum", "in": "Amelie ist acht", "out": "Ärger gab's daheim"},
+   {"id": "t2", "type": "tag", "text": "Ärger: *ein einziges Mal*", "x": 540, "y": 520, "color": "plum", "in": "Ärger gab's daheim", "out": "Und da ging's"},
+   {"id": "t3", "type": "tag", "text": "worum ging's? *etwas anderes*", "x": 540, "y": 520, "color": "rose", "in": "Und da ging's", "out": "Amelie hat sich"}
+  ]},
+  {"at": "Amelie hat sich", "chord": "Bm", "elements": [
+   {"id": "t4", "type": "tag", "text": "Amelies *Regel*", "x": 540, "y": 540, "color": "plum", "in": "eine Regel gebaut", "out": "findet Papa Manuel"},
+   {"id": "n_auf", "type": "node", "x": 290, "y": 680, "w": 320, "h": 100, "label": "offene Aufgabe", "color": "paper", "size": 34, "in": "offene Aufgabe", "out": "findet Papa Manuel"},
+   {"id": "n_aer", "type": "node", "x": 790, "y": 680, "w": 280, "h": 100, "label": "*Ärger*", "color": "kids", "size": 42, "in": "gleich Ärger", "out": "findet Papa Manuel",
+    "states": [{"at": "Aber der Ärger", "state": "shake"}]},
+   {"id": "l_re", "type": "link", "from": "n_auf", "to": "n_aer", "style": "red", "label": "gleich", "in": "gleich Ärger", "out": "findet Papa Manuel"},
+   {"id": "i_x", "type": "icon", "kind": "cross", "x": 540, "y": 680, "size": 70, "in": "hing nicht an", "out": "findet Papa Manuel"},
+   {"id": "n_uhr", "type": "node", "x": 790, "y": 860, "w": 280, "h": 100, "label": "Uhrzeit", "icon": "clock", "color": "idea", "size": 34, "in": "an der Uhrzeit", "out": "findet Papa Manuel",
+    "states": [{"at": "an der Uhrzeit", "state": "glow"}]},
+   {"id": "l_uhr", "type": "link", "from": "n_aer", "to": "n_uhr", "style": "gold", "in": "an der Uhrzeit", "out": "findet Papa Manuel"}
+  ]},
+  {"at": "Und am Abend", "chord": "A", "elements": [
+   {"id": "i_moon", "type": "icon", "kind": "moon", "x": 290, "y": 860, "size": 90, "in": "Und am Abend", "out": "findet Papa Manuel"},
+   {"id": "t5", "type": "tag", "text": "am *Abend* …", "x": 540, "y": 1000, "color": "rose", "in": "Und am Abend", "out": "findet Papa Manuel"}
+  ]},
+  {"at": "findet Papa Manuel", "chord": "G", "elements": [
+   {"id": "fenster", "type": "prop", "kind": "window", "x": 985, "y": 1110, "w": 120, "h": 120, "night": true, "in": "findet Papa Manuel", "out": "Am Freitag liegt", "enter": "pop"},
+   {"id": "ktisch", "type": "prop", "kind": "table", "x": 560, "w": 640, "h": 150, "z": 3.5, "in": "findet Papa Manuel", "out": "Am Freitag liegt", "enter": "pop"},
+   {"id": "kblatt", "type": "prop", "kind": "notebook", "x": 640, "y": 1310, "w": 180, "h": 80, "text": ["Aufgabe 3: ?"], "size": 22, "z": 3.7, "in": "findet Papa Manuel", "out": "Am Freitag liegt"},
+   {"id": "amelie1", "type": "figure", "role": "girl", "hair": "long", "hairColor": "blond", "skin": "light", "shirt": "#D9606E", "pants": "#4F6A8F",
+    "x": 340, "look": "right", "mood": "worried", "in": "findet Papa Manuel", "out": "Am Freitag liegt", "enter": "pop",
+    "moods": [{"at": "Er setzt sich", "mood": "neutral"}, {"at": "Die Zahlenmauer", "mood": "smile"}, {"at": "Der Lesebogen", "mood": "sad"},
+              {"at": "Offen waren beide", "mood": "open"}, {"at": "Und heut wär's", "mood": "worried"}, {"at": "Wir wollen dass", "mood": "smile"}],
+    "gestures": [{"at": "Amelie zeigt nach", "kind": "point", "dur": 1.6}],
+    "talk": [["Und heut wär's", "end:so gewesen"], ["Ihr wollt doch", "end:fertig mach"]]},
+   {"id": "papa0", "type": "figure", "role": "papa", "hair": "short", "hairColor": "dark", "glasses": true, "skin": "light", "shirt": "#3E5C8C", "pants": "#4F5560",
+    "x": 830, "look": "left", "mood": "neutral", "in": "findet Papa Manuel", "out": "Am Freitag liegt", "enter": "pop",
+    "moods": [{"at": "Er setzt sich", "mood": "smile"}, {"at": "Da war Papa", "mood": "sad"}, {"at": "Und dann sagt", "mood": "open"}, {"at": "Ihr wollt doch", "mood": "wow"}, {"at": "Wir wollen dass", "mood": "smile"}],
+    "moves": [{"at": "Er setzt sich", "x": 800, "dur": 0.6}],
+    "talk": [["Legen wir unsere", "end:wirklich Ärger"], ["Wir wollen dass", "end:wissen"]]},
+   {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 380, "nodeH": 86, "rowGap": 140, "in": "Legen wir unsere", "keep": true, "out": "end",
+    "levels": [
+     [{"id": "top", "label": "Ärger daheim", "sub": "Wann wirklich?", "color": "idea", "size": 36, "in": "Legen wir unsere"}],
+     [{"id": "l5", "label": "um fünf erzählt", "color": "fresh", "size": 32, "in": "Links um",
+       "states": [{"at": "Links um", "state": "normal"}, {"at": "Aber alles um", "state": "gold"}]},
+      {"id": "r8", "label": "um acht gefunden", "color": "kids", "size": 32, "in": "Rechts um",
+       "states": [{"at": "Rechts um", "state": "normal"}, {"at": "Amelie zeigt nach", "state": "glow+red"}, {"at": "Und dann sagt", "state": "red"}, {"at": "Am Freitag liegt", "state": "dim"}]}]
+    ],
+    "links": [{"from": "top", "to": "l5", "style": "gold", "in": "Links um"}, {"from": "top", "to": "r8", "style": "gold", "in": "Rechts um"}]},
+   {"id": "e_zm", "type": "node", "x": 337, "y": 770, "w": 320, "h": 96, "size": 28, "color": "paper", "label": "Zahlenmauer", "sub": "zehn Minuten mitgerechnet", "in": "Die Zahlenmauer", "keep": true, "out": "end",
+    "states": [{"at": "mitgerechnet", "state": "check"}]},
+   {"id": "e_lb", "type": "node", "x": 743, "y": 770, "w": 320, "h": 96, "size": 28, "color": "paper", "label": "Lesebogen", "sub": "Dienstag, im Pyjama", "in": "Der Lesebogen", "keep": true, "out": "end",
+    "states": [{"at": "Da war Papa", "state": "red"}]},
+   {"id": "l_zm", "type": "link", "from": "l5", "to": "e_zm", "style": "gold", "in": "Die Zahlenmauer", "keep": true, "out": "end"},
+   {"id": "l_lb", "type": "link", "from": "r8", "to": "e_lb", "style": "gold", "in": "Der Lesebogen", "keep": true, "out": "end"},
+   {"id": "t6", "type": "tag", "text": "Papa: *laut*", "x": 743, "y": 868, "color": "plum", "in": "Da war Papa", "out": "Offen waren beide"},
+   {"id": "t7", "type": "tag", "text": "offen: *beide*", "x": 540, "y": 880, "color": "rose", "in": "Offen waren beide", "out": "Amelie zeigt nach"},
+   {"id": "e_heute", "type": "node", "x": 743, "y": 872, "w": 320, "h": 64, "size": 26, "color": "paper", "label": "heute: Blatt ganz unten", "in": "Und heut wär's", "keep": true, "out": "end",
+    "states": [{"at": "Und heut wär's", "state": "red"}, {"at": "Am Freitag liegt", "state": "dim"}]},
+   {"id": "l_heute", "type": "link", "from": "e_lb", "to": "e_heute", "style": "red", "in": "Und heut wär's", "keep": true, "out": "end"},
+   {"id": "bp1", "type": "bubble", "from": "papa0", "text": "Wann gab's *wirklich* Ärger?", "x": 680, "y": 945, "maxW": 280, "size": 32, "in": "Wann gab's wirklich-0.2", "out": "Links um"},
+   {"id": "ba1", "type": "bubble", "from": "amelie1", "text": "Und heut wär's *wieder* so gewesen.", "x": 420, "y": 1030, "maxW": 300, "size": 30, "in": "Und heut wär's-0.2", "out": "Und dann sagt"}
+  ]},
+  {"at": "Und dann sagt", "chord": "A", "elements": [
+   {"id": "i_ex", "type": "icon", "kind": "exclaim", "x": 950, "y": 960, "size": 70, "in": "Papa selbst überrascht", "out": "Ihr wollt doch"}
+  ]},
+  {"at": "Ihr wollt doch", "chord": "D", "elements": [
+   {"id": "ba2", "type": "bubble", "from": "amelie1", "text": "Ihr wollt doch, dass ich alles im Hort *fertig* mach.", "x": 430, "y": 1020, "maxW": 330, "size": 28, "in": "Ihr wollt doch-0.2", "out": "Papa schüttelt den"},
+   {"id": "bp2", "type": "bubble", "from": "papa0", "text": "Wir wollen, dass du's *probierst*. Und dass wir's um fünf wissen.", "x": 670, "y": 965, "maxW": 330, "size": 28, "in": "Wir wollen dass-0.2", "out": "Am Freitag liegt"},
+   {"id": "e_neu", "type": "node", "x": 337, "y": 880, "w": 300, "h": 72, "size": 26, "color": "fresh", "label": "probieren · *um fünf sagen*", "in": "Wir wollen dass", "keep": true, "out": "end", "enter": "pop",
+    "states": [{"at": "Wir wollen dass", "state": "gold+check"}]},
+   {"id": "l_neu", "type": "link", "from": "e_zm", "to": "e_neu", "style": "gold", "in": "Wir wollen dass", "keep": true, "out": "end"},
+   {"id": "l_move", "type": "link", "from": "e_heute", "to": "e_neu", "style": "gold", "in": "Am Freitag liegt", "keep": true, "out": "end"},
+   {"id": "tuer", "type": "prop", "kind": "door", "x": 880, "w": 190, "h": 400, "text": "Hort", "size": 34, "in": "Am Freitag liegt", "out": "end", "enter": "pop"},
+   {"id": "rucksack2", "type": "prop", "kind": "backpack", "x": 560, "y": 1478, "w": 120, "h": 140, "color": "#E8B86A", "z": 3.8, "in": "Am Freitag liegt", "out": "end", "enter": "pop"},
+   {"id": "blatt2", "type": "prop", "kind": "notebook", "x": 560, "y": 1318, "w": 170, "h": 76, "text": ["Aufgabe 3: ?"], "size": 20, "z": 3.9, "in": "ganz oben im", "out": "end"},
+   {"id": "amelie2", "type": "figure", "role": "girl", "hair": "long", "hairColor": "blond", "skin": "light", "shirt": "#D9606E", "pants": "#4F6A8F",
+    "x": 380, "look": "right", "mood": "smile", "in": "Am Freitag liegt", "out": "end", "enter": "pop",
+    "moods": [{"at": "Nach dem Abendessen", "mood": "happy"}, {"at": "Aber alles um", "mood": "grin"}],
+    "gestures": [{"at": "Amelie zeigt auf", "kind": "point", "dur": 1.6}]},
+   {"id": "mama1", "type": "figure", "role": "mama", "hair": "bun", "hairColor": "brown", "skin": "light", "shirt": "#B7A3D9", "pants": "#5B5F7A",
+    "x": 800, "look": "left", "mood": "smile", "in": "Beim Abholen fragt", "out": "end", "enter": "slide",
+    "moods": [{"at": "Amelie zeigt auf", "mood": "happy"}],
+    "talk": [["Was ist noch offen", "end:noch offen"]]},
+   {"id": "bm", "type": "bubble", "from": "mama1", "text": "Was ist noch *offen*?", "x": 660, "y": 960, "maxW": 260, "size": 34, "in": "Was ist noch offen-0.2", "out": "Nach dem Abendessen"},
+   {"id": "t8", "type": "tag", "text": "Freitag: *Blatt ganz oben*", "x": 540, "y": 1000, "color": "plum", "in": "Am Freitag liegt", "out": "Beim Abholen fragt"},
+   {"id": "t9", "type": "tag", "text": "nach dem Essen: *zehn Minuten*", "x": 540, "y": 1000, "color": "plum", "in": "Nach dem Abendessen", "out": "Alles erledigt hat"},
+   {"id": "t10", "type": "tag", "text": "alles erledigt? *nein*", "x": 540, "y": 1000, "color": "plum", "in": "Alles erledigt hat", "out": "Aber alles um"},
+   {"id": "st2", "type": "stamp", "text": "um fünf gesagt", "x": 540, "y": 1010, "rot": -0.07, "size": 56, "in": "Aber alles um", "out": "end", "keep": true}
+  ]}
+ ],
+ "hits": [
+  {"at": "Ärger gab's daheim", "x": 540, "y": 520},
+  {"at": "gleich Ärger", "x": 790, "y": 680},
+  {"at": "an der Uhrzeit", "x": 790, "y": 860},
+  {"at": "Legen wir unsere", "x": 540, "y": 513},
+  {"at": "Offen waren beide", "x": 540, "y": 880},
+  {"at": "Amelie zeigt nach", "x": 743, "y": 653},
+  {"at": "Wir wollen dass", "x": 337, "y": 880},
+  {"at": "Aber alles um", "x": 540, "y": 1010}
+ ]
+}

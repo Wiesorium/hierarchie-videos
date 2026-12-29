@@ -1,0 +1,116 @@
+{
+ "slug": "wir-gehen-schon-raus-tschuess",
+ "title": "„Wir gehen schon raus – tschüss!“",
+ "cta": "nachricht",
+ "hero": "amelie0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 260, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Wir gehen schon raus – tschüss!“", "card": ["Fangen beim Baum.", "*Ohne Amelie?*"]}
+ },
+ "script": {
+  "lockin": "Amelie ist acht und hat mittags mit Yara ausgemacht: heute Fangen beim großen Baum. Jetzt läuft Yara mit Max zur Gartentür, und Amelie sitzt noch vor zwei Aufgaben. Gesagt hat Yara nur Tschüss – gehört hat Amelie etwas ganz anderes.",
+  "block1": "Für Yara ist Tschüss ein kleines Wort zwischen Tisch und Garten. Für Amelie heißt es: Wir warten nicht auf dich. Da hilft auch kein „Die meinen das nicht so“.",
+  "rehook1": "Mal ehrlich: Wie oft sagst du selbst Tschüss und meinst nur „bis später“?",
+  "block2": "Bei Amelie kommt dieses „bis später“ nicht an. Machen wir aus ihrem Tschüss Schubladen. Was genau verpasst du da? Zeit: zwanzig Minuten. Der Garten geht noch bis fünf. Spiel: Beim Fangen kann man jederzeit dazukommen, und Amelie ist die Schnellste. Und Yara? Amelie schaut zur Tür. „Vielleicht spielt sie dann lieber mit wem anderen.“ Zeit und Spiel warten auf sie. Nur bei Yara weiß sie es nicht.",
+  "rehook2": "Weißt du noch, was die zwei mittags ausgemacht haben? Einen Ort. Und der fehlt im Tschüss.",
+  "block3": "Am nächsten Tag sagt Amelie beim Mittagessen zu Yara: „Sag nicht nur Tschüss. Sag, wo du bist.“ Am Mittwoch steht Yara wieder an der Tür. „Bis gleich – beim großen Baum!“ Amelie rechnet in Ruhe fertig. Um drei rennt sie raus, direkt zum Baum. „Du bist Fängerin!“, ruft Yara.",
+  "closing": "Weiß dein Kind, wo die anderen auf es warten?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Hort“ als Nachricht."
+ },
+ "question": ["Weiß dein Kind, wo die", "anderen auf es warten?"],
+ "endcard": {"title": "Schreib mir", "pill": "„Hort“", "lines": ["wenn ihr gerade", "mitten drin steckt"], "button": "Nachricht"},
+ "scenes": [
+  {"at": "start", "chord": "Em", "elements": [
+   {"id": "uhr", "type": "prop", "kind": "clock", "x": 150, "y": 640, "w": 100, "in": "Amelie ist acht", "out": "Für Yara ist"},
+   {"id": "tuer", "type": "prop", "kind": "door", "x": 680, "w": 190, "h": 400, "in": "always", "out": "end", "keep": true},
+   {"id": "baum0", "type": "prop", "kind": "tree", "x": 950, "w": 230, "h": 430, "in": "always", "out": "end", "keep": true},
+   {"id": "tisch", "type": "prop", "kind": "table", "x": 290, "w": 440, "h": 150, "z": 3.5, "in": "always", "out": "end", "keep": true},
+   {"id": "blatt", "type": "prop", "kind": "notebook", "x": 300, "y": 1308, "w": 190, "h": 86, "text": ["Aufgabe 3: ?", "Aufgabe 4: ?"], "size": 20, "z": 3.7, "in": "always", "out": "rennt sie raus", "keep": true},
+   {"id": "amelie0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "blond", "skin": "light", "shirt": "#D9606E", "pants": "#4F6A8F",
+    "x": 240, "look": "right", "mood": "worried", "keep": true, "out": "end",
+    "moods": [{"at": "Für Amelie heißt", "mood": "sad"}, {"at": "Mal ehrlich", "mood": "neutral"}, {"at": "Zeit und Spiel", "mood": "smile"},
+              {"at": "Nur bei Yara", "mood": "worried"}, {"at": "Sag nicht nur", "mood": "open"}, {"at": "Bis gleich", "mood": "happy"}, {"at": "Du bist Fängerin", "mood": "laugh"}],
+    "gestures": [{"at": "Amelie schaut zur", "kind": "point", "dur": 1.6}],
+    "talk": [["Vielleicht spielt sie", "end:mit wem anderen"], ["Sag nicht nur", "end:wo du bist"]],
+    "moves": [{"at": "rennt sie raus", "x": 830, "dur": 1.3}],
+    "hop": "Du bist Fängerin"},
+   {"id": "yara0", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "black", "skin": "brown", "shirt": "#4FB3B5", "pants": "#3F4E6E",
+    "x": 560, "look": "left", "mood": "happy", "keep": true, "out": "Bei Amelie kommt",
+    "moves": [{"at": "Jetzt läuft Yara", "x": 690, "dur": 1.0}, {"at": "Mal ehrlich", "x": 1180, "dur": 1.4}]},
+   {"id": "max0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "brown", "skin": "light", "shirt": "#7DBE6A", "pants": "#4F5560",
+    "x": 800, "look": "right", "mood": "happy", "keep": true, "out": "Mal ehrlich",
+    "moves": [{"at": "Jetzt läuft Yara", "x": 870, "dur": 1.0}, {"at": "Gesagt hat Yara", "x": 1200, "dur": 1.4}]},
+   {"id": "b_y", "type": "bubble", "from": "yara0", "text": "Wir gehen schon raus – *tschüss*!", "x": 470, "y": 960, "maxW": 320, "size": 34, "in": "always", "out": "Jetzt läuft Yara"},
+   {"id": "i_rain", "type": "icon", "kind": "rain", "x": 170, "y": 1080, "size": 62, "color": "#B7B3C8", "in": "always", "out": "Zeit und Spiel"},
+   {"id": "t1", "type": "tag", "text": "Amelie, acht: *Fangen beim Baum*", "x": 540, "y": 520, "color": "plum", "in": "Amelie ist acht", "out": "Jetzt läuft Yara"},
+   {"id": "t2", "type": "tag", "text": "noch *zwei Aufgaben*", "x": 540, "y": 520, "color": "plum", "in": "Jetzt läuft Yara", "out": "Gesagt hat Yara"},
+   {"id": "t3", "type": "tag", "text": "gesagt: Tschüss · *gehört: ?*", "x": 540, "y": 520, "color": "rose", "in": "Gesagt hat Yara", "out": "Für Yara ist"}
+  ]},
+  {"at": "Für Yara ist", "chord": "Bm", "elements": [
+   {"id": "n_ys", "type": "node", "x": 290, "y": 680, "w": 340, "h": 100, "label": "Yara sagt: *Tschüss*", "color": "fresh", "size": 36, "in": "Für Yara ist", "out": "Bei Amelie kommt"},
+   {"id": "n_ah", "type": "node", "x": 790, "y": 680, "w": 360, "h": 100, "label": "Amelie hört: *ohne dich*", "color": "kids", "size": 34, "in": "Für Amelie heißt", "out": "Bei Amelie kommt",
+    "states": [{"at": "Wir warten nicht", "state": "heavy+red"}]},
+   {"id": "l_yh", "type": "link", "from": "n_ys", "to": "n_ah", "style": "red", "in": "Für Amelie heißt+0.4", "out": "Bei Amelie kommt"},
+   {"id": "t4", "type": "tag", "text": "„Die meinen das *nicht so*“?", "x": 540, "y": 850, "color": "plum", "in": "Da hilft auch", "out": "Mal ehrlich"}
+  ]},
+  {"at": "Mal ehrlich", "chord": "A", "elements": [
+   {"id": "t5", "type": "tag", "text": "Tschüss = *bis später*?", "x": 540, "y": 850, "color": "rose", "in": "Mal ehrlich", "out": "Bei Amelie kommt"},
+   {"id": "i_q", "type": "icon", "kind": "question", "x": 540, "y": 980, "size": 100, "in": "Wie oft sagst", "out": "Bei Amelie kommt"}
+  ]},
+  {"at": "Bei Amelie kommt", "chord": "G", "elements": [
+   {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 270, "nodeH": 86, "rowGap": 140, "in": "Machen wir aus", "keep": true, "out": "end",
+    "levels": [
+     [{"id": "top", "label": "„Tschüss!“", "sub": "Was verpasst du?", "color": "idea", "size": 38, "in": "Machen wir aus"}],
+     [{"id": "ze", "label": "Zeit", "color": "baby", "size": 36, "in": "Zeit"},
+      {"id": "sp", "label": "Spiel", "color": "fresh", "size": 36, "in": "Spiel Beim"},
+      {"id": "ya", "label": "Yara", "color": "kids", "size": 36, "in": "Und Yara",
+       "states": [{"at": "Und Yara", "state": "normal"}, {"at": "Amelie schaut zur", "state": "question"}, {"at": "Nur bei Yara", "state": "glow+red"},
+                  {"at": "Weißt du noch", "state": "red"}, {"at": "Sag nicht nur", "state": "gold"}]}]
+    ],
+    "links": [{"from": "top", "to": "ze", "style": "gold", "in": "Zeit"}, {"from": "top", "to": "sp", "style": "gold", "in": "Spiel Beim"}, {"from": "top", "to": "ya", "style": "gold", "in": "Und Yara"}]},
+   {"id": "x_ze", "type": "node", "x": 244, "y": 770, "w": 250, "h": 96, "size": 28, "color": "paper", "label": "zwanzig Minuten", "sub": "Garten bis fünf", "in": "Der Garten geht", "keep": true, "out": "end",
+    "states": [{"at": "Zeit und Spiel", "state": "check"}]},
+   {"id": "x_sp", "type": "node", "x": 540, "y": 770, "w": 250, "h": 96, "size": 28, "color": "paper", "label": "Fangen", "sub": "jederzeit dazu", "in": "jederzeit dazukommen", "keep": true, "out": "end",
+    "states": [{"at": "Zeit und Spiel", "state": "check"}]},
+   {"id": "i_star", "type": "icon", "kind": "star", "x": 640, "y": 728, "size": 44, "in": "die Schnellste", "out": "end", "keep": true},
+   {"id": "x_ya", "type": "node", "x": 836, "y": 770, "w": 250, "h": 96, "size": 28, "color": "paper", "label": "Wartet sie?", "in": "Amelie schaut zur", "keep": true, "out": "end",
+    "states": [{"at": "Amelie schaut zur", "state": "question"}, {"at": "Sag wo du bist", "state": "normal"}]},
+   {"id": "l_ze", "type": "link", "from": "ze", "to": "x_ze", "style": "gold", "in": "Der Garten geht", "keep": true, "out": "end"},
+   {"id": "l_sp", "type": "link", "from": "sp", "to": "x_sp", "style": "gold", "in": "jederzeit dazukommen", "keep": true, "out": "end"},
+   {"id": "l_ya", "type": "link", "from": "ya", "to": "x_ya", "style": "gold", "in": "Amelie schaut zur", "keep": true, "out": "end"},
+   {"id": "t6", "type": "tag", "text": "Was genau *verpasst* du da?", "x": 540, "y": 960, "color": "plum", "in": "Was genau verpasst", "out": "Der Garten geht"},
+   {"id": "b_a1", "type": "bubble", "from": "amelie0", "text": "Vielleicht spielt sie dann lieber mit wem *anderen*.", "x": 420, "y": 1010, "maxW": 320, "size": 30, "in": "Vielleicht spielt sie-0.2", "out": "Zeit und Spiel"},
+   {"id": "t7", "type": "tag", "text": "Zeit und Spiel: *warten*", "x": 540, "y": 960, "color": "plum", "in": "Zeit und Spiel", "out": "Nur bei Yara"},
+   {"id": "t8", "type": "tag", "text": "nur bei Yara: *unsicher*", "x": 540, "y": 960, "color": "rose", "in": "Nur bei Yara", "out": "Weißt du noch"}
+  ]},
+  {"at": "Weißt du noch", "chord": "A", "elements": [
+   {"id": "t9", "type": "tag", "text": "mittags: *beim großen Baum*", "x": 540, "y": 960, "color": "plum", "in": "Weißt du noch", "out": "Einen Ort"},
+   {"id": "t10", "type": "tag", "text": "ein Ort: *fehlt im Tschüss*", "x": 540, "y": 960, "color": "rose", "in": "Einen Ort", "out": "Am nächsten Tag"}
+  ]},
+  {"at": "Am nächsten Tag", "chord": "D", "elements": [
+   {"id": "x_satz", "type": "node", "x": 836, "y": 900, "w": 290, "h": 76, "size": 28, "color": "fresh", "label": "„Sag, wo du bist.“", "in": "Sag nicht nur", "keep": true, "out": "end", "enter": "pop",
+    "states": [{"at": "Sag wo du bist", "state": "gold+check"}]},
+   {"id": "l_satz", "type": "link", "from": "x_ya", "to": "x_satz", "style": "gold", "in": "Sag nicht nur", "keep": true, "out": "end"},
+   {"id": "b_a2", "type": "bubble", "from": "amelie0", "text": "Sag nicht nur Tschüss. Sag, *wo* du bist.", "x": 420, "y": 1010, "maxW": 320, "size": 30, "in": "Sag nicht nur-0.2", "out": "Am Mittwoch"},
+   {"id": "yara1", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "black", "skin": "brown", "shirt": "#4FB3B5", "pants": "#3F4E6E",
+    "x": 690, "look": "left", "mood": "happy", "in": "Am Mittwoch steht", "out": "end", "enter": "pop",
+    "moods": [{"at": "Du bist Fängerin", "mood": "laugh"}],
+    "talk": [["Bis gleich", "end:beim großen Baum"], ["Du bist Fängerin", "end:Du bist Fängerin"]],
+    "moves": [{"at": "rennt sie raus", "x": 990, "dur": 1.2}]},
+   {"id": "t11", "type": "tag", "text": "Mittwoch", "x": 540, "y": 960, "color": "plum", "in": "Am Mittwoch", "out": "Bis gleich"},
+   {"id": "b_y2", "type": "bubble", "from": "yara1", "text": "Bis gleich – beim großen *Baum*!", "x": 620, "y": 1000, "maxW": 300, "size": 32, "in": "Bis gleich-0.2", "out": "Amelie rechnet in"},
+   {"id": "t12", "type": "tag", "text": "statt Tschüss: *bis gleich, beim Baum*", "x": 540, "y": 960, "color": "rose", "in": "Amelie rechnet in", "out": "Du bist Fängerin"},
+   {"id": "b_y3", "type": "bubble", "from": "yara1", "text": "Du bist *Fängerin*!", "x": 780, "y": 1000, "maxW": 260, "size": 34, "in": "Du bist Fängerin-0.2", "out": "end"}
+  ]}
+ ],
+ "hits": [
+  {"at": "Gesagt hat Yara", "x": 540, "y": 520},
+  {"at": "Für Amelie heißt", "x": 790, "y": 680},
+  {"at": "Machen wir aus", "x": 540, "y": 513},
+  {"at": "Und Yara", "x": 836, "y": 653},
+  {"at": "Nur bei Yara", "x": 836, "y": 653},
+  {"at": "Einen Ort", "x": 540, "y": 960},
+  {"at": "Sag wo du bist", "x": 836, "y": 900},
+  {"at": "Du bist Fängerin", "x": 880, "y": 1200}
+ ]
+}

@@ -3,6 +3,77 @@
  "videos": [
   {
    "datum": "2026-12-29",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 129",
+   "reihe": "Angst in der Lernzeit im Hort",
+   "angst": "Angst in der Lernzeit im Hort",
+   "zeile": 129,
+   "kind": "Amelie, acht, 3. Klasse Volksschule (Hort)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/lkOoRUeKTjjrSGV7PADw",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 29.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-29-abend-wir-gehen-schon-raus-tschuess",
+   "slug": "wir-gehen-schon-raus-tschuess",
+   "titel": "„Wir gehen schon raus – tschüss!“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Wir gehen schon raus – tschüss!“",
+   "thema": "Lernraum im Hort: Yara läuft mit Max zur Gartentür – „Wir gehen schon raus – tschüss!“ –, Amelie sitzt noch vor zwei Aufgaben. Gesagt hat Yara nur Tschüss, gehört hat Amelie: Wir warten nicht auf dich. Schubladen des Tschüss: Zeit (zwanzig Minuten, Garten bis fünf), Spiel (Fangen, jederzeit dazu), Yara (Wartet sie?). Schritt: dem Tschüss einen Ort geben – „Sag nicht nur Tschüss. Sag, wo du bist.“ Am Mittwoch: „Bis gleich – beim großen Baum!“",
+   "cta": "nachricht",
+   "cta_text": "Weiß dein Kind, wo die anderen auf es warten? Steckt ihr gerade mitten drin? Schreib mir „Hort“ als Nachricht.",
+   "hooks": {
+    "a": "„Wir gehen schon raus – tschüss!“"
+   },
+   "rehooks": "Nr. 25 angepasst, Nr. 5 angepasst",
+   "engagement": "E03, E01, E06, E05, E09",
+   "stimme": {
+    "flow_id": "lkOoRUeKTjjrSGV7PADw",
+    "hook_a": {
+     "session_id": "sEiZNQ2yaxZRR0WawNMT",
+     "generation_id": "KRtKC1DwOnJp9jWf9EkT"
+    },
+    "main": {
+     "session_id": "g7DUDvXMyT9ubPr919p3",
+     "generation_id": "P70UU8Xkzhiepck5xFxz"
+    }
+   },
+   "dauer": {
+    "a": 91.5
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-28 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/PHVTfHawbd.mp4",
+    "antwort": [
+     {
+      "postId": "cmy932ffg076soc08wqt773xl",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy932ffs076toc08jern0gr0",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy932fg1076uoc08nywyixo7",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy932fhk076voc085535svpp",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-29",
    "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 129",
    "reihe": "Angst in der Lernzeit im Hort",

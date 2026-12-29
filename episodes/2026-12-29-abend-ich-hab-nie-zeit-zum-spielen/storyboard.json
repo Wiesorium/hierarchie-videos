@@ -1,0 +1,122 @@
+{
+ "slug": "ich-hab-nie-zeit-zum-spielen",
+ "title": "Ich hab nie Zeit zum Spielen.",
+ "cta": "kurs-bio",
+ "hero": "amelie0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 360, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Ich hab nie Zeit zum Spielen.“", "card": ["Zwei Stunden Garten.", "*Trotzdem: nie.*"]}
+ },
+ "script": {
+  "lockin": "Amelie ist acht und sagt das am Abend in der Küche, den Kopf auf dem Tisch. Mama Stefanie stutzt. Amelie war gerade zwei Stunden im Hortgarten.",
+  "block1": "Nie ist ein Etikett. Es klebt auf allen Tagen, auch auf denen, die noch kommen. Und es meint selten die Uhr. Mama denkt: Zwei Stunden Garten, das ist doch Spielen.",
+  "rehook1": "Klingt logisch, oder? Für Amelie ist es das nicht.",
+  "block2": "Mama holt einen Zettel. „Schreiben wir unter dein Nie zwei Schubladen. Wo hast du heute gespielt?“ Fangen, Fußball mit Max, Schaukeln. Das kommt in die erste: Spielen, was alle spielen. „Und was spielst du, wenn du's dir selber aussuchst?“ Amelie überlegt. „Tiere zeichnen.“ Ihr Tierheft ist seit Wochen zu. Amelie tippt auf diese Schublade. „Dafür hab ich nie Zeit.“ Eine Schublade voll, eine leer.",
+  "rehook2": "Was glaubst du: Braucht Amelie dafür mehr Zeit? Keine Minute.",
+  "block3": "Am nächsten Tag packt sie das Tierheft in den Hortrucksack. Im Garten setzt sie sich unter den großen Baum und zeichnet einen Igel. Yara schaut zu, Max will einen Hund. Danach spielt sie Fangen. Am Abend sagt sie in der Küche: „Heute hab ich gezeichnet.“ Dieselben zwei Stunden. Nur diesmal mit ihrem eigenen Spiel.",
+  "closing": "Was spielt dein Kind, wenn es sich's selbst aussuchen darf?",
+  "cta": "Wie du mit deinem Kind so ein Nie in Schubladen zerlegst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": ["Was spielt dein Kind, wenn es", "sich's selbst aussuchen darf?"],
+ "endcard": {"title": "Minikurs für Eltern", "pill": "Link in der Bio", "lines": ["Von Schulängsten zurück", "zur Entdeckerfreude"], "button": "Zum Kurs"},
+ "scenes": [
+  {"at": "start", "chord": "Em", "elements": [
+   {"id": "fenster", "type": "prop", "kind": "window", "x": 985, "y": 1110, "w": 120, "h": 120, "night": true, "in": "always", "out": "Am nächsten Tag packt", "keep": true},
+   {"id": "tisch", "type": "prop", "kind": "table", "x": 560, "w": 640, "h": 150, "z": 3.5, "in": "always", "out": "Am nächsten Tag packt", "keep": true},
+   {"id": "amelie0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "blond", "skin": "light", "shirt": "#D9606E", "pants": "#4F6A8F",
+    "x": 360, "look": "right", "mood": "sad", "keep": true, "out": "Am nächsten Tag packt",
+    "moods": [{"at": "Mama holt einen", "mood": "neutral"}, {"at": "Fangen Fußball", "mood": "smile"}, {"at": "Tiere zeichnen", "mood": "open"},
+              {"at": "Dafür hab ich", "mood": "sad"}, {"at": "Was glaubst du", "mood": "neutral"}],
+    "gestures": [{"at": "Amelie überlegt", "kind": "think", "dur": 1.4}, {"at": "Amelie tippt auf", "kind": "point", "dur": 1.6}],
+    "talk": [["Tiere zeichnen", "end:Tiere zeichnen"], ["Dafür hab ich", "end:hab ich nie Zeit"]]},
+   {"id": "mama0", "type": "figure", "role": "mama", "hair": "bun", "hairColor": "brown", "skin": "light", "shirt": "#B7A3D9", "pants": "#5B5F7A",
+    "x": 820, "look": "left", "mood": "neutral", "keep": true, "out": "Am nächsten Tag packt",
+    "moods": [{"at": "Mama Stefanie stutzt", "mood": "wow"}, {"at": "Mama denkt", "mood": "smile"}, {"at": "Mama holt einen", "mood": "smile"}, {"at": "Dafür hab ich", "mood": "open"}],
+    "gestures": [{"at": "Mama denkt", "kind": "think", "dur": 1.8}],
+    "talk": [["Schreiben wir unter", "end:heute gespielt"], ["Und was spielst", "end:selber aussuchst"]]},
+   {"id": "b_a0", "type": "bubble", "from": "amelie0", "text": "Ich hab *nie* Zeit zum Spielen.", "x": 440, "y": 1010, "maxW": 300, "size": 32, "in": "always", "out": "Mama Stefanie stutzt"},
+   {"id": "i_rain", "type": "icon", "kind": "rain", "x": 250, "y": 1080, "size": 62, "color": "#B7B3C8", "in": "always", "out": "Tiere zeichnen"},
+   {"id": "t1", "type": "tag", "text": "Amelie, acht: *Kopf auf dem Tisch*", "x": 540, "y": 520, "color": "plum", "in": "Amelie ist acht", "out": "Amelie war gerade"},
+   {"id": "t2", "type": "tag", "text": "gerade: *zwei Stunden Garten*", "x": 540, "y": 520, "color": "rose", "in": "Amelie war gerade", "out": "Nie ist ein"}
+  ]},
+  {"at": "Nie ist ein", "chord": "Bm", "elements": [
+   {"id": "n_nie", "type": "node", "x": 540, "y": 640, "w": 420, "h": 110, "label": "*nie*", "sub": "Zeit zum Spielen", "color": "kids", "size": 54, "in": "Nie ist ein", "out": "Mama holt einen",
+    "states": [{"at": "Es klebt auf", "state": "heavy+red"}]},
+   {"id": "t3", "type": "tag", "text": "alle Tage · *auch die, die kommen*", "x": 540, "y": 790, "color": "plum", "in": "Es klebt auf", "out": "Und es meint"},
+   {"id": "t4", "type": "tag", "text": "meint selten: *die Uhr*", "x": 540, "y": 790, "color": "rose", "in": "Und es meint", "out": "Klingt logisch"},
+   {"id": "i_uhr", "type": "icon", "kind": "clock", "x": 300, "y": 790, "size": 70, "in": "die Uhr", "out": "Klingt logisch"},
+   {"id": "th_m", "type": "thought", "from": "mama0", "text": "Zwei Stunden Garten – das ist doch *Spielen*.", "x": 690, "y": 920, "maxW": 320, "size": 30, "in": "Mama denkt", "out": "Klingt logisch"}
+  ]},
+  {"at": "Klingt logisch", "chord": "A", "elements": [
+   {"id": "st1", "type": "stamp", "text": "logisch?", "x": 540, "y": 840, "rot": -0.08, "size": 58, "in": "Klingt logisch", "out": "Für Amelie ist"},
+   {"id": "t5", "type": "tag", "text": "für Amelie: *nicht*", "x": 540, "y": 840, "color": "rose", "in": "Für Amelie ist", "out": "Mama holt einen"}
+  ]},
+  {"at": "Mama holt einen", "chord": "G", "elements": [
+   {"id": "zettel", "type": "prop", "kind": "notebook", "x": 590, "y": 1310, "w": 190, "h": 80, "text": ["Spielen"], "size": 24, "z": 3.7, "in": "Mama holt einen", "out": "Am nächsten Tag packt"},
+   {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 380, "nodeH": 86, "rowGap": 140, "in": "unter dein Nie", "keep": true, "out": "end",
+    "levels": [
+     [{"id": "top", "label": "„nie Zeit zum Spielen“", "color": "kids", "size": 34, "in": "unter dein Nie",
+       "states": [{"at": "unter dein Nie", "state": "heavy"}, {"at": "Nur diesmal", "state": "dim"}]}],
+     [{"id": "alle", "label": "was alle spielen", "color": "fresh", "size": 32, "in": "Das kommt in"},
+      {"id": "ich", "label": "was ich mir aussuche", "color": "baby", "size": 30, "in": "Und was spielst",
+       "states": [{"at": "Und was spielst", "state": "normal"}, {"at": "Amelie tippt auf", "state": "glow+red"}, {"at": "Was glaubst du", "state": "red"}, {"at": "packt sie das", "state": "gold"}]}]
+    ],
+    "links": [{"from": "top", "to": "alle", "style": "gold", "in": "Das kommt in"}, {"from": "top", "to": "ich", "style": "gold", "in": "Und was spielst"}]},
+   {"id": "e_fa", "type": "node", "x": 337, "y": 752, "w": 270, "h": 56, "size": 26, "color": "paper", "label": "Fangen", "in": "Fangen Fußball", "keep": true, "out": "end",
+    "states": [{"at": "Das kommt in", "state": "check"}]},
+   {"id": "e_fu", "type": "node", "x": 337, "y": 818, "w": 270, "h": 56, "size": 26, "color": "paper", "label": "Fußball mit Max", "in": "Fußball mit Max", "keep": true, "out": "end",
+    "states": [{"at": "Das kommt in", "state": "check"}]},
+   {"id": "e_sc", "type": "node", "x": 337, "y": 884, "w": 270, "h": 56, "size": 26, "color": "paper", "label": "Schaukeln", "in": "Schaukeln", "keep": true, "out": "end",
+    "states": [{"at": "Das kommt in", "state": "check"}]},
+   {"id": "l_fa", "type": "link", "from": "alle", "to": "e_fa", "style": "gold", "in": "Das kommt in", "keep": true, "out": "end"},
+   {"id": "l_fu", "type": "link", "from": "e_fa", "to": "e_fu", "style": "line", "in": "Das kommt in", "keep": true, "out": "end"},
+   {"id": "l_sc", "type": "link", "from": "e_fu", "to": "e_sc", "style": "line", "in": "Das kommt in", "keep": true, "out": "end"},
+   {"id": "e_tz", "type": "node", "x": 743, "y": 762, "w": 280, "h": 70, "size": 28, "color": "paper", "label": "Tiere zeichnen", "in": "Tiere zeichnen", "keep": true, "out": "end",
+    "states": [{"at": "Ihr Tierheft ist", "state": "dim"}, {"at": "packt sie das", "state": "normal"}, {"at": "zeichnet einen Igel", "state": "check"}]},
+   {"id": "l_tz", "type": "link", "from": "ich", "to": "e_tz", "style": "gold", "in": "Tiere zeichnen", "keep": true, "out": "end"},
+   {"id": "bm1", "type": "bubble", "from": "mama0", "text": "Wo hast du heute *gespielt*?", "x": 690, "y": 930, "maxW": 280, "size": 32, "in": "Wo hast du-0.2", "out": "Fangen Fußball"},
+   {"id": "bm2", "type": "bubble", "from": "mama0", "text": "Und was spielst du, wenn du's dir *selber* aussuchst?", "x": 680, "y": 930, "maxW": 320, "size": 28, "in": "Und was spielst-0.2", "out": "Amelie überlegt"},
+   {"id": "b_a1", "type": "bubble", "from": "amelie0", "text": "Tiere *zeichnen*.", "x": 470, "y": 1030, "maxW": 240, "size": 34, "in": "Tiere zeichnen-0.2", "out": "Ihr Tierheft ist"},
+   {"id": "t6", "type": "tag", "text": "Tierheft: *seit Wochen zu*", "x": 743, "y": 852, "color": "plum", "in": "Ihr Tierheft ist", "out": "Was glaubst du"},
+   {"id": "b_a2", "type": "bubble", "from": "amelie0", "text": "Dafür hab ich *nie* Zeit.", "x": 470, "y": 1030, "maxW": 280, "size": 32, "in": "Dafür hab ich-0.2", "out": "Eine Schublade voll"},
+   {"id": "t7", "type": "tag", "text": "eine *voll* · eine *leer*", "x": 540, "y": 975, "color": "rose", "in": "Eine Schublade voll", "out": "Was glaubst du"}
+  ]},
+  {"at": "Was glaubst du", "chord": "A", "elements": [
+   {"id": "t8", "type": "tag", "text": "mehr Zeit? *Keine Minute.*", "x": 540, "y": 975, "color": "rose", "in": "Was glaubst du", "out": "Am nächsten Tag packt"}
+  ]},
+  {"at": "Am nächsten Tag packt", "chord": "D", "elements": [
+   {"id": "gbaum", "type": "prop", "kind": "tree", "x": 880, "w": 280, "h": 470, "in": "Am nächsten Tag packt", "out": "end", "enter": "pop"},
+   {"id": "rucksack", "type": "prop", "kind": "backpack", "x": 140, "y": 1478, "w": 110, "h": 130, "color": "#E8B86A", "in": "Am nächsten Tag packt", "out": "end", "enter": "pop"},
+   {"id": "amelie1", "type": "figure", "role": "girl", "hair": "long", "hairColor": "blond", "skin": "light", "shirt": "#D9606E", "pants": "#4F6A8F",
+    "x": 270, "look": "right", "mood": "smile", "in": "Am nächsten Tag packt", "out": "end", "enter": "pop",
+    "moods": [{"at": "zeichnet einen Igel", "mood": "happy"}, {"at": "Danach spielt sie", "mood": "laugh"}, {"at": "Heute hab ich", "mood": "grin"}],
+    "moves": [{"at": "Im Garten setzt", "x": 620, "dur": 1.2}],
+    "talk": [["Heute hab ich", "end:hab ich gezeichnet"]],
+    "hop": "Danach spielt sie"},
+   {"id": "heft", "type": "prop", "kind": "paper", "x": 470, "y": 1340, "w": 170, "h": 130, "rot": -0.08, "sky": false, "grass": "#BFE3B4", "z": 3.6, "in": "zeichnet einen Igel-0.4", "out": "end"},
+   {"id": "igel", "type": "icon", "kind": "hedgehog", "x": 470, "y": 1330, "size": 64, "z": 3.7, "in": "einen Igel", "out": "end"},
+   {"id": "yara1", "type": "figure", "role": "girl", "hair": "ponytail", "hairColor": "black", "skin": "brown", "shirt": "#4FB3B5", "pants": "#3F4E6E",
+    "x": 260, "look": "right", "mood": "happy", "in": "Yara schaut zu", "out": "end", "enter": "pop"},
+   {"id": "max1", "type": "figure", "role": "boy", "hair": "short", "hairColor": "brown", "skin": "light", "shirt": "#7DBE6A", "pants": "#4F5560",
+    "x": 990, "look": "left", "mood": "grin", "in": "Max will einen", "out": "end", "enter": "pop",
+    "talk": [["Max will einen", "end:einen Hund"]]},
+   {"id": "b_max", "type": "bubble", "from": "max1", "text": "Einen *Hund*!", "x": 860, "y": 1010, "maxW": 220, "size": 34, "in": "Max will einen", "out": "Danach spielt sie"},
+   {"id": "e_st", "type": "node", "x": 743, "y": 872, "w": 300, "h": 72, "size": 28, "color": "fresh", "label": "Tierheft *im Hort*", "in": "packt sie das", "keep": true, "out": "end", "enter": "pop",
+    "states": [{"at": "packt sie das", "state": "gold+check"}]},
+   {"id": "l_st", "type": "link", "from": "e_tz", "to": "e_st", "style": "gold", "in": "packt sie das", "keep": true, "out": "end"},
+   {"id": "b_a3", "type": "bubble", "from": "amelie1", "text": "Heute hab ich *gezeichnet*.", "x": 640, "y": 1040, "maxW": 300, "size": 32, "in": "Heute hab ich-0.2", "out": "Dieselben"},
+   {"id": "t9", "type": "tag", "text": "dieselben *zwei Stunden*", "x": 540, "y": 990, "color": "plum", "in": "Dieselben", "out": "Nur diesmal"},
+   {"id": "t10", "type": "tag", "text": "mit *ihrem eigenen Spiel*", "x": 540, "y": 990, "color": "rose", "in": "Nur diesmal", "out": "end", "keep": true}
+  ]}
+ ],
+ "hits": [
+  {"at": "Amelie war gerade", "x": 540, "y": 520},
+  {"at": "Es klebt auf", "x": 540, "y": 640},
+  {"at": "unter dein Nie", "x": 540, "y": 513},
+  {"at": "Das kommt in", "x": 337, "y": 653},
+  {"at": "Amelie tippt auf", "x": 743, "y": 653},
+  {"at": "Keine Minute", "x": 540, "y": 975},
+  {"at": "zeichnet einen Igel", "x": 470, "y": 1330},
+  {"at": "Nur diesmal", "x": 540, "y": 990}
+ ]
+}
