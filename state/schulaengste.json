@@ -2339,10 +2339,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Wenn ich um Hilfe frag, hören's alle.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-29-morgen-wenn-ich-um-hilfe-frag",
+     "titel": "Wenn ich um Hilfe frag, hören's alle.",
+     "online": "2027-02-24 12:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-29"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",

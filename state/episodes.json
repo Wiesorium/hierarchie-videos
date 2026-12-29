@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/lUWx7EQDx439Q3CGetdO",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 29.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-29-morgen-wenn-ich-um-hilfe-frag",
+   "slug": "wenn-ich-um-hilfe-frag",
+   "titel": "Wenn ich um Hilfe frag, hören's alle.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Wenn ich um Hilfe frag, hören's alle.",
+   "thema": "Stiller Lernraum im Hort: Amelie hebt die Hand zweimal halb und nimmt sie wieder runter; daheim fragt sie Mama alles, sogar mit der Zahnbürste im Mund. Drei Schubladen „Wen fragst du, und wie?“: Mama daheim (laut, jederzeit), Yara neben ihr (flüstern, geht sofort), Frau Sommer quer durch den Raum („Da drehen sich alle um.“). Fragen kann sie, schwer ist nur die Lautstärke. Schritt: das Flüstern von Yara mit zu Frau Sommer nehmen – hingehen und leise sagen „Ich versteh die Zahlenmauer nicht.“ Danach steht Kemal mit seinem Blatt auf.",
+   "cta": "teilen",
+   "cta_text": "Schick das jemandem, dessen Kind lieber still sitzt, als laut zu fragen.",
+   "hooks": {
+    "a": "„Wenn ich um Hilfe frag …“"
+   },
+   "rehooks": "Nr. 40 angepasst, Nr. 42 angepasst",
+   "engagement": "E03, E02, E06, E07, E05, E10",
+   "stimme": {
+    "flow_id": "lUWx7EQDx439Q3CGetdO",
+    "hook_a": {
+     "session_id": "7vMZPSa9mB6dAl9KpLXV",
+     "generation_id": "M2LvLqbEJOAOqWkkcpK6"
+    },
+    "main": {
+     "session_id": "64FyMvXgVlBR21TZdh8K",
+     "generation_id": "hc91tWvRaQAXnsITnzSo"
+    }
+   },
+   "dauer": {
+    "a": 83.07
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-24 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/RSrsp5mjK0.mp4",
+    "antwort": [
+     {
+      "postId": "cmy86xecf037pl808nbf7udy6",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy86xecu037ql808det7pw6a",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy86xed3037rl808wvbd5a7f",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy86xeep037sl8086c4e3447",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-29",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 129",
+   "reihe": "Angst in der Lernzeit im Hort",
+   "angst": "Angst in der Lernzeit im Hort",
+   "zeile": 129,
+   "kind": "Amelie, acht, 3. Klasse Volksschule (Hort)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/lUWx7EQDx439Q3CGetdO",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 29.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-29-morgen-alle-anderen-duerfen-spielen",
    "slug": "alle-anderen-duerfen-spielen",
    "titel": "Alle anderen sind schon fertig und dürfen spielen.",

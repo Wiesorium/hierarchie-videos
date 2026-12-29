@@ -1,0 +1,878 @@
+{
+ "slug": "wenn-ich-um-hilfe-frag",
+ "title": "Wenn ich um Hilfe frag, hören's alle.",
+ "cta": "teilen",
+ "hero": "amelie0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 380,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Wenn ich um Hilfe frag …“",
+   "card": [
+    "Alles still.",
+    "*Ihre Frage wär laut.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„… hören's alle“, sagt Amelie. Amelie ist acht und hat in der Lernzeit die Hand schon zweimal halb gehoben – und wieder runtergenommen. Daheim fragt sie Mama alles, sogar mit der Zahnbürste im Mund.",
+  "block1": "Amelie hat keine Angst vor dem Fragen. Sie hat Angst vor dem Weg, den ihre Frage durch den Raum nimmt. Vierzehn Kinder, ganz still, und eine Stimme quer über alle Tische.",
+  "rehook1": "Es gibt nämlich mehr als eine Art zu fragen.",
+  "block2": "Sortieren wir Amelies Fragen in Schubladen. Wen fragst du, und wie? Mama daheim: laut, jederzeit. Yara neben ihr: flüstern, geht sofort. Frau Sommer am anderen Tischende: Hand hoch, quer durch den Raum. Amelie zeigt auf die dritte. „Da drehen sich alle um.“ Das Fragen selbst kann sie. Schwer ist nur die Lautstärke.",
+  "rehook2": "Erinnerst du dich an die halb gehobene Hand? Die muss gar nicht hoch.",
+  "block3": "Was bei Yara klappt, nimmt Amelie mit zu Frau Sommer: das Flüstern. Sie nimmt ihr Blatt, geht die paar Schritte zum Tischende und sagt leise: „Ich versteh die Zahlenmauer nicht.“ Frau Sommer beugt sich zu ihr und flüstert zurück. Gehört hat es niemand. Und als Amelie zurückgeht, steht Kemal auf. Mit seinem Blatt.",
+  "closing": "Kennt dein Kind einen leisen Weg zu seiner Frage?",
+  "cta": "Schick das jemandem, dessen Kind lieber still sitzt, als laut zu fragen."
+ },
+ "question": [
+  "Kennt dein Kind einen leisen",
+  "Weg zu seiner Frage?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "an jemanden, dessen Kind",
+   "lieber still sitzt"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "uhr",
+     "type": "prop",
+     "kind": "clock",
+     "x": 150,
+     "in": "Amelie ist acht",
+     "out": "Sortieren wir",
+     "y": 640,
+     "w": 100
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 540,
+     "in": "always",
+     "out": "end",
+     "w": 920,
+     "h": 150,
+     "z": 3.5,
+     "keep": true
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#F2A65A",
+     "pants": "#4F5560",
+     "id": "kemal0",
+     "x": 160,
+     "look": "right",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Da drehen sich",
+       "mood": "open"
+      },
+      {
+       "at": "steht Kemal auf",
+       "mood": "smile"
+      }
+     ],
+     "moves": [
+      {
+       "at": "steht Kemal auf",
+       "x": 690,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "blatt_k",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 170,
+     "in": "always",
+     "out": "end",
+     "y": 1310,
+     "w": 150,
+     "h": 74,
+     "text": [
+      "Zahlenmauer"
+     ],
+     "size": 20,
+     "z": 3.7,
+     "keep": true,
+     "moves": [
+      {
+       "at": "steht Kemal auf",
+       "x": 700,
+       "y": 1310,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D9606E",
+     "pants": "#4F6A8F",
+     "id": "amelie0",
+     "x": 380,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Daheim fragt sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Amelie hat keine Angst",
+       "mood": "worried"
+      },
+      {
+       "at": "Mama daheim",
+       "mood": "smile"
+      },
+      {
+       "at": "Amelie zeigt auf",
+       "mood": "worried"
+      },
+      {
+       "at": "Das Fragen selbst",
+       "mood": "neutral"
+      },
+      {
+       "at": "Was bei Yara",
+       "mood": "smile"
+      },
+      {
+       "at": "Gehört hat es",
+       "mood": "happy"
+      },
+      {
+       "at": "als Amelie zurückgeht",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "die Hand schon",
+       "kind": "raise",
+       "dur": 0.7
+      },
+      {
+       "at": "und wieder",
+       "kind": "raise",
+       "dur": 0.6
+      },
+      {
+       "at": "Amelie zeigt auf",
+       "kind": "point",
+       "dur": 1.8
+      },
+      {
+       "at": "halb gehobene Hand",
+       "kind": "raise",
+       "dur": 0.7
+      }
+     ],
+     "talk": [
+      [
+       "Da drehen sich",
+       "end:alle um"
+      ],
+      [
+       "Ich versteh die",
+       "end:Zahlenmauer nicht"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "geht die paar",
+       "x": 790,
+       "dur": 1.4
+      },
+      {
+       "at": "als Amelie zurückgeht",
+       "x": 380,
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "blatt_a",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 390,
+     "in": "always",
+     "out": "end",
+     "y": 1310,
+     "w": 160,
+     "h": 74,
+     "text": [
+      "Zahlenmauer"
+     ],
+     "size": 20,
+     "z": 3.7,
+     "keep": true,
+     "moves": [
+      {
+       "at": "geht die paar",
+       "x": 790,
+       "y": 1310,
+       "dur": 1.4
+      },
+      {
+       "at": "als Amelie zurückgeht",
+       "x": 390,
+       "y": 1310,
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#4FB3B5",
+     "pants": "#3F4E6E",
+     "id": "yara0",
+     "x": 560,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Yara neben ihr",
+       "mood": "smile"
+      },
+      {
+       "at": "Da drehen sich",
+       "mood": "open"
+      },
+      {
+       "at": "Was bei Yara",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "glasses": false,
+     "shirt": "#8FB59A",
+     "pants": "#5B5F7A",
+     "id": "sommer0",
+     "x": 930,
+     "look": "left",
+     "mood": "smile",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Sommer beugt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "flüstert zurück",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "flüstert zurück",
+       "Gehört hat es-0.2"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 280,
+     "y": 1075,
+     "size": 62,
+     "in": "always",
+     "out": "Amelie hat keine Angst",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Amelie, acht: *Hand halb oben*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Amelie ist acht",
+     "out": "Daheim fragt sie"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "daheim: *fragt sie alles*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Daheim fragt sie",
+     "out": "Amelie hat keine Angst"
+    },
+    {
+     "id": "i_zb",
+     "type": "icon",
+     "kind": "toothbrush",
+     "x": 540,
+     "y": 680,
+     "size": 120,
+     "in": "Zahnbürste",
+     "out": "Amelie hat keine Angst",
+     "brush": true
+    }
+   ]
+  },
+  {
+   "at": "Amelie hat keine Angst",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_fr",
+     "type": "node",
+     "x": 290,
+     "y": 660,
+     "w": 320,
+     "h": 100,
+     "label": "fragen",
+     "in": "vor dem Fragen",
+     "states": [
+      {
+       "at": "vor dem Fragen+0.4",
+       "state": "check"
+      }
+     ],
+     "color": "fresh",
+     "size": 42
+    },
+    {
+     "id": "n_weg",
+     "type": "node",
+     "x": 780,
+     "y": 660,
+     "w": 400,
+     "h": 100,
+     "label": "quer durch den *Raum*",
+     "in": "vor dem Weg",
+     "states": [
+      {
+       "at": "durch den Raum",
+       "state": "red"
+      }
+     ],
+     "color": "kids",
+     "size": 36
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "vierzehn Kinder, *ganz still*",
+     "x": 540,
+     "y": 830,
+     "color": "plum",
+     "in": "ganz still"
+    },
+    {
+     "id": "i_ex",
+     "type": "icon",
+     "kind": "exclaim",
+     "x": 780,
+     "y": 830,
+     "size": 60,
+     "in": "quer über alle"
+    }
+   ]
+  },
+  {
+   "at": "Es gibt nämlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "mehr als *eine* Art zu fragen",
+     "x": 540,
+     "y": 660,
+     "color": "rose",
+     "in": "Es gibt nämlich"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 850,
+     "size": 100,
+     "in": "Art zu fragen"
+    }
+   ]
+  },
+  {
+   "at": "Sortieren wir",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "in Schubladen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "um Hilfe *fragen*",
+        "color": "idea",
+        "size": 38,
+        "in": "in Schubladen"
+       }
+      ],
+      [
+       {
+        "id": "ma",
+        "label": "Mama daheim",
+        "color": "fresh",
+        "size": 32,
+        "in": "Mama daheim"
+       },
+       {
+        "id": "ya",
+        "label": "Yara neben mir",
+        "color": "baby",
+        "size": 32,
+        "in": "Yara neben ihr",
+        "states": [
+         {
+          "at": "Yara neben ihr",
+          "state": "normal"
+         },
+         {
+          "at": "Was bei Yara",
+          "state": "glow"
+         },
+         {
+          "at": "das Flüstern",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "so",
+        "label": "Frau Sommer",
+        "sub": "quer durch den Raum",
+        "color": "kids",
+        "size": 32,
+        "in": "Frau Sommer am",
+        "states": [
+         {
+          "at": "Frau Sommer am",
+          "state": "normal"
+         },
+         {
+          "at": "Amelie zeigt auf",
+          "state": "question+red"
+         },
+         {
+          "at": "Erinnerst du dich",
+          "state": "red"
+         },
+         {
+          "at": "Frau Sommer beugt",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "ma",
+       "style": "gold",
+       "in": "Mama daheim"
+      },
+      {
+       "from": "top",
+       "to": "ya",
+       "style": "gold",
+       "in": "Yara neben ihr"
+      },
+      {
+       "from": "top",
+       "to": "so",
+       "style": "gold",
+       "in": "Frau Sommer am"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "x_ma",
+     "x": 244,
+     "y": 770,
+     "label": "laut",
+     "sub": "jederzeit",
+     "in": "laut jederzeit",
+     "states": [
+      {
+       "at": "laut jederzeit+0.5",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "x_ya",
+     "x": 540,
+     "y": 770,
+     "label": "flüstern",
+     "sub": "geht sofort",
+     "in": "flüstern geht",
+     "states": [
+      {
+       "at": "geht sofort",
+       "state": "check"
+      },
+      {
+       "at": "Was bei Yara",
+       "state": "glow"
+      },
+      {
+       "at": "das Flüstern",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 96,
+     "size": 28,
+     "color": "kids",
+     "keep": true,
+     "out": "end",
+     "id": "x_so",
+     "x": 836,
+     "y": 770,
+     "label": "Hand hoch",
+     "sub": "alle drehen sich um",
+     "in": "Hand hoch",
+     "states": [
+      {
+       "at": "Hand hoch",
+       "state": "normal"
+      },
+      {
+       "at": "Da drehen sich",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "l_x1",
+     "type": "link",
+     "from": "ma",
+     "to": "x_ma",
+     "style": "gold",
+     "in": "laut jederzeit",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x2",
+     "type": "link",
+     "from": "ya",
+     "to": "x_ya",
+     "style": "gold",
+     "in": "flüstern geht",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x3",
+     "type": "link",
+     "from": "so",
+     "to": "x_so",
+     "style": "gold",
+     "in": "Hand hoch",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Wen fragst du, *und wie*?",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Wen fragst du",
+     "out": "Amelie zeigt auf"
+    },
+    {
+     "id": "b_a1",
+     "type": "bubble",
+     "from": "amelie0",
+     "text": "Da drehen sich *alle* um.",
+     "x": 560,
+     "y": 1030,
+     "maxW": 300,
+     "size": 34,
+     "in": "Da drehen sich-0.2",
+     "out": "Das Fragen selbst"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "fragen: *kann sie*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Das Fragen selbst",
+     "out": "Schwer ist nur"
+    },
+    {
+     "id": "st_laut",
+     "type": "stamp",
+     "text": "laut",
+     "x": 836,
+     "y": 880,
+     "rot": -0.07,
+     "size": 60,
+     "in": "Schwer ist nur",
+     "out": "Was bei Yara"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "schwer: *nur die Lautstärke*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Schwer ist nur",
+     "out": "Erinnerst du dich"
+    }
+   ]
+  },
+  {
+   "at": "Erinnerst du dich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "die Hand: *muss nicht hoch*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Die muss gar",
+     "out": "Was bei Yara"
+    }
+   ]
+  },
+  {
+   "at": "Was bei Yara klappt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "l_neu",
+     "type": "link",
+     "from": "x_ya",
+     "to": "x_neu",
+     "style": "gold",
+     "in": "das Flüstern",
+     "out": "end",
+     "keep": true,
+     "bend": 0.3
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 88,
+     "size": 28,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "id": "x_neu",
+     "x": 836,
+     "y": 888,
+     "label": "hingehen",
+     "sub": "und flüstern",
+     "in": "das Flüstern",
+     "enter": "pop",
+     "states": [
+      {
+       "at": "das Flüstern",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_so2",
+     "type": "link",
+     "from": "x_so",
+     "to": "x_neu",
+     "style": "line",
+     "in": "das Flüstern",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Yara-Weg *zu Frau Sommer*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Was bei Yara",
+     "out": "Sie nimmt ihr"
+    },
+    {
+     "id": "b_a2",
+     "type": "bubble",
+     "from": "amelie0",
+     "text": "Ich versteh die *Zahlenmauer* nicht.",
+     "x": 560,
+     "y": 1035,
+     "maxW": 300,
+     "size": 30,
+     "in": "Ich versteh die-0.2",
+     "out": "Frau Sommer beugt"
+    },
+    {
+     "id": "b_s",
+     "type": "bubble",
+     "from": "sommer0",
+     "text": "Die zwei unten *zusammen* ergeben den oben.",
+     "x": 560,
+     "y": 1035,
+     "maxW": 320,
+     "size": 28,
+     "in": "flüstert zurück",
+     "out": "Gehört hat es"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "gehört: *niemand*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Gehört hat es",
+     "out": "steht Kemal auf"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Kemal: *mit seinem Blatt*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Mit seinem Blatt",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Daheim fragt sie",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "durch den Raum",
+   "x": 780,
+   "y": 660
+  },
+  {
+   "at": "in Schubladen",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Amelie zeigt auf",
+   "x": 836,
+   "y": 653
+  },
+  {
+   "at": "Schwer ist nur",
+   "x": 836,
+   "y": 880
+  },
+  {
+   "at": "Die muss gar",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "das Flüstern",
+   "x": 836,
+   "y": 888
+  },
+  {
+   "at": "steht Kemal auf",
+   "x": 690,
+   "y": 1250
+  }
+ ]
+}
