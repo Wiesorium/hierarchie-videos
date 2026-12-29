@@ -1,0 +1,867 @@
+{
+ "slug": "alle-anderen-duerfen-spielen",
+ "title": "Alle anderen sind schon fertig und dürfen spielen.",
+ "cta": "teaser",
+ "hero": "amelie0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 240,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Alle anderen sind schon fertig.“",
+   "card": [
+    "Max kickt draußen.",
+    "*Amelie: zwei Aufgaben offen.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Und dürfen spielen“, sagt Amelie. Amelie ist acht und sieht durchs Hortfenster Max mit dem Ball, nach zwölf Minuten fertig. Dabei geht er genau wie sie in die dritte Klasse.",
+  "block1": "Amelie vergleicht zwei Wörter von ganz oben: sein Fertig und ihr Nicht-fertig. Was darunter liegt, sieht man durchs Fenster nicht.",
+  "rehook1": "Und jetzt vergleich mal: Hatten die zwei überhaupt dieselbe Hausübung?",
+  "block2": "Max kommt herein und holt seine Trinkflasche. „Ihr habt auch Lesen und eine Rechengeschichte? Wir in der Drei a hatten nur Rechnen.“ Legen wir die zwei Hausübungen in Schubladen. Bei Max eine: Einmaleins mit sechs, zwölf Minuten. Bei Amelie drei: Einmaleins mit sieben, Lesen und die Rechengeschichte. Und die Siebener? „Die hatte ich in acht Minuten“, sagt Amelie.",
+  "rehook2": "Gleicher Tisch. Völlig andere Hausübung.",
+  "block3": "Amelie hat ihr ganzes Blatt mit einer einzigen Schublade von Max verglichen. Beim Einmaleins war sie sogar schneller. Seitdem fragt sie, wenn jemand rausläuft: „Was hattest du auf?“ Um zwanzig vor drei ist auch sie draußen. Später als Max. Langsamer nicht.",
+  "closing": "Mit wessen Fertig vergleicht sich dein Kind gerade?",
+  "cta": "Im nächsten Teil: Was passiert, wenn Amelie um Hilfe fragen will – und alle es hören. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Mit wessen Fertig vergleicht",
+  "sich dein Kind gerade?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Amelie will um Hilfe fragen –",
+   "und alle hören es"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "uhr",
+     "type": "prop",
+     "kind": "clock",
+     "x": 150,
+     "in": "Amelie ist acht",
+     "out": "Amelie vergleicht zwei",
+     "y": 640,
+     "w": 100
+    },
+    {
+     "id": "tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 660,
+     "in": "always",
+     "out": "end",
+     "w": 190,
+     "h": 400,
+     "keep": true
+    },
+    {
+     "id": "baum0",
+     "type": "prop",
+     "kind": "tree",
+     "x": 940,
+     "in": "always",
+     "out": "end",
+     "w": 230,
+     "h": 430,
+     "keep": true
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 290,
+     "in": "always",
+     "out": "end",
+     "w": 440,
+     "h": 150,
+     "z": 3.5,
+     "keep": true
+    },
+    {
+     "id": "blatt",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 300,
+     "in": "always",
+     "out": "end",
+     "y": 1308,
+     "w": 190,
+     "h": 86,
+     "text": [
+      "Lesen: offen",
+      "Rechengesch.: offen"
+     ],
+     "size": 20,
+     "z": 3.7,
+     "keep": true
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D9606E",
+     "pants": "#4F6A8F",
+     "id": "amelie0",
+     "x": 240,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Amelie vergleicht zwei",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ihr habt auch",
+       "mood": "open"
+      },
+      {
+       "at": "Die hatte ich",
+       "mood": "smile"
+      },
+      {
+       "at": "Amelie hat ihr ganzes",
+       "mood": "neutral"
+      },
+      {
+       "at": "sogar schneller",
+       "mood": "happy"
+      },
+      {
+       "at": "ist auch sie draußen",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Die hatte ich",
+       "kind": "raise",
+       "dur": 1.2
+      },
+      {
+       "at": "Was hattest du auf",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Die hatte ich",
+       "sagt Amelie#2-0.1"
+      ],
+      [
+       "Was hattest du auf",
+       "end:hattest du auf"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "ist auch sie draußen",
+       "x": 800,
+       "dur": 1.6
+      }
+     ],
+     "hop": "Langsamer nicht"
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#7DBE6A",
+     "pants": "#4F5560",
+     "id": "max0",
+     "x": 890,
+     "look": "left",
+     "mood": "happy",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Ihr habt auch",
+       "mood": "open"
+      },
+      {
+       "at": "Legen wir die",
+       "mood": "smile"
+      },
+      {
+       "at": "Die hatte ich",
+       "mood": "wow"
+      },
+      {
+       "at": "ist auch sie draußen",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "mit dem Ball",
+       "kind": "cheer",
+       "dur": 1.2
+      },
+      {
+       "at": "holt seine Trinkflasche",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "ist auch sie draußen",
+       "kind": "wave",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Ihr habt auch",
+       "end:nur Rechnen"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "Max kommt herein",
+       "x": 560,
+       "dur": 1.3
+      },
+      {
+       "at": "ist auch sie draußen",
+       "x": 960,
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "ball",
+     "type": "prop",
+     "kind": "ball",
+     "x": 1000,
+     "in": "always",
+     "out": "end",
+     "w": 70,
+     "z": 3.6,
+     "keep": true
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 140,
+     "y": 1075,
+     "size": 66,
+     "in": "always",
+     "out": "Amelie vergleicht zwei",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "tg_d",
+     "type": "tag",
+     "text": "draußen",
+     "x": 900,
+     "y": 1030,
+     "color": "plum",
+     "in": "always",
+     "out": "Max kommt herein"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Amelie, acht: *zwei Aufgaben offen*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Amelie ist acht",
+     "out": "mit dem Ball"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Max: *nach 12 Minuten fertig*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "mit dem Ball",
+     "out": "Dabei geht er"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "beide: *dritte Klasse*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei geht er",
+     "out": "Amelie vergleicht zwei"
+    }
+   ]
+  },
+  {
+   "at": "Amelie vergleicht zwei",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_mf",
+     "type": "node",
+     "x": 290,
+     "y": 660,
+     "w": 340,
+     "h": 100,
+     "label": "Max: *fertig*",
+     "in": "sein Fertig",
+     "color": "fresh",
+     "size": 40
+    },
+    {
+     "id": "n_an",
+     "type": "node",
+     "x": 780,
+     "y": 660,
+     "w": 380,
+     "h": 100,
+     "label": "Amelie: nicht fertig",
+     "in": "und ihr",
+     "color": "kids",
+     "size": 38
+    },
+    {
+     "id": "l_cmp1",
+     "type": "link",
+     "from": "n_an",
+     "to": "n_mf",
+     "style": "red",
+     "in": "und ihr+0.5"
+    },
+    {
+     "id": "q1",
+     "type": "icon",
+     "kind": "question",
+     "x": 290,
+     "y": 820,
+     "size": 80,
+     "in": "Was darunter liegt"
+    },
+    {
+     "id": "q2",
+     "type": "icon",
+     "kind": "question",
+     "x": 780,
+     "y": 820,
+     "size": 80,
+     "in": "Was darunter liegt"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Was liegt *darunter*?",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Was darunter liegt"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "*dieselbe* Hausübung?",
+     "x": 540,
+     "y": 640,
+     "color": "rose",
+     "in": "Und jetzt vergleich"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 830,
+     "size": 110,
+     "in": "Hatten die"
+    }
+   ]
+  },
+  {
+   "at": "Max kommt herein",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "flasche",
+     "type": "icon",
+     "kind": "bottle",
+     "x": 605,
+     "y": 1320,
+     "size": 46,
+     "in": "holt seine Trinkflasche",
+     "out": "Gleicher Tisch",
+     "z": 3.8
+    },
+    {
+     "id": "b_max",
+     "type": "bubble",
+     "from": "max0",
+     "text": "Ihr habt auch Lesen und eine Rechengeschichte? Wir in der *Drei a* hatten nur Rechnen.",
+     "x": 640,
+     "y": 990,
+     "maxW": 400,
+     "size": 30,
+     "in": "Ihr habt auch-0.2",
+     "out": "Legen wir die"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 380,
+     "nodeH": 80,
+     "rowGap": 130,
+     "in": "in Schubladen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*fertig*?",
+        "color": "idea",
+        "size": 42,
+        "in": "in Schubladen"
+       }
+      ],
+      [
+       {
+        "id": "mx",
+        "label": "Max · 3a",
+        "color": "baby",
+        "size": 36,
+        "in": "Bei Max"
+       },
+       {
+        "id": "am",
+        "label": "Amelie · 3b",
+        "color": "kids",
+        "size": 36,
+        "in": "Bei Amelie",
+        "states": [
+         {
+          "at": "Bei Amelie",
+          "state": "normal"
+         },
+         {
+          "at": "ganzes Blatt",
+          "state": "red"
+         },
+         {
+          "at": "Beim Einmaleins",
+          "state": "normal"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "m6",
+        "label": "Einmaleins mit 6",
+        "color": "paper",
+        "size": 26,
+        "in": "Bei Max+0.9",
+        "states": [
+         {
+          "at": "Bei Max",
+          "state": "normal"
+         },
+         {
+          "at": "ganzes Blatt",
+          "state": "glow"
+         },
+         {
+          "at": "Beim Einmaleins",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "a7",
+        "label": "Einmaleins mit 7",
+        "color": "paper",
+        "size": 26,
+        "in": "Bei Amelie+0.9",
+        "states": [
+         {
+          "at": "Bei Amelie",
+          "state": "normal"
+         },
+         {
+          "at": "Beim Einmaleins",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "le",
+        "label": "Lesen",
+        "color": "paper",
+        "size": 26,
+        "in": "Lesen und die"
+       },
+       {
+        "id": "rg",
+        "label": "Rechengeschichte",
+        "color": "paper",
+        "size": 26,
+        "in": "und die Rechengeschichte"
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "mx",
+       "style": "gold",
+       "in": "Bei Max"
+      },
+      {
+       "from": "top",
+       "to": "am",
+       "style": "gold",
+       "in": "Bei Amelie"
+      },
+      {
+       "from": "mx",
+       "to": "m6",
+       "style": "gold",
+       "in": "Bei Max+0.9"
+      },
+      {
+       "from": "am",
+       "to": "a7",
+       "style": "gold",
+       "in": "Bei Amelie+0.9"
+      },
+      {
+       "from": "am",
+       "to": "le",
+       "style": "gold",
+       "in": "Lesen und die"
+      },
+      {
+       "from": "am",
+       "to": "rg",
+       "style": "gold",
+       "in": "und die Rechengeschichte"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 190,
+     "h": 66,
+     "size": 26,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "x_m6",
+     "x": 193,
+     "y": 860,
+     "label": "12 Minuten",
+     "in": "Minuten",
+     "states": [
+      {
+       "at": "Minuten",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 190,
+     "h": 66,
+     "size": 26,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "x_le",
+     "x": 656,
+     "y": 860,
+     "label": "offen",
+     "emptyLabel": "offen",
+     "in": "Lesen und die+0.4",
+     "states": [
+      {
+       "at": "Lesen und die",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 190,
+     "h": 66,
+     "size": 26,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "x_rg",
+     "x": 887,
+     "y": 860,
+     "label": "offen",
+     "emptyLabel": "offen",
+     "in": "und die Rechengeschichte+0.4",
+     "states": [
+      {
+       "at": "und die Rechengeschichte",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 190,
+     "h": 66,
+     "size": 26,
+     "color": "fresh",
+     "keep": true,
+     "out": "end",
+     "id": "x_a7",
+     "x": 424,
+     "y": 860,
+     "label": "8 Minuten",
+     "in": "Minuten#2",
+     "states": [
+      {
+       "at": "Minuten#2",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "l_m6",
+     "type": "link",
+     "from": "m6",
+     "to": "x_m6",
+     "style": "line",
+     "in": "Minuten",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_a7",
+     "type": "link",
+     "from": "a7",
+     "to": "x_a7",
+     "style": "line",
+     "in": "Minuten#2",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_le",
+     "type": "link",
+     "from": "le",
+     "to": "x_le",
+     "style": "line",
+     "in": "Lesen und die+0.4",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_rg",
+     "type": "link",
+     "from": "rg",
+     "to": "x_rg",
+     "style": "line",
+     "in": "und die Rechengeschichte+0.4",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Und die *Siebener*?",
+     "x": 720,
+     "y": 980,
+     "color": "rose",
+     "in": "Und die Siebener",
+     "out": "Die hatte ich"
+    },
+    {
+     "id": "b_am",
+     "type": "bubble",
+     "from": "amelie0",
+     "text": "Die hatte ich in *acht* Minuten.",
+     "x": 330,
+     "y": 1040,
+     "maxW": 300,
+     "size": 32,
+     "in": "Die hatte ich-0.2",
+     "out": "Gleicher Tisch"
+    }
+   ]
+  },
+  {
+   "at": "Gleicher Tisch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "st1",
+     "type": "stamp",
+     "text": "andere Hausübung",
+     "x": 540,
+     "y": 990,
+     "rot": -0.07,
+     "size": 56,
+     "in": "Völlig andere",
+     "out": "Amelie hat ihr ganzes"
+    }
+   ]
+  },
+  {
+   "at": "Amelie hat ihr ganzes",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "l_cmp2",
+     "type": "link",
+     "from": "am",
+     "to": "m6",
+     "style": "red",
+     "in": "ganzes Blatt",
+     "out": "Beim Einmaleins",
+     "bend": 0.25
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "ganzes Blatt *gegen eine* Schublade",
+     "x": 540,
+     "y": 990,
+     "color": "rose",
+     "in": "ganzes Blatt",
+     "out": "Beim Einmaleins"
+    },
+    {
+     "id": "l_cmp3",
+     "type": "link",
+     "from": "x_a7",
+     "to": "x_m6",
+     "style": "gold",
+     "in": "sogar schneller",
+     "out": "end",
+     "keep": true,
+     "label": "schneller"
+    },
+    {
+     "id": "n_frage",
+     "type": "node",
+     "x": 540,
+     "y": 985,
+     "w": 380,
+     "h": 86,
+     "label": "Was hattest *du* auf?",
+     "in": "Was hattest du auf",
+     "out": "end",
+     "states": [
+      {
+       "at": "Was hattest du auf",
+       "state": "gold+check"
+      }
+     ],
+     "color": "fresh",
+     "size": 34,
+     "keep": true
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "später *als Max*",
+     "x": 540,
+     "y": 1090,
+     "color": "plum",
+     "in": "Später als Max",
+     "out": "Langsamer nicht"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "langsamer: *nicht*",
+     "x": 540,
+     "y": 1090,
+     "color": "rose",
+     "in": "Langsamer nicht",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "mit dem Ball",
+   "x": 890,
+   "y": 1200
+  },
+  {
+   "at": "Dabei geht er",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "und ihr",
+   "x": 780,
+   "y": 660
+  },
+  {
+   "at": "in Schubladen",
+   "x": 540,
+   "y": 510
+  },
+  {
+   "at": "Bei Amelie",
+   "x": 743,
+   "y": 640
+  },
+  {
+   "at": "Die hatte ich",
+   "x": 424,
+   "y": 860
+  },
+  {
+   "at": "Gleicher Tisch",
+   "x": 540,
+   "y": 990
+  },
+  {
+   "at": "Was hattest du auf",
+   "x": 540,
+   "y": 985
+  }
+ ]
+}

@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/lUWx7EQDx439Q3CGetdO",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 29.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-29-morgen-alle-anderen-duerfen-spielen",
+   "slug": "alle-anderen-duerfen-spielen",
+   "titel": "Alle anderen sind schon fertig und dürfen spielen.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Alle anderen sind schon fertig und dürfen spielen.",
+   "thema": "Lernraum im Hort mit Tür zum Garten: Max (3a) kickt nach zwölf Minuten draußen, Amelie (3b) hat noch zwei Aufgaben. Max holt seine Trinkflasche: „Wir in der Drei a hatten nur Rechnen.“ Knotenmodell „fertig?“ → Max · 3a (eine Schublade: Einmaleins mit sechs, zwölf Minuten) | Amelie · 3b (drei: Einmaleins mit sieben in acht Minuten, Lesen, Rechengeschichte). Gleicher Tisch, völlig andere Hausübung. Schritt: Schublade mit Schublade vergleichen und fragen „Was hattest du auf?“ Später als Max. Langsamer nicht.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: Was passiert, wenn Amelie um Hilfe fragen will – und alle es hören. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Alle anderen sind schon fertig.“"
+   },
+   "rehooks": "Nr. 30 angepasst, Nr. 31 angepasst",
+   "engagement": "E03, E01, E06, E04, E05, E08",
+   "stimme": {
+    "flow_id": "lUWx7EQDx439Q3CGetdO",
+    "hook_a": {
+     "session_id": "9PIxVbFYWAitFtOnrKDI",
+     "generation_id": "8BskhJRBW1F6Wv37O0xK"
+    },
+    "main": {
+     "session_id": "RuKTAd3ucDI2UmrxXrem",
+     "generation_id": "VyrdGGUBHCBp867lPFfj"
+    }
+   },
+   "dauer": {
+    "a": 83.43
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-22 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/BbpGNbm4fg.mp4",
+    "antwort": [
+     {
+      "postId": "cmy86x3de020bp306qnenmqyh",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy86x3dz020cp306khib1j0s",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy86x3eh020dp306pkhbhtoc",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy86x3gf020ep306rttef9li",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-29",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 129",
+   "reihe": "Angst in der Lernzeit im Hort",
+   "angst": "Angst in der Lernzeit im Hort",
+   "zeile": 129,
+   "kind": "Amelie, acht, 3. Klasse Volksschule (Hort)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/lUWx7EQDx439Q3CGetdO",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 29.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-29-morgen-zu-muede-fuer-die-hausuebung",
    "slug": "zu-muede-fuer-die-hausuebung",
    "titel": "Ich bin zu müde für die Hausübung – und versteh die Aufgabe nicht.",

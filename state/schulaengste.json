@@ -2329,10 +2329,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Alle anderen sind schon fertig und dürfen spielen.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-29-morgen-alle-anderen-duerfen-spielen",
+     "titel": "Alle anderen sind schon fertig und dürfen spielen.",
+     "online": "2027-02-22 12:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-29"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
