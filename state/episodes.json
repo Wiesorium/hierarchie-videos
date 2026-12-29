@@ -2,6 +2,77 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-29",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 129",
+   "reihe": "Angst in der Lernzeit im Hort",
+   "angst": "Angst in der Lernzeit im Hort",
+   "zeile": 129,
+   "kind": "Amelie, acht, 3. Klasse Volksschule (Hort)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/lUWx7EQDx439Q3CGetdO",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 29.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-29-morgen-zu-muede-fuer-die-hausuebung",
+   "slug": "zu-muede-fuer-die-hausuebung",
+   "titel": "Ich bin zu müde für die Hausübung – und versteh die Aufgabe nicht.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich bin zu müde für die Hausübung – und versteh die Aufgabe nicht.",
+   "thema": "Lernraum im Hort: Amelie liegt in der Lernzeit mit dem Kopf auf dem Arm – eine Stunde später rennt sie im Garten schneller als alle. Drei Schubladen der Hausübung: Einmaleins mit sieben (acht Minuten, Haken), Lesen Seite zwölf (ohne Stocken, Haken), Rechengeschichte (leer; „Da muss man eine ganz lange Geschichte schreiben.“). Schritt: nicht schreiben, sondern das Bild erzählen – „Drei Hasen haben je vier Karotten. Wie viele sind es zusammen?“ Müde war sie nur vor einem Wort, das nach viel Arbeit klang.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind bei der Hausübung auch plötzlich müde wird. Mit Amelie öffnen wir noch mehr Schubladen.",
+   "hooks": {
+    "a": "„Zu müde für die Hausübung.“"
+   },
+   "rehooks": "Nr. 1 angepasst, Nr. 29 angepasst",
+   "engagement": "E03, E02, E01, E04, E08, E05",
+   "stimme": {
+    "flow_id": "lUWx7EQDx439Q3CGetdO",
+    "hook_a": {
+     "session_id": "0BpTncZMD7k5auJcbLGI",
+     "generation_id": "DjmtC38MroDVmoFg9iDW"
+    },
+    "main": {
+     "session_id": "NoYMH1K4ZAYhaCsh988q",
+     "generation_id": "aXZPsFsrsygrdS1g5tAz"
+    }
+   },
+   "dauer": {
+    "a": 84.47
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-20 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/nzl43nt6MS.mp4",
+    "antwort": [
+     {
+      "postId": "cmy86wl6j037dl808ivtpmzyx",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy86wl6w037el808evuy2b0a",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy86wl75037fl808hbe98ktn",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy86wl8o037gl808deadk2di",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-28",
    "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 117",

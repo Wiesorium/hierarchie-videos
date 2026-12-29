@@ -1,0 +1,792 @@
+{
+ "slug": "zu-muede-fuer-die-hausuebung",
+ "title": "Ich bin zu müde für die Hausübung – und versteh die Aufgabe nicht.",
+ "cta": "folgen",
+ "hero": "amelie0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 320,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Zu müde für die Hausübung.“",
+   "card": [
+    "Garten um drei.",
+    "*Aufgabe drei: leer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Und versteh die Aufgabe nicht“, sagt Amelie. Amelie ist acht und liegt in der Lernzeit im Hort mit dem Kopf auf dem Arm. Eine Stunde später rennt sie im Garten schneller als alle anderen.",
+  "block1": "Amelies Müdigkeit wohnt nicht in der ganzen Hausübung. Sie wohnt in einer einzigen Schublade.",
+  "rehook1": "Rate mal, in welcher. Das ergibt gleich Sinn, wenn du ihr Blatt siehst.",
+  "block2": "Auf dem Blatt liegen drei Schubladen. Einmaleins mit sieben: zehn Rechnungen, nach acht Minuten fertig. Lesen, Seite zwölf: leise, ohne Stocken. Und die Rechengeschichte: leer. Welche dieser Schubladen macht dich müde? Amelie zeigt sofort auf die dritte. „Da muss man eine ganz lange Geschichte schreiben.“ Auf dem Bild sind drei Hasen. Jeder hat vier Karotten.",
+  "rehook2": "Eine lange Geschichte? Schau, was passiert, wenn Amelie nur eine Sache ändert.",
+  "block3": "Sie schreibt nicht. Sie erzählt das Bild, so wie ihrem kleinen Bruder jeden Abend. „Drei Hasen haben je vier Karotten. Wie viele sind es zusammen?“ Das ist schon die ganze Rechengeschichte. Drei mal vier ist zwölf. Müde war Amelie nur vor einem Wort, das nach viel Arbeit klang. Um drei rennt sie raus.",
+  "closing": "Bei welcher Aufgabe wird dein Kind plötzlich müde?",
+  "cta": "Folg mir, wenn dein Kind bei der Hausübung auch plötzlich müde wird. Mit Amelie öffnen wir noch mehr Schubladen."
+ },
+ "question": [
+  "Bei welcher Aufgabe wird",
+  "dein Kind plötzlich müde?"
+ ],
+ "endcard": {
+  "title": "Kennst du dieses Müde?",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Mit Amelie öffnen wir",
+   "noch mehr Schubladen"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "uhr",
+     "type": "prop",
+     "kind": "clock",
+     "x": 150,
+     "in": "Amelie ist acht",
+     "out": "Auf dem Blatt liegen",
+     "y": 620,
+     "w": 110
+    },
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 960,
+     "in": "always",
+     "out": "end",
+     "y": 1120,
+     "w": 140,
+     "h": 150,
+     "keep": true
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 470,
+     "in": "always",
+     "out": "end",
+     "w": 700,
+     "h": 150,
+     "z": 3.5,
+     "keep": true
+    },
+    {
+     "id": "blatt",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 390,
+     "in": "always",
+     "out": "ganze Rechengeschichte+1.2",
+     "y": 1308,
+     "w": 200,
+     "h": 88,
+     "text": [
+      "Aufgabe 3:",
+      "_____"
+     ],
+     "size": 24,
+     "z": 3.7
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D9606E",
+     "pants": "#4F6A8F",
+     "id": "amelie0",
+     "x": 320,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Eine Stunde später",
+       "mood": "grin"
+      },
+      {
+       "at": "Amelies Müdigkeit",
+       "mood": "neutral"
+      },
+      {
+       "at": "Welche dieser Schubladen",
+       "mood": "worried"
+      },
+      {
+       "at": "Sie schreibt nicht",
+       "mood": "smile"
+      },
+      {
+       "at": "ganze Rechengeschichte",
+       "mood": "happy"
+      },
+      {
+       "at": "Müde war Amelie",
+       "mood": "smile"
+      },
+      {
+       "at": "rennt sie raus",
+       "mood": "laugh"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "rennt sie im Garten",
+       "kind": "cheer",
+       "dur": 1.2
+      },
+      {
+       "at": "Amelie zeigt sofort",
+       "kind": "point",
+       "dur": 1.8
+      },
+      {
+       "at": "Sie erzählt das Bild",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "rennt sie raus",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Da muss man",
+       "end:Geschichte schreiben"
+      ],
+      [
+       "Hasen haben je",
+       "end:sind es zusammen"
+      ]
+     ],
+     "hop": "rennt sie raus"
+    },
+    {
+     "id": "zzz",
+     "type": "icon",
+     "kind": "zzz",
+     "x": 430,
+     "y": 1105,
+     "size": 60,
+     "in": "always",
+     "out": "Eine Stunde später"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 190,
+     "y": 1075,
+     "size": 66,
+     "in": "always",
+     "out": "Amelies Müdigkeit",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "amelie0",
+     "text": "Zu *müde*.",
+     "x": 590,
+     "y": 1010,
+     "maxW": 240,
+     "size": 42,
+     "in": "always",
+     "out": "Amelie ist acht"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Amelie, acht: *Lernzeit im Hort*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Amelie ist acht",
+     "out": "Eine Stunde später"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "eine Stunde später: *rennt am schnellsten*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Eine Stunde später",
+     "out": "Amelies Müdigkeit"
+    },
+    {
+     "id": "ball1",
+     "type": "prop",
+     "kind": "ball",
+     "x": 960,
+     "in": "im Garten",
+     "out": "Amelies Müdigkeit",
+     "w": 70,
+     "z": 3.6
+    },
+    {
+     "id": "sp1",
+     "type": "icon",
+     "kind": "star",
+     "x": 900,
+     "y": 1330,
+     "size": 28,
+     "in": "im Garten",
+     "out": "Amelies Müdigkeit",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "at": "Amelies Müdigkeit wohnt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_ganz",
+     "type": "node",
+     "x": 540,
+     "y": 650,
+     "w": 440,
+     "h": 100,
+     "label": "die ganze *Hausübung*",
+     "in": "Amelies Müdigkeit wohnt",
+     "states": [
+      {
+       "at": "ganzen Hausübung",
+       "state": "cross+dim"
+      }
+     ],
+     "color": "paper",
+     "size": 40
+    },
+    {
+     "id": "n_eine",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 380,
+     "h": 100,
+     "label": "*eine* Schublade",
+     "in": "einzigen Schublade",
+     "states": [
+      {
+       "at": "einzigen Schublade",
+       "state": "glow"
+      }
+     ],
+     "color": "kids",
+     "size": 42
+    },
+    {
+     "id": "l_ge",
+     "type": "link",
+     "from": {
+      "x": 540,
+      "y": 706
+     },
+     "to": {
+      "x": 540,
+      "y": 806
+     },
+     "style": "red",
+     "in": "einzigen Schublade"
+    }
+   ]
+  },
+  {
+   "at": "Rate mal",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Rate mal: *welche?*",
+     "x": 540,
+     "y": 640,
+     "color": "rose",
+     "in": "Rate mal"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 830,
+     "size": 110,
+     "in": "Das ergibt gleich"
+    }
+   ]
+  },
+  {
+   "at": "Auf dem Blatt liegen",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Schubladen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "zu *müde* für die Hausübung",
+        "color": "idea",
+        "size": 34,
+        "in": "Schubladen"
+       }
+      ],
+      [
+       {
+        "id": "e1",
+        "label": "Einmaleins mit 7",
+        "color": "baby",
+        "size": 32,
+        "in": "Einmaleins mit",
+        "states": [
+         {
+          "at": "Einmaleins mit",
+          "state": "normal"
+         },
+         {
+          "at": "Minuten fertig",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "le",
+        "label": "Lesen, S. 12",
+        "color": "fresh",
+        "size": 32,
+        "in": "Lesen Seite",
+        "states": [
+         {
+          "at": "Lesen Seite",
+          "state": "normal"
+         },
+         {
+          "at": "ohne Stocken",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "rg",
+        "label": "Rechengeschichte",
+        "color": "kids",
+        "size": 32,
+        "in": "Und die Rechengeschichte",
+        "states": [
+         {
+          "at": "Und die Rechengeschichte",
+          "state": "normal"
+         },
+         {
+          "at": "Amelie zeigt sofort",
+          "state": "question+red"
+         },
+         {
+          "at": "Eine lange Geschichte",
+          "state": "red"
+         },
+         {
+          "at": "ganze Rechengeschichte",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "e1",
+       "style": "gold",
+       "in": "Einmaleins mit"
+      },
+      {
+       "from": "top",
+       "to": "le",
+       "style": "gold",
+       "in": "Lesen Seite"
+      },
+      {
+       "from": "top",
+       "to": "rg",
+       "style": "gold",
+       "in": "Und die Rechengeschichte"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 96,
+     "size": 30,
+     "color": "paper",
+     "keep": true,
+     "id": "x_e1",
+     "x": 244,
+     "y": 770,
+     "label": "10 Rechnungen",
+     "sub": "8 Minuten",
+     "in": "Minuten fertig",
+     "out": "end",
+     "states": [
+      {
+       "at": "Minuten fertig",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 96,
+     "size": 30,
+     "color": "paper",
+     "keep": true,
+     "id": "x_le",
+     "x": 540,
+     "y": 770,
+     "label": "leise",
+     "sub": "ohne Stocken",
+     "in": "ohne Stocken",
+     "out": "end",
+     "states": [
+      {
+       "at": "ohne Stocken",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 96,
+     "size": 30,
+     "color": "paper",
+     "keep": false,
+     "id": "x_rg",
+     "x": 836,
+     "y": 770,
+     "label": "leer",
+     "emptyLabel": "leer",
+     "in": "Und die Rechengeschichte+0.5",
+     "out": "ganze Rechengeschichte",
+     "states": [
+      {
+       "at": "Und die Rechengeschichte",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "l_x1",
+     "type": "link",
+     "from": "e1",
+     "to": "x_e1",
+     "style": "gold",
+     "in": "Minuten fertig",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x2",
+     "type": "link",
+     "from": "le",
+     "to": "x_le",
+     "style": "gold",
+     "in": "ohne Stocken",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x3",
+     "type": "link",
+     "from": "rg",
+     "to": "x_rg",
+     "style": "gold",
+     "in": "Und die Rechengeschichte+0.5",
+     "out": "ganze Rechengeschichte"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Welche macht *dich müde*?",
+     "x": 560,
+     "y": 1000,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Amelie zeigt sofort"
+    },
+    {
+     "id": "b_a1",
+     "type": "bubble",
+     "from": "amelie0",
+     "text": "Da muss man eine ganz *lange* Geschichte schreiben.",
+     "x": 560,
+     "y": 1030,
+     "maxW": 330,
+     "size": 32,
+     "in": "Da muss man-0.2",
+     "out": "Eine lange Geschichte"
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 84,
+     "size": 30,
+     "color": "paper",
+     "keep": true,
+     "id": "x_bild",
+     "x": 836,
+     "y": 885,
+     "label": "3 Hasen",
+     "sub": "je 4 Karotten",
+     "in": "Auf dem Bild sind",
+     "out": "end"
+    },
+    {
+     "id": "l_b1",
+     "type": "link",
+     "from": "x_rg",
+     "to": "x_bild",
+     "style": "line",
+     "in": "Auf dem Bild sind",
+     "out": "ganze Rechengeschichte"
+    }
+   ]
+  },
+  {
+   "at": "Eine lange Geschichte",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "eine *lange* Geschichte?",
+     "x": 560,
+     "y": 1010,
+     "color": "rose",
+     "in": "Eine lange Geschichte",
+     "out": "Schau was passiert"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "*eine* Sache ändern",
+     "x": 560,
+     "y": 1010,
+     "color": "plum",
+     "in": "Schau was passiert",
+     "out": "Sie schreibt nicht"
+    }
+   ]
+  },
+  {
+   "at": "Sie schreibt nicht",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "erzählen statt *schreiben*",
+     "x": 560,
+     "y": 1010,
+     "color": "plum",
+     "in": "Sie erzählt das Bild",
+     "out": "Hasen haben je"
+    },
+    {
+     "id": "b_a2",
+     "type": "bubble",
+     "from": "amelie0",
+     "text": "Drei Hasen haben je vier Karotten. Wie viele sind es *zusammen*?",
+     "x": 580,
+     "y": 1025,
+     "maxW": 360,
+     "size": 30,
+     "in": "Hasen haben je-0.4",
+     "out": "Müde war Amelie"
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 96,
+     "size": 30,
+     "color": "fresh",
+     "keep": true,
+     "id": "x_rg2",
+     "x": 836,
+     "y": 770,
+     "label": "1 Satz, 1 Frage",
+     "sub": "3 · 4 = 12",
+     "in": "ganze Rechengeschichte",
+     "out": "end",
+     "enter": "pop",
+     "states": [
+      {
+       "at": "ganze Rechengeschichte",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_x3b",
+     "type": "link",
+     "from": "rg",
+     "to": "x_rg2",
+     "style": "gold",
+     "in": "ganze Rechengeschichte",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_b2",
+     "type": "link",
+     "from": "x_rg2",
+     "to": "x_bild",
+     "style": "line",
+     "in": "ganze Rechengeschichte",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "blatt2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 390,
+     "in": "ganze Rechengeschichte+1.2",
+     "out": "end",
+     "y": 1308,
+     "w": 200,
+     "h": 88,
+     "text": [
+      "Aufgabe 3:",
+      "3 · 4 = 12"
+     ],
+     "size": 24,
+     "z": 3.7,
+     "enter": "none",
+     "keep": true
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "müde vor einem *Wort*",
+     "x": 560,
+     "y": 1010,
+     "color": "rose",
+     "in": "Müde war Amelie",
+     "out": "rennt sie raus"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "um drei: *raus*",
+     "x": 560,
+     "y": 1010,
+     "color": "plum",
+     "in": "rennt sie raus",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "ball2",
+     "type": "prop",
+     "kind": "ball",
+     "x": 960,
+     "in": "rennt sie raus",
+     "out": "end",
+     "w": 70,
+     "z": 3.6,
+     "keep": true
+    },
+    {
+     "id": "sp2",
+     "type": "icon",
+     "kind": "star",
+     "x": 900,
+     "y": 1330,
+     "size": 28,
+     "in": "rennt sie raus",
+     "out": "end",
+     "color": "gold",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Eine Stunde später",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "einzigen Schublade",
+   "x": 540,
+   "y": 860
+  },
+  {
+   "at": "Schubladen",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Minuten fertig",
+   "x": 244,
+   "y": 770
+  },
+  {
+   "at": "Amelie zeigt sofort",
+   "x": 836,
+   "y": 653
+  },
+  {
+   "at": "Schau was passiert",
+   "x": 560,
+   "y": 1010
+  },
+  {
+   "at": "ganze Rechengeschichte",
+   "x": 836,
+   "y": 770
+  },
+  {
+   "at": "rennt sie raus",
+   "x": 320,
+   "y": 1250
+  }
+ ]
+}
