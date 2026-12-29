@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/lkOoRUeKTjjrSGV7PADw",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 29.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-29-abend-sonst-gibts-daheim-aerger",
+   "slug": "sonst-gibts-daheim-aerger",
+   "titel": "Meine Eltern erwarten, dass ich alles im Hort erledige – sonst gibt's daheim Ärger.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Meine Eltern erwarten, dass ich alles im Hort erledige – sonst gibt's daheim Ärger.",
+   "thema": "Hort und Küche: Amelie schiebt das Blatt mit der offenen Aufgabe ganz nach unten in den Rucksack. Ihre Regel: offene Aufgabe gleich Ärger. Papa legt mit ihr zwei Abende in Schubladen: um fünf erzählt (Zahlenmauer, zehn Minuten mitgerechnet) und um acht gefunden (Lesebogen im Pyjama, Papa laut). Offen waren beide – der Ärger hing an der Uhrzeit. Eltern: „Wir wollen, dass du's probierst. Und dass wir's um fünf wissen.“ Schritt: Blatt oben im Rucksack, beim Abholen „Was ist noch offen?“",
+   "cta": "eltern",
+   "cta_text": "Wann erfahrt ihr, was bei euch noch offen ist – um fünf oder um acht? Frag beim Abholen nicht „Hast du alles?“, sondern „Was ist noch offen?“ Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Sonst gibt's daheim Ärger.“"
+   },
+   "rehooks": "Nr. 19 angepasst, Nr. 14 angepasst",
+   "engagement": "E03, E05, E08, E07, E10",
+   "stimme": {
+    "flow_id": "lkOoRUeKTjjrSGV7PADw",
+    "hook_a": {
+     "session_id": "XGRsEd0FnSAqJVjYylsF",
+     "generation_id": "otMzOp0oCKVe1OL4OyJZ"
+    },
+    "main": {
+     "session_id": "0ebtD3ik8qB3bWYCNbK9",
+     "generation_id": "XbkfCaV3bWyuaph1tQPI"
+    }
+   },
+   "dauer": {
+    "a": 95.3
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-04 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/tdzUEha5MR.mp4",
+    "antwort": [
+     {
+      "postId": "cmy93386a05oups07tj8cn4g9",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy93386s05ovps07hwdqbh1r",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy93387705owps07twfan428",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy93389005oxps07vu3hxhtt",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-29",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 129",
+   "reihe": "Angst in der Lernzeit im Hort",
+   "angst": "Angst in der Lernzeit im Hort",
+   "zeile": 129,
+   "kind": "Amelie, acht, 3. Klasse Volksschule (Hort)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/lkOoRUeKTjjrSGV7PADw",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 29.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-29-abend-ich-hab-nie-zeit-zum-spielen",
    "slug": "ich-hab-nie-zeit-zum-spielen",
    "titel": "Ich hab nie Zeit zum Spielen.",

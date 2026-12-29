@@ -2313,7 +2313,7 @@
   },
   {
    "angst": "Angst in der Lernzeit im Hort",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Amelie, acht, 3. Klasse Volksschule (3b); geht jeden Tag nach der Schule in den Hort (Mittagessen, Lernzeit von zwei bis drei, dann Garten; Mama holt sie um fünf ab). Mama Stefanie (brauner Dutt, lavendelfarbener Pulli), Papa Manuel (kurze dunkle Haare, Brille, dunkelblauer Pulli), kleiner Bruder Vincent (fünf, Kindergarten; Amelie erzählt ihm jeden Abend Hasengeschichten). Betreuerin im Hort Frau Sommer (kurze rote Haare, salbeigrüne Strickjacke; vierzehn Kinder in der Lernzeit). Hortfreundin und Klassenkollegin Yara (schwarzer Pferdeschwanz, türkises Shirt). Max aus der Parallelklasse 3a (kurze braune Haare, grasgrünes Shirt, Fußball). Kemal aus der Vierten (dunkle Stachelhaare, oranges Shirt). Amelie: lange blonde Haare, kirschrotes Shirt, jeansblaue Hose; zeichnet gern Tiere, rennt im Hortgarten am schnellsten. Hausübung der Reihe: Einmaleins mit sieben, Lesen Seite zwölf, Rechengeschichte (drei Hasen, je vier Karotten), Zahlenmauer. Orte: Lernraum im Hort (langer Tisch, Wanduhr, Fenster zum Garten mit Baum), Hortgarten mit Baum und Ball, Küche zu Hause am Abend. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -2379,10 +2379,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Meine Eltern erwarten, dass ich alles im Hort erledige – sonst gibt's daheim Ärger.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-29-abend-sonst-gibts-daheim-aerger",
+     "titel": "Meine Eltern erwarten, dass ich alles im Hort erledige – sonst gibt's daheim Ärger.",
+     "online": "2027-03-04 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-29"
     }
    ],
    "zeile": 129,
