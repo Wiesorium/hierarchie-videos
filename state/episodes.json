@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/lkOoRUeKTjjrSGV7PADw",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 29.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-29-abend-ich-hab-nie-zeit-zum-spielen",
+   "slug": "ich-hab-nie-zeit-zum-spielen",
+   "titel": "Ich hab nie Zeit zum Spielen.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ich hab nie Zeit zum Spielen.",
+   "thema": "Küche am Abend: „Ich hab nie Zeit zum Spielen“ – nach zwei Stunden im Hortgarten. Nie ist ein Etikett und meint selten die Uhr. Schubladen unter dem Nie: was alle spielen (Fangen, Fußball mit Max, Schaukeln) und was ich mir aussuche (Tiere zeichnen, Tierheft seit Wochen zu). Schritt ohne eine Minute mehr Zeit: das Tierheft in den Hortrucksack; unter dem großen Baum zeichnet Amelie einen Igel.",
+   "cta": "kurs-bio",
+   "cta_text": "Was spielt dein Kind, wenn es sich's selbst aussuchen darf? Wie du mit deinem Kind so ein Nie in Schubladen zerlegst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Ich hab nie Zeit zum Spielen.“"
+   },
+   "rehooks": "Nr. 12 angepasst, Nr. 24 angepasst",
+   "engagement": "E02, E08, E07, E04, E03",
+   "stimme": {
+    "flow_id": "lkOoRUeKTjjrSGV7PADw",
+    "hook_a": {
+     "session_id": "aka2bHF2Uo2wHlz6pSZm",
+     "generation_id": "H9h2SAlHPA5BZAetLHcr"
+    },
+    "main": {
+     "session_id": "Q2WqPoGDDPEiTXKsEWVW",
+     "generation_id": "VTo7kBzBvWh6ETYWWCRC"
+    }
+   },
+   "dauer": {
+    "a": 90.47
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-02 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/LdNiqerSWu.mp4",
+    "antwort": [
+     {
+      "postId": "cmy932ukg0dfgpi07uz7w1rwt",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy932ul70dfhpi070dkijo8f",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy932ulp0dfipi07jej9kdrw",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy932unn0dfjpi07usn4m8kp",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-29",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 129",
+   "reihe": "Angst in der Lernzeit im Hort",
+   "angst": "Angst in der Lernzeit im Hort",
+   "zeile": 129,
+   "kind": "Amelie, acht, 3. Klasse Volksschule (Hort)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/lkOoRUeKTjjrSGV7PADw",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 29.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-29-abend-wir-gehen-schon-raus-tschuess",
    "slug": "wir-gehen-schon-raus-tschuess",
    "titel": "„Wir gehen schon raus – tschüss!“",
