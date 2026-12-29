@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/lUWx7EQDx439Q3CGetdO",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 29.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-29-morgen-die-betreuerin-hat-keine-zeit",
+   "slug": "die-betreuerin-hat-keine-zeit",
+   "titel": "Die Betreuerin hat keine Zeit für mich und denkt, ich trödel.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "Die Betreuerin hat keine Zeit für mich und denkt, ich trödel.",
+   "thema": "Lernraum im Hort: Amelie spitzt den Bleistift zum dritten Mal, Frau Sommer ruft „Trödelst du, Amelie?“ – dabei wartet Amelie seit zwanzig Minuten auf sie. Von außen schauen Trödeln und Warten gleich aus. Schubladen der Lernzeit: arbeiten (Einmaleins, Lesen – erledigt), warten (Aufgabe drei seit „Gleich, Amelie“; Bleistift spitzen), trödeln (leer). Schritt: ein Satz für die innere Schublade („Ich trödel nicht. Ich warte bei Aufgabe drei.“) und bei vier weiterrechnen. Mehr Zeit hat Frau Sommer nicht, aber sie weiß, wohin damit.",
+   "cta": "kommentieren",
+   "cta_text": "Wie würde dein Kind diesen Satz beenden: Ich trödel nicht, ich …? Schreib mir das Ende in die Kommentare.",
+   "hooks": {
+    "a": "„Die Betreuerin hat keine Zeit.“"
+   },
+   "rehooks": "Nr. 28 angepasst, Nr. 22 angepasst",
+   "engagement": "E03, E01, E06, E08, E10",
+   "stimme": {
+    "flow_id": "lUWx7EQDx439Q3CGetdO",
+    "hook_a": {
+     "session_id": "bDDbv9cLPQGD2jFrjphI",
+     "generation_id": "dE6FhwI5pVXUUQ9SPQYs"
+    },
+    "main": {
+     "session_id": "wAazMVsHOFPIDI2pIpdS",
+     "generation_id": "nB7tFk5ukEe4r6yU5esY"
+    }
+   },
+   "dauer": {
+    "a": 90.17
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-26 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/6g1OoaTDrf.mp4",
+    "antwort": [
+     {
+      "postId": "cmy86xmno020tp306r4xec4nj",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy86xmoo020up306vtun46ve",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy86xmp5020vp3069e9ajq5s",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy86xmr3020wp306pxseum4z",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-29",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 129",
+   "reihe": "Angst in der Lernzeit im Hort",
+   "angst": "Angst in der Lernzeit im Hort",
+   "zeile": 129,
+   "kind": "Amelie, acht, 3. Klasse Volksschule (Hort)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/lUWx7EQDx439Q3CGetdO",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 29.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-29-morgen-wenn-ich-um-hilfe-frag",
    "slug": "wenn-ich-um-hilfe-frag",
    "titel": "Wenn ich um Hilfe frag, hören's alle.",

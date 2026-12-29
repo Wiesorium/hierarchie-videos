@@ -2349,10 +2349,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "Die Betreuerin hat keine Zeit für mich und denkt, ich trödel.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-29-morgen-die-betreuerin-hat-keine-zeit",
+     "titel": "Die Betreuerin hat keine Zeit für mich und denkt, ich trödel.",
+     "online": "2027-02-26 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-29"
     },
     {
      "winkel": "Reaktion Mitschüler",

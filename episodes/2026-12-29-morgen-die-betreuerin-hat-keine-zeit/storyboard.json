@@ -1,0 +1,842 @@
+{
+ "slug": "die-betreuerin-hat-keine-zeit",
+ "title": "Die Betreuerin hat keine Zeit für mich und denkt, ich trödel.",
+ "cta": "kommentieren",
+ "hero": "amelie0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 330,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die Betreuerin hat keine Zeit.“",
+   "card": [
+    "Zwanzig Minuten gewartet.",
+    "*„Trödelst du, Amelie?“*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Für mich und denkt, ich trödel“, sagt Amelie. Amelie ist acht und spitzt ihren Bleistift zum dritten Mal, als Frau Sommer ruft: „Trödelst du, Amelie?“ Dabei wartet Amelie seit zwanzig Minuten – auf genau sie.",
+  "block1": "Von außen schauen Trödeln und Warten gleich aus. Der Unterschied liegt innen. In einer Schublade, die Frau Sommer nicht sehen kann.",
+  "rehook1": "Ich zeig dir, wie das von innen aussieht.",
+  "block2": "Teilen wir Amelies Lernzeit in Schubladen. Was hast du in der Zeit gemacht? Arbeiten: Einmaleins und Lesen, erledigt. Warten: bei Aufgabe drei, seit Frau Sommer „Gleich, Amelie“ gesagt hat. Und Trödeln? Amelie schaut lange auf diese Schublade. „Bleistiftspitzen ist doch Warten.“ Bei vierzehn Kindern sieht Frau Sommer den Bleistift. Die Schublade dahinter sieht sie nicht.",
+  "rehook2": "So. Jetzt der wichtige Teil: Wie wird eine Schublade sichtbar, die nur innen ist?",
+  "block3": "Amelie bekommt einen Satz für genau diese Schublade: „Ich trödel nicht. Ich warte bei Aufgabe drei.“ Und während sie wartet, malt sie bei drei ein Fragezeichen und rechnet bei vier weiter. Am Donnerstag ruft Frau Sommer wieder. Amelie hebt das Blatt: „Ich warte bei drei. Vier mach ich schon.“ Frau Sommer kommt als Nächstes zu ihr. Mehr Zeit hat sie nicht. Aber jetzt weiß sie, wohin damit.",
+  "closing": "Wie würde dein Kind diesen Satz beenden: Ich trödel nicht, ich …?",
+  "cta": "Schreib mir das Ende in die Kommentare."
+ },
+ "question": [
+  "Wie würde dein Kind diesen Satz beenden:",
+  "Ich trödel nicht, ich …?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "Ich trödel nicht,",
+   "ich …"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "uhr",
+     "type": "prop",
+     "kind": "clock",
+     "x": 150,
+     "in": "Amelie ist acht",
+     "out": "Teilen wir",
+     "y": 640,
+     "w": 100
+    },
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "in": "always",
+     "out": "end",
+     "y": 1010,
+     "w": 120,
+     "h": 140,
+     "keep": true
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 560,
+     "in": "always",
+     "out": "end",
+     "w": 900,
+     "h": 150,
+     "z": 3.5,
+     "keep": true
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#D9606E",
+     "pants": "#4F6A8F",
+     "id": "amelie0",
+     "x": 330,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Von außen",
+       "mood": "neutral"
+      },
+      {
+       "at": "Arbeiten Einmaleins",
+       "mood": "smile"
+      },
+      {
+       "at": "Und Trödeln",
+       "mood": "worried"
+      },
+      {
+       "at": "Bleistiftspitzen ist doch",
+       "mood": "open"
+      },
+      {
+       "at": "Amelie bekommt einen",
+       "mood": "smile"
+      },
+      {
+       "at": "Amelie hebt das",
+       "mood": "happy"
+      },
+      {
+       "at": "Frau Sommer kommt als",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "gleich aus",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Amelie schaut lange",
+       "kind": "point",
+       "dur": 1.8
+      },
+      {
+       "at": "Amelie hebt das",
+       "kind": "raise",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Bleistiftspitzen ist doch",
+       "end:doch Warten"
+      ],
+      [
+       "Ich warte bei",
+       "end:mach ich schon"
+      ]
+     ]
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 420,
+     "y": 1290,
+     "size": 64,
+     "in": "always",
+     "out": "end",
+     "z": 3.8,
+     "keep": true,
+     "moves": [
+      {
+       "at": "spitzt ihren Bleistift",
+       "x": 430,
+       "y": 1280,
+       "dur": 0.4
+      },
+      {
+       "at": "zum dritten Mal",
+       "x": 420,
+       "y": 1290,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "blatt",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 300,
+     "in": "always",
+     "out": "malt sie bei",
+     "y": 1310,
+     "w": 180,
+     "h": 80,
+     "text": [
+      "Aufgabe 3: ?"
+     ],
+     "size": 22,
+     "z": 3.7
+    },
+    {
+     "id": "blatt2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 300,
+     "in": "malt sie bei",
+     "out": "end",
+     "y": 1310,
+     "w": 180,
+     "h": 80,
+     "text": [
+      "3: ?",
+      "4: weiter"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "enter": "none",
+     "keep": true
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "dark",
+     "skin": "tan",
+     "shirt": "#F2A65A",
+     "pants": "#4F5560",
+     "id": "kemal0",
+     "x": 690,
+     "look": "right",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end"
+    },
+    {
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "glasses": false,
+     "shirt": "#8FB59A",
+     "pants": "#5B5F7A",
+     "id": "sommer0",
+     "x": 920,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Gleich Amelie",
+       "mood": "smile"
+      },
+      {
+       "at": "Amelie hebt das",
+       "mood": "open"
+      },
+      {
+       "at": "Frau Sommer kommt als",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Trödelst du",
+       "end:Trödelst du Amelie"
+      ],
+      [
+       "Gleich Amelie",
+       "end:Gleich Amelie"
+      ],
+      [
+       "ruft Frau Sommer wieder",
+       "Amelie hebt das-0.2"
+      ]
+     ],
+     "moves": [
+      {
+       "at": "Frau Sommer kommt als",
+       "x": 560,
+       "dur": 1.5
+      }
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 470,
+     "y": 1090,
+     "size": 62,
+     "in": "always",
+     "out": "Von außen",
+     "color": "#B7B3C8"
+    },
+    {
+     "id": "b_s1",
+     "type": "bubble",
+     "from": "sommer0",
+     "text": "Trödelst du, *Amelie*?",
+     "x": 760,
+     "y": 950,
+     "maxW": 300,
+     "size": 34,
+     "in": "Trödelst du-0.2",
+     "out": "Von außen"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Amelie, acht: *Bleistift, zum dritten Mal*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Amelie ist acht",
+     "out": "Dabei wartet"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "wartet *seit 20 Minuten*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei wartet",
+     "out": "Von außen"
+    }
+   ]
+  },
+  {
+   "at": "Von außen",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_tr",
+     "type": "node",
+     "x": 290,
+     "y": 660,
+     "w": 320,
+     "h": 100,
+     "label": "trödeln",
+     "in": "Trödeln und",
+     "color": "paper",
+     "size": 42,
+     "icon": "pencil"
+    },
+    {
+     "id": "n_wa",
+     "type": "node",
+     "x": 780,
+     "y": 660,
+     "w": 320,
+     "h": 100,
+     "label": "warten",
+     "in": "und Warten",
+     "states": [
+      {
+       "at": "und Warten",
+       "state": "normal"
+      },
+      {
+       "at": "In einer Schublade",
+       "state": "glow"
+      }
+     ],
+     "color": "paper",
+     "size": 42,
+     "icon": "pencil"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "von außen: *gleich*",
+     "x": 540,
+     "y": 820,
+     "color": "plum",
+     "in": "gleich aus",
+     "out": "Der Unterschied"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "der Unterschied: *innen*",
+     "x": 540,
+     "y": 820,
+     "color": "rose",
+     "in": "Der Unterschied"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "von *innen*",
+     "x": 540,
+     "y": 640,
+     "color": "rose",
+     "in": "Ich zeig dir"
+    },
+    {
+     "id": "i_lupe",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 540,
+     "y": 840,
+     "size": 110,
+     "in": "von innen"
+    }
+   ]
+  },
+  {
+   "at": "Teilen wir",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "in Schubladen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Lernzeit",
+        "sub": "eine Stunde",
+        "color": "idea",
+        "size": 38,
+        "in": "in Schubladen"
+       }
+      ],
+      [
+       {
+        "id": "ar",
+        "label": "arbeiten",
+        "color": "fresh",
+        "size": 34,
+        "in": "Arbeiten Einmaleins"
+       },
+       {
+        "id": "wa",
+        "label": "warten",
+        "color": "baby",
+        "size": 34,
+        "in": "Warten bei",
+        "states": [
+         {
+          "at": "Warten bei",
+          "state": "normal"
+         },
+         {
+          "at": "Bleistiftspitzen ist doch",
+          "state": "glow+red"
+         },
+         {
+          "at": "Wie wird eine",
+          "state": "red"
+         },
+         {
+          "at": "Ich trödel nicht",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "tr",
+        "label": "trödeln",
+        "color": "kids",
+        "size": 34,
+        "in": "Und Trödeln",
+        "states": [
+         {
+          "at": "Und Trödeln",
+          "state": "normal"
+         },
+         {
+          "at": "Amelie schaut lange",
+          "state": "question"
+         },
+         {
+          "at": "Bleistiftspitzen ist doch",
+          "state": "dim"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "ar",
+       "style": "gold",
+       "in": "Arbeiten Einmaleins"
+      },
+      {
+       "from": "top",
+       "to": "wa",
+       "style": "gold",
+       "in": "Warten bei"
+      },
+      {
+       "from": "top",
+       "to": "tr",
+       "style": "gold",
+       "in": "Und Trödeln"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "x_ar",
+     "x": 244,
+     "y": 770,
+     "label": "Einmaleins, Lesen",
+     "sub": "erledigt",
+     "in": "Einmaleins und Lesen",
+     "states": [
+      {
+       "at": "erledigt",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "x_wa",
+     "x": 540,
+     "y": 770,
+     "label": "Aufgabe 3",
+     "sub": "seit „Gleich, Amelie“",
+     "in": "Warten bei+0.4"
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 96,
+     "size": 28,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "x_tr",
+     "x": 836,
+     "y": 770,
+     "label": "leer",
+     "emptyLabel": "?",
+     "in": "Und Trödeln+0.4",
+     "states": [
+      {
+       "at": "Und Trödeln",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "l_x1",
+     "type": "link",
+     "from": "ar",
+     "to": "x_ar",
+     "style": "gold",
+     "in": "Einmaleins und Lesen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x2",
+     "type": "link",
+     "from": "wa",
+     "to": "x_wa",
+     "style": "gold",
+     "in": "Warten bei+0.4",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x3",
+     "type": "link",
+     "from": "tr",
+     "to": "x_tr",
+     "style": "gold",
+     "in": "Und Trödeln+0.4",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Was hast du *gemacht*?",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Was hast du",
+     "out": "Arbeiten Einmaleins"
+    },
+    {
+     "id": "b_s2",
+     "type": "bubble",
+     "from": "sommer0",
+     "text": "Gleich, *Amelie*.",
+     "x": 760,
+     "y": 980,
+     "maxW": 260,
+     "size": 34,
+     "in": "Gleich Amelie",
+     "out": "Und Trödeln"
+    },
+    {
+     "id": "b_a1",
+     "type": "bubble",
+     "from": "amelie0",
+     "text": "Bleistiftspitzen ist doch *Warten*.",
+     "x": 520,
+     "y": 1040,
+     "maxW": 320,
+     "size": 32,
+     "in": "Bleistiftspitzen ist doch-0.2",
+     "out": "sieht Frau Sommer den"
+    },
+    {
+     "type": "node",
+     "w": 250,
+     "h": 72,
+     "size": 26,
+     "color": "paper",
+     "keep": true,
+     "out": "end",
+     "id": "x_bl",
+     "x": 540,
+     "y": 862,
+     "label": "Bleistift spitzen",
+     "in": "Bleistiftspitzen ist doch",
+     "enter": "pop"
+    },
+    {
+     "id": "l_bl",
+     "type": "link",
+     "from": "x_wa",
+     "to": "x_bl",
+     "style": "line",
+     "in": "Bleistiftspitzen ist doch",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "sieht nur: *den Bleistift*",
+     "x": 540,
+     "y": 1010,
+     "color": "plum",
+     "in": "sieht Frau Sommer den",
+     "out": "So Jetzt der"
+    }
+   ]
+  },
+  {
+   "at": "So Jetzt der",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "innen: *wie sichtbar*?",
+     "x": 540,
+     "y": 1010,
+     "color": "rose",
+     "in": "Wie wird eine",
+     "out": "Amelie bekommt einen"
+    }
+   ]
+  },
+  {
+   "at": "Amelie bekommt einen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "x_satz",
+     "type": "node",
+     "x": 540,
+     "y": 950,
+     "w": 340,
+     "h": 76,
+     "label": "„Ich warte bei drei.“",
+     "in": "Ich trödel nicht",
+     "out": "end",
+     "states": [
+      {
+       "at": "Ich trödel nicht",
+       "state": "gold+check"
+      }
+     ],
+     "color": "fresh",
+     "size": 30,
+     "keep": true,
+     "enter": "pop"
+    },
+    {
+     "id": "l_satz",
+     "type": "link",
+     "from": "x_bl",
+     "to": "x_satz",
+     "style": "gold",
+     "in": "Ich trödel nicht",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "? bei 3 · *weiter bei 4*",
+     "x": 540,
+     "y": 1070,
+     "color": "plum",
+     "in": "malt sie bei",
+     "out": "Am Donnerstag"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Donnerstag",
+     "x": 540,
+     "y": 1070,
+     "color": "plum",
+     "in": "Am Donnerstag",
+     "out": "Amelie hebt das"
+    },
+    {
+     "id": "b_s3",
+     "type": "bubble",
+     "from": "sommer0",
+     "text": "Trödelst du?",
+     "x": 790,
+     "y": 990,
+     "maxW": 240,
+     "size": 34,
+     "in": "ruft Frau Sommer wieder",
+     "out": "Amelie hebt das"
+    },
+    {
+     "id": "b_a3",
+     "type": "bubble",
+     "from": "amelie0",
+     "text": "Ich warte bei drei. Vier mach ich *schon*.",
+     "x": 540,
+     "y": 1075,
+     "maxW": 340,
+     "size": 30,
+     "in": "Amelie hebt das+0.6",
+     "out": "Frau Sommer kommt als"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "mehr Zeit: *nein*",
+     "x": 830,
+     "y": 1085,
+     "color": "plum",
+     "in": "Mehr Zeit hat",
+     "out": "Aber jetzt weiß"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "wohin damit: *ja*",
+     "x": 830,
+     "y": 1085,
+     "color": "rose",
+     "in": "Aber jetzt weiß",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei wartet",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Der Unterschied",
+   "x": 540,
+   "y": 820
+  },
+  {
+   "at": "in Schubladen",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Und Trödeln",
+   "x": 836,
+   "y": 653
+  },
+  {
+   "at": "Bleistiftspitzen ist doch",
+   "x": 540,
+   "y": 653
+  },
+  {
+   "at": "Wie wird eine",
+   "x": 540,
+   "y": 1010
+  },
+  {
+   "at": "Ich trödel nicht",
+   "x": 540,
+   "y": 950
+  },
+  {
+   "at": "Frau Sommer kommt als",
+   "x": 560,
+   "y": 1200
+  }
+ ]
+}
