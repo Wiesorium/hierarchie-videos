@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/fvkiCLn5wCVUTgRPZq18",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 30.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-30-morgen-max-legt-den-stift-weg",
+   "slug": "max-legt-den-stift-weg",
+   "titel": "Max legt den Stift weg und schaut aus dem Fenster.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max legt den Stift weg und schaut aus dem Fenster.",
+   "thema": "Mathetest: Max ist fertig, Emil hat noch drei Aufgaben – dabei hat Max ihn gestern gefragt, wie die gehen. In der Pause: Max' Bruder stoppt ihm zu Hause die Zeit. Schubladen von „schnell im Test“: Stoff können (Emil voll) und mit der Uhr üben (Max voll, Emil leer). Schritt: Küchenwecker auf fünf Minuten, eine Aufgabe, keine Note. Emil erklärt Max dafür die Brüche.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: was Emil hört, wenn die anderen umblättern. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max legt den Stift weg.“"
+   },
+   "rehooks": "Nr. 19 angepasst, Nr. 31 angepasst",
+   "engagement": "E03, E02, E01, E07, E10",
+   "stimme": {
+    "flow_id": "fvkiCLn5wCVUTgRPZq18",
+    "hook_a": {
+     "session_id": "lDgu9VZGLoCf63aKNRb7",
+     "generation_id": "lzlTzkAvdMoI3SX4oYZn"
+    },
+    "main": {
+     "session_id": "2JHPHUzKoF19nBCJNaWk",
+     "generation_id": "sWHe7I9IHT23jSuobZxl"
+    }
+   },
+   "dauer": {
+    "a": 80.1
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-24 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/cjbD1FZHP5.mp4",
+    "antwort": [
+     {
+      "postId": "cmy9m9hxk006yp10743z5sosa",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy9m9hy7006zp107qua75hoc",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy9m9hyr0070p107yqub11pr",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy9m9i0l0071p107m8fxoht4",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-30",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 184",
+   "reihe": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
+   "angst": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
+   "zeile": 184,
+   "kind": "Emil, elf, 1. Klasse Gymnasium (1c)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/fvkiCLn5wCVUTgRPZq18",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 30.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-30-morgen-noch-zehn-minuten",
    "slug": "noch-zehn-minuten",
    "titel": "Noch zehn Minuten – und ich hab erst die Hälfte.",
