@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/rQK3v2QaVaxPV4ImXEsS",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 30.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-30-abend-schneller-schreiben-muessen",
+   "slug": "schneller-schreiben-muessen",
+   "titel": "Du hättest halt schneller schreiben müssen.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Meine Eltern sagen: „Du hättest halt schneller schreiben müssen.“",
+   "thema": "Küchentisch, Test unterschreiben: „Du hättest halt schneller schreiben müssen.“ Papa misst mit seiner Schachuhr: links rechnen und schreiben (eine Minute), rechts radieren (fast zwei) – „Wenn eine Zahl nicht schön ist, gilt sie nicht.“ Schritt: ein Strich statt Radieren. Mama: „Nächstes Mal fragen wir zuerst: Wo ist die Zeit hin?“ Emil: „In den Radiergummi.“",
+   "cta": "eltern",
+   "cta_text": "Frag nach dem nächsten Test nicht „Warum nicht schneller?“, sondern „Wo ist die Zeit hin?“ Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Du hättest halt schneller schreiben müssen.“"
+   },
+   "rehooks": "Nr. 4 angepasst, Nr. 30 angepasst",
+   "engagement": "E03, E05, E08, E02, E04, E10",
+   "stimme": {
+    "flow_id": "rQK3v2QaVaxPV4ImXEsS",
+    "hook_a": {
+     "session_id": "7fX3SsRX8vi1dnfv0Q8p",
+     "generation_id": "uVhjsmzKNWZkXRJfNoSG"
+    },
+    "main": {
+     "session_id": "3MCRuoPlKNWWafOFjldl",
+     "generation_id": "jd03jSMoPPOxsPPKN1Jk"
+    }
+   },
+   "dauer": {
+    "a": 92.5
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-06 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/1nYh33LAiE.mp4",
+    "antwort": [
+     {
+      "postId": "cmyaiga3303a4qu07i298wexf",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmyaiga3q03a5qu076kcler5l",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmyaiga4a03a6qu074p9euxzj",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmyaiga7f03a7qu07dtltana4",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-30",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 184",
+   "reihe": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
+   "angst": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
+   "zeile": 184,
+   "kind": "Emil, elf, 1. Klasse Gymnasium (1c)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/rQK3v2QaVaxPV4ImXEsS",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 30.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-30-abend-fuer-tests-zu-langsam",
    "slug": "fuer-tests-zu-langsam",
    "titel": "Für Tests bin ich einfach zu langsam.",

@@ -1,0 +1,900 @@
+{
+ "slug": "schneller-schreiben-muessen",
+ "title": "Du hättest halt schneller schreiben müssen.",
+ "cta": "eltern",
+ "hero": "emil0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 320,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Du hättest halt schneller schreiben müssen.“",
+   "card": [
+    "Papa unterschreibt.",
+    "*Zwei Aufgaben leer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Das sagen Mama und Papa, als sie den Mathetest unterschreiben. Emil ist elf und nickt. Dabei hat er manche Zahl dreimal geschrieben.",
+  "block1": "Schneller schreiben hilft Emil nicht. Seine Hand ist schnell. Seine Minuten stecken in einer anderen Schublade.",
+  "rehook1": "Welche, findet Papa heraus. Mit seiner Schachuhr.",
+  "block2": "Papa holt seine Schachuhr. „Rechne die Fünf noch einmal. Links läuft, wenn du rechnest und schreibst. Rechts, wenn du radierst.“ Emil schreibt. Schnell. Dann ist eine Vier schief. Er radiert. Papa drückt. Er schreibt sie neu und radiert wieder. Links: eine Minute. Rechts: fast zwei. Zwei Schubladen also: links rechnen und schreiben, rechts radieren. Welche dieser Schubladen ist die volle? Emil schaut auf den Radiergummi. „Wenn eine Zahl nicht schön ist, gilt sie nicht.“",
+  "rehook2": "Und jetzt vergleich das mit einem einzigen Strich.",
+  "block3": "Papa macht durch die schiefe Vier einen Strich und schreibt sie daneben neu. Eine Sekunde. „Lesen muss man sie können. Schön muss sie nicht sein.“ Emil probiert’s bei der nächsten Aufgabe. Strich, neu, weiter. Die rechte Uhr bleibt fast stehen. Mama lacht. „Nächstes Mal fragen wir zuerst: Wo ist die Zeit hin?“ Emil grinst. „In den Radiergummi.“",
+  "closing": "Wofür braucht dein Kind im Test die meiste Zeit?",
+  "cta": "Frag nach dem nächsten Test nicht „Warum nicht schneller?“, sondern „Wo ist die Zeit hin?“ Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Wofür braucht dein Kind",
+  "im Test die meiste Zeit?"
+ ],
+ "endcard": {
+  "title": "Probier’s nach dem Test",
+  "pill": "für Eltern",
+  "lines": [
+   "Statt „Warum nicht schneller?“:",
+   "„Wo ist die Zeit hin?“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 900,
+     "y": 690,
+     "w": 140,
+     "h": 170,
+     "night": true,
+     "in": "always",
+     "out": "Schneller schreiben hilft"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 540,
+     "w": 600,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "test",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 520,
+     "y": 1325,
+     "w": 220,
+     "h": 80,
+     "text": [
+      "Mathetest",
+      "5, 6: leer"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "out": "Papa holt seine"
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 640,
+     "y": 1270,
+     "size": 50,
+     "z": 3.8,
+     "in": "always",
+     "out": "Papa holt seine",
+     "moves": [
+      {
+       "at": "den Mathetest unterschreiben",
+       "x": 580,
+       "y": 1300,
+       "dur": 0.5
+      },
+      {
+       "at": "Emil ist elf",
+       "x": 620,
+       "y": 1295,
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#9DBF9E",
+     "pants": "#3F4E6E",
+     "id": "emil0",
+     "x": 230,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Seine Hand ist",
+       "mood": "open"
+      },
+      {
+       "at": "Papa holt seine",
+       "mood": "neutral"
+      },
+      {
+       "at": "Emil schreibt",
+       "mood": "smile"
+      },
+      {
+       "at": "eine Vier schief",
+       "mood": "worried"
+      },
+      {
+       "at": "Papa macht durch",
+       "mood": "open"
+      },
+      {
+       "at": "Emil probierts",
+       "mood": "smile"
+      },
+      {
+       "at": "Emil grinst",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Emil schaut auf",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Strich, neu, weiter",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Wenn eine Zahl",
+       "end:gilt sie nicht"
+      ],
+      [
+       "In den Radiergummi",
+       "end:den Radiergummi"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#3E8A8C",
+     "pants": "#4A4F5E",
+     "id": "papa0",
+     "x": 690,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Papa holt seine",
+       "mood": "smile"
+      },
+      {
+       "at": "Papa macht durch",
+       "mood": "smile"
+      },
+      {
+       "at": "Mama lacht",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Links läuft",
+       "kind": "point",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Rechne die",
+       "end:wenn du radierst"
+      ],
+      [
+       "Lesen muss man",
+       "end:nicht sein"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "mama",
+     "hair": "ponytail",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#F3B89A",
+     "pants": "#6B6F86",
+     "id": "mama0",
+     "x": 930,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Papa holt seine",
+       "mood": "smile"
+      },
+      {
+       "at": "Mama lacht",
+       "mood": "laugh"
+      }
+     ],
+     "talk": [
+      [
+       "Nächstes Mal",
+       "end:Zeit hin"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 110,
+     "y": 1060,
+     "size": 62,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Schneller schreiben hilft"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 230,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 128,
+     "z": 3.8,
+     "in": "always",
+     "out": "Schneller schreiben hilft"
+    },
+    {
+     "id": "b_p0",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Du hättest halt *schneller* schreiben müssen.",
+     "x": 680,
+     "y": 880,
+     "maxW": 340,
+     "size": 32,
+     "in": "always",
+     "out": "Emil ist elf"
+    },
+    {
+     "id": "b_t",
+     "type": "thought",
+     "from": "emil0",
+     "text": "Jetzt sind sie *enttäuscht*.",
+     "x": 430,
+     "y": 1050,
+     "maxW": 260,
+     "size": 34,
+     "in": "always",
+     "out": "Emil ist elf"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Emil, elf: *nickt*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Emil ist elf",
+     "out": "Dabei hat er"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "manche Zahl: *dreimal*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat er",
+     "out": "Schneller schreiben hilft"
+    }
+   ]
+  },
+  {
+   "at": "Schneller schreiben hilft",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "*schneller* schreiben?",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Schneller schreiben hilft",
+     "out": "Welche, findet Papa"
+    },
+    {
+     "id": "n_h",
+     "type": "node",
+     "x": 330,
+     "y": 680,
+     "w": 300,
+     "h": 100,
+     "label": "Hand: *schnell*",
+     "color": "fresh",
+     "size": 38,
+     "in": "Seine Hand ist",
+     "out": "Welche, findet Papa",
+     "states": [
+      {
+       "at": "Seine Hand ist schnell+0.3",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "n_m",
+     "type": "node",
+     "x": 750,
+     "y": 680,
+     "w": 320,
+     "h": 100,
+     "label": "Minuten: *woanders*",
+     "color": "kids",
+     "size": 36,
+     "in": "Seine Minuten",
+     "out": "Welche, findet Papa",
+     "states": [
+      {
+       "at": "anderen Schublade",
+       "state": "question"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Welche, findet Papa",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "schachuhr",
+     "type": "prop",
+     "kind": "block",
+     "x": 560,
+     "y": 1348,
+     "w": 190,
+     "h": 62,
+     "color": "#B08A63",
+     "z": 3.6,
+     "in": "Mit seiner Schachuhr",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "uhr_l",
+     "type": "prop",
+     "kind": "clock",
+     "x": 515,
+     "y": 1262,
+     "w": 70,
+     "z": 3.7,
+     "in": "Mit seiner Schachuhr",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "uhr_r",
+     "type": "prop",
+     "kind": "clock",
+     "x": 605,
+     "y": 1262,
+     "w": 70,
+     "z": 3.7,
+     "in": "Mit seiner Schachuhr",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Papas *Schachuhr*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Mit seiner Schachuhr",
+     "out": "Papa holt seine"
+    }
+   ]
+  },
+  {
+   "at": "Papa holt seine",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "*Links* läuft, wenn du rechnest und schreibst. *Rechts*, wenn du radierst.",
+     "x": 700,
+     "y": 850,
+     "maxW": 380,
+     "size": 28,
+     "in": "Links läuft-0.2",
+     "out": "Emil schreibt"
+    },
+    {
+     "id": "blatt5",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 360,
+     "y": 1330,
+     "w": 180,
+     "h": 76,
+     "text": [
+      "Aufgabe 5:",
+      "schiefe 4"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "Rechne die",
+     "out": "Papa macht durch",
+     "enter": "pop"
+    },
+    {
+     "id": "radierer",
+     "type": "prop",
+     "kind": "block",
+     "x": 430,
+     "y": 1348,
+     "w": 64,
+     "h": 30,
+     "color": "#F4A7B9",
+     "z": 3.8,
+     "in": "wenn du radierst",
+     "out": "end",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Er radiert",
+       "x": 395,
+       "y": 1330,
+       "dur": 0.3
+      },
+      {
+       "at": "Papa drückt",
+       "x": 430,
+       "y": 1348,
+       "dur": 0.3
+      },
+      {
+       "at": "radiert wieder",
+       "x": 395,
+       "y": 1330,
+       "dur": 0.3
+      },
+      {
+       "at": "links#2",
+       "x": 430,
+       "y": 1348,
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 330,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Links läuft",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*schneller* schreiben?",
+        "color": "idea",
+        "size": 36,
+        "in": "Links läuft"
+       }
+      ],
+      [
+       {
+        "id": "d_s",
+        "label": "rechnen + schreiben",
+        "color": "fresh",
+        "size": 30,
+        "in": "Links läuft",
+        "states": [
+         {
+          "at": "Links läuft",
+          "state": "normal"
+         },
+         {
+          "at": "links#2",
+          "state": "check"
+         },
+         {
+          "at": "bleibt fast stehen",
+          "state": "gold+check"
+         }
+        ]
+       },
+       {
+        "id": "d_r",
+        "label": "radieren",
+        "color": "kids",
+        "size": 32,
+        "in": "wenn du radierst",
+        "states": [
+         {
+          "at": "wenn du radierst",
+          "state": "normal"
+         },
+         {
+          "at": "rechts#2",
+          "state": "heavy"
+         },
+         {
+          "at": "Emil schaut auf",
+          "state": "red+question"
+         },
+         {
+          "at": "einen Strich",
+          "state": "glow"
+         },
+         {
+          "at": "bleibt fast stehen",
+          "state": "dim"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "d_s",
+       "style": "gold",
+       "in": "Links läuft"
+      },
+      {
+       "from": "top",
+       "to": "d_r",
+       "style": "gold",
+       "in": "wenn du radierst"
+      }
+     ]
+    },
+    {
+     "id": "x_s",
+     "type": "node",
+     "x": 315,
+     "y": 780,
+     "w": 260,
+     "h": 96,
+     "label": "eine Minute",
+     "color": "paper",
+     "size": 30,
+     "in": "links#2",
+     "out": "end",
+     "sub": "schnell",
+     "keep": true,
+     "states": [
+      {
+       "at": "links#2+0.3",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_r",
+     "type": "node",
+     "x": 765,
+     "y": 780,
+     "w": 280,
+     "h": 96,
+     "label": "fast zwei Minuten",
+     "color": "paper",
+     "size": 30,
+     "in": "rechts#2",
+     "out": "end",
+     "sub": "eine schiefe Vier",
+     "keep": true,
+     "states": [
+      {
+       "at": "rechts#2",
+       "state": "heavy"
+      }
+     ]
+    },
+    {
+     "id": "l_s",
+     "type": "link",
+     "from": "d_s",
+     "to": "x_s",
+     "style": "gold",
+     "in": "links#2",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_r",
+     "type": "link",
+     "from": "d_r",
+     "to": "x_r",
+     "style": "gold",
+     "in": "rechts#2",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Welche ist die *volle*?",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Emil schaut auf+0.8"
+    },
+    {
+     "id": "b_e1",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Wenn eine Zahl nicht *schön* ist, gilt sie nicht.",
+     "x": 430,
+     "y": 1030,
+     "maxW": 330,
+     "size": 30,
+     "in": "Wenn eine Zahl-0.2",
+     "out": "Und jetzt vergleich"
+    },
+    {
+     "id": "x_q",
+     "type": "node",
+     "x": 580,
+     "y": 910,
+     "w": 300,
+     "h": 80,
+     "label": "nur *schöne* Zahlen gelten",
+     "color": "paper",
+     "size": 28,
+     "in": "gilt sie nicht",
+     "out": "einen Strich",
+     "states": [
+      {
+       "at": "gilt sie nicht",
+       "state": "question+red"
+      }
+     ]
+    },
+    {
+     "id": "l_q",
+     "type": "link",
+     "from": "x_r",
+     "to": "x_q",
+     "style": "line",
+     "in": "gilt sie nicht",
+     "out": "einen Strich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "ein *Strich*?",
+     "x": 540,
+     "y": 1030,
+     "color": "rose",
+     "in": "Und jetzt vergleich",
+     "out": "Papa macht durch"
+    }
+   ]
+  },
+  {
+   "at": "Papa macht durch",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "blatt5b",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 360,
+     "y": 1330,
+     "w": 180,
+     "h": 76,
+     "text": [
+      "Strich,",
+      "neu, weiter"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "Papa macht durch",
+     "out": "end",
+     "keep": true,
+     "enter": "none"
+    },
+    {
+     "id": "x_q2",
+     "type": "node",
+     "x": 580,
+     "y": 910,
+     "w": 300,
+     "h": 80,
+     "label": "Strich, neu, *weiter*",
+     "color": "fresh",
+     "size": 30,
+     "in": "einen Strich",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "einen Strich",
+       "state": "glow"
+      },
+      {
+       "at": "Strich, neu, weiter",
+       "state": "gold+check"
+      }
+     ],
+     "enter": "pop"
+    },
+    {
+     "id": "l_q2",
+     "type": "link",
+     "from": "x_r",
+     "to": "x_q2",
+     "style": "line",
+     "in": "einen Strich",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Strich: *eine Sekunde*",
+     "x": 300,
+     "y": 1000,
+     "color": "rose",
+     "in": "Sekunde",
+     "out": "Emil probierts"
+    },
+    {
+     "id": "b_p2",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Lesen muss man sie können. *Schön* muss sie nicht sein.",
+     "x": 890,
+     "y": 865,
+     "maxW": 280,
+     "size": 28,
+     "in": "Lesen muss man-0.2",
+     "out": "Emil probierts"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "rechte Uhr: *fast still*",
+     "x": 300,
+     "y": 1000,
+     "color": "plum",
+     "in": "bleibt fast stehen",
+     "out": "Mama lacht"
+    },
+    {
+     "id": "b_m1",
+     "type": "bubble",
+     "from": "mama0",
+     "text": "Nächstes Mal fragen wir zuerst: Wo ist die *Zeit* hin?",
+     "x": 890,
+     "y": 860,
+     "maxW": 280,
+     "size": 28,
+     "in": "Nächstes Mal-0.2",
+     "out": "In den Radiergummi+0.6"
+    },
+    {
+     "id": "b_e2",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "In den *Radiergummi*.",
+     "x": 420,
+     "y": 1040,
+     "maxW": 280,
+     "size": 32,
+     "in": "In den Radiergummi-0.2",
+     "out": "end"
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "manche Zahl",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Seine Hand ist schnell",
+   "x": 330,
+   "y": 680
+  },
+  {
+   "at": "Mit seiner Schachuhr",
+   "x": 560,
+   "y": 1262
+  },
+  {
+   "at": "Papa drückt",
+   "x": 605,
+   "y": 1262
+  },
+  {
+   "at": "rechts#2",
+   "x": 765,
+   "y": 780
+  },
+  {
+   "at": "Emil schaut auf",
+   "x": 765,
+   "y": 653
+  },
+  {
+   "at": "einen Strich",
+   "x": 580,
+   "y": 910
+  },
+  {
+   "at": "bleibt fast stehen",
+   "x": 605,
+   "y": 1262
+  }
+ ]
+}

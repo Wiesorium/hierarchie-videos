@@ -2398,7 +2398,7 @@
   },
   {
    "angst": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
-   "status": "in Arbeit",
+   "status": "erledigt",
    "kind": "Emil, elf, 1. Klasse Gymnasium (1c); Mama Karin (blonder Pferdeschwanz, pfirsichfarbener Pulli), Papa Gerald (kurze dunkle Haare, Brille, petrolfarbener Pulli; spielt mit Emil Schach mit Schachuhr), kleine Schwester Romy (sieben, brauner Pferdeschwanz, gelbes Shirt). Mathelehrerin Frau Pichler (kurze dunkle Haare, Brille, senffarbene Strickjacke). Banknachbarin Aylin (lange schwarze Haare, gelbes Shirt). Max aus der Klasse (kurze rote Haare, oranges Shirt; sein großer Bruder Felix stoppt ihm beim Üben die Zeit). Emil: kurze blonde Haare, Brille, salbeigrünes Shirt, dunkelblaue Hose; rechnet zu Hause alles richtig und schreibt jeden Rechenweg sauber hin. Test der Reihe: Mathetest, 25 Minuten, sechs Aufgaben auf zwei Seiten (Seite eins: 1 Kopfrechnen, 2 schriftlich dividieren, 3 Textaufgabe Wandertag mit Bussen; Seite zwei: 4 Rechteck-Umfang, 5 Brüche, 6 Textaufgabe Klassenausflug: Bus 390 Euro für 26 Kinder plus 4 Euro Eintritt). Orte: Klasse 1c (Tafel „Mathetest – 25 Minuten“, Wanduhr über der Tafel, Fenster), Gang in der Pause, Emils Schreibtisch zu Hause mit Küchenwecker. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
@@ -2464,10 +2464,12 @@
     {
      "winkel": "Versagensangst vor Eltern",
      "zitat": "Meine Eltern sagen: „Du hättest halt schneller schreiben müssen.“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-30-abend-schneller-schreiben-muessen",
+     "titel": "Du hättest halt schneller schreiben müssen.",
+     "online": "2027-03-06 09:30 Wiener Zeit",
+     "cta": "eltern",
+     "fertig_am": "2026-12-30"
     }
    ],
    "zeile": 184,
