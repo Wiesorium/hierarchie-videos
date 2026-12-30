@@ -2454,10 +2454,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Für Tests bin ich einfach zu langsam.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-30-abend-fuer-tests-zu-langsam",
+     "titel": "Für Tests bin ich einfach zu langsam.",
+     "online": "2027-03-04 12:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-30"
     },
     {
      "winkel": "Versagensangst vor Eltern",

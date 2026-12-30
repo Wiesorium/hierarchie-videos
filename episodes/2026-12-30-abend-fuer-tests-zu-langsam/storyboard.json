@@ -1,0 +1,864 @@
+{
+ "slug": "fuer-tests-zu-langsam",
+ "title": "Für Tests bin ich einfach zu langsam.",
+ "cta": "kurs-bio",
+ "hero": "emil0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 320,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Bin ich einfach zu langsam.“",
+   "card": [
+    "Acht Jahre Gymnasium.",
+    "*Schon entschieden?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Für Tests“, sagt Emil zu seiner kleinen Schwester. Emil ist elf und klappt das Mathebuch zu. Dabei hat er erst einen einzigen Test geschrieben.",
+  "block1": "Ein Test, und schon klebt oben ein Etikett für alle Tests, die noch kommen. Darunter liegen genau zwei Aufgaben.",
+  "rehook1": "Und dann überrascht ihn Romy. Sie ist sieben.",
+  "block2": "„Wo warst du denn langsam?“, fragt Romy. „Bei der Drei. Und bei der Sechs.“ „Und bei den anderen?“ „Da war ich rechtzeitig.“ Romy legt den Kopf schief. „Die Drei und die Sechs sind ja Geschichten.“ Unter dem Etikett liegen also zwei Schubladen: Rechnen und Geschichten. Welche dieser Schubladen ist langsam? Nur eine. Emil weiß sogar, warum. „Ich les die ganze Geschichte, bevor ich weiß, was die wollen.“",
+  "rehook2": "Das nenne ich ein Etikett, das größer ist als seine Schublade.",
+  "block3": "Am Abend nimmt Emil die Busaufgabe noch einmal. Diesmal liest er zuerst den letzten Satz, die Frage. Dann sucht er nur die Zahlen, die er dafür braucht. Nach fünf Minuten steht die Antwort da. Dann streicht er sein Etikett durch und schreibt ein kleineres: „Bei Geschichten zuerst die Frage.“ Romy klebt ein Sternchen daneben.",
+  "closing": "Wann genau ist dein Kind langsam – und wann nicht?",
+  "cta": "Wie du mit deinem Kind so ein Etikett in Schubladen zerlegst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Wann genau ist dein Kind langsam –",
+  "und wann nicht?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 900,
+     "y": 690,
+     "w": 150,
+     "h": 180,
+     "night": true,
+     "in": "always",
+     "out": "Ein Test, und schon"
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 330,
+     "w": 400,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 360,
+     "y": 1335,
+     "w": 210,
+     "h": 80,
+     "text": [
+      "Mathetest",
+      "3, 6: langsam"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "out": "klappt das Mathebuch"
+    },
+    {
+     "id": "buch",
+     "type": "prop",
+     "kind": "book",
+     "x": 360,
+     "y": 1325,
+     "w": 170,
+     "h": 64,
+     "color": "#B79AD0",
+     "text": [
+      "Mathe"
+     ],
+     "size": 26,
+     "z": 3.7,
+     "in": "klappt das Mathebuch",
+     "out": "Am Abend nimmt",
+     "enter": "none"
+    },
+    {
+     "id": "wecker",
+     "type": "icon",
+     "kind": "clock",
+     "x": 500,
+     "y": 1300,
+     "size": 60,
+     "z": 3.8,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#9DBF9E",
+     "pants": "#3F4E6E",
+     "id": "emil0",
+     "x": 280,
+     "look": "right",
+     "mood": "sad",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Und dann überrascht",
+       "mood": "neutral"
+      },
+      {
+       "at": "Da war ich",
+       "mood": "smile"
+      },
+      {
+       "at": "sind ja Geschichten",
+       "mood": "wow"
+      },
+      {
+       "at": "Emil weiß sogar",
+       "mood": "open"
+      },
+      {
+       "at": "Am Abend nimmt",
+       "mood": "smile"
+      },
+      {
+       "at": "steht die Antwort",
+       "mood": "happy"
+      },
+      {
+       "at": "ein kleineres",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Emil weiß sogar",
+       "kind": "think",
+       "dur": 1.6
+      },
+      {
+       "at": "steht die Antwort",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Bei der",
+       "Und bei den-0.4"
+      ],
+      [
+       "Da war ich",
+       "end:rechtzeitig"
+      ],
+      [
+       "Ich les die",
+       "end:was die wollen"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#F6D365",
+     "pants": "#7A8FB3",
+     "scale": 0.86,
+     "id": "romy0",
+     "x": 760,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "hop": "überrascht ihn Romy",
+     "moods": [
+      {
+       "at": "Wo warst du",
+       "mood": "open"
+      },
+      {
+       "at": "Romy legt den Kopf",
+       "mood": "neutral"
+      },
+      {
+       "at": "sind ja Geschichten",
+       "mood": "grin"
+      },
+      {
+       "at": "Romy klebt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Romy legt den Kopf",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "Romy klebt",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Wo warst du",
+       "end:denn langsam"
+      ],
+      [
+       "Und bei den anderen",
+       "end:den anderen"
+      ],
+      [
+       "Romy legt den Kopf+1.0",
+       "end:ja Geschichten"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 140,
+     "y": 1060,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Und dann überrascht"
+    },
+    {
+     "id": "b_t",
+     "type": "thought",
+     "from": "emil0",
+     "text": "Ich bin zu *langsam*.",
+     "x": 500,
+     "y": 1010,
+     "maxW": 260,
+     "size": 38,
+     "in": "always",
+     "out": "Emil ist elf"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Emil, elf: *Buch zu*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Emil ist elf",
+     "out": "Dabei hat er"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "erst *ein einziger* Test",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat er",
+     "out": "Ein Test, und schon"
+    }
+   ]
+  },
+  {
+   "at": "Ein Test, und schon",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 300,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Ein Test, und schon",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Für Tests: *zu langsam*",
+        "color": "kids",
+        "size": 34,
+        "in": "klebt oben",
+        "states": [
+         {
+          "at": "klebt oben",
+          "state": "heavy"
+         },
+         {
+          "at": "Und dann überrascht",
+          "state": "normal"
+         },
+         {
+          "at": "größer ist als",
+          "state": "shake"
+         },
+         {
+          "at": "streicht er sein",
+          "state": "cross"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "d_r",
+        "label": "Rechnen",
+        "color": "fresh",
+        "size": 34,
+        "in": "liegen also",
+        "states": [
+         {
+          "at": "liegen also",
+          "state": "normal"
+         },
+         {
+          "at": "Nur eine",
+          "state": "check"
+         }
+        ]
+       },
+       {
+        "id": "d_g",
+        "label": "Geschichten",
+        "color": "idea",
+        "size": 34,
+        "in": "und Geschichten",
+        "states": [
+         {
+          "at": "und Geschichten",
+          "state": "normal"
+         },
+         {
+          "at": "Nur eine",
+          "state": "red"
+         },
+         {
+          "at": "zuerst den letzten",
+          "state": "glow"
+         },
+         {
+          "at": "steht die Antwort",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "d_r",
+       "style": "gold",
+       "in": "liegen also"
+      },
+      {
+       "from": "top",
+       "to": "d_g",
+       "style": "gold",
+       "in": "und Geschichten"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "für *alle* Tests, die noch kommen",
+     "x": 540,
+     "y": 660,
+     "color": "plum",
+     "in": "für alle Tests",
+     "out": "Darunter liegen"
+    },
+    {
+     "id": "x_3",
+     "type": "node",
+     "x": 650,
+     "y": 780,
+     "w": 190,
+     "h": 96,
+     "label": "3: Busse",
+     "color": "paper",
+     "size": 30,
+     "in": "Darunter liegen+0.6",
+     "out": "end",
+     "sub": "langsam",
+     "keep": true
+    },
+    {
+     "id": "x_6",
+     "type": "node",
+     "x": 880,
+     "y": 780,
+     "w": 190,
+     "h": 96,
+     "label": "6: Ausflug",
+     "color": "paper",
+     "size": 30,
+     "in": "Darunter liegen+0.9",
+     "out": "end",
+     "sub": "langsam",
+     "keep": true
+    },
+    {
+     "id": "l_t3",
+     "type": "link",
+     "from": "top",
+     "to": "x_3",
+     "style": "gold",
+     "in": "Darunter liegen+0.6",
+     "out": "und Geschichten"
+    },
+    {
+     "id": "l_t6",
+     "type": "link",
+     "from": "top",
+     "to": "x_6",
+     "style": "gold",
+     "in": "Darunter liegen+0.9",
+     "out": "und Geschichten"
+    },
+    {
+     "id": "t3b",
+     "type": "tag",
+     "text": "darunter: *zwei* Aufgaben",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Darunter liegen",
+     "out": "Und dann überrascht"
+    }
+   ]
+  },
+  {
+   "at": "Und dann überrascht",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Romy, *sieben*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "überrascht ihn Romy",
+     "out": "Wo warst du"
+    }
+   ]
+  },
+  {
+   "at": "Wo warst du",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "b_r1",
+     "type": "bubble",
+     "from": "romy0",
+     "text": "Wo warst du denn *langsam*?",
+     "x": 760,
+     "y": 1040,
+     "maxW": 280,
+     "size": 32,
+     "in": "Wo warst du-0.2",
+     "out": "Bei der"
+    },
+    {
+     "id": "b_e1",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Bei der *Drei*. Und bei der *Sechs*.",
+     "x": 400,
+     "y": 1040,
+     "maxW": 300,
+     "size": 32,
+     "in": "Bei der-0.2",
+     "out": "Und bei den anderen"
+    },
+    {
+     "id": "b_r2",
+     "type": "bubble",
+     "from": "romy0",
+     "text": "Und bei den *anderen*?",
+     "x": 760,
+     "y": 1040,
+     "maxW": 280,
+     "size": 32,
+     "in": "Und bei den anderen-0.2",
+     "out": "Da war ich"
+    },
+    {
+     "id": "b_e2",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Da war ich *rechtzeitig*.",
+     "x": 400,
+     "y": 1040,
+     "maxW": 300,
+     "size": 32,
+     "in": "Da war ich-0.2",
+     "out": "Romy legt den Kopf"
+    },
+    {
+     "id": "x_r",
+     "type": "node",
+     "x": 315,
+     "y": 780,
+     "w": 260,
+     "h": 96,
+     "label": "1, 2, 4, 5",
+     "color": "paper",
+     "size": 30,
+     "in": "rechtzeitig",
+     "out": "end",
+     "sub": "rechtzeitig",
+     "keep": true,
+     "states": [
+      {
+       "at": "rechtzeitig",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "l_tr",
+     "type": "link",
+     "from": "top",
+     "to": "x_r",
+     "style": "gold",
+     "in": "rechtzeitig",
+     "out": "liegen also"
+    },
+    {
+     "id": "b_r3",
+     "type": "bubble",
+     "from": "romy0",
+     "text": "Die Drei und die Sechs sind ja *Geschichten*.",
+     "x": 720,
+     "y": 1040,
+     "maxW": 320,
+     "size": 30,
+     "in": "Romy legt den Kopf+0.9",
+     "out": "Welche dieser Schubladen"
+    },
+    {
+     "id": "l_r",
+     "type": "link",
+     "from": "d_r",
+     "to": "x_r",
+     "style": "gold",
+     "in": "liegen also",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_g3",
+     "type": "link",
+     "from": "d_g",
+     "to": "x_3",
+     "style": "gold",
+     "in": "und Geschichten",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_g6",
+     "type": "link",
+     "from": "d_g",
+     "to": "x_6",
+     "style": "gold",
+     "in": "und Geschichten",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Welche ist *langsam*?",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Nur eine+0.8"
+    },
+    {
+     "id": "b_e3",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Ich les die ganze Geschichte, bevor ich weiß, was die *wollen*.",
+     "x": 420,
+     "y": 1040,
+     "maxW": 360,
+     "size": 28,
+     "in": "Ich les die-0.2",
+     "out": "Das nenne ich"
+    },
+    {
+     "id": "x_q",
+     "type": "node",
+     "x": 765,
+     "y": 910,
+     "w": 300,
+     "h": 80,
+     "label": "Frage erst am *Schluss*",
+     "color": "paper",
+     "size": 28,
+     "in": "was die wollen",
+     "out": "zuerst den letzten",
+     "states": [
+      {
+       "at": "was die wollen",
+       "state": "question+red"
+      }
+     ]
+    },
+    {
+     "id": "l_q3",
+     "type": "link",
+     "from": "x_3",
+     "to": "x_q",
+     "style": "line",
+     "in": "was die wollen",
+     "out": "zuerst den letzten"
+    },
+    {
+     "id": "l_q6",
+     "type": "link",
+     "from": "x_6",
+     "to": "x_q",
+     "style": "line",
+     "in": "was die wollen",
+     "out": "zuerst den letzten"
+    }
+   ]
+  },
+  {
+   "at": "Das nenne ich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Etikett *größer* als die Schublade",
+     "x": 540,
+     "y": 1020,
+     "color": "rose",
+     "in": "Das nenne ich",
+     "out": "Am Abend nimmt"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend nimmt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "blatt_bus",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 360,
+     "y": 1335,
+     "w": 210,
+     "h": 80,
+     "text": [
+      "Busaufgabe:",
+      "*Frage* zuerst"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "Am Abend nimmt",
+     "out": "end",
+     "keep": true,
+     "enter": "pop"
+    },
+    {
+     "id": "x_q2",
+     "type": "node",
+     "x": 765,
+     "y": 910,
+     "w": 300,
+     "h": 80,
+     "label": "zuerst die *Frage*",
+     "color": "fresh",
+     "size": 30,
+     "in": "zuerst den letzten",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "zuerst den letzten",
+       "state": "glow"
+      },
+      {
+       "at": "steht die Antwort",
+       "state": "gold+check"
+      }
+     ],
+     "enter": "pop"
+    },
+    {
+     "id": "l_q3b",
+     "type": "link",
+     "from": "x_3",
+     "to": "x_q2",
+     "style": "line",
+     "in": "zuerst den letzten",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_q6b",
+     "type": "link",
+     "from": "x_6",
+     "to": "x_q2",
+     "style": "line",
+     "in": "zuerst den letzten",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "nur die *Zahlen* dafür",
+     "x": 540,
+     "y": 1020,
+     "color": "plum",
+     "in": "nur die Zahlen",
+     "out": "steht die Antwort"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Busaufgabe: *fünf Minuten*",
+     "x": 540,
+     "y": 1020,
+     "color": "rose",
+     "in": "steht die Antwort",
+     "out": "streicht er sein"
+    },
+    {
+     "id": "e_neu",
+     "type": "node",
+     "x": 540,
+     "y": 513,
+     "w": 420,
+     "h": 86,
+     "label": "Bei Geschichten: *zuerst die Frage*",
+     "color": "fresh",
+     "size": 28,
+     "in": "ein kleineres",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "ein kleineres",
+       "state": "gold"
+      }
+     ],
+     "enter": "pop",
+     "z": 2.5
+    },
+    {
+     "id": "stern",
+     "type": "icon",
+     "kind": "star",
+     "x": 790,
+     "y": 495,
+     "size": 64,
+     "in": "Romy klebt",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "klebt oben",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Darunter liegen+0.6",
+   "x": 765,
+   "y": 780
+  },
+  {
+   "at": "überrascht ihn Romy",
+   "x": 760,
+   "y": 905
+  },
+  {
+   "at": "rechtzeitig",
+   "x": 315,
+   "y": 780
+  },
+  {
+   "at": "liegen also",
+   "x": 540,
+   "y": 653
+  },
+  {
+   "at": "Nur eine",
+   "x": 765,
+   "y": 653
+  },
+  {
+   "at": "zuerst den letzten",
+   "x": 765,
+   "y": 910
+  },
+  {
+   "at": "ein kleineres",
+   "x": 540,
+   "y": 513
+  }
+ ]
+}
