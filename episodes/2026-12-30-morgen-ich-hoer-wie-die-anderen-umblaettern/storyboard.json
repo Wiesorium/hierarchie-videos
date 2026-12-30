@@ -1,0 +1,106 @@
+{
+ "slug": "ich-hoer-wie-die-anderen-umblaettern",
+ "title": "Ich hör, wie die anderen schon umblättern.",
+ "cta": "teilen",
+ "hero": "emil0",
+ "intro": {"zoom": 0, "gap": 0.12, "cardSize": 86, "close": {"scale": 1.9, "hold": 1.3, "dur": 1.0, "x": 300, "y": 1200}},
+ "hooks": {
+  "a": {"label": "Kinderzitat", "audio": "„Ich hör, wie die anderen …“", "card": ["Rascheln überall.", "*Emil: Seite eins.*"]}
+ },
+ "script": {
+  "lockin": "„… schon umblättern“, denkt Emil. Emil ist elf. Neben ihm raschelt Aylin, dahinter Max, und er sitzt noch auf Seite eins. Dabei kam das erste Rascheln schon nach einer Minute.",
+  "block1": "Nicht jedes Umblättern heißt: fertig. Das Geräusch hat mehrere Schubladen, und Emil hört nur eine.",
+  "rehook1": "Mal ehrlich: Was denkst du, wenn es neben dir raschelt?",
+  "block2": "Nach dem Test fragt Emil herum: Warum blätterst du um? Drei Antworten, drei Schubladen. Max: fertig mit Seite eins. Aylin: „Ich schau zuerst nur, was kommt.“ Das war das Rascheln nach einer Minute. Und Lea aus der ersten Reihe blättert am Schluss zurück, zum Kontrollieren. Welche dieser Schubladen hat Emil gehört? Nur die erste. „Ich hab gedacht, jetzt hören alle, dass ich noch nicht umblätter.“ Aylin lacht. „Ich hör nur mein eigenes Blatt.“",
+  "rehook2": "Die mittlere Schublade ist die, die Emil wirklich ausprobiert.",
+  "block3": "Beim nächsten Test blättert Emil in der ersten Minute selbst um. Er schaut nur, was kommt: Seite zwei, drei Aufgaben, das Rechteck kennt er gut. Dann geht er zurück zu Aufgabe eins. Als es später raschelt, zuckt er nicht mehr zusammen. Ein Teil vom Rascheln ist jetzt seins.",
+  "closing": "Was macht dein Kind in der ersten Minute eines Tests?",
+  "cta": "Schick das jemandem, dessen Kind im Test auf jedes Rascheln hört."
+ },
+ "question": ["Was macht dein Kind in der", "ersten Minute eines Tests?"],
+ "endcard": {"title": "Schick das weiter", "pill": "Schulangst-Reihe", "lines": ["an jemanden, dessen Kind", "auf jedes Rascheln hört"], "button": "Teilen"},
+ "scenes": [
+  {"at": "start", "chord": "Em", "elements": [
+   {"id": "pult_e", "type": "prop", "kind": "desk", "x": 230, "w": 300, "h": 120, "color": "#D9B48C", "z": 3.5, "in": "always", "out": "end", "keep": true},
+   {"id": "pult_a", "type": "prop", "kind": "desk", "x": 545, "w": 260, "h": 120, "color": "#D9B48C", "z": 3.5, "in": "always", "out": "end", "keep": true},
+   {"id": "pult_m", "type": "prop", "kind": "desk", "x": 850, "w": 260, "h": 120, "color": "#D9B48C", "z": 3.5, "in": "always", "out": "end", "keep": true},
+   {"id": "blatt_e", "type": "prop", "kind": "notebook", "x": 270, "y": 1335, "w": 170, "h": 80, "text": ["Seite 1", "Aufgabe 2"], "size": 22, "z": 3.7, "in": "always", "out": "selbst um"},
+   {"id": "blatt_a", "type": "prop", "kind": "notebook", "x": 560, "y": 1335, "w": 150, "h": 80, "text": ["Seite 2"], "size": 24, "z": 3.7, "in": "always", "out": "end", "keep": true},
+   {"id": "blatt_m", "type": "prop", "kind": "notebook", "x": 860, "y": 1335, "w": 150, "h": 80, "text": ["Seite 2"], "size": 24, "z": 3.7, "in": "dahinter Max", "out": "end", "keep": true},
+   {"id": "blatt_m0", "type": "prop", "kind": "notebook", "x": 860, "y": 1335, "w": 150, "h": 80, "text": ["Seite 1"], "size": 24, "z": 3.7, "in": "always", "out": "dahinter Max"},
+   {"id": "emil0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "blond", "skin": "light", "glasses": true, "shirt": "#9DBF9E", "pants": "#3F4E6E", "x": 210, "look": "right", "mood": "worried", "keep": true, "out": "end",
+    "moods": [{"at": "Dabei kam", "mood": "wow"}, {"at": "Nicht jedes", "mood": "neutral"}, {"at": "Nach dem Test", "mood": "open"}, {"at": "Welche dieser Schubladen", "mood": "worried"}, {"at": "Aylin lacht", "mood": "smile"}, {"at": "Beim nächsten Test", "mood": "neutral"}, {"at": "nicht mehr zusammen", "mood": "happy"}, {"at": "Ein Teil vom", "mood": "grin"}],
+    "gestures": [{"at": "Nur die erste", "kind": "point", "dur": 1.6}, {"at": "selbst um", "kind": "raise", "dur": 1.0}],
+    "talk": [["Ich hab gedacht", "end:noch nicht umblätter"]]},
+   {"id": "aylin0", "type": "figure", "role": "girl", "hair": "long", "hairColor": "black", "skin": "tan", "shirt": "#F2CF5B", "pants": "#4F5560", "x": 545, "look": "left", "mood": "neutral", "in": "always", "out": "end", "keep": true,
+    "moods": [{"at": "Nach dem Test", "mood": "smile"}, {"at": "Aylin lacht", "mood": "laugh"}, {"at": "Die mittlere", "mood": "smile"}],
+    "talk": [["Ich schau zuerst", "end:was kommt"], ["Ich hör nur", "end:eigenes Blatt"]]},
+   {"id": "max0", "type": "figure", "role": "boy", "hair": "short", "hairColor": "red", "skin": "light", "shirt": "#EE9A4D", "pants": "#5E6A8A", "x": 850, "look": "left", "mood": "neutral", "in": "always", "out": "end", "keep": true, "moods": [{"at": "Nach dem Test", "mood": "smile"}]},
+   {"id": "i_rain", "type": "icon", "kind": "rain", "x": 110, "y": 1040, "size": 64, "color": "#B7B3C8", "in": "always", "out": "Nicht jedes"},
+   {"id": "herz", "type": "icon", "kind": "heart", "x": 210, "y": 1300, "size": 42, "beat": true, "bpm": 132, "z": 3.8, "in": "always", "out": "Nicht jedes"},
+   {"id": "st1", "type": "stamp", "text": "rasch!", "x": 640, "y": 1250, "rot": -0.12, "size": 40, "in": "always", "out": "Emil ist elf"},
+   {"id": "st2", "type": "stamp", "text": "rasch!", "x": 940, "y": 1250, "rot": 0.1, "size": 40, "in": "dahinter Max", "out": "Dabei kam"},
+   {"id": "b1", "type": "thought", "from": "emil0", "text": "Alle *schon* weiter …", "x": 430, "y": 990, "maxW": 260, "size": 38, "in": "always", "out": "Emil ist elf"},
+   {"id": "t1", "type": "tag", "text": "Emil, elf: *noch Seite eins*", "x": 540, "y": 520, "color": "plum", "in": "Emil ist elf", "out": "Dabei kam"},
+   {"id": "t2", "type": "tag", "text": "erstes Rascheln: *nach 1 Minute*", "x": 540, "y": 520, "color": "rose", "in": "Dabei kam", "out": "Nicht jedes"}
+  ]},
+  {"at": "Nicht jedes", "chord": "Bm", "elements": [
+   {"id": "n1", "type": "node", "x": 540, "y": 650, "w": 460, "h": 100, "label": "umblättern = *fertig*", "color": "paper", "size": 42, "in": "Nicht jedes", "states": [{"at": "heißt fertig", "state": "cross+dim"}]},
+   {"id": "n2", "type": "node", "x": 540, "y": 860, "w": 420, "h": 100, "label": "*mehrere* Schubladen", "color": "kids", "size": 40, "in": "mehrere Schubladen", "states": [{"at": "mehrere Schubladen", "state": "glow"}]},
+   {"id": "l_n", "type": "link", "from": {"x": 540, "y": 706}, "to": {"x": 540, "y": 806}, "style": "red", "in": "mehrere Schubladen"},
+   {"id": "t3", "type": "tag", "text": "Emil hört: *nur eine*", "x": 540, "y": 990, "color": "rose", "in": "Emil hört nur"}
+  ]},
+  {"at": "Mal ehrlich", "chord": "A", "elements": [
+   {"id": "t4", "type": "tag", "text": "Mal ehrlich: *Was denkst du?*", "x": 540, "y": 640, "color": "rose", "in": "Mal ehrlich"},
+   {"id": "i_q", "type": "icon", "kind": "question", "x": 540, "y": 830, "size": 110, "in": "wenn es neben"}
+  ]},
+  {"at": "Nach dem Test", "chord": "G", "elements": [
+   {"id": "t4b", "type": "tag", "text": "Warum blätterst du *um*?", "x": 540, "y": 990, "color": "plum", "in": "Warum blätterst", "out": "Antworten"},
+   {"id": "baum", "type": "tree", "x": 540, "y": 470, "w": 900, "nodeW": 270, "nodeH": 86, "rowGap": 140, "in": "Antworten", "keep": true, "out": "end",
+    "levels": [
+     [{"id": "top", "label": "die anderen blättern *um*", "color": "idea", "size": 34, "in": "Antworten"}],
+     [{"id": "f", "label": "fertig mit Seite 1", "color": "kids", "size": 30, "in": "Max fertig", "states": [{"at": "Max fertig", "state": "normal"}, {"at": "Nur die erste", "state": "red"}, {"at": "Die mittlere", "state": "dim"}, {"at": "Ein Teil vom", "state": "normal"}]},
+      {"id": "s", "label": "schauen, was kommt", "color": "fresh", "size": 30, "in": "Ich schau zuerst", "states": [{"at": "Ich schau zuerst", "state": "normal"}, {"at": "Die mittlere", "state": "glow"}, {"at": "selbst um", "state": "gold"}]},
+      {"id": "k", "label": "zurück, kontrollieren", "color": "baby", "size": 30, "in": "Und Lea", "states": [{"at": "Und Lea", "state": "normal"}, {"at": "Die mittlere", "state": "dim"}, {"at": "Ein Teil vom", "state": "normal"}]}]
+    ],
+    "links": [
+     {"from": "top", "to": "f", "style": "gold", "in": "Max fertig"},
+     {"from": "top", "to": "s", "style": "gold", "in": "Ich schau zuerst"},
+     {"from": "top", "to": "k", "style": "gold", "in": "Und Lea"}
+    ]},
+   {"id": "x_f", "type": "node", "x": 244, "y": 770, "w": 250, "h": 96, "label": "Max", "sub": "nach 8 Minuten", "color": "paper", "size": 30, "in": "Max fertig+0.6", "out": "end", "keep": true},
+   {"id": "x_s", "type": "node", "x": 540, "y": 770, "w": 250, "h": 96, "label": "Aylin", "sub": "nach 1 Minute", "color": "paper", "size": 30, "in": "Das war das", "out": "end", "keep": true, "states": [{"at": "Das war das", "state": "glow"}, {"at": "Und Lea", "state": "normal"}]},
+   {"id": "x_k", "type": "node", "x": 836, "y": 770, "w": 250, "h": 96, "label": "Lea", "sub": "am Schluss", "color": "paper", "size": 30, "in": "am Schluss", "out": "end", "keep": true},
+   {"id": "l_x1", "type": "link", "from": "f", "to": "x_f", "style": "gold", "in": "Max fertig+0.6", "out": "end", "keep": true},
+   {"id": "l_x2", "type": "link", "from": "s", "to": "x_s", "style": "gold", "in": "Das war das", "out": "end", "keep": true},
+   {"id": "l_x3", "type": "link", "from": "k", "to": "x_k", "style": "gold", "in": "am Schluss", "out": "end", "keep": true},
+   {"id": "b_a1", "type": "bubble", "from": "aylin0", "text": "Ich schau zuerst nur, was *kommt*.", "x": 650, "y": 990, "maxW": 320, "size": 32, "in": "Ich schau zuerst-0.2", "out": "Und Lea"},
+   {"id": "t5", "type": "tag", "text": "Welche hat Emil *gehört*?", "x": 540, "y": 960, "color": "rose", "in": "Welche dieser Schubladen", "out": "Nur die erste+0.8"},
+   {"id": "b_e1", "type": "bubble", "from": "emil0", "text": "Ich hab gedacht, jetzt hören alle, dass ich noch nicht *umblätter*.", "x": 420, "y": 1000, "maxW": 360, "size": 30, "in": "Ich hab gedacht-0.2", "out": "Aylin lacht"},
+   {"id": "b_a2", "type": "bubble", "from": "aylin0", "text": "Ich hör nur mein *eigenes* Blatt.", "x": 660, "y": 1000, "maxW": 300, "size": 32, "in": "Ich hör nur-0.2", "out": "Die mittlere"}
+  ]},
+  {"at": "Die mittlere", "chord": "A", "elements": [
+   {"id": "t6", "type": "tag", "text": "die *mittlere* Schublade", "x": 540, "y": 990, "color": "rose", "in": "Die mittlere", "out": "Beim nächsten"}
+  ]},
+  {"at": "Beim nächsten Test", "chord": "D", "elements": [
+   {"id": "blatt_e2", "type": "prop", "kind": "notebook", "x": 270, "y": 1335, "w": 170, "h": 80, "text": ["Seite 2", "nur schauen"], "size": 22, "z": 3.7, "in": "selbst um", "out": "Dann geht er", "enter": "none"},
+   {"id": "blatt_e3", "type": "prop", "kind": "notebook", "x": 270, "y": 1335, "w": 170, "h": 80, "text": ["Seite 1", "Aufgabe 1"], "size": 22, "z": 3.7, "in": "Dann geht er", "out": "end", "keep": true, "enter": "none"},
+   {"id": "st3", "type": "stamp", "text": "rasch!", "x": 340, "y": 1250, "rot": -0.1, "size": 40, "in": "selbst um", "out": "Er schaut nur"},
+   {"id": "x_s2", "type": "node", "x": 540, "y": 885, "w": 270, "h": 80, "label": "Emil: erste Minute", "color": "fresh", "size": 28, "in": "selbst um", "out": "end", "keep": true, "enter": "pop", "states": [{"at": "selbst um", "state": "normal"}, {"at": "Dann geht er", "state": "gold+check"}]},
+   {"id": "l_s2", "type": "link", "from": "x_s", "to": "x_s2", "style": "line", "in": "selbst um", "out": "end", "keep": true},
+   {"id": "t7", "type": "tag", "text": "erste Minute: *schauen, was kommt*", "x": 540, "y": 1000, "color": "plum", "in": "Er schaut nur", "out": "Als es später"},
+   {"id": "t8", "type": "tag", "text": "zuckt nicht mehr *zusammen*", "x": 540, "y": 1000, "color": "plum", "in": "Als es später", "out": "Ein Teil vom"},
+   {"id": "t9", "type": "tag", "text": "ein Teil vom Rascheln: *seins*", "x": 540, "y": 1000, "color": "rose", "in": "Ein Teil vom", "out": "end", "keep": true}
+  ]}
+ ],
+ "hits": [
+  {"at": "Dabei kam", "x": 540, "y": 520},
+  {"at": "mehrere Schubladen", "x": 540, "y": 860},
+  {"at": "Antworten", "x": 540, "y": 513},
+  {"at": "Das war das", "x": 540, "y": 770},
+  {"at": "Nur die erste", "x": 244, "y": 653},
+  {"at": "Ich hör nur", "x": 660, "y": 1000},
+  {"at": "selbst um", "x": 540, "y": 885},
+  {"at": "Ein Teil vom", "x": 540, "y": 1000}
+ ]
+}

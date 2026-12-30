@@ -1,0 +1,812 @@
+{
+ "slug": "max-legt-den-stift-weg",
+ "title": "Max legt den Stift weg und schaut aus dem Fenster.",
+ "cta": "teaser",
+ "hero": "emil0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max legt den Stift weg.“",
+   "card": [
+    "Max: fertig.",
+    "*Emil: noch drei Aufgaben.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Und schaut aus dem Fenster“, denkt Emil. Emil ist elf und hat im Mathetest noch drei Aufgaben vor sich. Dabei hat Max ihn gestern noch gefragt, wie die gehen.",
+  "block1": "Max ist nicht schlauer als Emil. Er hat eine Schublade, die bei Emil noch leer ist.",
+  "rehook1": "Welche, zeigt sich in der Pause. Da passiert Folgendes:",
+  "block2": "Emil fragt: „Wie bist du so schnell?“ Max zuckt mit den Schultern. „Mein Bruder stoppt mir zu Hause die Zeit. Jeden Tag eine Aufgabe.“ Schnell im Test hat also zwei Schubladen: den Stoff können und mit der Uhr üben. Beim Stoff ist Emil voll. Max hat ihn ja gestern gefragt. Beim Üben mit der Uhr ist Max voll. Welche dieser Schubladen ist bei Emil noch leer? Emil weiß es sofort. „Ich hab immer nur ohne Uhr geübt.“",
+  "rehook2": "Gleicher Stoff. Völlig andere Übung.",
+  "block3": "Am Abend stellt Emil den Küchenwecker auf fünf Minuten. Eine Aufgabe, keine Note. Beim ersten Mal klingelt es mitten in der Rechnung. Beim dritten Mal ist er vor dem Klingeln fertig. Max legt den Stift nicht weg, weil er mehr weiß. Er kennt das Ticken schon. Dafür erklärt Emil ihm jetzt die Brüche.",
+  "closing": "Hat dein Kind schon einmal mit der Uhr geübt – ohne Note?",
+  "cta": "Im nächsten Teil: was Emil hört, wenn die anderen umblättern. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Hat dein Kind schon einmal",
+  "mit der Uhr geübt – ohne Note?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Was Emil hört, wenn",
+   "die anderen umblättern"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 960,
+     "y": 880,
+     "w": 130,
+     "h": 160,
+     "in": "always",
+     "out": "Schnell im Test"
+    },
+    {
+     "id": "pult_e",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 360,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "pult_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 780,
+     "w": 340,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "Am Abend"
+    },
+    {
+     "id": "blatt_e",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 340,
+     "y": 1335,
+     "w": 200,
+     "h": 80,
+     "text": [
+      "1–3: fertig",
+      "4: ___"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "blatt_m",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 760,
+     "y": 1335,
+     "w": 170,
+     "h": 80,
+     "text": [
+      "fertig"
+     ],
+     "size": 24,
+     "z": 3.7,
+     "in": "always",
+     "out": "Am Abend"
+    },
+    {
+     "id": "stift_m",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 880,
+     "y": 1330,
+     "size": 48,
+     "z": 3.8,
+     "in": "always",
+     "out": "Am Abend"
+    },
+    {
+     "id": "emil0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#9DBF9E",
+     "pants": "#3F4E6E",
+     "x": 260,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat Max",
+       "mood": "wow"
+      },
+      {
+       "at": "Max ist nicht schlauer",
+       "mood": "neutral"
+      },
+      {
+       "at": "Emil fragt",
+       "mood": "open"
+      },
+      {
+       "at": "Beim Stoff ist",
+       "mood": "smile"
+      },
+      {
+       "at": "Welche dieser Schubladen",
+       "mood": "worried"
+      },
+      {
+       "at": "Am Abend",
+       "mood": "neutral"
+      },
+      {
+       "at": "klingelt es",
+       "mood": "wow"
+      },
+      {
+       "at": "vor dem Klingeln",
+       "mood": "happy"
+      },
+      {
+       "at": "Dafür erklärt",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Emil weiß es",
+       "kind": "point",
+       "dur": 1.8
+      },
+      {
+       "at": "vor dem Klingeln",
+       "kind": "cheer",
+       "dur": 1.3
+      },
+      {
+       "at": "Dafür erklärt",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Wie bist du",
+       "end:so schnell"
+      ],
+      [
+       "Ich hab immer",
+       "end:ohne Uhr geübt"
+      ]
+     ]
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#EE9A4D",
+     "pants": "#5E6A8A",
+     "x": 780,
+     "look": "right",
+     "mood": "smile",
+     "in": "always",
+     "out": "Welche zeigt sich"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 150,
+     "y": 1050,
+     "size": 68,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Max ist nicht schlauer"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "emil0",
+     "text": "Max ist *schon* fertig?",
+     "x": 520,
+     "y": 990,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Emil ist elf"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Emil, elf: *noch drei Aufgaben*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Emil ist elf",
+     "out": "Dabei hat Max"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "gestern: *Max fragt Emil*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat Max",
+     "out": "Max ist nicht schlauer"
+    }
+   ]
+  },
+  {
+   "at": "Max ist nicht schlauer",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n1",
+     "type": "node",
+     "x": 540,
+     "y": 650,
+     "w": 440,
+     "h": 100,
+     "label": "Max ist *schlauer*",
+     "color": "paper",
+     "size": 42,
+     "in": "Max ist nicht schlauer",
+     "states": [
+      {
+       "at": "schlauer als Emil",
+       "state": "cross+dim"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 420,
+     "h": 100,
+     "label": "eine *andere* Schublade",
+     "color": "kids",
+     "size": 40,
+     "in": "eine Schublade",
+     "states": [
+      {
+       "at": "eine Schublade",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "l_n",
+     "type": "link",
+     "from": {
+      "x": 540,
+      "y": 706
+     },
+     "to": {
+      "x": 540,
+      "y": 806
+     },
+     "style": "red",
+     "in": "eine Schublade"
+    }
+   ]
+  },
+  {
+   "at": "Welche zeigt sich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "max1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#EE9A4D",
+     "pants": "#5E6A8A",
+     "x": 780,
+     "look": "left",
+     "mood": "smile",
+     "enter": "none",
+     "in": "Welche zeigt sich",
+     "out": "Am Abend",
+     "moods": [
+      {
+       "at": "Max zuckt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mein Bruder stoppt",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Max zuckt",
+       "kind": "shrug",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Mein Bruder stoppt",
+       "end:eine Aufgabe"
+      ]
+     ]
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "in der *Pause*",
+     "x": 540,
+     "y": 640,
+     "color": "rose",
+     "in": "Welche zeigt sich"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 830,
+     "size": 110,
+     "in": "Da passiert"
+    }
+   ]
+  },
+  {
+   "at": "Emil fragt",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "b_e1",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Wie bist du so *schnell*?",
+     "x": 430,
+     "y": 1000,
+     "maxW": 300,
+     "size": 34,
+     "in": "Emil fragt",
+     "out": "Max zuckt"
+    },
+    {
+     "id": "b_m1",
+     "type": "bubble",
+     "from": "max1",
+     "text": "Mein Bruder stoppt mir die *Zeit*. Jeden Tag eine Aufgabe.",
+     "x": 620,
+     "y": 1000,
+     "maxW": 380,
+     "size": 30,
+     "in": "Mein Bruder stoppt-0.2",
+     "out": "Schnell im Test"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 300,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Schnell im Test",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*schnell* im Test",
+        "color": "idea",
+        "size": 38,
+        "in": "Schnell im Test"
+       }
+      ],
+      [
+       {
+        "id": "st",
+        "label": "Stoff können",
+        "color": "fresh",
+        "size": 32,
+        "in": "den Stoff können",
+        "states": [
+         {
+          "at": "den Stoff können",
+          "state": "normal"
+         },
+         {
+          "at": "Beim Stoff ist",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "uh",
+        "label": "mit der Uhr üben",
+        "color": "baby",
+        "size": 32,
+        "in": "und mit der Uhr",
+        "states": [
+         {
+          "at": "und mit der Uhr",
+          "state": "normal"
+         },
+         {
+          "at": "Emil weiß es",
+          "state": "red"
+         },
+         {
+          "at": "Küchenwecker",
+          "state": "glow"
+         },
+         {
+          "at": "vor dem Klingeln",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "st",
+       "style": "gold",
+       "in": "den Stoff können"
+      },
+      {
+       "from": "top",
+       "to": "uh",
+       "style": "gold",
+       "in": "und mit der Uhr"
+      }
+     ]
+    },
+    {
+     "id": "x_st",
+     "type": "node",
+     "x": 315,
+     "y": 780,
+     "w": 300,
+     "h": 96,
+     "label": "Emil: *voll*",
+     "sub": "Max hat ihn gefragt",
+     "color": "paper",
+     "size": 30,
+     "in": "Beim Stoff ist",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "gestern gefragt",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_um",
+     "type": "node",
+     "x": 650,
+     "y": 780,
+     "w": 230,
+     "h": 96,
+     "label": "Max: *voll*",
+     "sub": "jeden Tag",
+     "color": "paper",
+     "size": 30,
+     "in": "Beim Üben mit",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Max voll",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_ue",
+     "type": "node",
+     "x": 890,
+     "y": 780,
+     "w": 230,
+     "h": 96,
+     "label": "Emil: leer",
+     "emptyLabel": "Emil: ?",
+     "color": "paper",
+     "size": 30,
+     "in": "noch leer",
+     "out": "Küchenwecker",
+     "states": [
+      {
+       "at": "noch leer",
+       "state": "empty"
+      },
+      {
+       "at": "Emil weiß es",
+       "state": "empty+red"
+      }
+     ]
+    },
+    {
+     "id": "l_x1",
+     "type": "link",
+     "from": "st",
+     "to": "x_st",
+     "style": "gold",
+     "in": "Beim Stoff ist",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x2",
+     "type": "link",
+     "from": "uh",
+     "to": "x_um",
+     "style": "gold",
+     "in": "Beim Üben mit",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x3",
+     "type": "link",
+     "from": "uh",
+     "to": "x_ue",
+     "style": "gold",
+     "in": "noch leer",
+     "out": "Küchenwecker"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Welche ist bei Emil noch *leer*?",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Emil weiß es"
+    },
+    {
+     "id": "b_e2",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Ich hab immer nur *ohne* Uhr geübt.",
+     "x": 460,
+     "y": 1000,
+     "maxW": 320,
+     "size": 32,
+     "in": "Ich hab immer-0.2",
+     "out": "Gleicher Stoff"
+    }
+   ]
+  },
+  {
+   "at": "Gleicher Stoff",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "gleicher Stoff · *andere Übung*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Gleicher Stoff",
+     "out": "Am Abend"
+    }
+   ]
+  },
+  {
+   "at": "Am Abend",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "wecker",
+     "type": "icon",
+     "kind": "clock",
+     "x": 470,
+     "y": 1290,
+     "size": 66,
+     "z": 3.8,
+     "in": "Küchenwecker",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "x_ue2",
+     "type": "node",
+     "x": 890,
+     "y": 780,
+     "w": 230,
+     "h": 96,
+     "label": "5 Minuten",
+     "sub": "Küchenwecker",
+     "color": "fresh",
+     "size": 30,
+     "in": "Küchenwecker",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "Küchenwecker",
+       "state": "normal"
+      },
+      {
+       "at": "vor dem Klingeln",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_x3b",
+     "type": "link",
+     "from": "uh",
+     "to": "x_ue2",
+     "style": "gold",
+     "in": "Küchenwecker",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "eine Aufgabe · *keine Note*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Eine Aufgabe",
+     "out": "klingelt es"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "erstes Mal: *klingelt mittendrin*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "klingelt es",
+     "out": "vor dem Klingeln"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "drittes Mal: *vor dem Klingeln*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "vor dem Klingeln",
+     "out": "Max legt den Stift"
+    },
+    {
+     "id": "max2",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#EE9A4D",
+     "pants": "#5E6A8A",
+     "x": 800,
+     "look": "left",
+     "mood": "smile",
+     "in": "Max legt den Stift",
+     "out": "end",
+     "keep": true,
+     "moods": [
+      {
+       "at": "Dafür erklärt",
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Max kennt das *Ticken*",
+     "x": 540,
+     "y": 1000,
+     "color": "plum",
+     "in": "Er kennt das",
+     "out": "Dafür erklärt"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Emil erklärt ihm die *Brüche*",
+     "x": 540,
+     "y": 1000,
+     "color": "rose",
+     "in": "Dafür erklärt",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hat Max",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "eine Schublade",
+   "x": 540,
+   "y": 860
+  },
+  {
+   "at": "Schnell im Test",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Beim Stoff ist",
+   "x": 315,
+   "y": 780
+  },
+  {
+   "at": "Emil weiß es",
+   "x": 890,
+   "y": 780
+  },
+  {
+   "at": "Gleicher Stoff",
+   "x": 540,
+   "y": 1000
+  },
+  {
+   "at": "vor dem Klingeln",
+   "x": 890,
+   "y": 780
+  },
+  {
+   "at": "Dafür erklärt",
+   "x": 540,
+   "y": 1000
+  }
+ ]
+}

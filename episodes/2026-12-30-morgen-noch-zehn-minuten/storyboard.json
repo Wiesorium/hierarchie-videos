@@ -1,0 +1,726 @@
+{
+ "slug": "noch-zehn-minuten",
+ "title": "Noch zehn Minuten – und ich hab erst die Hälfte.",
+ "cta": "folgen",
+ "hero": "emil0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Noch zehn Minuten.“",
+   "card": [
+    "Sechs Aufgaben.",
+    "*Drei sind leer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Und ich hab erst die Hälfte“, denkt Emil. Emil ist elf und schreibt seinen ersten Mathetest im Gymnasium. Zu Hause rechnet er genau solche Aufgaben in fünf Minuten.",
+  "block1": "Emils Zeit ist nicht im ganzen Test verschwunden. Sie steckt in einer einzigen Schublade.",
+  "rehook1": "Merk dir die fünf Minuten von zu Hause. Die werden gleich wichtig.",
+  "block2": "Teil den Test in Schubladen. Aufgabe eins und zwei: nach vier Minuten fertig. Aufgabe vier bis sechs: noch leer. Und dazwischen Aufgabe drei, die Textaufgabe mit den Bussen. Elf Minuten. Dreimal radiert. Welche dieser Schubladen hat die Zeit gefressen? Emil tippt auf die Drei. „Ich kann doch nicht weitermachen, wenn die noch nicht fertig ist.“",
+  "rehook2": "Immer der Reihe nach. Klingt logisch, oder? Bei einem Test ist es das nicht.",
+  "block3": "Ein Test ist keine Stiege. Er ist ein Schrank, und jede Schublade darf zuerst aufgehen. Emil malt ein Sternchen neben die Drei und blättert um. Vier, fünf, sechs: zusammen sechs Minuten. So schnell wie zu Hause. Mit den letzten vier Minuten geht er zurück zum Sternchen. Ob die Drei stimmt, weiß er noch nicht. Aber die Hälfte, die gefehlt hat, war die leichte.",
+  "closing": "An welcher Aufgabe bleibt dein Kind hängen?",
+  "cta": "Folg mir, wenn dein Kind nach Tests auch sagt: Ich bin nicht fertig geworden. Mit Emil öffnen wir noch mehr Schubladen."
+ },
+ "question": [
+  "An welcher Aufgabe bleibt",
+  "dein Kind hängen?"
+ ],
+ "endcard": {
+  "title": "Kennst du diesen Satz?",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Mit Emil öffnen wir",
+   "noch mehr Schubladen"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 330,
+     "y": 700,
+     "w": 440,
+     "h": 220,
+     "text": [
+      "Mathetest",
+      "25 Minuten"
+     ],
+     "size": 50,
+     "in": "Emil ist elf",
+     "out": "Emils Zeit ist"
+    },
+    {
+     "id": "uhr",
+     "type": "prop",
+     "kind": "clock",
+     "x": 860,
+     "y": 660,
+     "w": 120,
+     "in": "Emil ist elf",
+     "out": "Emils Zeit ist"
+    },
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 380,
+     "w": 440,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "blatt",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 420,
+     "y": 1335,
+     "w": 210,
+     "h": 80,
+     "text": [
+      "1, 2: fertig",
+      "3: ___"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "out": "zusammen"
+    },
+    {
+     "id": "emil0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#9DBF9E",
+     "pants": "#3F4E6E",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Zu Hause rechnet",
+       "mood": "open"
+      },
+      {
+       "at": "Emils Zeit ist",
+       "mood": "neutral"
+      },
+      {
+       "at": "Welche dieser Schubladen",
+       "mood": "worried"
+      },
+      {
+       "at": "Ein Test ist keine",
+       "mood": "smile"
+      },
+      {
+       "at": "So schnell wie",
+       "mood": "happy"
+      },
+      {
+       "at": "Ob die Drei",
+       "mood": "neutral"
+      },
+      {
+       "at": "Aber die Hälfte",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Emil tippt",
+       "kind": "point",
+       "dur": 1.8
+      },
+      {
+       "at": "ein Sternchen",
+       "kind": "raise",
+       "dur": 1.0
+      },
+      {
+       "at": "So schnell wie",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Ich kann doch",
+       "end:nicht fertig ist"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 170,
+     "y": 1050,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Emils Zeit ist"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 132,
+     "z": 3.8,
+     "in": "always",
+     "out": "Emils Zeit ist"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "emil0",
+     "text": "Noch *zehn* Minuten.",
+     "x": 590,
+     "y": 1000,
+     "maxW": 260,
+     "size": 40,
+     "in": "always",
+     "out": "Emil ist elf"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Emil, elf: *erster Mathetest*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Emil ist elf",
+     "out": "Zu Hause rechnet"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "zu Hause: *5 Minuten*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Zu Hause rechnet",
+     "out": "Emils Zeit ist"
+    }
+   ]
+  },
+  {
+   "at": "Emils Zeit ist",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_ganz",
+     "type": "node",
+     "x": 540,
+     "y": 650,
+     "w": 440,
+     "h": 100,
+     "label": "der ganze *Test*",
+     "color": "paper",
+     "size": 42,
+     "in": "Emils Zeit ist",
+     "states": [
+      {
+       "at": "ganzen Test",
+       "state": "cross+dim"
+      }
+     ]
+    },
+    {
+     "id": "n_eine",
+     "type": "node",
+     "x": 540,
+     "y": 860,
+     "w": 380,
+     "h": 100,
+     "label": "*eine* Schublade",
+     "color": "kids",
+     "size": 42,
+     "in": "einzigen Schublade",
+     "states": [
+      {
+       "at": "einzigen Schublade",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "l_ge",
+     "type": "link",
+     "from": {
+      "x": 540,
+      "y": 706
+     },
+     "to": {
+      "x": 540,
+      "y": 806
+     },
+     "style": "red",
+     "in": "einzigen Schublade"
+    }
+   ]
+  },
+  {
+   "at": "Merk dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Merk dir: *5 Minuten*",
+     "x": 540,
+     "y": 640,
+     "color": "rose",
+     "in": "Merk dir"
+    },
+    {
+     "id": "i_uhr",
+     "type": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 840,
+     "size": 110,
+     "in": "Die werden gleich"
+    }
+   ]
+  },
+  {
+   "at": "Teil den Test",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "in Schubladen",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "erst die *Hälfte*",
+        "color": "idea",
+        "size": 38,
+        "in": "in Schubladen"
+       }
+      ],
+      [
+       {
+        "id": "a12",
+        "label": "Aufgabe 1 + 2",
+        "color": "fresh",
+        "size": 32,
+        "in": "Aufgabe",
+        "states": [
+         {
+          "at": "Aufgabe",
+          "state": "normal"
+         },
+         {
+          "at": "Minuten fertig",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "a3",
+        "label": "Aufgabe 3",
+        "color": "kids",
+        "size": 32,
+        "in": "Und dazwischen",
+        "states": [
+         {
+          "at": "Und dazwischen",
+          "state": "normal"
+         },
+         {
+          "at": "Emil tippt",
+          "state": "question+red"
+         },
+         {
+          "at": "Klingt logisch",
+          "state": "red"
+         },
+         {
+          "at": "ein Sternchen",
+          "state": "glow"
+         },
+         {
+          "at": "Ob die Drei",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "a46",
+        "label": "Aufgabe 4–6",
+        "color": "baby",
+        "size": 32,
+        "in": "Aufgabe#2",
+        "states": [
+         {
+          "at": "Aufgabe#2",
+          "state": "normal"
+         },
+         {
+          "at": "So schnell wie",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "a12",
+       "style": "gold",
+       "in": "Aufgabe"
+      },
+      {
+       "from": "top",
+       "to": "a3",
+       "style": "gold",
+       "in": "Und dazwischen"
+      },
+      {
+       "from": "top",
+       "to": "a46",
+       "style": "gold",
+       "in": "Aufgabe#2"
+      }
+     ]
+    },
+    {
+     "id": "x_a12",
+     "type": "node",
+     "x": 244,
+     "y": 770,
+     "w": 250,
+     "h": 96,
+     "label": "4 Minuten",
+     "sub": "fertig",
+     "color": "paper",
+     "size": 30,
+     "in": "Minuten fertig",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Minuten fertig",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_a46",
+     "type": "node",
+     "x": 836,
+     "y": 770,
+     "w": 250,
+     "h": 96,
+     "label": "leer",
+     "emptyLabel": "leer",
+     "color": "paper",
+     "size": 30,
+     "in": "noch leer",
+     "out": "zusammen",
+     "states": [
+      {
+       "at": "noch leer",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "x_a3",
+     "type": "node",
+     "x": 540,
+     "y": 770,
+     "w": 250,
+     "h": 96,
+     "label": "11 Minuten",
+     "sub": "3× radiert",
+     "color": "paper",
+     "size": 30,
+     "in": "mit den Bussen",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "radiert",
+       "state": "shake"
+      }
+     ]
+    },
+    {
+     "id": "l_x1",
+     "type": "link",
+     "from": "a12",
+     "to": "x_a12",
+     "style": "gold",
+     "in": "Minuten fertig",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x2",
+     "type": "link",
+     "from": "a3",
+     "to": "x_a3",
+     "style": "gold",
+     "in": "mit den Bussen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x3",
+     "type": "link",
+     "from": "a46",
+     "to": "x_a46",
+     "style": "gold",
+     "in": "noch leer",
+     "out": "zusammen"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Welche hat die *Zeit* gefressen?",
+     "x": 560,
+     "y": 1000,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Emil tippt"
+    },
+    {
+     "id": "b_e1",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Ich kann doch nicht weitermachen, wenn die noch nicht *fertig* ist.",
+     "x": 610,
+     "y": 1020,
+     "maxW": 360,
+     "size": 30,
+     "in": "Ich kann doch-0.2",
+     "out": "Immer der Reihe"
+    }
+   ]
+  },
+  {
+   "at": "Immer der Reihe",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "immer der *Reihe* nach?",
+     "x": 560,
+     "y": 1010,
+     "color": "rose",
+     "in": "Immer der Reihe",
+     "out": "Klingt logisch"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "logisch? *Beim Test nicht.*",
+     "x": 560,
+     "y": 1010,
+     "color": "plum",
+     "in": "Klingt logisch",
+     "out": "Ein Test ist keine"
+    }
+   ]
+  },
+  {
+   "at": "Ein Test ist keine",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "keine Stiege – ein *Schrank*",
+     "x": 560,
+     "y": 1010,
+     "color": "plum",
+     "in": "Ein Test ist keine",
+     "out": "ein Sternchen"
+    },
+    {
+     "id": "stern",
+     "type": "icon",
+     "kind": "star",
+     "x": 668,
+     "y": 612,
+     "size": 58,
+     "color": "gold",
+     "in": "ein Sternchen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Sternchen – *weiter*",
+     "x": 560,
+     "y": 1010,
+     "color": "rose",
+     "in": "ein Sternchen",
+     "out": "zusammen"
+    },
+    {
+     "id": "x_a46b",
+     "type": "node",
+     "x": 836,
+     "y": 770,
+     "w": 250,
+     "h": 96,
+     "label": "6 Minuten",
+     "sub": "wie zu Hause",
+     "color": "fresh",
+     "size": 30,
+     "in": "zusammen",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "So schnell wie",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_x3b",
+     "type": "link",
+     "from": "a46",
+     "to": "x_a46b",
+     "style": "gold",
+     "in": "zusammen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "blatt2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 420,
+     "y": 1335,
+     "w": 210,
+     "h": 80,
+     "text": [
+      "3: Stern",
+      "4–6: fertig"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "zusammen",
+     "out": "end",
+     "keep": true,
+     "enter": "none"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "zurück zum *Sternchen*",
+     "x": 560,
+     "y": 1010,
+     "color": "plum",
+     "in": "zurück zum",
+     "out": "Aber die Hälfte"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "die fehlende Hälfte: *die leichte*",
+     "x": 560,
+     "y": 1010,
+     "color": "rose",
+     "in": "Aber die Hälfte",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Zu Hause rechnet",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "einzigen Schublade",
+   "x": 540,
+   "y": 860
+  },
+  {
+   "at": "in Schubladen",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Minuten fertig",
+   "x": 244,
+   "y": 770
+  },
+  {
+   "at": "Emil tippt",
+   "x": 540,
+   "y": 653
+  },
+  {
+   "at": "Klingt logisch",
+   "x": 560,
+   "y": 1010
+  },
+  {
+   "at": "ein Sternchen",
+   "x": 668,
+   "y": 612
+  },
+  {
+   "at": "Aber die Hälfte",
+   "x": 560,
+   "y": 1010
+  }
+ ]
+}

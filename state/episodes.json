@@ -2,6 +2,77 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2026-12-30",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 184",
+   "reihe": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
+   "angst": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
+   "zeile": 184,
+   "kind": "Emil, elf, 1. Klasse Gymnasium (1c)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/fvkiCLn5wCVUTgRPZq18",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 30.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-30-morgen-noch-zehn-minuten",
+   "slug": "noch-zehn-minuten",
+   "titel": "Noch zehn Minuten – und ich hab erst die Hälfte.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Noch zehn Minuten – und ich hab erst die Hälfte.",
+   "thema": "Mathetest, zehn Minuten vor Schluss: Emil hat erst die Hälfte, obwohl er solche Aufgaben zu Hause in fünf Minuten rechnet. Schubladen: Aufgabe 1 + 2 (vier Minuten), Aufgabe 3 (Textaufgabe, elf Minuten, dreimal radiert), Aufgabe 4–6 (leer). Die Zeit hängt in einer Aufgabe, weil Emil glaubt, er müsse der Reihe nach arbeiten. Schritt: Sternchen, umblättern, 4–6 in sechs Minuten, zurück. Die fehlende Hälfte war die leichte.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind nach Tests auch sagt: Ich bin nicht fertig geworden. Mit Emil öffnen wir noch mehr Schubladen.",
+   "hooks": {
+    "a": "„Noch zehn Minuten.“"
+   },
+   "rehooks": "Nr. 2 angepasst, Nr. 12 angepasst",
+   "engagement": "E03, E02, E05, E01, E04, E09, E08",
+   "stimme": {
+    "flow_id": "fvkiCLn5wCVUTgRPZq18",
+    "hook_a": {
+     "session_id": "cVeTGD3ocBcwlv1Ildz8",
+     "generation_id": "RmqKWZ2WoTPK4xiOrBON"
+    },
+    "main": {
+     "session_id": "SRIrGqx5eErmN4RnUlC9",
+     "generation_id": "tafHFNsg7X2zduAQTCMc"
+    }
+   },
+   "dauer": {
+    "a": 80.73
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-22 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/AvOXUiMptt.mp4",
+    "antwort": [
+     {
+      "postId": "cmy9m8z0j0hmioc08q6oodxij",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy9m8z0u0hmjoc080dgg8xx0",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy9m8z110hmkoc08zye7tlms",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy9m8z2m0hmloc082u0w7k6r",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-29",
    "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 129",

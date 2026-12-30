@@ -1,0 +1,800 @@
+{
+ "slug": "sie-stellt-sich-neben-mich",
+ "title": "„Noch fünf Minuten!“ – und sie stellt sich neben mich.",
+ "cta": "kommentieren",
+ "hero": "emil0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 320,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Sie stellt sich neben mich.“",
+   "card": [
+    "„Noch fünf Minuten!“",
+    "*Aufgabe sechs: leer.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Noch fünf Minuten!“, sagt Frau Pichler. Emil ist elf, und sein Stift bleibt in der Luft stehen. Dabei weiß er bei Aufgabe sechs genau, wie es geht.",
+  "block1": "„Jetzt sieht sie, dass ich nicht fertig bin“, denkt er. Aber Aufgabe sechs hat drei Schubladen, und nur eine davon ist lang.",
+  "rehook1": "Warte, für Emil wird es noch enger: Frau Pichler beugt sich zu ihm runter.",
+  "block2": "„Was weißt du schon?“, fragt sie leise. Der Ansatz: der Buspreis durch sechsundzwanzig, plus vier Euro Eintritt. Das weiß Emil. Der Antwortsatz: Jedes Kind zahlt so viel. Das weiß er auch. Und die Rechnung: dreihundertneunzig durch sechsundzwanzig, schriftlich. Welche dieser Schubladen macht dir Angst? Emil zeigt auf die Rechnung. „Die geht sich nie mehr aus.“",
+  "rehook2": "Ich zeig dir, was in fünf Minuten trotzdem geht.",
+  "block3": "„Schreib zuerst den Weg hin“, sagt Frau Pichler. „Bei mir zählt der auch.“ Emil schreibt den Ansatz. Dann den Antwortsatz, mit einer Lücke für die Zahl. Dann rechnet er, bis es läutet. Die Rechnung wird nicht ganz fertig. Am nächsten Tag stehen bei Aufgabe sechs trotzdem zwei Punkte. Nicht fertig. Aber nicht leer. Frau Pichler wollte nicht sehen, was fehlt. Sie wollte den Weg sehen.",
+  "closing": "Letzte fünf Minuten: Was schreibt dein Kind zuerst hin?",
+  "cta": "Schreib mir in die Kommentare: die Rechnung oder den Weg?"
+ },
+ "question": [
+  "Letzte fünf Minuten:",
+  "Was schreibt dein Kind zuerst hin?"
+ ],
+ "endcard": {
+  "title": "Schreib’s mir",
+  "pill": "in die Kommentare",
+  "lines": [
+   "die Rechnung",
+   "oder den Weg?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "uhr",
+     "type": "prop",
+     "kind": "clock",
+     "x": 900,
+     "y": 640,
+     "w": 110,
+     "in": "always",
+     "out": "Jetzt sieht sie"
+    },
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 380,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "blatt",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 380,
+     "y": 1335,
+     "w": 220,
+     "h": 80,
+     "text": [
+      "Aufgabe 6:",
+      "___"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "out": "Emil schreibt"
+    },
+    {
+     "id": "stift",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 470,
+     "y": 1240,
+     "size": 52,
+     "z": 3.8,
+     "in": "always",
+     "out": "end",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Emil schreibt",
+       "x": 430,
+       "y": 1305,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "emil0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#9DBF9E",
+     "pants": "#3F4E6E",
+     "x": 280,
+     "look": "right",
+     "mood": "scared",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei weiß er",
+       "mood": "open"
+      },
+      {
+       "at": "Jetzt sieht sie",
+       "mood": "worried"
+      },
+      {
+       "at": "Was weißt du",
+       "mood": "neutral"
+      },
+      {
+       "at": "Das weiß Emil",
+       "mood": "smile"
+      },
+      {
+       "at": "Welche dieser Schubladen",
+       "mood": "worried"
+      },
+      {
+       "at": "Schreib zuerst",
+       "mood": "open"
+      },
+      {
+       "at": "Emil schreibt",
+       "mood": "smile"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "mood": "happy"
+      },
+      {
+       "at": "Sie wollte den",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Emil zeigt auf",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "Am nächsten Tag",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Die geht sich",
+       "end:nie mehr aus"
+      ]
+     ]
+    },
+    {
+     "id": "pichler0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#D9B44A",
+     "pants": "#5B5F7A",
+     "x": 820,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moves": [
+      {
+       "at": "beugt sich",
+       "x": 740,
+       "dur": 1.2
+      }
+     ],
+     "moods": [
+      {
+       "at": "Was weißt du",
+       "mood": "smile"
+      },
+      {
+       "at": "Schreib zuerst",
+       "mood": "smile"
+      },
+      {
+       "at": "Am nächsten Tag",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Was weißt du",
+       "end:du schon"
+      ],
+      [
+       "Schreib zuerst",
+       "end:zählt der auch"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 140,
+     "y": 1060,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Aber Aufgabe"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 280,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8,
+     "in": "always",
+     "out": "Aber Aufgabe"
+    },
+    {
+     "id": "b_t",
+     "type": "thought",
+     "from": "emil0",
+     "text": "Sie steht *neben* mir.",
+     "x": 500,
+     "y": 1020,
+     "maxW": 260,
+     "size": 38,
+     "in": "always",
+     "out": "Emil ist elf"
+    },
+    {
+     "id": "b_p0",
+     "type": "bubble",
+     "from": "pichler0",
+     "text": "Noch *fünf* Minuten!",
+     "x": 800,
+     "y": 890,
+     "maxW": 280,
+     "size": 36,
+     "in": "always",
+     "out": "Emil ist elf"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Emil, elf: *Stift in der Luft*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Emil ist elf",
+     "out": "Dabei weiß er"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Aufgabe 6: *weiß er genau*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei weiß er",
+     "out": "Jetzt sieht sie"
+    }
+   ]
+  },
+  {
+   "at": "Jetzt sieht sie",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "b_t2",
+     "type": "thought",
+     "from": "emil0",
+     "text": "Jetzt sieht sie, dass ich nicht *fertig* bin.",
+     "x": 450,
+     "y": 1000,
+     "maxW": 340,
+     "size": 32,
+     "in": "Jetzt sieht sie-0.2",
+     "out": "Aber Aufgabe"
+    },
+    {
+     "id": "n_f",
+     "type": "node",
+     "x": 330,
+     "y": 680,
+     "w": 300,
+     "h": 100,
+     "label": "fertig",
+     "color": "fresh",
+     "size": 42,
+     "in": "Jetzt sieht sie",
+     "out": "Aber Aufgabe"
+    },
+    {
+     "id": "n_l",
+     "type": "node",
+     "x": 750,
+     "y": 680,
+     "w": 300,
+     "h": 100,
+     "label": "leer",
+     "color": "paper",
+     "size": 42,
+     "in": "Jetzt sieht sie+0.4",
+     "out": "Aber Aufgabe",
+     "states": [
+      {
+       "at": "Jetzt sieht sie+0.4",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "für Emil: *fertig oder leer*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Jetzt sieht sie",
+     "out": "Aber Aufgabe"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Aber Aufgabe",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "Aufgabe 6",
+        "sub": "Klassenausflug",
+        "color": "idea",
+        "size": 38,
+        "in": "Aber Aufgabe"
+       }
+      ],
+      [
+       {
+        "id": "an",
+        "label": "Ansatz",
+        "color": "fresh",
+        "size": 34,
+        "in": "Schubladen",
+        "states": [
+         {
+          "at": "Schubladen",
+          "state": "normal"
+         },
+         {
+          "at": "Das weiß Emil",
+          "state": "check"
+         },
+         {
+          "at": "Emil schreibt",
+          "state": "gold+check"
+         }
+        ]
+       },
+       {
+        "id": "re",
+        "label": "Rechnung",
+        "color": "kids",
+        "size": 34,
+        "in": "Schubladen+0.3",
+        "states": [
+         {
+          "at": "Schubladen+0.3",
+          "state": "normal"
+         },
+         {
+          "at": "ist lang",
+          "state": "heavy"
+         },
+         {
+          "at": "Emil zeigt auf",
+          "state": "question+red"
+         },
+         {
+          "at": "Ich zeig dir",
+          "state": "red"
+         },
+         {
+          "at": "rechnet er",
+          "state": "glow"
+         },
+         {
+          "at": "nicht ganz fertig",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "aw",
+        "label": "Antwortsatz",
+        "color": "baby",
+        "size": 34,
+        "in": "Schubladen+0.6",
+        "states": [
+         {
+          "at": "Schubladen+0.6",
+          "state": "normal"
+         },
+         {
+          "at": "Das weiß er auch",
+          "state": "check"
+         },
+         {
+          "at": "Dann den Antwortsatz",
+          "state": "gold+check"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "an",
+       "style": "gold",
+       "in": "Schubladen"
+      },
+      {
+       "from": "top",
+       "to": "re",
+       "style": "gold",
+       "in": "Schubladen+0.3"
+      },
+      {
+       "from": "top",
+       "to": "aw",
+       "style": "gold",
+       "in": "Schubladen+0.6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Warte",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Warte: *noch enger*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Warte",
+     "out": "Was weißt du"
+    }
+   ]
+  },
+  {
+   "at": "Was weißt du",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "pichler0",
+     "text": "Was weißt du *schon*?",
+     "x": 790,
+     "y": 895,
+     "maxW": 280,
+     "size": 34,
+     "in": "Was weißt du-0.2",
+     "out": "Der Ansatz+1.2"
+    },
+    {
+     "id": "x_an",
+     "type": "node",
+     "x": 244,
+     "y": 770,
+     "w": 250,
+     "h": 96,
+     "label": "390 : 26 + 4",
+     "sub": "weiß er",
+     "color": "paper",
+     "size": 30,
+     "in": "Der Ansatz",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Das weiß Emil",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_aw",
+     "type": "node",
+     "x": 836,
+     "y": 770,
+     "w": 250,
+     "h": 96,
+     "label": "Jedes Kind zahlt …",
+     "sub": "weiß er auch",
+     "color": "paper",
+     "size": 26,
+     "in": "Der Antwortsatz",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Das weiß er auch",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_re",
+     "type": "node",
+     "x": 540,
+     "y": 770,
+     "w": 250,
+     "h": 96,
+     "label": "390 : 26",
+     "sub": "schriftlich, lang",
+     "color": "paper",
+     "size": 30,
+     "in": "Und die Rechnung",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x1",
+     "type": "link",
+     "from": "an",
+     "to": "x_an",
+     "style": "gold",
+     "in": "Der Ansatz",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x2",
+     "type": "link",
+     "from": "re",
+     "to": "x_re",
+     "style": "gold",
+     "in": "Und die Rechnung",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_x3",
+     "type": "link",
+     "from": "aw",
+     "to": "x_aw",
+     "style": "gold",
+     "in": "Der Antwortsatz",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Welche macht dir *Angst*?",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Emil zeigt auf"
+    },
+    {
+     "id": "b_e1",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Die geht sich nie mehr *aus*.",
+     "x": 420,
+     "y": 1010,
+     "maxW": 300,
+     "size": 32,
+     "in": "Die geht sich-0.2",
+     "out": "Ich zeig dir"
+    }
+   ]
+  },
+  {
+   "at": "Ich zeig dir",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "in fünf Minuten: *trotzdem*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Ich zeig dir",
+     "out": "Schreib zuerst"
+    }
+   ]
+  },
+  {
+   "at": "Schreib zuerst",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b_p2",
+     "type": "bubble",
+     "from": "pichler0",
+     "text": "Schreib zuerst den *Weg* hin. Bei mir zählt der auch.",
+     "x": 760,
+     "y": 900,
+     "maxW": 360,
+     "size": 28,
+     "in": "Schreib zuerst-0.2",
+     "out": "Emil schreibt"
+    },
+    {
+     "id": "blatt_b",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 380,
+     "y": 1335,
+     "w": 230,
+     "h": 80,
+     "text": [
+      "390 : 26 + 4",
+      ""
+     ],
+     "size": 20,
+     "z": 3.7,
+     "in": "Emil schreibt",
+     "out": "Dann den Antwortsatz",
+     "enter": "none"
+    },
+    {
+     "id": "blatt_c",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 380,
+     "y": 1335,
+     "w": 230,
+     "h": 80,
+     "text": [
+      "390 : 26 + 4",
+      "Jedes Kind zahlt __"
+     ],
+     "size": 20,
+     "z": 3.7,
+     "in": "Dann den Antwortsatz",
+     "out": "end",
+     "keep": true,
+     "enter": "none"
+    },
+    {
+     "id": "x_re2",
+     "type": "node",
+     "x": 540,
+     "y": 885,
+     "w": 250,
+     "h": 76,
+     "label": "halb gerechnet",
+     "color": "paper",
+     "size": 28,
+     "in": "nicht ganz fertig",
+     "out": "end",
+     "keep": true,
+     "enter": "pop"
+    },
+    {
+     "id": "l_re2",
+     "type": "link",
+     "from": "x_re",
+     "to": "x_re2",
+     "style": "line",
+     "in": "nicht ganz fertig",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Aufgabe 6: *zwei Punkte*",
+     "x": 460,
+     "y": 1000,
+     "color": "plum",
+     "in": "Am nächsten Tag",
+     "out": "Aber nicht leer"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "nicht fertig – *nicht leer*",
+     "x": 460,
+     "y": 1000,
+     "color": "rose",
+     "in": "Aber nicht leer",
+     "out": "Frau Pichler wollte"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "sie wollte den *Weg* sehen",
+     "x": 460,
+     "y": 1000,
+     "color": "plum",
+     "in": "Frau Pichler wollte",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei weiß er",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Schubladen",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "ist lang",
+   "x": 540,
+   "y": 653
+  },
+  {
+   "at": "Das weiß Emil",
+   "x": 244,
+   "y": 770
+  },
+  {
+   "at": "Emil zeigt auf",
+   "x": 540,
+   "y": 653
+  },
+  {
+   "at": "Ich zeig dir",
+   "x": 540,
+   "y": 905
+  },
+  {
+   "at": "Emil schreibt",
+   "x": 244,
+   "y": 653
+  },
+  {
+   "at": "Aber nicht leer",
+   "x": 460,
+   "y": 1000
+  }
+ ]
+}
