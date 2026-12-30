@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/fvkiCLn5wCVUTgRPZq18",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 30.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-30-morgen-sie-stellt-sich-neben-mich",
+   "slug": "sie-stellt-sich-neben-mich",
+   "titel": "„Noch fünf Minuten!“ – und sie stellt sich neben mich.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "„Noch fünf Minuten!“ – und sie stellt sich neben mich.",
+   "thema": "Mathetest, fünf Minuten vor Schluss: Frau Pichler stellt sich neben Emil, sein Stift bleibt in der Luft stehen, obwohl er Aufgabe 6 kann. Für ihn gibt es nur fertig oder leer. Schubladen von Aufgabe 6: Ansatz (weiß er), Rechnung (390 : 26 schriftlich, lang), Antwortsatz (weiß er). Frau Pichler: „Schreib zuerst den Weg hin. Bei mir zählt der auch.“ Zwei Punkte: nicht fertig, aber nicht leer.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir in die Kommentare: die Rechnung oder den Weg?",
+   "hooks": {
+    "a": "„Sie stellt sich neben mich.“"
+   },
+   "rehooks": "Nr. 33 angepasst, Nr. 28 angepasst",
+   "engagement": "E06, E02, E01, E04, E08, E10",
+   "stimme": {
+    "flow_id": "fvkiCLn5wCVUTgRPZq18",
+    "hook_a": {
+     "session_id": "legZUPfLhQkgzIef2vBz",
+     "generation_id": "uOLB32raQmihD5r9Lmxl"
+    },
+    "main": {
+     "session_id": "pN8ZnnJXx447OqLVxLTb",
+     "generation_id": "A0L0CAZGMmU1skQkxyIk"
+    }
+   },
+   "dauer": {
+    "a": 83.4
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-02-28 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/qPSxA9MpDF.mp4",
+    "antwort": [
+     {
+      "postId": "cmy9m9z9j0079p107q6v6d8ms",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmy9m9za0007ap107q2e6pn9k",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmy9m9zai007bp107gy459iq3",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmy9m9zb0007cp107dumtz83b",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-30",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 184",
+   "reihe": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
+   "angst": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
+   "zeile": 184,
+   "kind": "Emil, elf, 1. Klasse Gymnasium (1c)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/fvkiCLn5wCVUTgRPZq18",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 30.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-30-morgen-ich-hoer-wie-die-anderen-umblaettern",
    "slug": "ich-hoer-wie-die-anderen-umblaettern",
    "titel": "Ich hör, wie die anderen schon umblättern.",

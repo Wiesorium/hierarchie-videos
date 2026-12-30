@@ -2434,10 +2434,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "„Noch fünf Minuten!“ – und sie stellt sich neben mich.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-30-morgen-sie-stellt-sich-neben-mich",
+     "titel": "„Noch fünf Minuten!“ – und sie stellt sich neben mich.",
+     "online": "2027-02-28 16:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-30"
     },
     {
      "winkel": "Reaktion Mitschüler",
