@@ -1,0 +1,876 @@
+{
+ "slug": "die-ersten-stehen-auf",
+ "title": "Die Ersten stehen auf und geben ab.",
+ "cta": "nachricht",
+ "hero": "emil0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 320,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Die Ersten stehen auf.“",
+   "card": [
+    "Vier Minuten übrig.",
+    "*Emil steht auf.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Und geben ab“, denkt Emil. Emil ist elf, und Aufgabe fünf ist erst halb fertig. Trotzdem steht er auf und legt sein Blatt auf den Stapel.",
+  "block1": "Emil gibt nicht ab, weil er fertig ist. Er gibt ab, weil die anderen gehen. Vier Minuten, einfach verschenkt.",
+  "rehook1": "Das ergibt gleich Sinn, wenn du siehst, wann die anderen abgeben.",
+  "block2": "Max gibt ab, als er fertig ist. Lea auch. Aylin bleibt sitzen, bis es läutet. Und Emil? Er steht auf, als der vierte Sessel quietscht. Abgeben hat also drei Schubladen: wenn ich fertig bin, wenn es läutet, wenn die anderen gehen. Welche dieser Schubladen hat mit dem Test nichts zu tun? Emil weiß es. „Ich will nicht als Letzter allein dasitzen.“",
+  "rehook2": "Schau, was passiert, wenn noch jemand sitzen bleibt.",
+  "block3": "In der Pause erzählt Emil es Aylin. Sie grinst. „Ich bleib immer bis zum Läuten. Nächstes Mal sitzen wir halt zu zweit.“ Beim nächsten Test stehen die Ersten wieder auf. Emil schaut nicht zum Stapel, sondern zu Aylin. Sie rechnet. Er auch. Als es läutet, ist die Fünf fertig. Brüche kann er ja. Ihm haben nur die vier Minuten gefehlt.",
+  "closing": "Wann gibt dein Kind seinen Test ab – und warum genau dann?",
+  "cta": "Steckt ihr gerade mitten drin? Schreib mir „Abgeben“ als Nachricht."
+ },
+ "question": [
+  "Wann gibt dein Kind seinen Test ab –",
+  "und warum genau dann?"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Abgeben“",
+  "lines": [
+   "wenn ihr gerade",
+   "mitten drin steckt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "uhr",
+     "type": "prop",
+     "kind": "clock",
+     "x": 900,
+     "y": 640,
+     "w": 110,
+     "in": "always",
+     "out": "Max gibt ab"
+    },
+    {
+     "id": "pult_e",
+     "type": "prop",
+     "kind": "desk",
+     "x": 230,
+     "w": 300,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "pult_a",
+     "type": "prop",
+     "kind": "desk",
+     "x": 545,
+     "w": 260,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "pult_l",
+     "type": "prop",
+     "kind": "desk",
+     "x": 900,
+     "w": 240,
+     "h": 140,
+     "color": "#C9A27A",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "stapel1",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 900,
+     "y": 1320,
+     "w": 160,
+     "h": 56,
+     "text": [
+      "Max"
+     ],
+     "size": 22,
+     "z": 3.6,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "stapel2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 905,
+     "y": 1300,
+     "w": 160,
+     "h": 56,
+     "text": [
+      "Lea"
+     ],
+     "size": 22,
+     "z": 3.65,
+     "in": "Emil ist elf",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "blatt_e",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 270,
+     "y": 1335,
+     "w": 170,
+     "h": 80,
+     "text": [
+      "Aufgabe 5:",
+      "halb"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "out": "Beim nächsten Test",
+     "moves": [
+      {
+       "at": "Trotzdem steht er",
+       "x": 895,
+       "y": 1280,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "blatt_a",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 560,
+     "y": 1335,
+     "w": 150,
+     "h": 80,
+     "text": [
+      "Aufgabe 5"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#9DBF9E",
+     "pants": "#3F4E6E",
+     "id": "emil0",
+     "x": 210,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Trotzdem steht er",
+       "mood": "sad"
+      },
+      {
+       "at": "Max gibt ab",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ich will nicht",
+       "mood": "worried"
+      },
+      {
+       "at": "Sie grinst",
+       "mood": "smile"
+      },
+      {
+       "at": "Sie rechnet",
+       "mood": "neutral"
+      },
+      {
+       "at": "Als es läutet",
+       "mood": "happy"
+      },
+      {
+       "at": "Ihm haben nur",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Emil weiß es",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Als es läutet",
+       "kind": "cheer",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Ich will nicht",
+       "end:allein dasitzen"
+      ]
+     ],
+     "hop": "Trotzdem steht er"
+    },
+    {
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "tan",
+     "shirt": "#F2CF5B",
+     "pants": "#4F5560",
+     "id": "aylin0",
+     "x": 545,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Aylin bleibt sitzen",
+       "mood": "smile"
+      },
+      {
+       "at": "Sie grinst",
+       "mood": "grin"
+      },
+      {
+       "at": "Sie rechnet",
+       "mood": "neutral"
+      },
+      {
+       "at": "Als es läutet",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "noch jemand sitzen",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Ich bleib immer",
+       "end:zu zweit"
+      ]
+     ]
+    },
+    {
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "red",
+     "skin": "light",
+     "shirt": "#EE9A4D",
+     "pants": "#5E6A8A",
+     "id": "max0",
+     "x": 790,
+     "look": "right",
+     "mood": "smile",
+     "in": "always",
+     "out": "Trotzdem steht er",
+     "moves": [
+      {
+       "at": "Emil ist elf",
+       "x": 1220,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 120,
+     "y": 1060,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Emil gibt nicht ab"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 210,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8,
+     "in": "always",
+     "out": "Emil gibt nicht ab"
+    },
+    {
+     "id": "b_t",
+     "type": "thought",
+     "from": "emil0",
+     "text": "Die *Ersten* gehen schon.",
+     "x": 470,
+     "y": 1010,
+     "maxW": 260,
+     "size": 38,
+     "in": "always",
+     "out": "Emil ist elf"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Emil, elf: *Aufgabe 5 halb*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Emil ist elf",
+     "out": "Trotzdem steht er"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "*trotzdem* abgeben",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Trotzdem steht er",
+     "out": "Emil gibt nicht ab"
+    }
+   ]
+  },
+  {
+   "at": "Emil gibt nicht ab",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_f",
+     "type": "node",
+     "x": 330,
+     "y": 680,
+     "w": 320,
+     "h": 100,
+     "label": "weil ich *fertig* bin",
+     "color": "fresh",
+     "size": 36,
+     "in": "Emil gibt nicht ab",
+     "out": "Das ergibt gleich",
+     "states": [
+      {
+       "at": "Er gibt ab",
+       "state": "cross"
+      }
+     ]
+    },
+    {
+     "id": "n_g",
+     "type": "node",
+     "x": 750,
+     "y": 680,
+     "w": 340,
+     "h": 100,
+     "label": "weil die anderen *gehen*",
+     "color": "kids",
+     "size": 34,
+     "in": "weil die anderen gehen",
+     "out": "Das ergibt gleich",
+     "states": [
+      {
+       "at": "weil die anderen gehen",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "vier Minuten: *verschenkt*",
+     "x": 540,
+     "y": 860,
+     "color": "rose",
+     "in": "einfach verschenkt",
+     "out": "Das ergibt gleich"
+    }
+   ]
+  },
+  {
+   "at": "Das ergibt gleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Wann geben die *anderen* ab?",
+     "x": 540,
+     "y": 680,
+     "color": "rose",
+     "in": "Das ergibt gleich",
+     "out": "Max gibt ab"
+    }
+   ]
+  },
+  {
+   "at": "Max gibt ab",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Max gibt ab",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "abgeben",
+        "color": "idea",
+        "size": 40,
+        "in": "Max gibt ab"
+       }
+      ],
+      [
+       {
+        "id": "d_f",
+        "label": "wenn ich *fertig* bin",
+        "color": "fresh",
+        "size": 28,
+        "in": "als er fertig ist",
+        "states": [
+         {
+          "at": "als er fertig ist",
+          "state": "normal"
+         },
+         {
+          "at": "Abgeben hat also",
+          "state": "glow"
+         },
+         {
+          "at": "Welche dieser Schubladen",
+          "state": "normal"
+         },
+         {
+          "at": "Beim nächsten Test",
+          "state": "dim"
+         },
+         {
+          "at": "Ihm haben nur",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "d_l",
+        "label": "wenn es *läutet*",
+        "color": "baby",
+        "size": 28,
+        "in": "bis es läutet",
+        "states": [
+         {
+          "at": "bis es läutet",
+          "state": "normal"
+         },
+         {
+          "at": "Abgeben hat also",
+          "state": "glow"
+         },
+         {
+          "at": "Welche dieser Schubladen",
+          "state": "normal"
+         },
+         {
+          "at": "Ich bleib immer",
+          "state": "glow"
+         },
+         {
+          "at": "Beim nächsten Test",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "d_g",
+        "label": "wenn die anderen *gehen*",
+        "color": "kids",
+        "size": 26,
+        "in": "Sessel quietscht",
+        "states": [
+         {
+          "at": "Sessel quietscht",
+          "state": "normal"
+         },
+         {
+          "at": "Abgeben hat also",
+          "state": "glow"
+         },
+         {
+          "at": "Welche dieser Schubladen",
+          "state": "normal"
+         },
+         {
+          "at": "Emil weiß es",
+          "state": "red+question"
+         },
+         {
+          "at": "Beim nächsten Test",
+          "state": "dim"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "d_f",
+       "style": "gold",
+       "in": "als er fertig ist"
+      },
+      {
+       "from": "top",
+       "to": "d_l",
+       "style": "gold",
+       "in": "bis es läutet"
+      },
+      {
+       "from": "top",
+       "to": "d_g",
+       "style": "gold",
+       "in": "Sessel quietscht"
+      }
+     ]
+    },
+    {
+     "id": "x_f",
+     "type": "node",
+     "x": 230,
+     "y": 770,
+     "w": 210,
+     "h": 96,
+     "label": "Max · Lea",
+     "color": "paper",
+     "size": 30,
+     "in": "Lea auch",
+     "out": "end",
+     "sub": "fertig",
+     "keep": true,
+     "states": [
+      {
+       "at": "Lea auch",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_l",
+     "type": "node",
+     "x": 445,
+     "y": 770,
+     "w": 180,
+     "h": 96,
+     "label": "Aylin",
+     "color": "paper",
+     "size": 30,
+     "in": "Aylin bleibt sitzen",
+     "out": "end",
+     "sub": "bleibt sitzen",
+     "keep": true
+    },
+    {
+     "id": "x_g",
+     "type": "node",
+     "x": 850,
+     "y": 770,
+     "w": 220,
+     "h": 96,
+     "label": "Emil",
+     "color": "paper",
+     "size": 30,
+     "in": "Sessel quietscht+0.4",
+     "out": "Beim nächsten Test",
+     "sub": "4 Minuten übrig",
+     "states": [
+      {
+       "at": "Emil weiß es",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "l_f",
+     "type": "link",
+     "from": "d_f",
+     "to": "x_f",
+     "style": "gold",
+     "in": "Lea auch",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_l",
+     "type": "link",
+     "from": "d_l",
+     "to": "x_l",
+     "style": "gold",
+     "in": "Aylin bleibt sitzen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_g",
+     "type": "link",
+     "from": "d_g",
+     "to": "x_g",
+     "style": "gold",
+     "in": "Sessel quietscht+0.4",
+     "out": "Beim nächsten Test"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Welche hat mit dem Test *nichts* zu tun?",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Emil weiß es+1.0"
+    },
+    {
+     "id": "b_e1",
+     "type": "bubble",
+     "from": "emil0",
+     "text": "Ich will nicht als *Letzter* allein dasitzen.",
+     "x": 440,
+     "y": 1010,
+     "maxW": 340,
+     "size": 30,
+     "in": "Ich will nicht-0.2",
+     "out": "Schau, was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau, was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "noch jemand bleibt *sitzen*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Schau, was passiert",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b_a1",
+     "type": "bubble",
+     "from": "aylin0",
+     "text": "Ich bleib immer bis zum *Läuten*. Nächstes Mal sitzen wir halt zu zweit.",
+     "x": 680,
+     "y": 990,
+     "maxW": 380,
+     "size": 28,
+     "in": "Ich bleib immer-0.2",
+     "out": "Beim nächsten Test"
+    },
+    {
+     "id": "x_g2",
+     "type": "node",
+     "x": 635,
+     "y": 770,
+     "w": 180,
+     "h": 96,
+     "label": "Emil",
+     "color": "fresh",
+     "size": 30,
+     "in": "Beim nächsten Test",
+     "out": "end",
+     "sub": "bis zum Läuten",
+     "keep": true,
+     "states": [
+      {
+       "at": "Brüche kann er",
+       "state": "gold+check"
+      }
+     ],
+     "enter": "pop"
+    },
+    {
+     "id": "l_g2",
+     "type": "link",
+     "from": "d_l",
+     "to": "x_g2",
+     "style": "gold",
+     "in": "Beim nächsten Test",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "blatt_e2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 270,
+     "y": 1335,
+     "w": 170,
+     "h": 80,
+     "text": [
+      "Aufgabe 5:",
+      "…"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "Beim nächsten Test",
+     "out": "Als es läutet",
+     "enter": "pop"
+    },
+    {
+     "id": "blatt_e3",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 270,
+     "y": 1335,
+     "w": 170,
+     "h": 80,
+     "text": [
+      "Aufgabe 5:",
+      "~fertig~"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "Als es läutet",
+     "out": "end",
+     "keep": true,
+     "enter": "none"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "die Ersten stehen *wieder* auf",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "stehen die Ersten",
+     "out": "zu Aylin"
+    },
+    {
+     "id": "t7b",
+     "type": "tag",
+     "text": "Emil schaut zu *Aylin*",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "zu Aylin",
+     "out": "Als es läutet"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Läuten: die Fünf *fertig*",
+     "x": 540,
+     "y": 905,
+     "color": "rose",
+     "in": "Als es läutet",
+     "out": "Ihm haben nur"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "nur die *vier Minuten* haben gefehlt",
+     "x": 540,
+     "y": 905,
+     "color": "plum",
+     "in": "Ihm haben nur",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Trotzdem steht er",
+   "x": 895,
+   "y": 1280
+  },
+  {
+   "at": "weil die anderen gehen",
+   "x": 750,
+   "y": 680
+  },
+  {
+   "at": "Abgeben hat also",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Emil weiß es",
+   "x": 836,
+   "y": 653
+  },
+  {
+   "at": "noch jemand sitzen",
+   "x": 540,
+   "y": 905
+  },
+  {
+   "at": "zu Aylin",
+   "x": 635,
+   "y": 770
+  },
+  {
+   "at": "Als es läutet",
+   "x": 540,
+   "y": 653
+  },
+  {
+   "at": "Minuten gefehlt",
+   "x": 540,
+   "y": 905
+  }
+ ]
+}

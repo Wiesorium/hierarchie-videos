@@ -3,6 +3,77 @@
  "videos": [
   {
    "datum": "2026-12-30",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 184",
+   "reihe": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
+   "angst": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
+   "zeile": 184,
+   "kind": "Emil, elf, 1. Klasse Gymnasium (1c)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/rQK3v2QaVaxPV4ImXEsS",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 30.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-30-abend-die-ersten-stehen-auf",
+   "slug": "die-ersten-stehen-auf",
+   "titel": "Die Ersten stehen auf und geben ab.",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "Die Ersten stehen auf und geben ab.",
+   "thema": "Mathetest, vier Minuten vor Schluss: Die Ersten stehen auf und geben ab, und Emil gibt auch ab, obwohl Aufgabe 5 erst halb fertig ist. Schubladen von „abgeben“: wenn ich fertig bin (Max, Lea), wenn es läutet (Aylin), wenn die anderen gehen (Emil). Emil: „Ich will nicht als Letzter allein dasitzen.“ Aylin: „Ich bleib immer bis zum Läuten. Nächstes Mal sitzen wir halt zu zweit.“ Beim nächsten Test ist die Fünf fertig.",
+   "cta": "nachricht",
+   "cta_text": "Steckt ihr gerade mitten drin? Schreib mir „Abgeben“ als Nachricht.",
+   "hooks": {
+    "a": "„Die Ersten stehen auf.“"
+   },
+   "rehooks": "Nr. 1 angepasst, Nr. 29 angepasst",
+   "engagement": "E01, E08, E07, E04, E06, E05",
+   "stimme": {
+    "flow_id": "rQK3v2QaVaxPV4ImXEsS",
+    "hook_a": {
+     "session_id": "AkNQL8JpYxPkIp2iNRSt",
+     "generation_id": "dvmqLWz6dFYKuUgigjMS"
+    },
+    "main": {
+     "session_id": "QgWK5LgIdFqDqY6uwDLQ",
+     "generation_id": "nQbOVQhaFor9DRXIKKPq"
+    }
+   },
+   "dauer": {
+    "a": 80.9
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-02 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/kRtQbkDPbn.mp4",
+    "antwort": [
+     {
+      "postId": "cmyaifga803brqr06ebtd6rxc",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmyaifgie03bsqr06cxkrptsi",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmyaifgl703btqr06iu9wwt8m",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmyaifgp903buqr067ve3s8cw",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-30",
    "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 184",
    "reihe": "Angst, im Test nicht fertig zu werden (Zeitdruck)",
