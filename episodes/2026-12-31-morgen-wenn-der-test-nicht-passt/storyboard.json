@@ -1,0 +1,820 @@
+{
+ "slug": "wenn-der-test-nicht-passt",
+ "title": "„Wenn der Test nicht passt, wird's ein Nicht genügend.“",
+ "cta": "kommentieren",
+ "hero": "laura0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Wenn der Test nicht passt …“",
+   "card": [
+    "Sonst: Nicht genügend.",
+    "*Was heißt „passt“?*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„… wird's ein Nicht genügend“, sagt Frau Reiter nach der Englischstunde. Laura ist dreizehn, nickt und hört auf dem ganzen Heimweg nur noch das letzte Wort. Was „passt“ eigentlich heißt, hat sie nicht gefragt.",
+  "block1": "Für Laura klingt „passt“ wie „alles richtig“. Dabei ist „passt“ meistens eine Zahl. Und die steckt in Schubladen.",
+  "rehook1": "Am nächsten Morgen macht Laura etwas, das sie sich noch nie getraut hat.",
+  "block2": "Sie geht vor der Stunde zum Lehrertisch. „Was heißt passt?“ Frau Reiter zeigt ihr den Plan. Der Test hat drei Schubladen: Vokabeln, Lesen und Grammatik, jede zehn Punkte. „Passt heißt: die Hälfte. Fünfzehn Punkte.“ Die Vokabeln sitzen seit Sonntag. Lesen ist Lauras Stärke. Die Grammatik wackelt. Welche dieser Schubladen bringen Laura schon sicher Punkte? Laura rechnet leise. „Vokabeln und Lesen. Wenn die gut gehen, reicht's fast schon ohne Grammatik.“",
+  "rehook2": "Und jetzt vergleich das mit dem Satz von gestern.",
+  "block3": "Gestern war „passt“ eine Wand. Heute ist es eine Zahl, und Laura weiß, wo sie ihre Punkte holt. In der Grammatik muss nicht alles stimmen. Jeder richtige Satz ist ein Punkt mehr. Frau Reiter nickt. „Gut, dass du gefragt hast.“ Laura schreibt die Fünfzehn auf einen Zettel und steckt ihn ins Federpennal.",
+  "closing": "Weiß dein Kind, was bei seinem nächsten Test „passt“ heißt?",
+  "cta": "Schreib mir Ja oder Nein in die Kommentare."
+ },
+ "question": [
+  "Weiß dein Kind, was bei seinem",
+  "nächsten Test „passt“ heißt?"
+ ],
+ "endcard": {
+  "title": "Deine Antwort",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Weiß dein Kind, was",
+   "„passt“ heißt? Ja oder Nein?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 300,
+     "y": 700,
+     "w": 380,
+     "h": 180,
+     "text": [
+      "English"
+     ],
+     "size": 56,
+     "in": "start",
+     "out": "Für Laura klingt"
+    },
+    {
+     "id": "lehrertisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 820,
+     "w": 340,
+     "h": 130,
+     "color": "#C9A27E",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "reiter0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "bun",
+     "hairColor": "brown",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#5FB3B0",
+     "pants": "#5B5F7A",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frau Reiter zeigt",
+       "mood": "smile"
+      },
+      {
+       "at": "Frau Reiter nickt",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Frau Reiter zeigt",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Passt heißt",
+       "end:Fünfzehn Punkte"
+      ],
+      [
+       "Gut dass du",
+       "end:gefragt hast"
+      ]
+     ]
+    },
+    {
+     "id": "laura0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E3B04B",
+     "pants": "#4A5F86",
+     "x": 300,
+     "look": "right",
+     "mood": "scared",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Laura ist dreizehn",
+       "mood": "worried"
+      },
+      {
+       "at": "Was passt eigentlich",
+       "mood": "sad"
+      },
+      {
+       "at": "Für Laura klingt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Am nächsten Morgen",
+       "mood": "open"
+      },
+      {
+       "at": "seit Sonntag",
+       "mood": "smile"
+      },
+      {
+       "at": "Die Grammatik wackelt",
+       "mood": "worried"
+      },
+      {
+       "at": "Vokabeln und Lesen",
+       "mood": "wow"
+      },
+      {
+       "at": "Heute ist es",
+       "mood": "happy"
+      },
+      {
+       "at": "Gut dass du",
+       "mood": "grin"
+      }
+     ],
+     "moves": [
+      {
+       "at": "zum Lehrertisch",
+       "x": 560,
+       "dur": 0.9
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Laura rechnet leise",
+       "kind": "think",
+       "dur": 1.8
+      },
+      {
+       "at": "Laura schreibt die",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Was heißt passt",
+       "end:Was heißt passt"
+      ],
+      [
+       "Vokabeln und Lesen",
+       "end:ohne Grammatik"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 160,
+     "y": 1060,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8,
+     "in": "always",
+     "out": "Für Laura klingt"
+    },
+    {
+     "id": "b_r0",
+     "type": "bubble",
+     "from": "reiter0",
+     "text": "Wenn der Test nicht *passt*, wird's ein Nicht genügend.",
+     "x": 760,
+     "y": 880,
+     "maxW": 340,
+     "size": 30,
+     "in": "start",
+     "out": "Was passt eigentlich"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Laura, dreizehn: hört nur *Nicht genügend*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Laura ist dreizehn",
+     "out": "Was passt eigentlich"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "*passt* = ?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was passt eigentlich",
+     "out": "Für Laura klingt"
+    }
+   ]
+  },
+  {
+   "at": "Für Laura klingt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n1",
+     "type": "node",
+     "x": 540,
+     "y": 640,
+     "w": 460,
+     "h": 100,
+     "label": "passt = *alles richtig*?",
+     "color": "paper",
+     "size": 38,
+     "in": "Für Laura klingt",
+     "out": "Am nächsten Morgen",
+     "states": [
+      {
+       "at": "meistens eine Zahl",
+       "state": "cross+dim"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "node",
+     "x": 540,
+     "y": 840,
+     "w": 420,
+     "h": 100,
+     "label": "passt = eine *Zahl*",
+     "color": "kids",
+     "size": 40,
+     "in": "meistens eine Zahl",
+     "out": "Am nächsten Morgen",
+     "states": [
+      {
+       "at": "meistens eine Zahl",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "l_n",
+     "type": "link",
+     "from": {
+      "x": 540,
+      "y": 696
+     },
+     "to": {
+      "x": 540,
+      "y": 786
+     },
+     "style": "red",
+     "in": "meistens eine Zahl",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "in *Schubladen*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "in Schubladen",
+     "out": "Am nächsten Morgen"
+    }
+   ]
+  },
+  {
+   "at": "Am nächsten Morgen",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "am nächsten *Morgen*",
+     "x": 540,
+     "y": 640,
+     "color": "rose",
+     "in": "Am nächsten Morgen",
+     "out": "Sie geht vor"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 830,
+     "size": 110,
+     "in": "noch nie getraut",
+     "out": "Sie geht vor"
+    }
+   ]
+  },
+  {
+   "at": "Sie geht vor",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "b_l1",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Was heißt *passt*?",
+     "x": 470,
+     "y": 1000,
+     "maxW": 280,
+     "size": 36,
+     "in": "Was heißt passt-0.2",
+     "out": "Frau Reiter zeigt"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Der Test hat",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*passt*",
+        "color": "idea",
+        "size": 44,
+        "in": "Der Test hat"
+       }
+      ],
+      [
+       {
+        "id": "vo",
+        "label": "Vokabeln · 10",
+        "color": "baby",
+        "size": 30,
+        "in": "Vokabeln"
+       },
+       {
+        "id": "le",
+        "label": "Lesen · 10",
+        "color": "fresh",
+        "size": 30,
+        "in": "Lesen"
+       },
+       {
+        "id": "gr",
+        "label": "Grammatik · 10",
+        "color": "kids",
+        "size": 30,
+        "in": "und Grammatik",
+        "states": [
+         {
+          "at": "und Grammatik",
+          "state": "normal"
+         },
+         {
+          "at": "Die Grammatik wackelt",
+          "state": "red"
+         },
+         {
+          "at": "Jeder richtige Satz",
+          "state": "glow"
+         },
+         {
+          "at": "Gut dass du",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "vo",
+       "style": "gold",
+       "in": "Vokabeln"
+      },
+      {
+       "from": "top",
+       "to": "le",
+       "style": "gold",
+       "in": "Lesen"
+      },
+      {
+       "from": "top",
+       "to": "gr",
+       "style": "gold",
+       "in": "und Grammatik"
+      }
+     ]
+    },
+    {
+     "id": "x_q",
+     "type": "node",
+     "x": 850,
+     "y": 513,
+     "w": 200,
+     "h": 80,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 36,
+     "in": "Der Test hat",
+     "out": "die Hälfte+0.5",
+     "states": [
+      {
+       "at": "Der Test hat",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "x_15",
+     "type": "node",
+     "x": 850,
+     "y": 513,
+     "w": 200,
+     "h": 80,
+     "label": "*15* von 30",
+     "color": "idea",
+     "size": 34,
+     "in": "die Hälfte+0.5",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "die Hälfte+0.5",
+       "state": "gold"
+      }
+     ]
+    },
+    {
+     "id": "l_15",
+     "type": "link",
+     "from": {
+      "x": 675,
+      "y": 513
+     },
+     "to": {
+      "x": 750,
+      "y": 513
+     },
+     "style": "dashed",
+     "in": "Der Test hat",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "b_r1",
+     "type": "bubble",
+     "from": "reiter0",
+     "text": "Passt heißt: die *Hälfte*.",
+     "x": 780,
+     "y": 900,
+     "maxW": 300,
+     "size": 34,
+     "in": "Passt heißt-0.2",
+     "out": "Die Vokabeln sitzen"
+    },
+    {
+     "id": "x_vo",
+     "type": "node",
+     "x": 240,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "~sitzen~",
+     "sub": "seit Sonntag",
+     "color": "paper",
+     "size": 30,
+     "in": "Die Vokabeln sitzen",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "seit Sonntag",
+       "state": "check"
+      },
+      {
+       "at": "Vokabeln und Lesen",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "x_le",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "Lauras *Stärke*",
+     "color": "paper",
+     "size": 30,
+     "in": "Lesen ist Lauras",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Lauras Stärke",
+       "state": "check"
+      },
+      {
+       "at": "Vokabeln und Lesen",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "x_gr",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "wackelt",
+     "color": "paper",
+     "size": 30,
+     "in": "Die Grammatik wackelt",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Die Grammatik wackelt",
+       "state": "shake"
+      },
+      {
+       "at": "Welche dieser Schubladen",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "l_vo",
+     "type": "link",
+     "from": "vo",
+     "to": "x_vo",
+     "style": "gold",
+     "in": "Die Vokabeln sitzen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_le",
+     "type": "link",
+     "from": "le",
+     "to": "x_le",
+     "style": "gold",
+     "in": "Lesen ist Lauras",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_gr",
+     "type": "link",
+     "from": "gr",
+     "to": "x_gr",
+     "style": "gold",
+     "in": "Die Grammatik wackelt",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Wo gibt's *sicher* Punkte?",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Laura rechnet leise"
+    },
+    {
+     "id": "b_l2",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Vokabeln und Lesen – das reicht *fast* schon!",
+     "x": 430,
+     "y": 1000,
+     "maxW": 330,
+     "size": 30,
+     "in": "Vokabeln und Lesen-0.2",
+     "out": "Und jetzt vergleich"
+    }
+   ]
+  },
+  {
+   "at": "Und jetzt vergleich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "gestern: *Nicht genügend*",
+     "x": 450,
+     "y": 920,
+     "color": "plum",
+     "in": "Und jetzt vergleich",
+     "out": "Gestern war"
+    }
+   ]
+  },
+  {
+   "at": "Gestern war",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "gestern: eine _Wand_",
+     "x": 450,
+     "y": 920,
+     "color": "plum",
+     "in": "Gestern war",
+     "out": "Heute ist es"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "heute: eine *Zahl*",
+     "x": 450,
+     "y": 920,
+     "color": "rose",
+     "in": "Heute ist es",
+     "out": "Gut dass du"
+    },
+    {
+     "id": "x_gr2",
+     "type": "node",
+     "x": 840,
+     "y": 905,
+     "w": 260,
+     "h": 76,
+     "label": "jeder Satz: ~ein Punkt~",
+     "color": "fresh",
+     "size": 24,
+     "in": "Jeder richtige Satz",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "Jeder richtige Satz",
+       "state": "normal"
+      },
+      {
+       "at": "Gut dass du",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_gr2",
+     "type": "link",
+     "from": "x_gr",
+     "to": "x_gr2",
+     "style": "line",
+     "in": "Jeder richtige Satz",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "b_r2",
+     "type": "bubble",
+     "from": "reiter0",
+     "text": "Gut, dass du *gefragt* hast.",
+     "x": 560,
+     "y": 1010,
+     "maxW": 300,
+     "size": 32,
+     "in": "Gut dass du-0.2",
+     "out": "Laura schreibt die"
+    },
+    {
+     "id": "zettel",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 430,
+     "y": 1300,
+     "w": 130,
+     "h": 90,
+     "text": [
+      "*15*"
+     ],
+     "size": 48,
+     "z": 3.8,
+     "in": "Laura schreibt die",
+     "out": "end",
+     "keep": true,
+     "enter": "pop"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "passt = *15 Punkte*",
+     "x": 450,
+     "y": 920,
+     "color": "rose",
+     "in": "Laura schreibt die",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Was passt eigentlich",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "meistens eine Zahl",
+   "x": 540,
+   "y": 840
+  },
+  {
+   "at": "noch nie getraut",
+   "x": 540,
+   "y": 830
+  },
+  {
+   "at": "Der Test hat",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "die Hälfte",
+   "x": 850,
+   "y": 513
+  },
+  {
+   "at": "Vokabeln und Lesen",
+   "x": 540,
+   "y": 790
+  },
+  {
+   "at": "Heute ist es",
+   "x": 450,
+   "y": 920
+  },
+  {
+   "at": "Gut dass du",
+   "x": 840,
+   "y": 905
+  }
+ ]
+}

@@ -1,0 +1,826 @@
+{
+ "slug": "von-diesem-einen-test",
+ "title": "Von diesem einen Test hängt alles ab.",
+ "cta": "folgen",
+ "hero": "laura0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Von diesem einen Test …“",
+   "card": [
+    "Vier oder Fünf?",
+    "*Morgen: der Test.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„… hängt alles ab“, denkt Laura. Laura ist dreizehn, steht in Englisch zwischen Vier und Fünf und liegt um halb elf noch wach. Was „alles“ ist, sagt sie keinem – nicht einmal sich selbst.",
+  "block1": "„Alles“ ist ein großes Wort. Darunter liegen Schubladen, und die Angst wohnt meistens nur in einer davon.",
+  "rehook1": "Merk dir das Herz auf Lauras Kalender. Es wird gleich wichtig.",
+  "block2": "Laura zählt auf, was alles an dem Test hängt: die Englischnote, das Zeugnis und der Sommer. Drei Schubladen. Bei der Englischnote: Die Vokabeln sitzen seit Sonntag. Beim Zeugnis: Sonst steht sie überall auf Drei oder besser. Welche dieser Schubladen hält Laura wach? Sie schaut auf das Herz im Juli. Zeltlager mit Mira. „Wenn's ein Fünfer wird, muss ich im Sommer lernen. Dann fährt Mira ohne mich.“",
+  "rehook2": "Schau, was passiert, wenn Laura in genau diese Schublade hineinschaut.",
+  "block3": "Sie steht auf und blättert im Kalender. Zeltlager: erste Juliwoche. Nachprüfungen: Anfang September. Gelernt würde, wenn überhaupt, im August. Die Angst ist nicht weg. Aber sie ist kleiner geworden. Morgen schreibt Laura einen Englischtest. Nicht ihren Sommer. Um elf schläft sie.",
+  "closing": "Was steckt bei deinem Kind hinter „alles“?",
+  "cta": "Folg mir, wenn dein Kind vor Tests auch sagt: Davon hängt alles ab. Mit Laura öffnen wir noch mehr Schubladen."
+ },
+ "question": [
+  "Was steckt bei deinem Kind",
+  "hinter „alles“?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Wenn dein Kind sagt:",
+   "„Davon hängt alles ab.“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 560,
+     "w": 140,
+     "h": 140,
+     "night": true,
+     "in": "always",
+     "out": "Laura zählt auf"
+    },
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 320,
+     "w": 380,
+     "h": 150,
+     "color": "#9FB7D9",
+     "in": "always",
+     "out": "Sie steht auf"
+    },
+    {
+     "id": "kalender",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 880,
+     "y": 1180,
+     "w": 230,
+     "h": 190,
+     "text": [
+      "Juli",
+      "Zeltlager"
+     ],
+     "size": 36,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "herz_k",
+     "type": "icon",
+     "kind": "heart",
+     "x": 955,
+     "y": 1240,
+     "size": 40,
+     "beat": true,
+     "bpm": 96,
+     "z": 7,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "laura0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E3B04B",
+     "pants": "#4A5F86",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "pose": "sit",
+     "keep": true,
+     "out": "Sie steht auf",
+     "moods": [
+      {
+       "at": "Was alles ist",
+       "mood": "sad"
+      },
+      {
+       "at": "Alles ist ein großes",
+       "mood": "neutral"
+      },
+      {
+       "at": "Die Vokabeln sitzen",
+       "mood": "smile"
+      },
+      {
+       "at": "Welche dieser Schubladen",
+       "mood": "worried"
+      },
+      {
+       "at": "Dann fährt Mira",
+       "mood": "sad"
+      },
+      {
+       "at": "Schau was passiert",
+       "mood": "open"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Sie schaut auf das Herz",
+       "kind": "point",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "muss ich im Sommer-0.6",
+       "end:ohne mich"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 150,
+     "y": 1060,
+     "size": 68,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Sie steht auf"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1310,
+     "size": 44,
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8,
+     "in": "always",
+     "out": "Alles ist ein großes"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "laura0",
+     "text": "*Ein* Test.",
+     "x": 520,
+     "y": 1000,
+     "maxW": 260,
+     "size": 40,
+     "in": "always",
+     "out": "Laura ist dreizehn"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Laura, dreizehn: *zwischen Vier und Fünf*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Laura ist dreizehn",
+     "out": "Was alles ist"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "was ist *alles*?",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was alles ist",
+     "out": "Alles ist ein großes"
+    }
+   ]
+  },
+  {
+   "at": "Alles ist ein großes",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_all",
+     "type": "node",
+     "x": 540,
+     "y": 620,
+     "w": 340,
+     "h": 110,
+     "label": "*alles*",
+     "color": "idea",
+     "size": 56,
+     "in": "Alles ist ein großes",
+     "out": "Laura zählt auf"
+    },
+    {
+     "id": "q1",
+     "type": "node",
+     "x": 250,
+     "y": 830,
+     "w": 220,
+     "h": 90,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 40,
+     "in": "Darunter liegen Schubladen",
+     "out": "Laura zählt auf",
+     "states": [
+      {
+       "at": "Darunter liegen Schubladen",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "type": "node",
+     "x": 540,
+     "y": 830,
+     "w": 220,
+     "h": 90,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 40,
+     "in": "Darunter liegen Schubladen+0.3",
+     "out": "Laura zählt auf",
+     "states": [
+      {
+       "at": "Darunter liegen Schubladen",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "type": "node",
+     "x": 830,
+     "y": 830,
+     "w": 220,
+     "h": 90,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 40,
+     "in": "Darunter liegen Schubladen+0.6",
+     "out": "Laura zählt auf",
+     "states": [
+      {
+       "at": "Darunter liegen Schubladen",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "lq1",
+     "type": "link",
+     "from": "n_all",
+     "to": "q1",
+     "style": "gold",
+     "in": "Darunter liegen Schubladen",
+     "out": "Laura zählt auf"
+    },
+    {
+     "id": "lq2",
+     "type": "link",
+     "from": "n_all",
+     "to": "q2",
+     "style": "gold",
+     "in": "Darunter liegen Schubladen+0.3",
+     "out": "Laura zählt auf"
+    },
+    {
+     "id": "lq3",
+     "type": "link",
+     "from": "n_all",
+     "to": "q3",
+     "style": "gold",
+     "in": "Darunter liegen Schubladen+0.6",
+     "out": "Laura zählt auf"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "die Angst wohnt in *einer*",
+     "x": 540,
+     "y": 980,
+     "color": "rose",
+     "in": "nur in einer",
+     "out": "Merk dir das Herz"
+    }
+   ]
+  },
+  {
+   "at": "Merk dir das Herz",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Merk dir das *Herz*.",
+     "x": 540,
+     "y": 980,
+     "color": "rose",
+     "in": "Merk dir das Herz",
+     "out": "Laura zählt auf"
+    },
+    {
+     "id": "lupe0",
+     "type": "icon",
+     "kind": "star",
+     "x": 1000,
+     "y": 1110,
+     "size": 46,
+     "in": "Merk dir das Herz",
+     "out": "Laura zählt auf"
+    }
+   ]
+  },
+  {
+   "at": "Laura zählt auf",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Laura zählt auf",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*alles*",
+        "color": "idea",
+        "size": 44,
+        "in": "Laura zählt auf"
+       }
+      ],
+      [
+       {
+        "id": "en",
+        "label": "die Englischnote",
+        "color": "baby",
+        "size": 30,
+        "in": "die Englischnote"
+       },
+       {
+        "id": "ze",
+        "label": "das Zeugnis",
+        "color": "fresh",
+        "size": 30,
+        "in": "das Zeugnis"
+       },
+       {
+        "id": "so",
+        "label": "der Sommer",
+        "color": "kids",
+        "size": 30,
+        "in": "und der Sommer",
+        "states": [
+         {
+          "at": "und der Sommer",
+          "state": "normal"
+         },
+         {
+          "at": "Sie schaut auf das Herz",
+          "state": "red"
+         },
+         {
+          "at": "im August",
+          "state": "glow"
+         },
+         {
+          "at": "Nicht ihren Sommer",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "en",
+       "style": "gold",
+       "in": "die Englischnote"
+      },
+      {
+       "from": "top",
+       "to": "ze",
+       "style": "gold",
+       "in": "das Zeugnis"
+      },
+      {
+       "from": "top",
+       "to": "so",
+       "style": "gold",
+       "in": "und der Sommer"
+      }
+     ]
+    },
+    {
+     "id": "x_en",
+     "type": "node",
+     "x": 240,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "Vokabeln ~sitzen~",
+     "sub": "seit Sonntag",
+     "color": "paper",
+     "size": 28,
+     "in": "Die Vokabeln sitzen",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "seit Sonntag",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_ze",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "sonst Drei",
+     "sub": "oder besser",
+     "color": "paper",
+     "size": 28,
+     "in": "Sonst steht sie",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "oder besser",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_so",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "Zeltlager",
+     "sub": "mit Mira",
+     "icon": "heart",
+     "color": "paper",
+     "size": 28,
+     "in": "Zeltlager mit Mira",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Zeltlager mit Mira",
+       "state": "normal"
+      },
+      {
+       "at": "Dann fährt Mira",
+       "state": "red"
+      },
+      {
+       "at": "im August",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l_en",
+     "type": "link",
+     "from": "en",
+     "to": "x_en",
+     "style": "gold",
+     "in": "Die Vokabeln sitzen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_ze",
+     "type": "link",
+     "from": "ze",
+     "to": "x_ze",
+     "style": "gold",
+     "in": "Sonst steht sie",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_so",
+     "type": "link",
+     "from": "so",
+     "to": "x_so",
+     "style": "gold",
+     "in": "Zeltlager mit Mira",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Welche hält Laura *wach*?",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Sie schaut auf das Herz"
+    },
+    {
+     "id": "b_l1",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Fünfer = im *Sommer* lernen …",
+     "x": 500,
+     "y": 1000,
+     "maxW": 330,
+     "size": 32,
+     "in": "muss ich im Sommer-0.8",
+     "out": "Dann fährt Mira"
+    },
+    {
+     "id": "b_l2",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Dann fährt Mira *ohne* mich.",
+     "x": 500,
+     "y": 1000,
+     "maxW": 330,
+     "size": 32,
+     "in": "Dann fährt Mira-0.2",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "in die Schublade *hineinschauen*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Sie steht auf"
+    },
+    {
+     "id": "lupe",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 990,
+     "y": 900,
+     "size": 72,
+     "in": "hineinschaut",
+     "out": "im August"
+    }
+   ]
+  },
+  {
+   "at": "Sie steht auf",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "laura1",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E3B04B",
+     "pants": "#4A5F86",
+     "x": 650,
+     "look": "right",
+     "mood": "neutral",
+     "enter": "fade",
+     "in": "Sie steht auf",
+     "out": "schläft sie",
+     "moods": [
+      {
+       "at": "im August",
+       "mood": "wow"
+      },
+      {
+       "at": "kleiner geworden",
+       "mood": "smile"
+      },
+      {
+       "at": "Nicht ihren Sommer",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "blättert im Kalender",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "kal",
+     "type": "card",
+     "x": 430,
+     "y": 990,
+     "lines": [
+      "Juli: *Zeltlager*",
+      "September: _Nachprüfungen_"
+     ],
+     "size": 34,
+     "in": "blättert im Kalender",
+     "out": "Die Angst ist nicht weg"
+    },
+    {
+     "id": "x_so2",
+     "type": "node",
+     "x": 840,
+     "y": 910,
+     "w": 260,
+     "h": 76,
+     "label": "lernen: erst ~August~",
+     "color": "fresh",
+     "size": 26,
+     "in": "im August",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "im August",
+       "state": "normal"
+      },
+      {
+       "at": "Nicht ihren Sommer",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_so2",
+     "type": "link",
+     "from": "x_so",
+     "to": "x_so2",
+     "style": "line",
+     "in": "im August",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "die Angst: *kleiner*",
+     "x": 430,
+     "y": 1000,
+     "color": "plum",
+     "in": "Die Angst ist nicht weg",
+     "out": "Morgen schreibt Laura"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "ein Test – *nicht der Sommer*",
+     "x": 430,
+     "y": 1000,
+     "color": "rose",
+     "in": "Morgen schreibt Laura",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "bett2",
+     "type": "prop",
+     "kind": "bed",
+     "x": 320,
+     "w": 380,
+     "h": 150,
+     "color": "#9FB7D9",
+     "in": "schläft sie-0.4",
+     "out": "end",
+     "keep": true,
+     "enter": "fade"
+    },
+    {
+     "id": "laura2",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E3B04B",
+     "pants": "#4A5F86",
+     "x": 300,
+     "look": "right",
+     "mood": "smile",
+     "pose": "sit",
+     "enter": "fade",
+     "keep": true,
+     "in": "schläft sie-0.4",
+     "out": "end"
+    },
+    {
+     "id": "zzz",
+     "type": "icon",
+     "kind": "zzz",
+     "x": 180,
+     "y": 1080,
+     "size": 70,
+     "in": "schläft sie",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "mond",
+     "type": "icon",
+     "kind": "moon",
+     "x": 140,
+     "y": 900,
+     "size": 70,
+     "in": "schläft sie",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Was alles ist",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Darunter liegen Schubladen",
+   "x": 540,
+   "y": 620
+  },
+  {
+   "at": "Merk dir das Herz",
+   "x": 955,
+   "y": 1240
+  },
+  {
+   "at": "Laura zählt auf",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Sie schaut auf das Herz",
+   "x": 840,
+   "y": 653
+  },
+  {
+   "at": "hineinschaut",
+   "x": 840,
+   "y": 790
+  },
+  {
+   "at": "im August",
+   "x": 840,
+   "y": 910
+  },
+  {
+   "at": "Nicht ihren Sommer",
+   "x": 430,
+   "y": 1000
+  }
+ ]
+}

@@ -1,0 +1,818 @@
+{
+ "slug": "alle-wissen-dass-ich-auf-fuenf-steh",
+ "title": "Alle wissen, dass ich „auf Fünf“ steh.",
+ "cta": "teilen",
+ "hero": "laura0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Alle wissen, dass ich …“",
+   "card": [
+    "Englisch: auf Fünf.",
+    "*Die Klasse schaut.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„… auf Fünf steh“, denkt Laura. Laura ist dreizehn, und seit der Englisch-Schularbeit schauen die anderen in der Klasse sie komisch an, glaubt sie. Dabei hat sie es nur einer einzigen Person erzählt.",
+  "block1": "Wenn Laura „alle“ sagt, meint sie in Wahrheit zwei. Den Rest füllt ihre Angst mit Vermutungen.",
+  "rehook1": "Mal ehrlich: Wen meinst du, wenn du „alle“ sagst?",
+  "block2": "In der Pause sortiert Mira mit ihr in Schubladen. Wer weiß es wirklich? Mira weiß es – von Laura selbst. Max weiß es. Er hat die Schularbeit gesehen und nichts gesagt. Und die anderen zwanzig? Welche dieser Schubladen ist nur mit Vermutungen gefüllt? Laura zeigt auf die dritte. „Der Niko hat mich heute so angeschaut.“",
+  "rehook2": "Das dachte Laura auch – bis Mira sagt: „Frag ihn doch.“",
+  "block3": "Laura geht zu Niko. „Hast du vorhin wegen mir so geschaut?“ Niko schaut verwirrt. „Wegen dir? Ich hab an meinen Mathe-Fünfer gedacht.“ In die dritte Schublade kommt jetzt keine Vermutung mehr, sondern das Erste, was wirklich stimmt. Die meisten schauen nicht auf deine Note. Sie schauen auf ihre eigene.",
+  "closing": "Kennst du jemanden, dessen Kind glaubt, dass alle es wissen?",
+  "cta": "Dann schick ihm das."
+ },
+ "question": [
+  "Kennst du jemanden, dessen Kind",
+  "glaubt, dass alle es wissen?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "An jemanden, dessen Kind",
+   "glaubt, dass alle es wissen"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 300,
+     "y": 700,
+     "w": 380,
+     "h": 180,
+     "text": [
+      "English"
+     ],
+     "size": 56,
+     "in": "start",
+     "out": "Wenn Laura alle sagt"
+    },
+    {
+     "id": "pult_l",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 360,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "pult_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 770,
+     "w": 340,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 380,
+     "y": 1335,
+     "w": 200,
+     "h": 80,
+     "text": [
+      "Schularbeit: *5*"
+     ],
+     "size": 24,
+     "z": 3.7,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "laura0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E3B04B",
+     "pants": "#4A5F86",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat sie",
+       "mood": "open"
+      },
+      {
+       "at": "in Wahrheit zwei",
+       "mood": "neutral"
+      },
+      {
+       "at": "Mira weiß es",
+       "mood": "smile"
+      },
+      {
+       "at": "Welche dieser Schubladen",
+       "mood": "worried"
+      },
+      {
+       "at": "Laura geht zu Niko",
+       "mood": "neutral"
+      },
+      {
+       "at": "Ich hab an meinen",
+       "mood": "wow"
+      },
+      {
+       "at": "Die meisten schauen",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "In der Pause",
+       "x": 430,
+       "dur": 0.8
+      },
+      {
+       "at": "Laura geht zu Niko",
+       "x": 600,
+       "dur": 0.9
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Laura zeigt auf",
+       "kind": "point",
+       "dur": 1.8
+      }
+     ],
+     "talk": [
+      [
+       "Der Niko hat",
+       "end:so angeschaut"
+      ],
+      [
+       "Hast du vorhin",
+       "end:so geschaut"
+      ]
+     ]
+    },
+    {
+     "id": "mira0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#A58BC9",
+     "pants": "#4A4F6E",
+     "x": 770,
+     "look": "left",
+     "mood": "smile",
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 160,
+     "y": 1060,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Wenn Laura alle sagt"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8,
+     "in": "always",
+     "out": "Wenn Laura alle sagt"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "laura0",
+     "text": "Alle *wissen* es.",
+     "x": 520,
+     "y": 1000,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Laura ist dreizehn"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Laura, dreizehn: *Schularbeit zurück*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Laura ist dreizehn",
+     "out": "Dabei hat sie"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "erzählt hat sie's *nur Mira*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat sie",
+     "out": "Wenn Laura alle sagt"
+    }
+   ]
+  },
+  {
+   "at": "Wenn Laura alle sagt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_alle",
+     "type": "node",
+     "x": 540,
+     "y": 620,
+     "w": 300,
+     "h": 104,
+     "label": "*alle*",
+     "color": "idea",
+     "size": 54,
+     "in": "Wenn Laura alle sagt",
+     "out": "Mal ehrlich"
+    },
+    {
+     "id": "n_zwei",
+     "type": "node",
+     "x": 320,
+     "y": 840,
+     "w": 330,
+     "h": 96,
+     "label": "in Wahrheit: ~zwei~",
+     "color": "fresh",
+     "size": 34,
+     "in": "in Wahrheit zwei",
+     "out": "Mal ehrlich",
+     "states": [
+      {
+       "at": "in Wahrheit zwei",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "n_rest",
+     "type": "node",
+     "x": 760,
+     "y": 840,
+     "w": 330,
+     "h": 96,
+     "label": "Rest: _Vermutungen_",
+     "color": "paper",
+     "size": 32,
+     "in": "Den Rest",
+     "out": "Mal ehrlich",
+     "states": [
+      {
+       "at": "mit Vermutungen",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "link",
+     "from": "n_alle",
+     "to": "n_zwei",
+     "style": "gold",
+     "in": "in Wahrheit zwei",
+     "out": "Mal ehrlich"
+    },
+    {
+     "id": "l2",
+     "type": "link",
+     "from": "n_alle",
+     "to": "n_rest",
+     "style": "dashed",
+     "in": "Den Rest",
+     "out": "Mal ehrlich"
+    },
+    {
+     "id": "wolke",
+     "type": "icon",
+     "kind": "cloud",
+     "x": 900,
+     "y": 950,
+     "size": 70,
+     "color": "#B7B3C8",
+     "in": "mit Vermutungen",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Wen meinst *du* mit „alle“?",
+     "x": 540,
+     "y": 680,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "In der Pause"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 850,
+     "size": 110,
+     "in": "Wen meinst du",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum_p",
+     "type": "prop",
+     "kind": "tree",
+     "x": 975,
+     "w": 200,
+     "h": 470,
+     "in": "In der Pause",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "mira1",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#A58BC9",
+     "pants": "#4A4F6E",
+     "x": 190,
+     "look": "right",
+     "mood": "smile",
+     "enter": "fade",
+     "keep": true,
+     "in": "In der Pause",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Frag ihn doch",
+       "mood": "grin"
+      },
+      {
+       "at": "Die meisten schauen",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Frag ihn doch",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Frag ihn doch",
+       "end:Frag ihn doch"
+      ]
+     ]
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Wer weiß es",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*alle*",
+        "color": "idea",
+        "size": 44,
+        "in": "Wer weiß es"
+       }
+      ],
+      [
+       {
+        "id": "mi",
+        "label": "Mira",
+        "color": "people",
+        "size": 32,
+        "in": "Mira weiß es"
+       },
+       {
+        "id": "ma",
+        "label": "Max",
+        "color": "baby",
+        "size": 32,
+        "in": "Max weiß es"
+       },
+       {
+        "id": "an",
+        "label": "die anderen *zwanzig*",
+        "color": "paper",
+        "size": 28,
+        "in": "Und die anderen",
+        "states": [
+         {
+          "at": "Und die anderen",
+          "state": "normal"
+         },
+         {
+          "at": "Laura zeigt",
+          "state": "red"
+         },
+         {
+          "at": "In die dritte",
+          "state": "glow"
+         },
+         {
+          "at": "wirklich stimmt",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "mi",
+       "style": "gold",
+       "in": "Mira weiß es"
+      },
+      {
+       "from": "top",
+       "to": "ma",
+       "style": "gold",
+       "in": "Max weiß es"
+      },
+      {
+       "from": "top",
+       "to": "an",
+       "style": "dashed",
+       "in": "Und die anderen"
+      }
+     ]
+    },
+    {
+     "id": "x_mi",
+     "type": "node",
+     "x": 240,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "von mir ~selbst~",
+     "color": "paper",
+     "size": 28,
+     "in": "von Laura selbst",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Laura selbst",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_ma",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "hat's gesehen",
+     "sub": "nichts gesagt",
+     "color": "paper",
+     "size": 28,
+     "in": "Er hat die Schularbeit",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "nichts gesagt",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_an",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 40,
+     "in": "Und die anderen",
+     "out": "In die dritte",
+     "states": [
+      {
+       "at": "Und die anderen",
+       "state": "empty"
+      },
+      {
+       "at": "Laura zeigt",
+       "state": "empty+red"
+      }
+     ]
+    },
+    {
+     "id": "l_mi",
+     "type": "link",
+     "from": "mi",
+     "to": "x_mi",
+     "style": "gold",
+     "in": "von Laura selbst",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_ma",
+     "type": "link",
+     "from": "ma",
+     "to": "x_ma",
+     "style": "gold",
+     "in": "Er hat die Schularbeit",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_an",
+     "type": "link",
+     "from": "an",
+     "to": "x_an",
+     "style": "dashed",
+     "in": "Und die anderen",
+     "out": "In die dritte"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Welche ist nur *Vermutung*?",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Laura zeigt"
+    },
+    {
+     "id": "b_l1",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Der Niko hat mich so *angeschaut*.",
+     "x": 560,
+     "y": 1000,
+     "maxW": 330,
+     "size": 32,
+     "in": "Der Niko hat-0.2",
+     "out": "Das dachte Laura"
+    }
+   ]
+  },
+  {
+   "at": "Das dachte Laura",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "b_m1",
+     "type": "bubble",
+     "from": "mira1",
+     "text": "Frag ihn *doch*.",
+     "x": 330,
+     "y": 1000,
+     "maxW": 260,
+     "size": 36,
+     "in": "Frag ihn doch-0.2",
+     "out": "Laura geht zu Niko"
+    }
+   ]
+  },
+  {
+   "at": "Laura geht zu Niko",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "niko0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#EE9A4D",
+     "pants": "#5E6A8A",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "in": "Laura geht zu Niko",
+     "out": "end",
+     "moods": [
+      {
+       "at": "Niko schaut verwirrt",
+       "mood": "wow"
+      },
+      {
+       "at": "Ich hab an meinen",
+       "mood": "sad"
+      },
+      {
+       "at": "Die meisten schauen",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Niko schaut verwirrt",
+       "kind": "shrug",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Wegen dir",
+       "end:gedacht"
+      ]
+     ]
+    },
+    {
+     "id": "b_l2",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Hast du wegen *mir* so geschaut?",
+     "x": 520,
+     "y": 1000,
+     "maxW": 300,
+     "size": 32,
+     "in": "Hast du vorhin-0.2",
+     "out": "Niko schaut verwirrt"
+    },
+    {
+     "id": "b_n",
+     "type": "bubble",
+     "from": "niko0",
+     "text": "Wegen dir? Ich hab an meinen *Mathe-Fünfer* gedacht.",
+     "x": 700,
+     "y": 1000,
+     "maxW": 360,
+     "size": 28,
+     "in": "Wegen dir-0.2",
+     "out": "In die dritte"
+    },
+    {
+     "id": "x_an2",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "Niko: ~eigener~ Fünfer",
+     "color": "fresh",
+     "size": 26,
+     "in": "In die dritte",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "In die dritte",
+       "state": "normal"
+      },
+      {
+       "at": "wirklich stimmt",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "l_an2",
+     "type": "link",
+     "from": "an",
+     "to": "x_an2",
+     "style": "gold",
+     "in": "In die dritte",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "keine Vermutung – *echt*",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "keine Vermutung",
+     "out": "Die meisten schauen"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Sie schauen auf ihre *eigene*.",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Die meisten schauen",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei hat sie",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "in Wahrheit zwei",
+   "x": 320,
+   "y": 840
+  },
+  {
+   "at": "Mal ehrlich",
+   "x": 540,
+   "y": 680
+  },
+  {
+   "at": "Wer weiß es",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "nichts gesagt",
+   "x": 540,
+   "y": 790
+  },
+  {
+   "at": "Laura zeigt",
+   "x": 840,
+   "y": 653
+  },
+  {
+   "at": "Wegen dir",
+   "x": 700,
+   "y": 1000
+  },
+  {
+   "at": "Die meisten schauen",
+   "x": 540,
+   "y": 960
+  }
+ ]
+}

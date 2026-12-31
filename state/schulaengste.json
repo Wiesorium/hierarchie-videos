@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-30 19:45",
+  "eingelesen": "2026-12-31 04:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -2483,16 +2483,18 @@
   },
   {
    "angst": "Angst vor dem entscheidenden Test (auf der Kippe zwischen zwei Noten)",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Laura, dreizehn, 3. Klasse Mittelschule (3a); Mama Sabine (kurze blonde Haare, salbeigrüner Pulli), Papa Erik (kurze dunkle Haare, Brille, weinroter Pulli), kleiner Bruder Leo (sieben, braune Stachelhaare, grasgrünes Shirt). Laura: brauner Pferdeschwanz, ockergelbes Shirt, jeansblaue Hose; singt im Schulchor und kennt viele englische Lieder; fährt in der ersten Juliwoche mit Mira ins Zeltlager (Herz im Wandkalender). Englischlehrerin Frau Reiter (brauner Dutt, Brille, türkise Strickjacke; streng, aber freundlich). Beste Freundin und Banknachbarin Mira (lange schwarze Haare, lila Shirt). Max aus der Klasse (kurze blonde Haare, hellblaues Shirt; sicherer Einser in Englisch, sucht in der Grammatik zuerst Signalwörter). Niko aus der Klasse (braune Stachelhaare, oranges Shirt; steht in Mathe selbst auf Fünf). Stoff der Reihe: Englisch. Schularbeiten: erste ein Vierer, zweite ein Fünfer (Lesetext volle Punkte, Grammatik fast leer). Letzter Test vor dem Zeugnis am Donnerstag: drei Schubladen zu je zehn Punkten – Vokabeln Unit sechs (sitzen seit Sonntag), Lesetext (Lauras Stärke), Grammatik: Vergangenheit oder Present Perfect (wackelt); „passt“ heißt bei Frau Reiter mindestens fünfzehn von dreißig Punkten. Sonst steht Laura überall auf Drei oder besser. Orte: Lauras Zimmer am Abend (Bett, Fenster mit Mond, Wandkalender), Klasse 3a mit Tafel „English“ und Lehrertisch, Pausenhof mit Baum, Küche zu Hause. Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Von diesem einen Test hängt alles ab.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-31-morgen-von-diesem-einen-test",
+     "titel": "Von diesem einen Test hängt alles ab.",
+     "online": "2027-02-23 16:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2026-12-31"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",
