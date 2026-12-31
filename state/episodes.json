@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/kcPgBVIamte7NLEcFWxr",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 31.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-31-abend-mit-einem-sommerkurs-gedroht",
+   "slug": "mit-einem-sommerkurs-gedroht",
+   "titel": "Meine Eltern haben schon mit einem Sommerkurs gedroht.",
+   "winkel": "Versagensangst vor Eltern",
+   "winkel_nr": 7,
+   "zitat": "Meine Eltern haben schon mit einem Sommerkurs gedroht.",
+   "thema": "Am Abend vor dem Test sagt Laura am Telefon zu Mira: „Meine Eltern haben schon mit einem Sommerkurs gedroht.“ Papa steht mit dem Wäschekorb in der Küchentür. Laura hat keine Angst vor dem Kurs, sondern davor, was er über sie sagt. Papa und Laura sortieren „Sommerkurs“: Wann? August, das Zeltlager im Juli bleibt. Wofür? Nur Grammatik. Warum? „Weil ihr eh schon mit dem Fünfer rechnet.“ Der Plan B war zum Beruhigen gemeint und ist wie ein Urteil angekommen. Papa sagt es neu: „Ich rechne mit dir.“ Laura: „Fragst du mich die Grammatik ab?“",
+   "cta": "eltern",
+   "cta_text": "Wenn du einen Plan B sagst, frag gleich danach: „Wie klingt das für dich?“ Folg mir für mehr solche Fragen.",
+   "hooks": {
+    "a": "„Haben schon mit einem Sommerkurs gedroht.“"
+   },
+   "rehooks": "Nr. 40 angepasst, Nr. 14 angepasst",
+   "engagement": "E01, E06, E08, E04, E03, E10",
+   "stimme": {
+    "flow_id": "kcPgBVIamte7NLEcFWxr",
+    "hook_a": {
+     "session_id": "BcrRcxI0m1caZjKItrvc",
+     "generation_id": "1N1ojpX62tcDB7pQ7Amy"
+    },
+    "main": {
+     "session_id": "UKfpxzKHpb4Vvi11fPeS",
+     "generation_id": "gK9QkoroMh6uDQGQNAJq"
+    }
+   },
+   "dauer": {
+    "a": 80.9
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-07 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/u4KryfYFTd.mp4",
+    "antwort": [
+     {
+      "postId": "cmybxs2pb08pfs807hr69wr4o",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmybxs2pv08pgs807buz0t6pi",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmybxs2qd08phs807m43ffqh3",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmybxs2s508pis8070hcriu97",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-31",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 191",
+   "reihe": "Angst vor dem entscheidenden Test (auf der Kippe zwischen zwei Noten)",
+   "angst": "Angst vor dem entscheidenden Test (auf der Kippe zwischen zwei Noten)",
+   "zeile": 191,
+   "kind": "Laura, dreizehn, 3. Klasse Mittelschule (3a)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/kcPgBVIamte7NLEcFWxr",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 31.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-31-abend-das-ganze-jahr-ist-umsonst",
    "slug": "das-ganze-jahr-ist-umsonst",
    "titel": "Ein Fehler – und das ganze Jahr ist umsonst.",
