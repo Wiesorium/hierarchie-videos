@@ -1,0 +1,921 @@
+{
+ "slug": "und-packst-dus",
+ "title": "„Und, packst du's?“",
+ "cta": "nachricht",
+ "hero": "laura0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Und, packst du's?“",
+   "card": [
+    "Morgen Test.",
+    "*Alle hören zu.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Niko fragt es an der Klassentür, vor allen. Laura ist dreizehn und sagt, was sie immer sagt: „Keine Ahnung.“ Niko sagt: „Oje.“ Dabei weiß Laura ziemlich genau, was sie packt.",
+  "block1": "„Packst du's?“ fragt nach dem ganzen Test. Ja klingt nach Angeben. Nein klingt nach Oje. Ehrlich antworten kann man nur Schublade für Schublade.",
+  "rehook1": "Mal ehrlich: Was antwortet dein Kind auf so eine Frage?",
+  "block2": "Am Heimweg fragt Mira anders. Nicht „Packst du's?“, sondern „Was packst du?“ Laura sortiert den Test in Schubladen. Die Vokabeln? Pack ich. Den Lesetext? Pack ich. Die Grammatik? Halb. Welche dieser Schubladen hat Niko vorhin gehört? Keine einzige. „Keine Ahnung“ liegt wie eine Decke über allen dreien.",
+  "rehook2": "Am nächsten Morgen fragt Niko wieder. Schau, was passiert, wenn Laura nur eine Sache ändert.",
+  "block3": "„Und, packst du's?“ „Vokabeln und Lesen sicher. Grammatik halb.“ Niko bleibt stehen. „Grammatik? Ich auch. Wann nimmt man das mit have?“ „Wenn ever oder already drinsteht.“ Zwei Minuten üben sie vor der Tür. Wer nur „Keine Ahnung“ zeigt, bekommt ein Oje. Wer seine Schubladen zeigt, bekommt ein Gespräch.",
+  "closing": "Was antwortet dein Kind, wenn jemand fragt: „Packst du's?“",
+  "cta": "Wenn's bei euch gerade „Keine Ahnung“ heißt: Schreib mir „Packen“ als Nachricht."
+ },
+ "question": [
+  "Was antwortet dein Kind, wenn",
+  "jemand fragt: „Packst du's?“"
+ ],
+ "endcard": {
+  "title": "Schreib mir",
+  "pill": "„Packen“",
+  "lines": [
+   "wenn's bei euch gerade",
+   "„Keine Ahnung“ heißt"
+  ],
+  "button": "Nachricht"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 950,
+     "w": 170,
+     "h": 390,
+     "color": "#E58E8E",
+     "text": "3a",
+     "size": 38,
+     "in": "always",
+     "out": "Am Heimweg"
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "shirt": "#9CC7E6",
+     "pants": "#5E6A8A",
+     "x": 560,
+     "look": "left",
+     "mood": "neutral",
+     "in": "always",
+     "out": "Am Heimweg",
+     "moods": [
+      {
+       "at": "Oje",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "id": "niko0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#EE9A4D",
+     "pants": "#5E6A8A",
+     "x": 770,
+     "look": "left",
+     "mood": "open",
+     "in": "always",
+     "out": "Am Heimweg",
+     "moods": [
+      {
+       "at": "Niko sagt",
+       "mood": "worried"
+      }
+     ],
+     "talk": [
+      [
+       "Oje",
+       "end:Oje"
+      ]
+     ]
+    },
+    {
+     "id": "laura0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E3B04B",
+     "pants": "#4A5F86",
+     "x": 300,
+     "look": "right",
+     "mood": "scared",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Laura ist dreizehn",
+       "mood": "worried"
+      },
+      {
+       "at": "Keine Ahnung",
+       "mood": "sad"
+      },
+      {
+       "at": "Dabei weiß Laura",
+       "mood": "neutral"
+      },
+      {
+       "at": "Am Heimweg",
+       "mood": "neutral"
+      },
+      {
+       "at": "Pack ich",
+       "mood": "smile"
+      },
+      {
+       "at": "Halb",
+       "mood": "worried"
+      },
+      {
+       "at": "wie eine Decke",
+       "mood": "sad"
+      },
+      {
+       "at": "nur eine Sache",
+       "mood": "open"
+      },
+      {
+       "at": "Vokabeln und Lesen sicher",
+       "mood": "smile"
+      },
+      {
+       "at": "ein Gespräch",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Keine Ahnung",
+       "kind": "shrug",
+       "dur": 1.2
+      },
+      {
+       "at": "Vokabeln und Lesen sicher",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Keine Ahnung",
+       "end:Keine Ahnung"
+      ],
+      [
+       "Vokabeln und Lesen sicher",
+       "end:Grammatik halb"
+      ],
+      [
+       "Wenn ever",
+       "end:drinsteht"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 160,
+     "y": 1060,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Am Heimweg"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8,
+     "in": "always",
+     "out": "fragt nach dem ganzen"
+    },
+    {
+     "id": "b_n0",
+     "type": "bubble",
+     "from": "niko0",
+     "text": "Und, *packst* du's?",
+     "x": 540,
+     "y": 930,
+     "maxW": 280,
+     "size": 36,
+     "in": "always",
+     "out": "Laura ist dreizehn"
+    },
+    {
+     "id": "b_l0",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Keine *Ahnung*.",
+     "x": 400,
+     "y": 1000,
+     "maxW": 260,
+     "size": 36,
+     "in": "Keine Ahnung-0.2",
+     "out": "Dabei weiß Laura"
+    },
+    {
+     "id": "b_n1",
+     "type": "bubble",
+     "from": "niko0",
+     "text": "*Oje*.",
+     "x": 760,
+     "y": 900,
+     "maxW": 200,
+     "size": 40,
+     "in": "Niko sagt",
+     "out": "fragt nach dem ganzen"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Laura, dreizehn: *Keine Ahnung*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Laura ist dreizehn",
+     "out": "Dabei weiß Laura"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "weiß *genau*, was sie packt",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei weiß Laura",
+     "out": "fragt nach dem ganzen"
+    }
+   ]
+  },
+  {
+   "at": "fragt nach dem ganzen",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_top",
+     "type": "node",
+     "x": 540,
+     "y": 600,
+     "w": 420,
+     "h": 100,
+     "label": "*Packst* du's?",
+     "color": "idea",
+     "size": 40,
+     "in": "fragt nach dem ganzen",
+     "out": "Mal ehrlich"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "der *ganze* Test",
+     "x": 540,
+     "y": 700,
+     "color": "plum",
+     "in": "ganzen Test",
+     "out": "Ja klingt"
+    },
+    {
+     "id": "n_ja",
+     "type": "node",
+     "x": 320,
+     "y": 820,
+     "w": 340,
+     "h": 96,
+     "label": "Ja = *Angeben*?",
+     "color": "paper",
+     "size": 34,
+     "in": "Ja klingt",
+     "out": "Mal ehrlich",
+     "states": [
+      {
+       "at": "Ehrlich antworten",
+       "state": "cross+dim"
+      }
+     ]
+    },
+    {
+     "id": "n_nein",
+     "type": "node",
+     "x": 760,
+     "y": 820,
+     "w": 340,
+     "h": 96,
+     "label": "Nein = *Oje*",
+     "color": "paper",
+     "size": 34,
+     "in": "Nein klingt",
+     "out": "Mal ehrlich",
+     "states": [
+      {
+       "at": "Ehrlich antworten",
+       "state": "cross+dim"
+      }
+     ]
+    },
+    {
+     "id": "l_ja",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_ja",
+     "style": "red",
+     "in": "Ja klingt",
+     "out": "Mal ehrlich"
+    },
+    {
+     "id": "l_nein",
+     "type": "link",
+     "from": "n_top",
+     "to": "n_nein",
+     "style": "red",
+     "in": "Nein klingt",
+     "out": "Mal ehrlich"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "*Schublade* für *Schublade*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Schublade für Schublade",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Mal *ehrlich*: Was sagt dein Kind?",
+     "x": 540,
+     "y": 640,
+     "color": "rose",
+     "in": "Mal ehrlich",
+     "out": "Am Heimweg"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 830,
+     "size": 110,
+     "in": "Mal ehrlich+0.4",
+     "out": "Am Heimweg"
+    }
+   ]
+  },
+  {
+   "at": "Am Heimweg",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum_p",
+     "type": "prop",
+     "kind": "tree",
+     "x": 975,
+     "w": 200,
+     "h": 470,
+     "in": "Am Heimweg",
+     "out": "Am nächsten Morgen",
+     "enter": "fade"
+    },
+    {
+     "id": "mira0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "brown",
+     "shirt": "#A58BC9",
+     "pants": "#4A4F6E",
+     "x": 760,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "Am Heimweg",
+     "out": "Am nächsten Morgen",
+     "moods": [
+      {
+       "at": "wie eine Decke",
+       "mood": "open"
+      }
+     ],
+     "talk": [
+      [
+       "Was packst du",
+       "end:Was packst du"
+      ]
+     ]
+    },
+    {
+     "id": "b_m1",
+     "type": "bubble",
+     "from": "mira0",
+     "text": "Was *packst* du?",
+     "x": 740,
+     "y": 1000,
+     "maxW": 260,
+     "size": 36,
+     "in": "Was packst du-0.2",
+     "out": "Laura sortiert"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Laura sortiert",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*packen*",
+        "color": "idea",
+        "size": 44,
+        "in": "Laura sortiert"
+       }
+      ],
+      [
+       {
+        "id": "vo",
+        "label": "Vokabeln",
+        "color": "baby",
+        "size": 32,
+        "in": "Die Vokabeln"
+       },
+       {
+        "id": "le",
+        "label": "Lesetext",
+        "color": "fresh",
+        "size": 32,
+        "in": "Den Lesetext"
+       },
+       {
+        "id": "gr",
+        "label": "Grammatik",
+        "color": "kids",
+        "size": 32,
+        "in": "Die Grammatik",
+        "states": [
+         {
+          "at": "Die Grammatik",
+          "state": "normal"
+         },
+         {
+          "at": "Halb",
+          "state": "red"
+         },
+         {
+          "at": "Wann nimmt man",
+          "state": "glow"
+         },
+         {
+          "at": "ein Gespräch",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "vo",
+       "style": "gold",
+       "in": "Die Vokabeln"
+      },
+      {
+       "from": "top",
+       "to": "le",
+       "style": "gold",
+       "in": "Den Lesetext"
+      },
+      {
+       "from": "top",
+       "to": "gr",
+       "style": "gold",
+       "in": "Die Grammatik"
+      }
+     ]
+    },
+    {
+     "id": "x_vo",
+     "type": "node",
+     "x": 240,
+     "y": 790,
+     "w": 240,
+     "h": 90,
+     "label": "~pack ich~",
+     "color": "paper",
+     "size": 32,
+     "in": "Pack ich",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Pack ich",
+       "state": "check"
+      },
+      {
+       "at": "Vokabeln und Lesen sicher",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "x_le",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 240,
+     "h": 90,
+     "label": "~pack ich~",
+     "color": "paper",
+     "size": 32,
+     "in": "Pack ich#2",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Pack ich#2",
+       "state": "check"
+      },
+      {
+       "at": "Vokabeln und Lesen sicher",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "x_gr",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 240,
+     "h": 90,
+     "label": "*halb*",
+     "color": "paper",
+     "size": 32,
+     "in": "Halb",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Halb",
+       "state": "shake"
+      },
+      {
+       "at": "Wann nimmt man",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "l_vo",
+     "type": "link",
+     "from": "vo",
+     "to": "x_vo",
+     "style": "gold",
+     "in": "Pack ich",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_le",
+     "type": "link",
+     "from": "le",
+     "to": "x_le",
+     "style": "gold",
+     "in": "Pack ich#2",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_gr",
+     "type": "link",
+     "from": "gr",
+     "to": "x_gr",
+     "style": "gold",
+     "in": "Halb",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Was hat *Niko* gehört?",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Keine einzige"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "*keine* einzige",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Keine einzige",
+     "out": "Am nächsten Morgen"
+    },
+    {
+     "id": "decke",
+     "type": "node",
+     "x": 540,
+     "y": 722,
+     "w": 940,
+     "h": 250,
+     "label": "„Keine *Ahnung*“",
+     "color": "#CFCBDC",
+     "size": 58,
+     "z": 2.8,
+     "enter": "pop",
+     "in": "wie eine Decke-0.2",
+     "out": "Vokabeln und Lesen sicher"
+    }
+   ]
+  },
+  {
+   "at": "Am nächsten Morgen",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "tuer2",
+     "type": "prop",
+     "kind": "door",
+     "x": 950,
+     "w": 170,
+     "h": 390,
+     "color": "#E58E8E",
+     "text": "3a",
+     "size": 38,
+     "enter": "fade",
+     "in": "Am nächsten Morgen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "niko1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#EE9A4D",
+     "pants": "#5E6A8A",
+     "x": 770,
+     "look": "left",
+     "mood": "open",
+     "enter": "fade",
+     "in": "Am nächsten Morgen",
+     "out": "end",
+     "keep": true,
+     "moods": [
+      {
+       "at": "Niko bleibt stehen",
+       "mood": "wow"
+      },
+      {
+       "at": "Grammatik Ich auch",
+       "mood": "worried"
+      },
+      {
+       "at": "Zwei Minuten",
+       "mood": "smile"
+      },
+      {
+       "at": "ein Gespräch",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Und packst",
+       "Vokabeln und Lesen sicher-0.3"
+      ],
+      [
+       "Grammatik Ich auch",
+       "end:mit have"
+      ]
+     ]
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "am nächsten *Morgen*",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Am nächsten Morgen",
+     "out": "nur eine Sache"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "nur *eine* Sache ändern",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "nur eine Sache",
+     "out": "Und packst"
+    },
+    {
+     "id": "b_n2",
+     "type": "bubble",
+     "from": "niko1",
+     "text": "Und, *packst* du's?",
+     "x": 740,
+     "y": 1000,
+     "maxW": 280,
+     "size": 34,
+     "in": "Und packst-0.2",
+     "out": "Vokabeln und Lesen sicher"
+    }
+   ]
+  },
+  {
+   "at": "Vokabeln und Lesen sicher",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b_l1",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Vokabeln und Lesen *sicher*. Grammatik *halb*.",
+     "x": 400,
+     "y": 1010,
+     "maxW": 330,
+     "size": 30,
+     "in": "Vokabeln und Lesen sicher-0.2",
+     "out": "Niko bleibt stehen+0.6"
+    },
+    {
+     "id": "b_n3",
+     "type": "bubble",
+     "from": "niko1",
+     "text": "Grammatik? Ich *auch*. Wann nimmt man das mit *have*?",
+     "x": 720,
+     "y": 990,
+     "maxW": 330,
+     "size": 28,
+     "in": "Grammatik Ich auch-0.2",
+     "out": "Wenn ever"
+    },
+    {
+     "id": "b_l2",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Wenn *ever* oder *already* drinsteht.",
+     "x": 400,
+     "y": 1010,
+     "maxW": 300,
+     "size": 30,
+     "in": "Wenn ever-0.2",
+     "out": "Zwei Minuten"
+    },
+    {
+     "id": "x_gr2",
+     "type": "node",
+     "x": 840,
+     "y": 905,
+     "w": 260,
+     "h": 76,
+     "label": "~ever · already~",
+     "color": "fresh",
+     "size": 28,
+     "enter": "pop",
+     "in": "Wenn ever",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Wenn ever",
+       "state": "normal"
+      },
+      {
+       "at": "ein Gespräch",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_gr2",
+     "type": "link",
+     "from": "x_gr",
+     "to": "x_gr2",
+     "style": "line",
+     "in": "Wenn ever",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "statt *Oje*: zusammen *üben*",
+     "x": 410,
+     "y": 920,
+     "color": "rose",
+     "in": "Zwei Minuten",
+     "out": "Wer seine Schubladen"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "Schubladen zeigen: *Gespräch*",
+     "x": 410,
+     "y": 920,
+     "color": "rose",
+     "in": "Wer seine Schubladen",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Oje",
+   "x": 760,
+   "y": 900
+  },
+  {
+   "at": "Schublade für Schublade",
+   "x": 540,
+   "y": 960
+  },
+  {
+   "at": "Was packst du",
+   "x": 740,
+   "y": 1000
+  },
+  {
+   "at": "Halb",
+   "x": 840,
+   "y": 790
+  },
+  {
+   "at": "wie eine Decke",
+   "x": 540,
+   "y": 722
+  },
+  {
+   "at": "nur eine Sache",
+   "x": 540,
+   "y": 920
+  },
+  {
+   "at": "Vokabeln und Lesen sicher",
+   "x": 540,
+   "y": 790
+  },
+  {
+   "at": "Wer seine Schubladen",
+   "x": 410,
+   "y": 920
+  }
+ ]
+}

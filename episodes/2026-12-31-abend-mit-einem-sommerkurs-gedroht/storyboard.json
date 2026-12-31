@@ -1,0 +1,828 @@
+{
+ "slug": "mit-einem-sommerkurs-gedroht",
+ "title": "Meine Eltern haben schon mit einem Sommerkurs gedroht.",
+ "cta": "eltern",
+ "hero": "laura0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Haben schon mit einem Sommerkurs gedroht.“",
+   "card": [
+    "Laura telefoniert.",
+    "*Papa hört mit.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Meine Eltern“, sagt Laura am Telefon zu Mira. Laura ist dreizehn, morgen ist Englischtest. Was sie nicht weiß: Papa steht mit dem Wäschekorb in der Küchentür.",
+  "block1": "Gedroht? So hat Papa das nicht gemeint. Und Laura hat eigentlich gar keine Angst vor dem Kurs. Sondern davor, was der Kurs über sie sagt.",
+  "rehook1": "Es gibt zwei Arten, das Wort Sommerkurs zu hören.",
+  "block2": "Laura legt auf. Papa stellt den Korb ab und kommt zu ihr. „Was steckt für dich in Sommerkurs?“ Sie sortieren in Schubladen. Wann? Im August. Das Zeltlager im Juli bleibt. Wofür? Nur Grammatik. Und warum? Welche dieser Schubladen macht Laura wirklich Angst? Laura zeigt auf das Warum. „Weil ihr eh schon mit dem Fünfer rechnet.“",
+  "rehook2": "Und Papas Antwort überrascht sie.",
+  "block3": "„Ich hab gesagt: Falls es knapp wird, gibt's einen Plan. Damit du keine Angst haben musst.“ Ein Plan B, gemeint zum Beruhigen. Angekommen ist er wie ein Urteil. Papa sagt es neu: „Ich rechne nicht mit dem Fünfer. Ich rechne mit dir.“ Laura atmet aus. „Fragst du mich die Grammatik ab?“",
+  "closing": "Welcher deiner Sätze landet bei deinem Kind in einer anderen Schublade?",
+  "cta": "Wenn du einen Plan B sagst, frag gleich danach: „Wie klingt das für dich?“ Folg mir für mehr solche Fragen."
+ },
+ "question": [
+  "Welcher deiner Sätze landet bei deinem",
+  "Kind in einer anderen Schublade?"
+ ],
+ "endcard": {
+  "title": "Probier’s beim nächsten Plan B",
+  "pill": "für Eltern",
+  "lines": [
+   "Gleich danach fragen:",
+   "„Wie klingt das für dich?“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 690,
+     "w": 140,
+     "h": 170,
+     "night": true,
+     "in": "always",
+     "out": "Es gibt zwei Arten"
+    },
+    {
+     "id": "tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 900,
+     "w": 190,
+     "h": 420,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "tisch",
+     "type": "prop",
+     "kind": "table",
+     "x": 450,
+     "w": 560,
+     "h": 130,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "laura0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E3B04B",
+     "pants": "#4A5F86",
+     "x": 320,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Was sie nicht weiß",
+       "mood": "neutral"
+      },
+      {
+       "at": "Laura legt auf",
+       "mood": "worried"
+      },
+      {
+       "at": "Im August",
+       "mood": "smile"
+      },
+      {
+       "at": "Und warum",
+       "mood": "sad"
+      },
+      {
+       "at": "Ich rechne mit dir",
+       "mood": "wow"
+      },
+      {
+       "at": "Laura atmet aus",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Laura zeigt auf",
+       "kind": "point",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Meine Eltern",
+       "end:Meine Eltern"
+      ],
+      [
+       "Weil ihr eh",
+       "end:Fünfer rechnet"
+      ],
+      [
+       "Fragst du mich",
+       "end:Grammatik ab"
+      ]
+     ]
+    },
+    {
+     "id": "handy",
+     "type": "prop",
+     "kind": "phone",
+     "x": 385,
+     "y": 1190,
+     "w": 44,
+     "h": 80,
+     "z": 3.8,
+     "in": "always",
+     "out": "Laura legt auf"
+    },
+    {
+     "id": "papa0",
+     "type": "figure",
+     "role": "papa",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "light",
+     "glasses": true,
+     "shirt": "#9E4A5A",
+     "pants": "#4A4F5E",
+     "x": 880,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Was sie nicht weiß",
+       "mood": "worried"
+      },
+      {
+       "at": "So hat Papa",
+       "mood": "sad"
+      },
+      {
+       "at": "Was steckt für dich",
+       "mood": "smile"
+      },
+      {
+       "at": "Weil ihr eh",
+       "mood": "sad"
+      },
+      {
+       "at": "Ich hab gesagt",
+       "mood": "open"
+      },
+      {
+       "at": "Ich rechne nicht",
+       "mood": "smile"
+      },
+      {
+       "at": "Fragst du mich",
+       "mood": "happy"
+      }
+     ],
+     "moves": [
+      {
+       "at": "kommt zu ihr",
+       "x": 700,
+       "dur": 1.0
+      }
+     ],
+     "talk": [
+      [
+       "Was steckt für dich",
+       "end:in Sommerkurs"
+      ],
+      [
+       "Ich hab gesagt",
+       "end:haben musst"
+      ],
+      [
+       "Ich rechne nicht",
+       "end:mit dir"
+      ]
+     ]
+    },
+    {
+     "id": "korb",
+     "type": "prop",
+     "kind": "box",
+     "x": 880,
+     "y": 1330,
+     "w": 150,
+     "h": 80,
+     "color": "#E8D9B8",
+     "z": 3.6,
+     "in": "always",
+     "out": "end",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Papa stellt",
+       "x": 960,
+       "y": 1478,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "waesche",
+     "type": "icon",
+     "kind": "pyjama",
+     "x": 880,
+     "y": 1252,
+     "size": 110,
+     "color": "#9FB7D9",
+     "dots": false,
+     "z": 3.55,
+     "in": "always",
+     "out": "end",
+     "keep": true,
+     "moves": [
+      {
+       "at": "Papa stellt",
+       "x": 960,
+       "y": 1400,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 170,
+     "y": 1020,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Gedroht"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 320,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8,
+     "in": "always",
+     "out": "Gedroht"
+    },
+    {
+     "id": "b_l0",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Meine Eltern haben schon mit einem *Sommerkurs* gedroht.",
+     "x": 480,
+     "y": 960,
+     "maxW": 360,
+     "size": 30,
+     "in": "always",
+     "out": "Was sie nicht weiß"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Laura, dreizehn: morgen *Englischtest*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Laura ist dreizehn",
+     "out": "Was sie nicht weiß"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "*Papa* hört mit",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Was sie nicht weiß",
+     "out": "Gedroht"
+    }
+   ]
+  },
+  {
+   "at": "Gedroht",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "*gedroht*?",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Gedroht",
+     "out": "Es gibt zwei Arten"
+    },
+    {
+     "id": "n1",
+     "type": "node",
+     "x": 540,
+     "y": 650,
+     "w": 460,
+     "h": 100,
+     "label": "Angst vor dem *Kurs*?",
+     "color": "paper",
+     "size": 38,
+     "in": "Und Laura hat",
+     "out": "Es gibt zwei Arten",
+     "states": [
+      {
+       "at": "gar keine Angst",
+       "state": "cross+dim"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "node",
+     "x": 540,
+     "y": 850,
+     "w": 540,
+     "h": 100,
+     "label": "was er über mich *sagt*",
+     "color": "kids",
+     "size": 38,
+     "in": "Sondern davor",
+     "out": "Es gibt zwei Arten",
+     "states": [
+      {
+       "at": "Sondern davor",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "l_n",
+     "type": "link",
+     "from": {
+      "x": 540,
+      "y": 706
+     },
+     "to": {
+      "x": 540,
+      "y": 796
+     },
+     "style": "red",
+     "in": "Sondern davor",
+     "out": "Es gibt zwei Arten"
+    }
+   ]
+  },
+  {
+   "at": "Es gibt zwei Arten",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "*zwei* Arten zu hören",
+     "x": 540,
+     "y": 640,
+     "color": "rose",
+     "in": "Es gibt zwei Arten",
+     "out": "Laura legt auf"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 830,
+     "size": 110,
+     "in": "Sommerkurs zu hören",
+     "out": "Laura legt auf"
+    }
+   ]
+  },
+  {
+   "at": "Laura legt auf",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Was steckt für dich in *Sommerkurs*?",
+     "x": 760,
+     "y": 930,
+     "maxW": 300,
+     "size": 30,
+     "in": "Was steckt für dich-0.2",
+     "out": "Sie sortieren"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Sie sortieren",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*Sommerkurs*",
+        "color": "idea",
+        "size": 44,
+        "in": "Sie sortieren"
+       }
+      ],
+      [
+       {
+        "id": "wann",
+        "label": "Wann?",
+        "color": "baby",
+        "size": 34,
+        "in": "Wann"
+       },
+       {
+        "id": "wofuer",
+        "label": "Wofür?",
+        "color": "fresh",
+        "size": 34,
+        "in": "Wofür"
+       },
+       {
+        "id": "warum",
+        "label": "Warum?",
+        "color": "kids",
+        "size": 34,
+        "in": "Und warum",
+        "states": [
+         {
+          "at": "Und warum",
+          "state": "normal"
+         },
+         {
+          "at": "Laura zeigt auf",
+          "state": "red"
+         },
+         {
+          "at": "Ich rechne nicht",
+          "state": "glow"
+         },
+         {
+          "at": "Laura atmet aus",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "wann",
+       "style": "gold",
+       "in": "Wann"
+      },
+      {
+       "from": "top",
+       "to": "wofuer",
+       "style": "gold",
+       "in": "Wofür"
+      },
+      {
+       "from": "top",
+       "to": "warum",
+       "style": "gold",
+       "in": "Und warum"
+      }
+     ]
+    },
+    {
+     "id": "x_wann",
+     "type": "node",
+     "x": 240,
+     "y": 790,
+     "w": 250,
+     "h": 96,
+     "label": "~August~",
+     "sub": "Juli: Zeltlager",
+     "color": "paper",
+     "size": 30,
+     "in": "Im August",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Zeltlager im Juli",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_wofuer",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 250,
+     "h": 96,
+     "label": "~nur Grammatik~",
+     "color": "paper",
+     "size": 30,
+     "in": "Nur Grammatik",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Nur Grammatik",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_warum",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 250,
+     "h": 96,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 34,
+     "in": "Und warum",
+     "out": "Weil ihr eh",
+     "states": [
+      {
+       "at": "Und warum",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "x_warum2",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 250,
+     "h": 96,
+     "label": "ihr rechnet mit dem *Fünfer*",
+     "color": "paper",
+     "size": 26,
+     "enter": "pop",
+     "in": "Weil ihr eh",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Weil ihr eh",
+       "state": "red"
+      },
+      {
+       "at": "Ich rechne nicht",
+       "state": "cross+dim"
+      }
+     ]
+    },
+    {
+     "id": "l_wann",
+     "type": "link",
+     "from": "wann",
+     "to": "x_wann",
+     "style": "gold",
+     "in": "Im August",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_wofuer",
+     "type": "link",
+     "from": "wofuer",
+     "to": "x_wofuer",
+     "style": "gold",
+     "in": "Nur Grammatik",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_warum",
+     "type": "link",
+     "from": "warum",
+     "to": "x_warum",
+     "style": "gold",
+     "in": "Und warum",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Welche macht *Angst*?",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Laura zeigt auf"
+    },
+    {
+     "id": "b_l1",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Weil ihr eh schon mit dem *Fünfer* rechnet.",
+     "x": 420,
+     "y": 990,
+     "maxW": 330,
+     "size": 30,
+     "in": "Weil ihr eh-0.2",
+     "out": "Und Papas Antwort"
+    }
+   ]
+  },
+  {
+   "at": "Und Papas Antwort",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Papas *Antwort*",
+     "x": 430,
+     "y": 920,
+     "color": "plum",
+     "in": "Und Papas Antwort",
+     "out": "Ich hab gesagt"
+    }
+   ]
+  },
+  {
+   "at": "Ich hab gesagt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b_p2",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Falls es knapp wird, gibt's einen *Plan*. Damit du keine Angst haben musst.",
+     "x": 560,
+     "y": 1000,
+     "maxW": 380,
+     "size": 28,
+     "in": "Ich hab gesagt-0.2",
+     "out": "Ein Plan B"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "gemeint: *beruhigen*",
+     "x": 430,
+     "y": 920,
+     "color": "plum",
+     "in": "Ein Plan B",
+     "out": "Angekommen ist er"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "angekommen: wie ein *Urteil*",
+     "x": 430,
+     "y": 920,
+     "color": "rose",
+     "in": "Angekommen ist er",
+     "out": "Papa sagt es neu"
+    },
+    {
+     "id": "b_p3",
+     "type": "bubble",
+     "from": "papa0",
+     "text": "Ich rechne nicht mit dem Fünfer. Ich rechne *mit dir*.",
+     "x": 560,
+     "y": 1000,
+     "maxW": 360,
+     "size": 30,
+     "in": "Ich rechne nicht-0.2",
+     "out": "Laura atmet aus"
+    },
+    {
+     "id": "x_warum3",
+     "type": "node",
+     "x": 840,
+     "y": 905,
+     "w": 260,
+     "h": 76,
+     "label": "Papa: *mit dir*",
+     "color": "fresh",
+     "size": 30,
+     "enter": "pop",
+     "in": "Ich rechne mit dir",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Ich rechne mit dir",
+       "state": "normal"
+      },
+      {
+       "at": "Laura atmet aus",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_warum3",
+     "type": "link",
+     "from": "x_warum2",
+     "to": "x_warum3",
+     "style": "line",
+     "in": "Ich rechne mit dir",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "b_l2",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Fragst du mich die *Grammatik* ab?",
+     "x": 420,
+     "y": 1000,
+     "maxW": 300,
+     "size": 30,
+     "in": "Fragst du mich-0.2",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Papa steht",
+   "x": 880,
+   "y": 1100
+  },
+  {
+   "at": "Sondern davor",
+   "x": 540,
+   "y": 850
+  },
+  {
+   "at": "zwei Arten",
+   "x": 540,
+   "y": 640
+  },
+  {
+   "at": "Im August",
+   "x": 240,
+   "y": 790
+  },
+  {
+   "at": "Laura zeigt auf",
+   "x": 840,
+   "y": 653
+  },
+  {
+   "at": "Angekommen ist er",
+   "x": 430,
+   "y": 920
+  },
+  {
+   "at": "Ich rechne mit dir",
+   "x": 840,
+   "y": 905
+  },
+  {
+   "at": "Fragst du mich",
+   "x": 420,
+   "y": 1000
+  }
+ ]
+}

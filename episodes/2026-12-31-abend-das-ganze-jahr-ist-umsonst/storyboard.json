@@ -1,0 +1,940 @@
+{
+ "slug": "das-ganze-jahr-ist-umsonst",
+ "title": "Ein Fehler – und das ganze Jahr ist umsonst.",
+ "cta": "kurs-bio",
+ "hero": "laura0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Das ganze Jahr ist umsonst.“",
+   "card": [
+    "Ein Test",
+    "*gegen ein ganzes Jahr*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Ein Fehler reicht“, flüstert Laura ins Kissen. Sie ist dreizehn, morgen ist Englischtest. Dann summt sie ein englisches Lied aus dem Chor. Den ganzen Text, ohne einen Fehler.",
+  "block1": "„Umsonst“ ist ein Etikett. Laura klebt es auf ihr ganzes Jahr. Darunter liegen aber Schubladen. Ein Test kann höchstens eine davon wackeln lassen.",
+  "rehook1": "Merk dir das Lied. Es wird noch wichtig.",
+  "block2": "Da steht Leo in der Tür. „Was heißt das, was du singst?“ Laura übersetzt ihm den Refrain. „Woher kannst du das?“ „Aus Englisch.“ Dann sortiert sie ihr Jahr in Schubladen: Vokabeln. Geschichten lesen. Lieder verstehen. Und Grammatik. Welche dieser Schubladen kann ein Fehler morgen leer machen? Laura zeigt auf die Grammatik. „Nur die wackelt.“",
+  "rehook2": "Erinnerst du dich an das Lied? Da ist es wieder.",
+  "block3": "Im Refrain singt Laura: I have never seen the sea. „Was heißt have never?“, fragt Leo. „Hab noch nie.“ Laura stockt. Genau das ist ihre wackelige Grammatik. Sie schreibt die Zeile auf einen Zettel. Ein Fehler kostet einen Punkt. Kein ganzes Jahr.",
+  "closing": "Was hat dein Kind heuer gelernt, das ihm kein Test wegnehmen kann?",
+  "cta": "Wie du mit deinem Kind so ein Etikett zerlegst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio."
+ },
+ "question": [
+  "Was hat dein Kind heuer gelernt,",
+  "das ihm kein Test wegnehmen kann?"
+ ],
+ "endcard": {
+  "title": "Minikurs für Eltern",
+  "pill": "Link in der Bio",
+  "lines": [
+   "Von Schulängsten zurück",
+   "zur Entdeckerfreude"
+  ],
+  "button": "Zum Kurs"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 130,
+     "y": 560,
+     "w": 140,
+     "h": 140,
+     "night": true,
+     "in": "always",
+     "out": "Umsonst ist ein Etikett"
+    },
+    {
+     "id": "bett",
+     "type": "prop",
+     "kind": "bed",
+     "x": 320,
+     "w": 380,
+     "h": 150,
+     "color": "#9FB7D9",
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "laura0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "ponytail",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E3B04B",
+     "pants": "#4A5F86",
+     "x": 300,
+     "look": "right",
+     "mood": "worried",
+     "pose": "sit",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Sie ist dreizehn",
+       "mood": "sad"
+      },
+      {
+       "at": "Dann summt sie",
+       "mood": "smile"
+      },
+      {
+       "at": "Umsonst ist ein Etikett",
+       "mood": "neutral"
+      },
+      {
+       "at": "Da steht Leo",
+       "mood": "open"
+      },
+      {
+       "at": "Laura übersetzt",
+       "mood": "happy"
+      },
+      {
+       "at": "Und Grammatik",
+       "mood": "worried"
+      },
+      {
+       "at": "Nur die wackelt",
+       "mood": "neutral"
+      },
+      {
+       "at": "Laura stockt",
+       "mood": "wow"
+      },
+      {
+       "at": "Ein Fehler kostet",
+       "mood": "smile"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Laura zeigt auf",
+       "kind": "point",
+       "dur": 1.4
+      },
+      {
+       "at": "Sie schreibt die Zeile",
+       "kind": "raise",
+       "dur": 1.2
+      }
+     ],
+     "talk": [
+      [
+       "Ein Fehler reicht",
+       "end:Ein Fehler reicht"
+      ],
+      [
+       "Aus Englisch",
+       "end:Aus Englisch"
+      ],
+      [
+       "Nur die wackelt",
+       "end:Nur die wackelt"
+      ],
+      [
+       "Hab noch nie",
+       "end:Hab noch nie"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 150,
+     "y": 1010,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Dann summt sie"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 300,
+     "y": 1320,
+     "size": 44,
+     "beat": true,
+     "bpm": 132,
+     "z": 3.8,
+     "in": "always",
+     "out": "Dann summt sie"
+    },
+    {
+     "id": "b_t0",
+     "type": "thought",
+     "from": "laura0",
+     "text": "Ein Fehler – und das ganze Jahr ist *umsonst*.",
+     "x": 470,
+     "y": 960,
+     "maxW": 320,
+     "size": 30,
+     "in": "always",
+     "out": "Dann summt sie"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Laura, dreizehn: morgen *Englischtest*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Sie ist dreizehn",
+     "out": "Dann summt sie"
+    },
+    {
+     "id": "i_n1",
+     "type": "icon",
+     "kind": "note",
+     "x": 470,
+     "y": 1080,
+     "size": 56,
+     "in": "Dann summt sie",
+     "out": "Umsonst ist ein Etikett"
+    },
+    {
+     "id": "i_n2",
+     "type": "icon",
+     "kind": "note",
+     "x": 560,
+     "y": 1000,
+     "size": 44,
+     "in": "Dann summt sie+0.5",
+     "out": "Umsonst ist ein Etikett"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "*ohne* einen Fehler",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "ohne einen Fehler",
+     "out": "Umsonst ist ein Etikett"
+    }
+   ]
+  },
+  {
+   "at": "Umsonst ist ein Etikett",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 205,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Umsonst ist ein Etikett",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "mein *Jahr*",
+        "color": "idea",
+        "size": 44,
+        "in": "Umsonst ist ein Etikett",
+        "states": [
+         {
+          "at": "Kein ganzes Jahr",
+          "state": "gold"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "id": "vo",
+        "label": "Vokabeln",
+        "color": "baby",
+        "size": 28,
+        "emptyLabel": "?",
+        "in": "Darunter liegen",
+        "states": [
+         {
+          "at": "Darunter liegen",
+          "state": "empty"
+         },
+         {
+          "at": "Vokabeln",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "ge",
+        "label": "Geschichten",
+        "color": "fresh",
+        "size": 28,
+        "emptyLabel": "?",
+        "in": "Darunter liegen+0.2",
+        "states": [
+         {
+          "at": "Darunter liegen+0.2",
+          "state": "empty"
+         },
+         {
+          "at": "Geschichten lesen",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "li",
+        "label": "Lieder",
+        "color": "people",
+        "size": 28,
+        "emptyLabel": "?",
+        "in": "Darunter liegen+0.4",
+        "states": [
+         {
+          "at": "Darunter liegen+0.4",
+          "state": "empty"
+         },
+         {
+          "at": "Lieder verstehen",
+          "state": "normal"
+         }
+        ]
+       },
+       {
+        "id": "gr",
+        "label": "Grammatik",
+        "color": "kids",
+        "size": 28,
+        "emptyLabel": "?",
+        "in": "Darunter liegen+0.6",
+        "states": [
+         {
+          "at": "Darunter liegen+0.6",
+          "state": "empty"
+         },
+         {
+          "at": "Und Grammatik",
+          "state": "normal"
+         },
+         {
+          "at": "Laura zeigt auf",
+          "state": "red"
+         },
+         {
+          "at": "Genau das ist",
+          "state": "glow"
+         },
+         {
+          "at": "Kein ganzes Jahr",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "vo",
+       "style": "gold",
+       "in": "Darunter liegen"
+      },
+      {
+       "from": "top",
+       "to": "ge",
+       "style": "gold",
+       "in": "Darunter liegen+0.2"
+      },
+      {
+       "from": "top",
+       "to": "li",
+       "style": "gold",
+       "in": "Darunter liegen+0.4"
+      },
+      {
+       "from": "top",
+       "to": "gr",
+       "style": "gold",
+       "in": "Darunter liegen+0.6"
+      }
+     ]
+    },
+    {
+     "id": "stempel",
+     "type": "stamp",
+     "text": "umsonst?",
+     "x": 690,
+     "y": 545,
+     "rot": -0.12,
+     "size": 50,
+     "in": "Laura klebt es",
+     "out": "Ein Fehler kostet"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "darunter: *Schubladen*",
+     "x": 540,
+     "y": 800,
+     "color": "rose",
+     "in": "Darunter liegen",
+     "out": "höchstens eine"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "ein Test: höchstens *eine* wackelt",
+     "x": 540,
+     "y": 800,
+     "color": "rose",
+     "in": "höchstens eine",
+     "out": "Merk dir das Lied"
+    }
+   ]
+  },
+  {
+   "at": "Merk dir das Lied",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "i_n3",
+     "type": "icon",
+     "kind": "note",
+     "x": 540,
+     "y": 830,
+     "size": 96,
+     "in": "Merk dir das Lied",
+     "out": "Da steht Leo"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Merk dir das *Lied*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Merk dir das Lied",
+     "out": "Da steht Leo"
+    }
+   ]
+  },
+  {
+   "at": "Da steht Leo",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "tuer",
+     "type": "prop",
+     "kind": "door",
+     "x": 900,
+     "w": 180,
+     "h": 400,
+     "enter": "fade",
+     "in": "Da steht Leo",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "leo0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#6CBF5A",
+     "pants": "#5E6A8A",
+     "scale": 0.86,
+     "x": 820,
+     "look": "left",
+     "mood": "open",
+     "enter": "fade",
+     "in": "Da steht Leo",
+     "out": "end",
+     "keep": true,
+     "moods": [
+      {
+       "at": "Laura übersetzt",
+       "mood": "wow"
+      },
+      {
+       "at": "Woher kannst du",
+       "mood": "open"
+      },
+      {
+       "at": "Was heißt have never",
+       "mood": "open"
+      },
+      {
+       "at": "Ein Fehler kostet",
+       "mood": "happy"
+      }
+     ],
+     "talk": [
+      [
+       "Was heißt das",
+       "end:was du singst"
+      ],
+      [
+       "Woher kannst du",
+       "end:du das"
+      ],
+      [
+       "Was heißt have never",
+       "end:have never"
+      ]
+     ]
+    },
+    {
+     "id": "t_leo",
+     "type": "tag",
+     "text": "Leo, sieben: *Bruder*",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Da steht Leo",
+     "out": "Dann sortiert sie"
+    },
+    {
+     "id": "b_le1",
+     "type": "bubble",
+     "from": "leo0",
+     "text": "Was heißt das, was du *singst*?",
+     "x": 740,
+     "y": 1030,
+     "maxW": 280,
+     "size": 30,
+     "in": "Was heißt das-0.2",
+     "out": "Woher kannst du"
+    },
+    {
+     "id": "b_le2",
+     "type": "bubble",
+     "from": "leo0",
+     "text": "Woher kannst du *das*?",
+     "x": 740,
+     "y": 1030,
+     "maxW": 280,
+     "size": 32,
+     "in": "Woher kannst du-0.2",
+     "out": "Aus Englisch"
+    },
+    {
+     "id": "b_la1",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Aus *Englisch*.",
+     "x": 430,
+     "y": 1050,
+     "maxW": 260,
+     "size": 34,
+     "in": "Aus Englisch-0.2",
+     "out": "Dann sortiert sie"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Was hab ich *heuer* gelernt?",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Dann sortiert sie",
+     "out": "Welche dieser Schubladen"
+    },
+    {
+     "id": "x_vo",
+     "type": "node",
+     "x": 194,
+     "y": 790,
+     "w": 205,
+     "h": 90,
+     "label": "~sechs Units~",
+     "color": "paper",
+     "size": 26,
+     "in": "Vokabeln",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Vokabeln",
+       "state": "check"
+      },
+      {
+       "at": "Nur die wackelt",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "x_ge",
+     "type": "node",
+     "x": 425,
+     "y": 790,
+     "w": 205,
+     "h": 90,
+     "label": "~volle Punkte~",
+     "color": "paper",
+     "size": 26,
+     "in": "Geschichten lesen",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Geschichten lesen",
+       "state": "check"
+      },
+      {
+       "at": "Nur die wackelt",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "x_li",
+     "type": "node",
+     "x": 656,
+     "y": 790,
+     "w": 205,
+     "h": 90,
+     "label": "~ganzer Refrain~",
+     "color": "paper",
+     "size": 26,
+     "in": "Lieder verstehen",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Lieder verstehen",
+       "state": "check"
+      },
+      {
+       "at": "Nur die wackelt",
+       "state": "gold+check"
+      },
+      {
+       "at": "Im Refrain singt",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "x_gr",
+     "type": "node",
+     "x": 887,
+     "y": 790,
+     "w": 205,
+     "h": 90,
+     "label": "wackelt",
+     "color": "paper",
+     "size": 26,
+     "in": "Und Grammatik",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Und Grammatik",
+       "state": "shake"
+      },
+      {
+       "at": "Laura zeigt auf",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "l_vo",
+     "type": "link",
+     "from": "vo",
+     "to": "x_vo",
+     "style": "gold",
+     "in": "Vokabeln",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_ge",
+     "type": "link",
+     "from": "ge",
+     "to": "x_ge",
+     "style": "gold",
+     "in": "Geschichten lesen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_li",
+     "type": "link",
+     "from": "li",
+     "to": "x_li",
+     "style": "gold",
+     "in": "Lieder verstehen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_gr",
+     "type": "link",
+     "from": "gr",
+     "to": "x_gr",
+     "style": "gold",
+     "in": "Und Grammatik",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "Was macht *ein Fehler* leer?",
+     "x": 540,
+     "y": 920,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Nur die wackelt"
+    },
+    {
+     "id": "b_la2",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Nur die *wackelt*.",
+     "x": 430,
+     "y": 1050,
+     "maxW": 260,
+     "size": 34,
+     "in": "Nur die wackelt-0.2",
+     "out": "Erinnerst du dich"
+    }
+   ]
+  },
+  {
+   "at": "Erinnerst du dich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "i_n4",
+     "type": "icon",
+     "kind": "note",
+     "x": 540,
+     "y": 960,
+     "size": 70,
+     "in": "Erinnerst du dich",
+     "out": "Im Refrain singt"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "das *Lied* von vorhin",
+     "x": 540,
+     "y": 920,
+     "color": "plum",
+     "in": "Da ist es wieder",
+     "out": "Im Refrain singt"
+    }
+   ]
+  },
+  {
+   "at": "Im Refrain singt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b_la3",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "I have *never* seen the sea …",
+     "x": 460,
+     "y": 1040,
+     "maxW": 330,
+     "size": 30,
+     "in": "Im Refrain singt",
+     "out": "Was heißt have never"
+    },
+    {
+     "id": "i_n5",
+     "type": "icon",
+     "kind": "note",
+     "x": 200,
+     "y": 1000,
+     "size": 50,
+     "in": "Im Refrain singt",
+     "out": "Was heißt have never"
+    },
+    {
+     "id": "b_le3",
+     "type": "bubble",
+     "from": "leo0",
+     "text": "Was heißt *have never*?",
+     "x": 740,
+     "y": 1030,
+     "maxW": 280,
+     "size": 32,
+     "in": "Was heißt have never-0.2",
+     "out": "Hab noch nie"
+    },
+    {
+     "id": "b_la4",
+     "type": "bubble",
+     "from": "laura0",
+     "text": "Hab noch *nie*.",
+     "x": 430,
+     "y": 1050,
+     "maxW": 260,
+     "size": 34,
+     "in": "Hab noch nie-0.2",
+     "out": "Laura stockt+0.6"
+    },
+    {
+     "id": "x_gr2",
+     "type": "node",
+     "x": 887,
+     "y": 905,
+     "w": 205,
+     "h": 76,
+     "label": "~have never~",
+     "color": "fresh",
+     "size": 28,
+     "enter": "pop",
+     "in": "Genau das ist",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "Genau das ist",
+       "state": "normal"
+      },
+      {
+       "at": "Sie schreibt die Zeile",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_gr2",
+     "type": "link",
+     "from": "x_gr",
+     "to": "x_gr2",
+     "style": "line",
+     "in": "Genau das ist",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_lg",
+     "type": "link",
+     "from": "x_li",
+     "to": "x_gr2",
+     "style": "gold",
+     "bend": 0.25,
+     "in": "Genau das ist+0.3",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "aus dem *Lied* in die *Grammatik*",
+     "x": 430,
+     "y": 920,
+     "color": "plum",
+     "in": "Genau das ist",
+     "out": "Ein Fehler kostet"
+    },
+    {
+     "id": "zettel",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 520,
+     "y": 1290,
+     "w": 220,
+     "h": 86,
+     "text": [
+      "I have never",
+      "seen the sea"
+     ],
+     "size": 24,
+     "z": 3.8,
+     "enter": "pop",
+     "in": "Sie schreibt die Zeile",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "ein Fehler = *ein Punkt*",
+     "x": 430,
+     "y": 920,
+     "color": "rose",
+     "in": "Ein Fehler kostet",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "ohne einen Fehler",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Laura klebt es",
+   "x": 690,
+   "y": 545
+  },
+  {
+   "at": "höchstens eine",
+   "x": 540,
+   "y": 800
+  },
+  {
+   "at": "Laura übersetzt",
+   "x": 740,
+   "y": 1030
+  },
+  {
+   "at": "Lieder verstehen",
+   "x": 656,
+   "y": 653
+  },
+  {
+   "at": "Laura zeigt auf",
+   "x": 887,
+   "y": 790
+  },
+  {
+   "at": "Genau das ist",
+   "x": 887,
+   "y": 905
+  },
+  {
+   "at": "Kein ganzes Jahr",
+   "x": 430,
+   "y": 920
+  }
+ ]
+}

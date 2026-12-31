@@ -3,6 +3,77 @@
  "videos": [
   {
    "datum": "2026-12-31",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 191",
+   "reihe": "Angst vor dem entscheidenden Test (auf der Kippe zwischen zwei Noten)",
+   "angst": "Angst vor dem entscheidenden Test (auf der Kippe zwischen zwei Noten)",
+   "zeile": 191,
+   "kind": "Laura, dreizehn, 3. Klasse Mittelschule (3a)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/kcPgBVIamte7NLEcFWxr",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 31.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-31-abend-und-packst-dus",
+   "slug": "und-packst-dus",
+   "titel": "„Und, packst du's?“",
+   "winkel": "Reaktion Mitschüler",
+   "winkel_nr": 5,
+   "zitat": "„Und, packst du's?“",
+   "thema": "Am Tag vor dem Test fragt Niko an der Klassentür vor allen: „Und, packst du's?“ Laura sagt „Keine Ahnung“, Niko „Oje“ – dabei weiß sie genau, was sie packt. Am Heimweg fragt Mira „Was packst du?“: Vokabeln und Lesetext pack ich, Grammatik halb. „Keine Ahnung“ lag wie eine Decke über allen drei Schubladen. Am nächsten Morgen antwortet Laura in Schubladen; Niko: „Grammatik? Ich auch.“ Zwei Minuten üben sie zusammen.",
+   "cta": "nachricht",
+   "cta_text": "Wenn's bei euch gerade „Keine Ahnung“ heißt: Schreib mir „Packen“ als Nachricht.",
+   "hooks": {
+    "a": "„Und, packst du's?“"
+   },
+   "rehooks": "Nr. 25 angepasst, Nr. 29 angepasst",
+   "engagement": "E03, E01, E08, E04, E10",
+   "stimme": {
+    "flow_id": "kcPgBVIamte7NLEcFWxr",
+    "hook_a": {
+     "session_id": "5tE54FI8vUWVrl22u9DH",
+     "generation_id": "SCJWA0gpKv2nXGNP5OFR"
+    },
+    "main": {
+     "session_id": "RXA0Qnw1abUq7z5OExMa",
+     "generation_id": "8N7oNCeyJpxBKTvcWESW"
+    }
+   },
+   "dauer": {
+    "a": 88.0
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-03 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/ZZBY8TSL7f.mp4",
+    "antwort": [
+     {
+      "postId": "cmybxqxr308kppm06htrvgv9z",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmybxqxs908kqpm06jl4sp22d",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmybxqxt808krpm067d28cg1g",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmybxqxvo08kspm06jtdkvt9s",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-31",
    "slot": "morgen",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 191",
    "reihe": "Angst vor dem entscheidenden Test (auf der Kippe zwischen zwei Noten)",
