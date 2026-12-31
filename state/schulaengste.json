@@ -2519,10 +2519,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "„Wenn der Test nicht passt, wird's ein Nicht genügend.“",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-31-morgen-wenn-der-test-nicht-passt",
+     "titel": "„Wenn der Test nicht passt, wird's ein Nicht genügend.“",
+     "online": "2027-03-01 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2026-12-31"
     },
     {
      "winkel": "Reaktion Mitschüler",

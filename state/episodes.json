@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/H5ftq44Jokgrr2NjDXcO",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 31.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-31-morgen-wenn-der-test-nicht-passt",
+   "slug": "wenn-der-test-nicht-passt",
+   "titel": "„Wenn der Test nicht passt, wird's ein Nicht genügend.“",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "„Wenn der Test nicht passt, wird's ein Nicht genügend.“",
+   "thema": "Nach der Englischstunde sagt Frau Reiter: „Wenn der Test nicht passt, wird's ein Nicht genügend.“ Laura hört nur das letzte Wort. Am nächsten Morgen fragt sie: „Was heißt passt?“ – die Hälfte, fünfzehn von dreißig Punkten. Schubladen: Vokabeln (sitzen), Lesen (Stärke), Grammatik (wackelt). „Vokabeln und Lesen – das reicht fast schon.“ In der Grammatik zählt jeder richtige Satz. Frau Reiter: „Gut, dass du gefragt hast.“ Zettel „15“ ins Federpennal.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir Ja oder Nein in die Kommentare.",
+   "hooks": {
+    "a": "„Wenn der Test nicht passt …“"
+   },
+   "rehooks": "Nr. 19 angepasst, Nr. 30 angepasst",
+   "engagement": "E04, E06, E05, E08, E10",
+   "stimme": {
+    "flow_id": "H5ftq44Jokgrr2NjDXcO",
+    "hook_a": {
+     "session_id": "L6vkeBPbDDCFSac6okaU",
+     "generation_id": "NSHRi2SBhbTuiDTLzbZf"
+    },
+    "main": {
+     "session_id": "He5laWtH6zijQnseIcum",
+     "generation_id": "MkYQM0qp1uZqmkKS2ulc"
+    }
+   },
+   "dauer": {
+    "a": 89.2
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-01 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/9MLBSNG4qg.mp4",
+    "antwort": [
+     {
+      "postId": "cmyb1oqjb03p7n508svrp6zz6",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmyb1oqk503p8n5087ik8tdkd",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmyb1oqkn03p9n5085juib5io",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmyb1oqml03pan508owa2qu86",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-31",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 191",
+   "reihe": "Angst vor dem entscheidenden Test (auf der Kippe zwischen zwei Noten)",
+   "angst": "Angst vor dem entscheidenden Test (auf der Kippe zwischen zwei Noten)",
+   "zeile": 191,
+   "kind": "Laura, dreizehn, 3. Klasse Mittelschule (3a)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/H5ftq44Jokgrr2NjDXcO",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 31.12.2026 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-31-morgen-alle-wissen-dass-ich-auf-fuenf-steh",
    "slug": "alle-wissen-dass-ich-auf-fuenf-steh",
    "titel": "Alle wissen, dass ich „auf Fünf“ steh.",
