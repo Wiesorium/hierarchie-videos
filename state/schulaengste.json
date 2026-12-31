@@ -2509,10 +2509,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Alle wissen, dass ich „auf Fünf“ steh.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-31-morgen-alle-wissen-dass-ich-auf-fuenf-steh",
+     "titel": "Alle wissen, dass ich „auf Fünf“ steh.",
+     "online": "2027-02-27 16:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2026-12-31"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
