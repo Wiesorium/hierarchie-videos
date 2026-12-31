@@ -13,6 +13,77 @@
    "flow_url": "https://elevenlabs.io/app/flows/kcPgBVIamte7NLEcFWxr",
    "status": "fertig",
    "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 31.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2026-12-31-abend-das-ganze-jahr-ist-umsonst",
+   "slug": "das-ganze-jahr-ist-umsonst",
+   "titel": "Ein Fehler – und das ganze Jahr ist umsonst.",
+   "winkel": "Zukunftslabel",
+   "winkel_nr": 6,
+   "zitat": "Ein Fehler – und das ganze Jahr ist umsonst.",
+   "thema": "Am Abend vor dem Test flüstert Laura: „Ein Fehler – und das ganze Jahr ist umsonst.“ Gleich danach summt sie ein englisches Chorlied ohne einen Fehler. „Umsonst“ ist ein Etikett auf dem ganzen Jahr. Mit Bruder Leo sortiert sie, was sie heuer gelernt hat: Vokabeln (sechs Units), Geschichten (volle Punkte), Lieder (ganzer Refrain) – nur die Grammatik wackelt. Die Liedzeile „I have never seen the sea“ ist genau diese Grammatik; Laura schreibt sie auf einen Zettel. Ein Fehler kostet einen Punkt, kein ganzes Jahr.",
+   "cta": "kurs-bio",
+   "cta_text": "Wie du mit deinem Kind so ein Etikett zerlegst, zeig ich dir in meinem Minikurs für Eltern. Der Link ist in meiner Bio.",
+   "hooks": {
+    "a": "„Das ganze Jahr ist umsonst.“"
+   },
+   "rehooks": "Nr. 2 angepasst, Nr. 42 angepasst",
+   "engagement": "E03, E02, E09, E05, E07, E08",
+   "stimme": {
+    "flow_id": "kcPgBVIamte7NLEcFWxr",
+    "hook_a": {
+     "session_id": "Jhu2u8nCVhetgTQ1r49A",
+     "generation_id": "r7FtJoW0l3izSPPcjHJn"
+    },
+    "main": {
+     "session_id": "EIAKzPpgyoRrRbd3SV3K",
+     "generation_id": "gRAMEHsUbCsiMW0lISrf"
+    }
+   },
+   "dauer": {
+    "a": 81.0
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-05 09:30 Wiener Zeit",
+    "slot": "vormittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/9xrjZPKSbU.mp4",
+    "antwort": [
+     {
+      "postId": "cmybxrmci08ljpm06h50nhini",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmybxrmd108lkpm06y55urhz2",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmybxrmdi08llpm0698xbfclw",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmybxrmfm08lmpm068iawwwos",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
+   "datum": "2026-12-31",
+   "slot": "abend",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 191",
+   "reihe": "Angst vor dem entscheidenden Test (auf der Kippe zwischen zwei Noten)",
+   "angst": "Angst vor dem entscheidenden Test (auf der Kippe zwischen zwei Noten)",
+   "zeile": 191,
+   "kind": "Laura, dreizehn, 3. Klasse Mittelschule (3a)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/kcPgBVIamte7NLEcFWxr",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Abendlauf am 31.12.2026 (geplante Aufgabe, 19:44 Wiener Zeit), Videos 5–7 dieser Angst; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
    "ordner": "episodes/2026-12-31-abend-und-packst-dus",
    "slug": "und-packst-dus",
    "titel": "„Und, packst du's?“",

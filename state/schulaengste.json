@@ -2539,10 +2539,12 @@
     {
      "winkel": "Zukunftslabel",
      "zitat": "Ein Fehler – und das ganze Jahr ist umsonst.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-31-abend-das-ganze-jahr-ist-umsonst",
+     "titel": "Ein Fehler – und das ganze Jahr ist umsonst.",
+     "online": "2027-03-05 09:30 Wiener Zeit",
+     "cta": "kurs-bio",
+     "fertig_am": "2026-12-31"
     },
     {
      "winkel": "Versagensangst vor Eltern",
