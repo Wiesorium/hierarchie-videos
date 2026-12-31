@@ -2499,10 +2499,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max steht auf einem sicheren Einser.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2026-12-31-morgen-max-steht-auf-einem-sicheren-einser",
+     "titel": "Max steht auf einem sicheren Einser.",
+     "online": "2027-02-25 16:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2026-12-31"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
