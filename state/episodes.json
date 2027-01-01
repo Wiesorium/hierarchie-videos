@@ -87,6 +87,36 @@
    },
    "dauer": {
     "a": 75.87
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-05 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/Q1t8pRxQzE.mp4",
+    "antwort": [
+     {
+      "postId": "cmydcv44l0bwomk06jq54mgoe",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmydcv44v0bwpmk065pb2juv4",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmydcv4550bwqmk060u5h31bo",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmydcv46t0bwrmk063ueir58k",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
    }
   },
   {

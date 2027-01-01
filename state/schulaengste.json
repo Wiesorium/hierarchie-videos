@@ -2594,10 +2594,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
      "zitat": "Alle drehen sich um, wenn ich wieder zappel oder was runterfällt.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2027-01-01-morgen-alle-drehen-sich-um",
+     "titel": "Alle drehen sich um, wenn ich wieder zappel oder was runterfällt.",
+     "online": "2027-03-05 12:30 Wiener Zeit",
+     "cta": "teilen",
+     "fertig_am": "2027-01-01"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
