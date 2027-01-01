@@ -1,0 +1,878 @@
+{
+ "slug": "konzentrier-dich-endlich",
+ "title": "„Konzentrier dich endlich!“ – zum zehnten Mal.",
+ "cta": "kommentieren",
+ "hero": "paul0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Konzentrier dich endlich!“",
+   "card": [
+    "Vor allen.",
+    "*Zum zehnten Mal.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„… zum zehnten Mal“, denkt Paul. Paul ist neun und weiß die Zahl ganz genau. Er hat nämlich mitgezählt.",
+  "block1": "Wer mitzählt, passt auf. Nur nicht auf die Rechnung. Pauls Aufmerksamkeit steckt in einer ganz anderen Schublade.",
+  "rehook1": "Nach der Stunde passiert Folgendes: Frau Lechner ruft Paul zu sich.",
+  "block2": "Paul macht sich auf Schimpfen gefasst. Aber Frau Lechner fragt: „Worauf passt du auf, wenn ich das sage?“ Sie zeichnet drei Schubladen auf einen Zettel: die Rechnung, die anderen Kinder und sich selbst. Die Rechnung kann Paul eigentlich. Die anderen Kinder lesen still. Welche dieser Schubladen ist bei Paul die volle? Er zeigt auf die dritte. „Ich hör immer, ob Sie's gleich wieder sagen.“",
+  "rehook2": "Was sie dann sagt, überrascht Paul.",
+  "block3": "„Dann sag ich ab jetzt nicht mehr ‚Konzentrier dich‘. Ich sag dir, wohin.“ Am nächsten Tag hört Paul nur: „Paul, Aufgabe drei.“ Er schaut hin und rechnet weiter. Keiner dreht sich um. Und weil der Satz jetzt hilft, muss Paul nicht mehr auf ihn lauschen. Die dritte Schublade wird leer. Da ist wieder Platz für die Rechnung.",
+  "closing": "Welchen Satz sagst du statt „Konzentrier dich“?",
+  "cta": "Schreib mir deinen Satz in die Kommentare."
+ },
+ "question": [
+  "Welchen Satz sagst du",
+  "statt „Konzentrier dich“?"
+ ],
+ "endcard": {
+  "title": "Dein Satz",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Was sagst du statt",
+   "„Konzentrier dich“?"
+  ],
+  "button": "Kommentieren"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 300,
+     "y": 700,
+     "w": 380,
+     "h": 180,
+     "text": [
+      "Mathe"
+     ],
+     "size": 56,
+     "in": "always",
+     "out": "Wer mitzählt"
+    },
+    {
+     "id": "lehrertisch",
+     "type": "prop",
+     "kind": "desk",
+     "x": 820,
+     "w": 340,
+     "h": 130,
+     "color": "#C9A27E",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 340,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 340,
+     "y": 1335,
+     "w": 200,
+     "h": 80,
+     "text": [
+      "Aufgabe 3: ___"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "lechner0",
+     "type": "figure",
+     "role": "teacher",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "light",
+     "glasses": false,
+     "shirt": "#B5657E",
+     "pants": "#5B5F7A",
+     "x": 830,
+     "look": "left",
+     "mood": "neutral",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Aber Frau Lechner fragt",
+       "mood": "smile"
+      },
+      {
+       "at": "Ich hör immer",
+       "mood": "wow"
+      },
+      {
+       "at": "Was sie dann sagt",
+       "mood": "smile"
+      },
+      {
+       "at": "Da ist wieder Platz",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "ruft Paul zu sich",
+       "kind": "wave",
+       "dur": 1.4
+      },
+      {
+       "at": "Sie zeichnet drei",
+       "kind": "point",
+       "dur": 1.6
+      }
+     ],
+     "talk": [
+      [
+       "Worauf passt du auf-0.3",
+       "end:wenn ich das sage"
+      ],
+      [
+       "Dann sag ich ab jetzt-0.3",
+       "end:Ich sag dir wohin"
+      ],
+      [
+       "Paul Aufgabe drei-0.3",
+       "end:Aufgabe drei"
+      ]
+     ]
+    },
+    {
+     "id": "paul0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E07A5F",
+     "pants": "#3F4E6E",
+     "x": 290,
+     "look": "right",
+     "mood": "scared",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Er hat nämlich",
+       "mood": "sad"
+      },
+      {
+       "at": "Wer mitzählt",
+       "mood": "neutral"
+      },
+      {
+       "at": "ruft Paul zu sich",
+       "mood": "worried"
+      },
+      {
+       "at": "Aber Frau Lechner fragt",
+       "mood": "open"
+      },
+      {
+       "at": "Welche dieser Schubladen",
+       "mood": "worried"
+      },
+      {
+       "at": "Was sie dann sagt",
+       "mood": "wow"
+      },
+      {
+       "at": "Er schaut hin",
+       "mood": "smile"
+      },
+      {
+       "at": "Da ist wieder Platz",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er zeigt auf die dritte",
+       "kind": "point",
+       "dur": 1.8
+      },
+      {
+       "at": "Da ist wieder Platz",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "moves": [
+      {
+       "at": "ruft Paul zu sich",
+       "x": 560,
+       "dur": 0.9
+      },
+      {
+       "at": "Am nächsten Tag",
+       "x": 290,
+       "dur": 0.9
+      }
+     ],
+     "talk": [
+      [
+       "Ich hör immer-0.3",
+       "end:gleich wieder sagen"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 140,
+     "y": 1060,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Wer mitzählt"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 290,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8,
+     "in": "always",
+     "out": "Wer mitzählt"
+    },
+    {
+     "id": "b_l0",
+     "type": "bubble",
+     "from": "lechner0",
+     "text": "Konzentrier dich *endlich*!",
+     "x": 770,
+     "y": 880,
+     "maxW": 320,
+     "size": 36,
+     "in": "always",
+     "out": "Paul ist neun"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Paul, neun: *weiß die Zahl*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Paul ist neun",
+     "out": "Er hat nämlich"
+    },
+    {
+     "id": "zehn",
+     "type": "stamp",
+     "text": "10 × mitgezählt",
+     "x": 540,
+     "y": 960,
+     "rot": -0.08,
+     "size": 54,
+     "in": "Er hat nämlich",
+     "out": "Wer mitzählt"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "er hat *mitgezählt*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Er hat nämlich",
+     "out": "Wer mitzählt"
+    }
+   ]
+  },
+  {
+   "at": "Wer mitzählt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_mz",
+     "type": "node",
+     "x": 540,
+     "y": 640,
+     "w": 460,
+     "h": 100,
+     "label": "mitzählen = *aufpassen*",
+     "color": "idea",
+     "size": 38,
+     "in": "Wer mitzählt",
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "n_re",
+     "type": "node",
+     "x": 310,
+     "y": 850,
+     "w": 360,
+     "h": 96,
+     "label": "auf die Rechnung",
+     "color": "paper",
+     "size": 32,
+     "in": "Nur nicht auf die Rechnung",
+     "out": "Nach der Stunde",
+     "states": [
+      {
+       "at": "Nur nicht auf die Rechnung",
+       "state": "cross"
+      }
+     ]
+    },
+    {
+     "id": "n_an",
+     "type": "node",
+     "x": 770,
+     "y": 850,
+     "w": 360,
+     "h": 96,
+     "label": "eine *andere* Schublade",
+     "color": "kids",
+     "size": 30,
+     "in": "ganz anderen Schublade",
+     "out": "Nach der Stunde",
+     "states": [
+      {
+       "at": "ganz anderen Schublade",
+       "state": "question"
+      }
+     ]
+    },
+    {
+     "id": "l_re",
+     "type": "link",
+     "from": "n_mz",
+     "to": "n_re",
+     "style": "dashed",
+     "in": "Nur nicht auf die Rechnung",
+     "out": "Nach der Stunde"
+    },
+    {
+     "id": "l_an",
+     "type": "link",
+     "from": "n_mz",
+     "to": "n_an",
+     "style": "red",
+     "in": "ganz anderen Schublade",
+     "out": "Nach der Stunde"
+    }
+   ]
+  },
+  {
+   "at": "Nach der Stunde",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "nach der *Stunde*",
+     "x": 540,
+     "y": 600,
+     "color": "rose",
+     "in": "Nach der Stunde",
+     "out": "Sie zeichnet drei"
+    },
+    {
+     "id": "b_p0",
+     "type": "thought",
+     "from": "paul0",
+     "text": "Jetzt gibt's *Schimpfen*.",
+     "x": 420,
+     "y": 1000,
+     "maxW": 280,
+     "size": 34,
+     "in": "auf Schimpfen gefasst-0.4",
+     "out": "Aber Frau Lechner fragt"
+    },
+    {
+     "id": "b_l1",
+     "type": "bubble",
+     "from": "lechner0",
+     "text": "Worauf passt du auf, wenn ich das *sage*?",
+     "x": 760,
+     "y": 900,
+     "maxW": 330,
+     "size": 30,
+     "in": "Worauf passt du auf-0.2",
+     "out": "Sie zeichnet drei"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Sie zeichnet drei",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*Worauf* pass ich auf?",
+        "color": "idea",
+        "size": 36,
+        "in": "Sie zeichnet drei"
+       }
+      ],
+      [
+       {
+        "id": "re",
+        "label": "die Rechnung",
+        "color": "baby",
+        "size": 30,
+        "in": "die Rechnung",
+        "states": [
+         {
+          "at": "die Rechnung",
+          "state": "normal"
+         },
+         {
+          "at": "Platz für die Rechnung",
+          "state": "gold"
+         }
+        ]
+       },
+       {
+        "id": "ki",
+        "label": "die anderen",
+        "color": "fresh",
+        "size": 30,
+        "in": "die anderen Kinder"
+       },
+       {
+        "id": "fl",
+        "label": "Frau Lechner",
+        "color": "kids",
+        "size": 30,
+        "in": "und sich selbst",
+        "states": [
+         {
+          "at": "und sich selbst",
+          "state": "normal"
+         },
+         {
+          "at": "Er zeigt auf die dritte",
+          "state": "red+heavy"
+         },
+         {
+          "at": "Ich sag dir wohin",
+          "state": "glow"
+         },
+         {
+          "at": "Die dritte Schublade wird leer",
+          "state": "normal"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "re",
+       "style": "gold",
+       "in": "die Rechnung"
+      },
+      {
+       "from": "top",
+       "to": "ki",
+       "style": "gold",
+       "in": "die anderen Kinder"
+      },
+      {
+       "from": "top",
+       "to": "fl",
+       "style": "gold",
+       "in": "und sich selbst"
+      }
+     ]
+    },
+    {
+     "id": "x_re",
+     "type": "node",
+     "x": 240,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "kann er",
+     "sub": "eigentlich",
+     "color": "paper",
+     "size": 28,
+     "in": "Die Rechnung kann Paul",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "kann Paul eigentlich",
+       "state": "check"
+      },
+      {
+       "at": "Platz für die Rechnung",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "x_ki",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "lesen",
+     "sub": "still",
+     "color": "paper",
+     "size": 28,
+     "in": "Die anderen Kinder lesen",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "lesen still",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_fl",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 40,
+     "in": "Welche dieser Schubladen",
+     "out": "Ich hör immer",
+     "states": [
+      {
+       "at": "Welche dieser Schubladen",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "x_fl2",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "lauscht:",
+     "sub": "gleich wieder?",
+     "color": "paper",
+     "size": 30,
+     "in": "Ich hör immer",
+     "out": "Die dritte Schublade wird leer",
+     "enter": "pop",
+     "states": [
+      {
+       "at": "Ich hör immer",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "x_fl3",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "leer",
+     "emptyLabel": "leer",
+     "color": "paper",
+     "size": 32,
+     "in": "Die dritte Schublade wird leer",
+     "out": "end",
+     "keep": true,
+     "enter": "none",
+     "states": [
+      {
+       "at": "Die dritte Schublade wird leer",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "l_re",
+     "type": "link",
+     "from": "re",
+     "to": "x_re",
+     "style": "gold",
+     "in": "Die Rechnung kann Paul",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_ki",
+     "type": "link",
+     "from": "ki",
+     "to": "x_ki",
+     "style": "gold",
+     "in": "Die anderen Kinder lesen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_fl",
+     "type": "link",
+     "from": "fl",
+     "to": "x_fl2",
+     "style": "dashed",
+     "in": "Welche dieser Schubladen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Welche ist *voll*?",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Er zeigt auf die dritte"
+    },
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "paul0",
+     "text": "Ich hör immer, ob Sie's *gleich wieder* sagen.",
+     "x": 500,
+     "y": 1000,
+     "maxW": 340,
+     "size": 30,
+     "in": "Ich hör immer-0.2",
+     "out": "Was sie dann sagt"
+    }
+   ]
+  },
+  {
+   "at": "Was sie dann sagt",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "i_bulb",
+     "type": "icon",
+     "kind": "bulb",
+     "x": 830,
+     "y": 1030,
+     "size": 80,
+     "in": "Was sie dann sagt",
+     "out": "Dann sag ich ab jetzt"
+    }
+   ]
+  },
+  {
+   "at": "Dann sag ich ab jetzt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "b_l2",
+     "type": "bubble",
+     "from": "lechner0",
+     "text": "Ich sag dir, *wohin*.",
+     "x": 540,
+     "y": 985,
+     "maxW": 300,
+     "size": 36,
+     "in": "Ich sag dir wohin-0.3",
+     "out": "Am nächsten Tag"
+    },
+    {
+     "id": "x_fl4",
+     "type": "node",
+     "x": 840,
+     "y": 905,
+     "w": 260,
+     "h": 70,
+     "label": "~sagt, wohin~",
+     "color": "fresh",
+     "size": 28,
+     "in": "Ich sag dir wohin",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "Ich sag dir wohin",
+       "state": "normal"
+      },
+      {
+       "at": "Da ist wieder Platz",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_fl4",
+     "type": "link",
+     "from": "x_fl2",
+     "to": "x_fl4",
+     "style": "line",
+     "in": "Ich sag dir wohin",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "pult2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 340,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "enter": "fade",
+     "in": "Am nächsten Tag",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "heft2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 340,
+     "y": 1335,
+     "w": 200,
+     "h": 80,
+     "text": [
+      "Aufgabe 3: *42*"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "enter": "fade",
+     "in": "Er schaut hin",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "b_l3",
+     "type": "bubble",
+     "from": "lechner0",
+     "text": "Paul, *Aufgabe drei*.",
+     "x": 540,
+     "y": 985,
+     "maxW": 300,
+     "size": 36,
+     "in": "Paul Aufgabe drei-0.2",
+     "out": "Keiner dreht sich"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "keiner *dreht sich um*",
+     "x": 470,
+     "y": 1000,
+     "color": "plum",
+     "in": "Keiner dreht sich",
+     "out": "Und weil der Satz"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "der Satz *hilft* jetzt",
+     "x": 470,
+     "y": 1000,
+     "color": "rose",
+     "in": "Und weil der Satz",
+     "out": "Da ist wieder Platz"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "wieder *Platz* für die Rechnung",
+     "x": 470,
+     "y": 1000,
+     "color": "rose",
+     "in": "Da ist wieder Platz",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Er hat nämlich",
+   "x": 560,
+   "y": 1000
+  },
+  {
+   "at": "ganz anderen Schublade",
+   "x": 770,
+   "y": 850
+  },
+  {
+   "at": "ruft Paul zu sich",
+   "x": 540,
+   "y": 600
+  },
+  {
+   "at": "Sie zeichnet drei",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Er zeigt auf die dritte",
+   "x": 840,
+   "y": 653
+  },
+  {
+   "at": "Ich sag dir wohin",
+   "x": 840,
+   "y": 905
+  },
+  {
+   "at": "Paul Aufgabe drei",
+   "x": 760,
+   "y": 960
+  },
+  {
+   "at": "Da ist wieder Platz",
+   "x": 470,
+   "y": 1000
+  }
+ ]
+}

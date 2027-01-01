@@ -2,6 +2,185 @@
  "hinweis": "Ein Eintrag pro fertigem Video der täglichen Aufgabe, neuestes zuerst.",
  "videos": [
   {
+   "datum": "2027-01-01",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 143",
+   "reihe": "Angst, sich nicht konzentrieren zu können",
+   "angst": "Angst, sich nicht konzentrieren zu können",
+   "zeile": 143,
+   "kind": "Paul, neun, 3. Klasse Volksschule (3b)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/wgH9Uzj4exjPTmBToSHK",
+   "status": "wartet auf Stimme",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 1.1.2027 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst geschrieben; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). ElevenLabs-Credits waren nach dem Hauptteil von Video 1 aufgebraucht: Hook-Aufnahme ist schon da (stimme.hook_a, auf dem Flow abrufbar), der Hauptteil fehlt noch. Nächster Lauf: nur den Hauptteil erzeugen (Schritt 4), Hook über creative_get_flow_run_status mit stimme.hook_a.session_id herunterladen.",
+   "ordner": "episodes/2027-01-01-morgen-konzentrier-dich-endlich",
+   "slug": "konzentrier-dich-endlich",
+   "titel": "„Konzentrier dich endlich!“ – zum zehnten Mal.",
+   "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
+   "winkel_nr": 4,
+   "zitat": "„Konzentrier dich endlich!“ – zum zehnten Mal.",
+   "thema": "Paul weiß genau, dass es das zehnte Mal ist – er hat mitgezählt. Wer mitzählt, passt auf, nur nicht auf die Rechnung. Frau Lechner fragt: „Worauf passt du auf, wenn ich das sage?“ Schubladen: die Rechnung (kann er), die anderen (lesen still), Frau Lechner (Paul lauscht, ob sie's gleich wieder sagt). Schritt: Sie sagt nicht mehr „Konzentrier dich“, sondern wohin („Paul, Aufgabe drei“). Die dritte Schublade wird leer, Platz für die Rechnung.",
+   "cta": "kommentieren",
+   "cta_text": "Schreib mir deinen Satz in die Kommentare.",
+   "hooks": {
+    "a": "„Konzentrier dich endlich!“"
+   },
+   "rehooks": "Nr. 19 angepasst, Nr. 14 angepasst",
+   "engagement": "E01, E08, E06, E04, E09, E10",
+   "stimme": {
+    "flow_id": "wgH9Uzj4exjPTmBToSHK",
+    "hook_a": {
+     "session_id": "qVEG3ZrMTHa1Vubw6bI0",
+     "generation_id": "r80pYXCtFA99LHdzo1Xf"
+    },
+    "main": null
+   }
+  },
+  {
+   "datum": "2027-01-01",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 143",
+   "reihe": "Angst, sich nicht konzentrieren zu können",
+   "angst": "Angst, sich nicht konzentrieren zu können",
+   "zeile": 143,
+   "kind": "Paul, neun, 3. Klasse Volksschule (3b)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/wgH9Uzj4exjPTmBToSHK",
+   "status": "wartet auf Stimme",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 1.1.2027 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst geschrieben; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). ElevenLabs-Credits waren nach dem Hauptteil von Video 1 aufgebraucht: Hook-Aufnahme ist schon da (stimme.hook_a, auf dem Flow abrufbar), der Hauptteil fehlt noch. Nächster Lauf: nur den Hauptteil erzeugen (Schritt 4), Hook über creative_get_flow_run_status mit stimme.hook_a.session_id herunterladen.",
+   "ordner": "episodes/2027-01-01-morgen-alle-drehen-sich-um",
+   "slug": "alle-drehen-sich-um",
+   "titel": "Alle drehen sich um, wenn ich wieder zappel oder was runterfällt.",
+   "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
+   "winkel_nr": 3,
+   "zitat": "Alle drehen sich um, wenn ich wieder zappel oder was runterfällt.",
+   "thema": "In der stillen Lesezeit knallt Pauls Pennal auf den Boden, dabei hat er nur das Knie bewegt. Köpfe drehen sich fast nie zu Bewegungen, sondern zu Geräuschen. Mit Selma sortiert er „zappeln“: Füße wippen (keiner schaut), Stuhl kippelt (manchmal), Sachen fallen (alle schauen) – das Pennal liegt immer am Rand. Schritt: Pennal in die Schultasche, Buch und Stift in die Mitte, Füße dürfen wippen. Niemand dreht sich mehr um, weil das Zappeln leise ist.",
+   "cta": "teilen",
+   "cta_text": "Dann schick das seinen Eltern.",
+   "hooks": {
+    "a": "„Alle drehen sich um …“"
+   },
+   "rehooks": "Nr. 25 angepasst, Nr. 24 angepasst",
+   "engagement": "E03, E02, E04, E06, E07, E08",
+   "stimme": {
+    "flow_id": "wgH9Uzj4exjPTmBToSHK",
+    "hook_a": {
+     "session_id": "55lO5QU0629g5TcOjNBU",
+     "generation_id": "mQWPSzhPKTS9qOkgg6qO"
+    },
+    "main": null
+   }
+  },
+  {
+   "datum": "2027-01-01",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 143",
+   "reihe": "Angst, sich nicht konzentrieren zu können",
+   "angst": "Angst, sich nicht konzentrieren zu können",
+   "zeile": 143,
+   "kind": "Paul, neun, 3. Klasse Volksschule (3b)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/wgH9Uzj4exjPTmBToSHK",
+   "status": "wartet auf Stimme",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 1.1.2027 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst geschrieben; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). ElevenLabs-Credits waren nach dem Hauptteil von Video 1 aufgebraucht: Hook-Aufnahme ist schon da (stimme.hook_a, auf dem Flow abrufbar), der Hauptteil fehlt noch. Nächster Lauf: nur den Hauptteil erzeugen (Schritt 4), Hook über creative_get_flow_run_status mit stimme.hook_a.session_id herunterladen.",
+   "ordner": "episodes/2027-01-01-morgen-max-sitzt-einfach-still",
+   "slug": "max-sitzt-einfach-still",
+   "titel": "Max sitzt einfach still und arbeitet.",
+   "winkel": "Andere sind besser (z. B. Max)",
+   "winkel_nr": 2,
+   "zitat": "Max sitzt einfach still und arbeitet.",
+   "thema": "Max ist bei der zwölften Rechnung, Paul bei der zweiten, obwohl er das Einmaleins besser kann. „Einfach“ ist fast nie einfach: Unter Max' Stillsitzen liegen unsichtbare Schubladen – anfangen (die leichteste zuerst), schauen (Rest mit dem Lineal abdecken), Pausen (nach jeder Reihe spitzen). Paul: „Pausen mach ich nie. Die passieren einfach.“ Schritt: hinter jede Reihe ein Stern = strecken, spitzen. Max nimmt sich seine Pausen, bevor sie ihn holen.",
+   "cta": "teaser",
+   "cta_text": "Im nächsten Teil: was passiert, wenn sich alle zu Paul umdrehen. Folg mir, damit du ihn nicht verpasst.",
+   "hooks": {
+    "a": "„Max sitzt einfach still und arbeitet.“"
+   },
+   "rehooks": "Nr. 28 angepasst, Nr. 29 angepasst",
+   "engagement": "E01, E02, E07, E04, E08",
+   "stimme": {
+    "flow_id": "wgH9Uzj4exjPTmBToSHK",
+    "hook_a": {
+     "session_id": "TfIBxxnbe97WpMfEsBTw",
+     "generation_id": "yKOM3eONRe86GNqziQsL"
+    },
+    "main": null
+   }
+  },
+  {
+   "datum": "2027-01-01",
+   "slot": "morgen",
+   "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 143",
+   "reihe": "Angst, sich nicht konzentrieren zu können",
+   "angst": "Angst, sich nicht konzentrieren zu können",
+   "zeile": 143,
+   "kind": "Paul, neun, 3. Klasse Volksschule (3b)",
+   "hook_typ": "Kinderzitat",
+   "flow_url": "https://elevenlabs.io/app/flows/wgH9Uzj4exjPTmBToSHK",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 1.1.2027 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst geschrieben; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Stimme über den vollen ElevenLabs-Connector, ein Take pro Text; Wortzeiten mit eleven_scribe_v1.",
+   "ordner": "episodes/2027-01-01-morgen-meine-gedanken-sind-woanders",
+   "slug": "meine-gedanken-sind-woanders",
+   "titel": "Ich will aufpassen, aber meine Gedanken sind woanders.",
+   "winkel": "Ich (ohne Reveal)",
+   "winkel_nr": 1,
+   "zitat": "Ich will aufpassen, aber meine Gedanken sind woanders.",
+   "thema": "Frau Lechner erklärt die Hausübung nur einmal; Paul ist beim zweiten Satz weg. „Aufpassen“ hat Schubladen: zuschauen (Tafel, voll dabei), selber machen (Basteln, als Erster fertig), nur zuhören. Dort haben seine Augen nichts zu tun und suchen sich die Amsel am Fenster. Die Gedanken sind nicht weg, sie sind dort, wo es etwas zu sehen gibt. Schritt: beim Zuhören mitzeichnen.",
+   "cta": "folgen",
+   "cta_text": "Folg mir, wenn dein Kind auch sagt: Meine Gedanken sind woanders. Mit Paul öffnen wir noch mehr Schubladen.",
+   "hooks": {
+    "a": "„Meine Gedanken sind woanders.“"
+   },
+   "rehooks": "Nr. 2 angepasst, Nr. 5 angepasst",
+   "engagement": "E03, E01, E05, E04, E08, E10",
+   "stimme": {
+    "flow_id": "wgH9Uzj4exjPTmBToSHK",
+    "hook_a": {
+     "session_id": "GDuudcg60Tdh8yMFpDrt",
+     "generation_id": "pN8uGjNi9N4n0r6csFNz"
+    },
+    "main": {
+     "session_id": "dRiaUakqGtPp6aHtHARq",
+     "generation_id": "COg37zonCY2lJ5C18KQz"
+    },
+    "words": {
+     "session_id": "qknOCF7itBBh3jfoYy7y"
+    }
+   },
+   "dauer": {
+    "a": 82.6
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-01 16:30 Wiener Zeit",
+    "slot": "nachmittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/efdBiO6G2V.mp4",
+    "antwort": [
+     {
+      "postId": "cmycgvmrl0193mj07i809m7fz",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmycgvms50194mj0718v8087t",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmycgvmuf0195mj07uxggrk0a",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmycgvmy10196mj079twmrcwp",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
+   }
+  },
+  {
    "datum": "2026-12-31",
    "slot": "abend",
    "idee": "Martins Tabelle „Schulängste – Situationen und wie sie sich ausdrücken“, Zeile 191",

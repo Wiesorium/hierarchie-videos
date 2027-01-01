@@ -1,0 +1,792 @@
+{
+ "slug": "max-sitzt-einfach-still",
+ "title": "Max sitzt einfach still und arbeitet.",
+ "cta": "teaser",
+ "hero": "paul0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Max sitzt einfach still und arbeitet.“",
+   "card": [
+    "Zwanzig Rechnungen.",
+    "*Paul: erst zwei.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "Paul ist neun und schaut rüber zu Max. Der ist schon bei der zwölften Rechnung. Dabei kann Paul das Einmaleins besser als Max.",
+  "block1": "Paul denkt: Max kann das halt einfach. Aber „einfach“ ist fast nie einfach. Unter dem Stillsitzen liegen Schubladen, die man von außen nicht sieht.",
+  "rehook1": "In der Pause zeigt Max ihm, wie das konkret aussieht.",
+  "block2": "„Wie machst du das?“ Max zuckt mit den Schultern. Dann zählt er auf. Anfangen: „Ich nehm zuerst die leichteste.“ Schauen: „Den Rest deck ich mit dem Lineal ab.“ Und Pausen: „Nach jeder Reihe spitz ich den Bleistift.“ Drei Schubladen unter „still sitzen“. Welche dieser Schubladen fehlt Paul? Er überlegt. „Pausen mach ich nie. Die passieren einfach.“",
+  "rehook2": "Schau, was passiert, wenn Paul nur eine Sache ändert.",
+  "block3": "Nach der Pause malt Paul hinter jede Reihe einen kleinen Stern. Beim Stern: einmal strecken, einmal spitzen. Dann weiter. Er zappelt immer noch ein bisschen. Aber als es läutet, ist er bei der vierzehnten. Max sitzt nicht still, weil er keine Pausen braucht. Er nimmt sie sich, bevor sie ihn holen.",
+  "closing": "Plant dein Kind seine Pausen – oder passieren sie einfach?",
+  "cta": "Im nächsten Teil: was passiert, wenn sich alle zu Paul umdrehen. Folg mir, damit du ihn nicht verpasst."
+ },
+ "question": [
+  "Plant dein Kind seine Pausen –",
+  "oder passieren sie einfach?"
+ ],
+ "endcard": {
+  "title": "Im nächsten Teil",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Wenn sich alle",
+   "zu Paul umdrehen"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 540,
+     "y": 680,
+     "w": 420,
+     "h": 180,
+     "text": [
+      "Mathe"
+     ],
+     "size": 58,
+     "in": "always",
+     "out": "Paul denkt"
+    },
+    {
+     "id": "pult_p",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 340,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "pult_m",
+     "type": "prop",
+     "kind": "desk",
+     "x": 790,
+     "w": 330,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "blatt_p",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 340,
+     "y": 1335,
+     "w": 200,
+     "h": 80,
+     "text": [
+      "Nummer 2 …"
+     ],
+     "size": 24,
+     "z": 3.7,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "blatt_m",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 770,
+     "y": 1335,
+     "w": 190,
+     "h": 80,
+     "text": [
+      "Nummer 12"
+     ],
+     "size": 24,
+     "z": 3.7,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "lineal_m",
+     "type": "prop",
+     "kind": "block",
+     "x": 770,
+     "y": 1312,
+     "w": 170,
+     "h": 14,
+     "color": "#E8C77A",
+     "z": 3.8,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "paul0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E07A5F",
+     "pants": "#3F4E6E",
+     "x": 270,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei kann Paul",
+       "mood": "sad"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "neutral"
+      },
+      {
+       "at": "Wie machst du das",
+       "mood": "open"
+      },
+      {
+       "at": "Er überlegt",
+       "mood": "worried"
+      },
+      {
+       "at": "Schau was passiert",
+       "mood": "open"
+      },
+      {
+       "at": "Beim Stern",
+       "mood": "smile"
+      },
+      {
+       "at": "als es läutet",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er überlegt",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "einmal strecken",
+       "kind": "cheer",
+       "dur": 1.2
+      },
+      {
+       "at": "als es läutet",
+       "kind": "raise",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Wie machst du das-0.3",
+       "end:Wie machst du das"
+      ],
+      [
+       "Pausen mach ich nie-0.3",
+       "end:Die passieren einfach"
+      ]
+     ]
+    },
+    {
+     "id": "max0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#8CC7A8",
+     "pants": "#4A5F86",
+     "x": 790,
+     "look": "right",
+     "mood": "neutral",
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 140,
+     "y": 1050,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Paul denkt"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "paul0",
+     "text": "Wie macht der *das*?",
+     "x": 520,
+     "y": 990,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Paul ist neun"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Paul, neun: *erst Nummer zwei*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Paul ist neun",
+     "out": "Dabei kann Paul"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "Einmaleins: *Paul kann's besser*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei kann Paul",
+     "out": "Paul denkt"
+    }
+   ]
+  },
+  {
+   "at": "Paul denkt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n1",
+     "type": "node",
+     "x": 540,
+     "y": 640,
+     "w": 460,
+     "h": 100,
+     "label": "Max kann's *einfach*",
+     "color": "paper",
+     "size": 40,
+     "in": "Paul denkt",
+     "out": "In der Pause",
+     "states": [
+      {
+       "at": "fast nie einfach",
+       "state": "cross"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "node",
+     "x": 540,
+     "y": 850,
+     "w": 460,
+     "h": 100,
+     "label": "Schubladen: _unsichtbar_",
+     "color": "kids",
+     "size": 38,
+     "in": "liegen Schubladen",
+     "out": "In der Pause"
+    },
+    {
+     "id": "l_n",
+     "type": "link",
+     "from": {
+      "x": 540,
+      "y": 696
+     },
+     "to": {
+      "x": 540,
+      "y": 796
+     },
+     "style": "red",
+     "in": "liegen Schubladen",
+     "out": "In der Pause"
+    },
+    {
+     "id": "i_mag",
+     "type": "icon",
+     "kind": "magnifier",
+     "x": 860,
+     "y": 860,
+     "size": 70,
+     "in": "von außen nicht",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum_p",
+     "type": "prop",
+     "kind": "tree",
+     "x": 975,
+     "w": 200,
+     "h": 470,
+     "in": "In der Pause",
+     "out": "Nach der Pause",
+     "enter": "fade"
+    },
+    {
+     "id": "max1",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "dark",
+     "skin": "light",
+     "shirt": "#8CC7A8",
+     "pants": "#4A5F86",
+     "x": 790,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "In der Pause",
+     "out": "Nach der Pause",
+     "gestures": [
+      {
+       "at": "Max zuckt",
+       "kind": "shrug",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Ich nehm zuerst-0.3",
+       "end:die leichteste"
+      ],
+      [
+       "Den Rest deck-0.3",
+       "end:Lineal ab"
+      ],
+      [
+       "Nach jeder Reihe-0.3",
+       "end:den Bleistift"
+      ]
+     ]
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "in der *Pause*",
+     "x": 540,
+     "y": 560,
+     "color": "rose",
+     "in": "In der Pause",
+     "out": "Wie machst du das"
+    },
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "paul0",
+     "text": "Wie machst *du* das?",
+     "x": 450,
+     "y": 1000,
+     "maxW": 280,
+     "size": 36,
+     "in": "Wie machst du das-0.2",
+     "out": "Dann zählt er auf"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Dann zählt er auf",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*still sitzen*",
+        "color": "idea",
+        "size": 42,
+        "in": "Dann zählt er auf"
+       }
+      ],
+      [
+       {
+        "id": "an",
+        "label": "anfangen",
+        "color": "baby",
+        "size": 30,
+        "in": "Anfangen"
+       },
+       {
+        "id": "sc",
+        "label": "schauen",
+        "color": "fresh",
+        "size": 30,
+        "in": "Schauen"
+       },
+       {
+        "id": "pa",
+        "label": "Pausen",
+        "color": "kids",
+        "size": 30,
+        "in": "Und Pausen",
+        "states": [
+         {
+          "at": "Und Pausen",
+          "state": "normal"
+         },
+         {
+          "at": "Pausen mach ich nie",
+          "state": "red"
+         },
+         {
+          "at": "einen kleinen Stern",
+          "state": "glow"
+         },
+         {
+          "at": "bevor sie ihn holen",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "an",
+       "style": "gold",
+       "in": "Anfangen"
+      },
+      {
+       "from": "top",
+       "to": "sc",
+       "style": "gold",
+       "in": "Schauen"
+      },
+      {
+       "from": "top",
+       "to": "pa",
+       "style": "gold",
+       "in": "Und Pausen"
+      }
+     ]
+    },
+    {
+     "id": "x_an",
+     "type": "node",
+     "x": 240,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "die *leichteste*",
+     "sub": "zuerst",
+     "color": "paper",
+     "size": 28,
+     "in": "Ich nehm zuerst",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "x_sc",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "Rest mit Lineal",
+     "sub": "abdecken",
+     "color": "paper",
+     "size": 28,
+     "in": "Den Rest deck",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "x_pa",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "nach jeder Reihe:",
+     "sub": "Bleistift spitzen",
+     "color": "paper",
+     "size": 26,
+     "in": "Nach jeder Reihe",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_an",
+     "type": "link",
+     "from": "an",
+     "to": "x_an",
+     "style": "gold",
+     "in": "Ich nehm zuerst",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_sc",
+     "type": "link",
+     "from": "sc",
+     "to": "x_sc",
+     "style": "gold",
+     "in": "Den Rest deck",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_pa",
+     "type": "link",
+     "from": "pa",
+     "to": "x_pa",
+     "style": "gold",
+     "in": "Nach jeder Reihe",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Welche fehlt *Paul*?",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Pausen mach ich nie"
+    },
+    {
+     "id": "b_p2",
+     "type": "bubble",
+     "from": "paul0",
+     "text": "Pausen mach ich nie. Die *passieren* einfach.",
+     "x": 470,
+     "y": 1000,
+     "maxW": 340,
+     "size": 30,
+     "in": "Pausen mach ich nie-0.2",
+     "out": "Schau was passiert"
+    }
+   ]
+  },
+  {
+   "at": "Schau was passiert",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "nur *eine* Sache ändern",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Schau was passiert",
+     "out": "Nach der Pause"
+    }
+   ]
+  },
+  {
+   "at": "Nach der Pause",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "pult_p2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 340,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "enter": "fade",
+     "in": "Nach der Pause",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "blatt_p2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 340,
+     "y": 1335,
+     "w": 210,
+     "h": 80,
+     "text": [
+      "Reihe  *  Reihe  *"
+     ],
+     "size": 24,
+     "z": 3.7,
+     "enter": "fade",
+     "in": "einen kleinen Stern",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "i_star",
+     "type": "icon",
+     "kind": "star",
+     "x": 470,
+     "y": 1250,
+     "size": 50,
+     "z": 3.9,
+     "in": "einen kleinen Stern",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "x_pa2",
+     "type": "node",
+     "x": 840,
+     "y": 905,
+     "w": 260,
+     "h": 70,
+     "label": "~Stern~ = Pause",
+     "color": "fresh",
+     "size": 28,
+     "in": "einen kleinen Stern",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "einen kleinen Stern",
+       "state": "normal"
+      },
+      {
+       "at": "bevor sie ihn holen",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_pa2",
+     "type": "link",
+     "from": "x_pa",
+     "to": "x_pa2",
+     "style": "line",
+     "in": "einen kleinen Stern",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "kart",
+     "type": "card",
+     "x": 560,
+     "y": 1010,
+     "lines": [
+      "beim Stern:",
+      "*strecken, spitzen*"
+     ],
+     "size": 32,
+     "in": "Beim Stern",
+     "out": "Er zappelt immer"
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "zappelt noch – _ein bisschen_",
+     "x": 540,
+     "y": 975,
+     "color": "plum",
+     "in": "Er zappelt immer",
+     "out": "als es läutet"
+    },
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "beim Läuten: *Nummer 14*",
+     "x": 540,
+     "y": 975,
+     "color": "rose",
+     "in": "als es läutet",
+     "out": "Max sitzt nicht still"
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Pausen *nehmen*, bevor sie holen",
+     "x": 540,
+     "y": 975,
+     "color": "rose",
+     "in": "Max sitzt nicht still",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "i_clock",
+     "type": "icon",
+     "kind": "clock",
+     "x": 880,
+     "y": 1120,
+     "size": 80,
+     "in": "als es läutet",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Dabei kann Paul",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "liegen Schubladen",
+   "x": 540,
+   "y": 850
+  },
+  {
+   "at": "Dann zählt er auf",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Und Pausen",
+   "x": 840,
+   "y": 653
+  },
+  {
+   "at": "Pausen mach ich nie",
+   "x": 840,
+   "y": 653
+  },
+  {
+   "at": "einen kleinen Stern",
+   "x": 840,
+   "y": 905
+  },
+  {
+   "at": "als es läutet",
+   "x": 540,
+   "y": 975
+  },
+  {
+   "at": "bevor sie ihn holen",
+   "x": 540,
+   "y": 975
+  }
+ ]
+}

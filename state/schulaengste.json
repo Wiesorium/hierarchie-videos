@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2026-12-31 19:45",
+  "eingelesen": "2027-01-01 04:45",
   "statusspalte": "O"
  },
  "winkel": [
@@ -2568,16 +2568,18 @@
   },
   {
    "angst": "Angst, sich nicht konzentrieren zu können",
-   "status": "offen",
-   "kind": null,
+   "status": "in Arbeit",
+   "kind": "Paul, neun, 3. Klasse Volksschule (3b); braune Stachelhaare, tomatenrotes Shirt, dunkelblaue Hose; sitzt am Fensterplatz, auf dem Fensterbrett landet oft eine Amsel; kennt jeden Vogel im Hof und schaut mit Papa dem Futterhäuschen eine Stunde lang zu; beim Basteln immer als Erster fertig, beim Einmaleins sicher. Mama Martina (lange rote Haare, lila Pulli), Papa Bernhard (kurze dunkle Haare, Brille, tannengrüner Pulli), kleine Schwester Rosa (fünf, blonder Pferdeschwanz, rosa Shirt). Klassenlehrerin Frau Lechner (kurze blonde Haare, beerenfarbene Strickjacke; warm, erklärt viel mündlich). Banknachbarin Selma (lange schwarze Haare, sonnengelbes Shirt). Max aus der Klasse (kurze dunkle Haare, mintgrünes Shirt; sitzt ruhig und rechnet schnell). Orte: Klasse 3b (Fensterplatz mit Amsel, Tafel, Lehrertisch, stille Lesezeit), Pausenhof mit Baum, Küchentisch zu Hause (Hausübung). Graue Angstwolke wie in den anderen Reihen.",
    "videos": [
     {
      "winkel": "Ich (ohne Reveal)",
      "zitat": "Ich will aufpassen, aber meine Gedanken sind woanders.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2027-01-01-morgen-meine-gedanken-sind-woanders",
+     "titel": "Ich will aufpassen, aber meine Gedanken sind woanders.",
+     "online": "2027-03-01 16:30 Wiener Zeit",
+     "cta": "folgen",
+     "fertig_am": "2027-01-01"
     },
     {
      "winkel": "Andere sind besser (z. B. Max)",

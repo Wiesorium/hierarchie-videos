@@ -1,0 +1,860 @@
+{
+ "slug": "meine-gedanken-sind-woanders",
+ "title": "Ich will aufpassen, aber meine Gedanken sind woanders.",
+ "cta": "folgen",
+ "hero": "paul0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Meine Gedanken sind woanders.“",
+   "card": [
+    "Gleich: die Hausübung.",
+    "*Nur einmal erklärt.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„Ich will aufpassen“, denkt Paul. Paul ist neun, und Frau Lechner erklärt die Hausübung nur einmal. Beim zweiten Satz ist er schon weg. Wohin, weiß er selbst nicht.",
+  "block1": "„Aufpassen“ klingt wie eine einzige Sache. Dabei hat es Schubladen, und Paul hat nur mit einer davon Mühe.",
+  "rehook1": "Merk dir die Amsel auf dem Fensterbrett. Sie wird gleich wichtig.",
+  "block2": "Wann fällt Paul das Aufpassen leicht? Beim Zuschauen: Zeigt Frau Lechner etwas an der Tafel, ist er voll dabei. Beim Selbermachen: Beim Basteln ist er als Erster fertig. Und beim Zuhören? Welche dieser Schubladen macht Paul Mühe? Er tippt auf die dritte. „Wenn sie nur redet, haben meine Augen nichts zu tun.“",
+  "rehook2": "Weißt du noch, die Amsel am Anfang? Jetzt kommt, warum.",
+  "block3": "Haben Pauls Augen nichts zu tun, suchen sie sich selbst etwas. Die Amsel. Am Futterhäuschen kann Paul eine Stunde lang zuschauen. Seine Gedanken sind also nicht weg. Sie sind dort, wo es etwas zu sehen gibt. Darum gibt Paul seinen Augen beim Zuhören eine Aufgabe: Er zeichnet mit. Ein Buch für die Seite. Drei Striche für Aufgabe drei. Am Nachmittag weiß er genau, was zu tun ist.",
+  "closing": "In welcher Schublade fällt deinem Kind das Aufpassen leicht?",
+  "cta": "Folg mir, wenn dein Kind auch sagt: Meine Gedanken sind woanders. Mit Paul öffnen wir noch mehr Schubladen."
+ },
+ "question": [
+  "In welcher Schublade fällt",
+  "deinem Kind das Aufpassen leicht?"
+ ],
+ "endcard": {
+  "title": "Folg mir",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "Wenn dein Kind sagt:",
+   "„Meine Gedanken sind woanders.“"
+  ],
+  "button": "Folgen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "tafel",
+     "type": "prop",
+     "kind": "blackboard",
+     "x": 560,
+     "y": 690,
+     "w": 440,
+     "h": 190,
+     "text": [
+      "Hausübung"
+     ],
+     "size": 58,
+     "in": "always",
+     "out": "Aufpassen klingt"
+    },
+    {
+     "id": "fenster",
+     "type": "prop",
+     "kind": "window",
+     "x": 950,
+     "y": 1050,
+     "w": 120,
+     "h": 150,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "amsel",
+     "type": "icon",
+     "kind": "bird",
+     "x": 950,
+     "y": 1100,
+     "size": 58,
+     "color": "#4E4352",
+     "look": "left",
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 320,
+     "w": 360,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "heft",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 380,
+     "y": 1335,
+     "w": 200,
+     "h": 80,
+     "text": [
+      "Hausübung:",
+      "___"
+     ],
+     "size": 22,
+     "z": 3.7,
+     "in": "always",
+     "out": "Er zeichnet mit"
+    },
+    {
+     "id": "paul0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E07A5F",
+     "pants": "#3F4E6E",
+     "x": 290,
+     "look": "right",
+     "mood": "worried",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Wohin weiß er",
+       "mood": "sad"
+      },
+      {
+       "at": "Aufpassen klingt",
+       "mood": "neutral"
+      },
+      {
+       "at": "ist er voll dabei",
+       "mood": "smile"
+      },
+      {
+       "at": "Welche dieser Schubladen",
+       "mood": "worried"
+      },
+      {
+       "at": "Weißt du noch",
+       "mood": "open"
+      },
+      {
+       "at": "Die Amsel",
+       "mood": "wow"
+      },
+      {
+       "at": "Er zeichnet mit",
+       "mood": "happy"
+      },
+      {
+       "at": "Am Nachmittag",
+       "mood": "grin"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Er tippt auf die dritte",
+       "kind": "point",
+       "dur": 1.8
+      },
+      {
+       "at": "Er zeichnet mit",
+       "kind": "think",
+       "dur": 1.4
+      },
+      {
+       "at": "was zu tun ist",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Wenn sie nur redet-0.4",
+       "end:nichts zu tun"
+      ]
+     ]
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 140,
+     "y": 1060,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Aufpassen klingt"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 290,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8,
+     "in": "always",
+     "out": "Aufpassen klingt"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "paul0",
+     "text": "Aufpassen. *Aufpassen!*",
+     "x": 560,
+     "y": 990,
+     "maxW": 300,
+     "size": 38,
+     "in": "always",
+     "out": "Paul ist neun"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Paul, neun: *nur einmal erklärt*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Paul ist neun",
+     "out": "Beim zweiten Satz"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "beim zweiten Satz: *weg*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Beim zweiten Satz",
+     "out": "Wohin weiß er"
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "*wohin?*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Wohin weiß er",
+     "out": "Aufpassen klingt"
+    }
+   ]
+  },
+  {
+   "at": "Aufpassen klingt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_auf",
+     "type": "node",
+     "x": 540,
+     "y": 620,
+     "w": 360,
+     "h": 110,
+     "label": "*aufpassen*",
+     "color": "idea",
+     "size": 54,
+     "in": "Aufpassen klingt",
+     "out": "Wann fällt Paul"
+    },
+    {
+     "id": "q1",
+     "type": "node",
+     "x": 250,
+     "y": 830,
+     "w": 220,
+     "h": 90,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 40,
+     "in": "Dabei hat es Schubladen",
+     "out": "Wann fällt Paul",
+     "states": [
+      {
+       "at": "Dabei hat es Schubladen",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "type": "node",
+     "x": 540,
+     "y": 830,
+     "w": 220,
+     "h": 90,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 40,
+     "in": "Dabei hat es Schubladen+0.3",
+     "out": "Wann fällt Paul",
+     "states": [
+      {
+       "at": "Dabei hat es Schubladen",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "type": "node",
+     "x": 830,
+     "y": 830,
+     "w": 220,
+     "h": 90,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 40,
+     "in": "Dabei hat es Schubladen+0.6",
+     "out": "Wann fällt Paul",
+     "states": [
+      {
+       "at": "Dabei hat es Schubladen",
+       "state": "empty"
+      },
+      {
+       "at": "nur mit einer",
+       "state": "red"
+      }
+     ]
+    },
+    {
+     "id": "lq1",
+     "type": "link",
+     "from": "n_auf",
+     "to": "q1",
+     "style": "gold",
+     "in": "Dabei hat es Schubladen",
+     "out": "Wann fällt Paul"
+    },
+    {
+     "id": "lq2",
+     "type": "link",
+     "from": "n_auf",
+     "to": "q2",
+     "style": "gold",
+     "in": "Dabei hat es Schubladen+0.3",
+     "out": "Wann fällt Paul"
+    },
+    {
+     "id": "lq3",
+     "type": "link",
+     "from": "n_auf",
+     "to": "q3",
+     "style": "gold",
+     "in": "Dabei hat es Schubladen+0.6",
+     "out": "Wann fällt Paul"
+    },
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Mühe: nur in *einer*",
+     "x": 540,
+     "y": 975,
+     "color": "rose",
+     "in": "nur mit einer",
+     "out": "Merk dir die Amsel"
+    }
+   ]
+  },
+  {
+   "at": "Merk dir die Amsel",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Merk dir die *Amsel*.",
+     "x": 540,
+     "y": 975,
+     "color": "rose",
+     "in": "Merk dir die Amsel",
+     "out": "Wann fällt Paul"
+    },
+    {
+     "id": "st1",
+     "type": "icon",
+     "kind": "star",
+     "x": 1000,
+     "y": 1000,
+     "size": 44,
+     "in": "Merk dir die Amsel",
+     "out": "Wann fällt Paul"
+    }
+   ]
+  },
+  {
+   "at": "Wann fällt Paul",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Wann fällt Paul",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*aufpassen*",
+        "color": "idea",
+        "size": 44,
+        "in": "Wann fällt Paul"
+       }
+      ],
+      [
+       {
+        "id": "zu",
+        "label": "zuschauen",
+        "color": "baby",
+        "size": 30,
+        "in": "Beim Zuschauen"
+       },
+       {
+        "id": "se",
+        "label": "selber machen",
+        "color": "fresh",
+        "size": 30,
+        "in": "Beim Selbermachen"
+       },
+       {
+        "id": "zh",
+        "label": "nur zuhören",
+        "color": "kids",
+        "size": 30,
+        "in": "Und beim Zuhören",
+        "states": [
+         {
+          "at": "Und beim Zuhören",
+          "state": "normal"
+         },
+         {
+          "at": "Er tippt auf die dritte",
+          "state": "red"
+         },
+         {
+          "at": "Er zeichnet mit",
+          "state": "glow"
+         },
+         {
+          "at": "Am Nachmittag",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "zu",
+       "style": "gold",
+       "in": "Beim Zuschauen"
+      },
+      {
+       "from": "top",
+       "to": "se",
+       "style": "gold",
+       "in": "Beim Selbermachen"
+      },
+      {
+       "from": "top",
+       "to": "zh",
+       "style": "gold",
+       "in": "Und beim Zuhören"
+      }
+     ]
+    },
+    {
+     "id": "x_zu",
+     "type": "node",
+     "x": 240,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "Tafel:",
+     "sub": "voll dabei",
+     "color": "paper",
+     "size": 28,
+     "in": "Zeigt Frau Lechner",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "ist er voll dabei",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_se",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "Basteln:",
+     "sub": "als Erster fertig",
+     "color": "paper",
+     "size": 28,
+     "in": "Beim Basteln",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "als Erster fertig",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_zh",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 40,
+     "in": "Und beim Zuhören",
+     "out": "haben meine Augen",
+     "states": [
+      {
+       "at": "Und beim Zuhören",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "x_zh2",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "Augen:",
+     "sub": "nichts zu tun",
+     "color": "paper",
+     "size": 28,
+     "in": "haben meine Augen",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "haben meine Augen",
+       "state": "red"
+      },
+      {
+       "at": "Er zeichnet mit",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l_zu",
+     "type": "link",
+     "from": "zu",
+     "to": "x_zu",
+     "style": "gold",
+     "in": "Zeigt Frau Lechner",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_se",
+     "type": "link",
+     "from": "se",
+     "to": "x_se",
+     "style": "gold",
+     "in": "Beim Basteln",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_zh",
+     "type": "link",
+     "from": "zh",
+     "to": "x_zh2",
+     "style": "dashed",
+     "in": "Und beim Zuhören",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Welche macht *Mühe*?",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Welche dieser Schubladen",
+     "out": "Er tippt auf die dritte"
+    },
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "paul0",
+     "text": "Wenn sie nur redet, haben meine Augen *nichts zu tun*.",
+     "x": 500,
+     "y": 1000,
+     "maxW": 380,
+     "size": 30,
+     "in": "Wenn sie nur redet-0.3",
+     "out": "Weißt du noch"
+    }
+   ]
+  },
+  {
+   "at": "Weißt du noch",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "die *Amsel* vom Anfang",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Weißt du noch",
+     "out": "Haben Pauls Augen"
+    },
+    {
+     "id": "st2",
+     "type": "icon",
+     "kind": "star",
+     "x": 1000,
+     "y": 1000,
+     "size": 44,
+     "in": "die Amsel am Anfang",
+     "out": "Haben Pauls Augen"
+    }
+   ]
+  },
+  {
+   "at": "Haben Pauls Augen",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Augen suchen sich *selbst* was",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Haben Pauls Augen",
+     "out": "Am Futterhäuschen"
+    },
+    {
+     "id": "l_blick",
+     "type": "link",
+     "from": {
+      "x": 380,
+      "y": 1200
+     },
+     "to": {
+      "x": 900,
+      "y": 1100
+     },
+     "style": "dashed",
+     "in": "Die Amsel",
+     "out": "Darum gibt Paul"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "Futterhäuschen: *eine Stunde*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Am Futterhäuschen",
+     "out": "Seine Gedanken sind also"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "nicht weg – *beim Schauen*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Seine Gedanken sind also",
+     "out": "Darum gibt Paul"
+    },
+    {
+     "id": "t11",
+     "type": "tag",
+     "text": "den Augen eine *Aufgabe* geben",
+     "x": 540,
+     "y": 960,
+     "color": "plum",
+     "in": "Darum gibt Paul",
+     "out": "Ein Buch für"
+    },
+    {
+     "id": "x_mz",
+     "type": "node",
+     "x": 840,
+     "y": 905,
+     "w": 260,
+     "h": 70,
+     "label": "~mitzeichnen~",
+     "color": "fresh",
+     "size": 30,
+     "in": "Er zeichnet mit",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "Er zeichnet mit",
+       "state": "normal"
+      },
+      {
+       "at": "Am Nachmittag",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_mz",
+     "type": "link",
+     "from": "x_zh2",
+     "to": "x_mz",
+     "style": "line",
+     "in": "Er zeichnet mit",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "heft2",
+     "type": "prop",
+     "kind": "notebook",
+     "x": 380,
+     "y": 1335,
+     "w": 200,
+     "h": 80,
+     "text": [
+      "Buch  ·  III"
+     ],
+     "size": 26,
+     "z": 3.7,
+     "in": "Er zeichnet mit",
+     "out": "end",
+     "keep": true,
+     "enter": "fade"
+    },
+    {
+     "id": "zettel",
+     "type": "card",
+     "x": 480,
+     "y": 1010,
+     "lines": [
+      "Seite: *ein Buch*",
+      "Aufgabe drei: *III*"
+     ],
+     "size": 32,
+     "in": "Ein Buch für",
+     "out": "Am Nachmittag"
+    },
+    {
+     "id": "i_book",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 250,
+     "y": 1010,
+     "size": 60,
+     "in": "Ein Buch für",
+     "out": "Am Nachmittag"
+    },
+    {
+     "id": "t12",
+     "type": "tag",
+     "text": "am Nachmittag: *weiß er's*",
+     "x": 540,
+     "y": 975,
+     "color": "rose",
+     "in": "Am Nachmittag",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "Wohin weiß er",
+   "x": 540,
+   "y": 520
+  },
+  {
+   "at": "Dabei hat es Schubladen",
+   "x": 540,
+   "y": 620
+  },
+  {
+   "at": "Merk dir die Amsel",
+   "x": 950,
+   "y": 1100
+  },
+  {
+   "at": "Wann fällt Paul",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Er tippt auf die dritte",
+   "x": 840,
+   "y": 653
+  },
+  {
+   "at": "Weißt du noch",
+   "x": 950,
+   "y": 1100
+  },
+  {
+   "at": "Er zeichnet mit",
+   "x": 840,
+   "y": 905
+  },
+  {
+   "at": "Am Nachmittag",
+   "x": 540,
+   "y": 975
+  }
+ ]
+}

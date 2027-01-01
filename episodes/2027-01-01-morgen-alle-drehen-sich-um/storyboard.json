@@ -1,0 +1,902 @@
+{
+ "slug": "alle-drehen-sich-um",
+ "title": "Alle drehen sich um, wenn ich wieder zappel oder was runterfällt.",
+ "cta": "teilen",
+ "hero": "paul0",
+ "intro": {
+  "zoom": 0,
+  "gap": 0.12,
+  "cardSize": 86,
+  "close": {
+   "scale": 1.9,
+   "hold": 1.3,
+   "dur": 1.0,
+   "x": 300,
+   "y": 1200
+  }
+ },
+ "hooks": {
+  "a": {
+   "label": "Kinderzitat",
+   "audio": "„Alle drehen sich um …“",
+   "card": [
+    "Lesezeit. Ganz still.",
+    "*Dann: das Pennal.*"
+   ]
+  }
+ },
+ "script": {
+  "lockin": "„… wenn ich wieder zappel oder was runterfällt“, denkt Paul. Paul ist neun, und mitten in der Lesezeit knallt sein Pennal auf den Boden. Dabei hat er nur sein Knie bewegt.",
+  "block1": "Paul glaubt, die anderen drehen sich um, weil er so zappelt. Aber Köpfe drehen sich fast nie zu Bewegungen. Sie drehen sich zu Geräuschen.",
+  "rehook1": "Mal ehrlich: Drehst du dich um, wenn hinter dir einer mit dem Fuß wippt? Und wenn ein Pennal runterknallt?",
+  "block2": "In der Pause fragt Selma: „Was machst du eigentlich, wenn du zappelst?“ Paul zählt auf. Die Füße wippen. Der Stuhl kippelt. Und Sachen fallen vom Tisch. Drei Schubladen. Bei den Füßen schaut nie jemand. Beim Stuhl manchmal. Bei welcher dieser Schubladen drehen sich alle um? Paul muss nicht lang überlegen. „Bei den Sachen. Mein Pennal liegt immer ganz am Rand.“",
+  "rehook2": "Was Paul dann macht, dauert keine zwei Minuten.",
+  "block3": "Das Pennal kommt in die Schultasche. Am Tisch bleiben nur das Buch und ein Stift, beide in der Mitte. Die Füße dürfen weiterwippen. Der Stuhl bleibt auf vier Beinen. In der nächsten Lesezeit wippt Paul. Niemand dreht sich um. Nicht, weil er still ist. Sondern weil sein Zappeln jetzt leise ist.",
+  "closing": "Kennst du ein Kind, das glaubt, alle schauen, sobald es zappelt?",
+  "cta": "Dann schick das seinen Eltern."
+ },
+ "question": [
+  "Kennst du ein Kind, das glaubt,",
+  "alle schauen, sobald es zappelt?"
+ ],
+ "endcard": {
+  "title": "Schick das weiter",
+  "pill": "Schulangst-Reihe",
+  "lines": [
+   "An Eltern, deren Kind",
+   "beim Zappeln Angst hat"
+  ],
+  "button": "Teilen"
+ },
+ "scenes": [
+  {
+   "at": "start",
+   "chord": "Em",
+   "elements": [
+    {
+     "id": "uhr",
+     "type": "prop",
+     "kind": "clock",
+     "x": 540,
+     "y": 640,
+     "w": 110,
+     "in": "always",
+     "out": "Paul glaubt"
+    },
+    {
+     "id": "pult",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 340,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "pult_s",
+     "type": "prop",
+     "kind": "desk",
+     "x": 800,
+     "w": 360,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "buch0",
+     "type": "prop",
+     "kind": "book",
+     "x": 300,
+     "y": 1334,
+     "w": 120,
+     "h": 44,
+     "color": "#9DBF9E",
+     "z": 3.7,
+     "in": "always",
+     "out": "In der Pause"
+    },
+    {
+     "id": "pennal0",
+     "type": "prop",
+     "kind": "book",
+     "x": 440,
+     "y": 1336,
+     "w": 110,
+     "h": 40,
+     "color": "#6FA3D9",
+     "z": 3.7,
+     "in": "always",
+     "out": "Paul glaubt",
+     "moves": [
+      {
+       "at": "knallt sein Pennal-0.2",
+       "x": 470,
+       "y": 1455,
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "paul0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "spiky",
+     "hairColor": "brown",
+     "skin": "light",
+     "shirt": "#E07A5F",
+     "pants": "#3F4E6E",
+     "x": 270,
+     "look": "right",
+     "mood": "scared",
+     "keep": true,
+     "out": "end",
+     "moods": [
+      {
+       "at": "Dabei hat er nur",
+       "mood": "sad"
+      },
+      {
+       "at": "Sie drehen sich zu",
+       "mood": "open"
+      },
+      {
+       "at": "In der Pause",
+       "mood": "neutral"
+      },
+      {
+       "at": "Bei welcher dieser",
+       "mood": "worried"
+      },
+      {
+       "at": "Was Paul dann macht",
+       "mood": "smile"
+      },
+      {
+       "at": "Niemand dreht sich",
+       "mood": "happy"
+      }
+     ],
+     "gestures": [
+      {
+       "at": "Bei den Sachen",
+       "kind": "point",
+       "dur": 1.6
+      },
+      {
+       "at": "jetzt leise ist",
+       "kind": "cheer",
+       "dur": 1.4
+      }
+     ],
+     "talk": [
+      [
+       "Bei den Sachen-0.3",
+       "end:ganz am Rand"
+      ]
+     ]
+    },
+    {
+     "id": "selma0",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F2C94C",
+     "pants": "#5B5F7A",
+     "x": 700,
+     "look": "right",
+     "mood": "neutral",
+     "in": "always",
+     "out": "knallt sein Pennal"
+    },
+    {
+     "id": "kind0",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "tan",
+     "shirt": "#A8C8E8",
+     "pants": "#4A5F86",
+     "x": 900,
+     "look": "right",
+     "mood": "neutral",
+     "in": "always",
+     "out": "knallt sein Pennal"
+    },
+    {
+     "id": "selma0b",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F2C94C",
+     "pants": "#5B5F7A",
+     "x": 700,
+     "look": "left",
+     "mood": "wow",
+     "enter": "none",
+     "in": "knallt sein Pennal",
+     "out": "In der Pause"
+    },
+    {
+     "id": "kind0b",
+     "type": "figure",
+     "role": "boy",
+     "hair": "short",
+     "hairColor": "blond",
+     "skin": "tan",
+     "shirt": "#A8C8E8",
+     "pants": "#4A5F86",
+     "x": 900,
+     "look": "left",
+     "mood": "wow",
+     "enter": "none",
+     "in": "knallt sein Pennal",
+     "out": "In der Pause"
+    },
+    {
+     "id": "klirr",
+     "type": "stamp",
+     "text": "klirr!",
+     "x": 470,
+     "y": 1090,
+     "rot": -0.09,
+     "size": 58,
+     "in": "knallt sein Pennal",
+     "out": "Dabei hat er nur"
+    },
+    {
+     "id": "i_rain",
+     "type": "icon",
+     "kind": "rain",
+     "x": 140,
+     "y": 1050,
+     "size": 66,
+     "color": "#B7B3C8",
+     "in": "always",
+     "out": "Paul glaubt"
+    },
+    {
+     "id": "herz",
+     "type": "icon",
+     "kind": "heart",
+     "x": 270,
+     "y": 1300,
+     "size": 44,
+     "beat": true,
+     "bpm": 136,
+     "z": 3.8,
+     "in": "always",
+     "out": "Paul glaubt"
+    },
+    {
+     "id": "b1",
+     "type": "thought",
+     "from": "paul0",
+     "text": "Nicht *schon wieder*.",
+     "x": 480,
+     "y": 990,
+     "maxW": 280,
+     "size": 38,
+     "in": "always",
+     "out": "Paul ist neun"
+    },
+    {
+     "id": "t1",
+     "type": "tag",
+     "text": "Paul, neun: *Lesezeit*",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Paul ist neun",
+     "out": "Dabei hat er nur"
+    },
+    {
+     "id": "t2",
+     "type": "tag",
+     "text": "bewegt: *nur das Knie*",
+     "x": 540,
+     "y": 520,
+     "color": "rose",
+     "in": "Dabei hat er nur",
+     "out": "Paul glaubt"
+    }
+   ]
+  },
+  {
+   "at": "Paul glaubt",
+   "chord": "Bm",
+   "elements": [
+    {
+     "id": "n_bew",
+     "type": "node",
+     "x": 310,
+     "y": 650,
+     "w": 380,
+     "h": 100,
+     "label": "Bewegung",
+     "color": "paper",
+     "size": 40,
+     "in": "zu Bewegungen",
+     "out": "Mal ehrlich",
+     "states": [
+      {
+       "at": "zu Bewegungen",
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "n_ger",
+     "type": "node",
+     "x": 770,
+     "y": 650,
+     "w": 380,
+     "h": 100,
+     "label": "*Geräusch*",
+     "color": "kids",
+     "size": 44,
+     "in": "zu Geräuschen",
+     "out": "Mal ehrlich",
+     "states": [
+      {
+       "at": "zu Geräuschen",
+       "state": "glow"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "type": "tag",
+     "text": "Köpfe drehen sich zum *Geräusch*",
+     "x": 540,
+     "y": 860,
+     "color": "rose",
+     "in": "zu Geräuschen",
+     "out": "Mal ehrlich"
+    },
+    {
+     "id": "t0",
+     "type": "tag",
+     "text": "„weil ich _so zappel_“",
+     "x": 540,
+     "y": 520,
+     "color": "plum",
+     "in": "Paul glaubt",
+     "out": "Mal ehrlich"
+    }
+   ]
+  },
+  {
+   "at": "Mal ehrlich",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t4",
+     "type": "tag",
+     "text": "Fuß wippt hinter dir: _drehst du dich um?_",
+     "x": 540,
+     "y": 660,
+     "color": "plum",
+     "in": "Mal ehrlich",
+     "out": "Und wenn ein Pennal"
+    },
+    {
+     "id": "t5",
+     "type": "tag",
+     "text": "Pennal *knallt*: drehst du dich um?",
+     "x": 540,
+     "y": 660,
+     "color": "rose",
+     "in": "Und wenn ein Pennal",
+     "out": "In der Pause"
+    },
+    {
+     "id": "i_q",
+     "type": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 860,
+     "size": 110,
+     "in": "Mal ehrlich",
+     "out": "In der Pause"
+    }
+   ]
+  },
+  {
+   "at": "In der Pause",
+   "chord": "G",
+   "elements": [
+    {
+     "id": "baum_p",
+     "type": "prop",
+     "kind": "tree",
+     "x": 975,
+     "w": 200,
+     "h": 470,
+     "in": "In der Pause",
+     "out": "Das Pennal kommt",
+     "enter": "fade"
+    },
+    {
+     "id": "selma1",
+     "type": "figure",
+     "role": "girl",
+     "hair": "long",
+     "hairColor": "black",
+     "skin": "medium",
+     "shirt": "#F2C94C",
+     "pants": "#5B5F7A",
+     "x": 790,
+     "look": "left",
+     "mood": "smile",
+     "enter": "fade",
+     "in": "In der Pause",
+     "out": "end",
+     "keep": true,
+     "talk": [
+      [
+       "Was machst du eigentlich-0.3",
+       "end:wenn du zappelst"
+      ]
+     ]
+    },
+    {
+     "id": "b_s1",
+     "type": "bubble",
+     "from": "selma1",
+     "text": "Was machst du, wenn du *zappelst*?",
+     "x": 700,
+     "y": 990,
+     "maxW": 330,
+     "size": 32,
+     "in": "Was machst du eigentlich-0.2",
+     "out": "Paul zählt auf"
+    },
+    {
+     "id": "baum",
+     "type": "tree",
+     "x": 540,
+     "y": 470,
+     "w": 900,
+     "nodeW": 270,
+     "nodeH": 86,
+     "rowGap": 140,
+     "in": "Paul zählt auf",
+     "keep": true,
+     "out": "end",
+     "levels": [
+      [
+       {
+        "id": "top",
+        "label": "*zappeln*",
+        "color": "idea",
+        "size": 44,
+        "in": "Paul zählt auf"
+       }
+      ],
+      [
+       {
+        "id": "fu",
+        "label": "Füße wippen",
+        "color": "baby",
+        "size": 30,
+        "in": "Die Füße wippen"
+       },
+       {
+        "id": "st",
+        "label": "Stuhl kippelt",
+        "color": "fresh",
+        "size": 30,
+        "in": "Der Stuhl kippelt"
+       },
+       {
+        "id": "sa",
+        "label": "Sachen fallen",
+        "color": "kids",
+        "size": 30,
+        "in": "Und Sachen fallen",
+        "states": [
+         {
+          "at": "Und Sachen fallen",
+          "state": "normal"
+         },
+         {
+          "at": "Bei den Sachen",
+          "state": "red"
+         },
+         {
+          "at": "Das Pennal kommt",
+          "state": "glow"
+         },
+         {
+          "at": "jetzt leise ist",
+          "state": "gold"
+         }
+        ]
+       }
+      ]
+     ],
+     "links": [
+      {
+       "from": "top",
+       "to": "fu",
+       "style": "gold",
+       "in": "Die Füße wippen"
+      },
+      {
+       "from": "top",
+       "to": "st",
+       "style": "gold",
+       "in": "Der Stuhl kippelt"
+      },
+      {
+       "from": "top",
+       "to": "sa",
+       "style": "gold",
+       "in": "Und Sachen fallen"
+      }
+     ]
+    },
+    {
+     "id": "x_fu",
+     "type": "node",
+     "x": 240,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "leise:",
+     "sub": "keiner schaut",
+     "color": "paper",
+     "size": 28,
+     "in": "Bei den Füßen",
+     "out": "end",
+     "keep": true,
+     "states": [
+      {
+       "at": "schaut nie jemand",
+       "state": "check"
+      }
+     ]
+    },
+    {
+     "id": "x_st",
+     "type": "node",
+     "x": 540,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "quietscht:",
+     "sub": "manchmal",
+     "color": "paper",
+     "size": 28,
+     "in": "Beim Stuhl manchmal",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "x_sa",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "?",
+     "emptyLabel": "?",
+     "color": "paper",
+     "size": 40,
+     "in": "Bei welcher dieser",
+     "out": "Bei den Sachen",
+     "states": [
+      {
+       "at": "Bei welcher dieser",
+       "state": "empty"
+      }
+     ]
+    },
+    {
+     "id": "x_sa2",
+     "type": "node",
+     "x": 840,
+     "y": 790,
+     "w": 260,
+     "h": 96,
+     "label": "*klirr*:",
+     "sub": "alle schauen",
+     "color": "paper",
+     "size": 30,
+     "in": "Bei den Sachen",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "Bei den Sachen",
+       "state": "red"
+      },
+      {
+       "at": "Das Pennal kommt",
+       "state": "normal"
+      }
+     ]
+    },
+    {
+     "id": "l_fu",
+     "type": "link",
+     "from": "fu",
+     "to": "x_fu",
+     "style": "gold",
+     "in": "Bei den Füßen",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_st",
+     "type": "link",
+     "from": "st",
+     "to": "x_st",
+     "style": "gold",
+     "in": "Beim Stuhl manchmal",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "l_sa",
+     "type": "link",
+     "from": "sa",
+     "to": "x_sa2",
+     "style": "dashed",
+     "in": "Bei welcher dieser",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t6",
+     "type": "tag",
+     "text": "Wo drehen sich *alle* um?",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Bei welcher dieser",
+     "out": "Bei den Sachen"
+    },
+    {
+     "id": "b_p1",
+     "type": "bubble",
+     "from": "paul0",
+     "text": "Mein Pennal liegt immer ganz am *Rand*.",
+     "x": 450,
+     "y": 1000,
+     "maxW": 330,
+     "size": 30,
+     "in": "Bei den Sachen-0.2",
+     "out": "Was Paul dann macht"
+    }
+   ]
+  },
+  {
+   "at": "Was Paul dann macht",
+   "chord": "A",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "tag",
+     "text": "keine *zwei Minuten*",
+     "x": 540,
+     "y": 960,
+     "color": "rose",
+     "in": "Was Paul dann macht",
+     "out": "Das Pennal kommt"
+    },
+    {
+     "id": "i_clock",
+     "type": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 1090,
+     "size": 70,
+     "in": "keine zwei Minuten",
+     "out": "Das Pennal kommt"
+    }
+   ]
+  },
+  {
+   "at": "Das Pennal kommt",
+   "chord": "D",
+   "elements": [
+    {
+     "id": "pult2",
+     "type": "prop",
+     "kind": "desk",
+     "x": 300,
+     "w": 340,
+     "h": 120,
+     "color": "#D9B48C",
+     "z": 3.5,
+     "enter": "fade",
+     "in": "Das Pennal kommt",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "tasche",
+     "type": "prop",
+     "kind": "backpack",
+     "x": 540,
+     "w": 130,
+     "h": 160,
+     "color": "#E5A46B",
+     "enter": "fade",
+     "in": "Das Pennal kommt",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "pennal1",
+     "type": "prop",
+     "kind": "book",
+     "x": 440,
+     "y": 1336,
+     "w": 110,
+     "h": 40,
+     "color": "#6FA3D9",
+     "z": 3.7,
+     "in": "Das Pennal kommt",
+     "out": "in die Schultasche+0.6",
+     "enter": "none",
+     "moves": [
+      {
+       "at": "in die Schultasche",
+       "x": 540,
+       "y": 1400,
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "id": "buch1",
+     "type": "prop",
+     "kind": "book",
+     "x": 300,
+     "y": 1334,
+     "w": 120,
+     "h": 44,
+     "color": "#9DBF9E",
+     "z": 3.7,
+     "enter": "fade",
+     "in": "Am Tisch bleiben",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "stift1",
+     "type": "icon",
+     "kind": "pencil",
+     "x": 370,
+     "y": 1330,
+     "size": 44,
+     "z": 3.8,
+     "in": "Am Tisch bleiben",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "x_sa3",
+     "type": "node",
+     "x": 840,
+     "y": 905,
+     "w": 260,
+     "h": 70,
+     "label": "~Tisch: Mitte~",
+     "color": "fresh",
+     "size": 28,
+     "in": "beide in der Mitte",
+     "out": "end",
+     "keep": true,
+     "enter": "pop",
+     "states": [
+      {
+       "at": "beide in der Mitte",
+       "state": "normal"
+      },
+      {
+       "at": "jetzt leise ist",
+       "state": "gold+check"
+      }
+     ]
+    },
+    {
+     "id": "l_sa3",
+     "type": "link",
+     "from": "x_sa2",
+     "to": "x_sa3",
+     "style": "line",
+     "in": "beide in der Mitte",
+     "out": "end",
+     "keep": true
+    },
+    {
+     "id": "t8",
+     "type": "tag",
+     "text": "Füße: *dürfen wippen*",
+     "x": 540,
+     "y": 975,
+     "color": "plum",
+     "in": "Die Füße dürfen",
+     "out": "In der nächsten"
+    },
+    {
+     "id": "t9",
+     "type": "tag",
+     "text": "*niemand* dreht sich um",
+     "x": 540,
+     "y": 975,
+     "color": "rose",
+     "in": "Niemand dreht sich",
+     "out": "Sondern weil"
+    },
+    {
+     "id": "t10",
+     "type": "tag",
+     "text": "Zappeln – *jetzt leise*",
+     "x": 540,
+     "y": 975,
+     "color": "rose",
+     "in": "Sondern weil",
+     "out": "end",
+     "keep": true
+    }
+   ]
+  }
+ ],
+ "hits": [
+  {
+   "at": "knallt sein Pennal",
+   "x": 560,
+   "y": 1180
+  },
+  {
+   "at": "zu Geräuschen",
+   "x": 770,
+   "y": 650
+  },
+  {
+   "at": "Und wenn ein Pennal",
+   "x": 540,
+   "y": 660
+  },
+  {
+   "at": "Paul zählt auf",
+   "x": 540,
+   "y": 513
+  },
+  {
+   "at": "Bei den Sachen",
+   "x": 840,
+   "y": 653
+  },
+  {
+   "at": "in die Schultasche",
+   "x": 540,
+   "y": 1400
+  },
+  {
+   "at": "Niemand dreht sich",
+   "x": 540,
+   "y": 975
+  },
+  {
+   "at": "jetzt leise ist",
+   "x": 540,
+   "y": 975
+  }
+ ]
+}
