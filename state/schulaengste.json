@@ -2604,10 +2604,12 @@
     {
      "winkel": "Zeige Insuffizienzen auf (Lehrerin)",
      "zitat": "„Konzentrier dich endlich!“ – zum zehnten Mal.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2027-01-01-morgen-konzentrier-dich-endlich",
+     "titel": "„Konzentrier dich endlich!“ – zum zehnten Mal.",
+     "online": "2027-03-07 12:30 Wiener Zeit",
+     "cta": "kommentieren",
+     "fertig_am": "2027-01-01"
     },
     {
      "winkel": "Reaktion Mitschüler",

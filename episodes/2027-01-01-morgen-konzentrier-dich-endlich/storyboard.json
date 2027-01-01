@@ -635,7 +635,7 @@
      ]
     },
     {
-     "id": "l_re",
+     "id": "l_re2",
      "type": "link",
      "from": "re",
      "to": "x_re",
@@ -678,7 +678,7 @@
      "id": "b_p1",
      "type": "bubble",
      "from": "paul0",
-     "text": "Ich hör immer, ob Sie's *gleich wieder* sagen.",
+     "text": "Ich hör immer, ob Sie's *gleich* *wieder* sagen.",
      "x": 500,
      "y": 1000,
      "maxW": 340,
