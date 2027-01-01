@@ -11,8 +11,8 @@
    "kind": "Paul, neun, 3. Klasse Volksschule (3b)",
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/wgH9Uzj4exjPTmBToSHK",
-   "status": "wartet auf Stimme",
-   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 1.1.2027 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst geschrieben; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). ElevenLabs-Credits waren nach dem Hauptteil von Video 1 aufgebraucht: Hook-Aufnahme ist schon da (stimme.hook_a, auf dem Flow abrufbar), der Hauptteil fehlt noch. Nächster Lauf: nur den Hauptteil erzeugen (Schritt 4), Hook über creative_get_flow_run_status mit stimme.hook_a.session_id herunterladen.",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Skript, Storyboard und Hook im Morgenlauf am 1.1.2027 (geplante Aufgabe, 4:44 Wiener Zeit), nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Die ElevenLabs-Credits waren im Morgenlauf aufgebraucht; Hauptteil, Wortzeiten (eleven_scribe_v1), Render, Captions und Posten im Abendlauf am 1.1.2027 (19:44 Wiener Zeit) auf demselben Flow, ein Take pro Text.",
    "ordner": "episodes/2027-01-01-morgen-konzentrier-dich-endlich",
    "slug": "konzentrier-dich-endlich",
    "titel": "„Konzentrier dich endlich!“ – zum zehnten Mal.",
@@ -33,7 +33,16 @@
      "session_id": "qVEG3ZrMTHa1Vubw6bI0",
      "generation_id": "r80pYXCtFA99LHdzo1Xf"
     },
-    "main": null
+    "main": {
+     "session_id": "QCvIXEHJfynwHLTL4DvS",
+     "generation_id": "nmtgQ67Ll52U1Q82Bjwh"
+    },
+    "words": {
+     "session_id": "uagy7tH0MQ6l1HESVtaw"
+    }
+   },
+   "dauer": {
+    "a": 73.77
    }
   },
   {
@@ -46,8 +55,8 @@
    "kind": "Paul, neun, 3. Klasse Volksschule (3b)",
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/wgH9Uzj4exjPTmBToSHK",
-   "status": "wartet auf Stimme",
-   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 1.1.2027 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst geschrieben; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). ElevenLabs-Credits waren nach dem Hauptteil von Video 1 aufgebraucht: Hook-Aufnahme ist schon da (stimme.hook_a, auf dem Flow abrufbar), der Hauptteil fehlt noch. Nächster Lauf: nur den Hauptteil erzeugen (Schritt 4), Hook über creative_get_flow_run_status mit stimme.hook_a.session_id herunterladen.",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Skript, Storyboard und Hook im Morgenlauf am 1.1.2027 (geplante Aufgabe, 4:44 Wiener Zeit), nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Die ElevenLabs-Credits waren im Morgenlauf aufgebraucht; Hauptteil, Wortzeiten (eleven_scribe_v1), Render, Captions und Posten im Abendlauf am 1.1.2027 (19:44 Wiener Zeit) auf demselben Flow, ein Take pro Text.",
    "ordner": "episodes/2027-01-01-morgen-alle-drehen-sich-um",
    "slug": "alle-drehen-sich-um",
    "titel": "Alle drehen sich um, wenn ich wieder zappel oder was runterfällt.",
@@ -68,7 +77,16 @@
      "session_id": "55lO5QU0629g5TcOjNBU",
      "generation_id": "mQWPSzhPKTS9qOkgg6qO"
     },
-    "main": null
+    "main": {
+     "session_id": "qqwoKs9n0CP8MpdIL6N1",
+     "generation_id": "WCPn9vNYLpFxkjV5oc74"
+    },
+    "words": {
+     "session_id": "XVpDIkSS4qDIPAN4gw3s"
+    }
+   },
+   "dauer": {
+    "a": 75.87
    }
   },
   {
@@ -81,8 +99,8 @@
    "kind": "Paul, neun, 3. Klasse Volksschule (3b)",
    "hook_typ": "Kinderzitat",
    "flow_url": "https://elevenlabs.io/app/flows/wgH9Uzj4exjPTmBToSHK",
-   "status": "wartet auf Stimme",
-   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Morgenlauf am 1.1.2027 (geplante Aufgabe, 4:44 Wiener Zeit), Videos 1–4 dieser Angst geschrieben; nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). ElevenLabs-Credits waren nach dem Hauptteil von Video 1 aufgebraucht: Hook-Aufnahme ist schon da (stimme.hook_a, auf dem Flow abrufbar), der Hauptteil fehlt noch. Nächster Lauf: nur den Hauptteil erzeugen (Schritt 4), Hook über creative_get_flow_run_status mit stimme.hook_a.session_id herunterladen.",
+   "status": "fertig",
+   "hinweis": "Schulangst-Reihe aus Martins Tabelle (Vorgabe 6.12.2026). Skript, Storyboard und Hook im Morgenlauf am 1.1.2027 (geplante Aufgabe, 4:44 Wiener Zeit), nach Martins Skript-Vorgabe vom 25.12.2026 (Knotenmodell mit Schubladen, Engagement E01–E10). Die ElevenLabs-Credits waren im Morgenlauf aufgebraucht; Hauptteil, Wortzeiten (eleven_scribe_v1), Render, Captions und Posten im Abendlauf am 1.1.2027 (19:44 Wiener Zeit) auf demselben Flow, ein Take pro Text.",
    "ordner": "episodes/2027-01-01-morgen-max-sitzt-einfach-still",
    "slug": "max-sitzt-einfach-still",
    "titel": "Max sitzt einfach still und arbeitet.",
@@ -103,7 +121,46 @@
      "session_id": "TfIBxxnbe97WpMfEsBTw",
      "generation_id": "yKOM3eONRe86GNqziQsL"
     },
-    "main": null
+    "main": {
+     "session_id": "IkBhsWJP9zxwxRTwuF0O",
+     "generation_id": "4t0P4B6pX3ZeoPsCqRua"
+    },
+    "words": {
+     "session_id": "CSjUdxmCoEhNz7Pbiv53"
+    }
+   },
+   "dauer": {
+    "a": 81.5
+   },
+   "postiz": {
+    "typ": "geplant",
+    "zeit": "2027-03-03 12:30 Wiener Zeit",
+    "slot": "mittag",
+    "kanaele": [
+     "instagram hierarchologie",
+     "tiktok hierarchologe",
+     "youtube Wiesorium",
+     "x Wiesorium"
+    ],
+    "video": "https://uploads.postiz.com/Mw5IfDcKj6.mp4",
+    "antwort": [
+     {
+      "postId": "cmydcukfj0bwcmk06gv5a5l3i",
+      "integration": "cmvycdtnd0cjqqs07k1rp862v"
+     },
+     {
+      "postId": "cmydcukfy0bwdmk060cs02ekk",
+      "integration": "cmvycakek0cemqs07omz77plx"
+     },
+     {
+      "postId": "cmydcukg80bwemk06yv93c4nl",
+      "integration": "cmt22f8ms0i31pg0yi6o33l0p"
+     },
+     {
+      "postId": "cmydcukhx0bwfmk06x6mf0ttx",
+      "integration": "cmvycvhms0dyunk07m8zvgzml"
+     }
+    ]
    }
   },
   {

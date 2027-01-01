@@ -3,7 +3,7 @@
  "quelle": {
   "tabelle": "1H8xkwoPlh-Ot97LatK4SD_3TsoDXzY29aKaiE1PSkiI",
   "blatt": "Schulängste",
-  "eingelesen": "2027-01-01 04:45",
+  "eingelesen": "2027-01-01 19:51",
   "statusspalte": "O"
  },
  "winkel": [
@@ -2584,10 +2584,12 @@
     {
      "winkel": "Andere sind besser (z. B. Max)",
      "zitat": "Max sitzt einfach still und arbeitet.",
-     "status": "offen",
-     "ordner": null,
-     "titel": null,
-     "online": null
+     "status": "geplant",
+     "ordner": "episodes/2027-01-01-morgen-max-sitzt-einfach-still",
+     "titel": "Max sitzt einfach still und arbeitet.",
+     "online": "2027-03-03 12:30 Wiener Zeit",
+     "cta": "teaser",
+     "fertig_am": "2027-01-01"
     },
     {
      "winkel": "Zeige Insuffizienzen auf (Mitschüler)",
